@@ -1,0 +1,46 @@
+"""Open the generated assembly, apply colors/groups, and save its GUI presentation.
+Run this macro in FreeCAD after regenerating the geometry. No external packages.
+"""
+import json
+from pathlib import Path
+import FreeCAD as App
+import FreeCADGui as Gui
+
+root = Path('/Users/sbuss/Documents/ChatGPT/window-opener')
+path = root / 'cad/transom_drive.FCStd'
+doc = next((d for d in App.listDocuments().values() if d.FileName == str(path)), None)
+if doc is None:
+    doc = App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+
+labels = {
+    'new': ('FabricatedParts', '01 - Fabricated parts and hardware'),
+    'purchased': ('PurchasedParts', '02 - Purchased part envelopes'),
+    'existing': ('ExistingReference', '03 - Existing mechanism reference'),
+    'limits': ('LimitLayout', '04 - Limits: field placement required'),
+    'guard': ('GuardLayout', '05 - Guard: field trimming required'),
+}
+groups = {}
+for key, (name, label) in labels.items():
+    group = doc.getObject(name) or doc.addObject('App::DocumentObjectGroup', name)
+    group.Label = label
+    groups[key] = group
+
+for part in json.loads((root / 'output/model_mesh.json').read_text()):
+    obj = doc.getObject(part['name']) or doc.getObject('_' + part['name'])
+    if obj is None:
+        continue
+    if obj not in groups[part['group']].Group:
+        groups[part['group']].addObject(obj)
+    obj.ViewObject.ShapeColor = tuple(part['color'])
+    obj.ViewObject.LineColor = (0.15, 0.20, 0.22)
+    obj.ViewObject.DisplayMode = 'Flat Lines'
+    obj.ViewObject.Visibility = (part['group'] not in ('limits', 'guard')
+                                and (part['group'] != 'existing' or 'pulley' in part['name']))
+doc.recompute()
+view = Gui.activeDocument().activeView()
+view.viewAxonometric()
+view.fitAll()
+Gui.Selection.clearSelection()
+doc.save()
+print('Transom assembly loaded: colored parts, grouped tree, nominal layout. Field measurements still required.')

@@ -1,0 +1,202 @@
+{
+  "revision": "A",
+  "git_tag": "rev-a-prototype",
+  "status": "Measurement-dependent prototype",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 2504,
+      "sha256": "2167abda0999739350ff2c4203122ced9b3d0530d17433975206f7f7a8d0543c"
+    },
+    {
+      "path": "BUILD_GUIDE.md",
+      "bytes": 19194,
+      "sha256": "0afeb39c5225790435e80604679110a8e3230d001413561b295325501e6b6f7a"
+    },
+    {
+      "path": "VERSION_HISTORY.md",
+      "bytes": 1203,
+      "sha256": "4c5107260e7f3b8f77102ad122d8bbac6bcc958a06fd344b8c4adc65b06661fb"
+    },
+    {
+      "path": "parts_list.csv",
+      "bytes": 6846,
+      "sha256": "f0e8e1c9e418af6c62fc0658418b905f2ab4b5331aaa7b7bf1ed1c67e5b2ae65"
+    },
+    {
+      "path": "cad/arm_cheek.step",
+      "bytes": 23259,
+      "sha256": "1f68c2575628ff61ede31ed7fa25203feebf272f45664deec8f2b867453582e3"
+    },
+    {
+      "path": "cad/build_model.py",
+      "bytes": 14324,
+      "sha256": "8f040d7f58940bb47c28d83904f7c7cfa0ac5191cbdf6dde6edb4fb8007e3381"
+    },
+    {
+      "path": "cad/fixed_base.step",
+      "bytes": 39195,
+      "sha256": "b785e7367949099f8ed05deb03f028b0fd788fd48fbb6cab881d81e7a415b24e"
+    },
+    {
+      "path": "cad/motor_plate.step",
+      "bytes": 23574,
+      "sha256": "64f7efa16ce19e8e750108005cf29c41135a23abae4dec787f31aa45f486ae7b"
+    },
+    {
+      "path": "cad/open_in_freecad.FCMacro",
+      "bytes": 1927,
+      "sha256": "4b6552a606a83db99f19723d871c3502fa38fd4cf26a1af58db682399045b1c9"
+    },
+    {
+      "path": "cad/parameters.json",
+      "bytes": 1159,
+      "sha256": "3b73e6a894d36c132d084054beef4a6382c97638b2fbd57e515cdd8fa07cca61"
+    },
+    {
+      "path": "cad/pivot_outer_plate.step",
+      "bytes": 11392,
+      "sha256": "71a34fb4eb69108c6ebbe1b45262672cc9f1599bcde45bf9eb8b556b1a6b1eee"
+    },
+    {
+      "path": "cad/roller.step",
+      "bytes": 57748,
+      "sha256": "a71631e628f73b9ed75915add3c739c3dc44aa0ca1e69d92486b557789be0f3a"
+    },
+    {
+      "path": "cad/transom_drive.FCStd",
+      "bytes": 225549,
+      "sha256": "f2e5457196f14452aa99da5ca888010086418b060c98b7ca5fea30886d501a40"
+    },
+    {
+      "path": "cad/transom_drive.step",
+      "bytes": 1148304,
+      "sha256": "0ecc04fd48cbf10ed1f9f0f5ed6d8cefe37adef61a8d76a730343e44cca9a6a0"
+    },
+    {
+      "path": "stl/roller_ASA_or_nylon.stl",
+      "bytes": 182484,
+      "sha256": "11f1b6a9af21285ee0329a70238cd1ec1f27641ebe49ebf9df724d284b61642f"
+    },
+    {
+      "path": "drawings/arm_cheek.dxf",
+      "bytes": 765,
+      "sha256": "016f2c55029fe51c96e669ce37ed61af7279f25136e35bcb9b0546d5326388f6"
+    },
+    {
+      "path": "drawings/arm_cheek_1to1.svg",
+      "bytes": 1782,
+      "sha256": "450580e1fb69a17cc19246f0744a6db758b86ccf5508f0ceb8b0499567ce5be4"
+    },
+    {
+      "path": "drawings/fixed_base.dxf",
+      "bytes": 1379,
+      "sha256": "a3f6b7e2876319b086368eb83ccc25548fa542063edf400beb97fa99dae1f7af"
+    },
+    {
+      "path": "drawings/fixed_base_1to1.svg",
+      "bytes": 1265,
+      "sha256": "2414d11001b3719b88cfe623953605d9c1824fe0c21d1b56ca8bdd9c432e37de"
+    },
+    {
+      "path": "drawings/motor_plate.dxf",
+      "bytes": 896,
+      "sha256": "d5cedf79e3d3b17e97de16138d2206b4f0c8bf7a1a187d613523ac463ca8eecd"
+    },
+    {
+      "path": "drawings/motor_plate_1to1.svg",
+      "bytes": 2196,
+      "sha256": "c9972da02b80fc68ba334b959d47cc390f96bfd123e6c6b4211339e4306f8a14"
+    },
+    {
+      "path": "drawings/pivot_outer_plate.dxf",
+      "bytes": 409,
+      "sha256": "f4302c4485cf21a8aabb5f727e8d50e884f08e8147c9411b59c8c330188924df"
+    },
+    {
+      "path": "drawings/pivot_outer_plate_1to1.svg",
+      "bytes": 920,
+      "sha256": "b73c6f81d4a7a5c4a8bfb94d63a6f891f22c6d7651f741b0d9546534998f29e1"
+    },
+    {
+      "path": "drawings/profile_dimensions.json",
+      "bytes": 2660,
+      "sha256": "5b1b1571f23080b4a2cbaca5e253ca3396ba21dea6f1879aa0e0b7167e3ff6fd"
+    },
+    {
+      "path": "drawings/wiring_manual.svg",
+      "bytes": 3915,
+      "sha256": "3f81cb5e3833f4563a02d83933baad19165560a8caf51e21ed89d6b8f01afa25"
+    },
+    {
+      "path": "controls/CONTROL_SPEC.md",
+      "bytes": 7863,
+      "sha256": "38c18ae3e5422e7ef4a4fdb3df8c0a6e3dbc52f26f670d7764c94ea306fe0534"
+    },
+    {
+      "path": "controls/home_assistant_automation.yaml",
+      "bytes": 5258,
+      "sha256": "27690350085fdd578674c05e0e574f33616391555e949aa533568ef8be120e47"
+    },
+    {
+      "path": "research/build_outputs.py",
+      "bytes": 18915,
+      "sha256": "a804b0bfc543c3e2d639067e62bfcbabbbc1debad5dab30ec19a81361abea02e"
+    },
+    {
+      "path": "research/build_parts.py",
+      "bytes": 7890,
+      "sha256": "d17ec433fa5eef5d3188de6af39183fa86a4b037fa4672ad75bbfa49d677f899"
+    },
+    {
+      "path": "research/verify_exports.py",
+      "bytes": 1237,
+      "sha256": "cf29c3225422260acffb641eec816889a648c3172db121e0df8363905a057965"
+    },
+    {
+      "path": "output/assembly_preview.png",
+      "bytes": 73462,
+      "sha256": "f72971404b5a229a532850e04af0563a547176423d37d772a3e216bf13b2cdd5"
+    },
+    {
+      "path": "output/build_guide.pdf",
+      "bytes": 253881,
+      "sha256": "d54abca57fdfb094f7fcc1bcbb5946b25d8a813c4319897edf8e19e9b4ffe752"
+    },
+    {
+      "path": "output/cad_validation.json",
+      "bytes": 5759,
+      "sha256": "2f4ff57a513ccd21ba7f004d428bbeb1ccfa047c6a5aa110ff3dc1556d72be59"
+    },
+    {
+      "path": "output/export_verification.json",
+      "bytes": 898,
+      "sha256": "ffd7db9367808af8eae44f2b9dcadb313dc87ef508fbe9833969de02f7d4b2d4"
+    },
+    {
+      "path": "output/model_mesh.json",
+      "bytes": 1749908,
+      "sha256": "69da4fe37cd241fc8f1eaeac2d3a34a0d45459f9ed3870bff33a1e30d68da178"
+    },
+    {
+      "path": "output/model_viewer.html",
+      "bytes": 1755875,
+      "sha256": "0a6e74317c75c20fcc2e6d863b9bbdc35d1636e61f5b1e29dde154ab4f5b4d83"
+    },
+    {
+      "path": "output/parts_data.json",
+      "bytes": 11469,
+      "sha256": "9a3ab25589ab41cc9325e222f71746dc2e8e82f3e49e77becf5738253415eeca"
+    },
+    {
+      "path": "output/parts_list.html",
+      "bytes": 9053,
+      "sha256": "29a345eb0bd3224b05241fc605552468e00f9b5ff84fa4dee496ed0eebb0151f"
+    },
+    {
+      "path": "output/wiring_manual.png",
+      "bytes": 121186,
+      "sha256": "401c85152b88c67d30715899ea466612cfd2995f1cdac1c899fb33b6270505cb"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+# TEMPLATE ONLY: requires a commissioned local motor controller satisfying CONTROL_SPEC.md.
+# Replace entity IDs with your actual entities. Temperature entity MUST report Fahrenheit.
+# Create input_boolean.transom_auto with initial: false; controller faults inhibit movement locally too.
+# Place this list in automations.yaml or adapt it in the automation UI.
+- id: transom_temperature_hysteresis
+  alias: Sunroom transom temperature control
+  mode: single
+  max_exceeded: silent
+  triggers:
+    - trigger: time_pattern
+      minutes: "/1"
+  conditions:
+    - condition: state
+      entity_id: input_boolean.transom_auto
+      state: "on"
+    - condition: state
+      entity_id: binary_sensor.transom_fault
+      state: "off"
+    - condition: template
+      value_template: >-
+        {{ is_number(states('sensor.sunroom_temperature'))
+           and state_attr('sensor.sunroom_temperature', 'unit_of_measurement') in ['°F', 'F']
+           and (as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported, 0)) < 180
+           and states('cover.sunroom_transom') in ['open', 'closed'] }}
+  actions:
+    - choose:
+        - conditions:
+            - condition: numeric_state
+              entity_id: sensor.sunroom_temperature
+              above: 75
+            - condition: state
+              entity_id: cover.sunroom_transom
+              state: "closed"
+          sequence:
+            - wait_for_trigger:
+                - trigger: template
+                  value_template: >-
+                    {{ not is_number(states('sensor.sunroom_temperature'))
+                       or states('sensor.sunroom_temperature')|float(0) <= 75
+                       or not is_state('input_boolean.transom_auto', 'on')
+                       or not is_state('binary_sensor.transom_fault', 'off')
+                       or (as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported, 0)) >= 180 }}
+              timeout: "00:02:00"
+              continue_on_timeout: true
+            - condition: template
+              value_template: "{{ not wait.completed }}"
+            - condition: template
+              value_template: >-
+                {{ is_state('input_boolean.transom_auto', 'on')
+                   and is_state('binary_sensor.transom_fault', 'off')
+                   and is_number(states('sensor.sunroom_temperature'))
+                   and states('sensor.sunroom_temperature')|float(0) > 75
+                   and state_attr('sensor.sunroom_temperature', 'unit_of_measurement') in ['°F', 'F']
+                   and (as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported, 0)) < 180 }}
+            - condition: state
+              entity_id: cover.sunroom_transom
+              state: "closed"
+            - action: cover.open_cover
+              target:
+                entity_id: cover.sunroom_transom
+            - delay: "00:10:00"
+        - conditions:
+            - condition: numeric_state
+              entity_id: sensor.sunroom_temperature
+              below: 70
+            - condition: state
+              entity_id: cover.sunroom_transom
+              state: "open"
+          sequence:
+            - wait_for_trigger:
+                - trigger: template
+                  value_template: >-
+                    {{ not is_number(states('sensor.sunroom_temperature'))
+                       or states('sensor.sunroom_temperature')|float(100) >= 70
+                       or not is_state('input_boolean.transom_auto', 'on')
+                       or not is_state('binary_sensor.transom_fault', 'off')
+                       or (as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported, 0)) >= 180 }}
+              timeout: "00:02:00"
+              continue_on_timeout: true
+            - condition: template
+              value_template: "{{ not wait.completed }}"
+            - condition: template
+              value_template: >-
+                {{ is_state('input_boolean.transom_auto', 'on')
+                   and is_state('binary_sensor.transom_fault', 'off')
+                   and is_number(states('sensor.sunroom_temperature'))
+                   and states('sensor.sunroom_temperature')|float(100) < 70
+                   and state_attr('sensor.sunroom_temperature', 'unit_of_measurement') in ['°F', 'F']
+                   and (as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported, 0)) < 180 }}
+            - condition: state
+              entity_id: cover.sunroom_transom
+              state: "open"
+            - action: cover.close_cover
+              target:
+                entity_id: cover.sunroom_transom
+            - delay: "00:10:00"
+
+- id: transom_disable_auto_on_start
+  alias: Disable transom automatic operation on Home Assistant restart
+  triggers:
+    - trigger: homeassistant
+      event: start
+  actions:
+    - action: input_boolean.turn_off
+      target:
+        entity_id: input_boolean.transom_auto
+
+- id: transom_auto_off_stops_movement
+  alias: Stop transom when Auto is disabled
+  triggers:
+    - trigger: state
+      entity_id: input_boolean.transom_auto
+      to: "off"
+  actions:
+    - action: cover.stop_cover
+      target:
+        entity_id: cover.sunroom_transom

@@ -1,0 +1,46 @@
+{
+  "arm_cheek.step": {
+    "bytes": 23259,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 19440.37
+  },
+  "fixed_base.step": {
+    "bytes": 39195,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 31736.69
+  },
+  "motor_plate.step": {
+    "bytes": 23574,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 7397.16
+  },
+  "pivot_outer_plate.step": {
+    "bytes": 11392,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 15750.62
+  },
+  "roller.step": {
+    "bytes": 57748,
+    "valid": true,
+    "solids": 1,
+    "volume_mm3": 48274.97
+  },
+  "transom_drive.step": {
+    "bytes": 1148304,
+    "valid": true,
+    "solids": 286,
+    "volume_mm3": 672480.85
+  },
+  "FCStd": {
+    "valid_shapes": 48
+  },
+  "roller_STL": {
+    "closed_solid": true,
+    "facets": 3648
+  },
+  "scope": "File/solid integrity only; no physical fit, structural load or control commissioning validation."
+}

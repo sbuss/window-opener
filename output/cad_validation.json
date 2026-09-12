@@ -1,0 +1,296 @@
+{
+  "valid_shapes": true,
+  "roller_mesh_solid": true,
+  "roller_od_mm": 51.523,
+  "axis_spacing_mm": 85.837,
+  "objects": [
+    {
+      "name": "EXISTING_pulley_reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 232966.6
+    },
+    {
+      "name": "EXISTING_screw_reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19634.91
+    },
+    {
+      "name": "EXISTING_housing_reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 130061.94
+    },
+    {
+      "name": "Arm_cheek_rear",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19440.37
+    },
+    {
+      "name": "Arm_cheek_front",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19440.37
+    },
+    {
+      "name": "Fixed_base_site_fit",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 31736.69
+    },
+    {
+      "name": "Fixed_pivot_outer_plate",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 15750.62
+    },
+    {
+      "name": "Fixed_cradle_spacer_m40",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3619.37
+    },
+    {
+      "name": "Fixed_cradle_spacer_40",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3619.37
+    },
+    {
+      "name": "Pivot_M8_bolt_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5026.55
+    },
+    {
+      "name": "Pivot_spacer_m40_825",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 756.56
+    },
+    {
+      "name": "Pivot_spacer_28",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 756.56
+    },
+    {
+      "name": "Pivot_spacer_m24_825",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2928.92
+    },
+    {
+      "name": "Arm_cross_spacer_m17",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2200.88
+    },
+    {
+      "name": "Arm_cross_spacer_17",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2200.88
+    },
+    {
+      "name": "KFL08_rear_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7865.9
+    },
+    {
+      "name": "KFL08_front_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7865.9
+    },
+    {
+      "name": "Roller_shaft_8x100",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 5026.55
+    },
+    {
+      "name": "Printed_roller",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 48275.15
+    },
+    {
+      "name": "Silicone_tire_m10_5",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1460.91
+    },
+    {
+      "name": "Silicone_tire_10_5",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1460.91
+    },
+    {
+      "name": "Roller_M4_screw_m1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 251.33
+    },
+    {
+      "name": "Roller_M4_screw_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 251.33
+    },
+    {
+      "name": "Motor_face_plate",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7397.16
+    },
+    {
+      "name": "Motor_spacer_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1148.25
+    },
+    {
+      "name": "Motor_spacer_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1148.25
+    },
+    {
+      "name": "Motor_spacer_2",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1148.25
+    },
+    {
+      "name": "Motor_spacer_3",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1148.25
+    },
+    {
+      "name": "6_to_8_coupler_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6872.23
+    },
+    {
+      "name": "GM37_motor_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 69321.99
+    },
+    {
+      "name": "GM37_shaft_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 607.9
+    },
+    {
+      "name": "Spring_ROUTING_ONLY",
+      "valid": true,
+      "solids": 240,
+      "volume_mm3": 766.0
+    },
+    {
+      "name": "Moving_eye",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 133.44
+    },
+    {
+      "name": "Fixed_adjustable_eye",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 133.44
+    },
+    {
+      "name": "Spring_eye_standoff",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 725.71
+    },
+    {
+      "name": "Spring_anchor_link",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2304.0
+    },
+    {
+      "name": "Site_fit_backing_strap_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3015.09
+    },
+    {
+      "name": "Site_fit_backing_strap_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3015.09
+    },
+    {
+      "name": "Closed_limit_ENVELOPE",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1280.0
+    },
+    {
+      "name": "Limit_lever_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 41.01
+    },
+    {
+      "name": "Limit_roller_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 37.7
+    },
+    {
+      "name": "Limit_bracket_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3420.0
+    },
+    {
+      "name": "Open_limit_ENVELOPE",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1280.0
+    },
+    {
+      "name": "Limit_lever_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 41.01
+    },
+    {
+      "name": "Limit_roller_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 37.7
+    },
+    {
+      "name": "Limit_bracket_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3420.0
+    },
+    {
+      "name": "Moving_linkage_flag_REFERENCE",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1440.0
+    },
+    {
+      "name": "GUARD_SITE_TRIM_envelope",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 32717.61
+    }
+  ]
+}

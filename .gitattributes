@@ -1,0 +1,10 @@
+* text=auto
+# Preserve CSV writer line endings so release checksums survive checkout.
+*.csv -text whitespace=cr-at-eol
+*.FCStd binary
+*.stl binary
+*.pdf binary
+*.png binary
+*.step -diff
+output/model_mesh.json -diff
+output/model_viewer.html -diff
