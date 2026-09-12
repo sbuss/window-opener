@@ -1,0 +1,287 @@
+{
+  "revision": "B",
+  "scope": "Valid geometry and packaging clearances only; not a fabrication release.",
+  "valid_shapes": true,
+  "objects": [
+    {
+      "name": "Existing_pulley_reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 232966.6
+    },
+    {
+      "name": "Existing_tube_reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 130061.94
+    },
+    {
+      "name": "Existing_screw_reference",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 19634.91
+    },
+    {
+      "name": "Roller",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 48274.97
+    },
+    {
+      "name": "Silicone_tire_rear",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1460.91
+    },
+    {
+      "name": "Silicone_tire_front",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1460.91
+    },
+    {
+      "name": "Roller_set_screw_m1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 251.33
+    },
+    {
+      "name": "Roller_set_screw_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 251.33
+    },
+    {
+      "name": "Metal_cheek_rear",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4295.8
+    },
+    {
+      "name": "Metal_cheek_front",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 4404.54
+    },
+    {
+      "name": "Bearing_608_rear",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2309.07
+    },
+    {
+      "name": "Bearing_retainer_rear_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 279.73
+    },
+    {
+      "name": "Bearing_retainer_rear_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 279.73
+    },
+    {
+      "name": "Bearing_608_front",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2309.07
+    },
+    {
+      "name": "Bearing_retainer_front_0",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 279.73
+    },
+    {
+      "name": "Bearing_retainer_front_1",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 279.73
+    },
+    {
+      "name": "Shaft_8x70",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3518.58
+    },
+    {
+      "name": "Rear_shaft_collar",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 518.36
+    },
+    {
+      "name": "Front_inner_race_spacer",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 192.92
+    },
+    {
+      "name": "Flexible_coupler_6_to_8",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 6872.23
+    },
+    {
+      "name": "Folded_motor_bracket",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 7003.54
+    },
+    {
+      "name": "GM37_motor",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 69321.99
+    },
+    {
+      "name": "Motor_shaft",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 607.9
+    },
+    {
+      "name": "Cheek_bridge_m5",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 838.05
+    },
+    {
+      "name": "Cheek_bridge_5",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 838.05
+    },
+    {
+      "name": "Fixed_spine_site_fit",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 12117.12
+    },
+    {
+      "name": "Fixed_outer_pivot_ear",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 2000.67
+    },
+    {
+      "name": "Fixed_clevis_tie",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 3480.0
+    },
+    {
+      "name": "Pivot_M6",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1894.38
+    },
+    {
+      "name": "Pivot_spacer_m29",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 267.41
+    },
+    {
+      "name": "Pivot_spacer_21",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 167.13
+    },
+    {
+      "name": "Pivot_spacer_m18",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 1203.36
+    },
+    {
+      "name": "Fixed_spring_floor",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 15732.0
+    },
+    {
+      "name": "Compression_spring_reference",
+      "valid": true,
+      "solids": 192,
+      "volume_mm3": 776.03
+    },
+    {
+      "name": "Spring_lower_seat",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 453.96
+    },
+    {
+      "name": "Preload_adjuster_M6",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 339.29
+    },
+    {
+      "name": "Spring_adjuster_nut",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 358.63
+    },
+    {
+      "name": "Service_release_tab",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 673.1
+    },
+    {
+      "name": "Underside_cover_screw_m57_m25",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 45.8
+    },
+    {
+      "name": "Underside_cover_screw_m57_26",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 45.8
+    },
+    {
+      "name": "Underside_cover_screw_22_m25",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 45.8
+    },
+    {
+      "name": "Underside_cover_screw_22_26",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 45.8
+    },
+    {
+      "name": "Shell_main",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 106189.83
+    },
+    {
+      "name": "Shell_service_lid",
+      "valid": true,
+      "solids": 1,
+      "volume_mm3": 25637.66
+    }
+  ],
+  "installed_addon_bounds": {
+    "width_x_mm": 99.0,
+    "height_y_mm": 176.0,
+    "depth_z_mm": 179.0
+  },
+  "shell_bounds": {
+    "width_x_mm": 99.0,
+    "height_y_mm": 99.0,
+    "depth_z_mm": 179.0
+  },
+  "spring_nominal_force_n": 45.31,
+  "spring_lever_ratio": 0.7273,
+  "nominal_normal_force_before_gravity_n": 32.95,
+  "release_roller_drop_mm": 6.12,
+  "release_spring_length_mm": 21.55,
+  "shaft_tip_gap_mm": 1.5
+}

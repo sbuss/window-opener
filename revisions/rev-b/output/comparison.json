@@ -1,0 +1,16 @@
+{
+  "rev_a_mm": [
+    153.4,
+    210.0,
+    220.0
+  ],
+  "rev_b_mm": [
+    99.0,
+    176.0,
+    179.0
+  ],
+  "width_reduction_pct": 35,
+  "depth_reduction_pct": 19,
+  "bounding_box_reduction_pct": 56,
+  "scope": "Modeled add-on including mounts/cover; excludes existing operator, remote electronics and field-located limit switches. Site adapter geometry remains provisional."
+}
