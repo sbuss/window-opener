@@ -1,0 +1,498 @@
+{
+  "revision": "F direct spring-mounted motor and roller",
+  "native_component_shapes": 61,
+  "native_valid": true,
+  "exports": {
+    "Housing_collar_lower.step": {
+      "valid": true,
+      "solids": 1
+    },
+    "Housing_collar_upper.step": {
+      "valid": true,
+      "solids": 1
+    },
+    "Metal_cheek_front.step": {
+      "valid": true,
+      "solids": 1
+    },
+    "Metal_cheek_rear.step": {
+      "valid": true,
+      "solids": 1
+    },
+    "Motor_swing_carriage.step": {
+      "valid": true,
+      "solids": 1
+    },
+    "transom_direct_rev_f.step": {
+      "valid": true,
+      "solids": 217
+    }
+  },
+  "axis_closure_samples": 1001,
+  "cad_motion_samples": 30,
+  "motion_checks": [
+    {
+      "crank_deg": -68,
+      "screw_coordinate_mm": 91.88922,
+      "housing_deg": -1.80607,
+      "length_AB_mm": 206.88922,
+      "axis_error_mm": 8.881784197001252e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": -2.762,
+      "old_fixed_roller_center_distance_mm": 89.418
+    },
+    {
+      "crank_deg": -64,
+      "screw_coordinate_mm": 93.28736,
+      "housing_deg": -0.88159,
+      "length_AB_mm": 208.28736,
+      "axis_error_mm": 2.220446049250313e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": -1.334,
+      "old_fixed_roller_center_distance_mm": 87.596
+    },
+    {
+      "crank_deg": -60,
+      "screw_coordinate_mm": 94.96668,
+      "housing_deg": 0.0,
+      "length_AB_mm": 209.96668,
+      "axis_error_mm": 3.944304526105059e-31,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 0.0,
+      "old_fixed_roller_center_distance_mm": 85.837
+    },
+    {
+      "crank_deg": -56,
+      "screw_coordinate_mm": 96.9124,
+      "housing_deg": 0.83225,
+      "length_AB_mm": 211.9124,
+      "axis_error_mm": 2.220446049250313e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 1.235,
+      "old_fixed_roller_center_distance_mm": 84.157
+    },
+    {
+      "crank_deg": -52,
+      "screw_coordinate_mm": 99.10793,
+      "housing_deg": 1.60968,
+      "length_AB_mm": 214.10793,
+      "axis_error_mm": 4.440892098500626e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 2.366,
+      "old_fixed_roller_center_distance_mm": 82.572
+    },
+    {
+      "crank_deg": -48,
+      "screw_coordinate_mm": 101.53515,
+      "housing_deg": 2.32777,
+      "length_AB_mm": 216.53515,
+      "axis_error_mm": 8.881784197001252e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 3.391,
+      "old_fixed_roller_center_distance_mm": 81.095
+    },
+    {
+      "crank_deg": -44,
+      "screw_coordinate_mm": 104.17474,
+      "housing_deg": 2.98297,
+      "length_AB_mm": 219.17474,
+      "axis_error_mm": 8.881784197001252e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 4.311,
+      "old_fixed_roller_center_distance_mm": 79.736
+    },
+    {
+      "crank_deg": -40,
+      "screw_coordinate_mm": 107.00651,
+      "housing_deg": 3.57269,
+      "length_AB_mm": 222.00651,
+      "axis_error_mm": 8.881784197001252e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 5.125,
+      "old_fixed_roller_center_distance_mm": 78.504
+    },
+    {
+      "crank_deg": -36,
+      "screw_coordinate_mm": 110.00967,
+      "housing_deg": 4.09522,
+      "length_AB_mm": 225.00967,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 5.836,
+      "old_fixed_roller_center_distance_mm": 77.405
+    },
+    {
+      "crank_deg": -32,
+      "screw_coordinate_mm": 113.16314,
+      "housing_deg": 4.54963,
+      "length_AB_mm": 228.16314,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 6.446,
+      "old_fixed_roller_center_distance_mm": 76.444
+    },
+    {
+      "crank_deg": -28,
+      "screw_coordinate_mm": 116.44573,
+      "housing_deg": 4.93575,
+      "length_AB_mm": 231.44573,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 6.959,
+      "old_fixed_roller_center_distance_mm": 75.624
+    },
+    {
+      "crank_deg": -24,
+      "screw_coordinate_mm": 119.83636,
+      "housing_deg": 5.25403,
+      "length_AB_mm": 234.83636,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.377,
+      "old_fixed_roller_center_distance_mm": 74.945
+    },
+    {
+      "crank_deg": -20,
+      "screw_coordinate_mm": 123.31428,
+      "housing_deg": 5.50546,
+      "length_AB_mm": 238.31428,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.705,
+      "old_fixed_roller_center_distance_mm": 74.408
+    },
+    {
+      "crank_deg": -16,
+      "screw_coordinate_mm": 126.85914,
+      "housing_deg": 5.69148,
+      "length_AB_mm": 241.85914,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.946,
+      "old_fixed_roller_center_distance_mm": 74.009
+    },
+    {
+      "crank_deg": -12,
+      "screw_coordinate_mm": 130.45116,
+      "housing_deg": 5.81391,
+      "length_AB_mm": 245.45116,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 8.104,
+      "old_fixed_roller_center_distance_mm": 73.746
+    },
+    {
+      "crank_deg": -8,
+      "screw_coordinate_mm": 134.07116,
+      "housing_deg": 5.87486,
+      "length_AB_mm": 249.07116,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 8.182,
+      "old_fixed_roller_center_distance_mm": 73.615
+    },
+    {
+      "crank_deg": -4,
+      "screw_coordinate_mm": 137.7007,
+      "housing_deg": 5.87666,
+      "length_AB_mm": 252.7007,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 8.184,
+      "old_fixed_roller_center_distance_mm": 73.611
+    },
+    {
+      "crank_deg": 0,
+      "screw_coordinate_mm": 141.32206,
+      "housing_deg": 5.8218,
+      "length_AB_mm": 256.32206,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 8.114,
+      "old_fixed_roller_center_distance_mm": 73.729
+    },
+    {
+      "crank_deg": 4,
+      "screw_coordinate_mm": 144.91831,
+      "housing_deg": 5.71292,
+      "length_AB_mm": 259.91831,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.973,
+      "old_fixed_roller_center_distance_mm": 73.963
+    },
+    {
+      "crank_deg": 8,
+      "screw_coordinate_mm": 148.47331,
+      "housing_deg": 5.55268,
+      "length_AB_mm": 263.47331,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.766,
+      "old_fixed_roller_center_distance_mm": 74.306
+    },
+    {
+      "crank_deg": 12,
+      "screw_coordinate_mm": 151.97173,
+      "housing_deg": 5.34383,
+      "length_AB_mm": 266.97173,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.494,
+      "old_fixed_roller_center_distance_mm": 74.753
+    },
+    {
+      "crank_deg": 16,
+      "screw_coordinate_mm": 155.39906,
+      "housing_deg": 5.08908,
+      "length_AB_mm": 270.39906,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 7.161,
+      "old_fixed_roller_center_distance_mm": 75.297
+    },
+    {
+      "crank_deg": 20,
+      "screw_coordinate_mm": 158.74157,
+      "housing_deg": 4.79116,
+      "length_AB_mm": 273.74157,
+      "axis_error_mm": 3.552713678800501e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 6.768,
+      "old_fixed_roller_center_distance_mm": 75.932
+    },
+    {
+      "crank_deg": 24,
+      "screw_coordinate_mm": 161.98633,
+      "housing_deg": 4.45275,
+      "length_AB_mm": 276.98633,
+      "axis_error_mm": 7.105427357601002e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 6.317,
+      "old_fixed_roller_center_distance_mm": 76.649
+    },
+    {
+      "crank_deg": 28,
+      "screw_coordinate_mm": 165.12122,
+      "housing_deg": 4.07648,
+      "length_AB_mm": 280.12122,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 5.811,
+      "old_fixed_roller_center_distance_mm": 77.444
+    },
+    {
+      "crank_deg": 32,
+      "screw_coordinate_mm": 168.13484,
+      "housing_deg": 3.66495,
+      "length_AB_mm": 283.13484,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 5.252,
+      "old_fixed_roller_center_distance_mm": 78.31
+    },
+    {
+      "crank_deg": 36,
+      "screw_coordinate_mm": 171.01658,
+      "housing_deg": 3.22067,
+      "length_AB_mm": 286.01658,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 4.641,
+      "old_fixed_roller_center_distance_mm": 79.24
+    },
+    {
+      "crank_deg": 40,
+      "screw_coordinate_mm": 173.75655,
+      "housing_deg": 2.74609,
+      "length_AB_mm": 288.75655,
+      "axis_error_mm": 1.7763568394002505e-15,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 3.98,
+      "old_fixed_roller_center_distance_mm": 80.228
+    },
+    {
+      "crank_deg": 44,
+      "screw_coordinate_mm": 176.34558,
+      "housing_deg": 2.2436,
+      "length_AB_mm": 291.34558,
+      "axis_error_mm": 8.881784197001252e-16,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 3.272,
+      "old_fixed_roller_center_distance_mm": 81.269
+    },
+    {
+      "crank_deg": 48,
+      "screw_coordinate_mm": 178.77521,
+      "housing_deg": 1.71553,
+      "length_AB_mm": 293.77521,
+      "axis_error_mm": 0.0,
+      "follower_axial_error_mm": 0.0,
+      "follower_center_distance_mm": 85.83671,
+      "old_fixed_roller_axial_offset_mm": 2.518,
+      "old_fixed_roller_center_distance_mm": 82.355
+    }
+  ],
+  "site_collisions": [],
+  "scope": "Assumed site envelope and sampled motion only. No real force/stroke measurements. Pivot fits, spring rating, clamp grip, bent/welded joints, motor heating, shaft retention and installed limit switches remain unverified. Spring coil is nominal only and excluded from release collision checks; tire compression excluded.",
+  "local_release_interferences": [],
+  "combined_motion_interferences": [],
+  "moving_internal_interferences": [],
+  "release_samples": 9,
+  "combined_motion_samples": 90,
+  "spring_spacing": [
+    {
+      "release_deg": 0,
+      "spring_eye_spacing_mm": 47.892,
+      "roller_center_distance_mm": 85.837
+    },
+    {
+      "release_deg": 1,
+      "spring_eye_spacing_mm": 48.868,
+      "roller_center_distance_mm": 86.605
+    },
+    {
+      "release_deg": 2,
+      "spring_eye_spacing_mm": 49.856,
+      "roller_center_distance_mm": 87.372
+    },
+    {
+      "release_deg": 3,
+      "spring_eye_spacing_mm": 50.854,
+      "roller_center_distance_mm": 88.14
+    },
+    {
+      "release_deg": 4,
+      "spring_eye_spacing_mm": 51.863,
+      "roller_center_distance_mm": 88.906
+    },
+    {
+      "release_deg": 5,
+      "spring_eye_spacing_mm": 52.881,
+      "roller_center_distance_mm": 89.672
+    },
+    {
+      "release_deg": 6,
+      "spring_eye_spacing_mm": 53.907,
+      "roller_center_distance_mm": 90.436
+    },
+    {
+      "release_deg": 7,
+      "spring_eye_spacing_mm": 54.941,
+      "roller_center_distance_mm": 91.2
+    },
+    {
+      "release_deg": 8,
+      "spring_eye_spacing_mm": 55.982,
+      "roller_center_distance_mm": 91.961
+    }
+  ],
+  "modeled_interfaces": [
+    [
+      "Housing_collar_lower",
+      "Housing_collar_upper",
+      0.4
+    ],
+    [
+      "Motor_swing_carriage",
+      "GM37_motor",
+      0.0
+    ],
+    [
+      "Motor_swing_carriage",
+      "Metal_cheek_front",
+      0.0
+    ],
+    [
+      "Moving_spring_eye",
+      "Motor_swing_carriage",
+      0.0
+    ]
+  ],
+  "packaging": {
+    "old_drive_lowest_y_mm": -147.837,
+    "new_drive_lowest_y_mm": -111.598,
+    "lower_extent_reduction_mm": 36.238
+  },
+  "preload": {
+    "assumed_tension_N": 25,
+    "normal_force_before_gravity_N": 31.56,
+    "nominal_tangential_force_moment_arm_mm": 0,
+    "scope": "Illustrative static balance at nominal contact. Actual spring, motor weight, contact friction and gravity direction are not commissioned."
+  },
+  "native_file_reopened": {
+    "valid_shapes": 61,
+    "step_volume_agrees": true,
+    "combined_pose_axis_checks": [
+      [
+        -68,
+        0
+      ],
+      [
+        -68,
+        8
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        48,
+        0
+      ],
+      [
+        48,
+        8
+      ],
+      [
+        18,
+        0
+      ]
+    ],
+    "reattach_nonzero_release_checked": true,
+    "saved_pose_deg": 18,
+    "saved_release_deg": 0
+  },
+  "browser_review": {
+    "overview_inspected": true,
+    "release_side_pose_inspected": [
+      -68,
+      8
+    ],
+    "other_endpoint_slider_used": 48,
+    "animate_pause_used": true,
+    "restored_pose": [
+      18,
+      0
+    ]
+  }
+}

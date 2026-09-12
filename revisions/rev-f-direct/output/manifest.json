@@ -1,0 +1,109 @@
+{
+  "revision": "F direct spring mount layout",
+  "files": {
+    "PARTS_CHANGES.md": {
+      "bytes": 3485,
+      "sha256": "d06faeb16732c0cc509400d3c42afe279258469258ade38d9d72400a671adc9b"
+    },
+    "README.md": {
+      "bytes": 5644,
+      "sha256": "328e44e5db8b5e5affc8259f2a018ab45e038bf7f575b82d9de2c9be4eb7da12"
+    },
+    "build_review.py": {
+      "bytes": 7225,
+      "sha256": "e6a154833524aa5130a021b71a65fde599947a6387bf8c80e99b6de3abf9e61e"
+    },
+    "cad/Housing_collar_lower.step": {
+      "bytes": 52151,
+      "sha256": "057c4fa9347e8c0c310659145d3876e2622cd397e68a0c721c1e7586cfa738c8"
+    },
+    "cad/Housing_collar_upper.step": {
+      "bytes": 18106,
+      "sha256": "9cc58b45965b4b64594da8948fff4468c282861631eaebef4bdde68362d674bc"
+    },
+    "cad/Metal_cheek_front.step": {
+      "bytes": 39875,
+      "sha256": "98d0e8a681c7305dfc079cd4741742b5abe834a0f5a5f14c1d352a9f06b0a4c8"
+    },
+    "cad/Metal_cheek_rear.step": {
+      "bytes": 19276,
+      "sha256": "c8aa287c04a48a84dad9c5d06c81d3aac1a4fb8a1a86fd6f501458eb6ff70a81"
+    },
+    "cad/Motor_swing_carriage.step": {
+      "bytes": 50804,
+      "sha256": "4c1515da5b6895f44ed46383a4593e242aad88db7423e1452ece0f0f5f166db3"
+    },
+    "cad/build_motion.py": {
+      "bytes": 11875,
+      "sha256": "6b01a5c331fa9d8a9fd6f5ab430da7f04e33831f976779e0893799b0c4c57ff1"
+    },
+    "cad/check_direct.py": {
+      "bytes": 4458,
+      "sha256": "64e8ead7ebfc0670df45c9457fb5f68cec6f24009f5fc9258554a7a5aedaafb4"
+    },
+    "cad/direct_mount.py": {
+      "bytes": 5109,
+      "sha256": "0ffae137901da9154c79ca27a3b0d4b2e6e6e5b73da0cbc36cad329dbecfb889"
+    },
+    "cad/kinematics.py": {
+      "bytes": 1454,
+      "sha256": "d0247b9547b1244e4fc46ad1e82b828b6cd1c4fc1ad0e353688e43bf11a28e65"
+    },
+    "cad/parameters.json": {
+      "bytes": 2385,
+      "sha256": "8721980bd6f0486b2dac4b63a02c44adc6862dea1c7f33991ffa4bd32a754ed7"
+    },
+    "cad/pose_controller.py": {
+      "bytes": 2137,
+      "sha256": "1cc58159e862918bd24f8c57dbe42443e7c9b65386df3e3d7847c892ea1110cb"
+    },
+    "cad/pose_in_freecad.FCMacro": {
+      "bytes": 3127,
+      "sha256": "d038ca11b47cee260dd53de8924f49c0e9b42bb637440f0be014e82d1ed09e05"
+    },
+    "cad/transom_direct_rev_f.FCStd": {
+      "bytes": 202530,
+      "sha256": "1f8e54d3abe93bba913945c8c5414f6b387ee51ba55fca93f08fb8f129e650c4"
+    },
+    "cad/transom_direct_rev_f.step": {
+      "bytes": 999376,
+      "sha256": "c2ad0a6fef5384efd9308270ff0169c9b1545633a98e61326421847ab8432fda"
+    },
+    "cad/verify_native.py": {
+      "bytes": 2762,
+      "sha256": "ad45cbf19c01d35a443fc34e1d71c92448448bab04feebeffbcc4934e5028f67"
+    },
+    "output/direct_comparison.png": {
+      "bytes": 114555,
+      "sha256": "badde2d854890f07dc871e85b87934a6d539d22b9e6cc7f4207d9f77a1e7016a"
+    },
+    "output/kinematics.png": {
+      "bytes": 60632,
+      "sha256": "16b4537f953310c3a8fbcd42445aca03a9c1d4ec532756f053e79f4f6487381e"
+    },
+    "output/model_data.json": {
+      "bytes": 2199847,
+      "sha256": "63af2f74928bc3e0efd28ac6455217aea963eacc88c510a374b4b99b8b383f81"
+    },
+    "output/motion_review.html": {
+      "bytes": 2222863,
+      "sha256": "d96b21daa4e77fb68fecb83f24ba27561813ac52c0dbb57072c3da35a1ab072a"
+    },
+    "output/pivot_overview.png": {
+      "bytes": 81994,
+      "sha256": "e7ceb9ed18124d05968577064177adadc294ad19875b66828bdbd7dbe5de19e2"
+    },
+    "output/verification.json": {
+      "bytes": 14776,
+      "sha256": "b0ef7b34e1a0dd974fe2fce13bca50db15afb1c8714d73bdcade40458b42d041"
+    },
+    "parts_changes.csv": {
+      "bytes": 976,
+      "sha256": "a2163c8acaf5749f8e448c059e3d99b04bfd5ee3f16cf1e2771336da0db87171"
+    },
+    "viewer_template.html": {
+      "bytes": 11043,
+      "sha256": "efe012b92d36aed66dae0f7670882d2673b9a5e35d00b7cf8a64664e7edb4779"
+    }
+  }
+}

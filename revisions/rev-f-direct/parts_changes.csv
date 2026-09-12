@@ -1,0 +1,8 @@
+change,item,quantity,purchase_status,source
+Retain,GM37 motor + coupling + 70 mm roller shaft + two 608 bearings,1,Existing drive package; load sizing conditional,https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-30rpm
+New,44 mm wide housing clamp with braced hinge webs,1,Custom unpriced envelope; bore and grip unverified,https://www.mcmaster.com/products/mountable-shaft-collars/
+New,Motor swing carriage,1,Custom unpriced profile; fabricated joint detail pending,
+New,6 mm hinge pin and retention,1,Final stack and retention pending,https://www.mcmaster.com/products/shoulder-screws/
+New,Extension spring and adjustable eyes,1,No selected spring; illustrative 25 N at 47.9 mm eye spacing,https://www.mcmaster.com/products/extension-springs/
+Remove,Rev E belt / two timing pulleys / extra shaft / two extra bearings / rail,1,Omitted in Rev F,
+Retain,12 V reversing controls and physical endpoint limits,1,Physical commissioning required,

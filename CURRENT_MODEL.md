@@ -1,11 +1,11 @@
 # Current working model
 
-**Rev E — offset belt drive and braced housing mount**, tag `rev-e-offset-study`.
+**Rev F — direct motor on a housing-mounted spring hinge**, tag `rev-f-direct-spring`.
 
-[Interactive review](revisions/rev-e-offset/output/motion_review.html) · [Before / after](revisions/rev-e-offset/output/offset_comparison.png) · [FreeCAD](revisions/rev-e-offset/cad/transom_offset_rev_e.FCStd) · [Design notes](revisions/rev-e-offset/README.md) · [Parts changes](revisions/rev-e-offset/PARTS_CHANGES.md)
+[Interactive review](revisions/rev-f-direct/output/motion_review.html) · [Before / after](revisions/rev-f-direct/output/direct_comparison.png) · [FreeCAD](revisions/rev-f-direct/cad/transom_direct_rev_f.FCStd) · [Design notes](revisions/rev-f-direct/README.md) · [Parts changes](revisions/rev-f-direct/PARTS_CHANGES.md)
 
-The motor is closer to the housing and transfers torque through a short belt between parallel shafts. A supported input shaft takes belt side load. Motor and roller share a spring cradle, while the entire drive and braced mount follow housing pivot A. Paired triangular webs and a closed square tube replace Rev D's long unbraced supports.
+One broad split collar on the non-spinning housing supports a compact braced hinge. A tension spring moves the entire motor, coupling and supported friction roller toward the pulley. That spring hinge S is separate from the existing housing swivel A; both motions are represented.
 
-The motor center is about 34 mm closer to the housing centerline, at the cost of additional transmission parts and 29 mm more rearward motor length. The roller and spring still set the lowest point; overall assembly depth has not been reduced.
+Rev F removes Rev E's belt, additional shaft/bearings and lower mounting rail. The drive's lowest point is about 36 mm higher in housing coordinates. This is the preferred simpler layout, with fewer transmission parts. The custom collar/carriage, actual spring and installation still need measured dimensions, force tests and fabrication detail. It is not an installation release or a fully priced cart.
 
-This is a layout study, not a fabrication release. Belt rating/tension adjustment, bearing retention, clamp suitability, fabricated joints and real site dimensions remain open. Prior CAD files and tags are preserved, including Rev D's corrected housing-swivel model. Rev C's fixed-carrier drive mount remains superseded. Earlier BOM totals do not price this changed assembly.
+Earlier native files, sources and milestone tags remain preserved. Rev E is the offset-belt alternative; Rev D established the corrected housing swivel. Rev C's fixed-carrier mount remains superseded.
