@@ -1,0 +1,645 @@
+{
+  "revision": "C site envelope study",
+  "valid_native_shapes": 78,
+  "exports": {
+    "Carrier_clamp_left.step": {
+      "valid": true,
+      "solid_count": 1
+    },
+    "Carrier_clamp_right.step": {
+      "valid": true,
+      "solid_count": 1
+    },
+    "Saddle_cross_angle.step": {
+      "valid": true,
+      "solid_count": 1
+    },
+    "Saddle_leg_left.step": {
+      "valid": true,
+      "solid_count": 1
+    },
+    "Saddle_leg_right.step": {
+      "valid": true,
+      "solid_count": 1
+    },
+    "existing_site_envelopes.step": {
+      "valid": true,
+      "solid_count": 23
+    },
+    "transom_site_rev_c.step": {
+      "valid": true,
+      "solid_count": 266
+    }
+  },
+  "new_hardware_bounds_mm": [
+    182.0,
+    184.8,
+    202.5
+  ],
+  "interferences": [],
+  "load_path_contacts": [
+    {
+      "a": "Fixed_spine_site_fit",
+      "b": "Module_mount_spacer_103",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Module_mount_spacer_103",
+      "b": "Saddle_cross_angle",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Saddle_cross_angle",
+      "b": "Saddle_leg_left",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Saddle_cross_angle",
+      "b": "Saddle_leg_right",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Saddle_leg_left",
+      "b": "Carrier_clamp_left",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Saddle_leg_right",
+      "b": "Carrier_clamp_right",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Carrier_clamp_left",
+      "b": "Clamp_inner_packing_left",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Carrier_clamp_right",
+      "b": "Clamp_inner_packing_right",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Clamp_inner_packing_left",
+      "b": "Carrier_flange_left",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "a": "Clamp_inner_packing_right",
+      "b": "Carrier_flange_right",
+      "gap_mm": 0.0,
+      "overlap_mm3": 0.0
+    }
+  ],
+  "classified_contacts": [
+    {
+      "angle_deg": 0,
+      "new": "Silicone_tire_rear",
+      "existing": "Existing_pulley",
+      "overlap_mm3": 1.084
+    },
+    {
+      "angle_deg": 0,
+      "new": "Silicone_tire_front",
+      "existing": "Existing_pulley",
+      "overlap_mm3": 1.084
+    }
+  ],
+  "linkage_clearances": [
+    {
+      "angle_deg": 0,
+      "part": "Roller",
+      "linkage_reserve_gap_mm": 18.087
+    },
+    {
+      "angle_deg": 0,
+      "part": "Silicone_tire_rear",
+      "linkage_reserve_gap_mm": 16.249
+    },
+    {
+      "angle_deg": 0,
+      "part": "Silicone_tire_front",
+      "linkage_reserve_gap_mm": 27.743
+    },
+    {
+      "angle_deg": 0,
+      "part": "Roller_set_screw_m1",
+      "linkage_reserve_gap_mm": 41.81
+    },
+    {
+      "angle_deg": 0,
+      "part": "Roller_set_screw_1",
+      "linkage_reserve_gap_mm": 41.81
+    },
+    {
+      "angle_deg": 0,
+      "part": "Metal_cheek_rear",
+      "linkage_reserve_gap_mm": 21.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Metal_cheek_front",
+      "linkage_reserve_gap_mm": 37.919
+    },
+    {
+      "angle_deg": 0,
+      "part": "Bearing_608_rear",
+      "linkage_reserve_gap_mm": 30.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Bearing_retainer_rear_0",
+      "linkage_reserve_gap_mm": 25.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Bearing_retainer_rear_1",
+      "linkage_reserve_gap_mm": 25.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Bearing_608_front",
+      "linkage_reserve_gap_mm": 42.331
+    },
+    {
+      "angle_deg": 0,
+      "part": "Bearing_retainer_front_0",
+      "linkage_reserve_gap_mm": 38.246
+    },
+    {
+      "angle_deg": 0,
+      "part": "Bearing_retainer_front_1",
+      "linkage_reserve_gap_mm": 44.474
+    },
+    {
+      "angle_deg": 0,
+      "part": "Shaft_8x70",
+      "linkage_reserve_gap_mm": 37.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Rear_shaft_collar",
+      "linkage_reserve_gap_mm": 34.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Front_inner_race_spacer",
+      "linkage_reserve_gap_mm": 51.009
+    },
+    {
+      "angle_deg": 0,
+      "part": "Flexible_coupler_6_to_8",
+      "linkage_reserve_gap_mm": 51.123
+    },
+    {
+      "angle_deg": 0,
+      "part": "Folded_motor_bracket",
+      "linkage_reserve_gap_mm": 63.674
+    },
+    {
+      "angle_deg": 0,
+      "part": "GM37_motor",
+      "linkage_reserve_gap_mm": 78.547
+    },
+    {
+      "angle_deg": 0,
+      "part": "Motor_shaft",
+      "linkage_reserve_gap_mm": 66.11
+    },
+    {
+      "angle_deg": 0,
+      "part": "Cheek_bridge_m5",
+      "linkage_reserve_gap_mm": 43.337
+    },
+    {
+      "angle_deg": 0,
+      "part": "Cheek_bridge_5",
+      "linkage_reserve_gap_mm": 33.337
+    },
+    {
+      "angle_deg": 0,
+      "part": "Fixed_spine_site_fit",
+      "linkage_reserve_gap_mm": 21.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Fixed_outer_pivot_ear",
+      "linkage_reserve_gap_mm": 50.955
+    },
+    {
+      "angle_deg": 0,
+      "part": "Fixed_clevis_tie",
+      "linkage_reserve_gap_mm": 68.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Pivot_M6",
+      "linkage_reserve_gap_mm": 39.794
+    },
+    {
+      "angle_deg": 0,
+      "part": "Pivot_spacer_m29",
+      "linkage_reserve_gap_mm": 38.294
+    },
+    {
+      "angle_deg": 0,
+      "part": "Pivot_spacer_21",
+      "linkage_reserve_gap_mm": 51.21
+    },
+    {
+      "angle_deg": 0,
+      "part": "Pivot_spacer_m18",
+      "linkage_reserve_gap_mm": 38.294
+    },
+    {
+      "angle_deg": 0,
+      "part": "Fixed_spring_floor",
+      "linkage_reserve_gap_mm": 95.837
+    },
+    {
+      "angle_deg": 0,
+      "part": "Compression_spring_reference",
+      "linkage_reserve_gap_mm": 73.647
+    },
+    {
+      "angle_deg": 0,
+      "part": "Spring_lower_seat",
+      "linkage_reserve_gap_mm": 97.089
+    },
+    {
+      "angle_deg": 0,
+      "part": "Preload_adjuster_M6",
+      "linkage_reserve_gap_mm": 97.158
+    },
+    {
+      "angle_deg": 0,
+      "part": "Spring_adjuster_nut",
+      "linkage_reserve_gap_mm": 104.851
+    },
+    {
+      "angle_deg": 0,
+      "part": "Service_release_tab",
+      "linkage_reserve_gap_mm": 49.988
+    },
+    {
+      "angle_deg": 0,
+      "part": "Carrier_clamp_left",
+      "linkage_reserve_gap_mm": 32.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_inner_packing_left",
+      "linkage_reserve_gap_mm": 37.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_outer_packing_left",
+      "linkage_reserve_gap_mm": 43.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Saddle_leg_left",
+      "linkage_reserve_gap_mm": 45.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_screw_left_45",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_screw_left_61",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Carrier_clamp_right",
+      "linkage_reserve_gap_mm": 32.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_inner_packing_right",
+      "linkage_reserve_gap_mm": 37.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_outer_packing_right",
+      "linkage_reserve_gap_mm": 43.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Saddle_leg_right",
+      "linkage_reserve_gap_mm": 45.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_screw_right_45",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Clamp_screw_right_61",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Saddle_cross_angle",
+      "linkage_reserve_gap_mm": 41.0
+    },
+    {
+      "angle_deg": 0,
+      "part": "Module_mount_spacer_103",
+      "linkage_reserve_gap_mm": 54.682
+    },
+    {
+      "angle_deg": 0,
+      "part": "Module_mount_bolt_103",
+      "linkage_reserve_gap_mm": 56.682
+    },
+    {
+      "angle_deg": 0,
+      "part": "Module_mount_spacer_90",
+      "linkage_reserve_gap_mm": 41.872
+    },
+    {
+      "angle_deg": 0,
+      "part": "Module_mount_bolt_90",
+      "linkage_reserve_gap_mm": 43.872
+    },
+    {
+      "angle_deg": 8,
+      "part": "Roller",
+      "linkage_reserve_gap_mm": 24.21
+    },
+    {
+      "angle_deg": 8,
+      "part": "Silicone_tire_rear",
+      "linkage_reserve_gap_mm": 22.329
+    },
+    {
+      "angle_deg": 8,
+      "part": "Silicone_tire_front",
+      "linkage_reserve_gap_mm": 31.801
+    },
+    {
+      "angle_deg": 8,
+      "part": "Roller_set_screw_m1",
+      "linkage_reserve_gap_mm": 44.493
+    },
+    {
+      "angle_deg": 8,
+      "part": "Roller_set_screw_1",
+      "linkage_reserve_gap_mm": 48.247
+    },
+    {
+      "angle_deg": 8,
+      "part": "Metal_cheek_rear",
+      "linkage_reserve_gap_mm": 27.96
+    },
+    {
+      "angle_deg": 8,
+      "part": "Metal_cheek_front",
+      "linkage_reserve_gap_mm": 41.747
+    },
+    {
+      "angle_deg": 8,
+      "part": "Bearing_608_rear",
+      "linkage_reserve_gap_mm": 36.96
+    },
+    {
+      "angle_deg": 8,
+      "part": "Bearing_retainer_rear_0",
+      "linkage_reserve_gap_mm": 31.96
+    },
+    {
+      "angle_deg": 8,
+      "part": "Bearing_retainer_rear_1",
+      "linkage_reserve_gap_mm": 31.96
+    },
+    {
+      "angle_deg": 8,
+      "part": "Bearing_608_front",
+      "linkage_reserve_gap_mm": 46.979
+    },
+    {
+      "angle_deg": 8,
+      "part": "Bearing_retainer_front_0",
+      "linkage_reserve_gap_mm": 42.623
+    },
+    {
+      "angle_deg": 8,
+      "part": "Bearing_retainer_front_1",
+      "linkage_reserve_gap_mm": 48.29
+    },
+    {
+      "angle_deg": 8,
+      "part": "Shaft_8x70",
+      "linkage_reserve_gap_mm": 43.96
+    },
+    {
+      "angle_deg": 8,
+      "part": "Rear_shaft_collar",
+      "linkage_reserve_gap_mm": 40.96
+    },
+    {
+      "angle_deg": 8,
+      "part": "Front_inner_race_spacer",
+      "linkage_reserve_gap_mm": 55.483
+    },
+    {
+      "angle_deg": 8,
+      "part": "Flexible_coupler_6_to_8",
+      "linkage_reserve_gap_mm": 55.145
+    },
+    {
+      "angle_deg": 8,
+      "part": "Folded_motor_bracket",
+      "linkage_reserve_gap_mm": 66.422
+    },
+    {
+      "angle_deg": 8,
+      "part": "GM37_motor",
+      "linkage_reserve_gap_mm": 80.579
+    },
+    {
+      "angle_deg": 8,
+      "part": "Motor_shaft",
+      "linkage_reserve_gap_mm": 69.883
+    },
+    {
+      "angle_deg": 8,
+      "part": "Cheek_bridge_m5",
+      "linkage_reserve_gap_mm": 45.236
+    },
+    {
+      "angle_deg": 8,
+      "part": "Cheek_bridge_5",
+      "linkage_reserve_gap_mm": 35.334
+    },
+    {
+      "angle_deg": 8,
+      "part": "Fixed_spine_site_fit",
+      "linkage_reserve_gap_mm": 21.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Fixed_outer_pivot_ear",
+      "linkage_reserve_gap_mm": 50.955
+    },
+    {
+      "angle_deg": 8,
+      "part": "Fixed_clevis_tie",
+      "linkage_reserve_gap_mm": 68.837
+    },
+    {
+      "angle_deg": 8,
+      "part": "Pivot_M6",
+      "linkage_reserve_gap_mm": 39.794
+    },
+    {
+      "angle_deg": 8,
+      "part": "Pivot_spacer_m29",
+      "linkage_reserve_gap_mm": 38.294
+    },
+    {
+      "angle_deg": 8,
+      "part": "Pivot_spacer_21",
+      "linkage_reserve_gap_mm": 51.21
+    },
+    {
+      "angle_deg": 8,
+      "part": "Pivot_spacer_m18",
+      "linkage_reserve_gap_mm": 38.294
+    },
+    {
+      "angle_deg": 8,
+      "part": "Fixed_spring_floor",
+      "linkage_reserve_gap_mm": 95.837
+    },
+    {
+      "angle_deg": 8,
+      "part": "Compression_spring_reference",
+      "linkage_reserve_gap_mm": 73.647
+    },
+    {
+      "angle_deg": 8,
+      "part": "Spring_lower_seat",
+      "linkage_reserve_gap_mm": 97.089
+    },
+    {
+      "angle_deg": 8,
+      "part": "Preload_adjuster_M6",
+      "linkage_reserve_gap_mm": 97.158
+    },
+    {
+      "angle_deg": 8,
+      "part": "Spring_adjuster_nut",
+      "linkage_reserve_gap_mm": 104.851
+    },
+    {
+      "angle_deg": 8,
+      "part": "Service_release_tab",
+      "linkage_reserve_gap_mm": 50.682
+    },
+    {
+      "angle_deg": 8,
+      "part": "Carrier_clamp_left",
+      "linkage_reserve_gap_mm": 32.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_inner_packing_left",
+      "linkage_reserve_gap_mm": 37.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_outer_packing_left",
+      "linkage_reserve_gap_mm": 43.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Saddle_leg_left",
+      "linkage_reserve_gap_mm": 45.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_screw_left_45",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_screw_left_61",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Carrier_clamp_right",
+      "linkage_reserve_gap_mm": 32.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_inner_packing_right",
+      "linkage_reserve_gap_mm": 37.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_outer_packing_right",
+      "linkage_reserve_gap_mm": 43.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Saddle_leg_right",
+      "linkage_reserve_gap_mm": 45.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_screw_right_45",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Clamp_screw_right_61",
+      "linkage_reserve_gap_mm": 44.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Saddle_cross_angle",
+      "linkage_reserve_gap_mm": 41.0
+    },
+    {
+      "angle_deg": 8,
+      "part": "Module_mount_spacer_103",
+      "linkage_reserve_gap_mm": 54.682
+    },
+    {
+      "angle_deg": 8,
+      "part": "Module_mount_bolt_103",
+      "linkage_reserve_gap_mm": 56.682
+    },
+    {
+      "angle_deg": 8,
+      "part": "Module_mount_spacer_90",
+      "linkage_reserve_gap_mm": 41.872
+    },
+    {
+      "angle_deg": 8,
+      "part": "Module_mount_bolt_90",
+      "linkage_reserve_gap_mm": 43.872
+    }
+  ],
+  "minimum_linkage_reserve_gap_mm": 16.249,
+  "scope": "Tests use guessed site dimensions, conservative assumed crank reservation, nominal and 8-degree released roller positions. They do not establish actual physical fit, full coupled kinematics or structural capacity.",
+  "native_file_reopened": {
+    "component_shapes": 78,
+    "valid": true,
+    "part_labels_match": true
+  }
+}

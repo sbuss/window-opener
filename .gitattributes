@@ -8,3 +8,5 @@
 *.step -diff
 output/model_mesh.json -diff
 output/model_viewer.html -diff
+revisions/**/output/model_mesh.json -diff
+revisions/**/output/*.html -diff

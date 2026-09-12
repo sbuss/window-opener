@@ -1,0 +1,16 @@
+"""Run in FreeCAD to open the saved site assembly with component colors/groups."""
+import json
+from pathlib import Path
+import FreeCAD as App, FreeCADGui as Gui
+root=Path('/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-c-site')
+path=root/'cad/transom_site_rev_c.FCStd'
+doc=next((d for d in App.listDocuments().values() if d.FileName==str(path)),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for m in json.loads((root/'output/model_mesh.json').read_text()):
+ o=doc.getObject(m['name']);o.ViewObject.ShapeColor=tuple(m['color']);o.ViewObject.LineColor=(.18,.22,.23)
+ o.ViewObject.Transparency=round((1-m['opacity'])*100)
+ o.ViewObject.DisplayMode='Flat Lines';o.ViewObject.Visibility=m['group'] not in ('access','glazing','keepout')
+Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();Gui.Selection.clearSelection()
+doc.recompute();doc.save()
+print('Rev C site assembly. All building dimensions and assumed travel require field confirmation.')
