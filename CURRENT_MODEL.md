@@ -1,9 +1,11 @@
 # Current working model
 
-**Rev D — corrected housing swivel**, tag `rev-d-pivot-correction`.
+**Rev E — offset belt drive and braced housing mount**, tag `rev-e-offset-study`.
 
-[Motion review](revisions/rev-d-pivot/output/motion_review.html) · [FreeCAD](revisions/rev-d-pivot/cad/transom_pivot_rev_d.FCStd) · [Design notes](revisions/rev-d-pivot/README.md)
+[Interactive review](revisions/rev-e-offset/output/motion_review.html) · [Before / after](revisions/rev-e-offset/output/offset_comparison.png) · [FreeCAD](revisions/rev-e-offset/cad/transom_offset_rev_e.FCStd) · [Design notes](revisions/rev-e-offset/README.md) · [Parts changes](revisions/rev-e-offset/PARTS_CHANGES.md)
 
-The user's circled short pin is housing pivot A; the long cross-shaft is output axis C. The screw stays coaxial with the housing as the arm moves. The motor mounting candidate follows the housing.
+The motor is closer to the housing and transfers torque through a short belt between parallel shafts. A supported input shaft takes belt side load. Motor and roller share a spring cradle, while the entire drive and braced mount follow housing pivot A. Paired triangular webs and a closed square tube replace Rev D's long unbraced supports.
 
-Rev C's fixed-carrier mounting proposal is superseded because it did not model the housing swivel. Rev A and Rev B remain historical drive/packaging studies. All are preserved in Git. No revision is a fabrication or installation release; current unresolved measurements and mounting checks are listed in Rev D's notes.
+The motor center is about 34 mm closer to the housing centerline, at the cost of additional transmission parts and 29 mm more rearward motor length. The roller and spring still set the lowest point; overall assembly depth has not been reduced.
+
+This is a layout study, not a fabrication release. Belt rating/tension adjustment, bearing retention, clamp suitability, fabricated joints and real site dimensions remain open. Prior CAD files and tags are preserved, including Rev D's corrected housing-swivel model. Rev C's fixed-carrier drive mount remains superseded. Earlier BOM totals do not price this changed assembly.

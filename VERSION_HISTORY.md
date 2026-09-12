@@ -45,3 +45,15 @@ Saved: 70 native component shapes, nominal STEP and adapter/clamp STEP exports, 
 Verified: 1,001 axis-closure samples, 30 sampled CAD poses without modeled site/drive-to-linkage collisions, retained roller alignment; native file reopens and matches physical STEP volume. FreeCAD slider callback tested in memory at four poses against actual tube/screw cylinder axes. Browser side views, angle slider, animate/pause and labels inspected. FreeCAD GUI encountered a macOS accessibility cleanup crash; the saved file survived and was independently verified. A stable GUI dialog session remains unverified.
 
 Unresolved: actual dimensions and travel, internal screw/gear geometry, continuous/intermediate clearance, spring release combined with swivel, tube-clamp suitability/grip, detailed bolted joints, added pivot load, guards and physical commissioning. Earlier BOM totals do not price the changed mounting arrangement.
+
+## Rev E offset transmission and braced supports — 2026-09-12
+
+Git tag: `rev-e-offset-study`; branch: `codex/offset-belt-rev-e`.
+
+Responds to concerns about the two long bent supports and the suggestion to move the motor closer to the housing with a sideways transfer. Introduces a 1:1 HTD belt layout at 45 mm shaft spacing, supported 8 mm input shaft with two additional 608 bearings, common spring cradle for both shafts, paired triangular mount webs, a square tube rail and braced front flange. Retains Rev D's user-identified A/C pivot topology and coaxial screw. Motor center moves from 85.8 to 51.5 mm from the housing axis; rearward motor extent increases 29 mm. Lowest assembly point remains unchanged.
+
+Saved: native FreeCAD, assembly and separate profile STEP exports, generators and parameters, native motion macro with release control, browser review, before/after and site illustrations, stiffness screen, parts-change list and verification report. Previous revision files are unchanged.
+
+Verified: 98 valid native component shapes; assembly STEP volume agrees with native geometry; 1,001 analytic axis samples, 30 crank poses, five spring-release positions against the housing/mount, and 60 combined crank/release poses against fixed site elements; no checked interference. New transmission solids checked for unintended internal overlaps. Native pose callback validates parallel pulley axes and 45 mm centers at combined poses, including reattachment at nonzero release. CAD comparison image inspected. Browser review loaded and its accessible controls read; subsequent interactive UI checking was unavailable when the Mac locked. Native API checks and generated CAD renders completed independently.
+
+Unresolved: real dimensions/travel/torque, belt width and torque rating, pulley supplier dimensions, tension-adjustable cartridge, shaft/bearing retention, fabricated joints/fastener stacks, old housing/clamp capacity, pivot loads, guards and end-limit installation. The old-strap 0.81 mm calculation is an illustrative isolated cantilever screen, not whole-assembly deflection or a rating for the new mount. Only selected stock items have current prices; no complete new delivered-cost total is asserted.

@@ -1,0 +1,34 @@
+"""Open Rev E, color the assembly, and add a live crank-angle slider."""
+import sys,json
+from pathlib import Path
+import FreeCAD as App,FreeCADGui as Gui
+from PySide import QtCore,QtWidgets
+root=Path('/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-e-offset')
+if str(root/'cad') not in sys.path:sys.path.insert(0,str(root/'cad'))
+import pose_controller
+path=root/'cad/transom_offset_rev_e.FCStd'
+doc=next((d for d in App.listDocuments().values() if d.FileName==str(path)),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+for m in json.loads((root/'output/model_data.json').read_text())['parts']:
+ ob=doc.getObject(m['name'])
+ if ob is None:continue
+ ob.ViewObject.ShapeColor=tuple(m['color']);ob.ViewObject.LineColor=(.20,.25,.25);ob.ViewObject.DisplayMode='Flat Lines'
+ ob.ViewObject.Visibility=m['group'] not in ('roof','glazing','rejected')
+ ob.ViewObject.Transparency=65 if m['group']=='structure' else 0
+for name in ('Crank_cheek_left','Crank_cheek_right','Crank_pin','Straight_exposed_screw'):
+ ob=doc.getObject(name);ob.ViewObject.ShapeColor=(.45,.50,.48);ob.ViewObject.DisplayMode='Flat Lines'
+set_transom_pose=pose_controller.attach(doc)
+if 'transom_pose_dialog' in globals():transom_pose_dialog.close()
+transom_pose_dialog=QtWidgets.QDialog(Gui.getMainWindow());transom_pose_dialog.setWindowTitle('Transom Rev E — offset belt drive')
+layout=QtWidgets.QVBoxLayout(transom_pose_dialog)
+layout.addWidget(QtWidgets.QLabel('A: short housing pivot   |   C: long output shaft\nB: screw-to-arm pin. Housing, pulley and motor swivel together.'))
+readout=QtWidgets.QLabel();layout.addWidget(readout)
+slider=QtWidgets.QSlider(QtCore.Qt.Horizontal);slider.setRange(-680,480);slider.setValue(round(doc.MotionParameters.CrankAngleDegrees*10));layout.addWidget(slider)
+layout.addWidget(QtWidgets.QLabel('Illustrative angle range; actual endpoints and dimensions unmeasured.\nClamp/adapter is a mounting concept, not a fabrication release.'))
+def changed(value):
+ pose=set_transom_pose(value/10,release_slider.value()/10);readout.setText('Crank %.1f°   Housing %.2f°   A–B %.1f mm'%(pose['theta_deg'],pose['housing_angle_deg'],pose['length_AB_mm']))
+release_slider=QtWidgets.QSlider(QtCore.Qt.Horizontal);release_slider.setRange(0,80);release_slider.setValue(0);layout.addWidget(QtWidgets.QLabel('Roller release: 0–8 degrees. Undeformed spring hidden when released.'));layout.addWidget(release_slider)
+slider.valueChanged.connect(changed);release_slider.valueChanged.connect(lambda value: changed(slider.value()));changed(slider.value());transom_pose_dialog.resize(560,170);transom_pose_dialog.show()
+Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll();Gui.Selection.clearSelection();doc.save()
+print('Corrected Rev E: short housing swivel A, long output shaft C, straight screw to pin B. Live pose slider ready.')

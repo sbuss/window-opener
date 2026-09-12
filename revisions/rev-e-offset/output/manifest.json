@@ -1,0 +1,169 @@
+{
+  "revision": "E offset belt layout study",
+  "files": {
+    "DESIGN_CHECKS.md": {
+      "bytes": 3390,
+      "sha256": "cab1d40f40660793e7103ba10a23b3fe74ee62474b9fe3953a2c4dd12c72392a"
+    },
+    "PARTS_CHANGES.md": {
+      "bytes": 3500,
+      "sha256": "9af7f529f17c9ac0804991b38eeaa82b4588d62ceb3e4fe10fcf7fd36d91d53f"
+    },
+    "README.md": {
+      "bytes": 5658,
+      "sha256": "19a2279f9dc3f05dba575431b2ac3eee98ff5820c4ca1e008721b3ab64824f33"
+    },
+    "build_review.py": {
+      "bytes": 7020,
+      "sha256": "45761b848c4cc602d86eb5f555ef5ba538752f3e416aca566549d012bbee81d0"
+    },
+    "cad/Belt_cradle_plate_front.step": {
+      "bytes": 25672,
+      "sha256": "4ec54d6aadbf380741c94ef4d39d7d9b486773936c5881ae842ec6039d4807c1"
+    },
+    "cad/Belt_cradle_plate_rear.step": {
+      "bytes": 41132,
+      "sha256": "a7e2f8f2113f618e976d4f979205548cc8841caf097b8e0ec5aa180af520c471"
+    },
+    "cad/Body_clamp_165_lower.step": {
+      "bytes": 23885,
+      "sha256": "bd0d3353d590fb92ed208dc2d5aa951cb9bd76ac4f834f696ab8d55818348a65"
+    },
+    "cad/Body_clamp_165_upper.step": {
+      "bytes": 23817,
+      "sha256": "c72b3a90e6a6db319e0b6a24daac1629974c137e94d34dbd3276fc9a3d27fc4b"
+    },
+    "cad/Body_clamp_65_lower.step": {
+      "bytes": 23783,
+      "sha256": "db3a369246034a07f35b4ea430f3d9096f485530b8e2d8d81d004e894a70a911"
+    },
+    "cad/Body_clamp_65_upper.step": {
+      "bytes": 23715,
+      "sha256": "56f592fac66895734a9f0de06a1222380a9e525c87393a65845acc9d0d6175f8"
+    },
+    "cad/Braced_front_flange.step": {
+      "bytes": 9920,
+      "sha256": "32d0ef8821b92b893941b88d7373e1bb91bb88135deacaf0c42f0b8d435c1b07"
+    },
+    "cad/Clamp_landing_165.step": {
+      "bytes": 8467,
+      "sha256": "c9cf3c2f9deae0629837f29ddafbd4422547bb2da7edeb367c3e32113fc95027"
+    },
+    "cad/Clamp_landing_65.step": {
+      "bytes": 8435,
+      "sha256": "44730b9206e904e42a7b3ec10e4965edb20569e7f0763c662a442034c78d1153"
+    },
+    "cad/Closed_square_rail.step": {
+      "bytes": 12137,
+      "sha256": "b4a861a4af53a4681b2c22fd04b282b2a15333907bbf2c7116dfc3b17abb9b70"
+    },
+    "cad/Metal_cheek_front.step": {
+      "bytes": 49438,
+      "sha256": "8c309e008936301373066607a9e9df7d3def369fc9a4f6b726e883fa0417753a"
+    },
+    "cad/Metal_cheek_rear.step": {
+      "bytes": 28387,
+      "sha256": "d45560c5e9f9fdd90d3eec3540a22153fed91483dba76d193024fd92c910bdbe"
+    },
+    "cad/Offset_motor_face.step": {
+      "bytes": 34735,
+      "sha256": "2019aff61ca9d8f4295f8080a75ef016724eff5206f5f6b7e2e2349492d49b21"
+    },
+    "cad/Timing_pulley_20T_input.step": {
+      "bytes": 13413,
+      "sha256": "1025356d0a2ef517695f279f02a6d5f87fc7d49fb756fa73cec2c0d72061ee49"
+    },
+    "cad/Timing_pulley_20T_roller.step": {
+      "bytes": 13372,
+      "sha256": "d5f8cd860e25a50b513921457adf8a6bb46b5f344b4cd2195e238952c9d18a2a"
+    },
+    "cad/Triangular_web_165_back.step": {
+      "bytes": 7150,
+      "sha256": "fc1ac821bc2c864529babaf4d0da970688b5de71578bbbfe9d8373901bcdba0f"
+    },
+    "cad/Triangular_web_165_front.step": {
+      "bytes": 7150,
+      "sha256": "48e16f74754b0a796eb7ea88c0dcace4e3c11c86ff7170abf4f7132f386fa273"
+    },
+    "cad/Triangular_web_65_back.step": {
+      "bytes": 7124,
+      "sha256": "eb5f690996422abca7d59207715c99805e9ea1bcf9352095a364c5da89342190"
+    },
+    "cad/Triangular_web_65_front.step": {
+      "bytes": 7124,
+      "sha256": "d05989b85901c65fcf9a7e64da293320f3c097f97b8e159d579cd9a1d4648ce6"
+    },
+    "cad/build_motion.py": {
+      "bytes": 13357,
+      "sha256": "05397fc158a275f590c4616469da3371f2eba4b1117c0e32495dcde6ff3b872c"
+    },
+    "cad/check_offset.py": {
+      "bytes": 3583,
+      "sha256": "4f2c9febabb2fe284f2a4664adfa864f5ef0c5eddd9095bd98f0d4402d966b08"
+    },
+    "cad/kinematics.py": {
+      "bytes": 1454,
+      "sha256": "d0247b9547b1244e4fc46ad1e82b828b6cd1c4fc1ad0e353688e43bf11a28e65"
+    },
+    "cad/offset_hardware.py": {
+      "bytes": 7114,
+      "sha256": "1a96a7374ffa18df9eb81900e4372b5581fc1ddf5759ae9a5f3e38a667cd7a40"
+    },
+    "cad/parameters.json": {
+      "bytes": 2410,
+      "sha256": "b6d90b5cd9c47ef19364cd21f2de2810c4c44ceba976794837c11b049d658af2"
+    },
+    "cad/pose_controller.py": {
+      "bytes": 2027,
+      "sha256": "cb67539ff8a0068ff7f36df37790b73c75d3e988813d49616eca13271130772e"
+    },
+    "cad/pose_in_freecad.FCMacro": {
+      "bytes": 2907,
+      "sha256": "b9fa8fcd5c39c31b929222a21190d3d03e55b83add9d14cba188292f65bb389a"
+    },
+    "cad/transom_offset_rev_e.FCStd": {
+      "bytes": 281574,
+      "sha256": "5d9c5b8ede745bc53b922f39221940b1cd9b495f10f0673d0ae3eedb71548914"
+    },
+    "cad/transom_offset_rev_e.step": {
+      "bytes": 1467157,
+      "sha256": "0eb2b61becc905fc9b4aeab588bf5ced0eed5756cc2d6102d292bb3e1cb1cfdc"
+    },
+    "cad/verify_native.py": {
+      "bytes": 3394,
+      "sha256": "543d5bde5ee0330318ae415ce94b92338ffb4932a2e5104050893f9fd307741e"
+    },
+    "output/kinematics.png": {
+      "bytes": 60632,
+      "sha256": "16b4537f953310c3a8fbcd42445aca03a9c1d4ec532756f053e79f4f6487381e"
+    },
+    "output/model_data.json": {
+      "bytes": 2488399,
+      "sha256": "2a28872b41c79d23ba050731fd928ee4a59a521d28e6135d9c9bc01d66e27b96"
+    },
+    "output/motion_review.html": {
+      "bytes": 2513666,
+      "sha256": "2f9ef4e9e9f09930270492db23d9ad21688d722c82a75e152f938038a6586465"
+    },
+    "output/offset_comparison.png": {
+      "bytes": 124152,
+      "sha256": "5efb4b7cfc1599ffef106fe79719ed1cfd4012eeff8fdfeb44b22b4ca3970af3"
+    },
+    "output/pivot_overview.png": {
+      "bytes": 83414,
+      "sha256": "9c6085ccf5c6634b4954b9c55ac2c0c1c0a72826b2e8adfa21a9835bd32376e3"
+    },
+    "output/verification.json": {
+      "bytes": 14381,
+      "sha256": "86710c69b026bddd8201d933f46070393345f277ff65efa8989d2ad495e8a7aa"
+    },
+    "parts_changes.csv": {
+      "bytes": 1047,
+      "sha256": "e78c1597f1d67b3f7ac1fb73d9e524f848f0ec2287833f24d0de554f30bc8736"
+    },
+    "viewer_template.html": {
+      "bytes": 10904,
+      "sha256": "4cc849db0169b199bbf4e09ea551232a4110df165c9c3313f7c022af45e63a72"
+    }
+  }
+}
