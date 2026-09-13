@@ -1,0 +1,12 @@
+{
+  "status": "Unpositioned stock limit station, build two. Not a verified installed endpoint.",
+  "mount_hole_pitch_mm": 32,
+  "switch_hole_pitch_mm": 9.5,
+  "mounting_hole_probe_overlap_mm3": [
+    0.0,
+    0.0
+  ],
+  "switch_to_stock_mount_overlap_mm3": 0.0,
+  "all_native_shapes_valid": true,
+  "step_valid": true
+}

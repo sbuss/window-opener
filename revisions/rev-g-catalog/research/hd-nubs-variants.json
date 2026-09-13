@@ -1,0 +1,797 @@
+{
+  "id": 8262908870828,
+  "title": "HD Nubs",
+  "handle": "hd-nubs",
+  "description": "The nub is a specific hub intended to connect motion components to spinning shafts, like sprockets gears, pulleys and wheels.\n<!-- more -->\n<ul class=\"tabs\">\n\t<li>Description</li>\n\t<li id=\"specstab\">Specifications</li>\n\t<li id=\"docstab\" style=\"display:none\">Documentation</li>\n</ul>\n<ul class=\"tabs-content\">\n\t<li class=\"active\">\n\t\t<!-- Description -->\n\t\t\n\n<p>Looking to upgrade your nub game? This brand new series of Nubs feature pre-threaded attachment points for a high-strength connection.</p>\n<p>We carry several body profiles of the Nub too! Their use cases are:</p>\n<ul>\n<li>\n<b>Single Boss</b> for installing an individual <b>Nub Bore</b> item on a shaft</li>\n<li>\n<b>Double Boss</b> for locating two <b>Nub Bore</b> items on a shaft</li>\n<li>\n<b>Double Boss XL</b> for high-torque applications or connecting two shafts together</li>\n<li>\n<b>Single Boss Bearing</b> for making free-spinning motion components</li>\n<li>\n<b>Single Boss Servo </b>for interfacing with 24T spline-based servos</li>\n</ul>\n<p><b>Note:</b><br>The flat sides on all of the D-bore Nubs are timed and parallel to the side with the setscrew. The flat is positioned opposite from the set screw so that the set screw can press the flat of the shaft into the flat of the nub for optimal torque transfer. </p>\n\n\t</li>\n\t<li>\n\t\t<!-- Specifications -->\n\t\t<ul>\n\t\t\t<li>\n<a href=\"/pages/what-is-the-bore\"><b>Bore:</b></a> 5 mm Hex, 6 mm D-Bore, 6 mm Round, 24 tooth servo</li>\n\t\t\t<li>\n<b>Height:</b> 0.75 in.</li>\n\t\t\t<li>\n<b>Length:</b> 0.75 in.</li>\n\t\t\t<li>\n<b>Material:</b> Aluminum</li>\n\t\t\t<li>\n<b>Set Screw:</b> Holes sized for 10-32 Set Screw (Set Screw Included)</li>\n\t\t</ul>\n\t</li>\n\t<li>\n\t\t<!-- Documentation -->\n\t</li>\n</ul>\n",
+  "published_at": "2025-06-15T22:25:03-04:00",
+  "created_at": "2025-06-15T22:24:58-04:00",
+  "vendor": "AndyMark",
+  "type": "Nubs",
+  "tags": [
+    "Discontinued",
+    "Hubs",
+    "Migrated Product",
+    "Not Returnable",
+    "Parent Page",
+    "stoq-rocket-hide",
+    "View All"
+  ],
+  "price": 200,
+  "price_min": 200,
+  "price_max": 350,
+  "available": true,
+  "price_varies": true,
+  "compare_at_price": 670,
+  "compare_at_price_min": 670,
+  "compare_at_price_max": 920,
+  "compare_at_price_varies": true,
+  "variants": [
+    {
+      "id": 44493442973868,
+      "title": "6 mm D / Single Boss",
+      "option1": "6 mm D",
+      "option2": "Single Boss",
+      "option3": null,
+      "sku": "am-4308",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907254956,
+        "product_id": 8262908870828,
+        "position": 2,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4308 - Bore=6 mm D, Style=Single Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4308_bcb6ffb6-5c51-4102-87c2-682c8ce0e2bc.jpg?v=1772134876",
+        "variant_ids": [
+          44493442973868
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 6 mm D / Single Boss",
+      "public_title": "6 mm D / Single Boss",
+      "options": [
+        "6 mm D",
+        "Single Boss"
+      ],
+      "price": 200,
+      "weight": 5,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4308 - Bore=6 mm D, Style=Single Boss - migrated",
+        "id": 32581735350444,
+        "position": 2,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4308_bcb6ffb6-5c51-4102-87c2-682c8ce0e2bc.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443006636,
+      "title": "6 mm Round / Single Boss",
+      "option1": "6 mm Round",
+      "option2": "Single Boss",
+      "option3": null,
+      "sku": "am-4309",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907287724,
+        "product_id": 8262908870828,
+        "position": 3,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:17-05:00",
+        "alt": "HD Nubs - am-4309 - Bore=6 mm Round, Style=Single Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4309_a873bc4c-b2f5-4dde-9017-1737069ca087.jpg?v=1772134877",
+        "variant_ids": [
+          44493443006636
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 6 mm Round / Single Boss",
+      "public_title": "6 mm Round / Single Boss",
+      "options": [
+        "6 mm Round",
+        "Single Boss"
+      ],
+      "price": 200,
+      "weight": 5,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4309 - Bore=6 mm Round, Style=Single Boss - migrated",
+        "id": 32581735383212,
+        "position": 3,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4309_a873bc4c-b2f5-4dde-9017-1737069ca087.jpg?v=1772134877"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443039404,
+      "title": "5 mm Hex / Single Boss",
+      "option1": "5 mm Hex",
+      "option2": "Single Boss",
+      "option3": null,
+      "sku": "am-4310",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907320492,
+        "product_id": 8262908870828,
+        "position": 4,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4310 - Bore=5 mm Hex, Style=Single Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4310_bdb3c449-7e0c-4ce5-9751-e89d40ffca5b.jpg?v=1772134876",
+        "variant_ids": [
+          44493443039404
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 5 mm Hex / Single Boss",
+      "public_title": "5 mm Hex / Single Boss",
+      "options": [
+        "5 mm Hex",
+        "Single Boss"
+      ],
+      "price": 200,
+      "weight": 5,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4310 - Bore=5 mm Hex, Style=Single Boss - migrated",
+        "id": 32581735415980,
+        "position": 4,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4310_bdb3c449-7e0c-4ce5-9751-e89d40ffca5b.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443072172,
+      "title": "6 mm D / Double Boss",
+      "option1": "6 mm D",
+      "option2": "Double Boss",
+      "option3": null,
+      "sku": "am-4311",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907353260,
+        "product_id": 8262908870828,
+        "position": 5,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:17-05:00",
+        "alt": "HD Nubs - am-4311 - Bore=6 mm D, Style=Double Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4311_0e9bf84b-2221-46a8-974e-04ad714153e8.jpg?v=1772134877",
+        "variant_ids": [
+          44493443072172
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 6 mm D / Double Boss",
+      "public_title": "6 mm D / Double Boss",
+      "options": [
+        "6 mm D",
+        "Double Boss"
+      ],
+      "price": 200,
+      "weight": 6,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4311 - Bore=6 mm D, Style=Double Boss - migrated",
+        "id": 32581735448748,
+        "position": 5,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4311_0e9bf84b-2221-46a8-974e-04ad714153e8.jpg?v=1772134877"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443104940,
+      "title": "6 mm Round / Double Boss",
+      "option1": "6 mm Round",
+      "option2": "Double Boss",
+      "option3": null,
+      "sku": "am-4312",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907386028,
+        "product_id": 8262908870828,
+        "position": 6,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4312 - Bore=6 mm Round, Style=Double Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4312_6cf1dab6-749b-4198-862c-8cef87eab7db.jpg?v=1772134876",
+        "variant_ids": [
+          44493443104940
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 6 mm Round / Double Boss",
+      "public_title": "6 mm Round / Double Boss",
+      "options": [
+        "6 mm Round",
+        "Double Boss"
+      ],
+      "price": 200,
+      "weight": 6,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4312 - Bore=6 mm Round, Style=Double Boss - migrated",
+        "id": 32581735481516,
+        "position": 6,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4312_6cf1dab6-749b-4198-862c-8cef87eab7db.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443137708,
+      "title": "5 mm Hex / Double Boss",
+      "option1": "5 mm Hex",
+      "option2": "Double Boss",
+      "option3": null,
+      "sku": "am-4313",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907418796,
+        "product_id": 8262908870828,
+        "position": 7,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4313 - Bore=5 mm Hex, Style=Double Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4313_58b7dbb8-4a77-43c4-9f4e-e524a7fa959d.jpg?v=1772134876",
+        "variant_ids": [
+          44493443137708
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 5 mm Hex / Double Boss",
+      "public_title": "5 mm Hex / Double Boss",
+      "options": [
+        "5 mm Hex",
+        "Double Boss"
+      ],
+      "price": 200,
+      "weight": 6,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4313 - Bore=5 mm Hex, Style=Double Boss - migrated",
+        "id": 32581735514284,
+        "position": 7,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4313_58b7dbb8-4a77-43c4-9f4e-e524a7fa959d.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443170476,
+      "title": "6 mm D / Double Boss XL",
+      "option1": "6 mm D",
+      "option2": "Double Boss XL",
+      "option3": null,
+      "sku": "am-4314",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907451564,
+        "product_id": 8262908870828,
+        "position": 8,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4314 - Bore=6 mm D, Style=Double Boss XL - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4314_2e4fec28-b803-472c-be97-a5ab4eefaa22.jpg?v=1772134876",
+        "variant_ids": [
+          44493443170476
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 6 mm D / Double Boss XL",
+      "public_title": "6 mm D / Double Boss XL",
+      "options": [
+        "6 mm D",
+        "Double Boss XL"
+      ],
+      "price": 350,
+      "weight": 13,
+      "compare_at_price": 920,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4314 - Bore=6 mm D, Style=Double Boss XL - migrated",
+        "id": 32581735547052,
+        "position": 8,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4314_2e4fec28-b803-472c-be97-a5ab4eefaa22.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443203244,
+      "title": "5 mm Hex / Double Boss XL",
+      "option1": "5 mm Hex",
+      "option2": "Double Boss XL",
+      "option3": null,
+      "sku": "am-4315",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907484332,
+        "product_id": 8262908870828,
+        "position": 9,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4315 - Bore=5 mm Hex, Style=Double Boss XL - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4315_b574491f-e580-4e5a-9fe7-7e7e760c360f.jpg?v=1772134876",
+        "variant_ids": [
+          44493443203244
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 5 mm Hex / Double Boss XL",
+      "public_title": "5 mm Hex / Double Boss XL",
+      "options": [
+        "5 mm Hex",
+        "Double Boss XL"
+      ],
+      "price": 350,
+      "weight": 13,
+      "compare_at_price": 920,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4315 - Bore=5 mm Hex, Style=Double Boss XL - migrated",
+        "id": 32581735579820,
+        "position": 9,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4315_b574491f-e580-4e5a-9fe7-7e7e760c360f.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443236012,
+      "title": "6 mm Bearing / Single Boss",
+      "option1": "6 mm Bearing",
+      "option2": "Single Boss",
+      "option3": null,
+      "sku": "am-4316",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907517100,
+        "product_id": 8262908870828,
+        "position": 10,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4316 - Bore=6 mm Bearing, Style=Single Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4316_c1cf074f-854a-4f55-866c-9ac4dbc25b6e.jpg?v=1772134876",
+        "variant_ids": [
+          44493443236012
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 6 mm Bearing / Single Boss",
+      "public_title": "6 mm Bearing / Single Boss",
+      "options": [
+        "6 mm Bearing",
+        "Single Boss"
+      ],
+      "price": 200,
+      "weight": 6,
+      "compare_at_price": 670,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4316 - Bore=6 mm Bearing, Style=Single Boss - migrated",
+        "id": 32581735612588,
+        "position": 10,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4316_c1cf074f-854a-4f55-866c-9ac4dbc25b6e.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 44493443268780,
+      "title": "24T Servo Spline / Single Boss",
+      "option1": "24T Servo Spline",
+      "option2": "Single Boss",
+      "option3": null,
+      "sku": "am-4317",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 41738907549868,
+        "product_id": 8262908870828,
+        "position": 11,
+        "created_at": "2026-02-26T14:41:14-05:00",
+        "updated_at": "2026-02-26T14:41:16-05:00",
+        "alt": "HD Nubs - am-4317 - Bore=24T Servo Spline, Style=Single Boss - migrated",
+        "width": 1600,
+        "height": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4317_df01642e-d500-4529-9d99-df133d755cde.jpg?v=1772134876",
+        "variant_ids": [
+          44493443268780
+        ]
+      },
+      "available": true,
+      "name": "HD Nubs - 24T Servo Spline / Single Boss",
+      "public_title": "24T Servo Spline / Single Boss",
+      "options": [
+        "24T Servo Spline",
+        "Single Boss"
+      ],
+      "price": 350,
+      "weight": 9,
+      "compare_at_price": 920,
+      "inventory_management": "shopify",
+      "barcode": null,
+      "featured_media": {
+        "alt": "HD Nubs - am-4317 - Bore=24T Servo Spline, Style=Single Boss - migrated",
+        "id": 32581735645356,
+        "position": 11,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 1600,
+          "width": 1600,
+          "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4317_df01642e-d500-4529-9d99-df133d755cde.jpg?v=1772134876"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ],
+  "images": [
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-HDNub_1_f23f933a-1ed9-40e0-9440-1e78778bdee2.jpg?v=1772134877",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4308_bcb6ffb6-5c51-4102-87c2-682c8ce0e2bc.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4309_a873bc4c-b2f5-4dde-9017-1737069ca087.jpg?v=1772134877",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4310_bdb3c449-7e0c-4ce5-9751-e89d40ffca5b.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4311_0e9bf84b-2221-46a8-974e-04ad714153e8.jpg?v=1772134877",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4312_6cf1dab6-749b-4198-862c-8cef87eab7db.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4313_58b7dbb8-4a77-43c4-9f4e-e524a7fa959d.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4314_2e4fec28-b803-472c-be97-a5ab4eefaa22.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4315_b574491f-e580-4e5a-9fe7-7e7e760c360f.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4316_c1cf074f-854a-4f55-866c-9ac4dbc25b6e.jpg?v=1772134876",
+    "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4317_df01642e-d500-4529-9d99-df133d755cde.jpg?v=1772134876"
+  ],
+  "featured_image": "//cdn.shopify.com/s/files/1/0644/2303/5052/files/am-HDNub_1_f23f933a-1ed9-40e0-9440-1e78778bdee2.jpg?v=1772134877",
+  "options": [
+    {
+      "name": "Bore",
+      "position": 1,
+      "values": [
+        "6 mm D",
+        "6 mm Round",
+        "5 mm Hex",
+        "6 mm Bearing",
+        "24T Servo Spline"
+      ]
+    },
+    {
+      "name": "Style",
+      "position": 2,
+      "values": [
+        "Single Boss",
+        "Double Boss",
+        "Double Boss XL"
+      ]
+    }
+  ],
+  "url": "/products/hd-nubs",
+  "media": [
+    {
+      "alt": "HD Nubs - am-HDNub_1 - Image-1 - migrated",
+      "id": 32581735317676,
+      "position": 1,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-HDNub_1_f23f933a-1ed9-40e0-9440-1e78778bdee2.jpg?v=1772134877"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-HDNub_1_f23f933a-1ed9-40e0-9440-1e78778bdee2.jpg?v=1772134877",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4308 - Bore=6 mm D, Style=Single Boss - migrated",
+      "id": 32581735350444,
+      "position": 2,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4308_bcb6ffb6-5c51-4102-87c2-682c8ce0e2bc.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4308_bcb6ffb6-5c51-4102-87c2-682c8ce0e2bc.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4309 - Bore=6 mm Round, Style=Single Boss - migrated",
+      "id": 32581735383212,
+      "position": 3,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4309_a873bc4c-b2f5-4dde-9017-1737069ca087.jpg?v=1772134877"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4309_a873bc4c-b2f5-4dde-9017-1737069ca087.jpg?v=1772134877",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4310 - Bore=5 mm Hex, Style=Single Boss - migrated",
+      "id": 32581735415980,
+      "position": 4,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4310_bdb3c449-7e0c-4ce5-9751-e89d40ffca5b.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4310_bdb3c449-7e0c-4ce5-9751-e89d40ffca5b.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4311 - Bore=6 mm D, Style=Double Boss - migrated",
+      "id": 32581735448748,
+      "position": 5,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4311_0e9bf84b-2221-46a8-974e-04ad714153e8.jpg?v=1772134877"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4311_0e9bf84b-2221-46a8-974e-04ad714153e8.jpg?v=1772134877",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4312 - Bore=6 mm Round, Style=Double Boss - migrated",
+      "id": 32581735481516,
+      "position": 6,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4312_6cf1dab6-749b-4198-862c-8cef87eab7db.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4312_6cf1dab6-749b-4198-862c-8cef87eab7db.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4313 - Bore=5 mm Hex, Style=Double Boss - migrated",
+      "id": 32581735514284,
+      "position": 7,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4313_58b7dbb8-4a77-43c4-9f4e-e524a7fa959d.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4313_58b7dbb8-4a77-43c4-9f4e-e524a7fa959d.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4314 - Bore=6 mm D, Style=Double Boss XL - migrated",
+      "id": 32581735547052,
+      "position": 8,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4314_2e4fec28-b803-472c-be97-a5ab4eefaa22.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4314_2e4fec28-b803-472c-be97-a5ab4eefaa22.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4315 - Bore=5 mm Hex, Style=Double Boss XL - migrated",
+      "id": 32581735579820,
+      "position": 9,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4315_b574491f-e580-4e5a-9fe7-7e7e760c360f.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4315_b574491f-e580-4e5a-9fe7-7e7e760c360f.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4316 - Bore=6 mm Bearing, Style=Single Boss - migrated",
+      "id": 32581735612588,
+      "position": 10,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4316_c1cf074f-854a-4f55-866c-9ac4dbc25b6e.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4316_c1cf074f-854a-4f55-866c-9ac4dbc25b6e.jpg?v=1772134876",
+      "width": 1600
+    },
+    {
+      "alt": "HD Nubs - am-4317 - Bore=24T Servo Spline, Style=Single Boss - migrated",
+      "id": 32581735645356,
+      "position": 11,
+      "preview_image": {
+        "aspect_ratio": 1.0,
+        "height": 1600,
+        "width": 1600,
+        "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4317_df01642e-d500-4529-9d99-df133d755cde.jpg?v=1772134876"
+      },
+      "aspect_ratio": 1.0,
+      "height": 1600,
+      "media_type": "image",
+      "src": "https://cdn.shopify.com/s/files/1/0644/2303/5052/files/am-4317_df01642e-d500-4529-9d99-df133d755cde.jpg?v=1772134876",
+      "width": 1600
+    }
+  ],
+  "requires_selling_plan": false,
+  "selling_plan_groups": []
+}

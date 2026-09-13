@@ -1,5 +1,13 @@
 # Transom window motorization
 
+Current revision: **[Rev G — catalog hardware](revisions/rev-g-catalog/README.md)**. Uses the corrected **7/8-inch pulley width**, a stock 60A Stealth wheel and purchased housing-mounted motor hardware. Start with the [motion review](revisions/rev-g-catalog/output/motion_review.html), [linked parts list](revisions/rev-g-catalog/output/parts_review.html), and [FreeCAD assembly](revisions/rev-g-catalog/cad/transom_catalog_rev_g.FCStd).
+
+Rev G drive-module pack cost is $165.59; with endpoint mounts/basic electrical parts and allowances, $241.90 before freight/tax. This is a bench-fit candidate: physical grip/load/endpoints and motor-protection firmware remain unresolved. See [milestone checks](VERSION_HISTORY.md). Earlier models are preserved.
+
+## Archived Rev A package
+
+The links, prices and fabrication instructions below describe Rev A and are superseded for the current mechanical design.
+
 Start with [the offline 3D viewer](output/model_viewer.html), [build guide PDF](output/build_guide.pdf), and [linked shopping list](output/parts_list.html).
 
 The package contains a measurement-dependent friction-drive prototype based on the supplied photos. Estimated new hardware: $156 manual or $180 with smart components, excluding shipping, tax and outside fabrication. The motor and spring selection remain conditional on measured rope-pull force. Building attachment and end-stop locations require field measurements. Smart device firmware still requires implementation/commissioning; a local-control specification and Home Assistant automation template are included.

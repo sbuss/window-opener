@@ -1,0 +1,170 @@
+{
+  "note": "Original downloaded CAD, including rejected alternatives. Selected SKUs are in PARTS_LIST.md; research page JSON archives carry download links. Some older rejected candidates remain solely for traceability.",
+  "files": [
+    {
+      "file": "cad/vendor/1116-0040-0040.STEP",
+      "sha256": "ac4e24e427f8a0844db8fe9e13c2d2a4ea9f4d986f524ef2cdfdc0c0c4f14e77",
+      "bytes": 151532
+    },
+    {
+      "file": "cad/vendor/1120-0003-0096.STEP",
+      "sha256": "fb15272adad3ed0964fe634f482bd9835d8832b496589ecc2861be3f096e688c",
+      "bytes": 1338839
+    },
+    {
+      "file": "cad/vendor/1120-0007-0192.STEP",
+      "sha256": "789ee5e16207818db4b76e277e3b67baf795e725e2b4bc1efc9c53c51c73089d",
+      "bytes": 2715094
+    },
+    {
+      "file": "cad/vendor/1121-0003-0096.STEP",
+      "sha256": "52611df3b92136b44cde64e4c31b03f76949a0cd4bab2cc453ffaf0d0db905e4",
+      "bytes": 568808
+    },
+    {
+      "file": "cad/vendor/1121-0007-0192.STEP",
+      "sha256": "dbd0baee4e055b63ea9e6f1340159314ebcf5b4490c02f7799455161dd77c649",
+      "bytes": 1166239
+    },
+    {
+      "file": "cad/vendor/1123-0043-0096.STEP",
+      "sha256": "6092d9d106ed9fe3df877d172636649d57595b46bbfaf2ddd502ab204076c078",
+      "bytes": 446629
+    },
+    {
+      "file": "cad/vendor/1139-0024-0056.STEP",
+      "sha256": "fe27cf308d094c67a27495eeb9aa0eb8e37409eb7480b86d1ad598c1390dc0e1",
+      "bytes": 129740
+    },
+    {
+      "file": "cad/vendor/1207-0032-0001 assembly.STEP",
+      "sha256": "127615576f1ed5d35a29a17c994b6ac395ee5fd93086334315c675a1207651a9",
+      "bytes": 703096
+    },
+    {
+      "file": "cad/vendor/1309-0016-0008 assembly.STEP",
+      "sha256": "7bdc0e2ced55673ec32d86287652646953e3011ec5d7179f96f8ba27a7440e0f",
+      "bytes": 7008231
+    },
+    {
+      "file": "cad/vendor/1400-0032-0037 assembly.STEP",
+      "sha256": "b426f34f37297cefe670d97c0f47c9e527bdbe296cbaa0b408d125aceafe75d5",
+      "bytes": 2277026
+    },
+    {
+      "file": "cad/vendor/1401-0043-0032 assembly.STEP",
+      "sha256": "5cff24e383868ecaf6370e676cf2869eb31f62cca240c04e48bf0392c80499eb",
+      "bytes": 15398569
+    },
+    {
+      "file": "cad/vendor/1502-0006-0030.STEP",
+      "sha256": "bc2cc4aeaf0317e20cb50ab716b366daec77a98a96acd2ec26a5a92776dd20f5",
+      "bytes": 32139
+    },
+    {
+      "file": "cad/vendor/1502-0006-0060.STEP",
+      "sha256": "0c69c4138f26b6d529223e78765ed641fc495a2c609f083d8f8f68d19dc80d67",
+      "bytes": 32138
+    },
+    {
+      "file": "cad/vendor/1502-0006-0070.STEP",
+      "sha256": "dbd01326046c1bc53d3c71c2c1d6c1c3aaa82d7871dfa20bd5c4fae9e730423e",
+      "bytes": 32142
+    },
+    {
+      "file": "cad/vendor/1502-0006-0100.STEP",
+      "sha256": "65137221a47c257479e020d50a4e2b74d353f98cd09721cd682c0d82e274577c",
+      "bytes": 32122
+    },
+    {
+      "file": "cad/vendor/1521-0008-0020.STEP",
+      "sha256": "8243b1f51ec8d65b29d45183b3d0807f6539e60abb40fd21446bc7d5cb389df0",
+      "bytes": 32163
+    },
+    {
+      "file": "cad/vendor/1602-0032-0006 assembly.STEP",
+      "sha256": "90e45c8ff741e869a4a42433e929130f356cf2975fad6c7cbf23e98733472f5a",
+      "bytes": 1297283
+    },
+    {
+      "file": "cad/vendor/1602-0032-0008 assembly.STEP",
+      "sha256": "fc1c6eb6424d773f199675fad756654d02adc4a04147d72729a071bed5179da4",
+      "bytes": 1533563
+    },
+    {
+      "file": "cad/vendor/2101-0006-0100.STEP",
+      "sha256": "3bb0d83ba17ba30cbda3a45c09f3c8aca0759cd6bbaeb0647b4d69ce1f8bff96",
+      "bytes": 20505
+    },
+    {
+      "file": "cad/vendor/2800-0004-0009.STEP",
+      "sha256": "50063f27889a30a3cf631ccbbddbddcdd0df3c6960b02bdd8e7417400ee63189",
+      "bytes": 442540
+    },
+    {
+      "file": "cad/vendor/2800-0004-0010.STEP",
+      "sha256": "a5e23f8f27d35395fd0c162f64a8dc4d4377c077081d0a77c71c771afd1da4d6",
+      "bytes": 486103
+    },
+    {
+      "file": "cad/vendor/2800-0004-0012.STEP",
+      "sha256": "f0088b3f9a17994513570c4f8aa770d58ba945aabec4fa72864f27db9c04dee7",
+      "bytes": 562832
+    },
+    {
+      "file": "cad/vendor/2800-0004-0016.STEP",
+      "sha256": "bf2c2c9ef1744bf8fce887401d85ad5a6271f9a1f799ca96480be90ef8f6f102",
+      "bytes": 719281
+    },
+    {
+      "file": "cad/vendor/2800-0004-0018.STEP",
+      "sha256": "49051ccea7fd40cab979fcca0814c32af35312eee5d7253604a83c75246cd80d",
+      "bytes": 795054
+    },
+    {
+      "file": "cad/vendor/2801-0004-0008.STEP",
+      "sha256": "f8768b58694baf8ce9a72dd4ed1bb57e1741c8633afd8331cd8721b16962e43a",
+      "bytes": 17286
+    },
+    {
+      "file": "cad/vendor/2807-0407-0500.STEP",
+      "sha256": "84b3976328848612ea7b3339188cb1900cecafccc0e32691c4c30489d58bc93d",
+      "bytes": 17291
+    },
+    {
+      "file": "cad/vendor/2812-0004-0007.STEP",
+      "sha256": "d41212a5728dcbeb6ee3bb7deba9fad2317eea284b0f99c58eb4b2ecc8a22657",
+      "bytes": 561495
+    },
+    {
+      "file": "cad/vendor/2902-0005-0038 assembly.STEP",
+      "sha256": "7bd57f0e704fd1cfcc849965cfeed41a63fd481d774ef03bedc56e0ab49c9aef",
+      "bytes": 5093522
+    },
+    {
+      "file": "cad/vendor/2910-0919-0006 assembly.STEP",
+      "sha256": "8be1a13c316c09c5bb03d22b6a4f9f4c6f4760bbcea228b20869e1b619d30af9",
+      "bytes": 2276123
+    },
+    {
+      "file": "cad/vendor/2915-0001-0002.step",
+      "sha256": "50dd246db18b49ad7b311c950b19482ecee7603eef706b0b1acdfab30009345b",
+      "bytes": 400432
+    },
+    {
+      "file": "cad/vendor/4002-0006-0006 assembly.STEP",
+      "sha256": "c4489b0a1ffed1157ce87977b408f966ca44d915edfb4a0cb6f9fb1ca14cfb3a",
+      "bytes": 6739313
+    },
+    {
+      "file": "cad/vendor/am-3156 2IN Stealth Wheel 8mm Nub Bore.STEP",
+      "sha256": "e5bb9355bd0a9086edddc7d60e158562a94720e8160e9a421c49d4af3f78f587",
+      "bytes": 820868
+    },
+    {
+      "file": "cad/vendor/am-4308 6mm D Bore Single Boss HD Nub.STEP",
+      "sha256": "46b7a5802ab8a31c7d44298e2a18fe814717318999614cd2f4a272ef89b8f2aa",
+      "bytes": 334443
+    }
+  ]
+}

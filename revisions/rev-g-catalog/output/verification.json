@@ -1,0 +1,162 @@
+{
+  "status": "Catalog mounting candidate. Band grip, spring preload, old rim profile, endpoint poses and loads require physical verification.",
+  "engagement_deg": 19.407121855655788,
+  "band_perimeter_mm": 220.5178214477387,
+  "interface_checks": [
+    {
+      "name": "Motor_M4_96_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Motor_M4_96_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Motor_M4_88_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Motor_M4_88_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_m24_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_m24_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_24_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_24_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Fixed_hinge_M4_96",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Moving_hinge_M4_104",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_104",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Fixed_hinge_M4_80",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Moving_hinge_M4_72",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_72",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Fixed_hinge_M4_48",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Moving_hinge_M4_48",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_48",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Fixed_hinge_M4_32",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Moving_hinge_M4_32",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_32",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Fixed_spring_M4_anchor",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Moving_spring_M4_anchor",
+      "channel_hole_overlap_mm3": 0.0
+    }
+  ],
+  "collisions": [
+    {
+      "a": "Stealth_tire",
+      "b": "Existing_pulley",
+      "volume": 3.776
+    }
+  ],
+  "rim_overhang_mm": 1.5874999999999986,
+  "native_shape_count": 113,
+  "spring_span_mm": 67.38473465276492,
+  "spring_release_span_mm": 74.92478754135708,
+  "export_check": {
+    "native_shapes": 113,
+    "native_all_valid": true,
+    "step_valid": true,
+    "step_solids": 457,
+    "native_solids": 457,
+    "volume_difference_mm3": 3.198620056733489,
+    "volume_relative_difference": 8.770933774183785e-07,
+    "max_solid_centroid_shift_mm": 5.716694897929206e-06,
+    "largest_solid_differences": [
+      {
+        "part": "HD_Nub_1",
+        "centroid_delta_mm": 5.716694897929206e-06,
+        "volume_delta_mm3": 0.00034533584735640943,
+        "volume_relative": 4.396892869150568e-06
+      },
+      {
+        "part": "Stealth_hub",
+        "centroid_delta_mm": 9.806346120233149e-08,
+        "volume_delta_mm3": 0.00025263495626859367,
+        "volume_relative": 1.0678294839638582e-08
+      },
+      {
+        "part": "Flexible_6_to_6_coupler",
+        "centroid_delta_mm": 5.650339700681317e-07,
+        "volume_delta_mm3": 2.085650464778155e-06,
+        "volume_relative": 4.072377815366628e-08
+      },
+      {
+        "part": "Flexible_6_to_6_coupler",
+        "centroid_delta_mm": 5.718201263399935e-07,
+        "volume_delta_mm3": 1.8935057326530114e-06,
+        "volume_relative": 3.69720184141491e-08
+      },
+      {
+        "part": "Stock_motor_channel",
+        "centroid_delta_mm": 3.930817572271312e-10,
+        "volume_delta_mm3": 9.304858394898474e-08,
+        "volume_relative": 3.823859732983048e-12
+      }
+    ]
+  },
+  "release_collisions": [],
+  "release_samples": 9,
+  "site_collisions": [],
+  "combined_site_poses": 90,
+  "analytic_axis_max_error_mm": 7.105427357601002e-15,
+  "unintended_nominal_collisions": [],
+  "fastener_heads": {
+    "heads_checked": 22,
+    "collisions": [],
+    "release_samples": 9,
+    "release_fastener_collisions": []
+  },
+  "cad_fit_pass": true,
+  "check_scope": "Native/STEP integrity; nominal pair overlaps excluding listed purchased fit/thread pairs; 22 mounting-hole probes; 22 nominal screw-head clearance checks; nine carriage release samples; 90 combined poses against estimated site and crank/screw. Spring deformation, thread strength, grip, tire contact pressure and continuous physical motion are not validated."
+}

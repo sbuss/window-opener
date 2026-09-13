@@ -1,0 +1,782 @@
+{
+  "url": "https://stauff.com/en/products/1130009355",
+  "links": [
+    {
+      "text": "Online Shop",
+      "url": "https://stauff.com/en/category"
+    },
+    {
+      "text": "STAUFF Blog",
+      "url": "https://stauff.com/en/blog"
+    },
+    {
+      "text": "Products and Services",
+      "url": "https://stauff.com/en/products-and-services"
+    },
+    {
+      "text": "STAUFF Offering",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering"
+    },
+    {
+      "text": "Components",
+      "url": "https://stauff.com/en/category"
+    },
+    {
+      "text": "Systems",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/systems"
+    },
+    {
+      "text": "Services",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/services"
+    },
+    {
+      "text": "STAUFF: Now",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/stauff-now"
+    },
+    {
+      "text": "Industries and Application",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications"
+    },
+    {
+      "text": "Mobile Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/mobile-applications"
+    },
+    {
+      "text": "Industrial Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/industrial-applications"
+    },
+    {
+      "text": "Marine Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/marine-applications"
+    },
+    {
+      "text": "Oil and Gas Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/oil-and-gas"
+    },
+    {
+      "text": "Data Centres",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/data-centre-infrastructure"
+    },
+    {
+      "text": "Technical Retail",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/specialised-technical-retail"
+    },
+    {
+      "text": "Digital Resources",
+      "url": "https://stauff.com/en/products-and-services/digital-resources"
+    },
+    {
+      "text": "Product Catalogues",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/product-documents/product-catalogues"
+    },
+    {
+      "text": "Product Documents",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/product-documents"
+    },
+    {
+      "text": "Product Videos",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/product-videos"
+    },
+    {
+      "text": "Online CAD Database",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/cad/online-cad-database"
+    },
+    {
+      "text": "Online Filter Interchange",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/filter-interchange"
+    },
+    {
+      "text": "Online Filter Calculator",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/filter-calculator"
+    },
+    {
+      "text": "About STAUFF",
+      "url": "https://stauff.com/en/about-stauff"
+    },
+    {
+      "text": "Compliance",
+      "url": "https://stauff.com/en/about-stauff/compliance"
+    },
+    {
+      "text": "STAUFF Germany",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany"
+    },
+    {
+      "text": "Management",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/management"
+    },
+    {
+      "text": "Facts and Figures",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/facts-and-figures"
+    },
+    {
+      "text": "Corporate Policies",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/corporate-policy"
+    },
+    {
+      "text": "Locations in Deutschland",
+      "url": "https://stauff.com/en/about-us/sites/germany"
+    },
+    {
+      "text": "Virtual 360\u00b0 Plant Tour",
+      "url": "https://stauff.com/en/digital-resources/virtual-360-plant-tour"
+    },
+    {
+      "text": "Sustainability at STAUFF",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/stauff-impact"
+    },
+    {
+      "text": "Company Approvals",
+      "url": "https://stauff.com/en/digital-resources/downloads/company-appovals"
+    },
+    {
+      "text": "Terms, Conditions and Guidelines",
+      "url": "https://stauff.com/en/digital-resources/downloads/terms-conditions-and-guidelines"
+    },
+    {
+      "text": "STAUFF Global",
+      "url": "https://stauff.com/en/about-stauff/stauff-global"
+    },
+    {
+      "text": "Vision, Mission and Values",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/corporate-mission-statement"
+    },
+    {
+      "text": "Corporate Profile",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/company-profile"
+    },
+    {
+      "text": "Management",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/management"
+    },
+    {
+      "text": "Facts and Figures",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/facts-and-figures"
+    },
+    {
+      "text": "Global Locations",
+      "url": "https://stauff.com/en/help-centre/locations/global-locations"
+    },
+    {
+      "text": "LUKAD Holding",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/lukad-holding"
+    },
+    {
+      "text": "Careers (in German only)",
+      "url": "https://stauff.com/de/uber-stauff/karriere"
+    },
+    {
+      "text": "Job Offers",
+      "url": "https://stauff.com/de/uber-stauff/karriere"
+    },
+    {
+      "text": "Job Vacancies for Professionals",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/berufserfahrene"
+    },
+    {
+      "text": "Job Vacancies for Career Starters",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/berufseinsteiger"
+    },
+    {
+      "text": "Job Vacancies for Students",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/studenten"
+    },
+    {
+      "text": "Vocational Training at STAUFF",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/schuler"
+    },
+    {
+      "text": "Job and Career Fairs",
+      "url": "https://stauff.com/de/uber-stauff/karriere/veranstaltungen"
+    },
+    {
+      "text": "News",
+      "url": "https://stauff.com/en/news"
+    },
+    {
+      "text": "STAUFF Newsletters",
+      "url": "https://stauff.com/en/e-mail-marketing/newsletter-registration"
+    },
+    {
+      "text": "News",
+      "url": "https://stauff.com/en/news"
+    },
+    {
+      "text": "Shop Functionalities",
+      "url": "https://stauff.com/en/news?newsCategory=shopfunctionalities&year=-1"
+    },
+    {
+      "text": "Company News",
+      "url": "https://stauff.com/en/news?newsCategory=companyNews&year=-1"
+    },
+    {
+      "text": "Product News",
+      "url": "https://stauff.com/en/news?newsCategory=productNews&year=-1"
+    },
+    {
+      "text": "Product Spotlight",
+      "url": "https://stauff.com/en/news?newsCategory=productSpotlight&year=-1"
+    },
+    {
+      "text": "Events",
+      "url": "https://stauff.com/en/events"
+    },
+    {
+      "text": "Event Calendar",
+      "url": "https://stauff.com/en/events"
+    },
+    {
+      "text": "STAUFF Liner",
+      "url": "https://stauff.com/en/news/stauff-liner"
+    },
+    {
+      "text": "Press",
+      "url": "https://stauff.com/en/news?newsCategory=publishedArticles&year=-1"
+    },
+    {
+      "text": "Published Articles",
+      "url": "https://stauff.com/en/news?newsCategory=publishedArticles&year=-1"
+    },
+    {
+      "text": "Press Contact / Media Enquiries",
+      "url": "https://stauff.com/en/news/press-contact"
+    },
+    {
+      "text": "Help Centre",
+      "url": "https://stauff.com/en/help-centre"
+    },
+    {
+      "text": "Direct Contact",
+      "url": "https://stauff.com/en/help-centre/direct-contact"
+    },
+    {
+      "text": "Live Chat",
+      "url": "https://stauff.com/en/help-centre/direct-contact/live-chat"
+    },
+    {
+      "text": "Contact Form",
+      "url": "https://stauff.com/en/contact"
+    },
+    {
+      "text": "Locations",
+      "url": "https://stauff.com/en/help-centre/locations"
+    },
+    {
+      "text": "Locations in Germany",
+      "url": "https://stauff.com/en/help-centre/locations/global-locations"
+    },
+    {
+      "text": "Global Locations",
+      "url": "https://stauff.com/en/help-centre/locations/global-locations"
+    },
+    {
+      "text": "Find your STAUFF Partner",
+      "url": "https://stauff.com/en/help-centre/distributor-locator"
+    },
+    {
+      "text": "Self-Service",
+      "url": "https://stauff.com/en/help-centre/self-service"
+    },
+    {
+      "text": "Product Return",
+      "url": "https://stauff.com/en/digital-resources/product-return"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://stauff.com/en/help-centre/self-service/faq"
+    },
+    {
+      "text": "Shop Guides",
+      "url": "https://stauff.com/en/help-centre/shop-guides"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/"
+    },
+    {
+      "text": "Register & Login",
+      "url": "https://stauff.com/en/login"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/customer/enquiry"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/cart/calc"
+    },
+    {
+      "text": "Forgot your password?",
+      "url": "https://stauff.com/en/password/forgotten"
+    },
+    {
+      "text": "Register",
+      "url": "https://stauff.com/en/register"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/"
+    },
+    {
+      "text": "Register & Login",
+      "url": "https://stauff.com/en/login"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/customer/enquiry"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/cart/calc"
+    },
+    {
+      "text": "Products and Services",
+      "url": "https://stauff.com/en/products-and-services"
+    },
+    {
+      "text": "STAUFF Offering",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering"
+    },
+    {
+      "text": "Components",
+      "url": "https://stauff.com/en/category"
+    },
+    {
+      "text": "Systems",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/systems"
+    },
+    {
+      "text": "Services",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/services"
+    },
+    {
+      "text": "STAUFF: Now",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/stauff-now"
+    },
+    {
+      "text": "Industries and Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications"
+    },
+    {
+      "text": "Mobile Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/mobile-applications"
+    },
+    {
+      "text": "Industrial Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/industrial-applications"
+    },
+    {
+      "text": "Marine Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/marine-applications"
+    },
+    {
+      "text": "Oil and Gas Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/oil-and-gas"
+    },
+    {
+      "text": "Data Centres",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/data-centre-infrastructure"
+    },
+    {
+      "text": "Technical Retail",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications/specialised-technical-retail"
+    },
+    {
+      "text": "Digital Resources",
+      "url": "https://stauff.com/en/products-and-services/digital-resources"
+    },
+    {
+      "text": "Product Documents",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/product-documents"
+    },
+    {
+      "text": "Product Videos",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/product-videos"
+    },
+    {
+      "text": "Online CAD Database",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/cad/online-cad-database"
+    },
+    {
+      "text": "Online  Filter Interchange",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/filter-interchange"
+    },
+    {
+      "text": "Online Filter Calculator",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/filter-calculator"
+    },
+    {
+      "text": "Rapid Online Quoting of STAUFF Special Clamps in Small Quantities",
+      "url": "https://stauff.com/en/landing-pages/3d-printing/fast-and-economical-production-of-small-batches-and-prototypes"
+    },
+    {
+      "text": "Product Spotlight: Manual Tube Benders",
+      "url": "https://stauff.com/en/category/025000/025022/025025/025021"
+    },
+    {
+      "text": "About STAUFF",
+      "url": "https://stauff.com/en/about-stauff"
+    },
+    {
+      "text": "STAUFF Germany",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany"
+    },
+    {
+      "text": "Management",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/management"
+    },
+    {
+      "text": "Facts and Figures",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/facts-and-figures"
+    },
+    {
+      "text": "Corporate Policies",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/corporate-policy"
+    },
+    {
+      "text": "Locations in Germany",
+      "url": "https://stauff.com/en/help-centre/locations/locations-in-germany"
+    },
+    {
+      "text": "Virtual 360\u00b0 Plant Tour",
+      "url": "https://stauff.com/en/digital-resources/virtual-360-plant-tour"
+    },
+    {
+      "text": "Sustainability at STAUFF",
+      "url": "https://stauff.com/en/about-stauff/stauff-germany/stauff-impact"
+    },
+    {
+      "text": "Company Approvals",
+      "url": "https://stauff.com/en/about-stauff/company-approvals"
+    },
+    {
+      "text": "Terms, Conditions and Guidelines",
+      "url": "https://stauff.com/en/digital-resources/downloads/terms-conditions-and-guidelines"
+    },
+    {
+      "text": "STAUFF Global",
+      "url": "https://stauff.com/en/about-stauff/stauff-global"
+    },
+    {
+      "text": "Vision, Mission and Values",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/corporate-mission-statement"
+    },
+    {
+      "text": "Corporate Profile",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/company-profile"
+    },
+    {
+      "text": "Management",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/management"
+    },
+    {
+      "text": "Facts and Figures",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/facts-and-figures"
+    },
+    {
+      "text": "Global Locations",
+      "url": "https://stauff.com/en/help-centre/locations/global-locations"
+    },
+    {
+      "text": "LUKAD Holding",
+      "url": "https://stauff.com/en/about-stauff/stauff-global/lukad-holding"
+    },
+    {
+      "text": "Compliance",
+      "url": "https://stauff.com/en/about-stauff/compliance"
+    },
+    {
+      "text": "STAUFF Code of Conduct",
+      "url": "https://stauff.com/en/about-stauff/compliance/stauff-code-of-conduct"
+    },
+    {
+      "text": "Submit Compliance Case",
+      "url": "https://stauff.com/en/about-stauff/compliance/submit-compliance-case"
+    },
+    {
+      "text": "Careers (in German only)",
+      "url": "https://stauff.com/de/uber-stauff/karriere"
+    },
+    {
+      "text": "Job Vacancies for Professionals",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/berufserfahrene"
+    },
+    {
+      "text": "Job Vacancies for Career Starters",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/berufseinsteiger"
+    },
+    {
+      "text": "Job Vacancies for Students",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/studenten"
+    },
+    {
+      "text": "Vocational Training at STAUFF",
+      "url": "https://stauff.com/de/uber-stauff/karriere/stellenangebote/schuler"
+    },
+    {
+      "text": "Job and Career Fairs",
+      "url": "https://stauff.com/de/uber-stauff/karriere/veranstaltungen"
+    },
+    {
+      "text": "STAUFF Blog",
+      "url": "https://stauff.com/en/blog"
+    },
+    {
+      "text": "STAUFF Basics",
+      "url": "https://stauff.com/en/blog?blogCategory=category1"
+    },
+    {
+      "text": "STAUFF Evolve",
+      "url": "https://stauff.com/en/blog?blogCategory=category2"
+    },
+    {
+      "text": "STAUFF Insight",
+      "url": "https://stauff.com/en/blog?blogCategory=category6"
+    },
+    {
+      "text": "STAUFF People",
+      "url": "https://stauff.com/en/blog?blogCategory=category5"
+    },
+    {
+      "text": "News",
+      "url": "https://stauff.com/en/news"
+    },
+    {
+      "text": "News",
+      "url": "https://stauff.com/en/news"
+    },
+    {
+      "text": "Company News",
+      "url": "https://stauff.com/en/news?newsCategory=companyNews&year=-1"
+    },
+    {
+      "text": "Product News",
+      "url": "https://stauff.com/en/news?newsCategory=productNews&year=-1"
+    },
+    {
+      "text": "Product Spotlight",
+      "url": "https://stauff.com/en/news?newsCategory=productSpotlight&year=-1"
+    },
+    {
+      "text": "Shop Functionalities",
+      "url": "https://stauff.com/en/news?newsCategory=shopfunctionalities&year=-1"
+    },
+    {
+      "text": "Event Calendar",
+      "url": "https://stauff.com/en/events"
+    },
+    {
+      "text": "STAUFF Liner",
+      "url": "https://stauff.com/en/news/stauff-liner"
+    },
+    {
+      "text": "Published Articles",
+      "url": "https://stauff.com/en/news?newsCategory=publishedArticles&year=-1"
+    },
+    {
+      "text": "Press Contact / Media Enquiries",
+      "url": "https://stauff.com/en/news/press-contact"
+    },
+    {
+      "text": "STAUFF Newsletters",
+      "url": "https://stauff.com/en/e-mail-marketing/newsletter-registration"
+    },
+    {
+      "text": "Help Centre",
+      "url": "https://stauff.com/en/help-centre"
+    },
+    {
+      "text": "Direct Contact",
+      "url": "https://stauff.com/en/help-centre/direct-contact"
+    },
+    {
+      "text": "Live Chat",
+      "url": "https://stauff.com/en/help-centre/direct-contact/live-chat"
+    },
+    {
+      "text": "Contact Form",
+      "url": "https://stauff.com/en/contact"
+    },
+    {
+      "text": "Locations",
+      "url": "https://stauff.com/en/help-centre/locations"
+    },
+    {
+      "text": "Locations in Germany",
+      "url": "https://stauff.com/en/help-centre/locations/locations-in-germany"
+    },
+    {
+      "text": "Global Locations",
+      "url": "https://stauff.com/en/help-centre/locations/global-locations"
+    },
+    {
+      "text": "Find your STAUFF Partner",
+      "url": "https://stauff.com/en/help-centre/distributor-locator"
+    },
+    {
+      "text": "Self-Service",
+      "url": "https://stauff.com/en/help-centre/self-service"
+    },
+    {
+      "text": "Repair, Service and Calibration",
+      "url": "https://stauff.com/en/help-centre/repair-service-and-calibration"
+    },
+    {
+      "text": "Frequently Asked Questions (FAQ)",
+      "url": "https://stauff.com/en/help-centre/self-service/faq"
+    },
+    {
+      "text": "Shop Guides",
+      "url": "https://stauff.com/en/help-centre/shop-guide"
+    },
+    {
+      "text": "Live Chat",
+      "url": "https://stauff.com/en/help-centre/direct-contact/live-chat"
+    },
+    {
+      "text": "",
+      "url": "https://stauff.com/en/"
+    },
+    {
+      "text": "Clamp Bodies (Standard Series)",
+      "url": "https://stauff.com/en/category/001000/001001/001001A"
+    },
+    {
+      "text": "View Technical Details",
+      "url": "https://stauff.com/en/products/1130009355#technical-data"
+    },
+    {
+      "text": "Shipping from \u20ac7.99",
+      "url": "https://stauff.com/en/shipping-costs/shipping-costs"
+    },
+    {
+      "text": "contact",
+      "url": "https://stauff.com/en/contact"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://stauff.com/en/products/1130009355#technical-data"
+    },
+    {
+      "text": "Open in New Tab",
+      "url": "https://html-assets.stauff.com/htmlcatalog/1/en/#14"
+    },
+    {
+      "text": "",
+      "url": "https://cdn-assets.stauff.com/pdfcatalogs/en/STAUFF-Catalogue-1-STAUFF-Clamps-English.pdf"
+    },
+    {
+      "text": "Download PDF",
+      "url": "https://cdn-assets.stauff.com/pdfcatalogs/en/STAUFF-Catalogue-1-STAUFF-Clamps-English.pdf"
+    },
+    {
+      "text": "Change region",
+      "url": "https://store-selector.stauff.com"
+    },
+    {
+      "text": "",
+      "url": "https://www.linkedin.com/company/stauff"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/stauffgroup"
+    },
+    {
+      "text": "Refund and Cancellation Policy",
+      "url": "https://stauff.com/en/refund"
+    },
+    {
+      "text": "STAUFF Code of Conduct",
+      "url": "https://stauff.com/en/about-stauff/compliance/stauff-code-of-conduct"
+    },
+    {
+      "text": "Submit Compliance Case",
+      "url": "https://stauff.com/en/about-stauff/compliance/submit-compliance-case"
+    },
+    {
+      "text": "STAUFF Offering",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering"
+    },
+    {
+      "text": "Industries and Applications",
+      "url": "https://stauff.com/en/products-and-services/industries-and-applications"
+    },
+    {
+      "text": "STAUFF: Now",
+      "url": "https://stauff.com/en/products-and-services/stauff-offering/stauff-now"
+    },
+    {
+      "text": "Product Documents",
+      "url": "https://stauff.com/en/products-and-services/digital-resources/product-documents/product-documents"
+    },
+    {
+      "text": "Online CAD Database",
+      "url": "https://www.traceparts.com/els/stauff/en/search/stauffr?CatalogPath=STAUFF%3AF_STAUFF"
+    },
+    {
+      "text": "Further digital resources",
+      "url": "https://stauff.com/en/products-and-services/digital-resources"
+    },
+    {
+      "text": "News",
+      "url": "https://stauff.com/en/news"
+    },
+    {
+      "text": "Newsletters",
+      "url": "https://stauff.com/en/news/newsletter"
+    },
+    {
+      "text": "STAUFF Blog",
+      "url": "https://stauff.com/en/blog"
+    },
+    {
+      "text": "Careers at STAUFF",
+      "url": "https://stauff.com/de/uber-stauff/karriere"
+    },
+    {
+      "text": "Live Chat",
+      "url": "https://stauff.com/en/help-centre/direct-contact/live-chat"
+    },
+    {
+      "text": "Contact Form",
+      "url": "https://stauff.com/en/contact"
+    },
+    {
+      "text": "Locations in Germany",
+      "url": "https://stauff.com/en/help-centre/locations/locations-in-germany"
+    },
+    {
+      "text": "Global Locations",
+      "url": "https://stauff.com/en/help-centre/locations/global-locations"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://stauff.com/en/help-centre/self-service/faq"
+    },
+    {
+      "text": "",
+      "url": "https://www.linkedin.com/company/stauff"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/stauffgroup"
+    },
+    {
+      "text": "Legal Notice",
+      "url": "https://stauff.com/en/legal-notice"
+    },
+    {
+      "text": "General Terms & Conditions",
+      "url": "https://stauff.com/en/terms"
+    },
+    {
+      "text": "Privacy Statement",
+      "url": "https://stauff.com/en/privacy"
+    }
+  ],
+  "structured": [
+    "{\n    \"@context\": \"https://schema.org/\",\n    \"@type\": \"BreadcrumbList\",\n    \"itemListElement\": [\n        {\n            \"@type\": \"ListItem\",\n            \"position\": 1,\n            \"item\": \"https://stauff.com/en/category/001000/001001/001001A\",\n            \"name\": \"Clamp Bodies (Standard Series)\"\n        }\n    ]\n}",
+    "{\n    \"@context\": \"https://schema.org/\",\n    \"@type\": \"Product\",\n    \"sku\": \"432-PP\",\n    \"mpn\": \"1130009355\",\n    \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"STAUFF\"\n    },\n    \"name\": \"432-PP\",\n    \"description\": \"Clamp Body Size 4 \\u00d832mm\\nStandard Series\\nPolypropylene\\nProfiled, with Initial Tension\\nDIN 3015\",\n    \"image\": [\n        \"https://cdn-assets.stauff.com/images/stauff_clamps/l/Clamp_Body_PP.jpg\"\n    ],\n    \"offers\": {\n        \"@type\": \"Offer\",\n        \"price\": 1.51,\n        \"priceCurrency\": \"EUR\",\n        \"availability\": \"InStock\",\n        \"hasMerchantReturnPolicy\": {\n            \"@type\": \"MerchantReturnPolicy\",\n            \"returnPolicyCategory\": \"MerchantReturnNotPermitted\"\n        }\n    }\n}"
+  ],
+  "text": "432-PP | STAUFF \n\n             \n\n                 \n     \n\n             \n     \n          \n     \n     \n\n\n        \n            \n          \n         \n             We have a STAUFF sales unit in your region. \n             \n                Would you like to visit www.stauffusa.com to see local offers and services?\n             \n             \n                 \n                     No, stay. \n                 \n                 \n                     Yes, change. \n                 \n             \n         \n     \n \n                        \n                   \n                    EN\n                  \n                    DE\n                                         \n                                    Products and Services\n                                               \n                                            Online Shop\n                                             \n                                    About STAUFF\n                                               \n                                            STAUFF Blog\n                                             \n                                    News\n                                              \n                                    Help Centre\n                                                     \n                        Back\n                            \n                            Products and Services\n                            \n                                    STAUFF Offering\n                                              \n                                    Industries and Application\n                                              \n                                    Digital Resources\n                                                     \n                        Back\n                            \n                            STAUFF Offering\n                             \n                                            Components\n                                              \n                                            Systems\n                                              \n                                            Services\n                                              \n                                            STAUFF: Now\n                                                     \n                        Back\n                            \n                            Industries and Application\n                             \n                                            Mobile Applications\n                                              \n                                            Industrial Applications\n                                              \n                                            Marine Applications\n                                              \n                                            Oil and Gas Applications\n                                              \n                                            Data Centres\n                                              \n                                            Technical Retail\n                                                     \n                        Back\n                            \n                            Digital Resources\n                             \n                                            Product Catalogues\n                                              \n                                            Product Documents\n                                              \n                                            Product Videos\n                                              \n                                            Online CAD Database\n                                              \n                                            Online Filter Interchange\n                                              \n                                            Online Filter Calculator\n                                                      \n                        Back\n                            \n                            About STAUFF\n                            \n                                    STAUFF Germany\n                                              \n                                    STAUFF Global\n                                               \n                                            Compliance\n                                             \n                                    Careers (in German only)\n                                                     \n                        Back\n                            \n                            STAUFF Germany\n                             \n                                            Management\n                                              \n                                            Facts and Figures\n                                              \n                                            Corporate Policies\n                                              \n                                            Locations in Deutschland\n                                              \n                                            Virtual 360\u00b0 Plant Tour\n                                              \n                                            Sustainability at STAUFF\n                                              \n                                            Company Approvals\n                                              \n                                            Terms, Conditions and Guidelines\n                                                     \n                        Back\n                            \n                            STAUFF Global\n                             \n                                            Vision, Mission and Values\n                                              \n                                            Corporate Profile\n                                              \n                                            Management\n                                              \n                                            Facts and Figures\n                                              \n                                            Global Locations\n                                              \n                                            LUKAD Holding\n                                                     \n                        Back\n                            \n                            Careers (in German only)\n                             \n                                            Job Offers\n                                              \n                                            Job Vacancies for Professionals\n                                              \n                                            Job Vacancies for Career Starters\n                                              \n                                            Job Vacancies for Students\n                                              \n                                            Vocational Training at STAUFF\n                                              \n                                            Job and Career Fairs\n                                                      \n                        Back\n                            \n                            News\n                            \n                                    News\n                                              \n                                    Events\n                                              \n                                    Press\n                                               \n                                            STAUFF Newsletters\n                                                    \n                        Back\n                            \n                            News\n                             \n                                            Shop Functionalities\n                                              \n                                            Company News\n                                              \n                                            Product News\n                                              \n                                            Product Spotlight\n                                                     \n                        Back\n                            \n                            Events\n                             \n                                            Event Calendar\n                                              \n                                            STAUFF Liner\n                                                     \n                        Back\n                            \n                            Press\n                             \n                                            Published Articles\n                                              \n                                            Press Contact / Media Enquiries\n                                                      \n                        Back\n                            \n                            Help Centre\n                            \n                                    Direct Contact\n                                              \n                                    Locations\n                                              \n                                    Self-Service\n                                                     \n                        Back\n                            \n                            Direct Contact\n                             \n                                            Live Chat\n                                              \n                                            Contact Form\n                                                     \n                        Back\n                            \n                            Locations\n                             \n                                            Locations in Germany\n                                              \n                                            Global Locations\n                                              \n                                            Find your STAUFF Partner\n                                                     \n                        Back\n                            \n                            Self-Service\n                             \n                                            Product Return\n                                              \n                                            FAQ\n                                              \n                                            Shop Guides\n                                                     \n    \n        \n    \n        \n                                                                                                         \n                    EN\n                  \n                    DE\n                                     Register & Login                                                       Login to your account      E-Mail     Password                               Remember me      \n                    Forgot your password?\n                        \n                                                                Login\n                                                                     No Account? Register now!  \n                            Unlock exclusive features and enjoy a tailored browsing experience by logging in to your account.\n                          \n                            Register\n                          \u044b\n                        \n                 \n                                        Quick Order\n                                       \n                                    Upload up to 300 products as an Excel or CSV file and add them to the shopping basket with one click. Your desired delivery date will be taken into account.\n                                             \n                                        Orders & Deliveries\n                                       \n                                    View details on orders, shipping status, methods, tracking numbers, and invoices via bulk upload - and even edit individual items there. Available for companies with a customer number and linked account.\n                                             \n                                        Enquiries\n                                       \n                                    Request products currently unavailable and even inquire about individual pricing using this method. Attach additional information, like technical drawings, or provide your order number for seamless processing.\n                                             \n                Your features\n                        \n                                            Quick Order\n                                           \n                                        Upload up to 300 products as an Excel or CSV file and add them to the shopping basket with one click. Your desired delivery date will be taken into account.\n                                                 \n                                            Orders & Deliveries\n                                           \n                                        View details on orders, shipping status, methods, tracking numbers, and invoices via bulk upload - and even edit individual items there. Available for companies with a customer number and linked account.\n                                                 \n                                            Enquiries\n                                           \n                                        Request products currently unavailable and even inquire about individual pricing using this method. Attach additional information, like technical drawings, or provide your order number for seamless processing.\n                                                                                 Register & Login                                                   Products and Services              STAUFF Offering              Components      Systems      Services      STAUFF: Now          Industries and Applications              Mobile Applications      Industrial Applications      Marine Applications      Oil and Gas Applications      Data Centres      Technical Retail          Digital Resources              Product Documents      Product Videos      Online CAD Database      Online  Filter Interchange      Online Filter Calculator           Rapid Online Quoting of STAUFF Special Clamps in Small Quantities          Online Shop               Product Spotlight: Manual Tube Benders          About STAUFF              STAUFF Germany              Management      Facts and Figures      Corporate Policies      Locations in Germany      Virtual 360\u00b0 Plant Tour      Sustainability at STAUFF      Company Approvals      Terms, Conditions and Guidelines          STAUFF Global              Vision, Mission and Values      Corporate Profile      Management      Facts and Figures      Global Locations      LUKAD Holding          Compliance              STAUFF Code of Conduct      Submit Compliance Case          Careers (in German only)              Job Vacancies for Professionals      Job Vacancies for Career Starters      Job Vacancies for Students      Vocational Training at STAUFF      Job and Career Fairs              STAUFF Blog              STAUFF Basics      STAUFF Evolve      STAUFF Insight      STAUFF People          News              News              Company News      Product News      Product Spotlight      Shop Functionalities          Events              Event Calendar      STAUFF Liner          Press              Published Articles      Press Contact / Media Enquiries           STAUFF Newsletters          Help Centre              Direct Contact              Live Chat      Contact Form          Locations              Locations in Germany      Global Locations      Find your STAUFF Partner          Self-Service              Repair, Service and Calibration      Frequently Asked Questions (FAQ)      Shop Guides           Live Chat           \n\n                             \n         \n                            \n                \n                 \n      \n           \n \n          / \n     \n    \n            \n       Clamp Bodies (Standard Series)   \n    \n                                                            \n                    \n        \n        \n     \n\n                         \n     \n\n                        \n             \n     \n         \n             \n\n                \n         \n          \n                     \n                                     \n                     Images for illustration purposes only \n                             \n        \n                     \n                                     \n                             \n             \n\n    \n    \n         \n         \n                             \n                     \n     \n \n\n    \n     \n\n                \n      \n\n                \n                 \n                    \n                 \n          \n         Clamp Body Size 4 \u00d832mm\nStandard Series\nPolypropylene\nProfiled, with Initial Tension\nDIN 3015 \n         \n              \n            \n           \n \n              \n         \n     \n \n    \n     432-PP \n\n     STAUFF Material No. 1130009355 \n\n    \n    \n          \n         \n            \n           \n \n            View Technical Details\n         \n     \n \n\n    \n        \n    \n    \n        \n                             \n                                     \n                     \n                         \n                            \n             \n                    \n     \n                     \n                Quantity in  pieces\n             \n             \n \n                         \n\n                         \n                             \n                                \n         \n    \n     \n         \n            \n           \n \n         \n                     \n        \n         \n            \n           \n \n         \n     \n\n    \n \n                             \n                         \n\n                         \n                            \n             \n                    \n     \n                     \n                Quantity in  pieces\n             \n             \n \n                         \n\n                         \n                            \n                 \n          \n         \n            \n           \n \n         \n     \n \n\n         \n             \n                                    Check pricing and stock availability\n                \n                \n           \n \n             \n         \n    \n \n                         \n\n                         \n                         \n                     \n                 \n            \n             \n                 \n                                                                                     \n                            \n         \n        We have released a new feature in your account. Find out more about it in the introduction     \n\n    '>     \n             \n \n                         \n                                        \n     \n    \n                                    \n                                    \n    \n    \n     \n         \n                                             List Price \n                     \n\n         \n\n                                             \n                     \n                        \u20ac1.51\n                     \n                 \n\n                                                                            \n                     \n                        per piece\n                     \n          \n         Shipping from \u20ac7.99  / plus taxes\n     \n \n                     \n     \n \n                 \n             \n\n                                                                                                                                                                    \n                \n                \n                              \n                             \n                                \n           \n \n\n                                Add to Cart\n                             \n                         \n                     \n                             \n         \n    \n    \n                  \n            \n           \n \n\n            Add to Enquiry List\n         \n     \n\n             \n             \n                \n              \n         \n             \n                 \n                    \n           \n \n                    Add to Project List\n                 \n             \n                     \n         \n     \n \n\n                \n                  \n             \n                \n           \n \n                Add to Enquiry List\n             \n         \n     \n             \n         \n     \n\n                                             \n                            You have a regular demand for pipework equipment and hydraulic components and you are looking for individual pricing for our product range, please  contact  STAUFF.  \n                         \n                                     \n             \n         \n     \n\n    \n     \n        \n          \n                         \n                     \n                        Technical Details\n                     \n                 \n\n                \n                                 \n                     \n\n                    \n             \n            \n          \n                     \n             \n\n     \n         \n                            STAUFF Online Page-Flip Content\n                     \n         \n                            Navigate and search content, forward via email, print, and download in PDF format\n                     \n\n         \n             \n                                    Open STAUFF Online Page-Flip Content\n                \n                \n           \n \n             \n\n             \n                Open in New Tab\n\n                \n           \n \n             \n\n                              \n                 \n                    Download PDF\n\n                    \n           \n \n                    \n           \n \n                 \n                     \n\n     \n\n     \n         \n\n             \n                \n           \n \n             \n                     \n     \n \n     \n\n                    \n         \n                    \n                \n                                        \n    \n    \n                                    \n        \n        \n     \n        \n                              \n                 \n                     \n                         \n                             Standard \n                         \n\n                         \n                             DIN 3015-1 \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             STAUFF Series \n                         \n\n                         \n                             Standard Series \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             STAUFF Size \n                         \n\n                         \n                             Group 4 (DIN 3015 Size 4) \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Product Type \n                         \n\n                         \n                             Clamp Body \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Installation of Pipes \n                         \n\n                         \n                             yes \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Installation of Hoses \n                         \n\n                         \n                             no \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Installation of Cables \n                         \n\n                         \n                             no \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             fixed installation of line \n                         \n\n                         \n                             yes \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             sliding installation of line \n                         \n\n                         \n                             no \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Vibration Reducing \n                         \n\n                         \n                             low \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Tension Clearance \n                         \n\n                         \n                             yes \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Inside Surface \n                         \n\n                         \n                             Profiled \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             for Diameter (mm) \n                         \n\n                         \n                             32 \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Material (Clamp Body) \n                         \n\n                         \n                             PP Polypropylene \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             colour (clamp body) \n                         \n\n                         \n                             green \n                         \n                     \n                 \n             \n             \n\n        \n                              \n                 \n                     \n                         \n                             Gross Weight \n                         \n\n                         \n                             0.024 kg \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Country of Origin \n                         \n\n                         \n                             Germany \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Customs tariff number \n                         \n\n                         \n                             39269097 \n                         \n                     \n                 \n             \n                                 \n                 \n                     \n                         \n                             Packaging Unit \n                         \n\n                         \n                             25 pieces \n                         \n                     \n                 \n             \n             \n     \n \n                 \n\n                \n                            \n \n     \n    \n     \n        \n             \n\n    \n        \n    \n                                                        \n                    \n    \n      \n\n                    \n                        \n                    \n        \n    \n     \n\n                    \n\n\n            \n            \n      \n\n        \n      \n    \n            \n              STAUFF Germany   Change region    Follow us  on Social Media                         \u00a9 2026 STAUFF      Legal Information \n              Refund and Cancellation Policy    STAUFF Code of Conduct    Submit Compliance Case          Quick Links \n              STAUFF Offering    Industries and Applications    STAUFF: Now    Product Documents    Online CAD Database    Further digital resources        Company \n              News    Newsletters    STAUFF Blog    Careers at STAUFF        Help-Centre \n              Live Chat    Contact Form    Locations in Germany    Global Locations    FAQ                    Follow us  on Social Media                         \u00a9 2026 STAUFF     Legal Notice  General Terms & Conditions  Privacy Statement               \n    \n            \n                                                   Edit                             Menu           Close     Reset     Check           Spinner           Filters                    Cart                                                                                                                                                    -->                                    Catalog    \n    \n            \n         \n            \n      \n     \n    \n\n        \n      \n\n          \n\n\n        \n          Chat"
+}
