@@ -74,7 +74,7 @@ Unresolved: measured site dimensions/travel/torque, old tube condition and clamp
 
 ## Rev G catalog hardware and measured pulley — 2026-09-12
 
-Git tag: `rev-g-catalog-fit`; branch: `codex/catalog-hardware-rev-g`.
+Geometry milestone: `rev-g-catalog-fit`; byte-preserved vendor archive: `rev-g-catalog-fit-exact`; branch: `codex/catalog-hardware-rev-g`. The archive follow-up disables line-ending normalization for original supplier CAD so its stored SHA-256 hashes survive checkout.
 
 Applies the user's confirmed 86 mm housing circumference, corrected 7/8-inch (22.225 mm) pulley width, 1/4–3/8-inch groove opening, and 395 mm circumference measured about 1–2 mm inside the lip. Assuming that offset is radial, the outer diameter is 127.73–129.73 mm; midpoint modeled. The 1-inch Stealth tire spans the outer rims instead of entering the groove.
 
