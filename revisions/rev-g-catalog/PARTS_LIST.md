@@ -6,13 +6,13 @@ The motor module uses purchased parts only: no metal cutting/drilling, custom sh
 
 These are economical documented candidates, not a claim of the lowest delivered price. The motor is a RobotShop marketplace item fulfilled by E-S Motor; do not assume RobotShop free shipping covers it. Most mechanics share one ServoCity order; wheel and Nub share one AndyMark order. Compare clamp freight with a local equivalent meeting the stated band range/width. Do not spend more merely to reach free-shipping thresholds. Listed electrical miscellaneous/box prices are allowances, not exact completed baskets.
 
-**Ordering hold points:** peak rope pull is still unknown; the spring's required tension and band grip are unproven; the broad tire must seat on the real rims without walking off; actual end-limit positions/frame screws and guard/catch are not finalized. Buy the trial wheel/mount components knowing this is a bench-fit revision. Do not treat the complete list as installation-ready.
+**Ordering hold points:** rope pull is estimated at 5 lbf, with its actual peak unmeasured; the spring's required tension and band grip are unproven; the broad tire must seat on the real rims without walking off; actual end-limit positions/frame screws and guard/catch are not finalized. Buy the trial wheel/mount components knowing this is a bench-fit revision. Do not treat the complete list as installation-ready.
 
 ## Drive — $165.59
 
 | ID / part | Need / buy | SKU | Pack price / total | Fit note |
 |---|---|---|---|---|
-| M01 · [GM37 12 V 30 rpm gearmotor with encoder](https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-30rpm) | 1 / 1 × 1 | 37SG-3530-168.75K-EN 12V | $15.58 / **$15.58** | 6 mm shaft; 37 mm gearbox; 7 mm shaft offset. Envelope modeled. Torque and wire exit still require confirmation on actual motor; encoder unused. |
+| M01 · [GM37 12 V 18.5 rpm gearmotor with encoder](https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm) | 1 / 1 × 1 | 37SG-3530-270K-EN 12V | $15.58 / **$15.58** | 6 x 21.5 mm shaft; 37 x 26.5 mm gearbox, same modeled envelope. Supplier rated 14 rpm / 1.353 Nm / 0.48 A; stall 1.6 A. Selected for estimated 5 lbf pull, about 2.2x rated torque reserve. Family shaft offset 7 mm retained; actual wire exit/traction need trial; encoder unused. |
 | M02 · [2 inch black 60A Stealth wheel](https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924) | 1 / 1 × 1 | am-3156_blk | $7.20 / **$7.20** | Choose BLACK, 2 inch, 8 mm Nub bore. Width 25.4 mm spans 22.225 mm pulley rims. It does not enter the groove. Traction/contact remain a bench test. |
 | M03 · [6 mm D-bore single-boss HD Nub](https://andymark.com/products/hd-nubs) | 1 / 1 × 1 | am-4308 | $2.00 / **$2.00** | Correct 16 mm bolt-circle wheel adapter. Includes its set screw; do not substitute a 16 mm square-pattern hub. |
 | M04 · [96 mm full-height U-channel](https://www.servocity.com/1120-series-u-channel-3-hole-96mm-length/) | 1 / 1 × 1 | 1120-0003-0096 | $6.99 / **$6.99** | Fixed to tube using two bands; channel open downward. |

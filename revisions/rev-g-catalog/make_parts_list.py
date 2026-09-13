@@ -5,7 +5,7 @@ ROOT=Path(__file__).resolve().parent;PROJECT=ROOT.parents[1];rows=[]
 def add(id,group,part,sku,qty,pack,price,url,note,basis='Catalog USD, checked 2026-09-12'):
  rows.append(dict(id=id,group=group,part=part,sku=sku,quantity_needed=qty,quantity_per_pack=pack,packs_to_buy=math.ceil(qty/pack),price_per_pack_usd=price,line_total_usd=round(math.ceil(qty/pack)*price,2),url=url,fit_note=note,price_basis=basis))
 def sc(slug):return json.loads((ROOT/'research'/(slug+'.json')).read_text())['url']
-add('M01','Drive','GM37 12 V 30 rpm gearmotor with encoder','37SG-3530-168.75K-EN 12V',1,1,15.58,'https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-30rpm','6 mm shaft; 37 mm gearbox; 7 mm shaft offset. Envelope modeled. Torque and wire exit still require confirmation on actual motor; encoder unused.')
+add('M01','Drive','GM37 12 V 18.5 rpm gearmotor with encoder','37SG-3530-270K-EN 12V',1,1,15.58,'https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm','6 x 21.5 mm shaft; 37 x 26.5 mm gearbox, same modeled envelope. Supplier rated 14 rpm / 1.353 Nm / 0.48 A; stall 1.6 A. Selected for estimated 5 lbf pull, about 2.2x rated torque reserve. Family shaft offset 7 mm retained; actual wire exit/traction need trial; encoder unused.')
 add('M02','Drive','2 inch black 60A Stealth wheel','am-3156_blk',1,1,7.20,'https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924','Choose BLACK, 2 inch, 8 mm Nub bore. Width 25.4 mm spans 22.225 mm pulley rims. It does not enter the groove. Traction/contact remain a bench test.')
 add('M03','Drive','6 mm D-bore single-boss HD Nub','am-4308',1,1,2.00,sc('nub'),'Correct 16 mm bolt-circle wheel adapter. Includes its set screw; do not substitute a 16 mm square-pattern hub.')
 for r in [
@@ -60,7 +60,7 @@ The motor module uses purchased parts only: no metal cutting/drilling, custom sh
 
 These are economical documented candidates, not a claim of the lowest delivered price. The motor is a RobotShop marketplace item fulfilled by E-S Motor; do not assume RobotShop free shipping covers it. Most mechanics share one ServoCity order; wheel and Nub share one AndyMark order. Compare clamp freight with a local equivalent meeting the stated band range/width. Do not spend more merely to reach free-shipping thresholds. Listed electrical miscellaneous/box prices are allowances, not exact completed baskets.
 
-**Ordering hold points:** peak rope pull is still unknown; the spring's required tension and band grip are unproven; the broad tire must seat on the real rims without walking off; actual end-limit positions/frame screws and guard/catch are not finalized. Buy the trial wheel/mount components knowing this is a bench-fit revision. Do not treat the complete list as installation-ready.
+**Ordering hold points:** rope pull is estimated at 5 lbf, with its actual peak unmeasured; the spring's required tension and band grip are unproven; the broad tire must seat on the real rims without walking off; actual end-limit positions/frame screws and guard/catch are not finalized. Buy the trial wheel/mount components knowing this is a bench-fit revision. Do not treat the complete list as installation-ready.
 
 '''
 for g in sums:

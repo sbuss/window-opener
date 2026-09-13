@@ -62,7 +62,7 @@ for z in (-96,-88):
  for x in (-16,16):mv('Spacer_'+str(-z)+'_'+str(x).replace('-','m'),ring(3,2,10,x,FLOOR,z,V(0,1,0)),sku='1502-0006-0100')
 motor=cyl(18.5,26.5,0,CY+7,-104.5).fuse(cyl(17.5,33,0,CY+7,-137.5)).fuse(cyl(17,14,0,CY+7,-151.5))
 motor=motor.fuse(ring(6,3,2,0,CY,-78))
-mv('GM37_motor_envelope',motor,color=dark,sku='37SG-3530-168.75K-EN',note='Supplier dimensions and 7 mm eccentric shaft; simplified motor/encoder/wire envelope, not vendor STEP. Encoder region conservatively 14 mm.')
+mv('GM37_motor_envelope',motor,color=dark,sku='37SG-3530-270K-EN 12V',note='Supplier dimensions and 7 mm eccentric shaft; simplified motor/encoder/wire envelope, not vendor STEP. Encoder region conservatively 14 mm.')
 ms=cyl(3,21.5,0,CY,-78).cut(box(-4,CY+2.5,-66,8,2,10))
 mv('GM37_output_shaft',ms,color=metal,sku='included with motor')
 # Matched six-millimetre transmission, wheel between two purchased bearing posts.

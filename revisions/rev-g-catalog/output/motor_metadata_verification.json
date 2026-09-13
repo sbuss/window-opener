@@ -1,0 +1,12 @@
+{
+  "change": "CatalogSKU only; original CAD archive retained except Document.xml catalog text",
+  "previous_sku": "37SG-3530-168.75K-EN",
+  "selected_sku": "37SG-3530-270K-EN 12V",
+  "unchanged_archive_entries": 242,
+  "native_shape_payloads_unchanged": 226,
+  "all_shape_payload_sha256_identical": true,
+  "step_unchanged": true,
+  "existing_geometry_checks": "output/verification.json remains applicable to identical stored shapes",
+  "native_reopened": true,
+  "native_valid_shapes": 113
+}

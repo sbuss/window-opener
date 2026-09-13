@@ -1,0 +1,15 @@
+{
+  "basis": "Subjective user estimate; 2x load allowance and 90% efficiency are design assumptions.",
+  "rope_pull_estimate_lbf": 5,
+  "rope_pull_estimate_N": 22.2411080763025,
+  "required_motor_torque_Nm": 0.613065627720292,
+  "chosen_allowance_lbf": 10,
+  "required_with_allowance_Nm": 1.226131255440584,
+  "selected_rated_torque_Nm": 1.3533177,
+  "selected_torque_reserve_ratio": 2.207459754402418,
+  "previous_torque_reserve_ratio": 1.3820617592780355,
+  "selected_rated_pulley_rpm": 5.52463849148678,
+  "seconds_for_12_pulley_turns_at_rated_speed": 130.32526944694894,
+  "bom_rows_arithmetic_checked": 39,
+  "limits": "No proven traction, spring preload, clamp/hinge/old-mechanism rating, thermal duty or installed jam cutoff. Actual rope radius and peak force remain unmeasured."
+}
