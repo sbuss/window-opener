@@ -1,0 +1,23 @@
+{
+  "url": "https://www.nvent.com/en-us/caddy/products/efs454005",
+  "checked": "2026-09-13",
+  "supplier_claims": {
+    "catalog_number": "454005",
+    "pipe_OD_range_inches": [
+      1.024,
+      1.102
+    ],
+    "mounting_thread": "3/8 inch welded cap nut",
+    "lining": "EPDM",
+    "application": "suspension of stationary non-insulated pipe"
+  },
+  "cad_assumptions_not_published_dimensions": {
+    "band_width_mm": 20,
+    "liner_radial_thickness_mm": 2.5,
+    "steel_radial_thickness_mm": 1.5,
+    "nut_face_radius_from_pipe_axis_mm": 35,
+    "nut_base_radius_mm": 19,
+    "closing_lug_centres_radius_mm": 24
+  },
+  "limitations": "Pipe fit range supports the measured 27.375 mm diameter. Body shape and nut thread depth need the actual drawing/part. Suspension rating is not torsional grip or a motor-mount rating."
+}

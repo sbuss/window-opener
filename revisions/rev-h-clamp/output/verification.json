@@ -1,0 +1,143 @@
+{
+  "status": "Direct-clamp packaging study. Clamp bodies and rod ends are dimensioned candidate envelopes; actual boss depth/outline, threads and pin retention require confirmation. Not an order-ready revision.",
+  "engagement_deg": 10.425058829782323,
+  "clamp_boss_radius_assumed_mm": 35,
+  "interface_checks": [
+    {
+      "name": "Motor_M4_96_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Motor_M4_96_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Motor_M4_88_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Motor_M4_88_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_m24_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_m24_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_24_m16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Bearing_M4_24_16",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_104",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_80",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Pivot_mount_M4_72_False",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Pivot_mount_M4_72_True",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_48",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Plate_M4_32",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Pivot_mount_M4_40_False",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Pivot_mount_M4_40_True",
+      "channel_hole_overlap_mm3": 0.0
+    },
+    {
+      "name": "Moving_spring_M4_anchor",
+      "channel_hole_overlap_mm3": 0.0
+    }
+  ],
+  "collisions": [
+    {
+      "a": "Stealth_tire",
+      "b": "Existing_pulley",
+      "volume": 3.775
+    }
+  ],
+  "rim_overhang_mm": 1.5874999999999986,
+  "native_shape_count": 102,
+  "spring_span_mm": 64.36984706846,
+  "spring_release_span_mm": 75.4899409712801,
+  "export_check": {
+    "native_shapes": 102,
+    "native_all_valid": true,
+    "step_valid": true,
+    "step_solids": 249,
+    "native_solids": 249,
+    "volume_difference_mm3": 0.985734417103231,
+    "volume_relative_difference": 2.6740350163379057e-07,
+    "max_solid_centroid_shift_mm": 8.96008420101002e-06,
+    "largest_solid_differences": [
+      {
+        "part": "Threaded_pivot_eye_40",
+        "centroid_delta_mm": 8.96008420101002e-06,
+        "volume_delta_mm3": 0.0022307011313387193,
+        "volume_relative": 3.1205561065545687e-07
+      },
+      {
+        "part": "Threaded_pivot_eye_72",
+        "centroid_delta_mm": 8.959917607389876e-06,
+        "volume_delta_mm3": 0.0022306673163257074,
+        "volume_relative": 3.120508802235859e-07
+      },
+      {
+        "part": "HD_Nub_1",
+        "centroid_delta_mm": 5.716653086844488e-06,
+        "volume_delta_mm3": 0.00034534561802956887,
+        "volume_relative": 4.397017271535868e-06
+      },
+      {
+        "part": "Stealth_hub",
+        "centroid_delta_mm": 9.780405877666467e-08,
+        "volume_delta_mm3": 0.00025174895927193575,
+        "volume_relative": 1.0640845797363982e-08
+      },
+      {
+        "part": "Fixed_spring_eye",
+        "centroid_delta_mm": 8.090399855524268e-08,
+        "volume_delta_mm3": 7.210794956336031e-05,
+        "volume_relative": 1.3323422741672484e-08
+      }
+    ]
+  },
+  "release_collisions": [],
+  "release_samples": 9,
+  "site_collisions": [],
+  "combined_site_poses": 90,
+  "analytic_axis_max_error_mm": 7.105427357601002e-15,
+  "unintended_nominal_collisions": [],
+  "fastener_heads": {
+    "heads_checked": 18,
+    "collisions": [],
+    "release_samples": 9,
+    "release_fastener_collisions": []
+  },
+  "sampled_clearance_pass": true,
+  "catalog_fit_complete": false,
+  "check_scope": "Native/STEP integrity, hole probes, nine spring-release positions and 90 combined poses against estimated site/linkage. The clamp outline/boss and rod-end/pin/anchor hardware are candidate envelopes; thread depth, retention, spring eye assembly and physical loads are not validated. This is a packaging study, not a catalog fit release."
+}

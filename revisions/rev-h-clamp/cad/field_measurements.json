@@ -1,0 +1,22 @@
+{
+  "units": "mm unless stated",
+  "housing_circumference": 86,
+  "pulley_overall_width": 22.225,
+  "pulley_overall_width_inches": 0.875,
+  "pulley_groove_opening_range": [
+    6.35,
+    9.525
+  ],
+  "pulley_groove_depth_upper_bound": 12.7,
+  "circumference_at_tape_path": 395,
+  "tape_path_below_outer_lip_reported": [
+    1,
+    2
+  ],
+  "lip_offset_interpretation": "Radial depth assumed; photos do not establish the precise measurement path.",
+  "supersedes": "Earlier 1.875 inch pulley-width report was an offset ruler reading. User explicitly confirmed 0.875 inch.",
+  "source": "/Users/sbuss/Downloads/Photos-1-001 (3)/",
+  "status": "User dimensions and subjective 5 lbf pull estimate; not a calibrated inspection. Groove profile, rim round-over, runout, peak pull force and endpoint poses still unmeasured.",
+  "rope_pull_estimate_lbf": 5,
+  "rope_pull_estimate_basis": "User: I think like 5lb. Subjective estimate; no force scale used and peak across travel not measured."
+}

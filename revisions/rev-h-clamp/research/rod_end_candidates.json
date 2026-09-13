@@ -1,0 +1,23 @@
+{
+  "checked": "2026-09-13",
+  "source": "https://www.mcmaster.com/products/rod-ends/shank-thread-size~3-8-16/",
+  "pivot": {
+    "sku": "6066K14",
+    "thread": "3/8-16 RH",
+    "centre_to_end_mm": 76.2,
+    "thread_length_mm": 38.1,
+    "bore_mm": 9.525,
+    "outer_width_mm": 19.05,
+    "thickness_mm": 11.1125
+  },
+  "spring_anchor": {
+    "sku": "2434K556",
+    "thread": "3/8-16 RH",
+    "centre_to_end_mm": 50.8,
+    "bore_mm": 9.525,
+    "outer_width_mm": 20.6375,
+    "thickness_mm": 9.525
+  },
+  "prices": null,
+  "geometry_status": "Dimensioned envelopes from catalog table; head/shank transition, tolerance and thread root geometry not modeled. No cutting of stock rod ends is intended."
+}

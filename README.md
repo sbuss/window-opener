@@ -1,6 +1,8 @@
 # Transom window motorization
 
-Current revision: **[Rev G — catalog hardware](revisions/rev-g-catalog/README.md)**. Uses the corrected **7/8-inch pulley width**, a stock 60A Stealth wheel and purchased housing-mounted motor hardware. Start with the [motion review](revisions/rev-g-catalog/output/motion_review.html), [linked parts list](revisions/rev-g-catalog/output/parts_review.html), and [FreeCAD assembly](revisions/rev-g-catalog/cad/transom_catalog_rev_g.FCStd).
+Latest design study: **[Rev H — smaller clamp-mounted pivot](revisions/rev-h-clamp/README.md)**. Removes the fixed U-channel; the new clamp/rod-end connections still need catalog fit confirmation. Open the [comparison](revisions/rev-h-clamp/output/comparison.png) or [interactive model](revisions/rev-h-clamp/output/motion_review.html).
+
+Preserved catalog baseline: **[Rev G — catalog hardware](revisions/rev-g-catalog/README.md)**. Uses the corrected **7/8-inch pulley width**, a stock 60A Stealth wheel and purchased housing-mounted motor hardware. Start with the [motion review](revisions/rev-g-catalog/output/motion_review.html), [linked parts list](revisions/rev-g-catalog/output/parts_review.html), and [FreeCAD assembly](revisions/rev-g-catalog/cad/transom_catalog_rev_g.FCStd).
 
 Rev G drive-module pack cost is $165.59; with endpoint mounts/basic electrical parts and allowances, $241.90 before freight/tax. This is a bench-fit candidate: physical grip/load/endpoints and motor-protection firmware remain unresolved. See [milestone checks](VERSION_HISTORY.md). Earlier models are preserved.
 
