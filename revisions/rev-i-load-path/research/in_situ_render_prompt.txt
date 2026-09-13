@@ -1,0 +1,22 @@
+Use case: compositing / product-mockup.
+Create ONE photorealistic in-situ visualization of the CURRENT Rev I transom-window motor assembly installed in this user's real sunroom.
+
+INPUT ROLES:
+1. PXL_20260912_182236640.jpg is the edit target / real installation photograph. Preserve this sunroom's old transom mechanism, silver aluminum roof/window frames, glass and screen, blue painted ceiling, perspective and daylight. Use a moderately closer crop around the mechanism while keeping enough surrounding frame/glass/blue ceiling to show the installation.
+2. catalog_overview.png is the exact current CAD assembly reference (perspective and end view of the SAME assembly). The old large grey disk represents the existing weathered pulley already in the photograph: DO NOT add a second large pulley. The new black tire is the small wheel beneath it.
+3. comparison.png is supporting geometry reference: use ONLY the RIGHT HAND Rev I assembly; the pulley is hidden there to expose the three housing clamps and wider hinge spacing.
+
+Install the new assembly below the old capped worm/screw housing, on the capped-tube side of the existing pulley. Preserve the original housing swivel, old upper carrier bracket, straight threaded screw toward the right-hand linkage, crank and long transverse output shaft. The screw must remain straight and coaxial with the old tube through the pulley; no kink, no new pivot at the pulley face.
+
+Match the reference mechanism, do not invent a different machine:
+- Exactly three small split metal pipe clamps around the old cylindrical housing, between the original housing swivel and the pulley. Two have threaded rod-end eyes supporting a common straight hinge shaft parallel to the housing/pulley axis; the third is the fixed extension-spring anchor.
+- A slim stock perforated low-side aluminum U-channel tray below the housing carries one compact black cylindrical 12V gearmotor toward the capped end, its silver gearbox, ONE circular motor clamping mount, the short flexible shaft coupling, and a straight roller shaft supported in TWO silver bearing posts.
+- A black solid-rubber tire immediately BELOW the old pulley touches the bottom OUTER RIMS, spanning both lips. The new tire is 50.8mm diameter and25.4mm wide; the old pulley is approximately129mm diameter and22.2mm wide. New tire diameter is about39% of the old pulley diameter. Parallel shafts; tire face follows the same perspective as the old pulley.
+- Two small square thick metal blocks and clamping mounts at wider64mm spacing support the tray's common hinge shaft. Show the long but slim stock shaft, one front retaining collar, stock screws and jam nuts, exactly as Rev I.
+- One extension spring pulls the tray toward the pulley from the opposite side of the hinge. It connects to the THIRD pipe clamp, not to the roof or screw.
+- 192mm long tray, old tube27.4mm diameter, motor37mm diameter. Preserve the realistic proportions; no oversized motor or bulky enclosure. All hardware looks like off-the-shelf bolt-together components, no custom welded supports.
+- All new metal is understated clear-anodized aluminum or zinc-plated silver steel with believable highlights and fasteners. The CAD's orange color indicates candidate geometry, NOT orange paint: render those parts silver metal.
+- Retain authentic wear on the old mechanism, with fresh satin exposed metal on the new assembly.
+Remove the manual hanging rope from the old pulley because it would occupy the new tire contact path; the user authorized its removal. Do not remove or alter the original structural linkage or supporting frame. No electrical control box, no invented sensors, no extra fastenings into glass, no unsupported floating pieces.
+Match daylight, ambient occlusion, contact shadows and camera perspective. Keep the motor/tire assembly in sharp focus. Show enough of the old tube and right-hand threaded screw linkage to understand the placement.
+No diagrams, no labels, no dimensions, no title, no text, no watermark. This is an appearance concept based on CAD, not a technical drawing.

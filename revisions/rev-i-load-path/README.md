@@ -8,6 +8,8 @@ The hinge-support spacing increases from **32 to 64 mm**, with the rear support 
 - [Stock mechanical parts list](PARTS_LIST.md) and [CSV](parts_list.csv)
 - [Before / after CAD image](output/comparison.png)
 - [Load comparison diagram](output/load_paths.png)
+- [In-situ CAD view](output/in_situ_cad.png), with the modeled surrounding carrier, roof rail and linkage
+- [Sunroom appearance mockup](output/in_situ_photo_concept.png) — generated illustration; bracket shapes and hinge details differ from CAD
 - [Native FreeCAD model](cad/transom_load_rev_i.FCStd), [STEP](cad/transom_load_rev_i.step), and [interactive motion review](output/motion_review.html)
 - [CAD checks](output/verification.json), [full-thickness mounting-hole checks](output/stock_block_verification.json), [stock provenance](research/stock_audit.json)
 - [Preserved Rev H](../rev-h-clamp/README.md)
@@ -25,6 +27,8 @@ All proposed metal parts are off the shelf: no cut shafts, drilled plates, fabri
 All **99 native shapes** and the **244 STEP solids** reopen as valid. Native/STEP solid centroid differences are below 0.00001 mm and aggregate volume difference is below one part per million. Fifteen hole probes and 16 M4 screw-head checks pass; eight complete mounting screws also clear both thick stock blocks and the channel. Nine hinge-release samples and 90 combined housing/release poses have no checked unintended collision against the estimated site, crank and screw. The 1,001 analytic screw-axis closure samples pass. Tire compression is the intentional overlap. Spring span is 65.39–76.79 mm.
 
 The root export-integrity check also passes. CAD-derived images and the force chart are visually inspected; the browser review's source and links are checked separately. These checks do not cover continuous collision clearance, real site endpoints, component tolerances, contact traction, threaded-eye wear/retention, clamp slip, whole-tray torsion, old tube/pivot strength, spring force, service catch/guard or implemented jam-protection controls.
+
+The in-situ CAD image is produced by `build_in_situ.py` from the committed mesh and the same linkage solver. Its roof rail is cropped for presentation and distant frame/glazing omitted; mechanical source geometry is unchanged. The separate photo mockup was made with the built-in image-generation tool using the user's sunroom photo and the Rev I CAD images. It gives an impression of exposed silver hardware in the room, but changes some bracket shapes and does not faithfully reproduce the separate hinge shaft. Use the CAD view for the mounting arrangement. Prompts are saved in `research/in_situ_render_prompt.txt` and `research/in_situ_correction_prompt.txt`; provenance and limits are in `output/in_situ_render_verification.json`.
 
 ## Reproduce
 

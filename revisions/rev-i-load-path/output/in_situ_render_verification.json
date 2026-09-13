@@ -1,0 +1,27 @@
+{
+  "source": "Committed Rev I model_data.json and Rev F kinematics solver",
+  "native_geometry_modified": false,
+  "crank_angle_deg": 18.0,
+  "housing_angle_deg": 4.945348622436723,
+  "dynamic_cylinders": "Same endpoint locations/radii as CAD, rendered without cosmetic screw threads",
+  "presentation_changes": [
+    "Roof rail cropped to z -250..240 mm",
+    "Adjacent far-frame members and glazing omitted",
+    "Candidate hardware rendered silver"
+  ],
+  "site_dimensions_verified": false,
+  "mesh_sha256": "598c621e92d4b593e7bf2793190d79e01ea7d4bee08af940376b08e84cac2e44",
+  "photo_concept": {
+    "method": "Built-in image_gen compositing; second iteration",
+    "reference_photo": "/Users/sbuss/Downloads/transom window opener/PXL_20260912_182236640.jpg",
+    "saved_image": "in_situ_photo_concept.png",
+    "sha256": "0133f601dd28b7a7d28a6276a0d63adc81249b0ef08c1a0aad2027d81d62cc7e",
+    "status": "Appearance only, not an accurate mechanical rendering",
+    "observed_departures": [
+      "Generated image replaces some threaded-eye supports with flat-looking straps",
+      "Separate offset hinge shaft and support blocks are not faithfully reproduced",
+      "Pipe-clamp placement is approximate"
+    ],
+    "authoritative_geometry": "transom_load_rev_i.FCStd; companion in_situ_cad.png is rendered from the actual model mesh"
+  }
+}
