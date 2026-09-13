@@ -41,9 +41,9 @@ new('I03','3/8-inch round shaft, 4 inches long','634208',1,1,4.19,
 new('I04','3/8-inch shaft clamping collar','2910-0001-0375',1,1,4.99,
  'https://www.servocity.com/aluminum-clamping-collar-3-8-bore/',
  'ONE front retaining collar; original supplier STEP includes screw. Two shaft clamps already grip shaft. Set collar clearance after checking free pivot motion.')
-new('I05','Split pipe clamp with 3/8-inch mounting nut','nVent CADDY 454005',3,1,None,
- 'https://www.nvent.com/en-us/caddy/products/efs454005',
- 'Published 1.024–1.102 inch diameter range includes 27.375 mm housing. Body/boss/thread depth and torsional grip UNVERIFIED. Platt quoted $6.01 each but zero stock; excluded from ready-to-buy subtotal.')
+new('I05','Split pipe clamp with 3/8-inch mounting nut','nVent CADDY 454005',3,1,4.40,
+ 'https://www.suppliesdepot.com/product/caddy-454005-1-inch-cts-split-ring-21',
+ 'Published 1.024–1.102 inch diameter range includes 27.375 mm housing. Body/boss/thread depth and torsional grip UNVERIFIED. $4.40 each is an indexed seller quote; page refresh and quantity-three stock were not confirmed. See alternate seller below.')
 new('I06','3/8-16 rod-end bolt, 3-inch eye-center length','McMaster 6066K14',2,1,None,
  'https://www.mcmaster.com/6066K14/',
  'Catalog envelope: 3/8-inch bore, 11.1125 mm eye thickness, 38.1 mm male thread length. About 9.92 mm modeled insertion into assumed clamp boss; female depth and running clearance pending.')
@@ -51,26 +51,35 @@ new('I07','3/8-16 rod-end bolt, 2-inch eye-center length','McMaster 2434K556',1,
  'https://www.mcmaster.com/2434K556/',
  'Fixed spring anchor. Catalog envelope; modeled insertion 13.33 mm into assumed boss. Actual male/female thread engagement and capture need checking.')
 new('I08','3/8-16 jam nut, 9/16 inch AF x 7/32 inch thick','McMaster 94846A031',3,100,None,
- 'https://www.mcmaster.com/products/jam-nuts/thread-size~3-8-16/',
+ 'https://www.mcmaster.com/94846A031/',
  'Stock zinc-plated steel catalog envelope. Locks each threaded eye against boss without reducing modeled insertion. Local small packs may be cheaper; match thread and dimensions. Price not retrieved.')
 new('I09','M4 socket-head screw, 25 mm','2800-0004-0025',1,25,4.19,
  'https://www.servocity.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-25mm-length-25-pack/',
  'Fixed spring-anchor pin. Catalog M4 x25, not a precision shoulder pivot. Captured with washers and M4 locknut; physical capture remains provisional.')
 new('I10','M4 large washer, 4.3 mm ID x12 mm OD','McMaster 91116A130',3,100,None,
- 'https://www.mcmaster.com/products/fender-washers/',
+ 'https://www.mcmaster.com/91116A130/',
  'Catalog thickness 0.9–1.1 mm, nominal1 mm modeled. Replaces unspecified16 mm OD envelopes. Need three; no custom washers. Spring eye must move freely in the retained stack.')
+
+# Purchase-link corrections belong to this revision; preserve the Rev G release.
+by_id={r['id']:r for r in rows}
+by_id['M03']['url']='https://andymark.com/products/hd-nubs?variant=44493442973868'
+by_id['M03']['fit_note']+=' Select 6 mm D / Single Boss, am-4308; the link targets that archived supplier variant.'
+by_id['H12']['url']='https://www.servocity.com/6-32-x-1-25-1-1-4-zinc-plated-socket-head-machine-screw/'
+by_id['H12']['price_basis']='Exact SKU 632128 listing checked 2026-09-13: $4.79 per 25 pack'
+by_id['I05']['price_basis']='Indexed Supplies Depot listing retrieved 2026-09-13, crawler age six months; $4.40 each. Live price and quantity-three availability unconfirmed.'
 
 with (ROOT/'parts_list.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=list(old['M01']));w.writeheader();w.writerows(rows)
 subtotal=round(sum(float(r['line_total_usd']) for r in rows if r['line_total_usd']!=''),2)
 lines=['# Rev I — stock mechanical parts audit','',
  '**No custom metal fabrication is specified. This is a conditional parts list, not a complete order-ready assembly.** Purchased stock sizes replace every new profile, shaft, spacer, nut and washer. Housing clamps/eyes still need actual interface and grip confirmation, and the trial spring does not satisfy all analyzed load cases.','',
- f'**Priced subset: ${subtotal:.2f}**, including full packs for the lines with retrieved prices. Unpriced clamps, rod ends, jam nuts and anchor hardware are additional. This is not a total. Prices retained from Rev G are dated Sep 12; new listings were checked Sep 13. No freight, tax or lowest-delivered-price claim.','',
+ f'**Listed mechanical subtotal: ${subtotal:.2f}**, including full packs for priced lines and a provisional $13.20 for three clamps. Four McMaster lines (rod ends, jam nuts and large washers) remain unpriced. This is not a complete build total. Prices retained from Rev G are dated Sep 12; link corrections were checked Sep 13. The clamp quote is from an indexed listing that could not be refreshed. No freight, tax or lowest-delivered-price claim.','',
+ '**Purchase-link coverage: 29 of 29 mechanical rows have a product or exact-part link, an SKU, and order quantities.** McMaster direct-part pages could not be retrieved for price/stock verification. The spring is still a trial item, and electrical consumables/enclosure, final endpoint attachments and the guard/catch are not a fully itemized shopping list. Links do not mean the complete mechanism is qualified to buy/build.','',
  'Relative to Rev H, the two thicker blocks add $9.40, the longer shaft adds $0.60, deleting one motor clamp saves $8.99 and deleting one collar saves $4.99: **$3.98 less for those major components**. Spare-pack effects and the now-explicit jam nuts are separate. Most frame/drive items share one ServoCity shipment; wheel/Nub share AndyMark. Avoid paying for 100-piece McMaster packs if matching small-pack nuts/washers are available locally.','',
- '| Item / link | Needed / pack | SKU | Pack cost | Fit / purchasing status |','|---|---|---|---:|---|']
+ '| Item / link | Needed / pack | Buy packs | SKU | Pack cost | Fit / purchasing status |','|---|---|---:|---|---:|---|']
 for r in rows:
  price='Unpriced' if r['price_per_pack_usd']=='' else f"${float(r['price_per_pack_usd']):.2f}"
- lines.append(f"| {r['id']} · [{r['part']}]({r['url']}) | {r['quantity_needed']} / {r['quantity_per_pack']} | {r['sku']} | {price} | {r['fit_note']} |")
+ lines.append(f"| {r['id']} · [{r['part']}]({r['url']}) | {r['quantity_needed']} / {r['quantity_per_pack']} | {r['packs_to_buy']} | {r['sku']} | {price} | {r['fit_note']} |")
 lines+=['','## Assembly interfaces','',
 '- Shaft-clamp stations are z = −104 and −40 mm; fixed hinge-eye centers are −93.84375 and −29.84375 mm. Spring clamp center is −62 mm. These are layout coordinates, not drill locations.',
 '- Four M4×16 screws attach the thick blocks through existing channel holes; washers and locknuts are included. Two M4×12 upper and two M4×16 lower screws attach the hinge shaft clamps. Lower screws also pass through the channel wall. Actual thread bottoming remains an assembly check.',
@@ -81,7 +90,8 @@ lines+=['','## Assembly interfaces','',
 '## Retained controls and endpoint hardware','',
 'Use the preserved [Rev G control and endpoint list](../rev-g-catalog/PARTS_LIST.md#endpoint-hardware--957) and [control specification](../../controls/CONTROL_SPEC.md). Four additional M4×16 screws, washers and nuts are reserved in this list for those two separate stations. Their actual window mounting locations and strike points remain unmeasured. Firmware/current-trip calibration, release stop/catch and a suitable stock guard are not complete; do not treat this mechanical study as authorization for unattended temperature-controlled operation.','',
 '## Catalog evidence','',
-'New block, [stock shaft](https://www.servocity.com/0-375-3-8-x-4-00-stainless-steel-precision-shafting/), [jam nut dimensions](https://www.mcmaster.com/products/jam-nuts/thread-size~3-8-16/), and [washer dimensions](https://www.mcmaster.com/products/fender-washers/) were checked against supplier listings. [Platt’s clamp listing](https://www.platt.com/p/0845498/nvent-caddy/superfix-3-4ip-1ct/782856590477/cdy454005) showed $6.01 each and zero stock during this review. Original supplier CAD is preserved with hashes in [the provenance record](research/stock_audit.json). Supplier CAD is reused from earlier preserved revisions rather than duplicated.','']
+'New block, [stock shaft](https://www.servocity.com/0-375-3-8-x-4-00-stainless-steel-precision-shafting/), [jam nut dimensions](https://www.mcmaster.com/products/jam-nuts/thread-size~3-8-16/), and [washer dimensions](https://www.mcmaster.com/products/fender-washers/) were checked against supplier listings. The category links remain dimensional references; the table now uses exact McMaster part URLs. Original supplier CAD is preserved with hashes in [the provenance record](research/stock_audit.json). Supplier CAD is reused from earlier preserved revisions rather than duplicated.','',
+'For clamp 454005, [Supplies Depot](https://www.suppliesdepot.com/product/caddy-454005-1-inch-cts-split-ring-21) lists $4.40 each in the retrieved search index, with low-inventory wording; live page refresh failed. [Voomi Supply](https://voomisupply.com/products/nvent-caddy-454005-superfix-454-standard-duty-1-each) is an alternate purchase page displaying $14.99 each and in-stock wording in retrieved content. [Platt](https://www.platt.com/p/0845498/nvent-caddy/superfix-3-4ip-1ct/782856590477/cdy454005) previously showed $6.01 and zero stock. None establishes current quantity-three availability or delivered cost. Keep [nVent’s manufacturer specification](https://www.nvent.com/en-us/caddy/products/efs454005) as the technical reference. Link-review scope and unresolved items are recorded in [purchase-link audit](research/purchase_link_audit.json).','']
 (ROOT/'PARTS_LIST.md').write_text('\n'.join(lines))
 
 m=json.loads((ROOT/'output/model_data.json').read_text())

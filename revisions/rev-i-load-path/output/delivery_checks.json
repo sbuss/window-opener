@@ -1,9 +1,17 @@
 {
   "python_sources_parse": true,
   "review_javascript_parses": true,
-  "local_links_checked": 32,
+  "local_links_checked": 33,
   "vendor_archives_hash_checked": 38,
-  "priced_subset_usd": 158.02,
+  "priced_subset_usd": 171.22,
+  "mechanical_rows_with_purchase_urls_and_skus": 29,
+  "unpriced_rows": [
+    "I06",
+    "I07",
+    "I08",
+    "I10"
+  ],
+  "all_purchase_pages_live_verified": false,
   "model_parameters_match": true,
   "cad_clearance_checks_pass": true,
   "force_balance_checks_pass": true,

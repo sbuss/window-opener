@@ -1,0 +1,56 @@
+{
+  "date": "2026-09-13",
+  "scope": "Audit all 29 mechanical rows for SKU, purchase URL and pack quantities; targeted research on five generic/manufacturer links. Not a live stock check of all rows.",
+  "mechanical_rows": 29,
+  "linked_rows": 29,
+  "complete_build_itemized": false,
+  "all_prices_current_verified": false,
+  "changes": [
+    {
+      "id": "M03",
+      "sku": "am-4308",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868",
+      "evidence": "Variant 44493442973868 in preserved supplier JSON maps to 6 mm D / Single Boss, am-4308. Product family page retrieved; direct variant rendering not verified.",
+      "variant_source": "revisions/rev-g-catalog/research/hd-nubs-variants.json"
+    },
+    {
+      "id": "H12",
+      "sku": "632128",
+      "url": "https://www.servocity.com/6-32-x-1-25-1-1-4-zinc-plated-socket-head-machine-screw/",
+      "evidence": "Supplier exact product page: 6-32 x1.25 inches, $4.79 per25pack."
+    },
+    {
+      "id": "I05",
+      "sku": "454005",
+      "url": "https://www.suppliesdepot.com/product/caddy-454005-1-inch-cts-split-ring-21",
+      "evidence": "Indexed seller content, crawler age six months, lists $4.40 each and low inventory; direct refresh failed. Quantity-three stock and delivered cost unconfirmed.",
+      "alternate_url": "https://voomisupply.com/products/nvent-caddy-454005-superfix-454-standard-duty-1-each",
+      "alternate_evidence": "Retrieved seller page displays SKU454005, one each, $14.99 and In Stock; crawler age ten months. No checkout stock verification."
+    },
+    {
+      "id": "I08",
+      "sku": "94846A031",
+      "url": "https://www.mcmaster.com/94846A031/",
+      "evidence": "Standard exact-part URL using previously sourced catalog SKU; direct page retrieval failed. Category dimensional reference retained."
+    },
+    {
+      "id": "I10",
+      "sku": "91116A130",
+      "url": "https://www.mcmaster.com/91116A130/",
+      "evidence": "Standard exact-part URL using previously sourced catalog SKU; direct page retrieval failed. Category dimensional reference retained."
+    }
+  ],
+  "unpriced_rows": [
+    "I06",
+    "I07",
+    "I08",
+    "I10"
+  ],
+  "remaining_selection_or_validation": [
+    "Spring is a trial placeholder and fails the chosen higher-load screen.",
+    "Housing clamp interfaces and grip are not physically qualified.",
+    "Retained Rev G E06 wiring/fuse/misc, E07 enclosure, and S04 switch wiring components are allowances, not individual selected products.",
+    "Actual endpoint mounting attachments, release catch and stock guard remain unspecified."
+  ],
+  "geometry_changed": false
+}

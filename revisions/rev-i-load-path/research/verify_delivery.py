@@ -1,5 +1,5 @@
 """Check delivered references, report consistency, syntax and original CAD hashes."""
-import ast,csv,hashlib,json,re,subprocess,tempfile
+import ast,csv,hashlib,json,math,re,subprocess,tempfile
 from pathlib import Path
 from urllib.parse import unquote,urlsplit
 ROOT=Path(__file__).resolve().parents[1];PROJECT=ROOT.parents[1]
@@ -36,11 +36,18 @@ for f in audit['geometry_sources']:
  assert hashlib.sha256((PROJECT/f['path']).read_bytes()).hexdigest()==f['sha256'],f['path']
 report['vendor_archives_hash_checked']=len(audit['geometry_sources'])
 rows=list(csv.DictReader((ROOT/'parts_list.csv').open()))
+assert len(rows)==29 and len({r['id'] for r in rows})==29
 for r in rows:
+ assert r['sku'] and urlsplit(r['url']).scheme=='https' and urlsplit(r['url']).netloc,r['id']
+ assert int(r['packs_to_buy'])==math.ceil(int(r['quantity_needed'])/int(r['quantity_per_pack'])),r['id']
+ assert f"]({r['url']})" in (ROOT/'PARTS_LIST.md').read_text(),r['id']
  if r['line_total_usd']:
   assert abs(float(r['line_total_usd'])-int(r['packs_to_buy'])*float(r['price_per_pack_usd']))<.001
 assert abs(sum(float(r['line_total_usd']) for r in rows if r['line_total_usd'])-audit['priced_subset_usd'])<.001
 report['priced_subset_usd']=audit['priced_subset_usd']
+report['mechanical_rows_with_purchase_urls_and_skus']=len(rows)
+report['unpriced_rows']=[r['id'] for r in rows if not r['line_total_usd']]
+report['all_purchase_pages_live_verified']=False
 loads=json.loads((ROOT/'output/load_path_analysis.json').read_text())
 assert loads['equilibrium_checks_pass']
 assert loads['assumptions']['spring_max_N']<next(c for c in loads['fixed_preload_sensitivity'] if c['pull_lbf']==10 and c['mu']==.4)['fixed_preload_N']
