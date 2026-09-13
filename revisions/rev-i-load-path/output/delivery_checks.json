@@ -1,0 +1,13 @@
+{
+  "python_sources_parse": true,
+  "review_javascript_parses": true,
+  "local_links_checked": 30,
+  "vendor_archives_hash_checked": 38,
+  "priced_subset_usd": 158.02,
+  "model_parameters_match": true,
+  "cad_clearance_checks_pass": true,
+  "force_balance_checks_pass": true,
+  "spring_qualification": "Fails doubled-pull/friction-0.4 screen; force-at-length still unknown in other cases",
+  "physical_validation": false,
+  "live_gui_checked": false
+}

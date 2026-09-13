@@ -1,0 +1,589 @@
+{
+  "date": "2026-09-13",
+  "priced_subset_usd": 158.02,
+  "all_new_modeled_components_have_stock_identifiers": true,
+  "custom_metal_profiles": 0,
+  "cut_shafts": 0,
+  "new_drilled_holes": 0,
+  "catalog_fit_complete": false,
+  "load_rating_established": false,
+  "geometry_sources": [
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1116-0040-0040.STEP",
+      "sha256": "ac4e24e427f8a0844db8fe9e13c2d2a4ea9f4d986f524ef2cdfdc0c0c4f14e77",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1120-0003-0096.STEP",
+      "sha256": "fb15272adad3ed0964fe634f482bd9835d8832b496589ecc2861be3f096e688c",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1120-0007-0192.STEP",
+      "sha256": "789ee5e16207818db4b76e277e3b67baf795e725e2b4bc1efc9c53c51c73089d",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1121-0003-0096.STEP",
+      "sha256": "52611df3b92136b44cde64e4c31b03f76949a0cd4bab2cc453ffaf0d0db905e4",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1121-0007-0192.STEP",
+      "sha256": "dbd0baee4e055b63ea9e6f1340159314ebcf5b4490c02f7799455161dd77c649",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1123-0043-0096.STEP",
+      "sha256": "6092d9d106ed9fe3df877d172636649d57595b46bbfaf2ddd502ab204076c078",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1139-0024-0056.STEP",
+      "sha256": "fe27cf308d094c67a27495eeb9aa0eb8e37409eb7480b86d1ad598c1390dc0e1",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1207-0032-0001 assembly.STEP",
+      "sha256": "127615576f1ed5d35a29a17c994b6ac395ee5fd93086334315c675a1207651a9",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1309-0016-0008 assembly.STEP",
+      "sha256": "7bdc0e2ced55673ec32d86287652646953e3011ec5d7179f96f8ba27a7440e0f",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1400-0032-0037 assembly.STEP",
+      "sha256": "b426f34f37297cefe670d97c0f47c9e527bdbe296cbaa0b408d125aceafe75d5",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1401-0043-0032 assembly.STEP",
+      "sha256": "5cff24e383868ecaf6370e676cf2869eb31f62cca240c04e48bf0392c80499eb",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1502-0006-0030.STEP",
+      "sha256": "bc2cc4aeaf0317e20cb50ab716b366daec77a98a96acd2ec26a5a92776dd20f5",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1502-0006-0060.STEP",
+      "sha256": "0c69c4138f26b6d529223e78765ed641fc495a2c609f083d8f8f68d19dc80d67",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1502-0006-0070.STEP",
+      "sha256": "dbd01326046c1bc53d3c71c2c1d6c1c3aaa82d7871dfa20bd5c4fae9e730423e",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1502-0006-0100.STEP",
+      "sha256": "65137221a47c257479e020d50a4e2b74d353f98cd09721cd682c0d82e274577c",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1521-0008-0020.STEP",
+      "sha256": "8243b1f51ec8d65b29d45183b3d0807f6539e60abb40fd21446bc7d5cb389df0",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1602-0032-0006 assembly.STEP",
+      "sha256": "90e45c8ff741e869a4a42433e929130f356cf2975fad6c7cbf23e98733472f5a",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/1602-0032-0008 assembly.STEP",
+      "sha256": "fc1c6eb6424d773f199675fad756654d02adc4a04147d72729a071bed5179da4",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2101-0006-0100.STEP",
+      "sha256": "3bb0d83ba17ba30cbda3a45c09f3c8aca0759cd6bbaeb0647b4d69ce1f8bff96",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2800-0004-0009.STEP",
+      "sha256": "50063f27889a30a3cf631ccbbddbddcdd0df3c6960b02bdd8e7417400ee63189",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2800-0004-0010.STEP",
+      "sha256": "a5e23f8f27d35395fd0c162f64a8dc4d4377c077081d0a77c71c771afd1da4d6",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2800-0004-0012.STEP",
+      "sha256": "f0088b3f9a17994513570c4f8aa770d58ba945aabec4fa72864f27db9c04dee7",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2800-0004-0016.STEP",
+      "sha256": "bf2c2c9ef1744bf8fce887401d85ad5a6271f9a1f799ca96480be90ef8f6f102",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2800-0004-0018.STEP",
+      "sha256": "49051ccea7fd40cab979fcca0814c32af35312eee5d7253604a83c75246cd80d",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2801-0004-0008.STEP",
+      "sha256": "f8768b58694baf8ce9a72dd4ed1bb57e1741c8633afd8331cd8721b16962e43a",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2807-0407-0500.STEP",
+      "sha256": "84b3976328848612ea7b3339188cb1900cecafccc0e32691c4c30489d58bc93d",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2812-0004-0007.STEP",
+      "sha256": "d41212a5728dcbeb6ee3bb7deba9fad2317eea284b0f99c58eb4b2ecc8a22657",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2902-0005-0038 assembly.STEP",
+      "sha256": "7bd57f0e704fd1cfcc849965cfeed41a63fd481d774ef03bedc56e0ab49c9aef",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2910-0919-0006 assembly.STEP",
+      "sha256": "8be1a13c316c09c5bb03d22b6a4f9f4c6f4760bbcea228b20869e1b619d30af9",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/2915-0001-0002.step",
+      "sha256": "50dd246db18b49ad7b311c950b19482ecee7603eef706b0b1acdfab30009345b",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/4002-0006-0006 assembly.STEP",
+      "sha256": "c4489b0a1ffed1157ce87977b408f966ca44d915edfb4a0cb6f9fb1ca14cfb3a",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/am-3156 2IN Stealth Wheel 8mm Nub Bore.STEP",
+      "sha256": "e5bb9355bd0a9086edddc7d60e158562a94720e8160e9a421c49d4af3f78f587",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-g-catalog/cad/vendor/am-4308 6mm D Bore Single Boss HD Nub.STEP",
+      "sha256": "46b7a5802ab8a31c7d44298e2a18fe814717318999614cd2f4a272ef89b8f2aa",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-h-clamp/cad/vendor/1400-0032-0375 assembly.STEP",
+      "sha256": "818c834e8b7b5246235032f5c208099acbdf33932ec601761fa245906f341348",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-h-clamp/cad/vendor/2910-0001-0375 assembly.STEP",
+      "sha256": "169788539767f63de45736c812edc2c050bbfd6be914b3c7db5c293aa04e50f9",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    },
+    {
+      "path": "revisions/rev-i-load-path/cad/vendor/1113-0001-0048.STEP",
+      "sha256": "d967376df8761904ac3c42d5be864fc6dc4c8d576b1aa84e76ad88219e543277",
+      "status": "Evaluated, not used"
+    },
+    {
+      "path": "revisions/rev-i-load-path/cad/vendor/1202-0001-0003.STEP",
+      "sha256": "da097b86f3aec2a5bb1fce13f0f89206df60b95f57b3757cbbc472a6448ebd4b",
+      "status": "Evaluated, not used"
+    },
+    {
+      "path": "revisions/rev-i-load-path/cad/vendor/1222-0001-0001.STEP",
+      "sha256": "37658d89151ca31c758cd2e2bf552255bf50ab51f093e7dcc9901aeec359b3f3",
+      "status": "Supplier archive; selected geometry is mapped by generator"
+    }
+  ],
+  "components": [
+    {
+      "name": "Stock_motor_channel",
+      "sku": "1121-0007-0192",
+      "note": "Unmodified 192 mm low-side channel. Motor clamps and roller bearings bolt to existing 32 mm transverse hole pairs."
+    },
+    {
+      "name": "Hinge_support_plate_104",
+      "sku": "1222-0001-0001",
+      "note": "Original supplier 40 x 40 x 6 mm mounting block. Replaces 2.5 mm grid plate. Existing center-column holes carry pivot mount; lower flanking holes attach to channel."
+    },
+    {
+      "name": "Hinge_support_plate_40",
+      "sku": "1222-0001-0001",
+      "note": "Original supplier 40 x 40 x 6 mm mounting block. Replaces 2.5 mm grid plate. Existing center-column holes carry pivot mount; lower flanking holes attach to channel."
+    },
+    {
+      "name": "Stock_pivot_mount_104",
+      "sku": "1400-0032-0375",
+      "note": "Original vendor geometry. 3/8 bore, 24 mm foot-to-axis, M4 feet at 32 mm. Mounts to existing top/bottom rows of the 40 mm plate."
+    },
+    {
+      "name": "Stock_pivot_mount_40",
+      "sku": "1400-0032-0375",
+      "note": "Original vendor geometry. 3/8 bore, 24 mm foot-to-axis, M4 feet at 32 mm. Mounts to existing top/bottom rows of the 40 mm plate."
+    },
+    {
+      "name": "Motor_clamp_88",
+      "sku": "1400-0032-0037",
+      "note": "One 37 mm gearbox clamp on two stock 10 mm spacers. Roller loads go to separate bearings; the motor clamp carries motor torque and motor weight. Grip requires physical verification."
+    },
+    {
+      "name": "Spacer_88_m16",
+      "sku": "1502-0006-0100",
+      "note": ""
+    },
+    {
+      "name": "Spacer_88_16",
+      "sku": "1502-0006-0100",
+      "note": ""
+    },
+    {
+      "name": "GM37_motor_envelope",
+      "sku": "37SG-3530-270K-EN 12V",
+      "note": "Supplier dimensions and 7 mm eccentric shaft; simplified motor/encoder/wire envelope, not vendor STEP. Encoder region conservatively 14 mm."
+    },
+    {
+      "name": "GM37_output_shaft",
+      "sku": "included with motor",
+      "note": ""
+    },
+    {
+      "name": "Stock_6mm_D_shaft",
+      "sku": "2101-0006-0100",
+      "note": "100 mm stock length, uncut. D profile is compatible with round bearing bores and the matching D-bore Nub."
+    },
+    {
+      "name": "Flexible_6_to_6_coupler",
+      "sku": "4002-0006-0006",
+      "note": "25 mm long; nominal motor engagement 12.5 mm, roller-shaft engagement 11 mm, 1.5 mm shaft-end gap."
+    },
+    {
+      "name": "Bearing_post_m24",
+      "sku": "1602-0032-0006",
+      "note": "Catalog bore 6 mm; centre 24 mm above mounting face; two M4 feet at 32 mm pitch."
+    },
+    {
+      "name": "Bearing_riser_m24_m16",
+      "sku": "1502-0006-0030",
+      "note": ""
+    },
+    {
+      "name": "Bearing_riser_m24_16",
+      "sku": "1502-0006-0030",
+      "note": ""
+    },
+    {
+      "name": "Bearing_post_24",
+      "sku": "1602-0032-0006",
+      "note": "Catalog bore 6 mm; centre 24 mm above mounting face; two M4 feet at 32 mm pitch."
+    },
+    {
+      "name": "Bearing_riser_24_m16",
+      "sku": "1502-0006-0030",
+      "note": ""
+    },
+    {
+      "name": "Bearing_riser_24_16",
+      "sku": "1502-0006-0030",
+      "note": ""
+    },
+    {
+      "name": "Shaft_collar_rear",
+      "sku": "2910-0919-0006",
+      "note": "Factory 0.5 mm bearing standoff; set against inner ring without axial preload."
+    },
+    {
+      "name": "Shaft_collar_front",
+      "sku": "2910-0919-0006",
+      "note": "Factory 0.5 mm bearing standoff; set against inner ring without axial preload."
+    },
+    {
+      "name": "Front_inner_race_spacer",
+      "sku": "1521-0008-0020",
+      "note": "2 mm stock spacer clears the bearing-post retaining shoulder. Collar bears only on the inner ring."
+    },
+    {
+      "name": "Stealth_hub",
+      "sku": "am-3156_blk",
+      "note": "50.8 mm diameter, 25.4 mm width; 60A black tread. Stock Nub mounting pattern."
+    },
+    {
+      "name": "Stealth_tire",
+      "sku": "am-3156_blk",
+      "note": "50.8 mm diameter, 25.4 mm width; 60A black tread. Stock Nub mounting pattern."
+    },
+    {
+      "name": "HD_Nub_0",
+      "sku": "am-4308",
+      "note": "6 mm D bore; 8 mm pilot; four 6-32 holes on 16 mm bolt circle. Rotate 45 degrees to match wheel holes."
+    },
+    {
+      "name": "HD_Nub_1",
+      "sku": "am-4308",
+      "note": "6 mm D bore; 8 mm pilot; four 6-32 holes on 16 mm bolt circle. Rotate 45 degrees to match wheel holes."
+    },
+    {
+      "name": "Wheel_6_32_screw_0",
+      "sku": "6-32 x 1-1/4 inch",
+      "note": "Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks."
+    },
+    {
+      "name": "Wheel_6_32_screw_1",
+      "sku": "6-32 x 1-1/4 inch",
+      "note": "Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks."
+    },
+    {
+      "name": "Wheel_6_32_screw_2",
+      "sku": "6-32 x 1-1/4 inch",
+      "note": "Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks."
+    },
+    {
+      "name": "Wheel_6_32_screw_3",
+      "sku": "6-32 x 1-1/4 inch",
+      "note": "Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks."
+    },
+    {
+      "name": "Extension_spring",
+      "sku": "2915-0001-0002",
+      "note": "48\u201380 mm eye spacing, 8 mm OD spring candidate. Deformed coil is a layout envelope; force at extension needs measurement, not a zero-initial-tension assumption."
+    },
+    {
+      "name": "Motor_M4_88_m16",
+      "sku": "M4 x 18",
+      "note": "2.5 mm channel + 10 mm spacer + 5.5 mm clamp engagement; verify no bottoming."
+    },
+    {
+      "name": "Motor_M4_88_16",
+      "sku": "M4 x 18",
+      "note": "2.5 mm channel + 10 mm spacer + 5.5 mm clamp engagement; verify no bottoming."
+    },
+    {
+      "name": "Bearing_M4_m24_m16",
+      "sku": "M4 x 12",
+      "note": "2.5 mm channel + 3 mm spacer + 6.5 mm bearing-post thread engagement."
+    },
+    {
+      "name": "Bearing_M4_m24_16",
+      "sku": "M4 x 12",
+      "note": "2.5 mm channel + 3 mm spacer + 6.5 mm bearing-post thread engagement."
+    },
+    {
+      "name": "Bearing_M4_24_m16",
+      "sku": "M4 x 12",
+      "note": "2.5 mm channel + 3 mm spacer + 6.5 mm bearing-post thread engagement."
+    },
+    {
+      "name": "Bearing_M4_24_16",
+      "sku": "M4 x 12",
+      "note": "2.5 mm channel + 3 mm spacer + 6.5 mm bearing-post thread engagement."
+    },
+    {
+      "name": "Plate_M4_112",
+      "sku": "M4 x 16",
+      "note": "Stock M4 x 16 through 2.5 mm channel and 6 mm block, washer and locknut."
+    },
+    {
+      "name": "Plate_washer_112",
+      "sku": "2801-0004-0008",
+      "note": ""
+    },
+    {
+      "name": "Plate_nut_112",
+      "sku": "2812-0004-0007",
+      "note": ""
+    },
+    {
+      "name": "Plate_M4_96",
+      "sku": "M4 x 16",
+      "note": "Stock M4 x 16 through 2.5 mm channel and 6 mm block, washer and locknut."
+    },
+    {
+      "name": "Plate_washer_96",
+      "sku": "2801-0004-0008",
+      "note": ""
+    },
+    {
+      "name": "Plate_nut_96",
+      "sku": "2812-0004-0007",
+      "note": ""
+    },
+    {
+      "name": "Pivot_mount_M4_104_False",
+      "sku": "M4 x 16",
+      "note": "Stock M4 bolt through grid plate into clamping-mount foot; lower bolt also crosses channel wall."
+    },
+    {
+      "name": "Pivot_mount_M4_104_True",
+      "sku": "M4 x 12",
+      "note": "Stock M4 bolt through grid plate into clamping-mount foot; lower bolt also crosses channel wall."
+    },
+    {
+      "name": "Plate_M4_48",
+      "sku": "M4 x 16",
+      "note": "Stock M4 x 16 through 2.5 mm channel and 6 mm block, washer and locknut."
+    },
+    {
+      "name": "Plate_washer_48",
+      "sku": "2801-0004-0008",
+      "note": ""
+    },
+    {
+      "name": "Plate_nut_48",
+      "sku": "2812-0004-0007",
+      "note": ""
+    },
+    {
+      "name": "Plate_M4_32",
+      "sku": "M4 x 16",
+      "note": "Stock M4 x 16 through 2.5 mm channel and 6 mm block, washer and locknut."
+    },
+    {
+      "name": "Plate_washer_32",
+      "sku": "2801-0004-0008",
+      "note": ""
+    },
+    {
+      "name": "Plate_nut_32",
+      "sku": "2812-0004-0007",
+      "note": ""
+    },
+    {
+      "name": "Pivot_mount_M4_40_False",
+      "sku": "M4 x 16",
+      "note": "Stock M4 bolt through grid plate into clamping-mount foot; lower bolt also crosses channel wall."
+    },
+    {
+      "name": "Pivot_mount_M4_40_True",
+      "sku": "M4 x 12",
+      "note": "Stock M4 bolt through grid plate into clamping-mount foot; lower bolt also crosses channel wall."
+    },
+    {
+      "name": "Moving_spring_M4_anchor",
+      "sku": "M4 x 16",
+      "note": "M4 x 16: channel, spacer, two washers and nylon-insert nut capture spring eye."
+    },
+    {
+      "name": "Moving_anchor_spacer",
+      "sku": "1502-0006-0030",
+      "note": ""
+    },
+    {
+      "name": "Moving_anchor_inner_washer",
+      "sku": "M4 stock hardware",
+      "note": ""
+    },
+    {
+      "name": "Moving_anchor_outer_washer",
+      "sku": "M4 stock hardware",
+      "note": ""
+    },
+    {
+      "name": "Moving_anchor_nut",
+      "sku": "M4 stock hardware",
+      "note": ""
+    },
+    {
+      "name": "Pipe_clamp_93p84",
+      "sku": "nVent CADDY 454005 candidate",
+      "note": "Catalog OD range and 3/8 mounting nut verified. 20 mm width, 35 mm boss face radius and closure shapes are unverified clearance envelopes. Suspension rating is not torsional grip capacity."
+    },
+    {
+      "name": "Pipe_liner_93p84",
+      "sku": "included EPDM liner",
+      "note": ""
+    },
+    {
+      "name": "Eye_jam_nut_93p84",
+      "sku": "McMaster 94846A031",
+      "note": "Stock 3/8-16 zinc-plated steel jam nut, 9/16 inch across flats x 7/32 inch high. Catalog envelope; clamp boss face and accessible thread remain unverified. No threadlocker-only retention assumed."
+    },
+    {
+      "name": "Threaded_pivot_eye_104",
+      "sku": "McMaster 6066K14 candidate",
+      "note": "Catalog 3/8-16 rod-end bolt envelope; actual head/shank transition and tolerances not supplied as CAD. Thread engagement depends on unverified clamp boss depth."
+    },
+    {
+      "name": "Pipe_clamp_29p84",
+      "sku": "nVent CADDY 454005 candidate",
+      "note": "Catalog OD range and 3/8 mounting nut verified. 20 mm width, 35 mm boss face radius and closure shapes are unverified clearance envelopes. Suspension rating is not torsional grip capacity."
+    },
+    {
+      "name": "Pipe_liner_29p84",
+      "sku": "included EPDM liner",
+      "note": ""
+    },
+    {
+      "name": "Eye_jam_nut_29p84",
+      "sku": "McMaster 94846A031",
+      "note": "Stock 3/8-16 zinc-plated steel jam nut, 9/16 inch across flats x 7/32 inch high. Catalog envelope; clamp boss face and accessible thread remain unverified. No threadlocker-only retention assumed."
+    },
+    {
+      "name": "Threaded_pivot_eye_40",
+      "sku": "McMaster 6066K14 candidate",
+      "note": "Catalog 3/8-16 rod-end bolt envelope; actual head/shank transition and tolerances not supplied as CAD. Thread engagement depends on unverified clamp boss depth."
+    },
+    {
+      "name": "Common_pivot_shaft",
+      "sku": "ServoCity 634208",
+      "note": "Catalog 3/8-inch round shaft, uncut 4-inch length. Both clamp mounts grip it. Front eye is axially located; rear eye may float. Running-fit tolerances in rod-end eyes require confirmation."
+    },
+    {
+      "name": "Pivot_retaining_collar_front",
+      "sku": "2910-0001-0375",
+      "note": "Original vendor STEP including clamping screw; 23 mm OD, 10 mm axial envelope. Front collar and front clamping mount axially locate the front eye with 0.6 mm side clearance. Rear eye floats axially; two clamping mounts grip the shaft. No redundant rear collar."
+    },
+    {
+      "name": "Pipe_clamp_62p0",
+      "sku": "nVent CADDY 454005 candidate",
+      "note": "Catalog OD range and 3/8 mounting nut verified. 20 mm width, 35 mm boss face radius and closure shapes are unverified clearance envelopes. Suspension rating is not torsional grip capacity."
+    },
+    {
+      "name": "Pipe_liner_62p0",
+      "sku": "included EPDM liner",
+      "note": ""
+    },
+    {
+      "name": "Eye_jam_nut_62p0",
+      "sku": "McMaster 94846A031",
+      "note": "Stock 3/8-16 zinc-plated steel jam nut, 9/16 inch across flats x 7/32 inch high. Catalog envelope; clamp boss face and accessible thread remain unverified. No threadlocker-only retention assumed."
+    },
+    {
+      "name": "Fixed_spring_eye",
+      "sku": "McMaster 2434K556 candidate",
+      "note": "Catalog 3/8-16 rod-end bolt envelope; actual head/shank transition and tolerances not supplied as CAD. Thread engagement depends on unverified clamp boss depth."
+    },
+    {
+      "name": "Fixed_spring_M4_anchor",
+      "sku": "M4 x 25 candidate",
+      "note": ""
+    },
+    {
+      "name": "Fixed_spring_fender_m5.8",
+      "sku": "McMaster 91116A130",
+      "note": "Stock M4 washer, 4.3 mm ID x 12 mm OD, nominal 1 mm thickness (catalog 0.9\u20131.1 mm). Catalog-size replacement for the earlier unspecified 16 mm OD washer. Anchor capture and tightening remain physical checks."
+    },
+    {
+      "name": "Fixed_spring_fender_4.8",
+      "sku": "McMaster 91116A130",
+      "note": "Stock M4 washer, 4.3 mm ID x 12 mm OD, nominal 1 mm thickness (catalog 0.9\u20131.1 mm). Catalog-size replacement for the earlier unspecified 16 mm OD washer. Anchor capture and tightening remain physical checks."
+    },
+    {
+      "name": "Fixed_spring_fender_8.4",
+      "sku": "McMaster 91116A130",
+      "note": "Stock M4 washer, 4.3 mm ID x 12 mm OD, nominal 1 mm thickness (catalog 0.9\u20131.1 mm). Catalog-size replacement for the earlier unspecified 16 mm OD washer. Anchor capture and tightening remain physical checks."
+    },
+    {
+      "name": "Fixed_spring_locknut",
+      "sku": "M4 locknut candidate",
+      "note": ""
+    }
+  ],
+  "notes": [
+    "Stock identifiers do not establish assembly fit or load capacity.",
+    "Small hardware is nominal catalog envelope, not supplier STEP.",
+    "Motor/housing/rod eyes are dimensioned envelopes. No per-component mass or strength rating claimed."
+  ]
+}

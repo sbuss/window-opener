@@ -14,3 +14,4 @@ revisions/**/output/*.html -diff
 # Keep manufacturer CAD byte-for-byte, including original CRLF line endings.
 revisions/rev-g-catalog/cad/vendor/* -text -diff
 revisions/rev-h-clamp/cad/vendor/* -text -diff
+revisions/rev-i-load-path/cad/vendor/* -text -diff

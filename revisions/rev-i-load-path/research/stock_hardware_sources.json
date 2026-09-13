@@ -1,0 +1,78 @@
+{
+  "checked": "2026-09-13",
+  "sources": [
+    {
+      "sku": "1222-0001-0001",
+      "url": "https://www.servocity.com/1222-series-flat-pattern-mount-1-1/",
+      "price_each_usd": 6.99,
+      "dimensions_from_vendor_step_mm": [
+        40,
+        40,
+        6
+      ],
+      "material": "Aluminum; clear anodized",
+      "used_quantity": 2
+    },
+    {
+      "sku": "634208",
+      "url": "https://www.servocity.com/0-375-3-8-x-4-00-stainless-steel-precision-shafting/",
+      "diameter_mm": 9.525,
+      "length_mm": 101.6,
+      "price_each_usd": 4.19,
+      "used_quantity": 1
+    },
+    {
+      "sku": "94846A031",
+      "url": "https://www.mcmaster.com/products/jam-nuts/thread-size~3-8-16/",
+      "thread": "3/8-16",
+      "across_flats_mm": 14.2875,
+      "height_mm": 5.55625,
+      "material": "Zinc-plated steel, SAE Grade5",
+      "pack_quantity": 100,
+      "price": null,
+      "used_quantity": 3
+    },
+    {
+      "sku": "91116A130",
+      "url": "https://www.mcmaster.com/products/fender-washers/",
+      "bore_mm": 4.3,
+      "od_mm": 12,
+      "thickness_range_mm": [
+        0.9,
+        1.1
+      ],
+      "modeled_thickness_mm": 1,
+      "pack_quantity": 100,
+      "price": null,
+      "used_quantity": 3
+    },
+    {
+      "sku": "2800-0004-0025",
+      "url": "https://www.servocity.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-25mm-length-25-pack/",
+      "thread": "M4x0.7",
+      "length_mm": 25,
+      "pack_quantity": 25,
+      "price_per_pack_usd": 4.19,
+      "used_quantity": 1
+    },
+    {
+      "sku": "2915-0001-0002",
+      "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
+      "maximum_load_kgf": 8,
+      "length_range_mm": [
+        48,
+        80
+      ],
+      "force_at_installed_length": null,
+      "status": "Not qualified; fails 10lbf/friction0.4 screen"
+    },
+    {
+      "sku": "nVent CADDY454005",
+      "url": "https://www.nvent.com/en-us/caddy/products/efs454005",
+      "price_source": "https://www.platt.com/p/0845498/nvent-caddy/superfix-3-4ip-1ct/782856590477/cdy454005",
+      "observed_price_each_usd": 6.01,
+      "observed_stock": 0,
+      "status": "Catalog candidate; boss and grip remain unverified"
+    }
+  ]
+}

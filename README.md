@@ -1,6 +1,6 @@
 # Transom window motorization
 
-Latest design study: **[Rev H — smaller clamp-mounted pivot](revisions/rev-h-clamp/README.md)**. Removes the fixed U-channel; the new clamp/rod-end connections still need catalog fit confirmation. Open the [comparison](revisions/rev-h-clamp/output/comparison.png) or [interactive model](revisions/rev-h-clamp/output/motion_review.html).
+Latest design study: **[Rev I — stock hardware and load-path revision](revisions/rev-i-load-path/README.md)**. Widens hinge-support spacing, replaces thin plates with stock blocks and removes redundant motor-mount hardware. See the [load analysis](revisions/rev-i-load-path/LOAD_PATH_REVIEW.md), [stock parts audit](revisions/rev-i-load-path/PARTS_LIST.md), [comparison](revisions/rev-i-load-path/output/comparison.png) or [interactive model](revisions/rev-i-load-path/output/motion_review.html). Clamp grip and spring force remain unqualified; this is not a complete shopping release. [Rev H is preserved](revisions/rev-h-clamp/README.md).
 
 Preserved catalog baseline: **[Rev G — catalog hardware](revisions/rev-g-catalog/README.md)**. Uses the corrected **7/8-inch pulley width**, a stock 60A Stealth wheel and purchased housing-mounted motor hardware. Start with the [motion review](revisions/rev-g-catalog/output/motion_review.html), [linked parts list](revisions/rev-g-catalog/output/parts_review.html), and [FreeCAD assembly](revisions/rev-g-catalog/cad/transom_catalog_rev_g.FCStd).
 

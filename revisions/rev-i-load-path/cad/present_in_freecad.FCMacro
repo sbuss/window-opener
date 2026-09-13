@@ -1,0 +1,21 @@
+"""Open the saved Rev I assembly and apply the catalog review colors. No geometry changes."""
+from pathlib import Path
+import json
+import FreeCAD as App,FreeCADGui as Gui
+root=Path('/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-i-load-path')
+path=root/'cad/transom_load_rev_i.FCStd'
+doc=next((d for d in App.listDocuments().values() if d.FileName==str(path)),None)
+if doc is None:doc=App.openDocument(str(path))
+App.setActiveDocument(doc.Name)
+meta={m['name']:m for m in json.loads((root/'output/model_data.json').read_text())['parts']}
+for ob in doc.Objects:
+ if not ob.isDerivedFrom('Part::Feature'):continue
+ m=meta.get(ob.Label.replace(' ','_'))
+ if m:
+  ob.ViewObject.ShapeColor=tuple(m['color']);ob.ViewObject.Visibility=m['group'] not in ('roof','glazing')
+  ob.ViewObject.Transparency=65 if m['group']=='structure' else 0
+ ob.ViewObject.LineColor=(.22,.25,.25);ob.ViewObject.DisplayMode='Flat Lines'
+Gui.activeDocument().activeView().viewAxonometric();Gui.activeDocument().activeView().fitAll()
+Gui.Selection.clearSelection()
+# Intentionally do not save over potential user geometry edits. Use Save to retain view settings if desired.
+print('Rev I catalog assembly opened. Use browser review for the two-motion demonstration.')

@@ -1,0 +1,128 @@
+{
+  "screws": 8,
+  "part_pairs": 24,
+  "pass": true,
+  "checks": [
+    {
+      "screw": "Plate_M4_112",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_112",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_112",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_96",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_96",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_96",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_104_False",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_104_False",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_104_False",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_104_True",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_104_True",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_104_True",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_48",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_48",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_48",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_32",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_32",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Plate_M4_32",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_40_False",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_40_False",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_40_False",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_40_True",
+      "part": "Stock_motor_channel",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_40_True",
+      "part": "Hinge_support_plate_104",
+      "overlap_mm3": 0.0
+    },
+    {
+      "screw": "Pivot_mount_M4_40_True",
+      "part": "Hinge_support_plate_40",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "scope": "Full nominal screw/head through-stock clearance; thread engagement in tapped shaft clamps excluded."
+}

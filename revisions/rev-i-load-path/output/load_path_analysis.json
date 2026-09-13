@@ -1,0 +1,1551 @@
+{
+  "status": "Conditional static load screen. No physical strength, grip or spring-preload approval.",
+  "assumptions": {
+    "pull_lbf": [
+      5,
+      10
+    ],
+    "pull_status": "5 lbf subjective user estimate; 10 lbf chosen 2x sensitivity, not a measured load or established safety factor",
+    "tire_friction": [
+      0.3,
+      0.4,
+      0.6
+    ],
+    "friction_status": "Assumed scenarios, not measured material coefficients",
+    "carriage_mass_kg": [
+      0.8,
+      1.2,
+      1.5
+    ],
+    "mass_status": "Unweighed; includes moving motor/tray/wheel hardware only",
+    "cg_base_mm": [
+      0,
+      -92.687325105903,
+      -85
+    ],
+    "cg_status": "Approximate shared comparison point; no density-derived mass model",
+    "thread_root_mm": 7.7,
+    "steel_E_MPa": 200000,
+    "aluminum_E_MPa": 69000,
+    "plate_effective_solid_fraction": 0.5,
+    "member_screen_status": "Isolated ideal cantilevers. Ignore joint slip, thread/weld stress concentrations and actual perforation compliance; no yield/fatigue safety factor calculated",
+    "spring_max_N": 78.4532,
+    "rope_radius_mm": 62.86620252129866,
+    "contact_bias_mm": [
+      -11,
+      0,
+      11
+    ]
+  },
+  "cases": [
+    {
+      "revision": "H",
+      "pull_lbf": 5,
+      "mu": 0.3,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 58.79345982965526,
+      "selected_spring_N": 58.79345982965526,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 50.654767517894236,
+        "tangential": -21.229721514328187,
+        "spring": -79.88121849703894
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 72.40932610869592,
+          "traction_N": 21.722797832608777,
+          "spring_N": 58.79345982965526,
+          "rear_reaction_N": [
+            -16.538381309005118,
+            -128.02785232486784,
+            0.0
+          ],
+          "front_reaction_N": [
+            57.76232102875646,
+            157.49455348599966,
+            8.849926964658396
+          ],
+          "max_eye_reaction_N": 167.9861342958499,
+          "rod_screens": [
+            {
+              "transverse_N": 79.25222404857521,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 5.108708356655804,
+              "nominal_combined_stress_MPa": 116.17101924130607,
+              "isolated_tip_deflection_mm": 0.20503422678440886
+            },
+            {
+              "transverse_N": 130.02998607775908,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 8.381913371719795,
+              "nominal_combined_stress_MPa": 189.2966649133184,
+              "isolated_tip_deflection_mm": 0.3364018861842916
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.5334163773902307,
+            0.5424618256207364
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            7.882536198355936,
+            -12.902973731905576,
+            3.597599511989689
+          ],
+          "net_mount_torque_Nm": -1.4228380215599494,
+          "required_clamp_normal_N_at_mu_point3": [
+            1919.668047473692,
+            3142.316859350127,
+            876.1389300329482
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 90.61763980139717,
+          "traction_N": 21.722797832608777,
+          "spring_N": 58.79345982965526,
+          "rear_reaction_N": [
+            23.94897382956944,
+            -145.08243326364214,
+            0.0
+          ],
+          "front_reaction_N": [
+            -26.137653651075013,
+            192.8359311591247,
+            8.849926964658396
+          ],
+          "max_eye_reaction_N": 194.8003965387905,
+          "rod_screens": [
+            {
+              "transverse_N": 53.031025249857684,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 3.418453489581829,
+              "nominal_combined_stress_MPa": 79.21594763828303,
+              "isolated_tip_deflection_mm": 0.13719709936499264
+            },
+            {
+              "transverse_N": 75.90920943759652,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 4.8932129950485175,
+              "nominal_combined_stress_MPa": 113.0273234298294,
+              "isolated_tip_deflection_mm": 0.1963854800253162
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.7342239289713038,
+            0.9585855372217251
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            5.274539373326848,
+            -7.49854889763064,
+            3.597599511989689
+          ],
+          "net_mount_torque_Nm": 1.3735899876858986,
+          "required_clamp_normal_N_at_mu_point3": [
+            1284.5313291716077,
+            1826.1539635178497,
+            876.1389300329482
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        }
+      ]
+    },
+    {
+      "revision": "H",
+      "pull_lbf": 5,
+      "mu": 0.4,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 47.314298491188254,
+      "selected_spring_N": 47.314298491188254,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 50.654767517894236,
+        "tangential": -21.229721514328187,
+        "spring": -79.88121849703894
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 54.30699458152194,
+          "traction_N": 21.722797832608777,
+          "spring_N": 47.314298491188254,
+          "rear_reaction_N": [
+            -16.958559017135364,
+            -95.28153558150339,
+            0.0
+          ],
+          "front_reaction_N": [
+            54.36781578554015,
+            117.31169588415389,
+            6.923948449848641
+          ],
+          "max_eye_reaction_N": 129.48295040908977,
+          "rod_screens": [
+            {
+              "transverse_N": 62.98777081953647,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 4.060279128011065,
+              "nominal_combined_stress_MPa": 92.16862090047964,
+              "isolated_tip_deflection_mm": 0.16295629607746495
+            },
+            {
+              "transverse_N": 106.62687168289128,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 6.873316136548799,
+              "nominal_combined_stress_MPa": 154.9312592525546,
+              "isolated_tip_deflection_mm": 0.27585545329986266
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.3828479976838088,
+            0.36958422153621817
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            6.2648511066948425,
+            -10.582873348663195,
+            2.8951842204084057
+          ],
+          "net_mount_torque_Nm": -1.4228380215599492,
+          "required_clamp_normal_N_at_mu_point3": [
+            1525.7062180330545,
+            2577.292803568334,
+            705.0767036917938
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.0231815394945443e-12
+        },
+        {
+          "direction": 1,
+          "normal_N": 72.51530827422319,
+          "traction_N": 21.722797832608777,
+          "spring_N": 47.314298491188254,
+          "rear_reaction_N": [
+            23.528796121439193,
+            -112.33611652027774,
+            0.0
+          ],
+          "front_reaction_N": [
+            -29.53215889429132,
+            152.65307355727896,
+            6.923948449848641
+          ],
+          "max_eye_reaction_N": 155.63756081864636,
+          "rod_screens": [
+            {
+              "transverse_N": 36.76657202081897,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 2.3700242609370927,
+              "nominal_combined_stress_MPa": 55.21354929745666,
+              "isolated_tip_deflection_mm": 0.09511916865804881
+            },
+            {
+              "transverse_N": 52.523292303824405,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 3.3857243191958992,
+              "nominal_combined_stress_MPa": 78.6866513425307,
+              "isolated_tip_deflection_mm": 0.13588353834821792
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.5836555492648822,
+            0.7857079331372071
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            3.6568542816657565,
+            -5.178448514388262,
+            2.8951842204084057
+          ],
+          "net_mount_torque_Nm": 1.3735899876858986,
+          "required_clamp_normal_N_at_mu_point3": [
+            890.5694997309706,
+            1261.1299077360577,
+            705.0767036917938
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.4779288903810084e-12
+        }
+      ]
+    },
+    {
+      "revision": "H",
+      "pull_lbf": 5,
+      "mu": 0.6,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 35.835137152721245,
+      "selected_spring_N": 35.835137152721245,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 50.654767517894236,
+        "tangential": -21.229721514328187,
+        "spring": -79.88121849703894
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 36.20466305434796,
+          "traction_N": 21.722797832608777,
+          "spring_N": 35.835137152721245,
+          "rear_reaction_N": [
+            -17.378736725265604,
+            -62.53521883813895,
+            0.0
+          ],
+          "front_reaction_N": [
+            50.97331054232384,
+            77.12883828230815,
+            4.997969935038887
+          ],
+          "max_eye_reaction_N": 92.58572128516458,
+          "rod_screens": [
+            {
+              "transverse_N": 46.72331759049772,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 3.0118498993663265,
+              "nominal_combined_stress_MPa": 68.1662225596532,
+              "isolated_tip_deflection_mm": 0.12087836537052105
+            },
+            {
+              "transverse_N": 83.22539079857917,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 5.364824199735378,
+              "nominal_combined_stress_MPa": 120.56820295155862,
+              "isolated_tip_deflection_mm": 0.21531324648703923
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.2322796179773869,
+            0.19670661745170018
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            4.647166015033746,
+            -8.262772965420815,
+            2.1927689288271215
+          ],
+          "net_mount_torque_Nm": -1.4228380215599492,
+          "required_clamp_normal_N_at_mu_point3": [
+            1131.7443885924165,
+            2012.2687477865413,
+            534.0144773506391
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 54.412976747049214,
+          "traction_N": 21.722797832608777,
+          "spring_N": 35.835137152721245,
+          "rear_reaction_N": [
+            23.108618413308946,
+            -79.5897997769133,
+            0.0
+          ],
+          "front_reaction_N": [
+            -32.926664137507636,
+            112.4702159554332,
+            4.997969935038887
+          ],
+          "max_eye_reaction_N": 117.29746114796163,
+          "rod_screens": [
+            {
+              "transverse_N": 20.50211879178022,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 1.3215950322923535,
+              "nominal_combined_stress_MPa": 31.21115095663022,
+              "isolated_tip_deflection_mm": 0.053041237951104894
+            },
+            {
+              "transverse_N": 29.169638575477652,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 1.8803153872355107,
+              "nominal_combined_stress_MPa": 44.39238137146907,
+              "isolated_tip_deflection_mm": 0.07546506565213859
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.43308716955846027,
+            0.612830329052689
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            2.0391691900046616,
+            -2.858348131145883,
+            2.1927689288271215
+          ],
+          "net_mount_torque_Nm": 1.3735899876858986,
+          "required_clamp_normal_N_at_mu_point3": [
+            496.60767029033286,
+            696.1058519542652,
+            534.0144773506391
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 5.684341886080801e-13
+        }
+      ]
+    },
+    {
+      "revision": "H",
+      "pull_lbf": 10,
+      "mu": 0.3,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 110.48328888271074,
+      "selected_spring_N": 110.48328888271074,
+      "spring_within_published_max": false,
+      "moment_arms_mm": {
+        "normal": 50.654767517894236,
+        "tangential": -21.229721514328187,
+        "spring": -79.88121849703894
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 144.81865221739181,
+          "traction_N": 43.44559566521755,
+          "spring_N": 110.48328888271074,
+          "rear_reaction_N": [
+            -34.89002920253756,
+            -266.95484572459833,
+            0.0
+          ],
+          "front_reaction_N": [
+            114.99751872228708,
+            320.7643514202291,
+            17.522468211793516
+          ],
+          "max_eye_reaction_N": 341.2055617169162,
+          "rod_screens": [
+            {
+              "transverse_N": 165.60047402726636,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 10.674836393370178,
+              "nominal_combined_stress_MPa": 242.7296099664995,
+              "isolated_tip_deflection_mm": 0.4284266536987179
+            },
+            {
+              "transverse_N": 262.5205485647278,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 16.922438913821264,
+              "nominal_combined_stress_MPa": 382.24479261488295,
+              "isolated_tip_deflection_mm": 0.67916955437108
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            1.1110110701585352,
+            1.1128552540303953
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            16.4708529843245,
+            -26.05242951985035,
+            6.760524509342975
+          ],
+          "net_mount_torque_Nm": -2.8210520261828735,
+          "required_clamp_normal_N_at_mu_point3": [
+            4011.2178863497193,
+            6344.6605571881955,
+            1646.419700229894
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.0231815394945443e-12
+        },
+        {
+          "direction": 1,
+          "normal_N": 181.23527960279435,
+          "traction_N": 43.44559566521755,
+          "spring_N": 110.48328888271074,
+          "rear_reaction_N": [
+            46.08468107461154,
+            -301.06400760214706,
+            0.0
+          ],
+          "front_reaction_N": [
+            -52.80243063737586,
+            391.4471067664793,
+            17.522468211793516
+          ],
+          "max_eye_reaction_N": 395.380792362623,
+          "rod_screens": [
+            {
+              "transverse_N": 113.15807642983134,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 7.294326659222232,
+              "nominal_combined_stress_MPa": 168.81946676045354,
+              "isolated_tip_deflection_mm": 0.2927523988598856
+            },
+            {
+              "transverse_N": 154.2597081222855,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 9.943794883239908,
+              "nominal_combined_stress_MPa": 229.6783703213632,
+              "isolated_tip_deflection_mm": 0.39908684404182365
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            1.512626173320682,
+            1.9451026772323732
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            11.254859334266332,
+            -15.243579851300488,
+            6.760524509342975
+          ],
+          "net_mount_torque_Nm": 2.7718039923088225,
+          "required_clamp_normal_N_at_mu_point3": [
+            2740.944449745552,
+            3712.334765523644,
+            1646.419700229894
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        }
+      ]
+    },
+    {
+      "revision": "H",
+      "pull_lbf": 10,
+      "mu": 0.4,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 87.52496620577674,
+      "selected_spring_N": 87.52496620577674,
+      "spring_within_published_max": false,
+      "moment_arms_mm": {
+        "normal": 50.654767517894236,
+        "tangential": -21.229721514328187,
+        "spring": -79.88121849703894
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 108.61398916304388,
+          "traction_N": 43.44559566521755,
+          "spring_N": 87.52496620577674,
+          "rear_reaction_N": [
+            -35.730384618798055,
+            -201.46221223786955,
+            0.0
+          ],
+          "front_reaction_N": [
+            108.20850823585447,
+            240.3986362165377,
+            13.670511182174007
+          ],
+          "max_eye_reaction_N": 263.9838412202197,
+          "rod_screens": [
+            {
+              "transverse_N": 133.07156756918891,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 8.577977936080703,
+              "nominal_combined_stress_MPa": 194.72481328484673,
+              "isolated_tip_deflection_mm": 0.34427079228483026
+            },
+            {
+              "transverse_N": 215.71542719288428,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 13.905315829173587,
+              "nominal_combined_stress_MPa": 313.5155740121981,
+              "isolated_tip_deflection_mm": 0.5580795536142006
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.8098743107456917,
+            0.7671000458613595
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            13.235482801002318,
+            -21.412228753365596,
+            5.3556939261804075
+          ],
+          "net_mount_torque_Nm": -2.821052026182873,
+          "required_clamp_normal_N_at_mu_point3": [
+            3223.294227468445,
+            5214.612445624612,
+            1304.295247547585
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.0231815394945443e-12
+        },
+        {
+          "direction": 1,
+          "normal_N": 145.0306165484464,
+          "traction_N": 43.44559566521755,
+          "spring_N": 87.52496620577674,
+          "rear_reaction_N": [
+            45.24432565835106,
+            -235.57137411541822,
+            0.0
+          ],
+          "front_reaction_N": [
+            -59.59144112380849,
+            311.0813915627878,
+            13.670511182174007
+          ],
+          "max_eye_reaction_N": 317.03257704506456,
+          "rod_screens": [
+            {
+              "transverse_N": 80.62916997175387,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 5.1974682019327565,
+              "nominal_combined_stress_MPa": 120.81467007880072,
+              "isolated_tip_deflection_mm": 0.20859653744599785
+            },
+            {
+              "transverse_N": 107.48091619554525,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 6.928369031166333,
+              "nominal_combined_stress_MPa": 160.98701945012306,
+              "isolated_tip_deflection_mm": 0.27806496045746804
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            1.2114894139078385,
+            1.5993474690633374
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            8.019489150944144,
+            -10.60337908481573,
+            5.3556939261804075
+          ],
+          "net_mount_torque_Nm": 2.7718039923088225,
+          "required_clamp_normal_N_at_mu_point3": [
+            1953.020790864277,
+            2582.286653960059,
+            1304.295247547585
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        }
+      ]
+    },
+    {
+      "revision": "H",
+      "pull_lbf": 10,
+      "mu": 0.6,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 64.56664352884272,
+      "selected_spring_N": 64.56664352884272,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 50.654767517894236,
+        "tangential": -21.229721514328187,
+        "spring": -79.88121849703894
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 72.40932610869592,
+          "traction_N": 43.44559566521755,
+          "spring_N": 64.56664352884272,
+          "rear_reaction_N": [
+            -36.57074003505855,
+            -135.96957875114072,
+            0.0
+          ],
+          "front_reaction_N": [
+            101.41949774942184,
+            160.03292101284623,
+            9.818554152554498
+          ],
+          "max_eye_reaction_N": 189.71782820097724,
+          "rod_screens": [
+            {
+              "transverse_N": 100.54266111111146,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 6.48111947879123,
+              "nominal_combined_stress_MPa": 146.72001660319395,
+              "isolated_tip_deflection_mm": 0.2601149308709425
+            },
+            {
+              "transverse_N": 168.91413893480672,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 10.888439832359255,
+              "nominal_combined_stress_MPa": 244.79186829906013,
+              "isolated_tip_deflection_mm": 0.4369994695445387
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.5087375513328483,
+            0.42134483769232345
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            10.00011261768013,
+            -16.772027986880843,
+            3.950863343017839
+          ],
+          "net_mount_torque_Nm": -2.821052026182873,
+          "required_clamp_normal_N_at_mu_point3": [
+            2435.37056858717,
+            4084.5643340610286,
+            962.1707948652755
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 108.82595349409843,
+          "traction_N": 43.44559566521755,
+          "spring_N": 64.56664352884272,
+          "rear_reaction_N": [
+            44.40397024209056,
+            -170.07874062868936,
+            0.0
+          ],
+          "front_reaction_N": [
+            -66.38045161024111,
+            230.7156763590963,
+            9.818554152554498
+          ],
+          "max_eye_reaction_N": 240.27586578651938,
+          "rod_screens": [
+            {
+              "transverse_N": 48.10026351367641,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 3.100609744643281,
+              "nominal_combined_stress_MPa": 72.80987339714791,
+              "isolated_tip_deflection_mm": 0.12444067603211012
+            },
+            {
+              "transverse_N": 60.75336069132836,
+              "exposed_length_mm": 64.46138790407419,
+              "bending_moment_Nm": 3.91624594999985,
+              "nominal_combined_stress_MPa": 92.36935820966298,
+              "isolated_tip_deflection_mm": 0.15717563113769487
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.9103526544949948,
+            1.2535922608943009
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            4.784118967621956,
+            -5.963178318330971,
+            3.950863343017839
+          ],
+          "net_mount_torque_Nm": 2.7718039923088225,
+          "required_clamp_normal_N_at_mu_point3": [
+            1165.0971319830019,
+            1452.238542396474,
+            962.1707948652755
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.0231815394945443e-12
+        }
+      ]
+    },
+    {
+      "revision": "I",
+      "pull_lbf": 5,
+      "mu": 0.3,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 61.2265117465292,
+      "selected_spring_N": 61.2265117465292,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 54.14476403394804,
+        "tangential": -21.229721514328176,
+        "spring": -81.53007026772462
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 72.40932610869592,
+          "traction_N": 21.722797832608777,
+          "spring_N": 61.2265117465292,
+          "rear_reaction_N": [
+            23.437893490441628,
+            -52.59191512712573,
+            0.0
+          ],
+          "front_reaction_N": [
+            17.987341358395522,
+            80.95777355187961,
+            -17.119821754187754
+          ],
+          "max_eye_reaction_N": 84.68053993991786,
+          "rod_screens": [
+            {
+              "transverse_N": 8.210954607209656,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.544249606299452,
+              "nominal_combined_stress_MPa": 13.36684251052866,
+              "isolated_tip_deflection_mm": 0.023095268650184853
+            },
+            {
+              "transverse_N": 60.83921773767901,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 4.032627372245437,
+              "nominal_combined_stress_MPa": 91.23868785054586,
+              "isolated_tip_deflection_mm": 0.1711248137804875
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.022497387991299484,
+            0.022744412801865822
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            0.8316330175517901,
+            -5.913006938569191,
+            3.6601015947912727
+          ],
+          "net_mount_torque_Nm": -1.421272326226129,
+          "required_clamp_normal_N_at_mu_point3": [
+            202.5311766219702,
+            1440.0200898321273,
+            891.3603319060891
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 89.44399074253529,
+          "traction_N": 21.722797832608777,
+          "spring_N": 61.2265117465292,
+          "rear_reaction_N": [
+            43.683492059103415,
+            -60.56955909012544,
+            0.0
+          ],
+          "front_reaction_N": [
+            -45.67499633971059,
+            106.04349587741689,
+            -17.119821754187754
+          ],
+          "max_eye_reaction_N": 116.72410464609042,
+          "rod_screens": [
+            {
+              "transverse_N": 4.663800900394491,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.30913236344894585,
+              "nominal_combined_stress_MPa": 8.497772958411957,
+              "isolated_tip_deflection_mm": 0.013118052635561782
+            },
+            {
+              "transverse_N": 24.766104403214296,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 1.641580451459965,
+              "nominal_combined_stress_MPa": 39.07560327343398,
+              "isolated_tip_deflection_mm": 0.0696605768723324
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.029579546673312848,
+            0.045014279317139236
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            -0.4723653949627528,
+            -1.812580516808801,
+            3.6601015947912727
+          ],
+          "net_mount_torque_Nm": 1.3751556830197191,
+          "required_clamp_normal_N_at_mu_point3": [
+            115.03718252907173,
+            441.425553150893,
+            891.3603319060891
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        }
+      ]
+    },
+    {
+      "revision": "I",
+      "pull_lbf": 5,
+      "mu": 0.4,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 49.20461030839019,
+      "selected_spring_N": 49.20461030839019,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 54.14476403394804,
+        "tangential": -21.229721514328176,
+        "spring": -81.53007026772462
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 54.306994581521955,
+          "traction_N": 21.722797832608777,
+          "spring_N": 49.20461030839019,
+          "rear_reaction_N": [
+            17.011900163960103,
+            -38.41671598836939,
+            0.0
+          ],
+          "front_reaction_N": [
+            20.538164237476987,
+            59.623083804600505,
+            -13.957514891840551
+          ],
+          "max_eye_reaction_N": 64.58746422156504,
+          "rod_screens": [
+            {
+              "transverse_N": 6.08983038586253,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.4036543798483447,
+              "nominal_combined_stress_MPa": 9.898849076066364,
+              "isolated_tip_deflection_mm": 0.017129100759132085
+            },
+            {
+              "transverse_N": 51.10697465302428,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 3.387541664113151,
+              "nominal_combined_stress_MPa": 76.42907167139529,
+              "isolated_tip_deflection_mm": 0.1437505583666717
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.016409717987338816,
+            0.015147606343465365
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            0.6167984433535332,
+            -4.979506881543548,
+            2.941436111963886
+          ],
+          "net_mount_torque_Nm": -1.421272326226129,
+          "required_clamp_normal_N_at_mu_point3": [
+            150.21158592132403,
+            1212.6807936090722,
+            716.3406263836798
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 71.3416592153613,
+          "traction_N": 21.722797832608777,
+          "spring_N": 49.20461030839019,
+          "rear_reaction_N": [
+            37.25749873262189,
+            -46.39435995136909,
+            0.0
+          ],
+          "front_reaction_N": [
+            -43.12417346062912,
+            84.70880613013775,
+            -13.957514891840551
+          ],
+          "max_eye_reaction_N": 96.07334903401484,
+          "rod_screens": [
+            {
+              "transverse_N": 6.784925121741622,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.4497275899000536,
+              "nominal_combined_stress_MPa": 11.303548197619966,
+              "isolated_tip_deflection_mm": 0.019084220526614563
+            },
+            {
+              "transverse_N": 16.43607317573309,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 1.0894380474527583,
+              "nominal_combined_stress_MPa": 26.339687619422186,
+              "isolated_tip_deflection_mm": 0.04623037682054015
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.023491876669352173,
+            0.03741747285873876
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            -0.6871999691610099,
+            -0.8790804597831561,
+            2.941436111963886
+          ],
+          "net_mount_torque_Nm": 1.3751556830197191,
+          "required_clamp_normal_N_at_mu_point3": [
+            167.35677322971793,
+            214.08625692783727,
+            716.3406263836798
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 3.410605131648481e-13
+        }
+      ]
+    },
+    {
+      "revision": "I",
+      "pull_lbf": 5,
+      "mu": 0.6,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 37.18270887025117,
+      "selected_spring_N": 37.18270887025117,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 54.14476403394804,
+        "tangential": -21.229721514328176,
+        "spring": -81.53007026772462
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 36.20466305434796,
+          "traction_N": 21.722797832608777,
+          "spring_N": 37.18270887025117,
+          "rear_reaction_N": [
+            10.585906837478582,
+            -24.241516849613042,
+            0.0
+          ],
+          "front_reaction_N": [
+            23.08898711655845,
+            38.288394057321355,
+            -10.795208029493349
+          ],
+          "max_eye_reaction_N": 45.996075506040306,
+          "rod_screens": [
+            {
+              "transverse_N": 3.9687061645153943,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.2630591533972366,
+              "nominal_combined_stress_MPa": 6.430855641604053,
+              "isolated_tip_deflection_mm": 0.01116293286807929
+            },
+            {
+              "transverse_N": 41.380326655400225,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 2.742826817112039,
+              "nominal_combined_stress_MPa": 61.62772994439281,
+              "isolated_tip_deflection_mm": 0.11639204046990187
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.010322047983378142,
+            0.007550799885064895
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            0.4019638691552755,
+            -4.046006824517903,
+            2.2227706291364986
+          ],
+          "net_mount_torque_Nm": -1.421272326226129,
+          "required_clamp_normal_N_at_mu_point3": [
+            97.8919952206777,
+            985.3414973860164,
+            541.3209208612703
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.1368683772161603e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 53.23932768818733,
+          "traction_N": 21.722797832608777,
+          "spring_N": 37.18270887025117,
+          "rear_reaction_N": [
+            30.831505406140366,
+            -32.21916081261274,
+            0.0
+          ],
+          "front_reaction_N": [
+            -40.573350581547665,
+            63.37411638285862,
+            -10.795208029493349
+          ],
+          "max_eye_reaction_N": 76.01981268801785,
+          "rod_screens": [
+            {
+              "transverse_N": 8.906049343088753,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.5903228163511614,
+              "nominal_combined_stress_MPa": 14.109323436827973,
+              "isolated_tip_deflection_mm": 0.025050388417667345
+            },
+            {
+              "transverse_N": 10.808571054297891,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.716428335360188,
+              "nominal_combined_stress_MPa": 17.60048330238845,
+              "isolated_tip_deflection_mm": 0.030401684598820682
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.017404206665391497,
+            0.0298206664003383
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            -0.9020345433592675,
+            0.05441959724248818,
+            2.2227706291364986
+          ],
+          "net_mount_torque_Nm": 1.3751556830197191,
+          "required_clamp_normal_N_at_mu_point3": [
+            219.67636393036423,
+            13.253039295218313,
+            541.3209208612703
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 3.410605131648481e-13
+        }
+      ]
+    },
+    {
+      "revision": "I",
+      "pull_lbf": 10,
+      "mu": 0.3,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 114.97054520709494,
+      "selected_spring_N": 114.97054520709494,
+      "spring_within_published_max": false,
+      "moment_arms_mm": {
+        "normal": 54.14476403394804,
+        "tangential": -21.229721514328176,
+        "spring": -81.53007026772462
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 144.81865221739181,
+          "traction_N": 43.44559566521755,
+          "spring_N": 114.97054520709494,
+          "rear_reaction_N": [
+            42.04256316207454,
+            -111.97346602246712,
+            0.0
+          ],
+          "front_reaction_N": [
+            38.41503041094873,
+            163.79186133089613,
+            -31.256946958308017
+          ],
+          "max_eye_reaction_N": 171.11541465592194,
+          "rod_screens": [
+            {
+              "transverse_N": 24.130839908814682,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 1.599472990450568,
+              "nominal_combined_stress_MPa": 38.2022708478364,
+              "isolated_tip_deflection_mm": 0.06787374393220137
+            },
+            {
+              "transverse_N": 123.83624322733509,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 8.208281478368109,
+              "nominal_combined_stress_MPa": 185.6746587711244,
+              "isolated_tip_deflection_mm": 0.3483189766332015
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.04617129972914092,
+            0.045571080593332244
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            2.4440523872590814,
+            -12.136441711644506,
+            6.872902993536371
+          ],
+          "net_mount_torque_Nm": -2.819486330849053,
+          "required_clamp_normal_N_at_mu_point3": [
+            595.2106220776532,
+            2955.6400094591563,
+            1673.7877173123381
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 2.8421709430404007e-12
+        },
+        {
+          "direction": 1,
+          "normal_N": 178.88798148507058,
+          "traction_N": 43.44559566521755,
+          "spring_N": 114.97054520709494,
+          "rear_reaction_N": [
+            82.5337602993981,
+            -127.92875394846656,
+            0.0
+          ],
+          "front_reaction_N": [
+            -88.90964498526348,
+            213.96330598197073,
+            -31.256946958308017
+          ],
+          "max_eye_reaction_N": 233.799525258916,
+          "rod_screens": [
+            {
+              "transverse_N": 1.6186711063935768,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.10729094904622562,
+              "nominal_combined_stress_MPa": 5.662992889379179,
+              "isolated_tip_deflection_mm": 0.004552898639291803
+            },
+            {
+              "transverse_N": 49.86862499060202,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 3.305459695758023,
+              "nominal_combined_stress_MPa": 78.65487336247011,
+              "isolated_tip_deflection_mm": 0.1402674045185923
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.06033561709316764,
+            0.09011081362387909
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            -0.16394443777000106,
+            -3.9355888681237294,
+            6.872902993536371
+          ],
+          "net_mount_torque_Nm": 2.7733696876426435,
+          "required_clamp_normal_N_at_mu_point3": [
+            39.9260962244298,
+            958.4509360966882,
+            1673.7877173123381
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        }
+      ]
+    },
+    {
+      "revision": "I",
+      "pull_lbf": 10,
+      "mu": 0.4,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 90.92674233081694,
+      "selected_spring_N": 90.92674233081694,
+      "spring_within_published_max": false,
+      "moment_arms_mm": {
+        "normal": 54.14476403394804,
+        "tangential": -21.229721514328176,
+        "spring": -81.53007026772462
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 108.6139891630439,
+          "traction_N": 43.44559566521755,
+          "spring_N": 90.92674233081694,
+          "rear_reaction_N": [
+            29.19057650911151,
+            -83.62306774495451,
+            0.0
+          ],
+          "front_reaction_N": [
+            43.51667616911165,
+            121.12248183633798,
+            -24.93233323361362
+          ],
+          "max_eye_reaction_N": 131.09530102743312,
+          "rod_screens": [
+            {
+              "transverse_N": 19.888591466120456,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 1.318282537548355,
+              "nominal_combined_stress_MPa": 31.266283978911847,
+              "isolated_tip_deflection_mm": 0.055941408150095906
+            },
+            {
+              "transverse_N": 104.41359496924964,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 6.920883219160337,
+              "nominal_combined_stress_MPa": 156.11729958700303,
+              "isolated_tip_deflection_mm": 0.29368814491180106
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.03399595972121961,
+            0.03037746767653136
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            2.01438323886257,
+            -10.269441597593222,
+            5.435572027881598
+          ],
+          "net_mount_torque_Nm": -2.819486330849053,
+          "required_clamp_normal_N_at_mu_point3": [
+            490.5714406763616,
+            2500.9614170130462,
+            1323.7483062675196
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        },
+        {
+          "direction": 1,
+          "normal_N": 142.6833184307226,
+          "traction_N": 43.44559566521755,
+          "spring_N": 90.92674233081694,
+          "rear_reaction_N": [
+            69.68177364643506,
+            -99.57835567095388,
+            0.0
+          ],
+          "front_reaction_N": [
+            -83.80799922710057,
+            171.29392648741245,
+            -24.93233323361362
+          ],
+          "max_eye_reaction_N": 192.32007494382043,
+          "rod_screens": [
+            {
+              "transverse_N": 5.8609195490878365,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.38848140194844094,
+              "nominal_combined_stress_MPa": 11.27454336779519,
+              "isolated_tip_deflection_mm": 0.01648523442139736
+            },
+            {
+              "transverse_N": 32.22967514102606,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 2.1362909485896737,
+              "nominal_combined_stress_MPa": 51.735386841807234,
+              "isolated_tip_deflection_mm": 0.09065365009284056
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.048160277085246304,
+            0.07491720070707816
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            -0.5936135861665153,
+            -2.068588754072438,
+            5.435572027881598
+          ],
+          "net_mount_torque_Nm": 2.7733696876426435,
+          "required_clamp_normal_N_at_mu_point3": [
+            144.5652776257222,
+            503.7723436505763,
+            1323.7483062675196
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        }
+      ]
+    },
+    {
+      "revision": "I",
+      "pull_lbf": 10,
+      "mu": 0.6,
+      "mass_kg": 1.2,
+      "crank_deg": 18,
+      "contact_z_mm": 0,
+      "housing_angle_deg": 4.945348622436723,
+      "required_spring_N": 66.88293945453891,
+      "selected_spring_N": 66.88293945453891,
+      "spring_within_published_max": true,
+      "moment_arms_mm": {
+        "normal": 54.14476403394804,
+        "tangential": -21.229721514328176,
+        "spring": -81.53007026772462
+      },
+      "directions": [
+        {
+          "direction": -1,
+          "normal_N": 72.40932610869594,
+          "traction_N": 43.44559566521755,
+          "spring_N": 66.88293945453891,
+          "rear_reaction_N": [
+            16.33858985614846,
+            -55.27266946744182,
+            0.0
+          ],
+          "front_reaction_N": [
+            48.61832192727458,
+            78.45310234177971,
+            -18.607719508919214
+          ],
+          "max_eye_reaction_N": 94.15347959261241,
+          "rod_screens": [
+            {
+              "transverse_N": 15.646343023426196,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 1.0370920846461396,
+              "nominal_combined_stress_MPa": 24.33029710998724,
+              "isolated_tip_deflection_mm": 0.04400907236799035
+            },
+            {
+              "transverse_N": 85.02097989806848,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 5.635475660295035,
+              "nominal_combined_stress_MPa": 126.60435582779513,
+              "isolated_tip_deflection_mm": 0.23914178869333017
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.021820619713298264,
+            0.01518385475973043
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            1.5847140904660566,
+            -8.402441483541933,
+            3.998241062226824
+          ],
+          "net_mount_torque_Nm": -2.819486330849053,
+          "required_clamp_normal_N_at_mu_point3": [
+            385.9322592750693,
+            2046.282824566935,
+            973.7088952227009
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 1.0231815394945443e-12
+        },
+        {
+          "direction": 1,
+          "normal_N": 106.47865537637468,
+          "traction_N": 43.44559566521755,
+          "spring_N": 66.88293945453891,
+          "rear_reaction_N": [
+            56.82978699347203,
+            -71.22795739344119,
+            0.0
+          ],
+          "front_reaction_N": [
+            -78.70635346893765,
+            128.6245469928542,
+            -18.607719508919214
+          ],
+          "max_eye_reaction_N": 151.9381827942434,
+          "rod_screens": [
+            {
+              "transverse_N": 10.103167991782115,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 0.6696718548506575,
+              "nominal_combined_stress_MPa": 16.886093846211228,
+              "isolated_tip_deflection_mm": 0.028417570203502968
+            },
+            {
+              "transverse_N": 18.71386362089068,
+              "exposed_length_mm": 66.28335343877944,
+              "bending_moment_Nm": 1.2404176365886137,
+              "nominal_combined_stress_MPa": 30.91351964681145,
+              "isolated_tip_deflection_mm": 0.05263720584058463
+            }
+          ],
+          "isolated_plate_tip_deflection_mm": [
+            0.03598493707732497,
+            0.05972358779027723
+          ],
+          "individual_pipe_clamp_torque_Nm": [
+            -1.0232827345630313,
+            -0.20158864002115023,
+            3.998241062226824
+          ],
+          "net_mount_torque_Nm": 2.7733696876426435,
+          "required_clamp_normal_N_at_mu_point3": [
+            249.20445902701502,
+            49.09375120446534,
+            973.7088952227009
+          ],
+          "force_balance_error_N": 0.0,
+          "moment_balance_error_Nmm": 7.958078640513122e-13
+        }
+      ]
+    }
+  ],
+  "fixed_preload_sensitivity": [
+    {
+      "pull_lbf": 5,
+      "mu": 0.3,
+      "fixed_preload_N": 63.12787158343036,
+      "max_eye_reaction_N": 141.089919716548,
+      "normal_range_N": [
+        72.40932610869592,
+        96.06267310227736
+      ],
+      "max_rod_deflection_mm": 0.2129704812810167,
+      "max_individual_clamp_torque_Nm": 7.487699218470653,
+      "spring_within_published_max": true
+    },
+    {
+      "pull_lbf": 5,
+      "mu": 0.4,
+      "fixed_preload_N": 51.10597014529135,
+      "max_eye_reaction_N": 117.2814733401115,
+      "normal_range_N": [
+        54.30699458152194,
+        77.96034157510339
+      ],
+      "max_rod_deflection_mm": 0.18118081257994795,
+      "max_individual_clamp_torque_Nm": 6.385736487085097,
+      "spring_within_published_max": true
+    },
+    {
+      "pull_lbf": 5,
+      "mu": 0.6,
+      "fixed_preload_N": 39.08406870715233,
+      "max_eye_reaction_N": 93.97711861479293,
+      "normal_range_N": [
+        36.20466305434796,
+        59.8580100479294
+      ],
+      "max_rod_deflection_mm": 0.1494249573160585,
+      "max_individual_clamp_torque_Nm": 5.283773755699539,
+      "spring_within_published_max": true
+    },
+    {
+      "pull_lbf": 10,
+      "mu": 0.3,
+      "fixed_preload_N": 116.87190504399612,
+      "max_eye_reaction_N": 273.76906907135907,
+      "normal_range_N": [
+        144.81865221739184,
+        185.50666384481264
+      ],
+      "max_rod_deflection_mm": 0.41727157527330455,
+      "max_individual_clamp_torque_Nm": 14.70456613405334,
+      "spring_within_published_max": false
+    },
+    {
+      "pull_lbf": 10,
+      "mu": 0.4,
+      "fixed_preload_N": 92.8281021677181,
+      "max_eye_reaction_N": 226.18869526856844,
+      "normal_range_N": [
+        108.61398916304388,
+        149.3020007904647
+      ],
+      "max_rod_deflection_mm": 0.3537495878112324,
+      "max_individual_clamp_torque_Nm": 12.500640671282229,
+      "spring_within_published_max": false
+    },
+    {
+      "pull_lbf": 10,
+      "mu": 0.6,
+      "fixed_preload_N": 68.78429929144008,
+      "max_eye_reaction_N": 179.68264723901711,
+      "normal_range_N": [
+        72.40932610869595,
+        113.09733773611673
+      ],
+      "max_rod_deflection_mm": 0.2903223286435645,
+      "max_individual_clamp_torque_Nm": 10.296715208511111,
+      "spring_within_published_max": true
+    }
+  ],
+  "equilibrium_checks_pass": true
+}
