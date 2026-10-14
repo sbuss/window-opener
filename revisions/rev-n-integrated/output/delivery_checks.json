@@ -1,0 +1,11 @@
+{
+  "python_syntax": "pass",
+  "browser_script_count": 4,
+  "local_links_checked": 24,
+  "nominal_and_sampled_geometry": "pass",
+  "architecture_counts": "2 clamps, 2 short pivots, 2 torsion coil envelopes; external arms/spring removed",
+  "historical_I_through_M_unchanged": true,
+  "new_native_sha256": "3386746987a3d167ebe23e0c1d6ae3d8426cce4cdbcff6c7f4dc0bf456c5c835",
+  "scope": "Layout prototype. Spring legs/selection, pin retention and shell manufacture incomplete; not an order-ready BOM.",
+  "physical_validation": false
+}

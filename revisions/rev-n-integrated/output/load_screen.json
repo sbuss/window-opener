@@ -1,0 +1,952 @@
+{
+  "status": "First-principles rigid-body screen, not FEA or catalog spring approval. Assumes vertical gravity; actual housing angle changes its contribution.",
+  "envelopes": {
+    "M": {
+      "min_mm": [
+        -56.3186,
+        -124.5912,
+        -170.0
+      ],
+      "max_mm": [
+        68.675,
+        24.0662,
+        58.0
+      ],
+      "xyz_mm": [
+        124.9936,
+        148.6574,
+        228.0
+      ],
+      "box_volume_mm3": 4236518.97912192
+    },
+    "N": {
+      "min_mm": [
+        -33.6,
+        -127.0,
+        -168.0
+      ],
+      "max_mm": [
+        34.0,
+        17.6873,
+        53.0
+      ],
+      "xyz_mm": [
+        67.6,
+        144.6873,
+        221.0
+      ],
+      "box_volume_mm3": 2161570.38708
+    }
+  },
+  "nominal_case": {
+    "hinge_reactions": [
+      {
+        "direction": -1,
+        "rear_N": [
+          -10.861398916304388,
+          -47.05045573584199,
+          -0.0
+        ],
+        "front_N": [
+          32.584196748913165,
+          159.67503942974818,
+          0.0
+        ],
+        "peak_N": 162.96578811107415
+      },
+      {
+        "direction": 1,
+        "rear_N": [
+          10.861398916304388,
+          -26.092538708602447,
+          -0.0
+        ],
+        "front_N": [
+          -32.584196748913165,
+          96.80128834802957,
+          0.0
+        ],
+        "peak_N": 102.13823624681528
+      }
+    ],
+    "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+    "pull_lbf": 5,
+    "mu": 0.4,
+    "moving_mass_kg": 1.2,
+    "traction_N": 21.722797832608777,
+    "required_normal_N": 54.30699458152194,
+    "required_total_spring_Nmm": 1566.5920489577065,
+    "each_of_two_springs_Nmm": 783.2960244788533,
+    "normal_N_at_1650Nmm": [
+      100.8566036939062,
+      58.94076963942713
+    ],
+    "nominal_preload_sufficient": true
+  },
+  "sensitivity": [
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -50.13773443954568,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            162.76231813345188,
+            0.0
+          ],
+          "peak_N": 165.99187354189024
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -29.179817412306164,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            99.88856705173329,
+            0.0
+          ],
+          "peak_N": 105.06881414302009
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.3,
+      "moving_mass_kg": 0.8,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 72.40932610869592,
+      "required_total_spring_Nmm": 1821.8261364468383,
+      "each_of_two_springs_Nmm": 910.9130682234191,
+      "normal_N_at_1650Nmm": [
+        104.7792636939062,
+        62.86342963942713
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -47.05045573584199,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            159.67503942974818,
+            0.0
+          ],
+          "peak_N": 162.96578811107415
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -26.092538708602447,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            96.80128834802957,
+            0.0
+          ],
+          "peak_N": 102.13823624681528
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.3,
+      "moving_mass_kg": 1.2,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 72.40932610869592,
+      "required_total_spring_Nmm": 1892.4340164468383,
+      "each_of_two_springs_Nmm": 946.2170082234192,
+      "normal_N_at_1650Nmm": [
+        100.8566036939062,
+        58.94076963942713
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -44.734996708064216,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            157.35958040197042,
+            0.0
+          ],
+          "peak_N": 160.69775176416152
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -23.77707968082467,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            94.48582932025181,
+            0.0
+          ],
+          "peak_N": 99.94649478649885
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.3,
+      "moving_mass_kg": 1.5,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 72.40932610869592,
+      "required_total_spring_Nmm": 1945.3899264468382,
+      "each_of_two_springs_Nmm": 972.6949632234191,
+      "normal_N_at_1650Nmm": [
+        97.9146086939062,
+        55.99877463942713
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -50.13773443954568,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            162.76231813345188,
+            0.0
+          ],
+          "peak_N": 165.99187354189024
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -29.179817412306164,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            99.88856705173329,
+            0.0
+          ],
+          "peak_N": 105.06881414302009
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.4,
+      "moving_mass_kg": 0.8,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 54.30699458152194,
+      "required_total_spring_Nmm": 1495.9841689577065,
+      "each_of_two_springs_Nmm": 747.9920844788533,
+      "normal_N_at_1650Nmm": [
+        104.7792636939062,
+        62.86342963942713
+      ],
+      "nominal_preload_sufficient": true
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -47.05045573584199,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            159.67503942974818,
+            0.0
+          ],
+          "peak_N": 162.96578811107415
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -26.092538708602447,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            96.80128834802957,
+            0.0
+          ],
+          "peak_N": 102.13823624681528
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.4,
+      "moving_mass_kg": 1.2,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 54.30699458152194,
+      "required_total_spring_Nmm": 1566.5920489577065,
+      "each_of_two_springs_Nmm": 783.2960244788533,
+      "normal_N_at_1650Nmm": [
+        100.8566036939062,
+        58.94076963942713
+      ],
+      "nominal_preload_sufficient": true
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -44.734996708064216,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            157.35958040197042,
+            0.0
+          ],
+          "peak_N": 160.69775176416152
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -23.77707968082467,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            94.48582932025181,
+            0.0
+          ],
+          "peak_N": 99.94649478649885
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.4,
+      "moving_mass_kg": 1.5,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 54.30699458152194,
+      "required_total_spring_Nmm": 1619.5479589577064,
+      "each_of_two_springs_Nmm": 809.7739794788532,
+      "normal_N_at_1650Nmm": [
+        97.9146086939062,
+        55.99877463942713
+      ],
+      "nominal_preload_sufficient": true
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -50.13773443954568,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            162.76231813345188,
+            0.0
+          ],
+          "peak_N": 165.99187354189024
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -29.179817412306164,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            99.88856705173329,
+            0.0
+          ],
+          "peak_N": 105.06881414302009
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.6,
+      "moving_mass_kg": 0.8,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 36.20466305434796,
+      "required_total_spring_Nmm": 1170.142201468575,
+      "each_of_two_springs_Nmm": 585.0711007342875,
+      "normal_N_at_1650Nmm": [
+        104.7792636939062,
+        62.86342963942713
+      ],
+      "nominal_preload_sufficient": true
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -47.05045573584199,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            159.67503942974818,
+            0.0
+          ],
+          "peak_N": 162.96578811107415
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -26.092538708602447,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            96.80128834802957,
+            0.0
+          ],
+          "peak_N": 102.13823624681528
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.6,
+      "moving_mass_kg": 1.2,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 36.20466305434796,
+      "required_total_spring_Nmm": 1240.750081468575,
+      "each_of_two_springs_Nmm": 620.3750407342875,
+      "normal_N_at_1650Nmm": [
+        100.8566036939062,
+        58.94076963942713
+      ],
+      "nominal_preload_sufficient": true
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -10.861398916304388,
+            -44.734996708064216,
+            -0.0
+          ],
+          "front_N": [
+            32.584196748913165,
+            157.35958040197042,
+            0.0
+          ],
+          "peak_N": 160.69775176416152
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            10.861398916304388,
+            -23.77707968082467,
+            -0.0
+          ],
+          "front_N": [
+            -32.584196748913165,
+            94.48582932025181,
+            0.0
+          ],
+          "peak_N": 99.94649478649885
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 1.3982140046229241,
+      "pull_lbf": 5,
+      "mu": 0.6,
+      "moving_mass_kg": 1.5,
+      "traction_N": 21.722797832608777,
+      "required_normal_N": 36.20466305434796,
+      "required_total_spring_Nmm": 1293.705991468575,
+      "each_of_two_springs_Nmm": 646.8529957342874,
+      "normal_N_at_1650Nmm": [
+        97.9146086939062,
+        55.99877463942713
+      ],
+      "nominal_preload_sufficient": true
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -60.616692953165455,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            194.19919367431118,
+            0.0
+          ],
+          "peak_N": 204.84200334609147
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -18.7008588986864,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            68.451691510874,
+            0.0
+          ],
+          "peak_N": 94.51218747752796
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.3,
+      "moving_mass_kg": 0.8,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 144.81865221739184,
+      "required_total_spring_Nmm": 3502.4365128936765,
+      "each_of_two_springs_Nmm": 1751.2182564468383,
+      "normal_N_at_1650Nmm": [
+        125.73718072114573,
+        41.9055126121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -57.52941424946178,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            191.1119149706075,
+            0.0
+          ],
+          "peak_N": 201.91751671120625
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -15.613580194982696,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            65.3644128071703,
+            0.0
+          ],
+          "peak_N": 92.30073657730853
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.3,
+      "moving_mass_kg": 1.2,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 144.81865221739184,
+      "required_total_spring_Nmm": 3573.0443928936766,
+      "each_of_two_springs_Nmm": 1786.5221964468383,
+      "normal_N_at_1650Nmm": [
+        121.81452072114573,
+        37.9828526121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -55.21395522168399,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            188.79645594282974,
+            0.0
+          ],
+          "peak_N": 199.7273673978115
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -13.298121167204911,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            63.04895377939251,
+            0.0
+          ],
+          "peak_N": 90.67574142935644
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.3,
+      "moving_mass_kg": 1.5,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 144.81865221739184,
+      "required_total_spring_Nmm": 3626.0003028936762,
+      "each_of_two_springs_Nmm": 1813.0001514468381,
+      "normal_N_at_1650Nmm": [
+        118.87252572114575,
+        35.0408576121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -60.616692953165455,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            194.19919367431118,
+            0.0
+          ],
+          "peak_N": 204.84200334609147
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -18.7008588986864,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            68.451691510874,
+            0.0
+          ],
+          "peak_N": 94.51218747752796
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.4,
+      "moving_mass_kg": 0.8,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 108.61398916304388,
+      "required_total_spring_Nmm": 2850.752577915413,
+      "each_of_two_springs_Nmm": 1425.3762889577065,
+      "normal_N_at_1650Nmm": [
+        125.73718072114573,
+        41.9055126121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -57.52941424946178,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            191.1119149706075,
+            0.0
+          ],
+          "peak_N": 201.91751671120625
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -15.613580194982696,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            65.3644128071703,
+            0.0
+          ],
+          "peak_N": 92.30073657730853
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.4,
+      "moving_mass_kg": 1.2,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 108.61398916304388,
+      "required_total_spring_Nmm": 2921.360457915413,
+      "each_of_two_springs_Nmm": 1460.6802289577065,
+      "normal_N_at_1650Nmm": [
+        121.81452072114573,
+        37.9828526121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -55.21395522168399,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            188.79645594282974,
+            0.0
+          ],
+          "peak_N": 199.7273673978115
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -13.298121167204911,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            63.04895377939251,
+            0.0
+          ],
+          "peak_N": 90.67574142935644
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.4,
+      "moving_mass_kg": 1.5,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 108.61398916304388,
+      "required_total_spring_Nmm": 2974.316367915413,
+      "each_of_two_springs_Nmm": 1487.1581839577066,
+      "normal_N_at_1650Nmm": [
+        118.87252572114575,
+        35.0408576121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -60.616692953165455,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            194.19919367431118,
+            0.0
+          ],
+          "peak_N": 204.84200334609147
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -18.7008588986864,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            68.451691510874,
+            0.0
+          ],
+          "peak_N": 94.51218747752796
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.6,
+      "moving_mass_kg": 0.8,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 72.40932610869592,
+      "required_total_spring_Nmm": 2199.06864293715,
+      "each_of_two_springs_Nmm": 1099.534321468575,
+      "normal_N_at_1650Nmm": [
+        125.73718072114573,
+        41.9055126121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -57.52941424946178,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            191.1119149706075,
+            0.0
+          ],
+          "peak_N": 201.91751671120625
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -15.613580194982696,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            65.3644128071703,
+            0.0
+          ],
+          "peak_N": 92.30073657730853
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.6,
+      "moving_mass_kg": 1.2,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 72.40932610869592,
+      "required_total_spring_Nmm": 2269.67652293715,
+      "each_of_two_springs_Nmm": 1134.838261468575,
+      "normal_N_at_1650Nmm": [
+        121.81452072114573,
+        37.9828526121876
+      ],
+      "nominal_preload_sufficient": false
+    },
+    {
+      "hinge_reactions": [
+        {
+          "direction": -1,
+          "rear_N": [
+            -21.722797832608777,
+            -55.21395522168399,
+            -0.0
+          ],
+          "front_N": [
+            65.16839349782633,
+            188.79645594282974,
+            0.0
+          ],
+          "peak_N": 199.7273673978115
+        },
+        {
+          "direction": 1,
+          "rear_N": [
+            21.722797832608777,
+            -13.298121167204911,
+            -0.0
+          ],
+          "front_N": [
+            -65.16839349782633,
+            63.04895377939251,
+            0.0
+          ],
+          "peak_N": 90.67574142935644
+        }
+      ],
+      "required_clamp_torsional_resistance_Nm": 2.7964280092458482,
+      "pull_lbf": 10,
+      "mu": 0.6,
+      "moving_mass_kg": 1.5,
+      "traction_N": 43.44559566521755,
+      "required_normal_N": 72.40932610869592,
+      "required_total_spring_Nmm": 2322.63243293715,
+      "each_of_two_springs_Nmm": 1161.316216468575,
+      "normal_N_at_1650Nmm": [
+        118.87252572114575,
+        35.0408576121876
+      ],
+      "nominal_preload_sufficient": false
+    }
+  ],
+  "release": [
+    {
+      "degrees": 0,
+      "tire_gap_mm": -0.3500000000000014,
+      "spring_torque_target_Nmm": 1650
+    },
+    {
+      "degrees": 1,
+      "tire_gap_mm": -0.03924050082655839,
+      "spring_torque_target_Nmm": 1672
+    },
+    {
+      "degrees": 2,
+      "tire_gap_mm": 0.2647036528444531,
+      "spring_torque_target_Nmm": 1694
+    },
+    {
+      "degrees": 3,
+      "tire_gap_mm": 0.5618091357162527,
+      "spring_torque_target_Nmm": 1716
+    },
+    {
+      "degrees": 4,
+      "tire_gap_mm": 0.8520531496236501,
+      "spring_torque_target_Nmm": 1738
+    },
+    {
+      "degrees": 5,
+      "tire_gap_mm": 1.1354134250879824,
+      "spring_torque_target_Nmm": 1760
+    },
+    {
+      "degrees": 6,
+      "tire_gap_mm": 1.411868222839665,
+      "spring_torque_target_Nmm": 1782
+    },
+    {
+      "degrees": 7,
+      "tire_gap_mm": 1.6813963353088255,
+      "spring_torque_target_Nmm": 1804
+    },
+    {
+      "degrees": 8,
+      "tire_gap_mm": 1.9439770880827396,
+      "spring_torque_target_Nmm": 1826
+    }
+  ],
+  "notes": [
+    "Only about2mm tire separation at8deg; check runout/hand operation.",
+    "Spring envelope is not an exact selected spring. Winding, leg geometry, travel and torque rating remain unresolved.",
+    "Torque increases on release; rate22Nmm/degree total is a target, not catalog data.",
+    "At reduced friction or higher pull,1650Nmm preload can be insufficient."
+  ],
+  "physical_validation": false
+}

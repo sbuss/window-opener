@@ -1,0 +1,64 @@
+{
+  "scope": "File integrity, actual changed-part interferences, sampled release/site motion. Not structural qualification or supplier acceptance.",
+  "export": {
+    "native_shapes": 108,
+    "native_valid": true,
+    "step_valid": true,
+    "step_solids": 436,
+    "centroid_error_mm": 5.717058745040173e-06,
+    "volume_relative_error": 2.572140847452476e-07
+  },
+  "changed_pair_checks": 3336,
+  "changed_pair_collisions": [],
+  "release_samples": 9,
+  "release_collisions": [],
+  "combined_site_poses": 45,
+  "site_collisions": [],
+  "axis_closure_max_mm": 7.105427357601002e-15,
+  "cut_files": [
+    {
+      "id": "N01_spine",
+      "closed_contours": 7,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 8404.109649059346,
+      "step_valid": true
+    },
+    {
+      "id": "N02_fixed_ear",
+      "closed_contours": 2,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 1212.8700264994934,
+      "step_valid": true
+    },
+    {
+      "id": "N03_cradle",
+      "closed_contours": 9,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 11418.272030503644,
+      "step_valid": true
+    },
+    {
+      "id": "N04_moving_rib",
+      "closed_contours": 3,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 2099.941511326548,
+      "step_valid": true
+    },
+    {
+      "id": "N05_side_skin",
+      "closed_contours": 5,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 15807.515489993522,
+      "step_valid": true
+    }
+  ],
+  "old_model_sha256": "5c065992ff8b839e970bac087c19f41fe437db4e88361a8f87c26434c157a4d7",
+  "sampled_clearance_pass": true,
+  "manufacturing_release": false,
+  "physical_validation": false
+}

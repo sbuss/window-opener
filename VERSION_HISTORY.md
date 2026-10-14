@@ -1,5 +1,17 @@
 # Model milestones
 
+## Rev N integrated mounting prototype — 2026-10-14
+
+Git tag: `rev-n-integrated-study`; branch: `codex/integrated-rev-n`.
+
+Reconsiders the mounting load path: two stock pipe-clamp envelopes bolt directly to a structural roof/backbone. Two short internal pivots and paired torsion-spring envelopes replace Rev M's three long support eyes, third clamp, long hinge shaft and external extension spring. A narrow moving cradle sits inside tapered metal skins. Rev M and earlier models are preserved. Nominal added-hardware bounds are approximately 68 ×145 ×221 mm versus Rev M's 125 ×149 ×228 mm: 46% narrower, approximately 49% smaller bounding-box volume, not a material-volume comparison.
+
+Saved: native FreeCAD and matching assembly STEP, five flat DXF/STEP profiles, concept wrap STEP, source parameters/generators, parts-change register, load screen, synchronized interactive comparison, CAD comparison render and cut-file layout. The roof-off view is a cutaway, not a demonstrated service sequence.
+
+Verified: 108 valid native component shapes and 436 matching exported STEP solids; 3,336 changed-part nominal pair checks, nine release samples and 45 combined site/release poses pass the checked interference scope. Five DXFs rebuild as closed faces matching flat STEP geometry. Axis closure retains 1,001 samples. Existing repository export checks pass. Delivery checks cover source syntax, four embedded browser scripts, 24 local links, architecture counts and preservation of revisions I through M. Browser nominal, cutaway and 48° window / 8° release poses with surroundings were inspected, then restored to nominal.
+
+Load screen uses estimated 5 lbf pull, assumed friction and mass; it predicts up to about 163 N front-pivot reaction and 1.4 N·m clamp-pair torsion. These are design loads, not verified capacities. Unresolved: measured running/breakaway force, real travel and site clearances, clamp grip/condition, exact stock pins/bushings and axial retention, stock torsion springs with legs/free angles/preload/end restraint, joint strength, formed-wrap bend development and skin attachments, complete tool/service access, thermal/UV/humidity/dust performance, wiring and protection commissioning. Coil envelopes are not dynamically validated springs. This is an architecture prototype, not manufacturing release or an order-ready parts list. No purchases, supplier uploads or remote push.
+
 ## Rev A prototype — 2026-09-12
 
 Git tag: `rev-a-prototype`

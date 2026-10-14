@@ -1,0 +1,83 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "id": "N01_spine",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        65.0,
+        138.0
+      ],
+      "area_mm2": 8404.109649059343,
+      "volume_mm3": 26683.048135763413,
+      "mass_g": 72.04422996656122,
+      "dxf": "N01_spine.dxf",
+      "step": "N01_spine.step"
+    },
+    {
+      "id": "N02_fixed_ear",
+      "quantity": 2,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        53.0,
+        28.0
+      ],
+      "area_mm2": 1212.8700264994936,
+      "volume_mm3": 3850.862334135892,
+      "mass_g": 10.397328302166908,
+      "dxf": "N02_fixed_ear.dxf",
+      "step": "N02_fixed_ear.step"
+    },
+    {
+      "id": "N03_cradle",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        58.0,
+        206.0
+      ],
+      "area_mm2": 11418.272030503638,
+      "volume_mm3": 36253.01369684905,
+      "mass_g": 97.88313698149244,
+      "dxf": "N03_cradle.dxf",
+      "step": "N03_cradle.step"
+    },
+    {
+      "id": "N04_moving_rib",
+      "quantity": 2,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        52.0,
+        79.0
+      ],
+      "area_mm2": 2099.9415113265513,
+      "volume_mm3": 6667.3142984618,
+      "mass_g": 18.00174860584686,
+      "dxf": "N04_moving_rib.dxf",
+      "step": "N04_moving_rib.step"
+    },
+    {
+      "id": "N05_side_skin",
+      "quantity": 2,
+      "thickness_mm": 1.6,
+      "material": "5052-H32 aluminum",
+      "bounds_mm": [
+        219.0,
+        85.0
+      ],
+      "area_mm2": 15807.515489993522,
+      "volume_mm3": 25292.024783989636,
+      "mass_g": 68.28846691677202,
+      "dxf": "N05_side_skin.dxf",
+      "step": "N05_side_skin.step"
+    }
+  ],
+  "finish": "Deburred bare aluminum; optional clear anodize after fit test",
+  "status": "Prototype quote files, not approved production release",
+  "service": "Flat structure and side-skin profiles only. Wrap is an undeveloped formed-shell concept. Not a fabrication package."
+}
