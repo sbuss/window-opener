@@ -1,0 +1,64 @@
+{
+  "scope": "File integrity, actual changed-part interferences, sampled release/site motion. Not structural qualification or supplier acceptance.",
+  "export": {
+    "native_shapes": 128,
+    "native_valid": true,
+    "step_valid": true,
+    "step_solids": 266,
+    "centroid_error_mm": 5.717058745040173e-06,
+    "volume_relative_error": 4.1309013093699044e-07
+  },
+  "changed_pair_checks": 5376,
+  "changed_pair_collisions": [],
+  "release_samples": 9,
+  "release_collisions": [],
+  "combined_site_poses": 45,
+  "site_collisions": [],
+  "axis_closure_max_mm": 7.105427357601002e-15,
+  "cut_files": [
+    {
+      "id": "K01_base",
+      "closed_contours": 9,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 9751.12307682543,
+      "step_valid": true
+    },
+    {
+      "id": "K02_moving_cheek",
+      "closed_contours": 4,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 1361.567779727453,
+      "step_valid": true
+    },
+    {
+      "id": "K03_saddle",
+      "closed_contours": 5,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 2323.7453770439074,
+      "step_valid": true
+    },
+    {
+      "id": "K04_cap",
+      "closed_contours": 2,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 1400.7302915988016,
+      "step_valid": true
+    },
+    {
+      "id": "K05_spring_rail",
+      "closed_contours": 2,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 766.4956871912018,
+      "step_valid": true
+    }
+  ],
+  "old_model_sha256": "5c065992ff8b839e970bac087c19f41fe437db4e88361a8f87c26434c157a4d7",
+  "sampled_clearance_pass": true,
+  "manufacturing_release": false,
+  "physical_validation": false
+}

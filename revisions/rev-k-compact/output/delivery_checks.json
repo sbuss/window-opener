@@ -1,0 +1,12 @@
+{
+  "python_syntax": "pass",
+  "browser_script_count": 4,
+  "local_links_checked": 24,
+  "mechanical_bom_rows": 33,
+  "historical_I_J_unchanged": true,
+  "old_J_sha256": "c521ad3e823943c0037fcfc042fde7def399be3591c9d7d93262d6fbe0343093",
+  "new_model_sha256": "6bf1e03f5b95c5a3fc3e517dd76a4eb48f2de7f28d537b49843ecb8cffeca601",
+  "supplier_fit_approval": false,
+  "physical_validation": false,
+  "browser_review": "Side-by-side perspective/end views and synchronized 48deg crank / 8deg release with surroundings inspected. Restored nominal18deg/0deg and left deliverable tab open."
+}
