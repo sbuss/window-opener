@@ -1,0 +1,9 @@
+# Rev M source notes — checked 2026-10-14
+
+- [SendCutSend bending calculator](https://sendcutsend.com/bending-calculator/): .063 inch 5052 nominal thickness 1.6002 mm, K=.42 and effective 90° bend radius.035 inch=.889 mm. The roof uses two opposite 45° bends; use supplier preflight to confirm angle-specific radius, development and tooling. Flat pattern uses BA=angleRadians×(R+K×t); formed CAD uses constant sheet thickness. These idealizations produce a small formed/flat volume difference; flat STEP is the DXF verification reference.
+- [SendCutSend bending service](https://sendcutsend.com/services/cnc-bending/): bending supports 5052; a deep U channel is constrained by base/flange proportions. Separate flat structural sides avoid that deep-channel limitation. Roof edge relief/tool access and minimum feature widths still need supplier acceptance.
+- [ServoCity 3/8 inch stock clamping mount](https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-3-8-bore/): SKU1400-0032-0375, clear-anodized aluminum,11 g,$7.99 displayed. Manufacturer STEP already preserved under Rev H, used without custom machining.
+- [ServoCity 6 mm bearing post](https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/): stock aluminum support with high-carbon steel bearing. Enclosing it does not establish humidity/corrosion suitability.
+- [nVent solar shield example](https://www.nvent.com/en-us/hoffman/products/solar-shield-top-0): ventilated shading is a relevant concept, not a tested performance claim for this design.
+
+Inherited drive, clamp and fastener sources are linked individually in parts_list.csv and preserved in Rev L/research/sources.md. General selection links for cable trim, washers and strain relief are marked unresolved. No environmental rating for the motor or completed assembly is asserted.

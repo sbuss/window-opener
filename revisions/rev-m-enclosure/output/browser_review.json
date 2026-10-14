@@ -1,0 +1,11 @@
+{
+  "date": "2026-10-14",
+  "url": "http://127.0.0.1:8770/output/comparison.html",
+  "nominal_comparison_visually_inspected": true,
+  "roof_toggle_visually_inspected": true,
+  "site_at_48_degree_crank_8_degree_release_visually_inspected": true,
+  "restored_crank_deg": 18,
+  "restored_release_deg": 0,
+  "restored_roof_visible": true,
+  "note": "Visibility toggle demonstrates access concept, not a verified physical extraction path. Browser rendering is not a clearance or thermal certification."
+}

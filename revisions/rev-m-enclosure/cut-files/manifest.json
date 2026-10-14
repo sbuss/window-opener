@@ -1,0 +1,98 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "id": "M01_base",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        74.0,
+        220.0
+      ],
+      "area_mm2": 15563.631391538278,
+      "volume_mm3": 49414.52966813403,
+      "mass_g": 133.4192301039619,
+      "dxf": "M01_base.dxf",
+      "step": "M01_base.step"
+    },
+    {
+      "id": "M02_hinge_wall",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        212.0,
+        91.41620252129866
+      ],
+      "area_mm2": 13318.117683280123,
+      "volume_mm3": 42285.02364441439,
+      "mass_g": 114.16956383991885,
+      "dxf": "M02_hinge_wall.dxf",
+      "step": "M02_hinge_wall.step"
+    },
+    {
+      "id": "M03_spring_wall",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        212.0,
+        71.41620252129866
+      ],
+      "area_mm2": 11330.830621706518,
+      "volume_mm3": 35975.387223918195,
+      "mass_g": 97.13354550457913,
+      "dxf": "M03_spring_wall.dxf",
+      "step": "M03_spring_wall.step"
+    },
+    {
+      "id": "M04_rear_baffle",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        55.0,
+        68.41620252129866
+      ],
+      "area_mm2": 3307.291138671426,
+      "volume_mm3": 10500.649365281777,
+      "mass_g": 28.3517532862608,
+      "dxf": "M04_rear_baffle.dxf",
+      "step": "M04_rear_baffle.step"
+    },
+    {
+      "id": "M05_front_baffle",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        55.0,
+        42.41620252129866
+      ],
+      "area_mm2": 2017.291138671426,
+      "volume_mm3": 6404.899365281777,
+      "mass_g": 17.2932282862608,
+      "dxf": "M05_front_baffle.dxf",
+      "step": "M05_front_baffle.step"
+    },
+    {
+      "id": "M06_stepped_roof",
+      "quantity": 1,
+      "thickness_mm": 1.6002,
+      "material": "5052-H32 aluminum",
+      "bounds_mm": [
+        73.0,
+        238.4231051219012
+      ],
+      "area_mm2": 13326.691794616065,
+      "volume_mm3": 21325.372209744626,
+      "mass_g": 57.5785049663105,
+      "dxf": "M06_stepped_roof.dxf",
+      "step": "M06_stepped_roof.step"
+    }
+  ],
+  "finish": "Deburred bare aluminum; optional clear anodize after fit test",
+  "status": "Prototype quote files, not approved production release",
+  "service": "Five flat structural profiles and one 5052 roof with two opposite45 degree bends. Supplier preflight required; no custom tapping or welding."
+}

@@ -1,0 +1,17 @@
+{
+  "material": "5052-H32",
+  "thickness_mm": 1.6002,
+  "inside_radius_assumed_mm": 0.889,
+  "k_factor": 0.42,
+  "bend_allowance_45_mm": 1.2260725065091422,
+  "flat_length_mm": 238.4231051219012,
+  "bend_centres_from_rear_mm": [
+    107.91338812505019,
+    144.50971699685098
+  ],
+  "bend_angles_deg": [
+    45,
+    -45
+  ],
+  "note": "Study flat development. Supplier chart radius is for 90 degree bends; supplier must confirm 45 degree tooling, reliefs and development before ordering."
+}

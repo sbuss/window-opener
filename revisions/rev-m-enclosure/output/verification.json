@@ -1,0 +1,72 @@
+{
+  "scope": "File integrity, actual changed-part interferences, sampled release/site motion. Not structural qualification or supplier acceptance.",
+  "export": {
+    "native_shapes": 134,
+    "native_valid": true,
+    "step_valid": true,
+    "step_solids": 280,
+    "centroid_error_mm": 5.717058745040173e-06,
+    "volume_relative_error": 2.4084691200501213e-08
+  },
+  "changed_pair_checks": 5906,
+  "changed_pair_collisions": [],
+  "release_samples": 9,
+  "release_collisions": [],
+  "combined_site_poses": 45,
+  "site_collisions": [],
+  "axis_closure_max_mm": 7.105427357601002e-15,
+  "cut_files": [
+    {
+      "id": "M01_base",
+      "closed_contours": 17,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 15563.63139153828,
+      "step_valid": true
+    },
+    {
+      "id": "M02_hinge_wall",
+      "closed_contours": 9,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 13318.117683280125,
+      "step_valid": true
+    },
+    {
+      "id": "M03_spring_wall",
+      "closed_contours": 6,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 11330.830621706518,
+      "step_valid": true
+    },
+    {
+      "id": "M04_rear_baffle",
+      "closed_contours": 1,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 3307.291138671426,
+      "step_valid": true
+    },
+    {
+      "id": "M05_front_baffle",
+      "closed_contours": 1,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 2017.2911386714259,
+      "step_valid": true
+    },
+    {
+      "id": "M06_stepped_roof",
+      "closed_contours": 6,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 13326.691794616065,
+      "step_valid": true
+    }
+  ],
+  "old_model_sha256": "5c065992ff8b839e970bac087c19f41fe437db4e88361a8f87c26434c157a4d7",
+  "sampled_clearance_pass": true,
+  "manufacturing_release": false,
+  "physical_validation": false
+}

@@ -1,0 +1,14 @@
+{
+  "python_syntax": "pass",
+  "mechanical_quantity_checks": "pass",
+  "sampled_geometry_checks": "pass",
+  "browser_script_count": 4,
+  "local_links_checked": 24,
+  "mechanical_bom_rows": 36,
+  "historical_I_J_K_L_unchanged": true,
+  "old_J_sha256": "c521ad3e823943c0037fcfc042fde7def399be3591c9d7d93262d6fbe0343093",
+  "new_model_sha256": "16ea52d9f9381352ef51791fa5c6ddf7cd2fec43049c6bca4dd67f229eff7f23",
+  "browser_review": "See output/browser_review.json for actual visual inspection status.",
+  "supplier_fit_approval": false,
+  "physical_validation": false
+}
