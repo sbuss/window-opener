@@ -1,5 +1,9 @@
 # Model milestones
 
+## Value-engineering study P — 2026-10-14
+
+Branch: `codex/value-engineering-p`. [Cost and force review](research/value-engineering-p/README.md) evaluates stock hinges with enclosed extension springs, folded tray consolidation and smaller electronics hardware purchases. No new model or cutting files released; Rev O is unchanged. Reproducible planar spring travel/lever calculation and priced gross purchase differences saved. Catalog price/arithmetic checks do not establish hinge strength, full CAD clearance, spring force, fit or net delivered savings. Actual load/travel, clamp grip and endpoint mounting remain unresolved. Native Rev O SHA retained and checked; no CAD regeneration performed.
+
 ## Rev O fabrication and purchasing prototype — 2026-10-14
 
 Git tag: `rev-o-fabrication-prototype`; branch: `codex/fabrication-rev-o`.

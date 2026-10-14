@@ -1,0 +1,97 @@
+{
+  "status": "concept screen, not replacement CAD",
+  "baseline_native_sha256": "09b69328e7d6a137ccb89e49aa8b882e07741aa1b3f98b7536f5bacf5ccea041",
+  "removed_known_pack_cost_usd": {
+    "P01": 6.98,
+    "P02_one_pack": 2.29,
+    "P03": 6.98,
+    "P04": 2.84,
+    "P06": 2.49,
+    "P09": 27.6
+  },
+  "replacement_candidate_prices_usd": {
+    "hinge_pair": 5.47,
+    "extension_spring_pair": 10.98
+  },
+  "known_gross_difference_before_new_mounting_usd": 32.73,
+  "unpriced_removals": [
+    "2 shoulder screws",
+    "4 flanged bushings",
+    "2 M5 washers",
+    "2 M5 nyloc nuts",
+    "reaming/tool requirement"
+  ],
+  "not_in_difference": [
+    "new hinge machine screws/nuts",
+    "spring seats/anchors/adjusters",
+    "changed plate and cover quote",
+    "shipping/tax",
+    "possible hinge alignment/play remedies"
+  ],
+  "pcb_mount_kit_original_usd": 16.95,
+  "pcb_mount_kit_replacement_two_packs_usd": 3.0,
+  "pcb_mount_saving_usd": 13.95,
+  "pcb_mount_status": "8 mount sets; thread/box/board clearance to confirm",
+  "candidate_geometry": [
+    {
+      "release_deg": 0,
+      "length_mm": 55.44366510251645,
+      "moment_arm_mm": 44.98259621524919,
+      "force_each_for_original_torque_N": 19.047366583735403
+    },
+    {
+      "release_deg": 1,
+      "length_mm": 56.22685259404014,
+      "moment_arm_mm": 44.76333897042922,
+      "force_each_for_original_torque_N": 19.14066331302954
+    },
+    {
+      "release_deg": 2,
+      "length_mm": 57.00617478015103,
+      "moment_arm_mm": 44.539677692438815,
+      "force_each_for_original_torque_N": 19.236780425679928
+    },
+    {
+      "release_deg": 3,
+      "length_mm": 57.78155545686357,
+      "moment_arm_mm": 44.31168744180731,
+      "force_each_for_original_torque_N": 19.33575653432742
+    },
+    {
+      "release_deg": 4,
+      "length_mm": 58.55291969613886,
+      "moment_arm_mm": 44.07943943216997,
+      "force_each_for_original_torque_N": 19.437633759350668
+    },
+    {
+      "release_deg": 5,
+      "length_mm": 59.32019378185258,
+      "moment_arm_mm": 43.843001380447724,
+      "force_each_for_original_torque_N": 19.542457701860243
+    },
+    {
+      "release_deg": 6,
+      "length_mm": 60.08330515156853,
+      "moment_arm_mm": 43.60243782259923,
+      "force_each_for_original_torque_N": 19.650277433706215
+    },
+    {
+      "release_deg": 7,
+      "length_mm": 60.842182343550334,
+      "moment_arm_mm": 43.35781039871866,
+      "force_each_for_original_torque_N": 19.761145503448223
+    },
+    {
+      "release_deg": 8,
+      "length_mm": 61.59675494850599,
+      "moment_arm_mm": 43.10917811079607,
+      "force_each_for_original_torque_N": 19.87511795743159
+    }
+  ],
+  "nominal_target_force_each_N": 19.047366583735403,
+  "max_spring_rate_N_per_mm_for_8kgf_bound": 9.654634484978974,
+  "spring_initial_tension_and_rate_verified": false,
+  "clearance_verified": false,
+  "hinge_load_capacity_verified": false,
+  "physical_validation": false
+}
