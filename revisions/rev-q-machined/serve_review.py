@@ -1,6 +1,6 @@
 """Loopback-only revision review; no directory listing or arbitrary file serving."""
 from pathlib import Path
-from http.server import HTTPServer,BaseHTTPRequestHandler
+from http.server import ThreadingHTTPServer,BaseHTTPRequestHandler
 from urllib.parse import urlsplit,unquote
 import mimetypes
 R=Path(__file__).resolve().parent
@@ -13,6 +13,9 @@ for n in ('transom_value_rev_p.FCStd','transom_value_rev_p.step'):allowed['/revi
 for n in ('verification.json','delivery_checks.json','support_checks.json','comparison.png','cutaway.png','motion_pose.png'):
  allowed['/output/'+n]=R/'output'/n
 class Handler(BaseHTTPRequestHandler):
+ def setup(self):
+  super().setup()
+  self.connection.settimeout(20)
  def do_GET(self):
   path=unquote(urlsplit(self.path).path)
   if path=='/':self.send_response(302);self.send_header('Location','/output/comparison.html');self.end_headers();return
@@ -21,4 +24,4 @@ class Handler(BaseHTTPRequestHandler):
   data=p.read_bytes();typ=mimetypes.guess_type(p.name)[0] or 'application/octet-stream';self.send_response(200);self.send_header('Content-Type',typ+('; charset=utf-8' if typ.startswith('text/') else ''));self.send_header('Content-Length',str(len(data)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(data)
  def log_message(self,*args):pass
 print('Rev Q: http://127.0.0.1:8775/output/comparison.html',flush=True)
-HTTPServer(('127.0.0.1',8775),Handler).serve_forever()
+ThreadingHTTPServer(('127.0.0.1',8775),Handler).serve_forever()
