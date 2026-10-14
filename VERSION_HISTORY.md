@@ -1,5 +1,13 @@
 # Model milestones
 
+## Rev P2 housing-clamp connectivity representation — 2026-10-14
+
+Branch: `codex/housing-clamp-connectivity`; milestone tag: `rev-p2-clamp-envelope`. Preserves the prior P1 milestone. The user identified another disconnected connection: the simplified housing-clamp band was1.312675mm away from its mounting-boss envelope at both stations. The fixed19mm root had not followed the band radius. The stock product has a factory-welded cap nut, confirmed in the nVent454005 product page; the model had omitted that attachment. P2 derives the boss root from the band radius and connects the schematic closure lugs with webs. The assembly envelope is one connected solid per clamp, but is explicitly NOT supplier CAD, a weld fabrication drawing or verified purchased-part geometry.
+
+Native/STEP, mesh, review render, viewer labels and procurement/assembly notes are updated together. No purchased SKU/quantity or DXF contour changes. The new connectivity check covers both assembled clamp envelopes, band/liner contact and mounting-face seating on the backbone (~75.398mm² nominal contact each). It checks connections inside a named component, which prior pairwise collision checks omitted. Validation passed:159 native shapes /817 matching STEP solids,8,967 nominal interference pairs, nine release and45 site poses,22,824 spring-adjustment checks, all nine DXF round trips, root export checks and inventory/cut-file preservation. No unclassified collisions in that scope. The old motor-clamp seating correction remains intact.
+
+This is a representation correction, not completion of the housing-mount design. Unresolved physical/manufacturer dimensions include the assumed35mm seating offset, nut/boss shape, usable thread depth, hinge/closure geometry and grip/load capacity. Confirm a dimensioned actual stock clamp before committing the dependent plate geometry. Other physical load, traction, spring calibration, endpoint mounting and controls commissioning requirements remain. Manufacturing release and physical validation remain false. No custom welding, supplier upload/order or remote push is requested or performed.
+
 ## Rev P1 motor-clamp seating correction — 2026-10-14
 
 Branch: `codex/motor-mount-contact`; milestone tag: `rev-p1-motor-mount-contact`. Previous Rev P remains at `rev-p-value-prototype`. Corrects an inherited 180° inversion of the stock37mm motor clamp. Its mounting feet now point down and seat on both10mm spacers. Uses exact supplier STEP bore datums; motor and output shaft remain in place. No new purchased parts, quantity changes or cutting contours. Updated native FreeCAD, assembly STEP, tessellation, viewers, CAD render and assembly/BOM orientation notes together.

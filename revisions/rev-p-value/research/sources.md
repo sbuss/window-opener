@@ -11,3 +11,7 @@
 All observations exclude tax/freight unless explicitly stated. Previous source register: `../../rev-o-fabrication/research/sources.md`. Physical fit and vendor availability are distinct from catalog geometry.
 
 - Bossard ISO898-1 reference for steel property classes and proof stress: https://www.bossard.com/global-en/-/media/bossard-group/website/documents/technical-resources/en/f-004-en.pdf . The screen uses830MPa class10.9 proof stress conservatively, not a fatigue allowable.
+
+## Housing clamp connection correction (P2), checked2026-10-14
+
+Manufacturer454005 page explicitly specifies a welded3/8-inch cap nut: https://www.nvent.com/en-us/caddy/products/efs454005 . This establishes connection topology, not the assumed35mm center-to-seating-face dimension or modeled boss/closure geometry. P2 replaces the disconnected schematic pieces with a continuous assembled envelope. It is not a supplier-verified solid or a custom metal fabrication instruction.

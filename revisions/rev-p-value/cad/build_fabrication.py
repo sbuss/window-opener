@@ -63,9 +63,16 @@ for z in (-145,-40):spine=drill(spine,0,z,10)
 for z in (-145,-40):
  rr=P['tube_od']/2;w=23.01875
  liner=ring(rr+2.5,rr,w,(0,0,z-w/2));band=ring(rr+4,rr+2.5,w,(0,0,z-w/2))
- boss=ring(7,4.7625,16,(0,-19,z),(0,-1,0))
+ # Schematic factory-welded nut attachment. Derive its root from the band
+ # radius; the former hard-coded19mm root left a1.313mm air gap.
+ # These are continuity/envelope assumptions, NOT supplier dimensions.
+ boss_root=rr+3
+ boss=ring(7,4.7625,35-boss_root,(0,-boss_root,z),(0,-1,0))
  ends=[cyl(6,w,(x,0,z-w/2)) for x in (-24,24)]
- add('Direct_pipe_clamp_'+str(z),Part.makeCompound([band,boss]+ends),'adapter',False,sku='CADDY454005 candidate',note='Only two clamps. Existing vendor range but envelope boss/closure dimensions; supply and torque grip unqualified.')
+ webs=[Part.makeBox(24-boss_root,4,w,V(x,-2,z-w/2)) for x in (boss_root,-24)]
+ clamp=band.multiFuse([boss]+ends+webs).removeSplitter()
+ assert len(clamp.Solids)==1,'Disconnected schematic clamp attachment'
+ add('Direct_pipe_clamp_'+str(z),clamp,'adapter',False,sku='CADDY454005 candidate',note='SCHEMATIC STOCK CLAMP ENVELOPE, NOT VENDOR CAD. Factory-welded cap-nut connection and closure webs represented continuously. Their shapes,35mm seating offset, thread depth and closure dimensions are assumptions; no custom welding instructed. Confirm actual part before ordering plates. Supply and torque grip unqualified.')
  add('Direct_pipe_liner_'+str(z),liner,'adapter',False,(.12,.13,.13),sku='included liner')
  # 3/8-16 short mounting bolt through spine into female clamp boss. No eye/standoff.
  sh=cyl(4.7625,16,(0,-38.175,z),(0,1,0)).fuse(cyl(7,5,(0,-43.175,z),(0,1,0)))

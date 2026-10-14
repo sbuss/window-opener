@@ -1,4 +1,6 @@
 {
+  "housing_clamp_envelope_connectivity_pass": true,
+  "housing_clamp_vendor_geometry_verified": false,
   "motor_mount_contact_pass": true,
   "python_syntax": "pass",
   "browser_scripts": 5,
@@ -68,7 +70,7 @@
   "optional_fit_coupon": 1,
   "zip_matches_cut_masters": true,
   "baseline_O_unchanged": true,
-  "new_native_sha256": "587c3dbb5a887fc8a353a2a7a248275b51a2190a9926f906d77fcf677e832124",
+  "new_native_sha256": "07985afe1da9c61e9246c335a1c77c2ea489731181ed033e2cba7d34ec3f708a",
   "scope": "Complete digital revision; prototype quote/fit package. Physical fit, force calibration, clamp grip and endpoint installation remain unverified.",
   "physical_validation": false
 }

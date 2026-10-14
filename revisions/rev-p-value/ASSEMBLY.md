@@ -4,6 +4,8 @@ Use the native model or interactive cutaway alongside these instructions. Dimens
 
 ## First purchase / fit gate
 
+The housing-clamp CAD is a schematic envelope. P2 closes an erroneous gap between the band and the mounting-nut envelope; it does not establish the real nut dimensions or require you to weld anything. Use the factory-assembled stock part and verify the dimensions below.
+
 1. Fit the two CADDY454005 lined clamps around the measured27.375mm housing. Verify they clear the existing swivel hardware throughout the real stroke. Their closure screws are supplied with the clamps. The catalog pipe-suspension rating is not a torsional-grip rating.
 2. Measure from housing center to the threaded-boss seating face. Both must match the CAD35mm nominal offset for this package; also verify clamp axial width and side-screw envelope. Verify the female thread is3/8-16 and measure usable depth. With3.175mm plate, a5/8in mounting bolt projects12.7mm beyond the plate. It must engage adequately without bottoming. If these do not match, revise the model and regenerate the plates before ordering them.
 3. Use P09 to test the bolt clearance, actual sheet/tab and plain-nut fits. Finish the7.8mm coupon pilot to8H7 and press the QFM-0608-03 bushing. Verify a6mm shoulder screw runs freely. The bushing3mm length includes its1mm flange, leaving2mm cylindrical engagement.

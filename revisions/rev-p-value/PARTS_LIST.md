@@ -50,7 +50,7 @@ Cost choices: all-flat cutting (no bends), shorter pivots and extension springs,
 
 | ID / item | Qty / packs | Purchase link | Fit / selection notes |
 |---|---:|---|---|
-| C01 — EPDM-lined 26–28mm split pipe clamp | 2 / 2 × 1 | [nVent CADDY 454005](https://www.grainger.com/product/NVENT-CADDY-Pipe-Clamp-Swivel-Loop-1RVC2) — Exact product | BUY/FIT FIRST. Tube OD27.375mm is within range. Manufacturer discontinued; distributor stock not confirmed. 3/8in boss height and thread depth not published. CAD assumes 35mm radius. Verify before full plate order. |
+| C01 — EPDM-lined 26–28mm split pipe clamp | 2 / 2 × 1 | [nVent CADDY 454005](https://www.grainger.com/product/NVENT-CADDY-Pipe-Clamp-Swivel-Loop-1RVC2) — Exact product | BUY/FIT FIRST. Tube OD27.375mm is within range. Manufacturer discontinued; distributor stock not confirmed. 3/8in boss height and thread depth not published. CAD assumes 35mm radius. P2 shows the factory-welded nut connection schematically; it is not vendor CAD or an instruction to fabricate/weld a clamp. Verify before full plate order. |
 | C02 — 3/8-16 x5/8 inch hex bolt | 2 / pack quantity unverified | [ASME B18.2.1; 18-8 stainless](https://www.mcmaster.com/hex-head-screws/thread-size~3-8-16/) — Size selector | Select 5/8in under-head length. Assumed 12.7mm boss engagement; check bottoming. This length is conditional on actual clamp. |
 
 ## Fasteners

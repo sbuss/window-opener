@@ -1,0 +1,30 @@
+{
+  "pass_all": true,
+  "checks": [
+    {
+      "station_z_mm": -145,
+      "connected_solids": 1,
+      "boss_to_backbone_gap_mm": 4.263256414560601e-14,
+      "band_to_liner_gap_mm": 0.0,
+      "backbone_seating_area_mm2": 75.398223686155
+    },
+    {
+      "station_z_mm": -40,
+      "connected_solids": 1,
+      "boss_to_backbone_gap_mm": 1.4210854715202004e-14,
+      "band_to_liner_gap_mm": 0.0,
+      "backbone_seating_area_mm2": 75.398223686155
+    }
+  ],
+  "previous_band_to_boss_gap_mm": 1.312674894097,
+  "manufacturer_connection": "Factory-welded3/8-inch cap nut",
+  "geometry_status": "Schematic assembled envelope, NOT manufacturer CAD",
+  "unverified": [
+    "35mm center-to-mounting-face offset",
+    "boss shape and usable thread depth",
+    "closure webs/hinge and screw envelope",
+    "grip, factory weld and mount capacity"
+  ],
+  "manufacturing_release": false,
+  "physical_validation": false
+}
