@@ -1,0 +1,143 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "id": "P01_backbone",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        65.0,
+        160.0
+      ],
+      "area_mm2": 9865.918274676938,
+      "volume_mm3": 31324.290522099276,
+      "mass_g": 84.57558440966805,
+      "dxf": "P01_backbone.dxf",
+      "step": "P01_backbone.step"
+    },
+    {
+      "id": "P02_fixed_ear",
+      "quantity": 2,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        61.0,
+        53.0
+      ],
+      "area_mm2": 1788.2673681954025,
+      "volume_mm3": 5677.748894020402,
+      "mass_g": 15.329922013855086,
+      "dxf": "P02_fixed_ear.dxf",
+      "step": "P02_fixed_ear.step"
+    },
+    {
+      "id": "P03_cradle",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        64.0,
+        236.0
+      ],
+      "area_mm2": 13839.872030503637,
+      "volume_mm3": 43941.59369684904,
+      "mass_g": 118.64230298149242,
+      "dxf": "P03_cradle.dxf",
+      "step": "P03_cradle.step"
+    },
+    {
+      "id": "P04_moving_rib",
+      "quantity": 2,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        60.0,
+        79.0
+      ],
+      "area_mm2": 2624.654738369231,
+      "volume_mm3": 8333.278794322308,
+      "mass_g": 22.499852744670235,
+      "dxf": "P04_moving_rib.dxf",
+      "step": "P04_moving_rib.step"
+    },
+    {
+      "id": "P05_side_skin",
+      "quantity": 2,
+      "thickness_mm": 1.6002,
+      "material": "5052-H32 aluminum",
+      "bounds_mm": [
+        244.175,
+        84.0
+      ],
+      "area_mm2": 17838.591374382406,
+      "volume_mm3": 28545.313917286727,
+      "mass_g": 77.07234757667416,
+      "dxf": "P05_side_skin.dxf",
+      "step": "P05_side_skin.step"
+    },
+    {
+      "id": "P06_rear",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        66.80000000000001,
+        84.0
+      ],
+      "area_mm2": 5266.2729113515525,
+      "volume_mm3": 16720.41649354118,
+      "mass_g": 45.145124532561184,
+      "dxf": "P06_rear.dxf",
+      "step": "P06_rear.step"
+    },
+    {
+      "id": "P07_front",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        66.80000000000001,
+        52.0
+      ],
+      "area_mm2": 3139.3913743824032,
+      "volume_mm3": 9967.56761366413,
+      "mass_g": 26.912432556893155,
+      "dxf": "P07_front.dxf",
+      "step": "P07_front.step"
+    },
+    {
+      "id": "P08_nose_roof",
+      "quantity": 1,
+      "thickness_mm": 1.6002,
+      "material": "5052-H32 aluminum",
+      "bounds_mm": [
+        64.0,
+        34.0
+      ],
+      "area_mm2": 2144.1913743824034,
+      "volume_mm3": 3431.135037286722,
+      "mass_g": 9.26406460067415,
+      "dxf": "P08_nose_roof.dxf",
+      "step": "P08_nose_roof.step"
+    },
+    {
+      "id": "P09_fit_coupon",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        90.0,
+        38.0
+      ],
+      "area_mm2": 3032.902337817597,
+      "volume_mm3": 9629.46492257087,
+      "mass_g": 25.999555290941352,
+      "dxf": "P09_fit_coupon.dxf",
+      "step": "P09_fit_coupon.step"
+    }
+  ],
+  "finish": "Deburred bare aluminum; optional clear anodize after fit test",
+  "status": "Prototype quote package; physical fit gates apply",
+  "service": "All profiles flat. No bending, countersinking or tapping. P02/P04 require finish-reaming 8 H7 pivot holes after cutting; DXFs contain 7.8mm pilots."
+}

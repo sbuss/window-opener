@@ -1,0 +1,10 @@
+id,quantity,material,thickness_mm,width_mm,height_mm,dxf,secondary_operation
+P01_backbone,1,6061-T6 aluminum,3.175,65.0,160.0,P01_backbone.dxf,Hand deburr
+P02_fixed_ear,2,6061-T6 aluminum,3.175,61.0,53.0,P02_fixed_ear.dxf,Finish-ream one7.8mm pilot to8H7
+P03_cradle,1,6061-T6 aluminum,3.175,64.0,236.0,P03_cradle.dxf,Hand deburr
+P04_moving_rib,2,6061-T6 aluminum,3.175,60.0,79.0,P04_moving_rib.dxf,Finish-ream one7.8mm pilot to8H7
+P05_side_skin,2,5052-H32 aluminum,1.6002,244.175,84.0,P05_side_skin.dxf,Hand deburr
+P06_rear,1,6061-T6 aluminum,3.175,66.8,84.0,P06_rear.dxf,Hand deburr
+P07_front,1,6061-T6 aluminum,3.175,66.8,52.0,P07_front.dxf,Hand deburr
+P08_nose_roof,1,5052-H32 aluminum,1.6002,64.0,34.0,P08_nose_roof.dxf,Hand deburr
+P09_fit_coupon,1,6061-T6 aluminum,3.175,90.0,38.0,P09_fit_coupon.dxf,Hand deburr

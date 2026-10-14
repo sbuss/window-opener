@@ -1,0 +1,15 @@
+{
+  "stations": [
+    {
+      "station_z_mm": -166,
+      "first_nominal_stop_contact_deg": 8.820331573486328,
+      "maximum_catalog_eye_length_mm": 80
+    },
+    {
+      "station_z_mm": -54,
+      "first_nominal_stop_contact_deg": 8.820331573486328,
+      "maximum_catalog_eye_length_mm": 80
+    }
+  ],
+  "scope": "Nominal solid contact plus catalog extension length. Not a proof-load test; cut/fastener tolerances and spring preload must be checked on hardware."
+}

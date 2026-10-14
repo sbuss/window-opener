@@ -1,0 +1,45 @@
+{
+  "poses": 12,
+  "spring_shapes_checked": 24,
+  "pair_checks": 22824,
+  "collisions": [],
+  "pass_all": true,
+  "length_range_mm": [
+    48.0,
+    66.68282418521258
+  ],
+  "catalog_range_mm": [
+    48,
+    80
+  ],
+  "eye_pin_stacks": [
+    {
+      "station": "rear fixed",
+      "length": 20,
+      "required_mm": 14.175,
+      "tip_projection_mm": 5.824999999999999
+    },
+    {
+      "station": "rear moving",
+      "length": 25,
+      "required_mm": 20.175,
+      "tip_projection_mm": 4.824999999999999
+    },
+    {
+      "station": "front fixed",
+      "length": 30,
+      "required_mm": 25.175,
+      "tip_projection_mm": 4.824999999999999
+    },
+    {
+      "station": "front moving",
+      "length": 20,
+      "required_mm": 19.175,
+      "tip_projection_mm": 0.8249999999999993
+    }
+  ],
+  "eye_wire_mm": 1.2,
+  "washer_face_gap_mm": 2.6,
+  "scope": "Rigid clearances across three anchor settings and four release poses. 8mm spring body clearance envelope; hook transitions simplified. No measured spring-force curve or tolerance proof.",
+  "physical_validation": false
+}

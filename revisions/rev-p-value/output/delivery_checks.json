@@ -1,0 +1,73 @@
+{
+  "python_syntax": "pass",
+  "browser_scripts": 5,
+  "local_links_checked": 30,
+  "bom_rows": 75,
+  "all_rows_linked": true,
+  "stock_inventory_checks": [
+    {
+      "sku": "QFM-0608-03",
+      "quantity": 4,
+      "bom_id": "P08"
+    },
+    {
+      "sku": "1521-0008-0080",
+      "quantity": 2,
+      "bom_id": "P01"
+    },
+    {
+      "sku": "1521-0008-0020",
+      "quantity": 1,
+      "bom_id": "P02"
+    },
+    {
+      "sku": "1502-0006-0080",
+      "quantity": 2,
+      "bom_id": "P05"
+    },
+    {
+      "sku": "2807-0609-0500",
+      "quantity": 2,
+      "bom_id": "P06"
+    },
+    {
+      "sku": "90323A338",
+      "quantity": 2,
+      "bom_id": "P07"
+    },
+    {
+      "sku": "2915-0001-0002",
+      "quantity": 2,
+      "bom_id": "P09"
+    },
+    {
+      "sku": "1502-0006-0060",
+      "quantity": 1,
+      "bom_id": "V01"
+    },
+    {
+      "sku": "1502-0006-0110",
+      "quantity": 1,
+      "bom_id": "V02"
+    },
+    {
+      "sku": "1502-0006-0050",
+      "quantity": 1,
+      "bom_id": "V03"
+    }
+  ],
+  "plain_M4_nuts": 28,
+  "M4_washers": 12,
+  "changed_cut_profiles": [
+    "P02_fixed_ear",
+    "P04_moving_rib"
+  ],
+  "cut_profiles": 9,
+  "assembly_cut_pieces": 11,
+  "optional_fit_coupon": 1,
+  "zip_matches_cut_masters": true,
+  "baseline_O_unchanged": true,
+  "new_native_sha256": "2ff7e046594db9f80e340f125584bf54d72cdeb8211fbc40c18648d182f3c731",
+  "scope": "Complete digital revision; prototype quote/fit package. Physical fit, force calibration, clamp grip and endpoint installation remain unverified.",
+  "physical_validation": false
+}
