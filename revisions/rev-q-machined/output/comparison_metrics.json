@@ -1,30 +1,30 @@
 {
-  "native_sha256": "15658ce17e3f17481725169e5215e20ffefb6e6aca6273d700adf98ca44e76c5",
+  "native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
   "new_custom_pieces": 3,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 1385.8527613751892,
+  "new_custom_mass_g": 1383.9230445027672,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
     "z_mm": 248.00000000000006
   },
   "new_custom_bounds": {
-    "x_mm": 77.00000000000003,
-    "y_mm": 89.4162025212987,
-    "z_mm": 242.00000000000003
+    "x_mm": 80.29568801169577,
+    "y_mm": 89.41620252129869,
+    "z_mm": 245.29568801169574
   },
   "removed_screws_net": 14,
   "removed_nuts": 18,
   "removed_washers": 8,
   "removed_spacers": 6,
   "baseline_moving_mass_assumed_kg": 1.2,
-  "estimated_moving_mass_change_g": 720.9882008977938,
-  "estimated_new_moving_mass_kg": 1.9209882008977939,
-  "gravity_moment_change_Nmm": 150.6668247842078,
-  "conditional_spring_torque_Nmm": 1864.2668247842078,
-  "conditional_spring_force_each_N": 21.184850281638724,
+  "estimated_moving_mass_change_g": 719.508196318907,
+  "estimated_new_moving_mass_kg": 1.919508196318907,
+  "gravity_moment_change_Nmm": 150.36893535158842,
+  "conditional_spring_torque_Nmm": 1863.9689353515882,
+  "conditional_spring_force_each_N": 21.181465174449865,
   "physical_validation": false,
   "delivered_price_usd": null,
   "bench_cover_lift": {

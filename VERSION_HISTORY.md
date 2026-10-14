@@ -1,5 +1,13 @@
 # Model milestones
 
+## Rev Q1 softened exterior edges — 2026-10-14
+
+Branch: `codex/softened-edges-q1`; milestone tag: `rev-q1-softened-edges`. Prior Q is preserved at `rev-q-machined-study`; the working tree was clean before regeneration. Adds R2 mm to the moving body's outside bottom perimeter, R0.5 mm to the cover's exposed upper perimeter, and R1 mm to the fixed bridge slab's upper/lower perimeter. Internal wall-to-floor junctions, cover underside and mounting seats remain flat. Purchased parts and quantities are unchanged. Custom-part mass is now1.384kg.
+
+Native FreeCAD, assembly STEP, all six individual STEP variants, meshes, machining manifest/review ZIP, documents, comparison viewer and screenshots are regenerated together. Verification passes for105 native components,763 assembly STEP solids,1,129 interface checks, nine release poses,27 combined site poses,1,001 linkage samples, six drivetrain seats, two clamp seats and four continuous pivot lands. Individual STEP round trips, bench service paths, root export integrity and delivery consistency pass. Browser comparison and cutaway inspected. Native SHA256: `a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22`.
+
+Validation remains digital only. Q's unresolved clamp dimensions/availability/grip, pivot retention, CNC supplier preflight, actual fit/load/travel, spring calibration, cable/tool access, environmental performance and protected controls remain open. No manufacturing release, supplier upload, purchase or remote push.
+
 ## Rev Q machined housing comparison — 2026-10-14
 
 Branch: `codex/machined-housing-q`; milestone tag: `rev-q-machined-study`. Preserves the corrected Rev P3 native model and every earlier milestone. The user's deferred machining comparison is implemented as a separate study under `revisions/rev-q-machined/`.

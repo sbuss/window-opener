@@ -1,6 +1,6 @@
-# Rev Q parts list
+# Rev Q1 parts list
 
-Rev Q machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.
+Rev Q1 machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.
 
 | ID | Qty | Part / purchase link | SKU | Fit / purchase notes |
 |---|---:|---|---|---|

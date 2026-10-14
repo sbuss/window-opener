@@ -9,7 +9,7 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q — machined structural housing study',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3)
+P.update(revision='Q1 — softly rounded machined housing',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['baseline_P_preload_reference_Nmm']=P['target_preload_total_Nmm']
 P['preload_note']='Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.'
 CY=P['roller_center_y_mm'];F=CY-27;S=V(18,-54,0);T=3.175
@@ -50,6 +50,10 @@ def xzface(face,y):
 # x=-41..36; z=-190..52. Front roof drops away from the existing pulley.
 outer=rounded(-41,-190,77,242,20);inner=rounded(-33,-182,61,226,12)
 blank=xzface(outer,F-8).extrude(V(0,-58-(F-8),0))
+# Round only the exposed underside perimeter; floor and cover seating remain flat.
+bottom_edges=[e for e in blank.Edges if e.BoundBox.YLength<1e-6 and abs(e.BoundBox.YMin-(F-8))<1e-6]
+assert len(bottom_edges)==8
+blank=blank.makeFillet(P['body_bottom_radius_mm'],bottom_edges)
 pocket=xzface(inner,F).extrude(V(0,90,0))
 body=blank.cut(pocket)
 # Cut height above a ramp: z=-38 -> y=-58, z=-18 -> y=-75.
@@ -122,6 +126,16 @@ cover=xzface(outer,-58).extrude(V(0,3,0))
 section=poly([(-190,-58),(-38,-58),(-18,-75),(52,-75),(52,-72),(-18,-72),(-38,-55),(-190,-55)]).extrude(V(0,0,77))
 section.Placement=A.Placement(V(36,0,0),side_rot)
 cover=section.common(xzface(outer,-130).extrude(V(0,100,0)))
+# Break the exposed upper outside rim, keeping the cover underside flat.
+def exterior_top_edge(e):
+ for u in (0,.5,1):
+  pt=e.valueAt(e.FirstParameter+(e.LastParameter-e.FirstParameter)*u)
+  if abs(pt.y-(top(pt.z)+3))>1e-5:return False
+  if outer.OuterWire.distToShape(Part.Vertex(V(pt.x,pt.z,0)))[0]>1e-5:return False
+ return True
+cover_edges=[e for e in cover.Edges if exterior_top_edge(e)]
+assert cover_edges
+cover=cover.makeFillet(P['cover_outer_radius_mm'],cover_edges)
 # Wheel mouth and openings for the stationary bridge / pivot ends / spring tops.
 cutouts=[(-28,-17,56,34,6),(-36,-178,68,40,3),(-36,-60,68,32,3),(12,-192,12,20,3),(12,-112,12,58,3)]
 for x,z,w,l,rad in cutouts:cover=cover.cut(xzface(rounded(x,z,w,l,rad),-135).extrude(V(0,120,0)))
@@ -132,6 +146,8 @@ for x,z in cover_xy:
 cover=cover.removeSplitter()
 # One fixed machined bridge replaces the flat backbone and its two bolted ears.
 yoke=xzface(rounded(-31,-178,65,148,5),-43).extrude(V(0,8,0))
+bridge_edges=[e for e in yoke.Edges if e.BoundBox.YLength<1e-6 and (abs(e.BoundBox.YMin+43)<1e-6 or abs(e.BoundBox.YMin+35)<1e-6)]
+yoke=yoke.makeFillet(P['bridge_outer_radius_mm'],bridge_edges)
 for z in (-145,-40):
  yoke=yoke.cut(cyl(5,12,(0,-45,z),(0,1,0)))
  yoke=yoke.cut(cyl(11,4.825,(0,-43,z),(0,1,0)))

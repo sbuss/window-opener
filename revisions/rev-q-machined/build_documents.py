@@ -28,12 +28,12 @@ assert len({r['id'] for r in rows})==len(rows) and all(r['url'].startswith('http
 (R/'output/bom.json').write_text(json.dumps(rows,indent=2)+'\n')
 with (R/'output/bom.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-intro='Rev Q machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.'
-md=['# Rev Q parts list','',intro,'','| ID | Qty | Part / purchase link | SKU | Fit / purchase notes |','|---|---:|---|---|---|']
+intro='Rev Q1 machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.'
+md=['# Rev Q1 parts list','',intro,'','| ID | Qty | Part / purchase link | SKU | Fit / purchase notes |','|---|---:|---|---|---|']
 for r in rows:md.append(f"| {r['id']} | {r['quantity']} | [{r['item']}]({r['url']}) | {r['sku']} | {r['notes'].replace('|','/')} |")
 (R/'PARTS_LIST.md').write_text('\n'.join(md)+'\n')
 table=''.join('<tr>'+''.join('<td>'+x+'</td>' for x in [html.escape(r['id']),str(r['quantity']),f'<a href="{html.escape(r["url"])}">{html.escape(r["item"])}</a>',html.escape(r['sku']),html.escape(r['notes'])])+'</tr>' for r in rows)
-(R/'output/parts_list.html').write_text('<!doctype html><meta charset="utf-8"><title>Rev Q parts</title><style>body{font:16px system-ui;max-width:1400px;margin:40px auto;background:#f7f6f0;color:#21343e}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccc;vertical-align:top}a{color:#266173}</style><h1>Rev Q parts list</h1><p>'+intro+'</p><p><a href="comparison.html">Back to comparison</a> · <a href="bom.csv">CSV</a></p><table><thead><tr><th>ID</th><th>Qty</th><th>Part</th><th>SKU</th><th>Notes</th></tr></thead><tbody>'+table+'</tbody></table>')
+(R/'output/parts_list.html').write_text('<!doctype html><meta charset="utf-8"><title>Rev Q1 parts</title><style>body{font:16px system-ui;max-width:1400px;margin:40px auto;background:#f7f6f0;color:#21343e}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccc;vertical-align:top}a{color:#266173}</style><h1>Rev Q1 parts list</h1><p>'+intro+'</p><p><a href="comparison.html">Back to comparison</a> · <a href="bom.csv">CSV</a></p><table><thead><tr><th>ID</th><th>Qty</th><th>Part</th><th>SKU</th><th>Notes</th></tr></thead><tbody>'+table+'</tbody></table>')
 changes='''# Changes from the preserved Rev P3 parts list
 
 Eleven custom flat structural/enclosure pieces become three machined parts: Q01 tub, Q02 service cover and Q03 fixed bridge. The optional old fit coupon is not included in either installed-piece count.
@@ -52,11 +52,11 @@ The full Q list is in [PARTS_LIST.md](PARTS_LIST.md), [browser table](output/par
 (R/'PARTS_CHANGES.md').write_text(changes)
 old=M['old_custom_mass_g'];new=M['new_custom_mass_g'];ob=M['old_custom_bounds'];nb=M['new_custom_bounds']
 size=lambda d:' × '.join(f'{d[k]:.1f}' for k in ('x_mm','y_mm','z_mm'))
-readme=f'''# Rev Q — machined housing comparison
+readme=f'''# Rev Q1 — machined housing comparison
 
-The moving body combines the tray, side walls, pivot webs and motor/bearing pedestals into one 6061 part. A separate fixed bridge attaches to stock pipe clamps; a stepped cover closes the top with four screws. The purchased motor clamp and bearing posts remain. Rev P3 is preserved unchanged.
+The moving body combines the tray, side walls, pivot webs and motor/bearing pedestals into one 6061 part. A separate fixed bridge attaches to stock pipe clamps; a stepped cover closes the top with four screws. The purchased motor clamp and bearing posts remain. Rev P3 is preserved unchanged. Q1 adds a 2 mm radius around the body’s outside bottom perimeter, a 0.5 mm radius on the cover’s exposed upper perimeter, and 1 mm radii on the bridge perimeter. Internal floor junctions and functional seating faces remain flat; the original Q milestone is preserved as `rev-q-machined-study`.
 
-[Interactive P3/Q comparison](http://127.0.0.1:8775/output/comparison.html) · [new model only](http://127.0.0.1:8775/output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [assembly STEP](cad/transom_machined_rev_q.step) · [parts list](PARTS_LIST.md) · [machining notes](MANUFACTURING.md)
+[Interactive P3/Q1 comparison](http://127.0.0.1:8775/output/comparison.html) · [new model only](http://127.0.0.1:8775/output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [assembly STEP](cad/transom_machined_rev_q.step) · [parts list](PARTS_LIST.md) · [machining notes](MANUFACTURING.md)
 
 | Comparison | P3 flat panels | Q machined |
 |---|---:|---:|
@@ -87,7 +87,7 @@ Saved reports: [CAD/STEP and motion](output/verification.json), [mounting-seat c
 
 Open release conditions include the discontinued/undimensioned pipe-clamp connection, inherited short pivot-thread retention stack, CNC supplier/tooling approval, finished bushing fits, cover screw corrosion finish, cable-gland and wire access, actual site/load/travel, spring calibration, heat/dust performance and protected end-limit/jam/runtime controls. Q resolves the former marginal bearing-bolt insertion by changing the floor grip to give 4 mm nominal engagement; it does not resolve those unrelated issues. No FEA, environmental test, working controls or physical proof is claimed.
 
-See [MANUFACTURING.md](MANUFACTURING.md) before using the individual STEP files. The three-part archive is a **machining review package**, not an approved production order. Previous CAD milestones are retained in Git; this comparison is on `codex/machined-housing-q`.
+See [MANUFACTURING.md](MANUFACTURING.md) before using the individual STEP files. The three-part archive is a **machining review package**, not an approved production order. Previous CAD milestones are retained in Git; this comparison is on `codex/softened-edges-q1`.
 '''
 (R/'README.md').write_text(readme)
 with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip','w',zipfile.ZIP_DEFLATED) as z:

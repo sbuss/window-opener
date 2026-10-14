@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q \u2014 machined structural housing study",
+  "revision": "Q1 \u2014 softly rounded machined housing",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -78,6 +78,9 @@
   "cover_thickness_mm": 3,
   "body_floor_mm": 8,
   "body_wall_mm": 8,
+  "body_bottom_radius_mm": 2,
+  "cover_outer_radius_mm": 0.5,
+  "bridge_outer_radius_mm": 1,
   "baseline_P_preload_reference_Nmm": 1713.6,
   "preload_note": "Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json."
 }

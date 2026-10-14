@@ -7,12 +7,12 @@
       "quote_step": "Q01_body.step",
       "finished_reference": "Q01_body_finished_reference.step",
       "dimensions_mm": [
-        77.00000000000003,
+        80.29568801169576,
         84.00000000000004,
-        242.00000000000003
+        245.29568801169574
       ],
-      "volume_mm3": 402749.91099323175,
-      "mass_g": 1087.4247596817258,
+      "volume_mm3": 402234.1318293533,
+      "mass_g": 1086.032155939254,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     },
@@ -23,12 +23,12 @@
       "quote_step": "Q02_cover.step",
       "finished_reference": "Q02_cover_finished_reference.step",
       "dimensions_mm": [
-        77.00000000000004,
-        20.0,
-        242.00000000000006
+        80.29568801169577,
+        20.000000000000014,
+        245.29568801169574
       ],
-      "volume_mm3": 31992.565487048618,
-      "mass_g": 86.37992681503127,
+      "volume_mm3": 31960.194804464678,
+      "mass_g": 86.29252597205463,
       "secondary_operation": "None specified; verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
@@ -39,12 +39,12 @@
       "quote_step": "Q03_bridge.step",
       "finished_reference": "Q03_bridge_finished_reference.step",
       "dimensions_mm": [
-        65.0,
+        65.82392200292394,
         53.175000000000004,
-        148.0
+        148.82392200292395
       ],
-      "volume_mm3": 78567.8439133348,
-      "mass_g": 212.13317856600398,
+      "volume_mm3": 78401.28380465334,
+      "mass_g": 211.68346627256403,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     }

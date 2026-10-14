@@ -1,4 +1,4 @@
-# Rev Q machining comparison — not an order release
+# Rev Q1 machining comparison — not an order release
 
 This study compares a machined housing with the preserved Rev P3 flat-panel design. No supplier upload, quote, order, tolerance approval or physical test has occurred. Units are millimeters. Material is 6061-T6 aluminum, uncoated for the dimensional study.
 
@@ -17,6 +17,8 @@ SendCutSend currently offers CNC machining in 6061, but its standard tolerance i
 Sources checked 2026-10-14: [CNC service](https://sendcutsend.com/services/cnc-machining/) and [CNC design guidelines](https://sendcutsend.com/guidelines/cnc-machining/). The detailed guidelines and service FAQ disagree about minimum overall part dimensions (0.5 versus 1 inch). The stepped cover is 20 mm tall; confirm its acceptance in preflight. STEP validity is not supplier acceptance.
 
 ## Tooling and geometry decisions
+
+Q1 exterior finish: Q01 has a modeled R2 mm fillet around the outside bottom perimeter; Q02 has R0.5 mm along its exposed upper outside perimeter; Q03 has R1 mm along the top and bottom outside perimeter of its main slab. These supplement the existing plan-view corner radii. The cover radius is deliberately small to retain clearance to nearby countersinks. The internal wall-to-floor junctions remain 90 degrees. Mounting seats, cover underside, pivot lands and functional bores are unchanged. Deburr remaining cut edges; do not round precision fits or seating surfaces indiscriminately. The prior Q geometry is retained at Git tag `rev-q-machined-study`.
 
 The 8 mm floor and walls surround an open pocket with R12 inside plan corners. The deep pocket, transverse pivot features and lower counterbores require multiple tool directions/setups. The integral webs include local 3.175 mm bearing lands to retain the existing bushing/hinge stack; surrounding material is thicker. Functional reliefs clear the bushing flanges, stop sweeps and spring anchors. These lands are not established as fatigue- or overload-qualified merely because the CAD is connected.
 

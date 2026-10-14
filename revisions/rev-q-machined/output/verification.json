@@ -13,17 +13,17 @@
     "step_solids": 763,
     "centroid_error_mm": 1.5287848412290425e-05,
     "maximum_individual_volume_relative_error": 4.396723937387853e-06,
-    "volume_relative_error": 3.1581365504746597e-07
+    "volume_relative_error": 3.212437802416236e-07
   },
   "machining_files": [
     {
       "id": "Q01_body",
       "valid_single_solids": true,
-      "pilot_stock_volume_mm3": 15.75993027689401,
+      "pilot_stock_volume_mm3": 15.75992797903018,
       "bounds_mm": [
-        77.0,
-        83.99999999991002,
-        242.00000041711863
+        80.29568801169576,
+        83.99999999991005,
+        245.29568801169574
       ]
     },
     {
@@ -31,19 +31,19 @@
       "valid_single_solids": true,
       "pilot_stock_volume_mm3": 0.0,
       "bounds_mm": [
-        77.00000000000006,
-        20.000000000029814,
-        242.0000000000001
+        80.29568801169576,
+        20.000001598786923,
+        245.29568801169574
       ]
     },
     {
       "id": "Q03_bridge",
       "valid_single_solids": true,
-      "pilot_stock_volume_mm3": 15.759799546722206,
+      "pilot_stock_volume_mm3": 15.759799552382901,
       "bounds_mm": [
-        65.0,
+        65.82392200292394,
         53.175000000000026,
-        148.0
+        148.82392200292395
       ]
     }
   ],
@@ -51,5 +51,5 @@
   "sampled_clearance_pass": true,
   "manufacturing_release": false,
   "physical_validation": false,
-  "native_sha256": "15658ce17e3f17481725169e5215e20ffefb6e6aca6273d700adf98ca44e76c5"
+  "native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22"
 }
