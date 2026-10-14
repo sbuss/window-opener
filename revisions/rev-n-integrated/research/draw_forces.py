@@ -1,0 +1,45 @@
+from PIL import Image, ImageDraw, ImageFont
+import math
+im=Image.new('RGB',(1200,900),'#f7f5ef');d=ImageDraw.Draw(im)
+font='/System/Library/Fonts/Helvetica.ttc'
+def f(n):return ImageFont.truetype(font,n)
+def txt(p,s,n=24,c='#203943'):d.text(p,s,font=f(n),fill=c)
+def arrow(a,b,c,w=6):
+ d.line([a,b],fill=c,width=w);ang=math.atan2(b[1]-a[1],b[0]-a[0]);d.polygon([b,(b[0]-17*math.cos(ang-.45),b[1]-17*math.sin(ang-.45)),(b[0]-17*math.cos(ang+.45),b[1]-17*math.sin(ang+.45))],fill=c)
+txt((44,30),'REV N  /  WHAT THE SPRINGS DO',34)
+txt((44,80),'End view: you are looking along the motor shaft and hinge pins.',23)
+P=(350,330);R=200;C=(350,609);r=79;H=(406,476)
+d.ellipse((150,130,550,530),fill='#e1e2dc',outline='#737e7d',width=4)
+txt((240,270),'Existing pulley',25)
+txt((244,305),'rotates on its',21);txt((258,333),'own shaft',21)
+d.line([H,C],fill='#85969b',width=20)
+d.ellipse((271,530,429,688),fill='#424b4b',outline='#203943',width=3)
+d.ellipse((335,594,365,624),fill='#bbc2be')
+d.ellipse((397,467,415,485),fill='#704aa1')
+# Clockwise spring torque about the hinge in this end view.
+d.arc((365,435,447,517),start=205,end=355,fill='#704aa1',width=6)
+a=math.radians(355);b=(406+41*math.cos(a),476+41*math.sin(a));arrow((b[0]-3,b[1]-18),b,'#704aa1',5)
+# Forces ON the moving cradle / roller, not forces on the pulley.
+arrow((350,530),(350,581),'#c44d3d',6)
+arrow((350,530),(460,530),'#24799d',6)
+# Motion the spring would cause if the pulley were not stopping it.
+arrow((272,646),(242,595),'#2d845e',6)
+d.line([(447,477),(610,425)],fill='#704aa1',width=2)
+txt((630,385),'1  SPRING TWISTS THE CRADLE',24,'#704aa1')
+txt((630,425),'One leg reacts on the fixed roof.',21)
+txt((630,455),'The other pushes on the moving cradle.',21)
+txt((630,485),'Both springs add to the same twist.',21)
+d.line([(250,620),(126,711)],fill='#2d845e',width=2)
+txt((44,734),'2  THAT SWING LIFTS THE TIRE',24,'#2d845e')
+txt((44,774),'The pivot is offset from the wheel shaft.',21)
+txt((44,804),'A small rotation moves the tire up into the pulley.',21)
+d.line([(460,530),(610,565)],fill='#24799d',width=2)
+txt((630,550),'3  CONTACT STOPS THE SWING',24)
+txt((630,590),'Red: pulley pushes back on the tire.',21,'#c44d3d')
+txt((630,625),'Blue: tangential contact force;',21,'#24799d')
+txt((630,655),'this force reverses with motor direction.',21,'#24799d')
+txt((630,715),'The hinge carries the remaining reaction.',21)
+txt((630,745),'Roof, then clamps, then existing tube.',21)
+txt((44,861),'Schematic. The hinge is behind the pulley in depth; spring legs are not yet detailed in CAD.',19,'#65716e')
+from pathlib import Path
+im.save(Path(__file__).resolve().parents[1]/'output/force_explanation.png')
