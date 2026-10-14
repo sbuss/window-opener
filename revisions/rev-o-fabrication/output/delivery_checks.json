@@ -1,0 +1,16 @@
+{
+  "python_syntax": "pass",
+  "browser_scripts": 5,
+  "local_links_checked": 30,
+  "bom_rows": 72,
+  "all_rows_linked": true,
+  "stock_inventory_checks": "catalog spring/pivot/spacer quantities and24 plain M4 nuts match modeled parts",
+  "cut_profiles": 9,
+  "assembly_cut_pieces": 11,
+  "optional_fit_coupon": 1,
+  "zip_matches_cut_masters": true,
+  "historical_I_through_N_unchanged": true,
+  "new_native_sha256": "09b69328e7d6a137ccb89e49aa8b882e07741aa1b3f98b7536f5bacf5ccea041",
+  "scope": "Prototype quote/fit package. Clamp dimensions/grip and endpoint installation not verified. Not a manufacturing/installation approval.",
+  "physical_validation": false
+}

@@ -1,5 +1,17 @@
 # Model milestones
 
+## Rev O fabrication and purchasing prototype — 2026-10-14
+
+Git tag: `rev-o-fabrication-prototype`; branch: `codex/fabrication-rev-o`.
+
+Details Rev N with two catalog Lee torsion springs and full untrimmed legs, retained shoulder-screw pivots with igus bushings and stock spacer stacks, adjustable spring anchors, mechanical release stops, captive nuts and bolted flat enclosure panels. Earlier models remain unchanged. Full added-hardware bounds are approximately 75.2 ×144.7 ×250.4mm, including fastener heads. This is larger than N's concept envelope because real spring legs, anchors and retained joints now have space.
+
+Saved: native FreeCAD and matching assembly STEP; nine closed DXF/flat STEP profiles (11 installed pieces plus an optional fit coupon); printable drawings; SendCutSend ZIP with material/quantity manifest; 72-row linked BOM in HTML/Markdown/CSV; assembly and procurement notes; parameters/generators; load and stop checks; CAD renders and synchronized N/O interactive comparison. No assembly STEP is included in the cutting ZIP. All cutting files are flat; four 7.8mm pilot holes require post-cut reaming to 8 H7.
+
+Verified: 166 valid native component shapes and 542 matching STEP solids; 9,519 changed-part nominal pair checks; spring-leg envelopes at three release poses; nine release samples and 45 combined site/release poses; 1,001 axis-closure samples. No collisions within the checked scope. Nine DXFs independently rebuild into closed faces matching their flat STEP geometry. Nominal stop contact occurs at 8.82° release, within the spring's catalog angular travel at the specified preload. Root export checks pass. Delivery checks cover Python and five browser scripts, 30 local HTML links, all 72 linked BOM rows, selected catalog inventory quantities, ZIP/master equality and preservation of revisions I through N. Comparison render, cut layout and browser nominal/cutaway/combined-motion views inspected.
+
+Unresolved physical inputs: actual clamp boss radius/thread depth, clamp availability and torsional grip, housing condition, actual load/traction, travel/endpoints and endpoint bracket geometry, spring preload/tolerances, strength/fatigue, tool access and cable sweep, thermal/UV/humidity/dust performance and control commissioning. The nominal clamp boss radius is assumed to be 35mm. Buy/check clamps and the coupon before the complete plate set. The enclosure is not dust-tight; the controller is separate. Some BOM links are dimension selectors or field-fit procurement references, not confirmed in-stock exact products. Prices and pack counts require checkout confirmation; no delivered-cost quote or lowest-cost claim. Smart firmware remains unimplemented. **Prototype quote/fit package only; physical validation and manufacturing release are false.** No purchases, supplier uploads or remote push.
+
 ## Rev N integrated mounting prototype — 2026-10-14
 
 Git tag: `rev-n-integrated-study`; branch: `codex/integrated-rev-n`.

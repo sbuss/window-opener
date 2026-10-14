@@ -1,0 +1,17 @@
+{
+  "stations": [
+    {
+      "station_z_mm": -166,
+      "first_nominal_stop_contact_deg": 8.820331573486328,
+      "spring_total_winding_deg": 78.82033157348633,
+      "spring_torque_each_Nmm": 964.7608584594727
+    },
+    {
+      "station_z_mm": -54,
+      "first_nominal_stop_contact_deg": 8.820331573486328,
+      "spring_total_winding_deg": 78.82033157348633,
+      "spring_torque_each_Nmm": 964.7608584594727
+    }
+  ],
+  "scope": "Nominal solid contact plus catalog angular travel. Not a proof-load test; cut/fastener tolerances and spring preload must be checked on hardware."
+}

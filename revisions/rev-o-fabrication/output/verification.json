@@ -1,0 +1,97 @@
+{
+  "scope": "File integrity, actual changed-part interferences, sampled release/site motion. Not structural qualification or supplier acceptance.",
+  "export": {
+    "native_shapes": 166,
+    "native_valid": true,
+    "step_valid": true,
+    "step_solids": 542,
+    "centroid_error_mm": 5.717058745040173e-06,
+    "volume_relative_error": 3.663119237724508e-07
+  },
+  "spring_leg_collisions": [],
+  "changed_pair_checks": 9519,
+  "changed_pair_collisions": [],
+  "release_samples": 9,
+  "release_collisions": [],
+  "combined_site_poses": 45,
+  "site_collisions": [],
+  "axis_closure_max_mm": 7.105427357601002e-15,
+  "cut_files": [
+    {
+      "id": "O01_backbone",
+      "closed_contours": 5,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 9865.918274676942,
+      "step_valid": true
+    },
+    {
+      "id": "O02_fixed_ear",
+      "closed_contours": 4,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 1575.2003637366502,
+      "step_valid": true
+    },
+    {
+      "id": "O03_cradle",
+      "closed_contours": 9,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 13839.87203050364,
+      "step_valid": true
+    },
+    {
+      "id": "O04_moving_rib",
+      "closed_contours": 4,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 2334.654738369225,
+      "step_valid": true
+    },
+    {
+      "id": "O05_side_skin",
+      "closed_contours": 5,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 17838.591374382406,
+      "step_valid": true
+    },
+    {
+      "id": "O06_rear",
+      "closed_contours": 4,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 5266.272911351552,
+      "step_valid": true
+    },
+    {
+      "id": "O07_front",
+      "closed_contours": 3,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 3139.391374382403,
+      "step_valid": true
+    },
+    {
+      "id": "O08_nose_roof",
+      "closed_contours": 3,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 2144.1913743824034,
+      "step_valid": true
+    },
+    {
+      "id": "O09_fit_coupon",
+      "closed_contours": 6,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 3032.9023378175966,
+      "step_valid": true
+    }
+  ],
+  "old_model_sha256": "5c065992ff8b839e970bac087c19f41fe437db4e88361a8f87c26434c157a4d7",
+  "sampled_clearance_pass": true,
+  "manufacturing_release": false,
+  "physical_validation": false
+}

@@ -1,0 +1,21 @@
+{
+  "cut-files/O01_backbone.dxf": "386880d8cc3efadac456093eda02cf0fd01b669bf3b029548fe0e90257be39c2",
+  "cut-files/O01_backbone.step": "9b7b355ba805417395203b1ec2224659abbf462ce9719e2ac7d73a5c06ae3d4a",
+  "cut-files/O02_fixed_ear.dxf": "2f455f0c51b499ecfd536d5ac89139721cedc40b686fdd99f78a754f075807e5",
+  "cut-files/O02_fixed_ear.step": "fb390a9dfd3f1f3ca60c6c66564ba65a5ca2fb0e33423cee0c67f533d38cc604",
+  "cut-files/O03_cradle.dxf": "aba50edc7fe37de5da7103927704c7d669ede20114c79cb3e6e12e4ad4073d0d",
+  "cut-files/O03_cradle.step": "3ce1fc79eb7db344322e2d0b679b8c8dbed21f0b24a1ab04f8723af8cc2f73a9",
+  "cut-files/O04_moving_rib.dxf": "981e8e6d9fa3648c39effdc9da87d74e7fb88b8227146db463cebd595f2dd16a",
+  "cut-files/O04_moving_rib.step": "484a909ee6ca6b467139dfae06d1d532787f2d09bcc8a0a325dd8dfc794ae710",
+  "cut-files/O05_side_skin.dxf": "113c7ef6d06d7bca18bf24fe2f41763df73fcd16044bf517a0d4dda52fcf04f8",
+  "cut-files/O05_side_skin.step": "84080d337ce3e3d794f76b2637605344ada58ff3ebbc6648ee68a8af9931651c",
+  "cut-files/O06_rear.dxf": "9932c3e903fd2164f2a05456e98bbc73b4184760591ba0b5aeea742fef5af9f6",
+  "cut-files/O06_rear.step": "0299c37001cfc27177e9e14ae12adc43c355e6519b7356dc95c24609f908b306",
+  "cut-files/O07_front.dxf": "d280dfc66ada48d93740fb8e6ca012b1fbb99a092be1170ef1c2ecf912a53e9f",
+  "cut-files/O07_front.step": "4b766f76749cfe3796c205284f600c58b270feaf525299168c6afa4a6e59c432",
+  "cut-files/O08_nose_roof.dxf": "0da1128703ca352f99d3fa26fe5ffd85e59c4206021c79eef380128e0bfdb594",
+  "cut-files/O08_nose_roof.step": "72fb9e5779a0effb780698a37993d038f36e2937af4a17588a697544fb1203e6",
+  "cut-files/O09_fit_coupon.dxf": "e3e5680a8b8d722259de8fac98d91a31a64a2235ff969051615351b5394ce137",
+  "cut-files/O09_fit_coupon.step": "7c89fdc0d70171cbfd319ed30e2f0e961a844c39eb60b95c8fa28b6d9ca4562e",
+  "sendcutsend/Rev_O_SendCutSend.zip": "a75e0eea84f41e32eff3a7b133d69668a62cc6ba8269bd2dcf09cb40585c008c"
+}

@@ -1,0 +1,294 @@
+"""Rev O: integrated short saddle, internal hinge and torsion preload. Imports Rev I read-only; no historical edits.
+FreeCAD Python required. Millimeters; eight flat panel profiles plus fit coupon; no tapped custom holes.
+"""
+import sys,json,math,hashlib
+from pathlib import Path
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as A,Part,MeshPart
+R=Path(__file__).resolve().parents[1]; PROJECT=R.parents[1]; OLD=PROJECT/'revisions/rev-i-load-path';V=A.Vector
+sys.path.insert(0,str(PROJECT/'revisions/rev-f-direct/cad'))
+from kinematics import solve,body_point
+D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy();T=3.175
+OLD_CY=P['roller_base_center_y_mm'];OLD_S=V(P['hinge_x'],P['hinge_y'],0);OLD_ENG=P['engagement_angle_deg']
+CY=-(P['pulley_od']/2+25.4-.35);F=CY-27;S=V(18,-54,0);ENG=0
+P.update(revision='O — catalog springs and flat enclosure',status='Prototype fabrication package; physical clamp fit and commissioning required.',roller_center_y_mm=CY,roller_base_center_y_mm=CY,hinge_x=S.x,hinge_y=S.y,engagement_angle_deg=0,clamp_centres_z_mm=[-145,-40],hinge_stations_z_mm=[-166,-54],plate_thickness_mm=T,clamp_boss_radius_assumed_mm=35,torsion_preload_total_Nmm=1713.6,torsion_rate_total_Nmm_per_degree=24.48,spring_preload_deg=70,spring_sku="LTR078N01S",cover_thickness_mm=1.6)
+for k in ['spring_fixed_eye_mm','spring_moving_eye_base_mm']:P.pop(k,None)
+# Undo the nominal housing pose on preserved solids to recover original mechanism coordinates.
+def bodyplace(theta):
+ p=solve(P,theta);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);return p,A.Placement(a-rot.multVec(a),rot)
+_,nom=bodyplace(P['nominal_crank_angle_deg'])
+src=A.openDocument(str(OLD/'cad/transom_load_rev_i.FCStd'));doc=A.newDocument('TransomIntegratedRevO');items=[]
+meta={q['name']:q for q in D['parts']};removed=[];custom=[]
+def add(name,shape,role='follower',moving=True,color=(.70,.74,.77),sku='',note=''):
+ assert shape.isValid() and shape.Volume>0,name
+ o=doc.addObject('PartDesign::Feature',name);o.Label=name.replace('_',' ');o.Shape=shape
+ for k,val in [('Role',role),('CatalogSKU',sku),('DesignNote',note)]:o.addProperty('App::PropertyString',k);setattr(o,k,val)
+ o.addProperty('App::PropertyBool','SpringMoving');o.SpringMoving=moving
+ items.append(dict(name=name,base=shape,group=role,spring_moving=moving,color=color,sku=sku,note=note,opacity=1,ob=o))
+ return shape
+remove_prefix=('Stock_motor_channel','Hinge_support_plate_','Plate_M4_','Plate_washer_','Plate_nut_','Pivot_mount_M4_','Motor_M4_','Bearing_M4_','Moving_spring_','Moving_anchor_','Stock_pivot_mount_','Common_pivot_shaft','Pivot_retaining_collar','Pipe_clamp','Pipe_liner','Eye_jam','Threaded_pivot','Fixed_spring','Extension_spring')
+for o in src.Objects:
+ if 'Role' not in o.PropertiesList or o.Role=='dynamic':continue
+ name=o.Label.replace(' ','_');q=meta[name]
+ if name.startswith(remove_prefix):removed.append(name);continue
+ sh=o.Shape.copy()
+ if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
+ if o.SpringMoving:
+  sh.rotate(OLD_S,V(0,0,1),-OLD_ENG);sh.translate(V(0,CY-OLD_CY,0))
+ add(name,sh,o.Role,o.SpringMoving,q['color'],q['sku'],q['note'])
+A.closeDocument(src.Name)
+def poly(points):return Part.Face(Part.makePolygon([V(x,y,0) for x,y in points+[points[0]]]))
+def rect(x,y,w,h):return poly([(x,y),(x+w,y),(x+w,y+h),(x,y+h)])
+def drill(face,x,y,d):return face.cut(Part.Face(Part.Wire(Part.makeCircle(d/2,V(x,y,0)))))
+def tslot(face,u,nut_bottom=9,tip=22):
+ # Open notch from tab end, cross-pocket for standard M4 hex nut, and tip clearance.
+ return face.cut(rect(u-2.25,-4,4.5,tip+4).fuse(rect(u-3.75,nut_bottom,7.5,3.6))).removeSplitter()
+def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
+def ring(ro,ri,h,p,u=(0,0,1)):return cyl(ro,h,p,u).cut(cyl(ri,h,p,u))
+def rod(a,b,r):
+ a,b=V(*a),V(*b);u=b-a;return Part.makeCylinder(r,u.Length,a,u.normalize())
+# Two direct pipe attachments carry a short flat backbone. No eyes, third clamp or long shaft.
+spine=rect(-31,-190,65,160)
+for z in (-145,-40):spine=drill(spine,0,z,10)
+# Spring reaction enters extended fixed ears, not the roof skin.
+# Stock-clamp grip dimensions retained as a candidate, but its connection is completely changed.
+for z in (-145,-40):
+ rr=P['tube_od']/2;w=23.01875
+ liner=ring(rr+2.5,rr,w,(0,0,z-w/2));band=ring(rr+4,rr+2.5,w,(0,0,z-w/2))
+ boss=ring(7,4.7625,16,(0,-19,z),(0,-1,0))
+ ends=[cyl(6,w,(x,0,z-w/2)) for x in (-24,24)]
+ add('Direct_pipe_clamp_'+str(z),Part.makeCompound([band,boss]+ends),'adapter',False,sku='CADDY454005 candidate',note='Only two clamps. Existing vendor range but envelope boss/closure dimensions; supply and torque grip unqualified.')
+ add('Direct_pipe_liner_'+str(z),liner,'adapter',False,(.12,.13,.13),sku='included liner')
+ # 3/8-16 short mounting bolt through spine into female clamp boss. No eye/standoff.
+ sh=cyl(4.7625,16,(0,-38.175,z),(0,1,0)).fuse(cyl(7,5,(0,-43.175,z),(0,1,0)))
+ add('Direct_mount_bolt_'+str(z),sh,'adapter',False,sku='3/8-16 x5/8 bolt envelope',note='Assumes12.825mm female engagement; actual depth must be checked.')
+# Broad fixed ears reach only12mm below the spine to the hinge axis.
+fixed=poly([(-23,-3),(27,-3),(27,0),(30,0),(30,25),(30,50),(11,50),(11,25),(-23,25)])
+# Local heights point down from spine; shaft center at12mm.
+fixed=drill(fixed,18,15.825,7.8) # Finish-ream 8 H7 after laser cutting; CAD assembly uses finished hole.
+for x in (-14,-1):fixed=tslot(fixed,x,7,18)
+for z in (-166,-54):
+ spine=spine.cut(rect(-23.25,z-.25,50.5,3.675))
+ for x in (-14,-1):spine=drill(spine,x,z+T/2,4.5)
+# Moving base remains narrow; two cross ribs connect its drive to the internal hinge.
+base=rect(-32,-189,64,236)
+for z in (-88,-24,24):
+ for x in (-16,16):base=drill(base,x,z,4.5)
+# The pivot is above and close to the drive, rather than far to its side.
+move=poly([(-24,0),(-23,0),(-23,-3),(25,-3),(25,0),(28,0),(28,72),(23,76),(13,76),(8,72),(8,57),(-12,57),(-12,43),(-24,43)])
+move=drill(drill(move,18,S.y-F,7.8),0,27,28)
+for x in (-12,18):move=tslot(move,x,9,22)
+for z in (-160,-48):
+ base=base.cut(rect(-23.25,z-.25,48.5,3.675))
+ for x in (-12,18):base=drill(base,x,z+T/2,4.5)
+# Finished spring geometry: same right-hand spring at both stations, coils wind on release.
+# Leg forces are evaluated at the catalog 25.4 mm radius. Full 50.8 mm legs retained.
+WIRE=1.98; PRE=70; COIL_R=(16.69-WIRE)/2*4.25/(4.25+PRE/360)
+A0=math.radians(-20); A1=A0+2*math.pi*(4.25+PRE/360)
+def leg_geometry(a,start):
+ radial=V(math.cos(a),math.sin(a),0); tangent=V(-math.sin(a),math.cos(a),0)*( -1 if start else 1)
+ origin=S+radial*COIL_R
+ # Manufacturer leg length is radial endpoint distance, not straight tangent length.
+ length=math.sqrt(50.8**2-COIL_R**2)
+ end=origin+tangent*length
+ contact=origin+tangent*math.sqrt(25.4**2-COIL_R**2)
+ return origin,end,contact,radial,tangent
+L0=leg_geometry(A0,True);L1=leg_geometry(A1,False)
+# 4 mm screw with 6 mm sleeve forms each reaction pin; pin is tangent to wire.
+FIX=L0[2]+L0[3]*(3+WIRE/2);MOV=L1[2]+L1[3]*(3+WIRE/2)
+# Fixed reaction pin follows a 20-degree adjustment arc for catalog free-angle tolerance.
+def arcslot(cx,cy,rad,a,b,w):
+ def pt(r,t):return V(cx+r*math.cos(t),cy+r*math.sin(t),0)
+ oa,ob=pt(rad+w/2,a),pt(rad+w/2,b);ia,ib=pt(rad-w/2,a),pt(rad-w/2,b)
+ cb=pt(rad,b);ca=pt(rad,a)
+ eb=cb+V(-math.sin(b),math.cos(b),0)*w/2;ea=ca-V(-math.sin(a),math.cos(a),0)*w/2
+ return Part.Face(Part.Wire([Part.Arc(oa,pt(rad+w/2,(a+b)/2),ob).toShape(),Part.Arc(ob,eb,ib).toShape(),Part.Arc(ib,pt(rad-w/2,(a+b)/2),ia).toShape(),Part.Arc(ia,ea,oa).toShape()]))
+ra=(FIX-S).Length;aa=math.atan2(S.y-FIX.y,FIX.x-S.x)
+fixed=fixed.cut(arcslot(18,15.825,ra,aa-math.radians(10),aa+math.radians(10),4.5)).cut(rect(-15,24,23,12))
+move=drill(move,MOV.x,MOV.y-F,4.5)
+# Stock sleeved stop pin in an arc slot limits manual release; no spring over-winding.
+STOP=S+V(4,-17,0);stopa=math.atan2(-17,4);stopr=math.hypot(4,17)
+fixed=drill(fixed,STOP.x,-38.175-STOP.y,4.5)
+move=move.cut(arcslot(S.x,S.y-F,stopr,stopa-math.radians(8),stopa,6.5))
+# Swept coupler relief in fixed ear, including 1mm radial clearance beyond10mm envelope.
+for degrees in range(10):
+ t=math.radians(degrees);dx=-S.x;dy=CY-S.y
+ cx=S.x+dx*math.cos(t)-dy*math.sin(t);cy=S.y+dx*math.sin(t)+dy*math.cos(t)
+ fixed=drill(fixed,cx,-38.175-cy,22)
+fixed=fixed.removeSplitter()
+# Enclosure: all flat pieces, no undeveloped bending assumptions.
+outline=[(-194,-49),(-188,-43),(-41,-43),(-15,-75),(50.175,-75),(50.175,-127),(-194,-127)]
+coverface=poly(outline)
+for z in (-140,0):coverface=drill(coverface,z,F-T/2,4.5)
+# Side skins locate on end-panel tabs, and screw into captured nuts in base edge pockets.
+for z in (-192.175,47):
+ for y in (-105,-88):coverface=coverface.cut(rect(z-.25,y-.25,3.675,8.5))
+def edge_slot(face,x,z,axis,sign):
+ # Open T slot, 20 mm deep, M4 nut 10 mm in from edge.
+ pts=[(0,-2.25),(20,-2.25),(20,2.25),(0,2.25)]
+ def xf(u,v):return (x+sign*u,z+v) if axis=='x' else (x+v,z+sign*u)
+ q=poly([xf(u,v) for u,v in pts]);r=poly([xf(u,v) for u,v in [(8.2,-3.75),(11.8,-3.75),(11.8,3.75),(8.2,3.75)]])
+ return face.cut(q.fuse(r))
+for z in (-140,0):
+ for x,sgn in ((-32,1),(32,-1)):base=edge_slot(base,x,z,'x',sgn)
+for x in (-16,16):
+ for z,sgn in ((-189,1),(47,-1)):base=edge_slot(base,x,z,'z',sgn)
+def end_panel(top):
+ pts=[(-32,-127),(32,-127)]
+ for y in (-105,-88):pts.extend([(32,y),(33.4,y),(33.4,y+8),(32,y+8)])
+ pts.extend([(32,top),(-32,top)])
+ for y in (-88,-105):pts.extend([(-32,y+8),(-33.4,y+8),(-33.4,y),(-32,y)])
+ q=poly(pts)
+ for x in (-16,16):q=drill(q,x,F-T/2,4.5)
+ return q
+rear=end_panel(-43);front=end_panel(-75)
+# Rear cable grommet: M12 cable gland, 12.5 mm hole, below the spring and clear of motor.
+rear=drill(rear,-18,-108,12.5)
+# Front roof is a short flat cantilever fastened to the nose end panel.
+for x in (-20,20):
+ # Same captured-nut edge joint, rotated into XY plane.
+ front=edge_slot(front,x,-75,'z',-1)
+nose=rect(-32,20,64,34)
+for x in (-20,20):nose=drill(nose,x,48.5875,4.5)
+flat_specs=[('O01_backbone',spine,1,T),('O02_fixed_ear',fixed,2,T),('O03_cradle',base,1,T),('O04_moving_rib',move,2,T),('O05_side_skin',coverface,2,1.6002),('O06_rear',rear,1,T),('O07_front',front,1,T),('O08_nose_roof',nose,1,1.6002)]
+# Matching fit coupon: check tab clearance, nut pocket and finish-ream operation first.
+coupon=rect(0,0,90,38)
+for x,d in ((10,4.5),(28,7.8),(46,10),(62,6.4)):coupon=drill(coupon,x,12,d)
+coupon=coupon.cut(rect(8,23,28,3.675));coupon=tslot(coupon,80,9,22)
+flat_specs.append(('O09_fit_coupon',coupon,1,T))
+side_rot=A.Rotation(V(0,0,1),V(0,1,0),V(-1,0,0),'ZXY')
+def dxf(face,path):
+ codes=[]
+ def emit(code,val):codes.extend([str(code),str(val)])
+ emit(0,'SECTION');emit(2,'HEADER');emit(9,'$ACADVER');emit(1,'AC1015');emit(9,'$INSUNITS');emit(70,4);emit(0,'ENDSEC');emit(0,'SECTION');emit(2,'ENTITIES')
+ for edge in face.Edges:
+  if type(edge.Curve).__name__=='Circle':
+   c=edge.Curve.Center;r=edge.Curve.Radius
+   emit(0,'CIRCLE' if edge.isClosed() else 'ARC');emit(8,0);emit(10,c.x);emit(20,c.y);emit(30,0);emit(40,r)
+   if not edge.isClosed():
+    p0=edge.valueAt(edge.FirstParameter);p1=edge.valueAt(edge.LastParameter);pm=edge.valueAt((edge.FirstParameter+edge.LastParameter)/2)
+    a=math.atan2(p0.y-c.y,p0.x-c.x)%(2*math.pi);b=math.atan2(p1.y-c.y,p1.x-c.x)%(2*math.pi);m=math.atan2(pm.y-c.y,pm.x-c.x)%(2*math.pi)
+    if (m-a)%(2*math.pi)>(b-a)%(2*math.pi):a,b=b,a
+    emit(50,math.degrees(a));emit(51,math.degrees(b))
+  else:
+   a,b=edge.Vertexes[0].Point,edge.Vertexes[-1].Point
+   emit(0,'LINE');emit(8,0)
+   for code,val in [(10,a.x),(20,a.y),(30,0),(11,b.x),(21,b.y),(31,0)]:emit(code,val)
+ emit(0,'ENDSEC');emit(0,'EOF');path.write_text('\n'.join(codes)+'\n')
+cutmeta=[]
+for name,face,qty,thick in flat_specs:
+ assert face.isValid() and len(face.Faces)==1,(name,len(face.Faces))
+ flat=face.copy();flat.translate(V(-flat.BoundBox.XMin,-flat.BoundBox.YMin,0))
+ dxf(flat,R/'cut-files'/f'{name}.dxf');flat.extrude(V(0,0,thick)).exportStep(str(R/'cut-files'/f'{name}.step'))
+ cutmeta.append(dict(id=name,quantity=qty,thickness_mm=thick,material='5052-H32 aluminum' if name in ('O05_side_skin','O08_nose_roof') else '6061-T6 aluminum',bounds_mm=[flat.BoundBox.XLength,flat.BoundBox.YLength],area_mm2=flat.Area,volume_mm3=flat.Area*thick,mass_g=flat.Area*thick*.0027,dxf=f'{name}.dxf',step=f'{name}.step'))
+def flatpart(face,name,pos,rot,thick,moving=True,sku=''):
+ sh=face.extrude(V(0,0,thick));sh.Placement=A.Placement(V(*pos),rot)
+ custom.append(name);return add(name,sh,'follower' if moving else 'adapter',moving,(.62,.73,.77),sku,'Custom carriage plate; tab-joint fit and strength unqualified.')
+I=A.Rotation()
+flatpart(spine,'Custom_fixed_backbone',(0,-35,0),A.Rotation(V(1,0,0),90),T,False,'O01')
+# fixed ear local +Y downward, +Z thickness forward.
+for z in (-166,-54):flatpart(drill(fixed,18,15.825,8),'Custom_fixed_ear_'+str(z),(0,-38.175,z+T),A.Rotation(V(1,0,0),180),T,False,'O02')
+flatpart(base,'Custom_motor_cradle',(0,F,0),A.Rotation(V(1,0,0),90),T,True,'O03')
+for z in (-160,-48):flatpart(drill(move,18,S.y-F,8),'Custom_moving_rib_'+str(z),(0,F,z),I,T,True,'O04')
+for x in (-32,33.6002):
+ sh=coverface.extrude(V(0,0,1.6002));sh.Placement=A.Placement(V(x,0,0),side_rot)
+ add('Enclosure_side_'+str(x),sh,sku='O05',color=(.76,.77,.75),note='Flat skin with base-edge bolts and end-panel locating tabs.')
+flatpart(rear,'Enclosure_rear',(0,0,-192.175),I,T,True,'O06')
+flatpart(front,'Enclosure_front',(0,0,47),I,T,True,'O07')
+flatpart(nose,'Enclosure_nose',(0,-73.3998,0),A.Rotation(V(1,0,0),90),1.6002,True,'O08')
+# Catalog 6x40 shoulder screws with M5 nuts, bushings and shimmed axial retention.
+# Spring sleeve: telescoping stock 6/8 and 8/10 spacers; no machined mandrel.
+for z in (-166,-54):
+ start=z-19;end=start+40
+ add('Internal_pivot_pin_'+str(z),cyl(3,40,(18,S.y,start)).fuse(cyl(5,3,(18,S.y,start-3))).fuse(cyl(2.5,6,(18,S.y,end))), 'adapter',False,sku='90323A469')
+ add('Internal_M5_endwasher_'+str(z),ring(5,2.65,1,(18,S.y,end)),'adapter',False,sku='DIN125 M5')
+ add('Internal_M5_locknut_'+str(z),ring(4.62,2.5,5,(18,S.y,end+1)),'adapter',False,sku='DIN985 M5')
+ # QFM-0608-03: 3 total length incl 1 flange, 2 mm cylindrical bearing engagement.
+ add('Internal_fixed_bush_'+str(z),ring(6,3.025,1,(18,S.y,z-1)).fuse(ring(4,3.025,2,(18,S.y,z))), 'adapter',False,sku='QFM-0608-03')
+ add('Internal_moving_bush_'+str(z),ring(4,3.025,2,(18,S.y,z+6+T-2)).fuse(ring(6,3.025,1,(18,S.y,z+6+T))), sku='QFM-0608-03')
+ # 18 mm rear spacer stack: two 8 mm + one 2 mm. 10.5 mm front stack.
+ for k,(pos,length) in enumerate(((start,8),(start+8,8),(start+16,2),(z+6+T+1,8),(z+6+T+9,2),(z+6+T+11,.5))):
+  add(f'Internal_shaft_spacer_{z}_{k}',ring(4.5 if length==.5 else 4,3.05,length,(18,S.y,pos)),'adapter',False,sku='2807-0609-0500' if length==.5 else ('1521-0008-0080' if length==8 else '1521-0008-0020'))
+ for k in range(3):add(f'Internal_spring_sleeve_{z}_{k}',ring(5,4.025,6,(18,S.y,start+k*6)),'adapter',False,sku='1522-0010-0060')
+ # Release stop: stationary M4 pin and stock 8mm sleeve through moving arc slot.
+ stopsh=cyl(2,16,(STOP.x,STOP.y,z)).fuse(cyl(3.8,2.2,(STOP.x,STOP.y,z-2.2)))
+ add('Internal_stop_screw_'+str(z),stopsh,'adapter',False,sku='M4x16 ISO7380')
+ add('Internal_stop_sleeve_'+str(z),ring(3,2.1,8,(STOP.x,STOP.y,z+T)),'adapter',False,sku='1502-0006-0080')
+ add('Internal_stop_nut_'+str(z),ring(4.04,2,3.2,(STOP.x,STOP.y,z+T+8)),'adapter',False,sku='DIN934 M4; threadlocker')
+ # Full spring legs at nominal preload; spring_deform metadata enables independent checks.
+ zz=start+1+WIRE/2;span=10.62+WIRE*PRE/360-WIRE;pts=[]
+ for i in range(181):
+  a=A0+(A1-A0)*i/180;pts.append(V(S.x+COIL_R*math.cos(a),S.y+COIL_R*math.sin(a),zz+span*i/180))
+ coil=Part.makeCompound([rod(tuple(pts[i]),tuple(pts[i+1]),WIRE/2) for i in range(180)])
+ add('Internal_torsion_coil_'+str(z),coil,'spring',False,(.53,.55,.54),sku='LTR078N01S',note='70 degree installed preload; 50.8mm legs retained. Spring shape is loaded nominal representation.')
+ for j,L in enumerate((L0,L1)):
+  a,b=L[0],L[1];zzleg=zz if j==0 else zz+span
+  add(f'Internal_spring_leg_{z}_{j}',rod((a.x,a.y,zzleg),(b.x,b.y,zzleg),WIRE/2),'spring',j==1,(.53,.55,.54),sku='included LTR078N01S leg')
+ # Reaction sleeves held between screw head and washer/nut; no spring leg cut/bend.
+ for j,(pt,platez,legz) in enumerate(((FIX,z,zz),(MOV,z+6,zz+span))):
+  tag=f'Torsion_anchor_{z}_{j}';basez=platez-18
+  # Button head on plate front; nut behind sleeve. No protrusion into adjacent moving rib.
+  sh=cyl(2,25,(pt.x,pt.y,platez+T),(0,0,-1)).fuse(cyl(3.8,2.2,(pt.x,pt.y,platez+T)))
+  add(tag+'_screw',sh,'adapter' if j==0 else 'follower',j==1,sku='M4x25 ISO7380 button head')
+  add(tag+'_sleeve',ring(3,2.1,18,(pt.x,pt.y,basez)),'adapter' if j==0 else 'follower',j==1,sku='1502-0006-0180')
+  add(tag+'_nut',ring(4.04,2,3.2,(pt.x,pt.y,basez-3.2)),'adapter' if j==0 else 'follower',j==1,sku='DIN934 M4; removable threadlocker')
+# Six drive-mount screws retained; broad tabs attach fixed and moving ribs.
+def screw(name,p,u,length,moving=True):
+ b=V(*p);a=V(*u);return add(name,Part.makeCylinder(2,length,b,a).fuse(Part.makeCylinder(3.5,4,b-a*4,a)),'follower' if moving else 'adapter',moving,sku=f'M4 x {length}')
+def nut_y(name,x,y,z,moving=True):
+ rr=7/math.sqrt(3);pts=[V(x+rr*math.cos(i*math.pi/3+math.pi/6),y,z+rr*math.sin(i*math.pi/3+math.pi/6)) for i in range(6)];pts.append(pts[0])
+ return add(name,Part.Face(Part.makePolygon(pts)).extrude(V(0,3.2,0)).cut(cyl(2,3.2,(x,y,z),(0,1,0))),'follower' if moving else 'adapter',moving,sku='M4 DIN934 plain nut')
+for z in (-88,-24,24):
+ for x in (-16,16):screw(f'Base_M4_{z}_{x}',(x,F-T,z),(0,1,0),18 if z==-88 else 12)
+for z in (-160,-48):
+ for x in (-12,18):
+  zz=z+T/2;add(f'Joint_washer_m_{z}_{x}',ring(6,2.15,1,(x,F-T-1,zz),(0,1,0)))
+  screw(f'Joint_M4_m_{z}_{x}',(x,F-T-1,zz),(0,1,0),25);nut_y(f'Joint_nut_m_{z}_{x}',x,F+9.2,zz)
+for z in (-166,-54):
+ for x in (-14,-1):
+  zz=z+T/2;add(f'Joint_washer_f_{z}_{x}',ring(4.5,2.15,1,(x,-35,zz),(0,1,0)),'adapter',False)
+  screw(f'Joint_M4_f_{z}_{x}',(x,-34,zz),(0,-1,0),20,False);nut_y(f'Joint_nut_f_{z}_{x}',x,-48.575,zz,False)
+# Enclosure fasteners: edge screws and captured M4 nuts. No glue or welding.
+def hardware_axis(name,p,u,L,offset=10.0002):
+ u=V(*u);b=V(*p)
+ add(name+'_screw',Part.makeCylinder(2,L,b,u).fuse(Part.makeCylinder(3.5,4,b-u*4,u)),sku=f'M4x{L} ISO4762')
+ # Nut orientation has flat faces parallel to the thin plate; transverse protrusion is intentional.
+ rot=A.Rotation(V(0,1,0),u);phase=0 if abs(u.x)>.5 else math.pi/6;n=Part.makePolygon([V(7/math.sqrt(3)*math.cos(i*math.pi/3+phase),0,7/math.sqrt(3)*math.sin(i*math.pi/3+phase)) for i in range(7)])
+ sh=Part.Face(n).extrude(V(0,3.2,0)).cut(cyl(2,3.2,(0,0,0),(0,1,0)));sh.Placement=A.Placement(b+u*offset,rot)
+ add(name+'_nut',sh,sku='DIN934 M4')
+for z in (-140,0):
+ for sign in (-1,1):hardware_axis(f'Enclosure_side_bolt_{z}_{sign}',(sign*33.6002,F-T/2,z),(-sign,0,0),16)
+# End bolts start flush on outer faces; nut station specified independently by edge depth.
+for x in (-16,16):
+ hardware_axis(f'Enclosure_rear_bolt_{x}',(x,F-T/2,-192.175),(0,0,1),20,11.575)
+ hardware_axis(f'Enclosure_front_bolt_{x}',(x,F-T/2,50.175),(0,0,-1),20,11.575)
+for x in (-20,20):hardware_axis(f'Enclosure_roof_bolt_{x}',(x,-73.3998,48.5875),(0,-1,0),16)
+# Pose all solids exactly as Rev I; retain straight screw and housing swivel.
+pose,placement=bodyplace(P['nominal_crank_angle_deg'])
+for q in items:
+ sh=q['base'].copy()
+ if q['spring_moving']:sh.rotate(S,V(0,0,1),ENG)
+ if q['group'] in ('housing','adapter','follower','spring'):sh.Placement=placement.multiply(sh.Placement)
+ q['ob'].Shape=sh
+ if A.GuiUp:q['ob'].ViewObject.ShapeColor=q['color'];q['ob'].Visibility=q['group']!='glazing'
+def rod(a,b,r):
+ a,b=V(*a),V(*b);u=b-a;return Part.makeCylinder(r,u.Length,a,u.normalize())
+b,c=pose['B'],pose['C']
+for x in (-16,16):add('Crank_'+str(x).replace('-','m'),rod((x,c[1],c[2]),(x,b[1],b[2]),8),'dynamic',False,(.57,.59,.55))
+add('Crank_pin',rod((-20,b[1],b[2]),(20,b[1],b[2]),5),'dynamic',False)
+add('Straight_screw',rod(body_point(P,pose,(0,0,P['pulley_width']/2)),b,6.35),'dynamic',False)
+for role in set(q['group'] for q in items):
+ group=doc.addObject('App::DocumentObjectGroup','Group_'+role)
+ for q in items:
+  if q['group']==role:group.addObject(q['ob'])
+doc.recompute();doc.saveAs(str(R/'cad/transom_integrated_rev_o.FCStd'))
+Part.export([q['ob'] for q in items if q['group']!='glazing'],str(R/'cad/transom_integrated_rev_o.step'))
+def mesh(sh):
+ m=MeshPart.meshFromShape(Shape=sh,LinearDeflection=.5,AngularDeflection=.35,Relative=False);v,f=m.Topology
+ return dict(vertices=[[round(c,4) for c in p] for p in v],faces=[list(t) for t in f])
+parts=[{k:q[k] for k in ('name','group','color','note','sku','opacity','spring_moving')}|mesh(q['base']) for q in items if q['group']!='dynamic']
+(R/'output/model_data.json').write_text(json.dumps(dict(parts=parts,parameters=P),separators=(',',':')))
+(R/'cad/parameters.json').write_text(json.dumps(P,indent=2)+'\n')
+(R/'cut-files/manifest.json').write_text(json.dumps(dict(units='mm',parts=cutmeta,finish='Deburred bare aluminum; optional clear anodize after fit test',status='Prototype quote package; physical fit gates apply',service='All profiles flat. No bending, countersinking or tapping. O02/O04 require finish-reaming 8 H7 pivot holes after cutting; DXFs contain 7.8mm pilots.'),indent=2)+'\n')
+(R/'output/build_report.json').write_text(json.dumps(dict(removed_parts=removed,custom_parts=custom,custom_plate_mass_g=sum(q['mass_g']*q['quantity'] for q in cutmeta),old_model_sha256=hashlib.sha256((OLD/'cad/transom_load_rev_i.FCStd').read_bytes()).hexdigest(),part_count=len(items),old_geometry_preserved=True,previous_revision='N',manufacturing_release=False),indent=2)+'\n')
+print('Built Rev O',len(items),'shapes;',len(cutmeta),'unique cut profiles')
