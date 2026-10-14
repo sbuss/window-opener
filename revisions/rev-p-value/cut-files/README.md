@@ -1,6 +1,6 @@
 # SendCutSend instructions — Rev P
 
-**Prototype / fit release.** Start with P09 and the actual clamps. Do not treat a successful upload as physical design validation. Full order is held until clamp boss height/depth and the bushing/captured-nut fits are checked.
+**P3 audit: NOT RELEASED for full fabrication.** These are retained prototype cutting masters. Select the stock replacement for discontinued C01 and resolve the pivot retention and bearing bolt-depth issues before a full order. No custom precision clamp is required. Successful upload is not physical design validation. Coupon checks of bushing/captured-nut fits still apply.
 
 Upload the individual DXF files after unzipping. Each file represents ONE part, drawn1:1 in **millimeters**. Set the quantity from the manifest; duplicates are not nested in the file. Check displayed bounding dimensions against `order_manifest.csv` before ordering. No text, construction lines, bend lines, dimensions or kerf compensation are in the cutting files.
 

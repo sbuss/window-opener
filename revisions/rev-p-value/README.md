@@ -1,6 +1,14 @@
-# Rev P — implemented value engineering
+# Rev P3 — supplier audit of the value-engineered design
 
 This is the revised CAD and fabrication package, with Rev O preserved. [Interactive comparison](output/comparison.html) · [FreeCAD](cad/transom_value_rev_p.FCStd) · [assembly STEP](cad/transom_value_rev_p.step) · [linked BOM](PARTS_LIST.html) · [cutting ZIP](sendcutsend/Rev_P_SendCutSend.zip) · [drawings](DRAWINGS.html) · [assembly](ASSEMBLY.md).
+
+## Supplier audit (P3)
+
+[Audit and evidence](../../research/interface-audit-2026-10-14/README.md) · [Every BOM row](../../research/interface-audit-2026-10-14/parts_audit.csv) · [Motor drawing check](output/motor_drawing_checks.json). The manufacturer motor drawing is now archived: the front boss is corrected from2 to6mm projection and the output D-flat from9.5 to12mm. The corrected boss has3mm nominal coupling clearance. Earlier models and cut contours are preserved. Two broken supplier links are repaired; electrical enclosure height, terminal wire range and stock warnings are corrected.
+
+**This audit is not a fabrication release.** The discontinued CADDY clamp needs a stock replacement with a compatible mounting connection. No custom precision clamp is required; adapt the bracket to the chosen standard fitting. The pivot has no nominal thread protrusion beyond its washer/nyloc stack. Bearing bolts have negligible reserve to the modeled full-thread span. These are design/supplier issues, not a request for the user to buy a caliper. Manual controls lack a motor-jam cutoff and timeout. The audit records these separately from physical grip/traction and endpoint commissioning.
+
+SendCutSend now offers [CNC machining in6061 aluminum](https://sendcutsend.com/services/cnc-machining/). A small adapter is an available fallback, not a selected or quoted part. Their standard±0.005in tolerance alone does not establish an8H7 bearing seat.
 
 ## Housing-clamp representation correction (P2)
 
@@ -27,12 +35,12 @@ The priced purchase substitutions reduce their subtotal by **$39.90**: $25.95 in
 
 The generator, native model, assembly export, nine individual DXF/STEP masters, quantities, drawings, cutting ZIP, BOM and comparison viewers describe the same Rev P design. Checks cover native/STEP agreement, closed DXF contours, changed hardware interference, spring envelopes, release motion, site sweep, stop contact, adjustment range and BOM inventory. See [geometry checks](output/verification.json), [adjustment checks](output/adjustment_checks.json), [load screen](output/load_screen.json) and [delivery checks](output/delivery_checks.json).
 
-This completes the digital revision. It is a **prototype fit package**, not a physically proven installation. The inherited clamp boss offset35mm and thread depth remain assumptions; the CADDY clamp's availability and grip are unresolved. Buy/fit clamps and the coupon first. Actual load/traction, endpoint brackets/flags, cable sweep and controls must be commissioned. New springs require force calibration because the supplier publishes travel/max load but not a force curve. The assembly guide gives an approximate2L-water method that does not require a scale. No cutting order should precede these fit gates.
+The prior digital prototype is preserved, but the P3 supplier audit found additional release blockers listed above. **Do not order the full cut set or the discontinued C01 based on this package.** The inherited clamp boss offset35mm and thread depth remain assumptions. Actual load/traction, endpoint brackets/flags, cable sweep and controls must be commissioned. New springs require force calibration because the supplier publishes travel/max load but not a force curve. The assembly guide gives an approximate2L-water method that does not require a scale. No cutting order should precede these fit gates.
 
-The shaded metal enclosure is for sun/coarse dust exposure; it is not sealed or IP-rated. Spring steel and bearings need inspection in humidity. Manual electrical controls remain in the separate stock box; existing control specification is unchanged. Smart firmware is still a separate, unimplemented stretch goal.
+The shaded metal enclosure is for sun/coarse dust exposure; it is not sealed or IP-rated. Spring steel and bearings need inspection in humidity. Manual electrical controls remain in the separate stock box; the control specification now explicitly identifies the missing stalled-motor protection. Smart firmware is still a separate, unimplemented stretch goal.
 
 ## Rebuild
 
-Run FreeCAD's bundled Python for `cad/build_fabrication.py`, `cad/verify_fabrication.py`, `cad/check_stops.py`, `cad/check_motor_mount.py`, `cad/check_clamp_connectivity.py` and `cad/check_adjustment.py`. Run the bundled general Python for `research/analyze_value.py`, `research/build_bom.py`, `build_review.py`, `research/package_delivery.py` and `research/verify_delivery.py`. Run root `research/verify_exports.py` with FreeCAD Python. The generator is the editable source; `parameters.json` records the generated settings. Preserve native GUI edits before regenerating. `serve_review.py` serves the comparison on127.0.0.1:8774.
+Run FreeCAD's bundled Python for `cad/build_fabrication.py`, `cad/verify_fabrication.py`, `cad/check_stops.py`, `cad/check_motor_mount.py`, `cad/check_clamp_connectivity.py`, `cad/check_motor_drawing.py` and `cad/check_adjustment.py`. Run the bundled general Python for `research/analyze_value.py`, `research/build_bom.py`, `build_review.py`, `research/package_delivery.py` and `research/verify_delivery.py`. Run root `research/verify_exports.py` with FreeCAD Python. The generator is the editable source; `parameters.json` records the generated settings. Preserve native GUI edits before regenerating. `serve_review.py` serves the comparison on127.0.0.1:8774.
 
 No purchases, supplier uploads or remote push were made. Source, outputs and validation are kept in local Git.

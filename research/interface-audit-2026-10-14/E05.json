@@ -1,0 +1,568 @@
+{
+  "requested_url": "https://www.adafruit.com/product/352",
+  "final_url": "https://www.adafruit.com/product/352",
+  "retrieved_utc": "2026-10-14T22:03:23.740491+00:00",
+  "links": [
+    {
+      "text": "turn UP the TERROR!",
+      "url": "https://www.adafruit.com/explore/halloween-2026"
+    },
+    {
+      "text": "Shop",
+      "url": "https://www.adafruit.com/"
+    },
+    {
+      "text": "Learn",
+      "url": "https://learn.adafruit.com/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://blog.adafruit.com/"
+    },
+    {
+      "text": "Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "IO",
+      "url": "https://io.adafruit.com/"
+    },
+    {
+      "text": "LIVE!",
+      "url": "https://www.youtube.com/adafruit/live"
+    },
+    {
+      "text": "AdaBox",
+      "url": "https://www.adafruit.com/adabox"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Create Account",
+      "url": "https://accounts.adafruit.com/users/sign_up/"
+    },
+    {
+      "text": "New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "All Categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.adafruit.com/support"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Products",
+      "url": "https://www.adafruit.com/product/352#adafruit-header"
+    },
+    {
+      "text": "view all  categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "CircuitPython",
+      "url": "https://www.adafruit.com/category/956"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "STEMMA / STEMMA QT",
+      "url": "https://www.adafruit.com/category/1005"
+    },
+    {
+      "text": "LCDs & Displays",
+      "url": "https://www.adafruit.com/category/63"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "RP2040 / Pico",
+      "url": "https://www.adafruit.com/category/875"
+    },
+    {
+      "text": "Accessories",
+      "url": "https://www.adafruit.com/category/234"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.adafruit.com/category/889"
+    },
+    {
+      "text": "Books",
+      "url": "https://www.adafruit.com/category/40"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Cables",
+      "url": "https://www.adafruit.com/category/33"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Development Boards",
+      "url": "https://www.adafruit.com/category/851"
+    },
+    {
+      "text": "E-Ink / ThinkInk",
+      "url": "https://www.adafruit.com/category/150"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Kits & Projects",
+      "url": "https://www.adafruit.com/category/203"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "Mechanical Keyboards",
+      "url": "https://www.adafruit.com/category/1020"
+    },
+    {
+      "text": "Neopixels",
+      "url": "https://www.adafruit.com/category/168"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Prototyping",
+      "url": "https://www.adafruit.com/category/82"
+    },
+    {
+      "text": "Robotics & CNC",
+      "url": "https://www.adafruit.com/category/227"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Wearables",
+      "url": "https://www.adafruit.com/category/65"
+    },
+    {
+      "text": "Wireless",
+      "url": "https://www.adafruit.com/category/112"
+    },
+    {
+      "text": "Clearance Sale",
+      "url": "https://www.adafruit.com/category/1025"
+    },
+    {
+      "text": "view all  New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $8.95",
+      "url": "https://www.adafruit.com/product/6526"
+    },
+    {
+      "text": "NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6527"
+    },
+    {
+      "text": "Adafruit TCS3448 14-Channel Light / Color Sensor Breakout \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6525"
+    },
+    {
+      "text": "Adafruit TSL2585 Digital UVA and Ambient Light Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $7.50",
+      "url": "https://www.adafruit.com/product/6524"
+    },
+    {
+      "text": "view all  Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6407"
+    },
+    {
+      "text": "Adafruit STSPIN220 Stepper Motor Driver Breakout Board \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $6.50",
+      "url": "https://www.adafruit.com/product/6353"
+    },
+    {
+      "text": "Adafruit TPS61169 Constant Current Boost Converter for LEDs \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $4.50",
+      "url": "https://www.adafruit.com/product/6354"
+    },
+    {
+      "text": "Adafruit Sparkle Motion Stick + Enclosure Kit \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6333"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "What's New",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Wall Supplies",
+      "url": "https://www.adafruit.com/category/137"
+    },
+    {
+      "text": "12V",
+      "url": "https://www.adafruit.com/category/874"
+    },
+    {
+      "text": "Play video: Linear vs. Switching Power - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=2ncNd4N_wdM&t=0"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=2ncNd4N_wdM&t=0"
+    },
+    {
+      "text": "Buy on DigiKey",
+      "url": "https://www.digikey.com/en/products?mpart=352&v=1528"
+    },
+    {
+      "text": "Why buy on DigiKey?",
+      "url": "https://www.adafruit.com/buyfromdigikey"
+    },
+    {
+      "text": "Buy on DigiKey",
+      "url": "https://www.digikey.com/en/products?mpart=352&v=1528"
+    },
+    {
+      "text": "Why buy on DigiKey?",
+      "url": "https://www.adafruit.com/buyfromdigikey"
+    },
+    {
+      "text": "Play video: Linear vs. Switching Power - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=2ncNd4N_wdM&t=566"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/diy-robotic-sky-tracking-astrophotography-mount"
+    },
+    {
+      "text": "DIY Robotic Sky Tracking Astrophotography Mount with CircuitPython",
+      "url": "https://learn.adafruit.com/diy-robotic-sky-tracking-astrophotography-mount"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/led-neon-signs"
+    },
+    {
+      "text": "Neon LED Signs",
+      "url": "https://learn.adafruit.com/led-neon-signs"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/planetary-gear-dreidels"
+    },
+    {
+      "text": "Planetary Gear Dreidels",
+      "url": "https://learn.adafruit.com/planetary-gear-dreidels"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/solderless-robot-toy-xylophone"
+    },
+    {
+      "text": "Solderless Robot Toy Xylophone",
+      "url": "https://learn.adafruit.com/solderless-robot-toy-xylophone"
+    },
+    {
+      "text": "See All Guides",
+      "url": "https://learn.adafruit.com/products/352/guides"
+    },
+    {
+      "text": "2.1mm female/male barrel jack extension cable - 1.5m / 5 ft - 1.5m / 5 ft",
+      "url": "https://www.adafruit.com/product/327"
+    },
+    {
+      "text": "RGB LED weatherproof flexi-strip - 30 LED/m - 5m",
+      "url": "https://www.adafruit.com/product/285"
+    },
+    {
+      "text": "RGB LED Weatherproof flexi-strip 60 LED/m- 5m",
+      "url": "https://www.adafruit.com/product/346"
+    },
+    {
+      "text": "Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA",
+      "url": "https://www.adafruit.com/product/324"
+    },
+    {
+      "text": "3 x AA Battery Holder with On/Off Switch, JST, and Belt Clip",
+      "url": "https://www.adafruit.com/product/3287"
+    },
+    {
+      "text": "Switching Split Power Supply \u00b1 12V 500mA Split Supply",
+      "url": "https://www.adafruit.com/product/2591"
+    },
+    {
+      "text": "12V DC 1000mA (1A) regulated switching power adapter - UL listed",
+      "url": "https://www.adafruit.com/product/798"
+    },
+    {
+      "text": "Peltier Thermo-Electric Cooler Module - 5V 1A",
+      "url": "https://www.adafruit.com/product/1331"
+    },
+    {
+      "text": "Tower Light - Red Yellow Green Alert Light with Buzzer - 12VDC",
+      "url": "https://www.adafruit.com/product/2993"
+    },
+    {
+      "text": "Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit",
+      "url": "https://www.adafruit.com/product/2348"
+    },
+    {
+      "text": "Adjustable Power Supply w/ 2.1mm / 5.5mm DC - 3V to 24V at 2 Amp",
+      "url": "https://www.adafruit.com/product/5130"
+    },
+    {
+      "text": "NeoPixel LED Outdoor Netting - 20 x 20 LEDs - 1x1 Meter Sizing",
+      "url": "https://www.adafruit.com/product/6159"
+    },
+    {
+      "text": "Mouser Electronics \n\t\t\t\t\t United States",
+      "url": "https://www.mouser.com/manufacturer/adafruit/"
+    },
+    {
+      "text": "DigiKey Electronics \n\t\t\t\t\t United States",
+      "url": "http://www.digikey.com/en/supplier-centers/a/adafruit?WT.z_link_source=Supplier%2520Index"
+    },
+    {
+      "text": "Little Bird Electronics \n\t\t\t\t\t Australia",
+      "url": "http://littlebirdelectronics.com.au/"
+    },
+    {
+      "text": "Letmeknow \n\t\t\t\t\t France",
+      "url": "https://letmeknow.fr/fr/133-adafruit-feather"
+    },
+    {
+      "text": "BuyaPi.ca \n\t\t\t\t\t Canada",
+      "url": "http://www.buyapi.ca"
+    },
+    {
+      "text": "Distributors page",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Buy on DigiKey",
+      "url": "https://www.digikey.com/en/products?mpart=352&v=1528"
+    },
+    {
+      "text": "Why buy on DigiKey?",
+      "url": "https://www.adafruit.com/buyfromdigikey"
+    },
+    {
+      "text": "Description",
+      "url": "https://www.adafruit.com/product/352#description"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://www.adafruit.com/product/352#technical-details"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.adafruit.com/contact_us"
+    },
+    {
+      "text": "Tech Support Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.adafruit.com/faq"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "Freebies",
+      "url": "https://www.adafruit.com/free"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://www.adafruit.com/terms_of_service"
+    },
+    {
+      "text": "Privacy & Legal",
+      "url": "https://www.adafruit.com/privacy"
+    },
+    {
+      "text": "Website Accessibility",
+      "url": "https://www.adafruit.com/accessibility"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "Press",
+      "url": "https://www.adafruit.com/press"
+    },
+    {
+      "text": "Educators",
+      "url": "https://www.adafruit.com/educators"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://jobs.adafruit.com"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Mary Beatrice Davidson Kenner",
+      "url": "https://en.wikipedia.org/wiki/Mary_Kenner"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.instagram.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://fosstodon.org/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.facebook.com/adafruitindustries"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://github.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.tiktok.com/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafruit.tumblr.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.threads.net/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafru.it/discord"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/adafruit.com"
+    },
+    {
+      "text": "A Minority and Woman-owned Business Enterprise (M/WBE)",
+      "url": "https://www.adafruit.com/about"
+    }
+  ],
+  "text": "12V 5A switching power supply : Adafruit Industries, Unique & fun DIY electronics and kits \u23f0 The Halloween countdown has begun \ud83c\udf83\ud83d\udc7b\ud83d\udc0d Are you ready to turn UP the TERROR! ? Skip Navigation Shop Learn Blog Forums IO LIVE! AdaBox Sign In Shopping cart, 0 items. toggle menu Search Shopping cart, 0 items. Sign In | Create Account New Products Featured Products Gift Ideas Circuit Playground Feather Raspberry Pi Arduino LEDs All Categories Support Shipping & Returns About Us Products Products navigation Shop Categories view all categories Arduino CircuitPython Circuit Playground Feather STEMMA / STEMMA QT LCDs & Displays Raspberry Pi RP2040 / Pico Accessories Batteries Books Breakout Boards Cables Components & Parts Development Boards E-Ink / ThinkInk Gift Certificates Kits & Projects LEDs Mechanical Keyboards Neopixels Power Prototyping Robotics & CNC Sensors Tools Wearables Wireless Clearance Sale New Products view all New Products NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers $8.95 NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers $9.95 Adafruit TCS3448 14-Channel Light / Color Sensor Breakout $19.95 Adafruit TSL2585 Digital UVA and Ambient Light Sensor $7.50 Featured Products view all Featured Products Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor $9.95 Adafruit STSPIN220 Stepper Motor Driver Breakout Board $6.50 Adafruit TPS61169 Constant Current Boost Converter for LEDs $4.50 Adafruit Sparkle Motion Stick + Enclosure Kit $19.95 Gift Ideas What's New Search Power / Wall Supplies / 12V / 12V 5A switching power supply 12V 5A switching power supply Product ID: 352 $24.95 Product Images and Video Play video: Linear vs. Switching Power - Collin\u2019s Lab Notes #adafruit #collinslabnotes Qty Discount 1-9 $24.95 10-99 $22.46 100+ $19.96 Out of stock Please enter your details below and we will send you an email when this item is back in stock! You will only be emailed about this product. Your Email Notify Me Buy on DigiKey Why buy on DigiKey? Qty Discount 1-9 $24.95 10-99 $22.46 100+ $19.96 Out of stock Please enter your details below and we will send you an email when this item is back in stock! You will only be emailed about this product. Your Email Notify Me Buy on DigiKey Why buy on DigiKey? Add to Wishlist Description This is a beefy switching supply, for when you need a lot of power! It can supply 12V DC up to 5 Amps, running from 110V or 220V power (the plug it comes with is for US/Canada/Japan but you can use any plug adapter for your country, or just replace the cable with a standard 'figure-8' cable). The output connects to a 2.1mm DC plug. There's a green indicator light to let you know it's working. UL approved! These will be great for people who want to power LED strips or a lot of motors for a CNC project. Using a separate supply like this can be better than trying to modify an ATX power supply because the 12V outputs of a PC power supply are not stable across all current draws unless you're also using the 5V supply heavily, as well. Some customers have asked us why the label seems to say \".5A\" instead of \"5A\" - there is a comma in front of the 5 that looks like a dot! It is really a 5A supply. Play video: Linear vs. Switching Power - Collin\u2019s Lab Notes #adafruit #collinslabnotes Technical Details 12V up to 5A output 110V-220V input Comes with 2-prong for US/Canada/Japan - for other countries, use a basic plug adapter 5.5mm/2.1mm plug with approx 40-inch-long cable Body size is 12cm x 55cm x 33cm Weight: 317g / 0.7lb UL Learn DIY Robotic Sky Tracking Astrophotography Mount with CircuitPython Take awesome pictures of the night sky with this equatorial-mount astrophotography tracker. Neon LED Signs Make your own neon-style signs with LED \"neon\" strips. Animate the sign with a Metro M0 Planetary Gear Dreidels Channel Stu Pickles with this mechanical Hanukkah build Solderless Robot Toy Xylophone Maye a robot band with no soldering required See All Guides May We Also Suggest\u2026 2.1mm female/male barrel jack extension cable - 1.5m / 5 ft - 1.5m / 5 ft RGB LED weatherproof flexi-strip - 30 LED/m - 5m RGB LED Weatherproof flexi-strip 60 LED/m- 5m Stepper motor - NEMA-17 size - 200 steps/rev, 12V 350mA 3 x AA Battery Holder with On/Off Switch, JST, and Belt Clip Switching Split Power Supply \u00b1 12V 500mA Split Supply 12V DC 1000mA (1A) regulated switching power adapter - UL listed Peltier Thermo-Electric Cooler Module - 5V 1A Tower Light - Red Yellow Green Alert Light with Buzzer - 12VDC Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit Adjustable Power Supply w/ 2.1mm / 5.5mm DC - 3V to 24V at 2 Amp NeoPixel LED Outdoor Netting - 20 x 20 LEDs - 1x1 Meter Sizing Distributors Mouser Electronics United States DigiKey Electronics United States Little Bird Electronics Australia Letmeknow France BuyaPi.ca Canada See our Distributors page for a complete list of distributors. 12V 5A switching power supply Product ID: 352 $24.95 Out of stock Please enter your details below and we will send you an email when this item is back in stock! You will only be emailed about this product. Your Email Notify Me Buy on DigiKey Why buy on DigiKey? Add to Wishlist Description Technical Details Contact Us Tech Support Forums FAQs Shipping & Returns Freebies Terms of Service Privacy & Legal Website Accessibility About Us Press Educators Distributors Jobs Gift Cards \u201c Every person is born with a creative mind. Everyone has the ability\u201d Mary Beatrice Davidson Kenner A Minority and Woman-owned Business Enterprise (M/WBE) \u00d7 Create New Wishlist Name Description Create Wishlist",
+  "structured": [
+    "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"WebSite\",\n  \"url\": \"https://www.adafruit.com/\",\n  \"potentialAction\": {\n    \"@type\": \"SearchAction\",\n    \"target\": \"https://www.adafruit.com/search?g=1&q={search_term}\",\n    \"query-input\": \"required name=search_term\"\n  }\n}\n",
+    "\n{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"Product\",\"name\":\"12V 5A switching power supply\",\"description\":\"This is a beefy switching supply, for when you need a lot of power! It can supply 12V DC up to 5 Amps, running from 110V or 220V power (the plug it comes with is for US\\/Canada\\/Japan but you can use any plug adapter for your country, or just replace the cable with a standard &#39;figure-8&#39; cable).\",\"sku\":352,\"image\":[\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/352-07.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/352-04.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/352-05.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/352-06.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/352-09.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/352-10.jpg\"],\"offers\":{\"@type\":\"Offer\",\"availability\":\"http:\\/\\/schema.org\\/OutOfStock\",\"price\":\"24.9500\",\"priceCurrency\":\"USD\",\"itemCondition\":\"http:\\/\\/schema.org\\/NewCondition\",\"url\":\"https:\\/\\/adafruit.com\\/product\\/352\",\"description\":\"This is a beefy switching supply, for when you need a lot of power! It can supply 12V DC up to 5 Amps, running from 110V or 220V power (the plug it comes with is for US\\/Canada\\/Japan but you can use any plug adapter for your country, or just replace the cable with a standard &#39;figure-8&#39; cable).The output connects to a 2.1mm DC plug. There&#39;s a green indicator light to let you know it&#39;s working.UL approved!These will be great for people who want to power LED strips or a lot of motors for a CNC project. Using a separate supply like this can be better than trying to modify an ATX power supply because the 12V outputs of a PC power supply are not stable across all current draws unless you&#39;re also using the 5V supply heavily, as well.Some customers have asked us why the label seems to say &quot;.5A&quot; instead of &quot;5A&quot; - there is a comma in front of the 5 that looks like a dot! It is really a 5A supply.\"}}"
+  ]
+}

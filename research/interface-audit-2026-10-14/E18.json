@@ -1,0 +1,544 @@
+{
+  "requested_url": "https://www.adafruit.com/product/1649",
+  "final_url": "https://www.adafruit.com/product/1649",
+  "retrieved_utc": "2026-10-14T22:03:23.987074+00:00",
+  "links": [
+    {
+      "text": "turn UP the TERROR!",
+      "url": "https://www.adafruit.com/explore/halloween-2026"
+    },
+    {
+      "text": "Shop",
+      "url": "https://www.adafruit.com/"
+    },
+    {
+      "text": "Learn",
+      "url": "https://learn.adafruit.com/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://blog.adafruit.com/"
+    },
+    {
+      "text": "Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "IO",
+      "url": "https://io.adafruit.com/"
+    },
+    {
+      "text": "LIVE!",
+      "url": "https://www.youtube.com/adafruit/live"
+    },
+    {
+      "text": "AdaBox",
+      "url": "https://www.adafruit.com/adabox"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Create Account",
+      "url": "https://accounts.adafruit.com/users/sign_up/"
+    },
+    {
+      "text": "New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "All Categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.adafruit.com/support"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Products",
+      "url": "https://www.adafruit.com/product/1649#adafruit-header"
+    },
+    {
+      "text": "view all  categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "CircuitPython",
+      "url": "https://www.adafruit.com/category/956"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "STEMMA / STEMMA QT",
+      "url": "https://www.adafruit.com/category/1005"
+    },
+    {
+      "text": "LCDs & Displays",
+      "url": "https://www.adafruit.com/category/63"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "RP2040 / Pico",
+      "url": "https://www.adafruit.com/category/875"
+    },
+    {
+      "text": "Accessories",
+      "url": "https://www.adafruit.com/category/234"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.adafruit.com/category/889"
+    },
+    {
+      "text": "Books",
+      "url": "https://www.adafruit.com/category/40"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Cables",
+      "url": "https://www.adafruit.com/category/33"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Development Boards",
+      "url": "https://www.adafruit.com/category/851"
+    },
+    {
+      "text": "E-Ink / ThinkInk",
+      "url": "https://www.adafruit.com/category/150"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Kits & Projects",
+      "url": "https://www.adafruit.com/category/203"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "Mechanical Keyboards",
+      "url": "https://www.adafruit.com/category/1020"
+    },
+    {
+      "text": "Neopixels",
+      "url": "https://www.adafruit.com/category/168"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Prototyping",
+      "url": "https://www.adafruit.com/category/82"
+    },
+    {
+      "text": "Robotics & CNC",
+      "url": "https://www.adafruit.com/category/227"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Wearables",
+      "url": "https://www.adafruit.com/category/65"
+    },
+    {
+      "text": "Wireless",
+      "url": "https://www.adafruit.com/category/112"
+    },
+    {
+      "text": "Clearance Sale",
+      "url": "https://www.adafruit.com/category/1025"
+    },
+    {
+      "text": "view all  New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $8.95",
+      "url": "https://www.adafruit.com/product/6526"
+    },
+    {
+      "text": "NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6527"
+    },
+    {
+      "text": "Adafruit TCS3448 14-Channel Light / Color Sensor Breakout \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6525"
+    },
+    {
+      "text": "Adafruit TSL2585 Digital UVA and Ambient Light Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $7.50",
+      "url": "https://www.adafruit.com/product/6524"
+    },
+    {
+      "text": "view all  Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6407"
+    },
+    {
+      "text": "Adafruit STSPIN220 Stepper Motor Driver Breakout Board \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $6.50",
+      "url": "https://www.adafruit.com/product/6353"
+    },
+    {
+      "text": "Adafruit TPS61169 Constant Current Boost Converter for LEDs \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $4.50",
+      "url": "https://www.adafruit.com/product/6354"
+    },
+    {
+      "text": "Adafruit Sparkle Motion Stick + Enclosure Kit \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6333"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "What's New",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Hand Tools",
+      "url": "https://www.adafruit.com/category/83"
+    },
+    {
+      "text": "Heat Shrink",
+      "url": "https://www.adafruit.com/category/623"
+    },
+    {
+      "text": "Play video: New Products 8/13/2014",
+      "url": "https://www.youtube.com/watch?v=DYjajwRhGDA&t=660"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=DYjajwRhGDA&t=660"
+    },
+    {
+      "text": "Buy on DigiKey",
+      "url": "https://www.digikey.com/en/products?mpart=1649&v=1528"
+    },
+    {
+      "text": "Why buy on DigiKey?",
+      "url": "https://www.adafruit.com/buyfromdigikey"
+    },
+    {
+      "text": "Buy on DigiKey",
+      "url": "https://www.digikey.com/en/products?mpart=1649&v=1528"
+    },
+    {
+      "text": "Why buy on DigiKey?",
+      "url": "https://www.adafruit.com/buyfromdigikey"
+    },
+    {
+      "text": "Play video: New Products 8/13/2014",
+      "url": "https://www.youtube.com/watch?v=DYjajwRhGDA&t=660"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/traffic-light-conference-badge"
+    },
+    {
+      "text": "Traffic Light Conference Badge",
+      "url": "https://learn.adafruit.com/traffic-light-conference-badge"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/atarifruit-2600-joystick"
+    },
+    {
+      "text": "AtariFruit 2600 Joystick",
+      "url": "https://learn.adafruit.com/atarifruit-2600-joystick"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/thermal-camera-with-display"
+    },
+    {
+      "text": "Thermal Camera with Display",
+      "url": "https://learn.adafruit.com/thermal-camera-with-display"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/circuitpython-sound-box"
+    },
+    {
+      "text": "CircuitPython Sound Box",
+      "url": "https://learn.adafruit.com/circuitpython-sound-box"
+    },
+    {
+      "text": "See All Guides",
+      "url": "https://learn.adafruit.com/products/1649/guides"
+    },
+    {
+      "text": "GEMMA Talking Toy Guts Sound Pack",
+      "url": "https://www.adafruit.com/product/1759"
+    },
+    {
+      "text": "Heat Shrink Pack",
+      "url": "https://www.adafruit.com/product/344"
+    },
+    {
+      "text": "Hot Air Soldering Rework Station w/ Three Nozzles - Quick 957DW+ - Quick 957DW+",
+      "url": "https://www.adafruit.com/product/1869"
+    },
+    {
+      "text": "Ladyada's Electronics Toolkit",
+      "url": "https://www.adafruit.com/product/136"
+    },
+    {
+      "text": "Solder-Free Stackable Banana Plugs 4mm - Pack of 5 Multi-Color",
+      "url": "https://www.adafruit.com/product/3694"
+    },
+    {
+      "text": "Pre-Cut Multi-Colored Heat Shrink Pack Kit - 280 pcs",
+      "url": "https://www.adafruit.com/product/4559"
+    },
+    {
+      "text": "DigiKey Electronics \n\t\t\t\t\t United States",
+      "url": "http://www.digikey.com/en/supplier-centers/a/adafruit?WT.z_link_source=Supplier%2520Index"
+    },
+    {
+      "text": "Pakronics \n\t\t\t\t\t Australia",
+      "url": "http://www.pakronics.com/"
+    },
+    {
+      "text": "Jameco \n\t\t\t\t\t United States",
+      "url": "http://www.jameco.com/"
+    },
+    {
+      "text": "Core Electronics \n\t\t\t\t\t Australia",
+      "url": "http://www.core-electronics.com.au/"
+    },
+    {
+      "text": "Mouser Electronics \n\t\t\t\t\t United States",
+      "url": "https://www.mouser.com/manufacturer/adafruit/"
+    },
+    {
+      "text": "Distributors page",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Buy on DigiKey",
+      "url": "https://www.digikey.com/en/products?mpart=1649&v=1528"
+    },
+    {
+      "text": "Why buy on DigiKey?",
+      "url": "https://www.adafruit.com/buyfromdigikey"
+    },
+    {
+      "text": "Description",
+      "url": "https://www.adafruit.com/product/1649#description"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://www.adafruit.com/product/1649#technical-details"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.adafruit.com/contact_us"
+    },
+    {
+      "text": "Tech Support Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.adafruit.com/faq"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "Freebies",
+      "url": "https://www.adafruit.com/free"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://www.adafruit.com/terms_of_service"
+    },
+    {
+      "text": "Privacy & Legal",
+      "url": "https://www.adafruit.com/privacy"
+    },
+    {
+      "text": "Website Accessibility",
+      "url": "https://www.adafruit.com/accessibility"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "Press",
+      "url": "https://www.adafruit.com/press"
+    },
+    {
+      "text": "Educators",
+      "url": "https://www.adafruit.com/educators"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://jobs.adafruit.com"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Ada Lovelace",
+      "url": "https://www.newscientist.com/article/mg21628860-300-ada-lovelace-my-brain-is-more-than-merely-mortal/"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.instagram.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://fosstodon.org/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.facebook.com/adafruitindustries"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://github.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.tiktok.com/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafruit.tumblr.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.threads.net/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafru.it/discord"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/adafruit.com"
+    },
+    {
+      "text": "A Minority and Woman-owned Business Enterprise (M/WBE)",
+      "url": "https://www.adafruit.com/about"
+    }
+  ],
+  "text": "Multi-Colored Heat Shrink Pack - 3/32 + 1/8 + 3/16 Diameters : Adafruit Industries, Unique & fun DIY electronics and kits \u23f0 The Halloween countdown has begun \ud83c\udf83\ud83d\udc7b\ud83d\udc0d Are you ready to turn UP the TERROR! ? Skip Navigation Shop Learn Blog Forums IO LIVE! AdaBox Sign In Shopping cart, 0 items. toggle menu Search Shopping cart, 0 items. Sign In | Create Account New Products Featured Products Gift Ideas Circuit Playground Feather Raspberry Pi Arduino LEDs All Categories Support Shipping & Returns About Us Products Products navigation Shop Categories view all categories Arduino CircuitPython Circuit Playground Feather STEMMA / STEMMA QT LCDs & Displays Raspberry Pi RP2040 / Pico Accessories Batteries Books Breakout Boards Cables Components & Parts Development Boards E-Ink / ThinkInk Gift Certificates Kits & Projects LEDs Mechanical Keyboards Neopixels Power Prototyping Robotics & CNC Sensors Tools Wearables Wireless Clearance Sale New Products view all New Products NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers $8.95 NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers $9.95 Adafruit TCS3448 14-Channel Light / Color Sensor Breakout $19.95 Adafruit TSL2585 Digital UVA and Ambient Light Sensor $7.50 Featured Products view all Featured Products Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor $9.95 Adafruit STSPIN220 Stepper Motor Driver Breakout Board $6.50 Adafruit TPS61169 Constant Current Boost Converter for LEDs $4.50 Adafruit Sparkle Motion Stick + Enclosure Kit $19.95 Gift Ideas What's New Search Tools / Hand Tools / Heat Shrink / Multi-Colored Heat Shrink Pack - 3/32\" + 1/8\" + 3/16\" Diameters Multi-Colored Heat Shrink Pack - 3/32\" + 1/8\" + 3/16\" Diameters Product ID: 1649 $4.95 Product Images and Video Play video: New Products 8/13/2014 Qty Discount 1-9 $4.95 10-99 $4.46 100+ $3.96 Out of stock Please enter your details below and we will send you an email when this item is back in stock! You will only be emailed about this product. Your Email Notify Me Buy on DigiKey Why buy on DigiKey? Qty Discount 1-9 $4.95 10-99 $4.46 100+ $3.96 Out of stock Please enter your details below and we will send you an email when this item is back in stock! You will only be emailed about this product. Your Email Notify Me Buy on DigiKey Why buy on DigiKey? Add to Wishlist Description Heat shrink is the duct tape of electronics which I guess makes this heat shrink the colorful and exciting duct tape they sell at craft stores. This heat shrink comes in six different colors - red, blue, green, yellow, white and the traditional black. Each pack contains ten 6\" pieces of the following sizes: 3/32\", 1/8\", and 3/16\". You get three of each in black and red, and one of each in green, blue, white, and yellow. It's a nice colorful mixed bag of heat shrink! Heat shrink keeps your stuff all safe and kept together. Especially when wiring and soldering, use heat shrink to add mechanical strength to cables. We use this stuff all the time and having a zip-lock bag of all the possible sizes is super handy. The colors can be used to color code different wires so you know which wire is power, data, ground, analog in, etc. Play video: New Products 8/13/2014 Technical Details 2:1 shrink ratio High-grade flexible polyolefin material UL approved Each strip is 6\" long. Learn Traffic Light Conference Badge Control oncoming human traffic AtariFruit 2600 Joystick Turn a classic Atari joystick into a wireless controller with the Feather nRF52 Bluetooth! Thermal Camera with Display AMG8833 GridEye and FeatherWing TFT CircuitPython Sound Box Press the button to play sound! See All Guides May We Also Suggest\u2026 GEMMA Talking Toy Guts Sound Pack Heat Shrink Pack Hot Air Soldering Rework Station w/ Three Nozzles - Quick 957DW+ - Quick 957DW+ Ladyada's Electronics Toolkit Solder-Free Stackable Banana Plugs 4mm - Pack of 5 Multi-Color Pre-Cut Multi-Colored Heat Shrink Pack Kit - 280 pcs Distributors DigiKey Electronics United States Pakronics Australia Jameco United States Core Electronics Australia Mouser Electronics United States See our Distributors page for a complete list of distributors. Multi-Colored Heat Shrink Pack - 3/32\" + 1/8\" + 3/16\" Diameters Product ID: 1649 $4.95 Out of stock Please enter your details below and we will send you an email when this item is back in stock! You will only be emailed about this product. Your Email Notify Me Buy on DigiKey Why buy on DigiKey? Add to Wishlist Description Technical Details Contact Us Tech Support Forums FAQs Shipping & Returns Freebies Terms of Service Privacy & Legal Website Accessibility About Us Press Educators Distributors Jobs Gift Cards \u201c That brain of mine is something more than merely mortal; as time will show\u201d Ada Lovelace A Minority and Woman-owned Business Enterprise (M/WBE) \u00d7 Create New Wishlist Name Description Create Wishlist",
+  "structured": [
+    "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"WebSite\",\n  \"url\": \"https://www.adafruit.com/\",\n  \"potentialAction\": {\n    \"@type\": \"SearchAction\",\n    \"target\": \"https://www.adafruit.com/search?g=1&q={search_term}\",\n    \"query-input\": \"required name=search_term\"\n  }\n}\n",
+    "\n{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"Product\",\"name\":\"Multi-Colored Heat Shrink Pack - 3\\/32\\\" + 1\\/8\\\" + 3\\/16\\\" Diameters\",\"description\":\"Heat shrink is the duct tape of electronics which I guess makes this heat shrink the colorful and exciting duct tape they sell at craft stores.  This heat shrink comes in six different colors - red, blue, green, yellow, white and the traditional black.\",\"sku\":1649,\"image\":[\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/1649-00.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/1649-01.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/1649-02.jpg\"],\"offers\":{\"@type\":\"Offer\",\"availability\":\"http:\\/\\/schema.org\\/OutOfStock\",\"price\":\"4.9500\",\"priceCurrency\":\"USD\",\"itemCondition\":\"http:\\/\\/schema.org\\/NewCondition\",\"url\":\"https:\\/\\/adafruit.com\\/product\\/1649\",\"description\":\"Heat shrink is the duct tape of electronics which I guess makes this heat shrink the colorful and exciting duct tape they sell&nbsp;at craft stores. &nbsp;This heat shrink comes in six different colors - red, blue, green, yellow, white and the traditional black.Each pack contains ten 6&quot; pieces of&nbsp;the following sizes: 3\\/32&quot;,&nbsp;1\\/8&quot;, and&nbsp;3\\/16&quot;. &nbsp;You get three of each in black and red, and one of each in green, blue, white, and yellow. &nbsp;It&#39;s a nice colorful mixed bag of heat shrink!Heat shrink keeps your stuff all safe and kept together. Especially when wiring and soldering, use heat shrink to add mechanical strength to cables. We use this stuff all the time and having a zip-lock bag of all the possible sizes is super handy. The colors can be used to color code different wires so you know which wire is power, data, ground, analog in, etc.&nbsp;&nbsp;\"}}"
+  ]
+}

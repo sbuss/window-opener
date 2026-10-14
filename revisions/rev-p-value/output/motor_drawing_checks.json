@@ -1,0 +1,23 @@
+{
+  "pass_all": true,
+  "native_sha256": "e42d1260f7235c0a838b2009cd3e2ab19b78f5dee59620e74336fc9a88fea416",
+  "motor_drawing_sha256": "73fa488352b9e4122c6eab6dd784c6fe196745f86e4d7bc14b963f16f9c5b5fc",
+  "boss_diameter_mm": 12,
+  "boss_projection_mm": 6,
+  "boss_missing_volume_mm3": 0.0,
+  "shaft_profile_difference_mm3": 0.0,
+  "shaft_projection_nominal_mm": 21.5,
+  "shaft_projection_tolerance_mm": 0.5,
+  "flat_length_mm": 12,
+  "boss_to_coupler_gap_mm": 3.00000008841009,
+  "motor_insertion_range_mm": [
+    12,
+    13
+  ],
+  "shaft_end_gap_range_mm": [
+    1,
+    2
+  ],
+  "added_boss_collisions": [],
+  "scope": "Drawing-based nominal geometry and corrected boss interference only. Coupler torque, rear connector/cable routing, tolerances and physical fit are not qualified."
+}

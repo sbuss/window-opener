@@ -1,0 +1,677 @@
+[
+  {
+    "id": "D01",
+    "sku": "37SG-3530-270K-EN12V",
+    "status": "drawing_checked",
+    "evidence": "motor_drawing.pdf; revisions/rev-p-value/output/motor_drawing_checks.json",
+    "fetch_status": "fetch_failed",
+    "finding": "Manufacturer drawing resolves offset, lengths and boss; corrected boss/D-flat in CAD. Rear connector and cable clearance remain open.",
+    "url": "https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm"
+  },
+  {
+    "id": "D02",
+    "sku": "am-3156_blk",
+    "status": "nominal_interface_checked",
+    "evidence": "D02.json; historical vendor CAD",
+    "fetch_status": "retrieved",
+    "finding": "Correct am-3156_blk variant,50.8mm diameter x25.4mm width,60A. Only1.5875mm nominal overhang each side of22.225mm pulley. Traction/tracking/heat require physical checking.",
+    "url": "https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924"
+  },
+  {
+    "id": "D03",
+    "sku": "am-4308",
+    "status": "nominal_interface_checked",
+    "evidence": "D03.json; historical HD Nub drawing/STEP",
+    "fetch_status": "retrieved",
+    "finding": "6mm D bore,8mm pilot,16mm bolt circle and6-32 mounting match selected wheel/shaft. Nominal screw engagement6.35mm; tolerance/torque not qualified.",
+    "url": "https://andymark.com/products/hd-nubs?variant=44493442973868"
+  },
+  {
+    "id": "D04",
+    "sku": "1400-0032-0037",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D04.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/"
+  },
+  {
+    "id": "D05",
+    "sku": "1602-0032-0006",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D05.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/"
+  },
+  {
+    "id": "D06",
+    "sku": "2101-0006-0100",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D06.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/"
+  },
+  {
+    "id": "D07",
+    "sku": "4002-0006-0006",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D07.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/"
+  },
+  {
+    "id": "D08",
+    "sku": "2910-0919-0006",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D08.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-6mm-id-x-19mm-od-9mm-length/"
+  },
+  {
+    "id": "D09",
+    "sku": "1502-0006-0100",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D09.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/"
+  },
+  {
+    "id": "D10",
+    "sku": "1502-0006-0030",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "D10.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/"
+  },
+  {
+    "id": "P01",
+    "sku": "1521-0008-0080",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "P01.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/"
+  },
+  {
+    "id": "P02",
+    "sku": "1521-0008-0020",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "P02.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/"
+  },
+  {
+    "id": "P05",
+    "sku": "1502-0006-0080",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "P05.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-8mm-length-4-pack/"
+  },
+  {
+    "id": "P06",
+    "sku": "2807-0609-0500",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "P06.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-50mm-thickness-12-pack/"
+  },
+  {
+    "id": "P07",
+    "sku": "90323A338",
+    "status": "dimensions_checked_retention_open",
+    "evidence": "shoulder_catalog.json; supplier catalog table",
+    "fetch_status": "retrieved",
+    "finding": "90323A338:6x20mm shoulder, M5x0.8 thread6mm long,10x3mm head. Washer/nyloc retention stack unresolved.",
+    "url": "https://www.mcmaster.com/90323A338/"
+  },
+  {
+    "id": "P08",
+    "sku": "QFM-0608-03",
+    "status": "catalog_selection_partial",
+    "evidence": "P08.json; historical igus evidence",
+    "fetch_status": "retrieved",
+    "finding": "Exact QFM-0608-03 selection required. CAD assumes3mm total length including1mm flange,8H7 housing seat. Fresh exact-size tolerance row was not retrieved; verify current size table before release.",
+    "url": "https://www.igus.com/iglide-ibh/flange-bearings/product-details/iglide-q-m"
+  },
+  {
+    "id": "P09",
+    "sku": "2915-0001-0002",
+    "status": "length_checked_force_open",
+    "evidence": "P09.json; vendor STEP",
+    "fetch_status": "retrieved",
+    "finding": "48-80mm eye span and8kg max load published. Rate/initial tension unpublished;19.47N target may not occur within48-60mm adjustment. Calibration can reject this spring.",
+    "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/"
+  },
+  {
+    "id": "C01",
+    "sku": "nVent CADDY 454005",
+    "status": "hold_replace_stock_selection",
+    "evidence": "caddy_454005.json; fischer_79443.json",
+    "fetch_status": "retrieved",
+    "finding": "Original CADDY discontinued.27.375mm inferred housing fits its size range but boss dimensions are assumptions. Keep stock clamp approach; candidate Fischer79443 is NOT an adopted/available-US replacement.",
+    "url": "https://www.grainger.com/product/NVENT-CADDY-Pipe-Clamp-Swivel-Loop-1RVC2"
+  },
+  {
+    "id": "C02",
+    "sku": "ASME B18.2.1; 18-8 stainless",
+    "status": "hold_clamp_dependent",
+    "evidence": "C02.json",
+    "fetch_status": "retrieved",
+    "finding": "3/8-16 x5/8 bolt depends on selected clamp. Current modeled16mm differs from15.875mm nominal standard length; usable depth and final fastener must be resolved together.",
+    "url": "https://www.mcmaster.com/hex-head-screws/thread-size~3-8-16/"
+  },
+  {
+    "id": "F01",
+    "sku": "632128",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "F01.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/6-32-x-1-25-1-1-4-zinc-plated-socket-head-machine-screw/"
+  },
+  {
+    "id": "F12",
+    "sku": "2800-0004-0012",
+    "status": "nominal_thread_reserve_issue",
+    "evidence": "F12.json; cad_interface_measurements.json",
+    "fetch_status": "retrieved",
+    "finding": "5.825mm nominal insertion vs5.9mm cylindrical thread span in supplier CAD. Bottom/runout not qualified; shorten if required rather than assume it seats.",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length/"
+  },
+  {
+    "id": "F16",
+    "sku": "2800-0004-0016",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "F16.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-16mm-length/"
+  },
+  {
+    "id": "F18",
+    "sku": "2800-0004-0018",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "F18.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-18mm-length-25-pack/"
+  },
+  {
+    "id": "F20",
+    "sku": "2800-0004-0020",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "F20.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/"
+  },
+  {
+    "id": "F25",
+    "sku": "2800-0004-0025",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "F25_corrected.json; historical vendor CAD",
+    "fetch_status": "fetch_failed",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate. Broken purchase link repaired;25-pack observed$4.19.",
+    "url": "https://www.servocity.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-25mm-length-25-pack/"
+  },
+  {
+    "id": "B25",
+    "sku": "ISO7380-1 M4x25",
+    "status": "standard_size_selection_partial",
+    "evidence": "B25.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/"
+  },
+  {
+    "id": "B16",
+    "sku": "ISO7380-1 M4x16",
+    "status": "standard_size_selection_partial",
+    "evidence": "B16.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/"
+  },
+  {
+    "id": "F30",
+    "sku": "90592A090",
+    "status": "standard_size_selection_partial",
+    "evidence": "F30.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/90592A090/"
+  },
+  {
+    "id": "F31",
+    "sku": "91116A130",
+    "status": "standard_size_selection_partial",
+    "evidence": "F31.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/91116A130/"
+  },
+  {
+    "id": "F32",
+    "sku": "DIN125A M4",
+    "status": "standard_size_selection_partial",
+    "evidence": "F32.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/washers/for-screw-size~m4/"
+  },
+  {
+    "id": "F33",
+    "sku": "DIN125A M5",
+    "status": "standard_size_selection_partial",
+    "evidence": "F33.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/washers/for-screw-size~m5/"
+  },
+  {
+    "id": "F34",
+    "sku": "DIN985 M5",
+    "status": "hold_retention_stack",
+    "evidence": "F34.json; cad_interface_measurements.json",
+    "fetch_status": "retrieved",
+    "finding": "6mm thread -1mm washer -5mm nyloc =0mm protrusion. Revise/document locking engagement with tolerance reserve.",
+    "url": "https://www.mcmaster.com/locknuts/thread-size~m5/"
+  },
+  {
+    "id": "F35",
+    "sku": "Loctite 222",
+    "status": "link_repaired_datasheet_checked",
+    "evidence": "F35_corrected.json; loctite_datasheet.pdf",
+    "fetch_status": "fetch_failed",
+    "finding": "Correct6ml manufacturer page. Use low-strength222 only on appropriate metal threads, following preparation/cure data. Not an approved replacement for pivot retention yet.",
+    "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-222/BP000340/variation/555339.html"
+  },
+  {
+    "id": "E01",
+    "sku": "Adafruit 3190",
+    "status": "protection_design_incomplete",
+    "evidence": "E01.json; drv8871_datasheet.pdf",
+    "fetch_status": "retrieved",
+    "finding": "12V supply compatible. Approximately2A default current regulation exceeds motor1.6A stall; no latched jam stop or timeout in manual circuit.",
+    "url": "https://www.adafruit.com/product/3190"
+  },
+  {
+    "id": "E02",
+    "sku": "Adafruit 4739",
+    "status": "electrical_nominal_compatible",
+    "evidence": "E02.json",
+    "fetch_status": "retrieved",
+    "finding": "6-21Vin to5V compatible with12V system. Thermal/layout behavior under sunroom heat not commissioned.",
+    "url": "https://www.adafruit.com/product/4739"
+  },
+  {
+    "id": "E03",
+    "sku": "SS-01GL2",
+    "status": "exact_sku_fresh_fetch_blocked",
+    "evidence": "Omron B032-E1 datasheet; purchase fetch403",
+    "fetch_status": "fetch_failed",
+    "finding": "SS-01GL2 gold low-level contact variant required. Installed mounting flags/travel are unresolved. No exact installed bracket claimed.",
+    "url": "https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/SS-01GL2/369849"
+  },
+  {
+    "id": "E04",
+    "sku": "Adafruit 1505",
+    "status": "listing_checked_layout_open",
+    "evidence": "E04.json",
+    "fetch_status": "retrieved",
+    "finding": "16mm momentary NO button. Separate stock box requires a drilled layout; button body clearance has not been modeled.",
+    "url": "https://www.adafruit.com/product/1505"
+  },
+  {
+    "id": "E05",
+    "sku": "Adafruit 352",
+    "status": "stock_unavailable",
+    "evidence": "E05.json",
+    "fetch_status": "retrieved",
+    "finding": "12V5A center-positive2.1mm supply; listed out of stock. Reuse a suitable listed owned supply or select available exact substitute.",
+    "url": "https://www.adafruit.com/product/352"
+  },
+  {
+    "id": "E06",
+    "sku": "FHAC0001ZXJ",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "FHAC0001ZXJ16AWG ATO holder; not suitable for direct insertion into E19 26-20AWG terminals. Junction selection required.",
+    "url": "https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062"
+  },
+  {
+    "id": "E07",
+    "sku": "0287002.U",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "2A32V ATO fuse, one spare. Wiring protection only; does not implement motor stall shutdown.",
+    "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0287002-U/3996893"
+  },
+  {
+    "id": "E08",
+    "sku": "C&K7101SYZQE",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "7101SYZQE master disconnect retained;5A28VDC catalog rating. Mounting layout and termination clearance unresolved.",
+    "url": "https://www.digikey.com/en/products/detail/c-k/7101SYZQE/25966"
+  },
+  {
+    "id": "E09",
+    "sku": "Adafruit368",
+    "status": "nominal_connector_match",
+    "evidence": "E09.json",
+    "fetch_status": "retrieved",
+    "finding": "2.1mm DC jack matches E05 nominal connector; polarity must be checked at wiring.",
+    "url": "https://www.adafruit.com/product/368"
+  },
+  {
+    "id": "E10",
+    "sku": "CF14JT1K00",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "Specified1k1/4W pull-down.5V logic gives5mA and0.025W nominal.",
+    "url": "https://www.digikey.com/en/products?keywords=CF14JT1K00"
+  },
+  {
+    "id": "E11",
+    "sku": "Adafruit753",
+    "status": "listing_checked",
+    "evidence": "E11.json",
+    "fetch_status": "retrieved",
+    "finding": "100nF motor suppression capacitor; actual suppression/lead layout requires bench checking.",
+    "url": "https://www.adafruit.com/product/753"
+  },
+  {
+    "id": "E12",
+    "sku": "Panasonic EEU-FR1E471",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "470uF25V bulk capacitor specified for12V system; PCB clearance and polarity must be laid out.",
+    "url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1E471/2433553"
+  },
+  {
+    "id": "E13",
+    "sku": "Hammond1591XXEGY",
+    "status": "manufacturer_drawing_checked_layout_open",
+    "evidence": "hammond_drawing.pdf",
+    "fetch_status": "fetch_failed",
+    "finding": "Assembled193.41x113.41x61mm; body alone58.25mm. Max PCB185x89mm. Actual layout/wire bends still not designed.",
+    "url": "https://www.hammfg.com/part/1591XXEGY"
+  },
+  {
+    "id": "E14",
+    "sku": "Adafruit1609",
+    "status": "stock_unavailable",
+    "evidence": "E14.json",
+    "fetch_status": "retrieved",
+    "finding": "Half Perma-Proto51x81mm; holes73.7mm apart. Listed out of stock. Fits gross PCB envelope, not proof all components/cables fit.",
+    "url": "https://www.adafruit.com/product/1609"
+  },
+  {
+    "id": "E15",
+    "sku": "LAPP53010000",
+    "status": "dimensions_checked_cable_sweep_open",
+    "evidence": "lapp_dimensions.json; cad_interface_measurements.json",
+    "fetch_status": "fetch_failed",
+    "finding": "M12x1.5,15mm thread,3.5-7mm grip. Inner thread/nut nominal envelopes clear nearby parts. External body and cable sweep not checked throughout travel.",
+    "url": "https://www.digikey.com/en/products?keywords=53010000"
+  },
+  {
+    "id": "E22",
+    "sku": "LAPP53119100",
+    "status": "dimensions_checked_cable_sweep_open",
+    "evidence": "lapp_dimensions.json; historical gland/nut sources",
+    "fetch_status": "fetch_failed",
+    "finding": "Separate nut17mm AF,18.7mm overall,5mm thick;15mm thread spans3.175mm panel plus nut.",
+    "url": "https://www.digikey.com/en/products?keywords=53119100"
+  },
+  {
+    "id": "E16",
+    "sku": "Alpha1172C",
+    "status": "nominal_gland_match",
+    "evidence": "E16.json",
+    "fetch_status": "retrieved",
+    "finding": "Cable OD4.17mm nominal/4.42mm max fits3.5-7mm gland. Bend radius10xOD;80C rating. Not continuous-flex qualification.",
+    "url": "https://www.alphawire.com/products/cable/alpha-essentials/communication-and-control-cable/1172c/"
+  },
+  {
+    "id": "E17",
+    "sku": "Adafruit2976",
+    "status": "listing_checked",
+    "evidence": "E17.json",
+    "fetch_status": "retrieved",
+    "finding": "22AWG80C wire. Installed lengths/labels and thermal environment remain to be established.",
+    "url": "https://www.adafruit.com/product/2976"
+  },
+  {
+    "id": "E18",
+    "sku": "Adafruit1649",
+    "status": "listing_checked",
+    "evidence": "E18.json",
+    "fetch_status": "retrieved",
+    "finding": "Heat-shrink assortment; select size for each completed joint.",
+    "url": "https://www.adafruit.com/product/1649"
+  },
+  {
+    "id": "E19",
+    "sku": "Adafruit2137",
+    "status": "wire_incompatibility_identified",
+    "evidence": "E19.json",
+    "fetch_status": "retrieved",
+    "finding": "26-20AWG accepted.16AWG fuse-holder leads require a properly sized junction to22AWG; do not force them in.",
+    "url": "https://www.adafruit.com/product/2137"
+  },
+  {
+    "id": "E21",
+    "sku": "Adafruit5248",
+    "status": "dimensions_missing",
+    "evidence": "E21.json",
+    "fetch_status": "retrieved",
+    "finding": "4mm M2.5 screws listed; standoff height not published. Cannot qualify board mounting without an exact dimensioned stack.",
+    "url": "https://www.adafruit.com/product/5248"
+  },
+  {
+    "id": "E20",
+    "sku": "FIELD-FIT",
+    "status": "not_selected",
+    "evidence": "E20.json",
+    "fetch_status": "retrieved",
+    "finding": "Generic bracket page only. Requires actual endpoint motion and mounting surface; not a ready-to-buy exact part.",
+    "url": "https://www.mcmaster.com/slotted-angle-brackets/"
+  },
+  {
+    "id": "S01",
+    "sku": "113991054",
+    "status": "listing_checked_firmware_not_delivered",
+    "evidence": "S01.json",
+    "fetch_status": "retrieved",
+    "finding": "XIAO ESP32-C3; existing control spec only. No complete compiled firmware or physical tests.",
+    "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html"
+  },
+  {
+    "id": "S02",
+    "sku": "Adafruit904",
+    "status": "listing_checked_firmware_not_delivered",
+    "evidence": "S02.json",
+    "fetch_status": "retrieved",
+    "finding": "INA219 shunt monitor; motor current cutoff remains unimplemented.",
+    "url": "https://www.adafruit.com/product/904"
+  },
+  {
+    "id": "S03",
+    "sku": "Adafruit5776",
+    "status": "listing_checked_optional",
+    "evidence": "S03.json",
+    "fetch_status": "retrieved",
+    "finding": "SHT41; room placement away from sun/motor, or reuse existing HA sensor.",
+    "url": "https://www.adafruit.com/product/5776"
+  },
+  {
+    "id": "S04",
+    "sku": "1N5819",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "1N5819 diode specified. Not a completed power-path/layout validation.",
+    "url": "https://www.digikey.com/en/products?keywords=1N5819"
+  },
+  {
+    "id": "S05",
+    "sku": "CF14JT10K0",
+    "status": "fresh_fetch_blocked",
+    "evidence": "retrieval_manifest.json",
+    "fetch_status": "fetch_failed",
+    "finding": "10k1/4W pull-down specified; firmware hardware implementation outstanding.",
+    "url": "https://www.digikey.com/en/products?keywords=CF14JT10K0"
+  },
+  {
+    "id": "T01",
+    "sku": "8mm H7 straight hand reamer",
+    "status": "tool_selector_only",
+    "evidence": "T01.json",
+    "fetch_status": "retrieved",
+    "finding": "8H7 finished bore required by current design, not ordinary laser/CNC tolerance. Exact tool/fixture and actual fit remain open; no blanket caliper purchase requirement.",
+    "url": "https://www.mcmaster.com/hand-reamers/"
+  },
+  {
+    "id": "V01",
+    "sku": "1502-0006-0060",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "V01.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-6mm-length-4-pack/"
+  },
+  {
+    "id": "V02",
+    "sku": "1502-0006-0110",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "V02.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-11mm-length-4-pack/"
+  },
+  {
+    "id": "V03",
+    "sku": "1502-0006-0050",
+    "status": "supplier_nominal_geometry_checked",
+    "evidence": "V03.json; revisions/rev-g-catalog/cad/vendor",
+    "fetch_status": "retrieved",
+    "finding": "Selected nominal interface represented by supplier CAD/catalog. Supplier CAD is not a tolerance, strength or availability certificate.",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/"
+  },
+  {
+    "id": "B20",
+    "sku": "ISO7380-1 M4x20",
+    "status": "standard_size_selection_partial",
+    "evidence": "B20.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/"
+  },
+  {
+    "id": "B30",
+    "sku": "ISO7380-1 M4x30",
+    "status": "standard_size_selection_partial",
+    "evidence": "B30.json; current BOM",
+    "fetch_status": "retrieved",
+    "finding": "Nominal standard/size selection only. McMaster dynamic pages may be shells; HTTP200 is not dimensional or stock verification. Exact pack/property class/size must match BOM.",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/"
+  },
+  {
+    "id": "P01_backbone",
+    "sku": "P01_backbone",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P02_fixed_ear",
+    "sku": "P02_fixed_ear",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P03_cradle",
+    "sku": "P03_cradle",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P04_moving_rib",
+    "sku": "P04_moving_rib",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P05_side_skin",
+    "sku": "P05_side_skin",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P06_rear",
+    "sku": "P06_rear",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P07_front",
+    "sku": "P07_front",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P08_nose_roof",
+    "sku": "P08_nose_roof",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  },
+  {
+    "id": "P09_fit_coupon",
+    "sku": "P09_fit_coupon",
+    "status": "geometry_checked_not_released",
+    "evidence": "revisions/rev-p-value/output/verification.json; scs_6061.json; scs_5052.json",
+    "fetch_status": "not_applicable",
+    "finding": "Closed contours and flat STEP agreement checked. No supplier preflight/quote. Dependent design holds apply; 8mm H7 fit requires secondary finishing.",
+    "url": "https://app.sendcutsend.com/"
+  }
+]

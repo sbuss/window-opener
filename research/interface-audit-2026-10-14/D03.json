@@ -1,0 +1,1881 @@
+{
+  "requested_url": "https://andymark.com/products/hd-nubs?variant=44493442973868",
+  "final_url": "https://andymark.com/products/hd-nubs?variant=44493442973868",
+  "retrieved_utc": "2026-10-14T22:03:21.627031+00:00",
+  "links": [
+    {
+      "text": "Skip to content",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868#site-main"
+    },
+    {
+      "text": "",
+      "url": "https://andymark.com/"
+    },
+    {
+      "text": "",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868"
+    },
+    {
+      "text": "",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868"
+    },
+    {
+      "text": "",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868"
+    },
+    {
+      "text": "Wishlist",
+      "url": "https://andymark.com/apps/wishlist/"
+    },
+    {
+      "text": "Login/Sign Up",
+      "url": "https://andymark.com/customer_authentication/redirect?locale=en\u00aeion_country=US"
+    },
+    {
+      "text": "View cart",
+      "url": "https://andymark.com/cart"
+    },
+    {
+      "text": "New Products",
+      "url": "https://andymark.com/collections/new-for-2026"
+    },
+    {
+      "text": "New for 2025",
+      "url": "https://andymark.com/collections/new-for-2025"
+    },
+    {
+      "text": "New for 2024",
+      "url": "https://andymark.com/collections/new-for-2024"
+    },
+    {
+      "text": "New for 2023",
+      "url": "https://andymark.com/collections/new-for-2023"
+    },
+    {
+      "text": "New for 2022",
+      "url": "https://andymark.com/collections/new-for-2022"
+    },
+    {
+      "text": "Sale",
+      "url": "https://andymark.com/collections/sale-clearance"
+    },
+    {
+      "text": "AndyMark Merchandise",
+      "url": "https://andymark.com/collections/merchandise"
+    },
+    {
+      "text": "Sporting & Playground Equipment",
+      "url": "https://andymark.com/collections/sporting-playground-equipment"
+    },
+    {
+      "text": "Discontinued",
+      "url": "https://andymark.com/collections/discontinued"
+    },
+    {
+      "text": "DIY Field Kits",
+      "url": "https://andymark.com/collections/diy-field-kits"
+    },
+    {
+      "text": "FRC Retired Season Specific Items",
+      "url": "https://andymark.com/collections/frc-retired-game-pieces-and-elements"
+    },
+    {
+      "text": "FTC Retired Game Pieces and Elements",
+      "url": "https://andymark.com/collections/ftc-retired-game-pieces-and-elements"
+    },
+    {
+      "text": "All Collections",
+      "url": "https://andymark.com/collections"
+    },
+    {
+      "text": "All Products",
+      "url": "https://andymark.com/collections/view-all"
+    },
+    {
+      "text": "Chassis & Drive Train",
+      "url": "https://andymark.com/collections/drive-systems-bases-chassis"
+    },
+    {
+      "text": "Extrusion & Structure",
+      "url": "https://andymark.com/collections/extrusion-structure"
+    },
+    {
+      "text": "Brackets & Plates",
+      "url": "https://andymark.com/collections/brackets-plates"
+    },
+    {
+      "text": "Sheet Material",
+      "url": "https://andymark.com/collections/metal-plastic-sheet"
+    },
+    {
+      "text": "Bumpers",
+      "url": "https://andymark.com/collections/bumpers-accessories"
+    },
+    {
+      "text": "Tools",
+      "url": "https://andymark.com/collections/mechanical-tools"
+    },
+    {
+      "text": "Planetary",
+      "url": "https://andymark.com/collections/planetary-gearboxes"
+    },
+    {
+      "text": "Bevel & Worm",
+      "url": "https://andymark.com/collections/bevel-worm-gearboxes"
+    },
+    {
+      "text": "Spur",
+      "url": "https://andymark.com/collections/spur-gearboxes"
+    },
+    {
+      "text": "Swerve Modules",
+      "url": "https://andymark.com/collections/swerve-modules"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/hardware-bundles?sort_by=metafield_0da047913a1e7f2dad3b3d475db805db&sort_order=descBundles"
+    },
+    {
+      "text": "Bearings",
+      "url": "https://andymark.com/collections/bearings"
+    },
+    {
+      "text": "Bushings",
+      "url": "https://andymark.com/collections/bushings"
+    },
+    {
+      "text": "Cable Ties",
+      "url": "https://andymark.com/collections/cable-ties"
+    },
+    {
+      "text": "Caps & Plugs",
+      "url": "https://andymark.com/collections/caps-plugs"
+    },
+    {
+      "text": "Collar Clamps",
+      "url": "https://andymark.com/collections/shaft-collars"
+    },
+    {
+      "text": "Machine Keys",
+      "url": "https://andymark.com/collections/machine-keys"
+    },
+    {
+      "text": "Magnets",
+      "url": "https://andymark.com/collections/magnets"
+    },
+    {
+      "text": "Nuts",
+      "url": "https://andymark.com/collections/nuts"
+    },
+    {
+      "text": "Pins",
+      "url": "https://andymark.com/collections/pins"
+    },
+    {
+      "text": "Retaining Clips",
+      "url": "https://andymark.com/collections/retaining-clips"
+    },
+    {
+      "text": "Rivets",
+      "url": "https://andymark.com/collections/rivets"
+    },
+    {
+      "text": "Screws",
+      "url": "https://andymark.com/collections/screws"
+    },
+    {
+      "text": "Spacers",
+      "url": "https://andymark.com/collections/spacers"
+    },
+    {
+      "text": "Springs",
+      "url": "https://andymark.com/collections/springs"
+    },
+    {
+      "text": "Standoffs",
+      "url": "https://andymark.com/collections/standoffs"
+    },
+    {
+      "text": "Threaded Inserts",
+      "url": "https://andymark.com/collections/threaded-inserts"
+    },
+    {
+      "text": "Washers",
+      "url": "https://andymark.com/collections/washers"
+    },
+    {
+      "text": "Miscellaneous Hardware",
+      "url": "https://andymark.com/collections/miscellaneous-hardware"
+    },
+    {
+      "text": "Motors",
+      "url": "https://andymark.com/collections/motors"
+    },
+    {
+      "text": "Servos",
+      "url": "https://andymark.com/collections/servos"
+    },
+    {
+      "text": "Belts",
+      "url": "https://andymark.com/collections/belts"
+    },
+    {
+      "text": "Chain",
+      "url": "https://andymark.com/collections/chain"
+    },
+    {
+      "text": "Gears",
+      "url": "https://andymark.com/collections/gears"
+    },
+    {
+      "text": "Pulleys",
+      "url": "https://andymark.com/collections/pulleys"
+    },
+    {
+      "text": "Hubs",
+      "url": "https://andymark.com/collections/hubs"
+    },
+    {
+      "text": "Shafts",
+      "url": "https://andymark.com/collections/shafts"
+    },
+    {
+      "text": "Shaft Adapters",
+      "url": "https://andymark.com/collections/shaft-adapters"
+    },
+    {
+      "text": "Sprockets",
+      "url": "https://andymark.com/collections/sprockets"
+    },
+    {
+      "text": "Linear Motion",
+      "url": "https://andymark.com/collections/linear-motion"
+    },
+    {
+      "text": "Compliant & Intake",
+      "url": "https://andymark.com/collections/compliant-intake"
+    },
+    {
+      "text": "Traction Wheels",
+      "url": "https://andymark.com/collections/traction-wheels"
+    },
+    {
+      "text": "Mecanum & Omni Wheels",
+      "url": "https://andymark.com/collections/mecanum-omni-wheels"
+    },
+    {
+      "text": "Rollers & Casters",
+      "url": "https://andymark.com/collections/rollers-casters"
+    },
+    {
+      "text": "Tread",
+      "url": "https://andymark.com/collections/tread"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/pneumatic-kits"
+    },
+    {
+      "text": "Accumulation",
+      "url": "https://andymark.com/collections/pneumatic-accumulation"
+    },
+    {
+      "text": "Cylinders",
+      "url": "https://andymark.com/collections/pneumatic-cylinders"
+    },
+    {
+      "text": "Fittings",
+      "url": "https://andymark.com/collections/pneumatics-fittings"
+    },
+    {
+      "text": "Solenoids & Controllers",
+      "url": "https://andymark.com/collections/solenoids-controllers"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/electrical-bundles"
+    },
+    {
+      "text": "FRC Control System",
+      "url": "https://andymark.com/collections/frc-control-system"
+    },
+    {
+      "text": "FTC Control System",
+      "url": "https://andymark.com/collections/robits-control-system"
+    },
+    {
+      "text": "Hobbyist Control System",
+      "url": "https://andymark.com/collections/hobby-control-systems"
+    },
+    {
+      "text": "Joysticks & Controls",
+      "url": "https://andymark.com/collections/joysticks-buttons"
+    },
+    {
+      "text": "Speed Controllers",
+      "url": "https://andymark.com/collections/speed-controllers?tab=products&sort_by=title&page=1"
+    },
+    {
+      "text": "Motors",
+      "url": "https://andymark.com/collections/motors"
+    },
+    {
+      "text": "Servos",
+      "url": "https://andymark.com/collections/servos"
+    },
+    {
+      "text": "AndyMark Sensors",
+      "url": "https://andymark.com/collections/andymark-sensors"
+    },
+    {
+      "text": "Encoders",
+      "url": "https://andymark.com/collections/encoders"
+    },
+    {
+      "text": "Feedback",
+      "url": "https://andymark.com/collections/feedback"
+    },
+    {
+      "text": "Location Sensors",
+      "url": "https://andymark.com/collections/location-sensors"
+    },
+    {
+      "text": "Vision Sensors",
+      "url": "https://andymark.com/collections/vision-sensors"
+    },
+    {
+      "text": "Batteries & Accessories",
+      "url": "https://andymark.com/collections/batteries-chargers"
+    },
+    {
+      "text": "Cables & Wire",
+      "url": "https://andymark.com/collections/cables-wires"
+    },
+    {
+      "text": "Connectors",
+      "url": "https://andymark.com/collections/connectors"
+    },
+    {
+      "text": "Fuses, Breakers & Distribution",
+      "url": "https://andymark.com/collections/fuses-breakers-distribution"
+    },
+    {
+      "text": "Cable Management",
+      "url": "https://andymark.com/collections/cable-management"
+    },
+    {
+      "text": "Electrical Tools",
+      "url": "https://andymark.com/collections/electrical-tools"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/pneumatic-kits"
+    },
+    {
+      "text": "Accumulation",
+      "url": "https://andymark.com/collections/pneumatic-accumulation"
+    },
+    {
+      "text": "Cylinders",
+      "url": "https://andymark.com/collections/pneumatic-cylinders"
+    },
+    {
+      "text": "Fittings",
+      "url": "https://andymark.com/collections/pneumatics-fittings"
+    },
+    {
+      "text": "Solenoids & Controllers",
+      "url": "https://andymark.com/collections/solenoids-controllers"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2026 REBUILT\u2122",
+      "url": "https://andymark.com/collections/first%C2%AE-robotics-competition-2026-rebuilt"
+    },
+    {
+      "text": "FRC Bundles",
+      "url": "https://andymark.com/collections/first-robotics-competition-bundles"
+    },
+    {
+      "text": "FRC Control System",
+      "url": "https://andymark.com/collections/frc-control-system"
+    },
+    {
+      "text": "FRC Field Perimeter",
+      "url": "https://andymark.com/collections/first-robotics-competition-perimeter-accessories"
+    },
+    {
+      "text": "FIRST Choice",
+      "url": "https://andymark.com/pages/first-choice-by-andymark"
+    },
+    {
+      "text": "Product Donation Voucher",
+      "url": "https://andymark.com/pages/pdv"
+    },
+    {
+      "text": "Off-Season Events",
+      "url": "https://andymark.com/pages/off-season-event"
+    },
+    {
+      "text": "AM14U Family Chassis",
+      "url": "https://andymark.com/collections/am14u-family-chassis"
+    },
+    {
+      "text": "AM14U Family Parts",
+      "url": "https://andymark.com/collections/am14u-family-parts"
+    },
+    {
+      "text": "AM14U Upgrades & Options",
+      "url": "https://andymark.com/collections/am14u-upgrades-options"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2025 REEFSCAPE\u2120",
+      "url": "https://andymark.com/collections/first%C2%AE-robotics-competition-2025-reefscape"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2024 CRESCENDO\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2024-crescendo"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2023 CHARGED UP\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2023-charged-up"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2020-2021 INFINITE RECHARGE\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2020-2021-infinite-recharge"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2019 - DESTINATION: DEEP SPACE\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2019-destination-deep-space"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2017 - FIRST STEAMworks\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2017-first-steamworks"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2026-2027 - BIOBUZZ\u2122",
+      "url": "https://andymark.com/collections/first-tech-challenge-2026-2027"
+    },
+    {
+      "text": "FTC Bundles",
+      "url": "https://andymark.com/collections/first-tech-challenge-robot-build-bundles"
+    },
+    {
+      "text": "FTC Control System",
+      "url": "https://andymark.com/collections/robits-control-system"
+    },
+    {
+      "text": "FTC Chassis",
+      "url": "https://andymark.com/collections/ftc-chassis"
+    },
+    {
+      "text": "FTC Sensors",
+      "url": "https://andymark.com/collections/robits-sensors"
+    },
+    {
+      "text": "FTC Motors & Gearboxes",
+      "url": "https://andymark.com/collections/ftc-motors-gearboxes"
+    },
+    {
+      "text": "FTC Perimeter & Accessories",
+      "url": "https://andymark.com/collections/first-tech-challenge-perimeter-accessories"
+    },
+    {
+      "text": "Robits Tools",
+      "url": "https://andymark.com/collections/robits-tools"
+    },
+    {
+      "text": "Robits FTC StarterBot",
+      "url": "https://andymark.com/pages/2026-2027-robits-starterbot-base"
+    },
+    {
+      "text": "Core Kit",
+      "url": "https://andymark.com/products/robits-core-kit"
+    },
+    {
+      "text": "Tubes & Channels",
+      "url": "https://andymark.com/collections/robits-tubes-channel"
+    },
+    {
+      "text": "Gussets",
+      "url": "https://andymark.com/collections/robits-gussets"
+    },
+    {
+      "text": "Plastic Sheet",
+      "url": "https://andymark.com/products/0-03-in-thick-perforated-polycarbonate-sheet"
+    },
+    {
+      "text": "Adapters",
+      "url": "https://andymark.com/collections/robits-adapters"
+    },
+    {
+      "text": "Belts",
+      "url": "https://andymark.com/collections/robits-belts"
+    },
+    {
+      "text": "Bushings & Bearings",
+      "url": "https://andymark.com/collections/robits-bushings-bearings"
+    },
+    {
+      "text": "Carriers",
+      "url": "https://andymark.com/collections/robits-carriers"
+    },
+    {
+      "text": "Chain",
+      "url": "https://andymark.com/collections/robits-chain"
+    },
+    {
+      "text": "Gearboxes",
+      "url": "https://andymark.com/collections/robits-gearboxes"
+    },
+    {
+      "text": "Gears",
+      "url": "https://andymark.com/collections/robits-gears"
+    },
+    {
+      "text": "Mounts",
+      "url": "https://andymark.com/collections/robits-mounts"
+    },
+    {
+      "text": "Pulleys",
+      "url": "https://andymark.com/collections/robits-pulleys"
+    },
+    {
+      "text": "Shafts",
+      "url": "https://andymark.com/products/robits-hex-shafts"
+    },
+    {
+      "text": "Sprockets",
+      "url": "https://andymark.com/collections/robits-sprockets"
+    },
+    {
+      "text": "Wheels",
+      "url": "https://andymark.com/collections/robits-wheels"
+    },
+    {
+      "text": "Motors",
+      "url": "https://andymark.com/collections/robits-motors"
+    },
+    {
+      "text": "Servos",
+      "url": "https://andymark.com/collections/robits-servos"
+    },
+    {
+      "text": "Batteries & Chargers",
+      "url": "https://andymark.com/collections/robits-batteries-chargers"
+    },
+    {
+      "text": "Cable Management",
+      "url": "https://andymark.com/collections/robits-cable-management"
+    },
+    {
+      "text": "Cables",
+      "url": "https://andymark.com/collections/robits-cables"
+    },
+    {
+      "text": "Connectors",
+      "url": "https://andymark.com/collections/robits-connectors"
+    },
+    {
+      "text": "Control System",
+      "url": "https://andymark.com/collections/robits-control-system"
+    },
+    {
+      "text": "Power Distribution",
+      "url": "https://andymark.com/collections/robits-power-distribution"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://andymark.com/collections/robits-sensors"
+    },
+    {
+      "text": "Cable Ties",
+      "url": "https://andymark.com/collections/robits-cable-ties"
+    },
+    {
+      "text": "Collar Clamps",
+      "url": "https://andymark.com/collections/robits-collar-clamps"
+    },
+    {
+      "text": "Elastics & Springs",
+      "url": "https://andymark.com/collections/robits-elastics-springs"
+    },
+    {
+      "text": "Nuts",
+      "url": "https://andymark.com/collections/robits-nuts"
+    },
+    {
+      "text": "Screws",
+      "url": "https://andymark.com/collections/robits-screws"
+    },
+    {
+      "text": "Spacers",
+      "url": "https://andymark.com/collections/robits-spacers"
+    },
+    {
+      "text": "Standoffs",
+      "url": "https://andymark.com/collections/robits-standoffs"
+    },
+    {
+      "text": "Washers",
+      "url": "https://andymark.com/collections/robits-washers"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/robits-bundles"
+    },
+    {
+      "text": "Core Kit",
+      "url": "https://andymark.com/products/robits-core-kit"
+    },
+    {
+      "text": "Drive Systems",
+      "url": "https://andymark.com/collections/robits-drive-systems"
+    },
+    {
+      "text": "Expansion Kits",
+      "url": "https://andymark.com/collections/robits-expansion-kits"
+    },
+    {
+      "text": "Linear Systems",
+      "url": "https://andymark.com/collections/robits-linear-systems"
+    },
+    {
+      "text": "Rotary Systems",
+      "url": "https://andymark.com/collections/robits-rotary-systems"
+    },
+    {
+      "text": "Robits FTC StarterBot",
+      "url": "https://andymark.com/pages/2026-2027-robits-starterbot-base"
+    },
+    {
+      "text": "BIOBUZZ\u2122 Instructions",
+      "url": "https://www.firstinspires.org/programs/ftc/game-and-season"
+    },
+    {
+      "text": "Instructional Videos",
+      "url": "https://andymark.com/pages/instructional-videos"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "Retired FTC StarterBots",
+      "url": "https://andymark.com/pages/decode-robits-starter-bot"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2025-2026 - DECODE\u2122",
+      "url": "https://andymark.com/collections/first%C2%AE-tech-challenge-2025-2026-decode%E2%84%A2"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2024-2025 - INTO THE DEEP\u2120",
+      "url": "https://andymark.com/collections/first%C2%AE-tech-challenge-2024-2025-into-the-deep"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2023-2024 - CENTERSTAGE\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2023-2024-centerstage"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2022-2023 - POWERPLAY\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2022-2023-powerplay"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2021-2022 - FREIGHT FRENZY\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2021-2022-freight-frenzy"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2020-2021 - ULTIMATE GOAL\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2020-2021-ultimate-goal"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2017-2018 - FIRST RELIC RECOVERY\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2017-2018-first-relic-recovery"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2016-2017 - VELOCITY VORTEX\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2016-2017-velocity-vortex"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2014-2015 - Cascade Effect\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2014-2015-cascade-effect"
+    },
+    {
+      "text": "Robot Competition Table & Parts",
+      "url": "https://andymark.com/collections/robot-competition-table-parts"
+    },
+    {
+      "text": "Challenge Sets",
+      "url": "https://andymark.com/collections/challenge-sets"
+    },
+    {
+      "text": "Explore Sets",
+      "url": "https://andymark.com/collections/explore-sets"
+    },
+    {
+      "text": "Discover Sets",
+      "url": "https://andymark.com/collections/discover-sets"
+    },
+    {
+      "text": "Robits",
+      "url": "https://andymark.com/collections/robits"
+    },
+    {
+      "text": "Competition Accessories",
+      "url": "https://andymark.com/collections/first-tech-challenge-perimeter-accessories"
+    },
+    {
+      "text": "RECF Resources",
+      "url": "https://andymark.com/pages/recf-resources"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/pneumatic-kits"
+    },
+    {
+      "text": "Accumulation",
+      "url": "https://andymark.com/collections/pneumatic-accumulation"
+    },
+    {
+      "text": "Cylinders",
+      "url": "https://andymark.com/collections/pneumatic-cylinders"
+    },
+    {
+      "text": "Fittings",
+      "url": "https://andymark.com/collections/pneumatics-fittings"
+    },
+    {
+      "text": "Solenoids & Controllers",
+      "url": "https://andymark.com/collections/solenoids-controllers"
+    },
+    {
+      "text": "Login/Sign Up",
+      "url": "https://andymark.com/customer_authentication/redirect?locale=en\u00aeion_country=US"
+    },
+    {
+      "text": "Close",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868#site-header-nav"
+    },
+    {
+      "text": "Shop All",
+      "url": "https://andymark.com/collections/shop-all"
+    },
+    {
+      "text": "New By Year",
+      "url": "https://andymark.com/collections/new-by-year"
+    },
+    {
+      "text": "New Products",
+      "url": "https://andymark.com/collections/new-for-2026"
+    },
+    {
+      "text": "New for 2025",
+      "url": "https://andymark.com/collections/new-for-2025"
+    },
+    {
+      "text": "New for 2024",
+      "url": "https://andymark.com/collections/new-for-2024"
+    },
+    {
+      "text": "New for 2023",
+      "url": "https://andymark.com/collections/new-for-2023"
+    },
+    {
+      "text": "New for 2022",
+      "url": "https://andymark.com/collections/new-for-2022"
+    },
+    {
+      "text": "Deals & More",
+      "url": "https://andymark.com/collections/deals-more"
+    },
+    {
+      "text": "Sale",
+      "url": "https://andymark.com/collections/sale-clearance"
+    },
+    {
+      "text": "AndyMark Merchandise",
+      "url": "https://andymark.com/collections/merchandise"
+    },
+    {
+      "text": "Sporting & Playground Equipment",
+      "url": "https://andymark.com/collections/sporting-playground-equipment"
+    },
+    {
+      "text": "Discontinued",
+      "url": "https://andymark.com/collections/discontinued"
+    },
+    {
+      "text": "DIY Field Kits",
+      "url": "https://andymark.com/collections/diy-field-kits"
+    },
+    {
+      "text": "FRC Retired Season Specific Items",
+      "url": "https://andymark.com/collections/frc-retired-game-pieces-and-elements"
+    },
+    {
+      "text": "FTC Retired Game Pieces and Elements",
+      "url": "https://andymark.com/collections/ftc-retired-game-pieces-and-elements"
+    },
+    {
+      "text": "View All",
+      "url": "https://andymark.com/collections/view-all-nav"
+    },
+    {
+      "text": "All Collections",
+      "url": "https://andymark.com/collections"
+    },
+    {
+      "text": "All Products",
+      "url": "https://andymark.com/collections/view-all"
+    },
+    {
+      "text": "Mechanical",
+      "url": "https://andymark.com/collections/mechanical"
+    },
+    {
+      "text": "Building Materials",
+      "url": "https://andymark.com/collections/building-materials"
+    },
+    {
+      "text": "Chassis & Drive Train",
+      "url": "https://andymark.com/collections/drive-systems-bases-chassis"
+    },
+    {
+      "text": "Extrusion & Structure",
+      "url": "https://andymark.com/collections/extrusion-structure"
+    },
+    {
+      "text": "Brackets & Plates",
+      "url": "https://andymark.com/collections/brackets-plates"
+    },
+    {
+      "text": "Sheet Material",
+      "url": "https://andymark.com/collections/metal-plastic-sheet"
+    },
+    {
+      "text": "Bumpers",
+      "url": "https://andymark.com/collections/bumpers-accessories"
+    },
+    {
+      "text": "Tools",
+      "url": "https://andymark.com/collections/mechanical-tools"
+    },
+    {
+      "text": "Gearboxes",
+      "url": "https://andymark.com/collections/gearboxes"
+    },
+    {
+      "text": "Planetary",
+      "url": "https://andymark.com/collections/planetary-gearboxes"
+    },
+    {
+      "text": "Bevel & Worm",
+      "url": "https://andymark.com/collections/bevel-worm-gearboxes"
+    },
+    {
+      "text": "Spur",
+      "url": "https://andymark.com/collections/spur-gearboxes"
+    },
+    {
+      "text": "Swerve Modules",
+      "url": "https://andymark.com/collections/swerve-modules"
+    },
+    {
+      "text": "Hardware",
+      "url": "https://andymark.com/collections/hardware"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/hardware-bundles?sort_by=metafield_0da047913a1e7f2dad3b3d475db805db&sort_order=descBundles"
+    },
+    {
+      "text": "Bearings",
+      "url": "https://andymark.com/collections/bearings"
+    },
+    {
+      "text": "Bushings",
+      "url": "https://andymark.com/collections/bushings"
+    },
+    {
+      "text": "Cable Ties",
+      "url": "https://andymark.com/collections/cable-ties"
+    },
+    {
+      "text": "Caps & Plugs",
+      "url": "https://andymark.com/collections/caps-plugs"
+    },
+    {
+      "text": "Collar Clamps",
+      "url": "https://andymark.com/collections/shaft-collars"
+    },
+    {
+      "text": "Machine Keys",
+      "url": "https://andymark.com/collections/machine-keys"
+    },
+    {
+      "text": "Magnets",
+      "url": "https://andymark.com/collections/magnets"
+    },
+    {
+      "text": "Nuts",
+      "url": "https://andymark.com/collections/nuts"
+    },
+    {
+      "text": "Pins",
+      "url": "https://andymark.com/collections/pins"
+    },
+    {
+      "text": "Retaining Clips",
+      "url": "https://andymark.com/collections/retaining-clips"
+    },
+    {
+      "text": "Rivets",
+      "url": "https://andymark.com/collections/rivets"
+    },
+    {
+      "text": "Screws",
+      "url": "https://andymark.com/collections/screws"
+    },
+    {
+      "text": "Spacers",
+      "url": "https://andymark.com/collections/spacers"
+    },
+    {
+      "text": "Springs",
+      "url": "https://andymark.com/collections/springs"
+    },
+    {
+      "text": "Standoffs",
+      "url": "https://andymark.com/collections/standoffs"
+    },
+    {
+      "text": "Threaded Inserts",
+      "url": "https://andymark.com/collections/threaded-inserts"
+    },
+    {
+      "text": "Washers",
+      "url": "https://andymark.com/collections/washers"
+    },
+    {
+      "text": "Miscellaneous Hardware",
+      "url": "https://andymark.com/collections/miscellaneous-hardware"
+    },
+    {
+      "text": "Motion",
+      "url": "https://andymark.com/collections/motion"
+    },
+    {
+      "text": "Motors",
+      "url": "https://andymark.com/collections/motors"
+    },
+    {
+      "text": "Servos",
+      "url": "https://andymark.com/collections/servos"
+    },
+    {
+      "text": "Belts",
+      "url": "https://andymark.com/collections/belts"
+    },
+    {
+      "text": "Chain",
+      "url": "https://andymark.com/collections/chain"
+    },
+    {
+      "text": "Gears",
+      "url": "https://andymark.com/collections/gears"
+    },
+    {
+      "text": "Pulleys",
+      "url": "https://andymark.com/collections/pulleys"
+    },
+    {
+      "text": "Hubs",
+      "url": "https://andymark.com/collections/hubs"
+    },
+    {
+      "text": "Shafts",
+      "url": "https://andymark.com/collections/shafts"
+    },
+    {
+      "text": "Shaft Adapters",
+      "url": "https://andymark.com/collections/shaft-adapters"
+    },
+    {
+      "text": "Sprockets",
+      "url": "https://andymark.com/collections/sprockets"
+    },
+    {
+      "text": "Linear Motion",
+      "url": "https://andymark.com/collections/linear-motion"
+    },
+    {
+      "text": "Wheels",
+      "url": "https://andymark.com/collections/wheels"
+    },
+    {
+      "text": "Compliant & Intake",
+      "url": "https://andymark.com/collections/compliant-intake"
+    },
+    {
+      "text": "Traction Wheels",
+      "url": "https://andymark.com/collections/traction-wheels"
+    },
+    {
+      "text": "Mecanum & Omni Wheels",
+      "url": "https://andymark.com/collections/mecanum-omni-wheels"
+    },
+    {
+      "text": "Rollers & Casters",
+      "url": "https://andymark.com/collections/rollers-casters"
+    },
+    {
+      "text": "Tread",
+      "url": "https://andymark.com/collections/tread"
+    },
+    {
+      "text": "Pneumatics",
+      "url": "https://andymark.com/collections/pneumatics"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/pneumatic-kits"
+    },
+    {
+      "text": "Accumulation",
+      "url": "https://andymark.com/collections/pneumatic-accumulation"
+    },
+    {
+      "text": "Cylinders",
+      "url": "https://andymark.com/collections/pneumatic-cylinders"
+    },
+    {
+      "text": "Fittings",
+      "url": "https://andymark.com/collections/pneumatics-fittings"
+    },
+    {
+      "text": "Solenoids & Controllers",
+      "url": "https://andymark.com/collections/solenoids-controllers"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "Electrical",
+      "url": "https://andymark.com/collections/electrical"
+    },
+    {
+      "text": "Control System",
+      "url": "https://andymark.com/collections/control-system"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/electrical-bundles"
+    },
+    {
+      "text": "FRC Control System",
+      "url": "https://andymark.com/collections/frc-control-system"
+    },
+    {
+      "text": "FTC Control System",
+      "url": "https://andymark.com/collections/robits-control-system"
+    },
+    {
+      "text": "Hobbyist Control System",
+      "url": "https://andymark.com/collections/hobby-control-systems"
+    },
+    {
+      "text": "Joysticks & Controls",
+      "url": "https://andymark.com/collections/joysticks-buttons"
+    },
+    {
+      "text": "Speed Controllers",
+      "url": "https://andymark.com/collections/speed-controllers?tab=products&sort_by=title&page=1"
+    },
+    {
+      "text": "Motors",
+      "url": "https://andymark.com/collections/motors"
+    },
+    {
+      "text": "Servos",
+      "url": "https://andymark.com/collections/servos"
+    },
+    {
+      "text": "Sensors & Feedback",
+      "url": "https://andymark.com/collections/sensors-feedback"
+    },
+    {
+      "text": "AndyMark Sensors",
+      "url": "https://andymark.com/collections/andymark-sensors"
+    },
+    {
+      "text": "Encoders",
+      "url": "https://andymark.com/collections/encoders"
+    },
+    {
+      "text": "Feedback",
+      "url": "https://andymark.com/collections/feedback"
+    },
+    {
+      "text": "Location Sensors",
+      "url": "https://andymark.com/collections/location-sensors"
+    },
+    {
+      "text": "Vision Sensors",
+      "url": "https://andymark.com/collections/vision-sensors"
+    },
+    {
+      "text": "Power",
+      "url": "https://andymark.com/collections/power"
+    },
+    {
+      "text": "Batteries & Accessories",
+      "url": "https://andymark.com/collections/batteries-chargers"
+    },
+    {
+      "text": "Cables & Wire",
+      "url": "https://andymark.com/collections/cables-wires"
+    },
+    {
+      "text": "Connectors",
+      "url": "https://andymark.com/collections/connectors"
+    },
+    {
+      "text": "Fuses, Breakers & Distribution",
+      "url": "https://andymark.com/collections/fuses-breakers-distribution"
+    },
+    {
+      "text": "Electrical Tools & Accessories",
+      "url": "https://andymark.com/collections/electrical-tools-accessories"
+    },
+    {
+      "text": "Cable Management",
+      "url": "https://andymark.com/collections/cable-management"
+    },
+    {
+      "text": "Electrical Tools",
+      "url": "https://andymark.com/collections/electrical-tools"
+    },
+    {
+      "text": "Pneumatics",
+      "url": "https://andymark.com/collections/pneumatics"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/pneumatic-kits"
+    },
+    {
+      "text": "Accumulation",
+      "url": "https://andymark.com/collections/pneumatic-accumulation"
+    },
+    {
+      "text": "Cylinders",
+      "url": "https://andymark.com/collections/pneumatic-cylinders"
+    },
+    {
+      "text": "Fittings",
+      "url": "https://andymark.com/collections/pneumatics-fittings"
+    },
+    {
+      "text": "Solenoids & Controllers",
+      "url": "https://andymark.com/collections/solenoids-controllers"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "FRC",
+      "url": "https://andymark.com/collections/first-robotics-competition"
+    },
+    {
+      "text": "FRC",
+      "url": "https://andymark.com/collections/frc"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2026 REBUILT\u2122",
+      "url": "https://andymark.com/collections/first%C2%AE-robotics-competition-2026-rebuilt"
+    },
+    {
+      "text": "FRC Bundles",
+      "url": "https://andymark.com/collections/first-robotics-competition-bundles"
+    },
+    {
+      "text": "FRC Control System",
+      "url": "https://andymark.com/collections/frc-control-system"
+    },
+    {
+      "text": "FRC Field Perimeter",
+      "url": "https://andymark.com/collections/first-robotics-competition-perimeter-accessories"
+    },
+    {
+      "text": "FIRST Choice",
+      "url": "https://andymark.com/pages/first-choice-by-andymark"
+    },
+    {
+      "text": "Product Donation Voucher",
+      "url": "https://andymark.com/pages/pdv"
+    },
+    {
+      "text": "Off-Season Events",
+      "url": "https://andymark.com/pages/off-season-event"
+    },
+    {
+      "text": "AM14U",
+      "url": "https://andymark.com/collections/am14u"
+    },
+    {
+      "text": "AM14U Family Chassis",
+      "url": "https://andymark.com/collections/am14u-family-chassis"
+    },
+    {
+      "text": "AM14U Family Parts",
+      "url": "https://andymark.com/collections/am14u-family-parts"
+    },
+    {
+      "text": "AM14U Upgrades & Options",
+      "url": "https://andymark.com/collections/am14u-upgrades-options"
+    },
+    {
+      "text": "FRC Retired Gamepieces",
+      "url": "https://andymark.com/collections/frc-retired-game-pieces-and-elements"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2025 REEFSCAPE\u2120",
+      "url": "https://andymark.com/collections/first%C2%AE-robotics-competition-2025-reefscape"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2024 CRESCENDO\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2024-crescendo"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2023 CHARGED UP\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2023-charged-up"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2020-2021 INFINITE RECHARGE\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2020-2021-infinite-recharge"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2019 - DESTINATION: DEEP SPACE\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2019-destination-deep-space"
+    },
+    {
+      "text": "FIRST\u00ae Robotics Competition 2017 - FIRST STEAMworks\u2120",
+      "url": "https://andymark.com/collections/first-robotics-competition-2017-first-steamworks"
+    },
+    {
+      "text": "FTC",
+      "url": "https://andymark.com/collections/first-tech-challenge"
+    },
+    {
+      "text": "FTC",
+      "url": "https://andymark.com/collections/ftc"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2026-2027 - BIOBUZZ\u2122",
+      "url": "https://andymark.com/collections/first-tech-challenge-2026-2027"
+    },
+    {
+      "text": "FTC Bundles",
+      "url": "https://andymark.com/collections/first-tech-challenge-robot-build-bundles"
+    },
+    {
+      "text": "FTC Control System",
+      "url": "https://andymark.com/collections/robits-control-system"
+    },
+    {
+      "text": "FTC Chassis",
+      "url": "https://andymark.com/collections/ftc-chassis"
+    },
+    {
+      "text": "FTC Sensors",
+      "url": "https://andymark.com/collections/robits-sensors"
+    },
+    {
+      "text": "FTC Motors & Gearboxes",
+      "url": "https://andymark.com/collections/ftc-motors-gearboxes"
+    },
+    {
+      "text": "FTC Perimeter & Accessories",
+      "url": "https://andymark.com/collections/first-tech-challenge-perimeter-accessories"
+    },
+    {
+      "text": "Robits Tools",
+      "url": "https://andymark.com/collections/robits-tools"
+    },
+    {
+      "text": "Robits StarterBot",
+      "url": "https://andymark.com/collections/robits-starterbot"
+    },
+    {
+      "text": "Robits FTC StarterBot",
+      "url": "https://andymark.com/pages/2026-2027-robits-starterbot-base"
+    },
+    {
+      "text": "Core Kit",
+      "url": "https://andymark.com/products/robits-core-kit"
+    },
+    {
+      "text": "Robits Structure",
+      "url": "https://andymark.com/collections/robits-structure"
+    },
+    {
+      "text": "Tubes & Channels",
+      "url": "https://andymark.com/collections/robits-tubes-channel"
+    },
+    {
+      "text": "Gussets",
+      "url": "https://andymark.com/collections/robits-gussets"
+    },
+    {
+      "text": "Plastic Sheet",
+      "url": "https://andymark.com/products/0-03-in-thick-perforated-polycarbonate-sheet"
+    },
+    {
+      "text": "Robits Motion",
+      "url": "https://andymark.com/collections/robits-motion"
+    },
+    {
+      "text": "Adapters",
+      "url": "https://andymark.com/collections/robits-adapters"
+    },
+    {
+      "text": "Belts",
+      "url": "https://andymark.com/collections/robits-belts"
+    },
+    {
+      "text": "Bushings & Bearings",
+      "url": "https://andymark.com/collections/robits-bushings-bearings"
+    },
+    {
+      "text": "Carriers",
+      "url": "https://andymark.com/collections/robits-carriers"
+    },
+    {
+      "text": "Chain",
+      "url": "https://andymark.com/collections/robits-chain"
+    },
+    {
+      "text": "Gearboxes",
+      "url": "https://andymark.com/collections/robits-gearboxes"
+    },
+    {
+      "text": "Gears",
+      "url": "https://andymark.com/collections/robits-gears"
+    },
+    {
+      "text": "Mounts",
+      "url": "https://andymark.com/collections/robits-mounts"
+    },
+    {
+      "text": "Pulleys",
+      "url": "https://andymark.com/collections/robits-pulleys"
+    },
+    {
+      "text": "Shafts",
+      "url": "https://andymark.com/products/robits-hex-shafts"
+    },
+    {
+      "text": "Sprockets",
+      "url": "https://andymark.com/collections/robits-sprockets"
+    },
+    {
+      "text": "Wheels",
+      "url": "https://andymark.com/collections/robits-wheels"
+    },
+    {
+      "text": "Robits Actuators",
+      "url": "https://andymark.com/collections/robits-actuators"
+    },
+    {
+      "text": "Motors",
+      "url": "https://andymark.com/collections/robits-motors"
+    },
+    {
+      "text": "Servos",
+      "url": "https://andymark.com/collections/robits-servos"
+    },
+    {
+      "text": "Robits Electronics",
+      "url": "https://andymark.com/collections/robits-electronics"
+    },
+    {
+      "text": "Batteries & Chargers",
+      "url": "https://andymark.com/collections/robits-batteries-chargers"
+    },
+    {
+      "text": "Cable Management",
+      "url": "https://andymark.com/collections/robits-cable-management"
+    },
+    {
+      "text": "Cables",
+      "url": "https://andymark.com/collections/robits-cables"
+    },
+    {
+      "text": "Connectors",
+      "url": "https://andymark.com/collections/robits-connectors"
+    },
+    {
+      "text": "Control System",
+      "url": "https://andymark.com/collections/robits-control-system"
+    },
+    {
+      "text": "Power Distribution",
+      "url": "https://andymark.com/collections/robits-power-distribution"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://andymark.com/collections/robits-sensors"
+    },
+    {
+      "text": "Robits Hardware",
+      "url": "https://andymark.com/collections/robits-hardware"
+    },
+    {
+      "text": "Cable Ties",
+      "url": "https://andymark.com/collections/robits-cable-ties"
+    },
+    {
+      "text": "Collar Clamps",
+      "url": "https://andymark.com/collections/robits-collar-clamps"
+    },
+    {
+      "text": "Elastics & Springs",
+      "url": "https://andymark.com/collections/robits-elastics-springs"
+    },
+    {
+      "text": "Nuts",
+      "url": "https://andymark.com/collections/robits-nuts"
+    },
+    {
+      "text": "Screws",
+      "url": "https://andymark.com/collections/robits-screws"
+    },
+    {
+      "text": "Spacers",
+      "url": "https://andymark.com/collections/robits-spacers"
+    },
+    {
+      "text": "Standoffs",
+      "url": "https://andymark.com/collections/robits-standoffs"
+    },
+    {
+      "text": "Washers",
+      "url": "https://andymark.com/collections/robits-washers"
+    },
+    {
+      "text": "Robits Kits and Bundles",
+      "url": "https://andymark.com/collections/robits-kits-bundles"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/robits-bundles"
+    },
+    {
+      "text": "Core Kit",
+      "url": "https://andymark.com/products/robits-core-kit"
+    },
+    {
+      "text": "Drive Systems",
+      "url": "https://andymark.com/collections/robits-drive-systems"
+    },
+    {
+      "text": "Expansion Kits",
+      "url": "https://andymark.com/collections/robits-expansion-kits"
+    },
+    {
+      "text": "Linear Systems",
+      "url": "https://andymark.com/collections/robits-linear-systems"
+    },
+    {
+      "text": "Rotary Systems",
+      "url": "https://andymark.com/collections/robits-rotary-systems"
+    },
+    {
+      "text": "FTC Resources",
+      "url": "https://andymark.com/collections/ftc-resources"
+    },
+    {
+      "text": "Robits FTC StarterBot",
+      "url": "https://andymark.com/pages/2026-2027-robits-starterbot-base"
+    },
+    {
+      "text": "BIOBUZZ\u2122 Instructions",
+      "url": "https://www.firstinspires.org/programs/ftc/game-and-season"
+    },
+    {
+      "text": "Instructional Videos",
+      "url": "https://andymark.com/pages/instructional-videos"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://docs.andymark.com"
+    },
+    {
+      "text": "Retired FTC StarterBots",
+      "url": "https://andymark.com/pages/decode-robits-starter-bot"
+    },
+    {
+      "text": "FTC Retired Gamepieces",
+      "url": "https://andymark.com/collections/ftc-retired-game-pieces-and-elements"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2025-2026 - DECODE\u2122",
+      "url": "https://andymark.com/collections/first%C2%AE-tech-challenge-2025-2026-decode%E2%84%A2"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2024-2025 - INTO THE DEEP\u2120",
+      "url": "https://andymark.com/collections/first%C2%AE-tech-challenge-2024-2025-into-the-deep"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2023-2024 - CENTERSTAGE\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2023-2024-centerstage"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2022-2023 - POWERPLAY\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2022-2023-powerplay"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2021-2022 - FREIGHT FRENZY\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2021-2022-freight-frenzy"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2020-2021 - ULTIMATE GOAL\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2020-2021-ultimate-goal"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2017-2018 - FIRST RELIC RECOVERY\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2017-2018-first-relic-recovery"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2016-2017 - VELOCITY VORTEX\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2016-2017-velocity-vortex"
+    },
+    {
+      "text": "FIRST\u00ae Tech Challenge 2014-2015 - Cascade Effect\u2120",
+      "url": "https://andymark.com/collections/first-tech-challenge-2014-2015-cascade-effect"
+    },
+    {
+      "text": "FLL",
+      "url": "https://andymark.com/collections/first-lego-league"
+    },
+    {
+      "text": "FLL",
+      "url": "https://andymark.com/collections/first-lego-league"
+    },
+    {
+      "text": "Robot Competition Table & Parts",
+      "url": "https://andymark.com/collections/robot-competition-table-parts"
+    },
+    {
+      "text": "Challenge Sets",
+      "url": "https://andymark.com/collections/challenge-sets"
+    },
+    {
+      "text": "Explore Sets",
+      "url": "https://andymark.com/collections/explore-sets"
+    },
+    {
+      "text": "Discover Sets",
+      "url": "https://andymark.com/collections/discover-sets"
+    },
+    {
+      "text": "RECF",
+      "url": "https://andymark.com/pages/recf-resources"
+    },
+    {
+      "text": "RECF",
+      "url": "https://andymark.com/pages/recf-resources"
+    },
+    {
+      "text": "Robits",
+      "url": "https://andymark.com/collections/robits"
+    },
+    {
+      "text": "Competition Accessories",
+      "url": "https://andymark.com/collections/first-tech-challenge-perimeter-accessories"
+    },
+    {
+      "text": "RECF Resources",
+      "url": "https://andymark.com/pages/recf-resources"
+    },
+    {
+      "text": "Pneumatics",
+      "url": "https://andymark.com/collections/pneumatics"
+    },
+    {
+      "text": "Bundles",
+      "url": "https://andymark.com/collections/pneumatic-kits"
+    },
+    {
+      "text": "Accumulation",
+      "url": "https://andymark.com/collections/pneumatic-accumulation"
+    },
+    {
+      "text": "Cylinders",
+      "url": "https://andymark.com/collections/pneumatic-cylinders"
+    },
+    {
+      "text": "Fittings",
+      "url": "https://andymark.com/collections/pneumatics-fittings"
+    },
+    {
+      "text": "Solenoids & Controllers",
+      "url": "https://andymark.com/collections/solenoids-controllers"
+    },
+    {
+      "text": "Home",
+      "url": "https://andymark.com/"
+    },
+    {
+      "text": "AndyMark",
+      "url": "https://andymark.com/collections/vendors?q=AndyMark"
+    },
+    {
+      "text": "Share on Facebook",
+      "url": "https://www.facebook.com/sharer.php?u=https://andymark.com/products/hd-nubs"
+    },
+    {
+      "text": "Share on LinkedIn",
+      "url": "https://www.linkedin.com/shareArticle?mini=true&url=https://andymark.com/products/hd-nubs&title=HD%20Nubs"
+    },
+    {
+      "text": "Share on Reddit",
+      "url": "https://reddit.com/submit?url=https://andymark.com/products/hd-nubs&title=HD%20Nubs"
+    },
+    {
+      "text": "Pin on Pinterest",
+      "url": "https://pinterest.com/pin/create/button/?url=https://andymark.com/products/hd-nubs&media=//andymark.com/cdn/shop/files/am-HDNub_1_f23f933a-1ed9-40e0-9440-1e78778bdee2_1024x.jpg?v=1772134877&description=HD%20Nubs"
+    },
+    {
+      "text": "Bore:",
+      "url": "https://andymark.com/pages/what-is-the-bore"
+    },
+    {
+      "text": "am-4317 24T C1 Servo Spline HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/375151aff16a26b27f34a4ae2dce2e7e3af754b49b3b9cc86fa23f10d013b50a/am-4317 24T C1 Servo Spline HD Nub.STEP"
+    },
+    {
+      "text": "am-4316 12mm Bearing HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/9547d599601ea025cda5049311ad3819d449470fe7d6d07ca2b8fff5911e250b/am-4316 12mm Bearing HD Nub.STEP"
+    },
+    {
+      "text": "am-4315 5mm Hex Bore Double Boss HD XL Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/ba4374bc9cf80a0c3a8191718a977bd909dfff57ac149d1107be2715781789ac/am-4315 5mm Hex Bore Double Boss HD XL Nub.STEP"
+    },
+    {
+      "text": "am-4314 6mm D Bore Double Boss HD XL Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/0673d669a8ca8bcc499da77c4e72ff9805be3abf86266b29742c4624cf688a44/am-4314 6mm D Bore Double Boss HD XL Nub.STEP"
+    },
+    {
+      "text": "am-4313 5mm Hex Bore Double Boss HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/622449c7fb94ec51fcc50d12d7a39e429856a295228e2680c6f69f0c351a9c24/am-4313 5mm Hex Bore Double Boss HD Nub.STEP"
+    },
+    {
+      "text": "am-4312 6mm Round Bore Double Boss HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/53484301181835c001582bdd40e350b6804e1d2c6a3d18bf8ae788ce691730dd/am-4312 6mm Round Bore Double Boss HD Nub.STEP"
+    },
+    {
+      "text": "am-4311 6mm D Bore Double Boss HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/caa5d045cc6551a54246f370eef14d1aa5b3fe33a2b986419fcda52eacccce78/am-4311 6mm D Bore Double Boss HD Nub.STEP"
+    },
+    {
+      "text": "am-4310 5mm Hex Bore Single Boss HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/44378015c76bc6e51395c7fcee369578bdc32494cd0bef544f3aea4f3fa8dcaa/am-4310 5mm Hex Bore Single Boss HD Nub.STEP"
+    },
+    {
+      "text": "am-4309 6mm Round Bore Single Boss HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/603da5fa244c9d9334d788b351681922440d6b32f76f33b59ec4b51006303865/am-4309 6mm Round Bore Single Boss HD Nub.STEP"
+    },
+    {
+      "text": "am-4308 6mm D Bore Single Boss HD Nub.STEP",
+      "url": "https://s3.amazonaws.com/docusync-files/46b7a5802ab8a31c7d44298e2a18fe814717318999614cd2f4a272ef89b8f2aa/am-4308 6mm D Bore Single Boss HD Nub.STEP"
+    },
+    {
+      "text": "am-4317 24T Servo Spline HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/9ee17581d4c92e5284ab861253ad88c4c47a36bafe2e0a0949a0fdaad65d47a5/am-4317 24T Servo Spline HD Nub.PDF"
+    },
+    {
+      "text": "am-4316 12mm Bearing HD Nub REV2.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/04c26de69fd1dd36f957054797fafda064ec8add71cbfb18f95eedd023f6ed2a/am-4316 12mm Bearing HD Nub REV2.PDF"
+    },
+    {
+      "text": "am-4315 5mm Hex Bore Double Boss HD XL Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/726282d2df19a0ca686acd1fddd67fe4d5c55ddcb50149d237a5c4a947f5aaf6/am-4315 5mm Hex Bore Double Boss HD XL Nub.PDF"
+    },
+    {
+      "text": "am-4314 6mm D Bore Double Boss HD XL Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/857c8aa9c1ea4048bae27216b7ce98803c61f72db196eb783fc49d528890b01a/am-4314 6mm D Bore Double Boss HD XL Nub.PDF"
+    },
+    {
+      "text": "am-4313 5mm Hex Bore Double Boss HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/18d1bf2e32f51908e6f05478de5653dc2a403d8a08c4dc9183dbb6874aa2a2f5/am-4313 5mm Hex Bore Double Boss HD Nub.PDF"
+    },
+    {
+      "text": "am-4312 6mm Round Bore Double Boss HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/312346f5563af473a33bdbda7f0494bbc8abd1c5acffbbc1b6d3e71f3b343667/am-4312 6mm Round Bore Double Boss HD Nub.PDF"
+    },
+    {
+      "text": "am-4311 6mm D Bore Double Boss HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/d84b327418298889fc2ce2d653bbf00093e9085f61c11fdb7df43111c95a8f4c/am-4311 6mm D Bore Double Boss HD Nub.PDF"
+    },
+    {
+      "text": "am-4310 5mm Hex Bore Single Boss HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/dae42ab552d668394529d239ed26489d631feb14b4996a5f9b8691df02372e8d/am-4310 5mm Hex Bore Single Boss HD Nub.PDF"
+    },
+    {
+      "text": "am-4309 6mm Round Bore Single Boss HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/41cad4da84c5256acdbc75d1150633e65b258da43f19d234f38a8de5c6394046/am-4309 6mm Round Bore Single Boss HD Nub.PDF"
+    },
+    {
+      "text": "am-4308 6mm D Bore Single Boss HD Nub.PDF",
+      "url": "https://s3.amazonaws.com/docusync-files/d22955c1de20f0ab172154b41a87020359e1bdd71470099ce162fdca11842f9c/am-4308 6mm D Bore Single Boss HD Nub.PDF"
+    },
+    {
+      "text": "Write a review",
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868"
+    },
+    {
+      "text": "Email AndyMark",
+      "url": "https://andymark.com/cdn-cgi/l/email-protection#2053414c455360414e44594d41524b0e434f4d"
+    },
+    {
+      "text": "Find us on Facebook",
+      "url": "https://www.facebook.com/AndyMarkInc"
+    },
+    {
+      "text": "Find us on Instagram",
+      "url": "https://www.instagram.com/andymarkinc/"
+    },
+    {
+      "text": "Find us on LinkedIn",
+      "url": "https://www.linkedin.com/company/andymark-inc."
+    },
+    {
+      "text": "Find us on TikTok",
+      "url": "https://www.tiktok.com/@andymarkinc"
+    },
+    {
+      "text": "Find us on YouTube",
+      "url": "https://www.youtube.com/user/AndyMarkTube"
+    },
+    {
+      "text": "About Us",
+      "url": "https://andymark.com/pages/about-us"
+    },
+    {
+      "text": "Careers",
+      "url": "https://andymark.com/pages/careers"
+    },
+    {
+      "text": "Global Distribution",
+      "url": "https://andymark.com/pages/global-distribution"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://andymark.com/policies/terms-of-service"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "https://andymark.com/policies/privacy-policy"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://andymark.com/pages/faq"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://andymark.com/pages/contact-us"
+    },
+    {
+      "text": "Marketing Preferences",
+      "url": "https://account.andymark.com/profile#marketing_preferences"
+    },
+    {
+      "text": "Purchasing",
+      "url": "https://andymark.com/pages/purchasing"
+    },
+    {
+      "text": "Tax Exemption",
+      "url": "https://andymark.com/pages/tax-exempt-status"
+    },
+    {
+      "text": "W-9",
+      "url": "https://andymark.com/w9"
+    },
+    {
+      "text": "Sole Vendor Letters",
+      "url": "https://andymark.com/pages/sole-vendor-letters"
+    },
+    {
+      "text": "Check Gift Card Balance",
+      "url": "https://andymark.com/apps/view-balance/"
+    },
+    {
+      "text": "Shipping",
+      "url": "https://andymark.com/policies/shipping-policy"
+    },
+    {
+      "text": "Warranty",
+      "url": "https://andymark.com/pages/warranty"
+    },
+    {
+      "text": "Returns",
+      "url": "https://andymark.com/policies/refund-policy"
+    },
+    {
+      "text": "3D Printed Parts",
+      "url": "https://andymark.com/pages/3d-part-print-files"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://andymark.com/products/andymark-gift-card"
+    },
+    {
+      "text": "Presentations",
+      "url": "https://andymark.com/pages/presentations"
+    },
+    {
+      "text": "Custom Projects",
+      "url": "https://andymark.com/pages/projects"
+    },
+    {
+      "text": "Documentation",
+      "url": "https://andymark.com/pages/documentation"
+    },
+    {
+      "text": "Quick Order",
+      "url": "https://andymark.com/pages/quick-order"
+    },
+    {
+      "text": "Powered by Shopify",
+      "url": "https://www.shopify.com?utm_campaign=poweredby&utm_medium=shopify&utm_source=onlinestore"
+    },
+    {
+      "text": "View cart (  )",
+      "url": "https://andymark.com/cart"
+    }
+  ],
+  "text": "HD Nubs \u2014 AndyMark Skip to content Menu Cancel Wishlist Login/Sign Up View cart Shop All New By Year New Products New for 2025 New for 2024 New for 2023 New for 2022 Deals & More Sale AndyMark Merchandise Sporting & Playground Equipment Discontinued DIY Field Kits FRC Retired Season Specific Items FTC Retired Game Pieces and Elements View All All Collections All Products Mechanical Building Materials Chassis & Drive Train Extrusion & Structure Brackets & Plates Sheet Material Bumpers Tools Gearboxes Planetary Bevel & Worm Spur Swerve Modules Hardware Bundles Bearings Bushings Cable Ties Caps & Plugs Collar Clamps Machine Keys Magnets Nuts Pins Retaining Clips Rivets Screws Spacers Springs Standoffs Threaded Inserts Washers Miscellaneous Hardware Motion Motors Servos Belts Chain Gears Pulleys Hubs Shafts Shaft Adapters Sprockets Linear Motion Wheels Compliant & Intake Traction Wheels Mecanum & Omni Wheels Rollers & Casters Tread Pneumatics Bundles Accumulation Cylinders Fittings Solenoids & Controllers Documentation Documentation Electrical Control System Bundles FRC Control System FTC Control System Hobbyist Control System Joysticks & Controls Speed Controllers Motors Servos Sensors & Feedback AndyMark Sensors Encoders Feedback Location Sensors Vision Sensors Power Batteries & Accessories Cables & Wire Connectors Fuses, Breakers & Distribution Electrical Tools & Accessories Cable Management Electrical Tools Pneumatics Bundles Accumulation Cylinders Fittings Solenoids & Controllers Documentation Documentation FRC FRC FIRST\u00ae Robotics Competition 2026 REBUILT\u2122 FRC Bundles FRC Control System FRC Field Perimeter FIRST Choice Product Donation Voucher Off-Season Events AM14U AM14U Family Chassis AM14U Family Parts AM14U Upgrades & Options FRC Retired Gamepieces FIRST\u00ae Robotics Competition 2025 REEFSCAPE\u2120 FIRST\u00ae Robotics Competition 2024 CRESCENDO\u2120 FIRST\u00ae Robotics Competition 2023 CHARGED UP\u2120 FIRST\u00ae Robotics Competition 2020-2021 INFINITE RECHARGE\u2120 FIRST\u00ae Robotics Competition 2019 - DESTINATION: DEEP SPACE\u2120 FIRST\u00ae Robotics Competition 2017 - FIRST STEAMworks\u2120 FTC FTC FIRST\u00ae Tech Challenge 2026-2027 - BIOBUZZ\u2122 FTC Bundles FTC Control System FTC Chassis FTC Sensors FTC Motors & Gearboxes FTC Perimeter & Accessories Robits Tools Robits StarterBot Robits FTC StarterBot Core Kit Robits Structure Tubes & Channels Gussets Plastic Sheet Robits Motion Adapters Belts Bushings & Bearings Carriers Chain Gearboxes Gears Mounts Pulleys Shafts Sprockets Wheels Robits Actuators Motors Servos Robits Electronics Batteries & Chargers Cable Management Cables Connectors Control System Power Distribution Sensors Robits Hardware Cable Ties Collar Clamps Elastics & Springs Nuts Screws Spacers Standoffs Washers Robits Kits and Bundles Bundles Core Kit Drive Systems Expansion Kits Linear Systems Rotary Systems FTC Resources Robits FTC StarterBot BIOBUZZ\u2122 Instructions Instructional Videos Documentation Retired FTC StarterBots FTC Retired Gamepieces FIRST\u00ae Tech Challenge 2025-2026 - DECODE\u2122 FIRST\u00ae Tech Challenge 2024-2025 - INTO THE DEEP\u2120 FIRST\u00ae Tech Challenge 2023-2024 - CENTERSTAGE\u2120 FIRST\u00ae Tech Challenge 2022-2023 - POWERPLAY\u2120 FIRST\u00ae Tech Challenge 2021-2022 - FREIGHT FRENZY\u2120 FIRST\u00ae Tech Challenge 2020-2021 - ULTIMATE GOAL\u2120 FIRST\u00ae Tech Challenge 2017-2018 - FIRST RELIC RECOVERY\u2120 FIRST\u00ae Tech Challenge 2016-2017 - VELOCITY VORTEX\u2120 FIRST\u00ae Tech Challenge 2014-2015 - Cascade Effect\u2120 FLL FLL Robot Competition Table & Parts Challenge Sets Explore Sets Discover Sets RECF RECF Robits Competition Accessories RECF Resources Pneumatics Bundles Accumulation Cylinders Fittings Solenoids & Controllers Login/Sign Up Close Shop All Shop All New By Year New By Year New Products New for 2025 New for 2024 New for 2023 New for 2022 Deals & More Deals & More Sale AndyMark Merchandise Sporting & Playground Equipment Discontinued DIY Field Kits FRC Retired Season Specific Items FTC Retired Game Pieces and Elements View All View All All Collections All Products Mechanical Mechanical Building Materials Building Materials Chassis & Drive Train Extrusion & Structure Brackets & Plates Sheet Material Bumpers Tools Gearboxes Gearboxes Planetary Bevel & Worm Spur Swerve Modules Hardware Hardware Bundles Bearings Bushings Cable Ties Caps & Plugs Collar Clamps Machine Keys Magnets Nuts Pins Retaining Clips Rivets Screws Spacers Springs Standoffs Threaded Inserts Washers Miscellaneous Hardware Motion Motion Motors Servos Belts Chain Gears Pulleys Hubs Shafts Shaft Adapters Sprockets Linear Motion Wheels Wheels Compliant & Intake Traction Wheels Mecanum & Omni Wheels Rollers & Casters Tread Pneumatics Pneumatics Bundles Accumulation Cylinders Fittings Solenoids & Controllers Documentation Documentation Documentation Electrical Electrical Control System Control System Bundles FRC Control System FTC Control System Hobbyist Control System Joysticks & Controls Speed Controllers Motors Servos Sensors & Feedback Sensors & Feedback AndyMark Sensors Encoders Feedback Location Sensors Vision Sensors Power Power Batteries & Accessories Cables & Wire Connectors Fuses, Breakers & Distribution Electrical Tools & Accessories Electrical Tools & Accessories Cable Management Electrical Tools Pneumatics Pneumatics Bundles Accumulation Cylinders Fittings Solenoids & Controllers Documentation Documentation Documentation FRC FRC FRC FRC FIRST\u00ae Robotics Competition 2026 REBUILT\u2122 FRC Bundles FRC Control System FRC Field Perimeter FIRST Choice Product Donation Voucher Off-Season Events AM14U AM14U AM14U Family Chassis AM14U Family Parts AM14U Upgrades & Options FRC Retired Gamepieces FRC Retired Gamepieces FIRST\u00ae Robotics Competition 2025 REEFSCAPE\u2120 FIRST\u00ae Robotics Competition 2024 CRESCENDO\u2120 FIRST\u00ae Robotics Competition 2023 CHARGED UP\u2120 FIRST\u00ae Robotics Competition 2020-2021 INFINITE RECHARGE\u2120 FIRST\u00ae Robotics Competition 2019 - DESTINATION: DEEP SPACE\u2120 FIRST\u00ae Robotics Competition 2017 - FIRST STEAMworks\u2120 FTC FTC FTC FTC FIRST\u00ae Tech Challenge 2026-2027 - BIOBUZZ\u2122 FTC Bundles FTC Control System FTC Chassis FTC Sensors FTC Motors & Gearboxes FTC Perimeter & Accessories Robits Tools Robits StarterBot Robits StarterBot Robits FTC StarterBot Core Kit Robits Structure Robits Structure Tubes & Channels Gussets Plastic Sheet Robits Motion Robits Motion Adapters Belts Bushings & Bearings Carriers Chain Gearboxes Gears Mounts Pulleys Shafts Sprockets Wheels Robits Actuators Robits Actuators Motors Servos Robits Electronics Robits Electronics Batteries & Chargers Cable Management Cables Connectors Control System Power Distribution Sensors Robits Hardware Robits Hardware Cable Ties Collar Clamps Elastics & Springs Nuts Screws Spacers Standoffs Washers Robits Kits and Bundles Robits Kits and Bundles Bundles Core Kit Drive Systems Expansion Kits Linear Systems Rotary Systems FTC Resources FTC Resources Robits FTC StarterBot BIOBUZZ\u2122 Instructions Instructional Videos Documentation Retired FTC StarterBots FTC Retired Gamepieces FTC Retired Gamepieces FIRST\u00ae Tech Challenge 2025-2026 - DECODE\u2122 FIRST\u00ae Tech Challenge 2024-2025 - INTO THE DEEP\u2120 FIRST\u00ae Tech Challenge 2023-2024 - CENTERSTAGE\u2120 FIRST\u00ae Tech Challenge 2022-2023 - POWERPLAY\u2120 FIRST\u00ae Tech Challenge 2021-2022 - FREIGHT FRENZY\u2120 FIRST\u00ae Tech Challenge 2020-2021 - ULTIMATE GOAL\u2120 FIRST\u00ae Tech Challenge 2017-2018 - FIRST RELIC RECOVERY\u2120 FIRST\u00ae Tech Challenge 2016-2017 - VELOCITY VORTEX\u2120 FIRST\u00ae Tech Challenge 2014-2015 - Cascade Effect\u2120 FLL FLL FLL FLL Robot Competition Table & Parts Challenge Sets Explore Sets Discover Sets RECF RECF RECF RECF Robits Competition Accessories RECF Resources Pneumatics Pneumatics Bundles Accumulation Cylinders Fittings Solenoids & Controllers Home HD Nubs Click to expand Tap to zoom HD Nubs by AndyMark 1 review Save up to 70 % Save 70 % Original price $6.70 USD - Original price $9.20 USD Original price $6.70 USD - Original price $9.20 USD Original price $6.70 USD $2.00 USD - $3.50 USD $2.00 USD - $3.50 USD Current price $2.00 USD | / The nub is a specific hub intended to connect motion components to spinning shafts, like sprockets gears, pulleys and wheels. Clear Selection Choose a variant 6 mm D / Single Boss - $2.00 USD 6 mm Round / Single Boss - $2.00 USD 5 mm Hex / Single Boss - $2.00 USD 6 mm D / Double Boss - $2.00 USD 6 mm Round / Double Boss - $2.00 USD 5 mm Hex / Double Boss - $2.00 USD 6 mm D / Double Boss XL - $3.50 USD 5 mm Hex / Double Boss XL - $3.50 USD 6 mm Bearing / Single Boss - $2.00 USD 24T Servo Spline / Single Boss - $3.50 USD Bore: 6 mm D 6 mm D 6 mm Round 5 mm Hex 6 mm Bearing 24T Servo Spline Style: Single Boss Single Boss Double Boss Double Boss XL Quantity Add to cart SKU am-4308 Estimated back in stock: Share this: Share on Facebook Share on LinkedIn Share on Reddit Pin on Pinterest Copy Product Link to Clipboard Description Specifications Documentation Looking to upgrade your nub game? This brand new series of Nubs feature pre-threaded attachment points for a high-strength connection. We carry several body profiles of the Nub too! Their use cases are: Single Boss for installing an individual Nub Bore item on a shaft Double Boss for locating two Nub Bore items on a shaft Double Boss XL for high-torque applications or connecting two shafts together Single Boss Bearing for making free-spinning motion components Single Boss Servo for interfacing with 24T spline-based servos Note: The flat sides on all of the D-bore Nubs are timed and parallel to the side with the setscrew. The flat is positioned opposite from the set screw so that the set screw can press the flat of the shaft into the flat of the nub for optimal torque transfer. Bore: 5 mm Hex, 6 mm D-Bore, 6 mm Round, 24 tooth servo Height: 0.75 in. Length: 0.75 in. Material: Aluminum Set Screw: Holes sized for 10-32 Set Screw (Set Screw Included) CAD Files am-4317 24T C1 Servo Spline HD Nub.STEP am-4316 12mm Bearing HD Nub.STEP am-4315 5mm Hex Bore Double Boss HD XL Nub.STEP am-4314 6mm D Bore Double Boss HD XL Nub.STEP am-4313 5mm Hex Bore Double Boss HD Nub.STEP am-4312 6mm Round Bore Double Boss HD Nub.STEP am-4311 6mm D Bore Double Boss HD Nub.STEP am-4310 5mm Hex Bore Single Boss HD Nub.STEP am-4309 6mm Round Bore Single Boss HD Nub.STEP am-4308 6mm D Bore Single Boss HD Nub.STEP Layout Prints am-4317 24T Servo Spline HD Nub.PDF am-4316 12mm Bearing HD Nub REV2.PDF am-4315 5mm Hex Bore Double Boss HD XL Nub.PDF am-4314 6mm D Bore Double Boss HD XL Nub.PDF am-4313 5mm Hex Bore Double Boss HD Nub.PDF am-4312 6mm Round Bore Double Boss HD Nub.PDF am-4311 6mm D Bore Double Boss HD Nub.PDF am-4310 5mm Hex Bore Single Boss HD Nub.PDF am-4309 6mm Round Bore Single Boss HD Nub.PDF am-4308 6mm D Bore Single Boss HD Nub.PDF Not Returnable This product is not eligible for returns. All sales are final. Customer Reviews Based on 1 review Write a review 100% (1) 0% (0) 0% (0) 0% (0) 0% (0) P PY from WEST LAFAYETTE High Quality! This little nub (hub) is of great quality. It fits on a D shaft super smoothly and has a great surface finish. 10/10 would buy again. You recently viewed Clear recently viewed Top Back to top Follow us Email AndyMark Find us on Facebook Find us on Instagram Find us on LinkedIn Find us on TikTok Find us on YouTube Company Info About Us Careers Global Distribution Terms of Service Privacy Policy FAQ Customer Service Contact Us Marketing Preferences Purchasing Tax Exemption W-9 Sole Vendor Letters Check Gift Card Balance Shipping Warranty Returns Services 3D Printed Parts Gift Cards Presentations Custom Projects Documentation Quick Order Be in the know Sign up for the latest news and offers Email address Sign up Visa Mastercard American Express Discover Diners Club Elo JCB Union Pay Copyright \u00a9 2026 AndyMark. Powered by Shopify Visa Mastercard American Express Discover Diners Club Elo JCB Union Pay Added to your cart: ** total_quantity ** | ** unit_price ** / ** unit_measure ** (- ) Cart subtotal View cart ( ) Purchase options Select a purchase option to pre order this product Countdown header Countdown message DAYS : HRS : MINS : SECS",
+  "structured": [
+    "\n    {\n      \"@context\": \"http://schema.org\",\n      \"@type\": \"BreadcrumbList\",\n      \"itemListElement\": [\n      \n          \n            {\n              \"@type\": \"ListItem\",\n              \"position\": 1,\n              \"item\": {\n                \"@id\": \"https://andymark.com/collections\",\n                \"name\": \"Collections\"\n              }\n            },\n            {\n              \"@type\": \"ListItem\",\n              \"position\": 2,\n              \"item\": {\n                \"@id\": \"https://andymark.com/collections/discontinued\",\n                \"name\": \"Discontinued\"\n              }\n            },\n          \n          {\n            \"@type\": \"ListItem\",\n            \"position\": 3,\n            \"item\": {\n              \"@id\": \"https://andymark.com/products/hd-nubs\",\n              \"name\": \"HD Nubs\"\n            }\n          }\n        \n      ]\n    }\n  ",
+    "\n  {\n    \"@context\": \"http://schema.org/\",\n    \"@type\": \"Product\",\n    \"name\": \"HD Nubs\",\n    \"image\": \"https:\\/\\/andymark.com\\/cdn\\/shop\\/files\\/am-4308_bcb6ffb6-5c51-4102-87c2-682c8ce0e2bc_1024x1024.jpg?v=1772134876\",\n    \n      \"description\": \"The nub is a specific hub intended to connect motion components to spinning shafts, like sprockets gears, pulleys and wheels.\\n\\u003c!-- more --\\u003e\\n\\u003cul class=\\\"tabs\\\"\\u003e\\n\\t\\u003cli\\u003eDescription\\u003c\\/li\\u003e\\n\\t\\u003cli id=\\\"specstab\\\"\\u003eSpecifications\\u003c\\/li\\u003e\\n\\t\\u003cli id=\\\"docstab\\\" style=\\\"display:none\\\"\\u003eDocumentation\\u003c\\/li\\u003e\\n\\u003c\\/ul\\u003e\\n\\u003cul class=\\\"tabs-content\\\"\\u003e\\n\\t\\u003cli class=\\\"active\\\"\\u003e\\n\\t\\t\\u003c!-- Description --\\u003e\\n\\t\\t\\n\\n\\u003cp\\u003eLooking to upgrade your nub game? This brand new series of Nubs feature pre-threaded attachment points for a high-strength connection.\\u003c\\/p\\u003e\\n\\u003cp\\u003eWe carry several body profiles of the Nub too! Their use cases are:\\u003c\\/p\\u003e\\n\\u003cul\\u003e\\n\\u003cli\\u003e\\n\\u003cb\\u003eSingle Boss\\u003c\\/b\\u003e for installing an individual \\u003cb\\u003eNub Bore\\u003c\\/b\\u003e item on a shaft\\u003c\\/li\\u003e\\n\\u003cli\\u003e\\n\\u003cb\\u003eDouble Boss\\u003c\\/b\\u003e for locating two \\u003cb\\u003eNub Bore\\u003c\\/b\\u003e items on a shaft\\u003c\\/li\\u003e\\n\\u003cli\\u003e\\n\\u003cb\\u003eDouble Boss XL\\u003c\\/b\\u003e for high-torque applications or connecting two shafts together\\u003c\\/li\\u003e\\n\\u003cli\\u003e\\n\\u003cb\\u003eSingle Boss Bearing\\u003c\\/b\\u003e for making free-spinning motion components\\u003c\\/li\\u003e\\n\\u003cli\\u003e\\n\\u003cb\\u003eSingle Boss Servo \\u003c\\/b\\u003efor interfacing with 24T spline-based servos\\u003c\\/li\\u003e\\n\\u003c\\/ul\\u003e\\n\\u003cp\\u003e\\u003cb\\u003eNote:\\u003c\\/b\\u003e\\u003cbr\\u003eThe flat sides on all of the D-bore Nubs are timed and parallel to the side with the setscrew. The flat is positioned opposite from the set screw so that the set screw can press the flat of the shaft into the flat of the nub for optimal torque transfer. \\u003c\\/p\\u003e\\n\\n\\t\\u003c\\/li\\u003e\\n\\t\\u003cli\\u003e\\n\\t\\t\\u003c!-- Specifications --\\u003e\\n\\t\\t\\u003cul\\u003e\\n\\t\\t\\t\\u003cli\\u003e\\n\\u003ca href=\\\"\\/pages\\/what-is-the-bore\\\"\\u003e\\u003cb\\u003eBore:\\u003c\\/b\\u003e\\u003c\\/a\\u003e 5 mm Hex, 6 mm D-Bore, 6 mm Round, 24 tooth servo\\u003c\\/li\\u003e\\n\\t\\t\\t\\u003cli\\u003e\\n\\u003cb\\u003eHeight:\\u003c\\/b\\u003e 0.75 in.\\u003c\\/li\\u003e\\n\\t\\t\\t\\u003cli\\u003e\\n\\u003cb\\u003eLength:\\u003c\\/b\\u003e 0.75 in.\\u003c\\/li\\u003e\\n\\t\\t\\t\\u003cli\\u003e\\n\\u003cb\\u003eMaterial:\\u003c\\/b\\u003e Aluminum\\u003c\\/li\\u003e\\n\\t\\t\\t\\u003cli\\u003e\\n\\u003cb\\u003eSet Screw:\\u003c\\/b\\u003e Holes sized for 10-32 Set Screw (Set Screw Included)\\u003c\\/li\\u003e\\n\\t\\t\\u003c\\/ul\\u003e\\n\\t\\u003c\\/li\\u003e\\n\\t\\u003cli\\u003e\\n\\t\\t\\u003c!-- Documentation --\\u003e\\n\\t\\u003c\\/li\\u003e\\n\\u003c\\/ul\\u003e\\n\",\n    \n    \n      \"brand\": {\n        \"@type\": \"Brand\",\n        \"name\": \"AndyMark\"\n      },\n    \n    \n      \"sku\": \"am-4308\",\n    \n    \n    \n      \"review\": {\n        \"@type\": \"Review\",\n          \"reviewRating\": {\n          \"@type\": \"Rating\",\n          \"ratingValue\": \"5.0\"\n        }\n      },\n      \"aggregateRating\": {\n        \"@type\": \"AggregateRating\",\n        \"ratingValue\": \"5.0\",\n        \"reviewCount\": \"1\"\n      },\n    \n    \"offers\": {\n      \"@type\": \"Offer\",\n      \"priceCurrency\": \"USD\",\n      \"price\": 2.0,\n      \"availability\": \"http://schema.org/InStock\",\n      \"url\": \"https://andymark.com/products/hd-nubs?variant=44493442973868\",\n      \"seller\": {\n        \"@type\": \"Organization\",\n        \"name\": \"AndyMark\"\n      },\n      \"priceValidUntil\": \"2027-10-14\"\n    }\n  }\n  ",
+    "\n  {\n    \"@context\": \"http://schema.org\",\n    \"@type\": \"WebSite\",\n    \"name\": \"AndyMark\",\n    \"url\": \"https://andymark.com\"\n  }\n"
+  ]
+}

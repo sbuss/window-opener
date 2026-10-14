@@ -1,0 +1,88 @@
+[
+  {
+    "id": "F25_corrected",
+    "url": "https://www.servocity.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-25mm-length-25-pack/",
+    "final_url": "https://www.servocity.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-25mm-length-25-pack/",
+    "file": "F25_corrected.json",
+    "bytes": 325318,
+    "sha256": "7428300363e3dd3a8907613c737788f1ee107771a9ab5921fab5f93a3f313b48",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F35_corrected",
+    "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-222/BP000340/variation/555339.html",
+    "final_url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-222/BP000340/variation/555339.html",
+    "file": "F35_corrected.json",
+    "bytes": 982935,
+    "sha256": "087c9ff7a5dddf411494c05dc86107db93a10af62a3a7fb16d624feb9461ecb9",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "loctite_datasheet",
+    "url": "https://datasheets.tdx.henkel.com/LOCTITE-222-en_GL.pdf",
+    "final_url": "https://datasheets.tdx.henkel.com/LOCTITE-222-en_GL.pdf",
+    "file": "loctite_datasheet.pdf",
+    "bytes": 229484,
+    "sha256": "790080298de734ed424da6be3b3c008a5551b5a4da0344e9432f182e66df31a8",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "limit_datasheet",
+    "url": "https://components.omron.com/sites/default/files/datasheet_pdf/B032-E1.pdf",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "hammond_drawing",
+    "url": "https://www.hammfg.com/files/parts/pdf/1591XXEGY.pdf",
+    "final_url": "https://www.hammfg.com/files/parts/pdf/1591XXEGY.pdf",
+    "file": "hammond_drawing.pdf",
+    "bytes": 306472,
+    "sha256": "34512a07b45cf312808c4b9ec212d9e54e42512d0c984e5698fd8967ab857be3",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "lapp_dimensions",
+    "url": "https://lappespana.lappgroup.com/productos/catalogo-online/prensaestopas/prensaestopas-metricos-skintop-de-poliamida/estandar/skintop-st-m.html",
+    "final_url": "https://lappespana.lappgroup.com/productos/catalogo-online/prensaestopas/prensaestopas-metricos-skintop-de-poliamida/estandar/skintop-st-m.html",
+    "file": "lapp_dimensions.json",
+    "bytes": 416136,
+    "sha256": "3e9c4de78c7d6c9662279d8cf5fa4ef08d433f3410b53f8ff689c74a8623b481",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "scs_6061",
+    "url": "https://sendcutsend.com/materials/6061-aluminum/",
+    "final_url": "https://sendcutsend.com/materials/6061-aluminum/",
+    "file": "scs_6061.json",
+    "bytes": 574306,
+    "sha256": "1207e9a0f68da4be334c3b342dd05fb0382cc553509073e09913f8b68df5a897",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "scs_5052",
+    "url": "https://sendcutsend.com/materials/5052-aluminum/",
+    "final_url": "https://sendcutsend.com/materials/5052-aluminum/",
+    "file": "scs_5052.json",
+    "bytes": 611697,
+    "sha256": "f2dc39862dd0c46703f1d28834fc2449e1cbfee7516a36a713ec19b49846f053",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "shoulder_catalog",
+    "url": "https://www.mcmaster.com/products/low-profile-shoulder-bolts/",
+    "final_url": "https://www.mcmaster.com/products/low-profile-shoulder-bolts/",
+    "file": "shoulder_catalog.json",
+    "bytes": 156626,
+    "sha256": "e22aa5ca6201f5cd7ec10d30688ac82b631f38ca46ff0a6ba94b51496c5c0f9c",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  }
+]

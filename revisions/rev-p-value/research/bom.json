@@ -10,7 +10,7 @@
     "pack_price_usd": 15.58,
     "url": "https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm",
     "link_type": "Exact product",
-    "notes": "6mm D output; 1.35Nm rated, 1.6A stall. Encoder unused by manual controls."
+    "notes": "6mm D output; 1.35Nm rated, 1.6A stall. Encoder unused by manual controls. Manufacturer drawing archived: 7mm eccentricity, 26.5mm gearbox, 47mm rear body/encoder, 12mm-dia x6mm boss, 21.5+/-0.5mm output and 12mm D-flat. P3 corrects boss/flat. Rear connector and cable routing still need space."
   },
   {
     "id": "D02",
@@ -231,7 +231,7 @@
     "pack_price_usd": "",
     "url": "https://www.grainger.com/product/NVENT-CADDY-Pipe-Clamp-Swivel-Loop-1RVC2",
     "link_type": "Exact product",
-    "notes": "BUY/FIT FIRST. Tube OD27.375mm is within range. Manufacturer discontinued; distributor stock not confirmed. 3/8in boss height and thread depth not published. CAD assumes 35mm radius. P2 shows the factory-welded nut connection schematically; it is not vendor CAD or an instruction to fabricate/weld a clamp. Verify before full plate order."
+    "notes": "HOLD / replace discontinued selection. Keep a stock split pipe clamp; no custom precision clamp is required. 26-28mm size covers the inferred 27.375mm housing. Existing CAD boss offset35mm and depth are assumptions. Match the adapter to a purchasable clamp with known mounting connection; verify grip on painted housing during assembly. Fischer79443 is a documented dimensional candidate, not a selected US purchase substitute."
   },
   {
     "id": "C02",
@@ -244,7 +244,7 @@
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/hex-head-screws/thread-size~3-8-16/",
     "link_type": "Size selector",
-    "notes": "Select 5/8in under-head length. Assumed 12.7mm boss engagement; check bottoming. This length is conditional on actual clamp."
+    "notes": "HOLD with C01. Existing 3/8-16 x5/8 bolt is conditional on selected clamp thread and usable depth; do not carry it into an M8/M10 substitute."
   },
   {
     "id": "F01",
@@ -270,7 +270,7 @@
     "pack_price_usd": "",
     "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length/",
     "link_type": "Exact product",
-    "notes": "Bearing posts. ISO4762 envelope; stock zinc hardware, service indoors."
+    "notes": "Bearing posts. ISO4762 envelope; stock zinc hardware, service indoors. AUDIT: 5.825mm nominal insertion versus about5.9mm cylindrical thread span in supplier STEP leaves negligible full-thread reserve. Verify blind-hole bottom/runout or select shorter bolts before release; CAD contact alone does not qualify bottoming."
   },
   {
     "id": "F16",
@@ -319,8 +319,8 @@
     "sku": "2800-0004-0025",
     "pack_size": 25,
     "packs": 1,
-    "pack_price_usd": "",
-    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-25mm-length/",
+    "pack_price_usd": 4.19,
+    "url": "https://www.servocity.com/2800-series-zinc-plated-steel-socket-head-screw-m4-x-0-7mm-25mm-length-25-pack/",
     "link_type": "Exact product",
     "notes": "Moving rib joints. ISO4762 envelope; stock zinc hardware, service indoors."
   },
@@ -413,7 +413,7 @@
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/locknuts/thread-size~m5/",
     "link_type": "Size selector",
-    "notes": "Check nylon engagement on 6mm thread with1mm washer. Do not substitute tall nut."
+    "notes": "HOLD: 6mm pivot thread minus1mm washer minus5mm nut leaves zero nominal protrusion. Locking engagement/tolerances not established; revise retention stack before fabrication release."
   },
   {
     "id": "F35",
@@ -424,7 +424,7 @@
     "pack_size": 1,
     "packs": 1,
     "pack_price_usd": "",
-    "url": "https://www.henkel-adhesives.com/us/en/product/threadlockers/loctite_222.html",
+    "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-222/BP000340/variation/555339.html",
     "link_type": "Manufacturer / distributor locator",
     "notes": "For metal anchor/stop nuts and applicable screws only; keep off polymer bushings/tire. Buy small bottle; consult stock part torque limits."
   },
@@ -439,7 +439,7 @@
     "pack_price_usd": 7.5,
     "url": "https://www.adafruit.com/product/3190",
     "link_type": "Exact product",
-    "notes": "Manual circuit from controls/CONTROL_SPEC.md; 12V motor supply."
+    "notes": "Manual circuit from controls/CONTROL_SPEC.md; 12V motor supply. HOLD for complete motor protection: stock approximately2A driver current limit exceeds1.6A motor stall. Driver thermal/overcurrent protection and2A fuse do not provide a latched motor-jam cutoff. Manual circuit has no timeout."
   },
   {
     "id": "E02",
@@ -595,7 +595,7 @@
     "pack_price_usd": "",
     "url": "https://www.hammfg.com/part/1591XXEGY",
     "link_type": "Manufacturer / distributor locator",
-    "notes": "193x113x58mm stock box; mount in shade at reachable height. Drill buttons/glands after PCB layout. Not modeled in moving enclosure."
+    "notes": "193x113x58mm stock box; mount in shade at reachable height. Drill buttons/glands after PCB layout. Not modeled in moving enclosure. Manufacturer drawing: assembled enclosure193.41 x113.41 x61mm;58.25mm is body alone. Max PCB185 x89mm. Board/component layout not yet modeled."
   },
   {
     "id": "E14",
@@ -608,7 +608,7 @@
     "pack_price_usd": "",
     "url": "https://www.adafruit.com/product/1609",
     "link_type": "Exact product",
-    "notes": "Permanent soldered wiring and isolated mounting; no solderless breadboard."
+    "notes": "Permanent soldered wiring and isolated mounting; no solderless breadboard. Listed out of stock in2026-10-14 audit; source same board elsewhere or document a replacement before ordering."
   },
   {
     "id": "E15",
@@ -686,7 +686,7 @@
     "pack_price_usd": "",
     "url": "https://www.adafruit.com/product/2137",
     "link_type": "Exact product",
-    "notes": "Matches prototype board0.1in grid. Check wire capacity and installed insulation clearance; motor driver already has power/output terminals."
+    "notes": "26-20AWG wire range; 2.54mm board pitch. DO NOT insert16AWG fuse-holder leads. Use a correctly sized insulated solder/crimp transition to22AWG; junction selection/layout still required."
   },
   {
     "id": "E21",
@@ -699,7 +699,7 @@
     "pack_price_usd": 1.5,
     "url": "https://www.adafruit.com/product/5248",
     "link_type": "Exact product",
-    "notes": "Eight mounting sets total; use the mounting holes provided on each board and keep spare sets.4mm screws; spacer height is not specified in the listing. Dry-lay boards in the stock controller box; verify stud reach, hole fit and solder-lead clearance. No380-piece assortment needed."
+    "notes": "Eight mounting sets total; use the mounting holes provided on each board and keep spare sets.4mm screws; spacer height is not specified in the listing. Dry-lay boards in the stock controller box; verify stud reach, hole fit and solder-lead clearance. No380-piece assortment needed. Not a verified mounting stack until spacer height and board hole/stud fit are established."
   },
   {
     "id": "E20",

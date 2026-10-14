@@ -2,7 +2,15 @@
 
 This is a circuit and implementation specification. Device firmware has not been implemented, compiled or flashed. The Home Assistant YAML is an automation template and cannot directly operate a bare motor.
 
-## Manual version (complete logical circuit)
+## Motor-protection gap found in supplier audit — 2026-10-14
+
+This specification is not a complete protected controller. The selected motor drawing gives1.6A stall current; the stock Adafruit3190 DRV8871 limit is approximately2A. That setting does not stop a stalled motor. The2A fuse protects wiring, and driver thermal shutdown protects the driver, not the motor winding. Reducing the driver current setting alone would still not provide a latched stop or detect roller slip. A current/time cutoff must be implemented and tested, including startup allowance, reversal, sensor fault and reset behavior. Until then the manual circuit below does not meet the original motor-protection requirement.
+
+Adafruit2137 terminal blocks accept26–20AWG. The FHAC fuse holder has16AWG leads; provide properly sized insulated junctions to the22AWG wiring instead of forcing those leads into the blocks.
+
+Sources: [motor and manufacturer drawing](https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm), [driver guide](https://learn.adafruit.com/adafruit-drv8871-brushed-dc-motor-driver-breakout/overview), [TI datasheet](https://www.ti.com/lit/ds/symlink/drv8871.pdf).
+
+## Manual version (logical direction/endpoint circuit only)
 
 Use one DRV8871 breakout. Its OUT1 and OUT2 go to the two motor leads. Swap the motor leads once during commissioning if the Open button drives closed.
 

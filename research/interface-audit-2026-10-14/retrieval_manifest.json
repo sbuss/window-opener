@@ -1,0 +1,652 @@
+[
+  {
+    "id": "D01",
+    "url": "https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "D02",
+    "url": "https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924",
+    "final_url": "https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924",
+    "file": "D02.json",
+    "bytes": 1823266,
+    "sha256": "36bb7001eb06f4cec45d92d8e0e7e21292fd7d0e7671c1e74bf5c8d3496063a6",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D03",
+    "url": "https://andymark.com/products/hd-nubs?variant=44493442973868",
+    "final_url": "https://andymark.com/products/hd-nubs?variant=44493442973868",
+    "file": "D03.json",
+    "bytes": 903452,
+    "sha256": "c8714f2875fa213388746dc223121595412318e705b322fcdbd93a3591a5b5fd",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D04",
+    "url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+    "final_url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+    "file": "D04.json",
+    "bytes": 377314,
+    "sha256": "d5bb3da3e1583084e84e8551a282198dfd2324c61d33398350b7334a27650252",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D05",
+    "url": "https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/",
+    "final_url": "https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/",
+    "file": "D05.json",
+    "bytes": 382724,
+    "sha256": "685f346982df6f924e834b32a828459240ebf4ee97e7fa795c52ac6aca6bec76",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D06",
+    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/",
+    "final_url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/",
+    "file": "D06.json",
+    "bytes": 554328,
+    "sha256": "8d634bf82efd299b3424afb2e485e8948ade267dcc2dc2de768d335812ac4e53",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D07",
+    "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/",
+    "final_url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/",
+    "file": "D07.json",
+    "bytes": 329672,
+    "sha256": "5eb015dcfac36dbc327fa4b89959d57619bb570af567455ce2b91687412660b1",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D08",
+    "url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-6mm-id-x-19mm-od-9mm-length/",
+    "final_url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-6mm-id-x-19mm-od-9mm-length/",
+    "file": "D08.json",
+    "bytes": 312845,
+    "sha256": "39609a8083ebb9cdd32a7f6b95c7f1f90d730f3fc3f3d1c04dcc370f0d4997de",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D09",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+    "file": "D09.json",
+    "bytes": 376642,
+    "sha256": "109f9f014ee6478fe53ac4d78c3354f20d3ed6e17599c296eb5ec9f6c814f452",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "D10",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
+    "file": "D10.json",
+    "bytes": 380144,
+    "sha256": "62fec78cb10482deafcc0a06c9f3242c2af00b5b1494b8e25dbfcaaf473c5b22",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P01",
+    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/",
+    "file": "P01.json",
+    "bytes": 354406,
+    "sha256": "bc60f4c5dafc60bbad6f6e2b027222834bd78f7ee71ef874df2e596b5e087bdf",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P02",
+    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+    "file": "P02.json",
+    "bytes": 352688,
+    "sha256": "61b35bfb7cfade93c0287b83bc05054682cea20980129dbfa3fee83aa87039ad",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P05",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-8mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-8mm-length-4-pack/",
+    "file": "P05.json",
+    "bytes": 384938,
+    "sha256": "9991ff3d08717d8c59206ca8a03f11a34ed48cddc64adfb12677e334a613e7de",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P06",
+    "url": "https://www.servocity.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-50mm-thickness-12-pack/",
+    "final_url": "https://www.servocity.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-50mm-thickness-12-pack/",
+    "file": "P06.json",
+    "bytes": 460704,
+    "sha256": "5661de99b94b42716be11bd39ffe3ea0db0096765ac49f3518ab00ce4dbdc810",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P07",
+    "url": "https://www.mcmaster.com/90323A338/",
+    "final_url": "https://www.mcmaster.com/90323A338/",
+    "file": "P07.json",
+    "bytes": 156626,
+    "sha256": "b4d60cb853b25332e0a7479afd47ef36245f3b4fec6d91a4dd25d9a7f2ee99ec",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P08",
+    "url": "https://www.igus.com/iglide-ibh/flange-bearings/product-details/iglide-q-m",
+    "final_url": "https://www.igus.com/iglide-ibh/flange-bearings/product-details/iglide-q-m",
+    "file": "P08.json",
+    "bytes": 672730,
+    "sha256": "7c4f42312ae2fc84d174eb7e5fc6b7581408ee27b58f2f1790ecdbb37a5e7aa6",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "P09",
+    "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
+    "final_url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
+    "file": "P09.json",
+    "bytes": 309187,
+    "sha256": "ea572ca735bc6a31527e10671e84708a603deb21dc5a4c4678321d2195400f2d",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "C01",
+    "url": "https://www.grainger.com/product/NVENT-CADDY-Pipe-Clamp-Swivel-Loop-1RVC2",
+    "final_url": "https://www.grainger.com/product/NVENT-CADDY-Pipe-Clamp-Swivel-Loop-1RVC2",
+    "file": "C01.json",
+    "bytes": 18271,
+    "sha256": "6d8157fc5d155d968ae455fe6984ff35402b24aa4ba4ddaf57c0c41b5fbf0970",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "C02",
+    "url": "https://www.mcmaster.com/hex-head-screws/thread-size~3-8-16/",
+    "final_url": "https://www.mcmaster.com/hex-head-screws/thread-size~3-8-16/",
+    "file": "C02.json",
+    "bytes": 156626,
+    "sha256": "0658cd44773dd09df07c15db1e3fe2b3c1a7731aaae1be4a570e388a81cc904d",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F01",
+    "url": "https://www.servocity.com/6-32-x-1-25-1-1-4-zinc-plated-socket-head-machine-screw/",
+    "final_url": "https://www.servocity.com/6-32-x-1-25-1-1-4-zinc-plated-socket-head-machine-screw/",
+    "file": "F01.json",
+    "bytes": 325531,
+    "sha256": "210321c74493d785f47fd6c202c27a9b6507f9eb3c76f1c67f6003f50f3d632b",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F12",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length/",
+    "final_url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length/",
+    "file": "F12.json",
+    "bytes": 311996,
+    "sha256": "589f069c7b61a5998ff37ff83103f014d43ef86c94eae1e1508306bd72ebec55",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F16",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-16mm-length/",
+    "final_url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-16mm-length/",
+    "file": "F16.json",
+    "bytes": 311996,
+    "sha256": "07f09e541ab8d175c22d14188f6e8889296883100552a18677ebb9d4e6f424db",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F18",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-18mm-length-25-pack/",
+    "final_url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-18mm-length-25-pack/",
+    "file": "F18.json",
+    "bytes": 326223,
+    "sha256": "da3dc361bd51ad6ca61d95ef7be22c159ee09af1e312ad8e2e5ebb2bc2dc111c",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F20",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
+    "final_url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
+    "file": "F20.json",
+    "bytes": 325145,
+    "sha256": "a454ff8ba6a10faeb96952a66fe9749cb788b04ea0d91413ef2028cb70e8ab1a",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F25",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-25mm-length/",
+    "status": "fetch_failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "B25",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "final_url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "file": "B25.json",
+    "bytes": 156626,
+    "sha256": "96e2e0df2c808a1d53cbe5a42fa54703dcaecf841a0c6c50bbc190ea8e5511cf",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "B16",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "final_url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "file": "B16.json",
+    "bytes": 156626,
+    "sha256": "f3c46bc732fcd26d36c9cbbc0379f5ced221125f748c1bc8a61e4bff5da1994f",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F30",
+    "url": "https://www.mcmaster.com/90592A090/",
+    "final_url": "https://www.mcmaster.com/90592A090/",
+    "file": "F30.json",
+    "bytes": 156626,
+    "sha256": "f3744f3ea673b785a72a50484afa00e4c19cca3df991e027baf2ce97c5834e98",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F31",
+    "url": "https://www.mcmaster.com/91116A130/",
+    "final_url": "https://www.mcmaster.com/91116A130/",
+    "file": "F31.json",
+    "bytes": 156626,
+    "sha256": "36bc104466d1177841134a389e79170b88887fcc919192290c72b46ec7b36af4",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F32",
+    "url": "https://www.mcmaster.com/washers/for-screw-size~m4/",
+    "final_url": "https://www.mcmaster.com/products/washers/screw-size~m4/",
+    "file": "F32.json",
+    "bytes": 156626,
+    "sha256": "314fdd245effef2dd655c8753a1ac196e1d0b9283f8984977faa7edaf3d8fca2",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F33",
+    "url": "https://www.mcmaster.com/washers/for-screw-size~m5/",
+    "final_url": "https://www.mcmaster.com/products/washers/screw-size~m5/",
+    "file": "F33.json",
+    "bytes": 156625,
+    "sha256": "97f8e9d84f32e08f73b066a642bcd5bdad4b026c4545176df1a98392eeb1b387",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F34",
+    "url": "https://www.mcmaster.com/locknuts/thread-size~m5/",
+    "final_url": "https://www.mcmaster.com/locknuts/thread-size~m5/",
+    "file": "F34.json",
+    "bytes": 156626,
+    "sha256": "12f48ad038f6ac8c5a0d2fe158e8eeef1cf86f77cf6efdba14ce3946192a177a",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "F35",
+    "url": "https://www.henkel-adhesives.com/us/en/product/threadlockers/loctite_222.html",
+    "status": "fetch_failed",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "E01",
+    "url": "https://www.adafruit.com/product/3190",
+    "final_url": "https://www.adafruit.com/product/3190",
+    "file": "E01.json",
+    "bytes": 97438,
+    "sha256": "082a0303b3ea4066fd75819e511c0d43b885583329c79614340af7d666d7458b",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E02",
+    "url": "https://www.adafruit.com/product/4739",
+    "final_url": "https://www.adafruit.com/product/4739",
+    "file": "E02.json",
+    "bytes": 88423,
+    "sha256": "715310c9f0e331db767025e35c964c56f9ac0d006ea7f0cddb1e6e2164dde2b7",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E03",
+    "url": "https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/SS-01GL2/369849",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E04",
+    "url": "https://www.adafruit.com/product/1505",
+    "final_url": "https://www.adafruit.com/product/1505",
+    "file": "E04.json",
+    "bytes": 81696,
+    "sha256": "b09b4c6ccf9f2af8159ce708f00c1fec4fa6fd88f686b04dbbc7ca6f678a3ac1",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E05",
+    "url": "https://www.adafruit.com/product/352",
+    "final_url": "https://www.adafruit.com/product/352",
+    "file": "E05.json",
+    "bytes": 92544,
+    "sha256": "91679691a7fa1b72aeaef44314c6b15f050fb5e789e042f0bb56bfd6b64aa050",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E06",
+    "url": "https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E07",
+    "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0287002-U/3996893",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E08",
+    "url": "https://www.digikey.com/en/products/detail/c-k/7101SYZQE/25966",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E09",
+    "url": "https://www.adafruit.com/product/368",
+    "final_url": "https://www.adafruit.com/product/368",
+    "file": "E09.json",
+    "bytes": 78968,
+    "sha256": "5b2ba663e7ed6c7544f26526a09d41ab5e0c8edb390f8e9460c1131dd92ce977",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E10",
+    "url": "https://www.digikey.com/en/products?keywords=CF14JT1K00",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E11",
+    "url": "https://www.adafruit.com/product/753",
+    "final_url": "https://www.adafruit.com/product/753",
+    "file": "E11.json",
+    "bytes": 84852,
+    "sha256": "fc3554854da1b54f0c26e443271353d9fc63daeb94e42e9a3e227c24b38815e8",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E12",
+    "url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FR1E471/2433553",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E13",
+    "url": "https://www.hammfg.com/part/1591XXEGY",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E14",
+    "url": "https://www.adafruit.com/product/1609",
+    "final_url": "https://www.adafruit.com/product/1609",
+    "file": "E14.json",
+    "bytes": 97103,
+    "sha256": "6991c0d8dc59a70329ed13bcff3c8ddf002fff203aa21b5a4fde0d71ed6ce782",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E15",
+    "url": "https://www.digikey.com/en/products?keywords=53010000",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E22",
+    "url": "https://www.digikey.com/en/products?keywords=53119100",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E16",
+    "url": "https://www.alphawire.com/products/cable/alpha-essentials/communication-and-control-cable/1172c/",
+    "final_url": "https://www.alphawire.com/products/cable/alpha-essentials/communication-and-control-cable/1172c",
+    "file": "E16.json",
+    "bytes": 111129,
+    "sha256": "1e24b1287ec8636541536ae25cc384d73545d6a66d7e7d6f19f4bb8c472092fc",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E17",
+    "url": "https://www.adafruit.com/product/2976",
+    "final_url": "https://www.adafruit.com/product/2976",
+    "file": "E17.json",
+    "bytes": 77104,
+    "sha256": "c49b47cbd47124c391124522c61b412fd2338a1d14d021a27b51ce0154b9a423",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E18",
+    "url": "https://www.adafruit.com/product/1649",
+    "final_url": "https://www.adafruit.com/product/1649",
+    "file": "E18.json",
+    "bytes": 78674,
+    "sha256": "ad76bd04224295f3a516f00ec333c5e33fb59578ff17461edd1e891518fb3188",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E19",
+    "url": "https://www.adafruit.com/product/2137",
+    "final_url": "https://www.adafruit.com/product/2137",
+    "file": "E19.json",
+    "bytes": 90014,
+    "sha256": "43ce9ef0110df27b28002fb7e680d9aaa438280a318d0697da31df9161703017",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E21",
+    "url": "https://www.adafruit.com/product/5248",
+    "final_url": "https://www.adafruit.com/product/5248",
+    "file": "E21.json",
+    "bytes": 84988,
+    "sha256": "8f4c0a1799a67161850ac512ef8cc6eccaa6ecb73355c1168fc4f233aebe1a53",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "E20",
+    "url": "https://www.mcmaster.com/slotted-angle-brackets/",
+    "final_url": "https://www.mcmaster.com/slotted-angle-brackets/",
+    "file": "E20.json",
+    "bytes": 156626,
+    "sha256": "e9072adf907afd81a25e16a3c2ebe6f684ea58ab87c709f089b0d875ddae9483",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "S01",
+    "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html",
+    "final_url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html",
+    "file": "S01.json",
+    "bytes": 1002483,
+    "sha256": "8611aec829c2ccaf832a6be9f7309576e42ff141660e910118127e52f549fb58",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "S02",
+    "url": "https://www.adafruit.com/product/904",
+    "final_url": "https://www.adafruit.com/product/904",
+    "file": "S02.json",
+    "bytes": 102828,
+    "sha256": "f21e7e889613bf2fb9f4cd29325e4ae0a4802ff2a838207a851265578d035396",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "S03",
+    "url": "https://www.adafruit.com/product/5776",
+    "final_url": "https://www.adafruit.com/product/5776",
+    "file": "S03.json",
+    "bytes": 97643,
+    "sha256": "bd5baf0ac3b6af775926afc6394b4eb7597158fc359035a6e8c3690feef0f572",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "S04",
+    "url": "https://www.digikey.com/en/products?keywords=1N5819",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "S05",
+    "url": "https://www.digikey.com/en/products?keywords=CF14JT10K0",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "T01",
+    "url": "https://www.mcmaster.com/hand-reamers/",
+    "final_url": "https://www.mcmaster.com/products/hand-reamers/",
+    "file": "T01.json",
+    "bytes": 156626,
+    "sha256": "25948077b42bb09468b5472aaaa65bb6357de9b4874770a1b9226ecf863ccd7d",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "V01",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-6mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-6mm-length-4-pack/",
+    "file": "V01.json",
+    "bytes": 380144,
+    "sha256": "2ce95c64e26def96e99d288e203e290bf9928bad4dccbafd888e5380a4329e45",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "V02",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-11mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-11mm-length-4-pack/",
+    "file": "V02.json",
+    "bytes": 380180,
+    "sha256": "e53f9a83e44e9d40f71d763b58fec3dde918cf035ab395b001a90bf9722eb210",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "V03",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
+    "final_url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
+    "file": "V03.json",
+    "bytes": 380144,
+    "sha256": "43dfb43c7da854f8410262c2c43b3c8698530ad1b91fb45467247a9bcf6f4009",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "B20",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "final_url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "file": "B20.json",
+    "bytes": 156626,
+    "sha256": "31f9adeae93984b0175c16fba97e1724ff2c918bc03204526b0f7c4852bb92cb",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "B30",
+    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "final_url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
+    "file": "B30.json",
+    "bytes": 156626,
+    "sha256": "c1ce803f41a74feb4d8608ea063126a9fcde5b382aa799447e3bf5f3e787a77f",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "motor_drawing",
+    "url": "https://cdn.robotshop.com/rbm/a00a7635-653b-4220-aac9-b0c23c5c5e2c/0/0c61ab0d-4d78-4637-b7e9-8c2fee779b8a/927ed203_37SG-3530-EN.pdf",
+    "status": "fetch_failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "drv8871_datasheet",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+    "final_url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+    "file": "drv8871_datasheet.pdf",
+    "bytes": 1582709,
+    "sha256": "09de551aa0c6d090fd14b000634cfd894d782a050eed13110fe2eb10f1b548bf",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "fischer_79443",
+    "url": "https://www.fischer.hk/en-hk/products/installation-systems/pipe-clamps/two-screw-pipe-clamps/pipe-clamp-frs-plus/79443-frs-plus-25-30",
+    "final_url": "https://www.fischer.hk/en-hk/products/installation-systems/pipe-clamps/two-screw-pipe-clamps/pipe-clamp-frs-plus/79443-frs-plus-25-30",
+    "file": "fischer_79443.json",
+    "bytes": 129879,
+    "sha256": "fc511239736f1c35beddef571e795c4b9db6595698e41b32471926f668ef496e",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "suncor_u_bolt",
+    "url": "https://suncorstainless.com/wp-content/imported/S0350-0_Stainless%20Steel%20U-Bolt%20Standard.pdf",
+    "final_url": "https://suncorstainless.com/wp-content/imported/S0350-0_Stainless%20Steel%20U-Bolt%20Standard.pdf",
+    "file": "suncor_u_bolt.pdf",
+    "bytes": 244801,
+    "sha256": "edfa877c7ed560f84c8ce589d5dbb99e87a394dfa68353043302ed2a12e512ab",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  },
+  {
+    "id": "caddy_454005",
+    "url": "https://www.nvent.com/en-us/caddy/products/efs454005",
+    "final_url": "https://www.nvent.com/en-us/caddy/products/efs454005",
+    "file": "caddy_454005.json",
+    "bytes": 270146,
+    "sha256": "b645b00e808b5620f07ec0f60ad9bda287d50114d7a80db333812e9aa323bc5e",
+    "status": "retrieved",
+    "note": "Retrieval alone is not specification or stock verification."
+  }
+]

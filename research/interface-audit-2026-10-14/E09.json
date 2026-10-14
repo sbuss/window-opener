@@ -1,0 +1,528 @@
+{
+  "requested_url": "https://www.adafruit.com/product/368",
+  "final_url": "https://www.adafruit.com/product/368",
+  "retrieved_utc": "2026-10-14T22:03:23.706535+00:00",
+  "links": [
+    {
+      "text": "turn UP the TERROR!",
+      "url": "https://www.adafruit.com/explore/halloween-2026"
+    },
+    {
+      "text": "Shop",
+      "url": "https://www.adafruit.com/"
+    },
+    {
+      "text": "Learn",
+      "url": "https://learn.adafruit.com/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://blog.adafruit.com/"
+    },
+    {
+      "text": "Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "IO",
+      "url": "https://io.adafruit.com/"
+    },
+    {
+      "text": "LIVE!",
+      "url": "https://www.youtube.com/adafruit/live"
+    },
+    {
+      "text": "AdaBox",
+      "url": "https://www.adafruit.com/adabox"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Create Account",
+      "url": "https://accounts.adafruit.com/users/sign_up/"
+    },
+    {
+      "text": "New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "All Categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.adafruit.com/support"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Products",
+      "url": "https://www.adafruit.com/product/368#adafruit-header"
+    },
+    {
+      "text": "view all  categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "CircuitPython",
+      "url": "https://www.adafruit.com/category/956"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "STEMMA / STEMMA QT",
+      "url": "https://www.adafruit.com/category/1005"
+    },
+    {
+      "text": "LCDs & Displays",
+      "url": "https://www.adafruit.com/category/63"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "RP2040 / Pico",
+      "url": "https://www.adafruit.com/category/875"
+    },
+    {
+      "text": "Accessories",
+      "url": "https://www.adafruit.com/category/234"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.adafruit.com/category/889"
+    },
+    {
+      "text": "Books",
+      "url": "https://www.adafruit.com/category/40"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Cables",
+      "url": "https://www.adafruit.com/category/33"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Development Boards",
+      "url": "https://www.adafruit.com/category/851"
+    },
+    {
+      "text": "E-Ink / ThinkInk",
+      "url": "https://www.adafruit.com/category/150"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Kits & Projects",
+      "url": "https://www.adafruit.com/category/203"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "Mechanical Keyboards",
+      "url": "https://www.adafruit.com/category/1020"
+    },
+    {
+      "text": "Neopixels",
+      "url": "https://www.adafruit.com/category/168"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Prototyping",
+      "url": "https://www.adafruit.com/category/82"
+    },
+    {
+      "text": "Robotics & CNC",
+      "url": "https://www.adafruit.com/category/227"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Wearables",
+      "url": "https://www.adafruit.com/category/65"
+    },
+    {
+      "text": "Wireless",
+      "url": "https://www.adafruit.com/category/112"
+    },
+    {
+      "text": "Clearance Sale",
+      "url": "https://www.adafruit.com/category/1025"
+    },
+    {
+      "text": "view all  New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $8.95",
+      "url": "https://www.adafruit.com/product/6526"
+    },
+    {
+      "text": "NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6527"
+    },
+    {
+      "text": "Adafruit TCS3448 14-Channel Light / Color Sensor Breakout \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6525"
+    },
+    {
+      "text": "Adafruit TSL2585 Digital UVA and Ambient Light Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $7.50",
+      "url": "https://www.adafruit.com/product/6524"
+    },
+    {
+      "text": "view all  Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6407"
+    },
+    {
+      "text": "Adafruit STSPIN220 Stepper Motor Driver Breakout Board \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $6.50",
+      "url": "https://www.adafruit.com/product/6353"
+    },
+    {
+      "text": "Adafruit TPS61169 Constant Current Boost Converter for LEDs \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $4.50",
+      "url": "https://www.adafruit.com/product/6354"
+    },
+    {
+      "text": "Adafruit Sparkle Motion Stick + Enclosure Kit \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6333"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "What's New",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Connectors & Adapters",
+      "url": "https://www.adafruit.com/category/267"
+    },
+    {
+      "text": "DC",
+      "url": "https://www.adafruit.com/category/557"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/neopixel-crystal-chandelier-with-circuitpython-animations-and-speed-control"
+    },
+    {
+      "text": "Neopixel Crystal Chandelier with CircuitPython Animations and Speed Control",
+      "url": "https://learn.adafruit.com/neopixel-crystal-chandelier-with-circuitpython-animations-and-speed-control"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/led-matrix-sports-scoreboard"
+    },
+    {
+      "text": "LED Matrix Sports Scoreboard",
+      "url": "https://learn.adafruit.com/led-matrix-sports-scoreboard"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/star-trek-lcars-display"
+    },
+    {
+      "text": "Star Trek LCARS Display",
+      "url": "https://learn.adafruit.com/star-trek-lcars-display"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/robotic-ai-bear-using-chatgpt"
+    },
+    {
+      "text": "Robotic AI Bear using ChatGPT",
+      "url": "https://learn.adafruit.com/robotic-ai-bear-using-chatgpt"
+    },
+    {
+      "text": "See All Guides",
+      "url": "https://learn.adafruit.com/products/368/guides"
+    },
+    {
+      "text": "2.1mm DC Barrel Jack to 1st Generation MagSafe Adapter",
+      "url": "https://www.adafruit.com/product/3546"
+    },
+    {
+      "text": "12V DC 1000mA (1A) regulated switching power adapter - UL listed",
+      "url": "https://www.adafruit.com/product/798"
+    },
+    {
+      "text": "Electric Heating Pad - 10cm x 5cm",
+      "url": "https://www.adafruit.com/product/1481"
+    },
+    {
+      "text": "Mini Push-Pull Solenoid - 5V",
+      "url": "https://www.adafruit.com/product/2776"
+    },
+    {
+      "text": "32x32 RGB LED Matrix Panel - 5mm Pitch",
+      "url": "https://www.adafruit.com/product/2026"
+    },
+    {
+      "text": "32x32 RGB LED Matrix Panel - 6mm pitch",
+      "url": "https://www.adafruit.com/product/1484"
+    },
+    {
+      "text": "64x32 RGB LED Matrix - 6mm pitch",
+      "url": "https://www.adafruit.com/product/2276"
+    },
+    {
+      "text": "Adafruit NeoPixel Digital RGB LED Strip - White 60 LED - WHITE - 4m - WHITE - 4m",
+      "url": "https://www.adafruit.com/product/1138"
+    },
+    {
+      "text": "Adafruit NeoPixel Digital RGB LED Strip - White 30 LED - 5m - 5m",
+      "url": "https://www.adafruit.com/product/1376"
+    },
+    {
+      "text": "3.8 / 1.3mm or 3.5 / 1.1mm to 5.5 / 2.1mm DC Jack Adapter Cable",
+      "url": "https://www.adafruit.com/product/2788"
+    },
+    {
+      "text": "5.5 / 2.1mm Barrel Connector - DC Power Plug",
+      "url": "https://www.adafruit.com/product/3310"
+    },
+    {
+      "text": "Adafruit DC Power BFF Add-On for QT Py",
+      "url": "https://www.adafruit.com/product/5882"
+    },
+    {
+      "text": "DigiKey Electronics \n\t\t\t\t\t United States",
+      "url": "http://www.digikey.com/en/supplier-centers/a/adafruit?WT.z_link_source=Supplier%2520Index"
+    },
+    {
+      "text": "Mouser Electronics \n\t\t\t\t\t United States",
+      "url": "https://www.mouser.com/manufacturer/adafruit/"
+    },
+    {
+      "text": "Jameco \n\t\t\t\t\t United States",
+      "url": "http://www.jameco.com/"
+    },
+    {
+      "text": "NTREX, Inc.- Devicemart \n\t\t\t\t\t South Korea",
+      "url": "http://www.devicemart.co.kr/"
+    },
+    {
+      "text": "Distributors page",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Description",
+      "url": "https://www.adafruit.com/product/368#description"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://www.adafruit.com/product/368#technical-details"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.adafruit.com/contact_us"
+    },
+    {
+      "text": "Tech Support Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.adafruit.com/faq"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "Freebies",
+      "url": "https://www.adafruit.com/free"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://www.adafruit.com/terms_of_service"
+    },
+    {
+      "text": "Privacy & Legal",
+      "url": "https://www.adafruit.com/privacy"
+    },
+    {
+      "text": "Website Accessibility",
+      "url": "https://www.adafruit.com/accessibility"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "Press",
+      "url": "https://www.adafruit.com/press"
+    },
+    {
+      "text": "Educators",
+      "url": "https://www.adafruit.com/educators"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://jobs.adafruit.com"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "R. Buckminster Fuller",
+      "url": "http://en.wikipedia.org/wiki/Buckminster_Fuller"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.instagram.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://fosstodon.org/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.facebook.com/adafruitindustries"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://github.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.tiktok.com/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafruit.tumblr.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.threads.net/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafru.it/discord"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/adafruit.com"
+    },
+    {
+      "text": "A Minority and Woman-owned Business Enterprise (M/WBE)",
+      "url": "https://www.adafruit.com/about"
+    }
+  ],
+  "text": "Female DC Power adapter - 2.1mm jack to screw terminal block : Adafruit Industries, Unique & fun DIY electronics and kits \u23f0 The Halloween countdown has begun \ud83c\udf83\ud83d\udc7b\ud83d\udc0d Are you ready to turn UP the TERROR! ? Skip Navigation Shop Learn Blog Forums IO LIVE! AdaBox Sign In Shopping cart, 0 items. toggle menu Search Shopping cart, 0 items. Sign In | Create Account New Products Featured Products Gift Ideas Circuit Playground Feather Raspberry Pi Arduino LEDs All Categories Support Shipping & Returns About Us Products Products navigation Shop Categories view all categories Arduino CircuitPython Circuit Playground Feather STEMMA / STEMMA QT LCDs & Displays Raspberry Pi RP2040 / Pico Accessories Batteries Books Breakout Boards Cables Components & Parts Development Boards E-Ink / ThinkInk Gift Certificates Kits & Projects LEDs Mechanical Keyboards Neopixels Power Prototyping Robotics & CNC Sensors Tools Wearables Wireless Clearance Sale New Products view all New Products NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers $8.95 NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers $9.95 Adafruit TCS3448 14-Channel Light / Color Sensor Breakout $19.95 Adafruit TSL2585 Digital UVA and Ambient Light Sensor $7.50 Featured Products view all Featured Products Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor $9.95 Adafruit STSPIN220 Stepper Motor Driver Breakout Board $6.50 Adafruit TPS61169 Constant Current Boost Converter for LEDs $4.50 Adafruit Sparkle Motion Stick + Enclosure Kit $19.95 Gift Ideas What's New Search Power / Connectors & Adapters / DC / Female DC Power adapter - 2.1mm jack to screw terminal block Female DC Power adapter - 2.1mm jack to screw terminal block Product ID: 368 $2.00 Product Images and Video Qty Discount 1-9 $2.00 10-99 $1.80 100+ $1.60 In stock Add to Cart Qty Discount 1-9 $2.00 10-99 $1.80 100+ $1.60 In stock Add to Wishlist Description If you need to connect a DC power wall wart to a board that doesn't have a DC jack - this adapter will come in very handy! There is a 2.1mm DC jack on one end, and a screw terminal block on the other. The terminals are labeled with positive/negative assuming a positive-tip configuration (which is the most common) Technical Details Learn Neopixel Crystal Chandelier with CircuitPython Animations and Speed Control Decorate Your Space with Sparkling Animations to Match your Mood LED Matrix Sports Scoreboard Go Pats Star Trek LCARS Display Create an animated display for backlit artwork Robotic AI Bear using ChatGPT Give this robotic toy bear an upgrade using ChatGPT See All Guides May We Also Suggest\u2026 2.1mm DC Barrel Jack to 1st Generation MagSafe Adapter 12V DC 1000mA (1A) regulated switching power adapter - UL listed Electric Heating Pad - 10cm x 5cm Mini Push-Pull Solenoid - 5V 32x32 RGB LED Matrix Panel - 5mm Pitch 32x32 RGB LED Matrix Panel - 6mm pitch 64x32 RGB LED Matrix - 6mm pitch Adafruit NeoPixel Digital RGB LED Strip - White 60 LED - WHITE - 4m - WHITE - 4m Adafruit NeoPixel Digital RGB LED Strip - White 30 LED - 5m - 5m 3.8 / 1.3mm or 3.5 / 1.1mm to 5.5 / 2.1mm DC Jack Adapter Cable 5.5 / 2.1mm Barrel Connector - DC Power Plug Adafruit DC Power BFF Add-On for QT Py Distributors DigiKey Electronics United States Mouser Electronics United States Jameco United States NTREX, Inc.- Devicemart South Korea See our Distributors page for a complete list of distributors. Female DC Power adapter - 2.1mm jack to screw terminal block Product ID: 368 $2.00 In stock Add to Cart Qty Discount 1-9 $2.00 10-99 $1.80 100+ $1.60 Add to Wishlist Description Technical Details Contact Us Tech Support Forums FAQs Shipping & Returns Freebies Terms of Service Privacy & Legal Website Accessibility About Us Press Educators Distributors Jobs Gift Cards \u201c In order to change an existing paradigm you do not struggle to try and change the problematic model. You create a new model and make the old one obsolete\u201d R. Buckminster Fuller A Minority and Woman-owned Business Enterprise (M/WBE) \u00d7 Create New Wishlist Name Description Create Wishlist",
+  "structured": [
+    "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"WebSite\",\n  \"url\": \"https://www.adafruit.com/\",\n  \"potentialAction\": {\n    \"@type\": \"SearchAction\",\n    \"target\": \"https://www.adafruit.com/search?g=1&q={search_term}\",\n    \"query-input\": \"required name=search_term\"\n  }\n}\n",
+    "\n{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"Product\",\"name\":\"Female DC Power adapter - 2.1mm jack to screw terminal block\",\"description\":\"If you need to connect a DC power wall wart to a board that doesn&#39;t have a DC jack - this adapter will come in very handy! There is a 2.1mm DC jack on one end, and a screw terminal block on the other. The terminals are labeled with positive\\/negative assuming a positive-tip configuration (which is the most common)\",\"sku\":368,\"image\":[\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/368-03.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/368-02.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/368-04.jpg\"],\"offers\":{\"@type\":\"Offer\",\"availability\":\"http:\\/\\/schema.org\\/InStock\",\"price\":\"2.0000\",\"priceCurrency\":\"USD\",\"itemCondition\":\"http:\\/\\/schema.org\\/NewCondition\",\"url\":\"https:\\/\\/adafruit.com\\/product\\/368\",\"description\":\"If you need to connect a DC power wall wart to a board that doesn&#39;t have a DC jack - this adapter will come in very handy! There is a 2.1mm DC jack on one end, and a screw terminal block on the other. The terminals are labeled with positive\\/negative assuming a positive-tip configuration (which is the most common)\"}}"
+  ]
+}

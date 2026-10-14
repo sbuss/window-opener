@@ -1,0 +1,892 @@
+{
+  "requested_url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/",
+  "final_url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/",
+  "retrieved_utc": "2026-10-14T22:03:21.955295+00:00",
+  "links": [
+    {
+      "text": "Support",
+      "url": "https://www.servocity.com/support/"
+    },
+    {
+      "text": "FTC",
+      "url": "https://www.servocity.com/ftc/"
+    },
+    {
+      "text": "Education",
+      "url": "https://www.servocity.com/education/"
+    },
+    {
+      "text": "Search",
+      "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/"
+    },
+    {
+      "text": "Sign in",
+      "url": "https://www.servocity.com/login.php"
+    },
+    {
+      "text": "Cart",
+      "url": "https://www.servocity.com/cart.php"
+    },
+    {
+      "text": "",
+      "url": "https://www.servocity.com/"
+    },
+    {
+      "text": "STRUCTURE",
+      "url": "https://www.servocity.com/structure/"
+    },
+    {
+      "text": "MOTION",
+      "url": "https://www.servocity.com/motion/"
+    },
+    {
+      "text": "ELECTRONICS",
+      "url": "https://www.servocity.com/electronics"
+    },
+    {
+      "text": "KITS",
+      "url": "https://www.servocity.com/kits/"
+    },
+    {
+      "text": "HARDWARE",
+      "url": "https://www.servocity.com/hardware/"
+    },
+    {
+      "text": "MERCH",
+      "url": "https://www.servocity.com/merch/"
+    },
+    {
+      "text": "STRUCTURE",
+      "url": "https://www.servocity.com/structure/"
+    },
+    {
+      "text": "Channel",
+      "url": "https://www.servocity.com/channel/"
+    },
+    {
+      "text": "Grid Plates",
+      "url": "https://www.servocity.com/grid-plates/"
+    },
+    {
+      "text": "Pattern Plates",
+      "url": "https://www.servocity.com/pattern-plates/"
+    },
+    {
+      "text": "Brackets",
+      "url": "https://www.servocity.com/brackets/"
+    },
+    {
+      "text": "T-Slot Extrusion",
+      "url": "https://www.servocity.com/extrusion/"
+    },
+    {
+      "text": "Beams",
+      "url": "https://www.servocity.com/beams/"
+    },
+    {
+      "text": "Tubing",
+      "url": "https://www.servocity.com/tubing/"
+    },
+    {
+      "text": "Clamping Mounts",
+      "url": "https://www.servocity.com/clamping-mounts/"
+    },
+    {
+      "text": "Block Mounts",
+      "url": "https://www.servocity.com/block-mounts/"
+    },
+    {
+      "text": "Dual Block Mounts",
+      "url": "https://www.servocity.com/dual-block-mounts/"
+    },
+    {
+      "text": "1-Side, 2-Post Pattern Mounts",
+      "url": "https://www.servocity.com/1-side-2-post-pattern-mounts/"
+    },
+    {
+      "text": "Pattern Mounts",
+      "url": "https://www.servocity.com/pattern-mounts"
+    },
+    {
+      "text": "Gussets",
+      "url": "https://www.servocity.com/gussets/"
+    },
+    {
+      "text": "Motor Mounts",
+      "url": "https://www.servocity.com/motor-mounts/"
+    },
+    {
+      "text": "Servo Mounts",
+      "url": "https://www.servocity.com/servo-mounts-1/"
+    },
+    {
+      "text": "Linear Actuator Mounts",
+      "url": "https://www.servocity.com/linear-actuator-mounts/"
+    },
+    {
+      "text": "Round Baseplates",
+      "url": "https://www.servocity.com/round-baseplates/"
+    },
+    {
+      "text": "Adaptors",
+      "url": "https://www.servocity.com/adaptors/"
+    },
+    {
+      "text": "Pattern Spacers",
+      "url": "https://www.servocity.com/pattern-spacers/"
+    },
+    {
+      "text": "Standoffs & Spacers",
+      "url": "https://www.servocity.com/standoffs-spacers/"
+    },
+    {
+      "text": "Screw Plates",
+      "url": "https://www.servocity.com/screw-plates-1/"
+    },
+    {
+      "text": "Hinges",
+      "url": "https://www.servocity.com/hinges-1/"
+    },
+    {
+      "text": "Structure Bundles",
+      "url": "https://www.servocity.com/structure-bundles/"
+    },
+    {
+      "text": "MOTION",
+      "url": "https://www.servocity.com/motion/"
+    },
+    {
+      "text": "Servos & Accessories",
+      "url": "https://www.servocity.com/servos-accessories/"
+    },
+    {
+      "text": "Servo Gearboxes",
+      "url": "https://www.servocity.com/servo-gearboxes-2/"
+    },
+    {
+      "text": "Motors & Accessories",
+      "url": "https://www.servocity.com/motors/"
+    },
+    {
+      "text": "Linear Actuators",
+      "url": "https://www.servocity.com/linear-actuators/"
+    },
+    {
+      "text": "Wheels & Tires",
+      "url": "https://www.servocity.com/wheels-tires/"
+    },
+    {
+      "text": "Intake",
+      "url": "https://www.servocity.com/intake/"
+    },
+    {
+      "text": "Tracks",
+      "url": "https://www.servocity.com/tracks/"
+    },
+    {
+      "text": "Gears",
+      "url": "https://www.servocity.com/gears/"
+    },
+    {
+      "text": "Sprockets & Chain",
+      "url": "https://www.servocity.com/sprockets-chain/"
+    },
+    {
+      "text": "Timing Belts & Pulleys",
+      "url": "https://www.servocity.com/timing-belts-pulleys/"
+    },
+    {
+      "text": "O-Ring Belts & Pulleys",
+      "url": "https://www.servocity.com/o-ring-belts-pulleys/"
+    },
+    {
+      "text": "Cable & Pulleys",
+      "url": "https://www.servocity.com/cable-pulleys/"
+    },
+    {
+      "text": "Lead Screws",
+      "url": "https://www.servocity.com/lead-screws/"
+    },
+    {
+      "text": "Linear Slides",
+      "url": "https://www.servocity.com/linear-slides/"
+    },
+    {
+      "text": "Linear Motion with Rail-Channel",
+      "url": "https://www.servocity.com/linear-motion-with-rail-channel/"
+    },
+    {
+      "text": "Linear Motion for T-Slot Extrusion",
+      "url": "https://www.servocity.com/linear-motion-for-t-slot-extrusion/"
+    },
+    {
+      "text": "Linear Motion for Channel",
+      "url": "https://www.servocity.com/linear-motion-for-channel/"
+    },
+    {
+      "text": "Linear Motion for V-Guide",
+      "url": "https://www.servocity.com/linear-motion-for-v-guide/"
+    },
+    {
+      "text": "Linear Bearings",
+      "url": "https://www.servocity.com/linear-bearings/"
+    },
+    {
+      "text": "Bearings",
+      "url": "https://www.servocity.com/bearings/"
+    },
+    {
+      "text": "Turrets",
+      "url": "https://www.servocity.com/turrets/"
+    },
+    {
+      "text": "Shafting",
+      "url": "https://www.servocity.com/shafting"
+    },
+    {
+      "text": "Shaft Spacers & Shims",
+      "url": "https://www.servocity.com/shaft-spacers-shims/"
+    },
+    {
+      "text": "Hubs",
+      "url": "https://www.servocity.com/hubs/"
+    },
+    {
+      "text": "Collars",
+      "url": "https://www.servocity.com/collars/"
+    },
+    {
+      "text": "Couplers",
+      "url": "https://www.servocity.com/couplers/"
+    },
+    {
+      "text": "Standoffs & Spacers",
+      "url": "https://www.servocity.com/standoffs-spacers-1/"
+    },
+    {
+      "text": "Control-Arms",
+      "url": "https://www.servocity.com/control-arms/"
+    },
+    {
+      "text": "Linkages & Threaded\u00a0Rods",
+      "url": "https://www.servocity.com/linkages-threaded-rods/"
+    },
+    {
+      "text": "Shocks",
+      "url": "https://www.servocity.com/shocks/"
+    },
+    {
+      "text": "CV & Universal Joints",
+      "url": "https://www.servocity.com/cv-universal-joints/"
+    },
+    {
+      "text": "Hinges",
+      "url": "https://www.servocity.com/hinges-2/"
+    },
+    {
+      "text": "Motion Bundles",
+      "url": "https://www.servocity.com/motion-bundles/"
+    },
+    {
+      "text": "ELECTRONICS",
+      "url": "https://www.servocity.com/electronics"
+    },
+    {
+      "text": "Wiring",
+      "url": "https://www.servocity.com/wiring/"
+    },
+    {
+      "text": "Servo Electronics",
+      "url": "https://www.servocity.com/servo-electronics-1/"
+    },
+    {
+      "text": "Motor Controllers",
+      "url": "https://www.servocity.com/motor-controllers/"
+    },
+    {
+      "text": "Transmitters & Receivers",
+      "url": "https://www.servocity.com/transmitters-receivers/"
+    },
+    {
+      "text": "Control Bundles",
+      "url": "https://www.servocity.com/control-bundles/"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.servocity.com/sensors/"
+    },
+    {
+      "text": "Cameras",
+      "url": "https://www.servocity.com/cameras/"
+    },
+    {
+      "text": "Odometry",
+      "url": "https://www.servocity.com/odometry/"
+    },
+    {
+      "text": "Signal Mixers",
+      "url": "https://www.servocity.com/signal-mixers/"
+    },
+    {
+      "text": "Joysticks & Potentiometers",
+      "url": "https://www.servocity.com/joysticks-potentiometers/"
+    },
+    {
+      "text": "Switches & Relays",
+      "url": "https://www.servocity.com/switches-relays/"
+    },
+    {
+      "text": "Lights",
+      "url": "https://www.servocity.com/lights/"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.servocity.com/batteries/"
+    },
+    {
+      "text": "Battery Trays & Mounts",
+      "url": "https://www.servocity.com/battery-trays-mounts/"
+    },
+    {
+      "text": "Battery Chargers",
+      "url": "https://www.servocity.com/battery-chargers/"
+    },
+    {
+      "text": "Battery Testers",
+      "url": "https://www.servocity.com/battery-testers/"
+    },
+    {
+      "text": "Fuses",
+      "url": "https://www.servocity.com/fuses/"
+    },
+    {
+      "text": "Voltage Regulators (BECs)",
+      "url": "https://www.servocity.com/voltage-regulators-becs/"
+    },
+    {
+      "text": "Power Supplies",
+      "url": "https://www.servocity.com/power-supplies/"
+    },
+    {
+      "text": "Power Distribution Boards",
+      "url": "https://www.servocity.com/power-distribution-boards/"
+    },
+    {
+      "text": "Microcontrollers",
+      "url": "https://www.servocity.com/microcontrollers/"
+    },
+    {
+      "text": "Mounts for Electronics",
+      "url": "https://www.servocity.com/mounts-for-electronics/"
+    },
+    {
+      "text": "SEE ALSO: Servos",
+      "url": "https://www.servocity.com/see-also-servos/"
+    },
+    {
+      "text": "SEE ALSO: Motors",
+      "url": "https://www.servocity.com/see-also-motors-1/"
+    },
+    {
+      "text": "SEE ALSO: Actuators",
+      "url": "https://www.servocity.com/see-also-actuators/"
+    },
+    {
+      "text": "KITS",
+      "url": "https://www.servocity.com/kits/"
+    },
+    {
+      "text": "FTC Kits",
+      "url": "https://www.servocity.com/ftc-kits/"
+    },
+    {
+      "text": "Robot Chassis Kits",
+      "url": "https://www.servocity.com/robot-chassis-kits/"
+    },
+    {
+      "text": "Linear Motion Kits",
+      "url": "https://www.servocity.com/linear-motion-kits/"
+    },
+    {
+      "text": "Gripper Kits",
+      "url": "https://www.servocity.com/gripper-kits/"
+    },
+    {
+      "text": "Pan & Tilt Kits",
+      "url": "https://www.servocity.com/pan-tilt-kits/"
+    },
+    {
+      "text": "HARDWARE",
+      "url": "https://www.servocity.com/hardware/"
+    },
+    {
+      "text": "Screws",
+      "url": "https://www.servocity.com/screws/"
+    },
+    {
+      "text": "Linkages & Threaded\u00a0Rods",
+      "url": "https://www.servocity.com/linkages-threaded-rods-1/"
+    },
+    {
+      "text": "Washers",
+      "url": "https://www.servocity.com/washers/"
+    },
+    {
+      "text": "Shaft Spacers & Shims",
+      "url": "https://www.servocity.com/shaft-spacers-shims-1/"
+    },
+    {
+      "text": "Hole Reducers",
+      "url": "https://www.servocity.com/hole-reducers/"
+    },
+    {
+      "text": "Nuts",
+      "url": "https://www.servocity.com/nuts/"
+    },
+    {
+      "text": "Screw Plates",
+      "url": "https://www.servocity.com/screw-plates/"
+    },
+    {
+      "text": "Standoffs & Spacers",
+      "url": "https://www.servocity.com/standoffs-spacers-2/"
+    },
+    {
+      "text": "Collars",
+      "url": "https://www.servocity.com/collars-2/"
+    },
+    {
+      "text": "Retaining Rings",
+      "url": "https://www.servocity.com/retaining-rings/"
+    },
+    {
+      "text": "Hinges",
+      "url": "https://www.servocity.com/hinges/"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.servocity.com/tools/"
+    },
+    {
+      "text": "Springs",
+      "url": "https://www.servocity.com/springs/"
+    },
+    {
+      "text": "Rubber Tubing & Cord",
+      "url": "https://www.servocity.com/rubber-tubing-cord/"
+    },
+    {
+      "text": "PTFE Tubing",
+      "url": "https://www.servocity.com/ptfe-tubing/"
+    },
+    {
+      "text": "Synthetic Cable",
+      "url": "https://www.servocity.com/synthetic-cable/"
+    },
+    {
+      "text": "Wire Management",
+      "url": "https://www.servocity.com/wire-management-1/"
+    },
+    {
+      "text": "Cinch-Straps",
+      "url": "https://www.servocity.com/cinch-straps/"
+    },
+    {
+      "text": "Grommets",
+      "url": "https://www.servocity.com/grommets/"
+    },
+    {
+      "text": "Rubber End Caps",
+      "url": "https://www.servocity.com/rubber-end-caps/"
+    },
+    {
+      "text": "Rubber Feet",
+      "url": "https://www.servocity.com/rubber-feet/"
+    },
+    {
+      "text": "Rubber Edging",
+      "url": "https://www.servocity.com/rubber-edging/"
+    },
+    {
+      "text": "Magnets",
+      "url": "https://www.servocity.com/magnets/"
+    },
+    {
+      "text": "Thread Locker",
+      "url": "https://www.servocity.com/thread-locker/"
+    },
+    {
+      "text": "Lubricants",
+      "url": "https://www.servocity.com/lubricants/"
+    },
+    {
+      "text": "ABS Sheets",
+      "url": "https://www.servocity.com/abs-sheets/"
+    },
+    {
+      "text": "Debris-Shields",
+      "url": "https://www.servocity.com/debris-shields/"
+    },
+    {
+      "text": "Hardware Bundles",
+      "url": "https://www.servocity.com/hardware-bundles/"
+    },
+    {
+      "text": "MERCH",
+      "url": "https://www.servocity.com/merch/"
+    },
+    {
+      "text": "FTC",
+      "url": "https://www.servocity.com/ftc/"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.servocity.com/support/"
+    },
+    {
+      "text": "Education",
+      "url": "https://www.servocity.com/education/"
+    },
+    {
+      "text": "Sign in",
+      "url": "https://www.servocity.com/login.php"
+    },
+    {
+      "text": "Register",
+      "url": "https://www.servocity.com/login.php?action=create_account"
+    },
+    {
+      "text": "Cart",
+      "url": "https://www.servocity.com/cart.php"
+    },
+    {
+      "text": "Account Settings",
+      "url": "https://www.servocity.com/account.php?action=account_details"
+    },
+    {
+      "text": "Orders",
+      "url": "https://www.servocity.com/account.php?action=order_status"
+    },
+    {
+      "text": "Returns",
+      "url": "https://www.servocity.com/account.php?action=view_returns"
+    },
+    {
+      "text": "Addresses",
+      "url": "https://www.servocity.com/account.php?action=address_book"
+    },
+    {
+      "text": "Wishlists",
+      "url": "https://www.servocity.com/wishlist.php"
+    },
+    {
+      "text": "Recently Viewed",
+      "url": "https://www.servocity.com/account.php?action=recent_items"
+    },
+    {
+      "text": "Sign out",
+      "url": "https://www.servocity.com/login.php?action=logout"
+    },
+    {
+      "text": "MOTION",
+      "url": "https://www.servocity.com/motion/"
+    },
+    {
+      "text": "Shafting",
+      "url": "https://www.servocity.com/shafting"
+    },
+    {
+      "text": "6mm Stainless Steel D-Shafting",
+      "url": "https://www.servocity.com/6mm-stainless-steel-d-shafting/"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12910/2101-0006-0100__21025__32395__60605__50201.1701977072.jpg?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12905/2101-0006-0100-Schematic__37285__62447__90050__58646.1701977071.png?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12907/2101-Series-Product-Insight-1__15043__84015__78588__32087.1701977072.png?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12908/2101-Series-Product-Insight-2__32976__45889__53692__60993.1701977072.png?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12910/2101-0006-0100__21025__32395__60605__50201.1701977072.jpg?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12905/2101-0006-0100-Schematic__37285__62447__90050__58646.1701977071.png?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12907/2101-Series-Product-Insight-1__15043__84015__78588__32087.1701977072.png?c=1"
+    },
+    {
+      "text": "",
+      "url": "https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/original/products/3136/12908/2101-Series-Product-Insight-2__32976__45889__53692__60993.1701977072.png?c=1"
+    },
+    {
+      "text": "STEP File",
+      "url": "https://www.servocity.com/content/step_files/2101-0006-0100.zip"
+    },
+    {
+      "text": "1500-0010-0006 \r\n        \r\n         1500 Series Plastic Spacer (6mm ID x 8mm OD, 1mm Thickness) - 12 Pack \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $2.49\r\n                        / 12 Pack",
+      "url": "https://www.servocity.com/1500-series-plastic-spacer-6mm-id-x-8mm-od-1mm-thickness-12-pack/"
+    },
+    {
+      "text": "Set-Screw Round Belt Pulleys",
+      "url": "https://www.servocity.com/metric-round-belts-pulleys/#set-screw-pulleys-4mm-bore"
+    },
+    {
+      "text": "MOD 0.8 Pitch 6mm D-Bore Pinion Gears",
+      "url": "https://www.servocity.com/mod-0-8-pitch-pinion-gears/#bore-6mm-d"
+    },
+    {
+      "text": "6mm ID Shims",
+      "url": "https://www.servocity.com/shaft-spacers-shims/#id-6mm"
+    },
+    {
+      "text": "1312-0016-1006 \r\n        \r\n         1312 Series Double Sonic Hub (6mm D-Bore) \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $9.99",
+      "url": "https://www.servocity.com/1312-series-double-sonic-hub-6mm-d-bore/"
+    },
+    {
+      "text": "1311-0016-1006 \r\n        \r\n         1311 Series Thru-Hole Sonic Hub (6mm D-Bore) \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $7.99",
+      "url": "https://www.servocity.com/1311-series-thru-hole-sonic-hub-6mm-d-bore/"
+    },
+    {
+      "text": "6mm ID x 8mm OD Spacers",
+      "url": "https://www.servocity.com/metric-spacers/#spacers-6mmx8mm"
+    },
+    {
+      "text": "1309-0016-1006 \r\n        \r\n         1309 Series Sonic Hub (6mm D-Bore) \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $7.99",
+      "url": "https://www.servocity.com/1309-series-sonic-hub-6mm-d-bore/"
+    },
+    {
+      "text": "4007-1006-4008 \r\n        \r\n         6mm D-Bore to 8mm REX\u00ae Bore Hyper Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $9.99",
+      "url": "https://www.servocity.com/4007-series-hyper-coupler-6mm-d-bore-to-8mm-rex-bore/"
+    },
+    {
+      "text": "1613-0514-0006 \r\n        \r\n         6mm ID Thrust Ball Bearing (14mm OD, 5mm Thickness) \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $3.99",
+      "url": "https://www.servocity.com/6mm-id-thrust-ball-bearing-14mm-od-5mm-thickness/"
+    },
+    {
+      "text": "1400-0032-0006 \r\n        \r\n         6mm Bore 1-Side, 2-Post Clamping Mount \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $7.99",
+      "url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-6mm-bore/"
+    },
+    {
+      "text": "1402-0043-0006 \r\n        \r\n         6mm Bore 2-Side, 1-Post Clamping Mount \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $5.99",
+      "url": "https://www.servocity.com/1402-series-2-side-1-post-clamping-mount-43mm-width-6mm-bore/"
+    },
+    {
+      "text": "1403-0024-0006 \r\n        \r\n         6mm Bore 1-Side, 1-Post Clamping Mount \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $5.99",
+      "url": "https://www.servocity.com/1403-series-1-side-1-post-clamping-mount-6mm-bore/"
+    },
+    {
+      "text": "3600-0006-2910 \r\n        \r\n         3600 Series W-Wheel (6mm Bore, 29mm OD, 10mm Width) - 2 Pack \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $13.99\r\n                        / 2 Pack",
+      "url": "https://www.servocity.com/3600-series-w-wheel-6mm-bore-29mm-od-10mm-width-2-pack/"
+    },
+    {
+      "text": "1611-0514-0006 \r\n        \r\n         6mm ID x 14mm OD Mini Flanged Ball Bearing \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $3.99\r\n                        / 2 Pack",
+      "url": "https://www.servocity.com/1611-series-flanged-ball-bearing-6mm-id-x-14mm-od-5mm-thickness-2-pack/"
+    },
+    {
+      "text": "1602-0032-0006 \r\n        \r\n         6mm ID 1602 Series Pillow Block \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $7.99",
+      "url": "https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/"
+    },
+    {
+      "text": "1603-0032-0006 \r\n        \r\n         6mm ID 1603 Series Pillow Block \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $6.99",
+      "url": "https://www.servocity.com/1603-series-face-thru-hole-pillow-block-6mm-bore/"
+    },
+    {
+      "text": "1605-0024-0006 \r\n        \r\n         6mm ID 1605 Series Pillow Block \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $5.99",
+      "url": "https://www.servocity.com/1605-series-1-side-1-post-pillow-block-6mm-bore/"
+    },
+    {
+      "text": "1606-0043-0006 \r\n        \r\n         6mm ID 1606 Series Pillow Block \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $6.99",
+      "url": "https://www.servocity.com/1606-series-2-side-1-post-pillow-block-6mm-bore/"
+    },
+    {
+      "text": "1607-0041-0615 \r\n        \r\n         6mm Bore Dual Bearing Idler Roller (15mm OD, 41mm Length) \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $7.99",
+      "url": "https://www.servocity.com/1607-series-idler-bearing-6mm-id-x-15mm-od-41mm-length/"
+    },
+    {
+      "text": "2306-1006-0014 \r\n        \r\n         14 Tooth Pinion Bevel Gear (MOD 1.5, 6mm D-Bore) \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $15.99",
+      "url": "https://www.servocity.com/2306-series-steel-mod-1-5-clamping-pinion-bevel-gear-6mm-d-bore-14-tooth/"
+    },
+    {
+      "text": "4000-0004-0006 \r\n        \r\n         4mm Bore - 6mm Bore Clamping Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $4.99",
+      "url": "https://www.servocity.com/4000-series-clamping-shaft-coupler-4mm-round-bore-to-6mm-round-bore/"
+    },
+    {
+      "text": "4000-0005-0006 \r\n        \r\n         5mm Bore - 6mm Bore Clamping Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $4.99",
+      "url": "https://www.servocity.com/4000-series-clamping-shaft-coupler-5mm-round-bore-to-6mm-round-bore/"
+    },
+    {
+      "text": "4000-0006-0008 \r\n        \r\n         6mm Bore - 8mm Bore Clamping Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $4.99",
+      "url": "https://www.servocity.com/4000-series-clamping-shaft-coupler-6mm-round-bore-to-8mm-round-bore/"
+    },
+    {
+      "text": "4000-0006-0250 \r\n        \r\n         6mm Bore - 0.250\"Bore Clamping Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $4.99",
+      "url": "https://www.servocity.com/4000-series-clamping-shaft-coupler-6mm-round-bore-to-0-250-round-bore/"
+    },
+    {
+      "text": "4002-0005-0006 \r\n        \r\n         5mm to 6mm Flexible Clamping Shaft Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $6.99",
+      "url": "https://www.servocity.com/5mm-to-6mm-flexible-clamping-shaft-coupler/"
+    },
+    {
+      "text": "4002-0006-0006 \r\n        \r\n         6mm to 6mm Flexible Clamping Shaft Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $6.99",
+      "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/"
+    },
+    {
+      "text": "4002-0006-0008 \r\n        \r\n         6mm to 8mm Flexible Clamping Shaft Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $6.99",
+      "url": "https://www.servocity.com/6mm-to-8mm-flexible-clamping-shaft-coupler/"
+    },
+    {
+      "text": "4002-0006-0250 \r\n        \r\n         6mm to 0.250\" Flexible Clamping Shaft Coupler \r\n             \r\n                \r\n\r\n\r\n                    \r\n\r\n    \r\n\r\n\r\n\r\n         \r\n            \r\n            \r\n\r\n\r\n             \r\n                $6.99",
+      "url": "https://www.servocity.com/6mm-to-0-250-flexible-clamping-shaft-coupler/"
+    },
+    {
+      "text": "\u00d7",
+      "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.servocity.com/support/"
+    },
+    {
+      "text": "Tech Resources",
+      "url": "https://www.servocity.com/tech-support/"
+    },
+    {
+      "text": "FTC",
+      "url": "https://www.servocity.com/ftc/"
+    },
+    {
+      "text": "Education",
+      "url": "https://www.servocity.com/education/"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.servocity.com/about-us"
+    },
+    {
+      "text": "Brands",
+      "url": "https://www.servocity.com/brands"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.servocity.com/distributors/"
+    },
+    {
+      "text": "Join Our Team",
+      "url": "https://www.servocity.com/join-our-team/"
+    },
+    {
+      "text": "Product Insights PDF",
+      "url": "https://www.servocity.com/product-insights/"
+    },
+    {
+      "text": "Bulk Order",
+      "url": "https://www.servocity.com/bulk-order"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.servocity.com/giftcertificates.php"
+    },
+    {
+      "text": "Newsletter Signup",
+      "url": "https://www.servocity.com/newsletter-signup"
+    },
+    {
+      "text": "Show Us Your Project!",
+      "url": "https://www.servocity.com/show-us-your-project"
+    },
+    {
+      "text": "Tax Exemption Information",
+      "url": "https://www.servocity.com/tax-exemption/"
+    },
+    {
+      "text": "STRUCTURE",
+      "url": "https://www.servocity.com/structure/"
+    },
+    {
+      "text": "MOTION",
+      "url": "https://www.servocity.com/motion/"
+    },
+    {
+      "text": "ELECTRONICS",
+      "url": "https://www.servocity.com/electronics"
+    },
+    {
+      "text": "KITS",
+      "url": "https://www.servocity.com/kits/"
+    },
+    {
+      "text": "HARDWARE",
+      "url": "https://www.servocity.com/hardware/"
+    },
+    {
+      "text": "MERCH",
+      "url": "https://www.servocity.com/merch/"
+    },
+    {
+      "text": "support@servocity.com",
+      "url": "mailto:support@servocity.com"
+    },
+    {
+      "text": "Call us at (620) 221.0123",
+      "url": "tel:+1(620) 221.0123"
+    },
+    {
+      "text": "YouTube",
+      "url": "https://www.youtube.com/user/ServoCity"
+    },
+    {
+      "text": "Twitter",
+      "url": "https://x.com/servocity"
+    },
+    {
+      "text": "Facebook",
+      "url": "https://www.facebook.com/ServoCity/"
+    },
+    {
+      "text": "Pinterest",
+      "url": "https://www.pinterest.com/servocity/"
+    },
+    {
+      "text": "Instagram",
+      "url": "https://www.instagram.com/servocity/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://www.servocity.com/blog/"
+    },
+    {
+      "text": "GET A $5 OFF DISCOUNT CODE",
+      "url": "https://www.servocity.com/newsletter-signup"
+    },
+    {
+      "text": "Sitemap",
+      "url": "https://www.servocity.com/sitemap.php"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "https://www.servocity.com/privacy-policy/"
+    },
+    {
+      "text": "Return & Refund Policy",
+      "url": "https://www.servocity.com/returns/"
+    }
+  ],
+  "text": "6mm D-Shaft (Stainless Steel, 100mm Length) - ServoCity\u00ae Support FTC Education Search Sign in Cart STRUCTURE MOTION ELECTRONICS KITS HARDWARE MERCH STRUCTURE Channel Grid Plates Pattern Plates Brackets T-Slot Extrusion Beams Tubing Clamping Mounts Block Mounts Dual Block Mounts 1-Side, 2-Post Pattern Mounts Pattern Mounts Gussets Motor Mounts Servo Mounts Linear Actuator Mounts Round Baseplates Adaptors Pattern Spacers Standoffs & Spacers Screw Plates Hinges Structure Bundles MOTION Servos & Accessories Servo Gearboxes Motors & Accessories Linear Actuators Wheels & Tires Intake Tracks Gears Sprockets & Chain Timing Belts & Pulleys O-Ring Belts & Pulleys Cable & Pulleys Lead Screws Linear Slides Linear Motion with Rail-Channel Linear Motion for T-Slot Extrusion Linear Motion for Channel Linear Motion for V-Guide Linear Bearings Bearings Turrets Shafting Shaft Spacers & Shims Hubs Collars Couplers Standoffs & Spacers Control-Arms Linkages & Threaded Rods Shocks CV & Universal Joints Hinges Motion Bundles ELECTRONICS Wiring Servo Electronics Motor Controllers Transmitters & Receivers Control Bundles Sensors Cameras Odometry Signal Mixers Joysticks & Potentiometers Switches & Relays Lights Batteries Battery Trays & Mounts Battery Chargers Battery Testers Fuses Voltage Regulators (BECs) Power Supplies Power Distribution Boards Microcontrollers Mounts for Electronics SEE ALSO: Servos SEE ALSO: Motors SEE ALSO: Actuators KITS FTC Kits Robot Chassis Kits Linear Motion Kits Gripper Kits Pan & Tilt Kits HARDWARE Screws Linkages & Threaded Rods Washers Shaft Spacers & Shims Hole Reducers Nuts Screw Plates Standoffs & Spacers Collars Retaining Rings Hinges Tools Springs Rubber Tubing & Cord PTFE Tubing Synthetic Cable Wire Management Cinch-Straps Grommets Rubber End Caps Rubber Feet Rubber Edging Magnets Thread Locker Lubricants ABS Sheets Debris-Shields Hardware Bundles MERCH Menu FTC Support Education Account Sign in Register Cart Account Settings Orders Returns Addresses Wishlists Recently Viewed Sign out MOTION Shafting 6mm Stainless Steel D-Shafting 6mm D-Shaft (Stainless Steel, 100mm Length) SKU: 2101-0006-0100 $4.29 Quantity: Decrease Quantity of undefined Increase Quantity of undefined Downloads STEP File Specs Length 100mm Weight 21g Material Stainless Steel Related Products: These products have been hand curated by our R&D team. We have selected products that are directly compatible with or very relevant to the 2101-0006-0100. 1500-0010-0006 1500 Series Plastic Spacer (6mm ID x 8mm OD, 1mm Thickness) - 12 Pack $2.49 / 12 Pack Set-Screw Round Belt Pulleys MOD 0.8 Pitch 6mm D-Bore Pinion Gears 6mm ID Shims 1312-0016-1006 1312 Series Double Sonic Hub (6mm D-Bore) $9.99 1311-0016-1006 1311 Series Thru-Hole Sonic Hub (6mm D-Bore) $7.99 6mm ID x 8mm OD Spacers 1309-0016-1006 1309 Series Sonic Hub (6mm D-Bore) $7.99 4007-1006-4008 6mm D-Bore to 8mm REX\u00ae Bore Hyper Coupler $9.99 1613-0514-0006 6mm ID Thrust Ball Bearing (14mm OD, 5mm Thickness) $3.99 1400-0032-0006 6mm Bore 1-Side, 2-Post Clamping Mount $7.99 1402-0043-0006 6mm Bore 2-Side, 1-Post Clamping Mount $5.99 1403-0024-0006 6mm Bore 1-Side, 1-Post Clamping Mount $5.99 3600-0006-2910 3600 Series W-Wheel (6mm Bore, 29mm OD, 10mm Width) - 2 Pack $13.99 / 2 Pack 1611-0514-0006 6mm ID x 14mm OD Mini Flanged Ball Bearing $3.99 / 2 Pack 1602-0032-0006 6mm ID 1602 Series Pillow Block $7.99 1603-0032-0006 6mm ID 1603 Series Pillow Block $6.99 1605-0024-0006 6mm ID 1605 Series Pillow Block $5.99 1606-0043-0006 6mm ID 1606 Series Pillow Block $6.99 1607-0041-0615 6mm Bore Dual Bearing Idler Roller (15mm OD, 41mm Length) $7.99 2306-1006-0014 14 Tooth Pinion Bevel Gear (MOD 1.5, 6mm D-Bore) $15.99 4000-0004-0006 4mm Bore - 6mm Bore Clamping Coupler $4.99 4000-0005-0006 5mm Bore - 6mm Bore Clamping Coupler $4.99 4000-0006-0008 6mm Bore - 8mm Bore Clamping Coupler $4.99 4000-0006-0250 6mm Bore - 0.250\"Bore Clamping Coupler $4.99 4002-0005-0006 5mm to 6mm Flexible Clamping Shaft Coupler $6.99 4002-0006-0006 6mm to 6mm Flexible Clamping Shaft Coupler $6.99 4002-0006-0008 6mm to 8mm Flexible Clamping Shaft Coupler $6.99 4002-0006-0250 6mm to 0.250\" Flexible Clamping Shaft Coupler $6.99 \u00d7 Close \u00d7 ! OK Cancel Information Support Tech Resources FTC Education About Us Brands Distributors Quick Links Join Our Team Product Insights PDF Bulk Order Gift Certificates Newsletter Signup Show Us Your Project! Tax Exemption Information Categories STRUCTURE MOTION ELECTRONICS KITS HARDWARE MERCH Connect With Us support@servocity.com Call us at (620) 221.0123 YouTube Twitter Facebook Pinterest Instagram Blog Subscribe to our newsletter to... GET A $5 OFF DISCOUNT CODE Accepted payment methods: \u00a9 2026 Base 10 Assets, LLC | Sitemap | Privacy Policy | Return & Refund Policy This website uses cookies to ensure you get the best experience on our website Accept Cookies",
+  "structured": [
+    "\r\n{\r\n    \"@context\": \"https://schema.org\",\r\n    \"@type\": \"BreadcrumbList\",\r\n    \"itemListElement\":\r\n    [\r\n        {\r\n            \"@type\": \"ListItem\",\r\n            \"position\": 1,\r\n            \"item\": {\r\n                \"@id\": \"https:\\u002f\\u002fwww.servocity.com\\u002f\",\r\n                \"name\": \"Home\"\r\n            }\r\n        },\r\n        {\r\n            \"@type\": \"ListItem\",\r\n            \"position\": 2,\r\n            \"item\": {\r\n                \"@id\": \"https:\\u002f\\u002fwww.servocity.com\\u002fmotion\\u002f\",\r\n                \"name\": \"MOTION\"\r\n            }\r\n        },\r\n        {\r\n            \"@type\": \"ListItem\",\r\n            \"position\": 3,\r\n            \"item\": {\r\n                \"@id\": \"https:\\u002f\\u002fwww.servocity.com\\u002fshafting\",\r\n                \"name\": \"Shafting\"\r\n            }\r\n        },\r\n        {\r\n            \"@type\": \"ListItem\",\r\n            \"position\": 4,\r\n            \"item\": {\r\n                \"@id\": \"https:\\u002f\\u002fwww.servocity.com\\u002f6mm-stainless-steel-d-shafting\\u002f\",\r\n                \"name\": \"6mm Stainless Steel D-Shafting\"\r\n            }\r\n        },\r\n        {\r\n            \"@type\": \"ListItem\",\r\n            \"position\": 5,\r\n            \"item\": {\r\n                \"@id\": \"https:\\u002f\\u002fwww.servocity.com\\u002f2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length\\u002f\",\r\n                \"name\": \"6mm D-Shaft (Stainless Steel, 100mm Length)\"\r\n            }\r\n        }\r\n    ]\r\n}\r\n",
+    "\r\n    {\r\n        \"@context\": \"https://schema.org/\",\r\n        \"@type\": \"Product\",\r\n        \"name\": \"6mm D-Shaft (Stainless Steel, 100mm Length)\",\r\n        \"sku\": \"2101-0006-0100\",\r\n        \r\n        \r\n        \"url\" : \"https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/\",\r\n        \"brand\": {\r\n            \"@type\": \"Brand\",\r\n            \"url\": \"https://www.servocity.com/gobilda-brand/\",\r\n            \"name\": \"goBILDA\u00ae\"\r\n        },\r\n        \"description\": \"\",\r\n        \"image\": \"https://cdn11.bigcommerce.com/s-f6vfspkkjf/images/stencil/2400x2400/products/3136/12910/2101-0006-0100__21025__32395__60605__50201.1701977072.jpg?c=1\",\r\n        \"offers\": {\r\n            \"@type\": \"Offer\",\r\n            \"priceCurrency\": \"USD\",\r\n            \"price\": \"4.29\",\r\n            \"itemCondition\" : \"https://schema.org/NewCondition\",\r\n            \"availability\" : \"https://schema.org/InStock\",\r\n            \"url\" : \"https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/\",\r\n            \"priceValidUntil\": \"2027-10-14\"\r\n        }\r\n    }\r\n"
+  ]
+}

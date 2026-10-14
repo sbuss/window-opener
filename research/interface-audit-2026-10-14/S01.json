@@ -1,0 +1,427 @@
+{
+  "requested_url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html",
+  "final_url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html",
+  "retrieved_utc": "2026-10-14T22:03:25.141909+00:00",
+  "links": [
+    {
+      "text": "All",
+      "url": "https://www.seeedstudio.com/allHref"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/tech.href"
+    },
+    {
+      "text": "All solutions \r\n           \r\n           \r\n              \r\n           \r\n           \r\n            Unable to load solutions. Please try again later.\r\n           \r\n           \r\n            No solution entries for this category yet.",
+      "url": "https://www.seeedstudio.com/allHref"
+    },
+    {
+      "text": "All solutions \r\n       \r\n       \r\n        Unable to load solutions. Please try again later.\r\n       \r\n       \r\n         All",
+      "url": "https://www.seeedstudio.com/allHref"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/card.href"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/post.href"
+    },
+    {
+      "text": "View more",
+      "url": "https://www.seeedstudio.com/viewMoreUrl"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/post.href"
+    },
+    {
+      "text": "View more",
+      "url": "https://www.seeedstudio.com/viewMoreUrl"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/customer/account"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/nav.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.url"
+    },
+    {
+      "text": "Sign Out \n       \n     \n   \n\n   \n     \n       \n          \n         \n            \n           0\"\n            :list=\"freeShippingBars\"\n          > \n           \n             \n               \n                 \n                   \n                      \n                   \n                   \n                     \n                     \n                       the AI Hardware Partner",
+      "url": "https://www.seeedstudio.com/customer/account/logout"
+    },
+    {
+      "text": "For Industry",
+      "url": "https://www.seeed.cc?utm_source=seeedstudio&utm_medium=logo"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/quick-order "
+    },
+    {
+      "text": "Quick Order \n                         \n                       \n                     \n                   \n\n                   \n                     \n                       \n                         \n                            Account \n                            \n                         \n                         \n                            \n                            0\"\n                            style=\"\n                              width: 25px;\n                              height: 25px;\n                              transform: scale(0.75);\n                              transform-origin: left;\n                              margin-left: 1px;\n                            \"\n                            class=\"rounded-full bg-orange-600 text-white flex items-center justify-center\"\n                            v-html=\"msgCount > 99 ? '99+' : msgCount\"\n                          >",
+      "url": "https://www.seeedstudio.com/quick-order"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.image_link"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/s2.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/currentCate.image_link?currentCate.image_link:"
+    },
+    {
+      "text": "All",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.product_url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.product_url"
+    },
+    {
+      "text": "Proceed To Checkout \n               \n             \n           \n           \n              \n              You have no picked items in your shopping cart. \n           \n         \n       \n     \n   \n\n   \n     \n       \n         \n          Get more with a SeeedStudio accountclear",
+      "url": "https://www.seeedstudio.com/checkout/cart/"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.seeedstudio.com/customer/account/login"
+    },
+    {
+      "text": "Create Account \n         \n       \n\n       \n         \n           \n             \n              Hello,",
+      "url": "https://www.seeedstudio.com/customer/account/create"
+    },
+    {
+      "text": "Sign Out",
+      "url": "https://www.seeedstudio.com/customer/account/logout"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "0\"\n                >\n                    99 ? '99+' : notifyMsgs.coupon_messages.unread_count\"\n                  >",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "javascript:void(0)"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/subItem.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/currentServiceBanner.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url_shippingbar"
+    },
+    {
+      "text": "",
+      "url": "https://claw.seeed.cc/"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/get_help/ShippingOrder"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/product.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/product.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/recomSugs.banner.link || "
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "Skip to the end of the images gallery",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#gallery-next-area"
+    },
+    {
+      "text": "Skip to the beginning of the images gallery",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#gallery-prev-area"
+    },
+    {
+      "text": "326 \u00a0\n                 Reviews",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#reviews"
+    },
+    {
+      "text": "Add Your Review",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#review-form"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html"
+    },
+    {
+      "text": "Seeed Studio Grove Base for XIAO - with embedded battery management chip",
+      "url": "https://www.seeedstudio.com/Grove-Shield-for-Seeeduino-XIAO-p-4621.html"
+    },
+    {
+      "text": "Round Display for Seeed Studio XIAO",
+      "url": "https://www.seeedstudio.com/1-28-Round-Touch-Display-for-Seeed-Studio-XIAO-ESP32.html"
+    },
+    {
+      "text": "Seeed Studio Expansion Board Base for XIAO with Grove OLED - IIC, Uart, Analog/Digital",
+      "url": "https://www.seeedstudio.com/Seeeduino-XIAO-Expansion-board-p-4746.html"
+    },
+    {
+      "text": "L76K GNSS Module for Seeed Studio XIAO",
+      "url": "https://www.seeedstudio.com/L76K-GNSS-Module-for-Seeed-Studio-XIAO-p-5864.html"
+    },
+    {
+      "text": "CAN Bus Breakout Board for Seeed Studio XIAO",
+      "url": "https://www.seeedstudio.com/Seeed-Studio-CAN-Bus-Breakout-Board-for-XIAO-and-QT-Py-p-5702.html"
+    },
+    {
+      "text": "Seeed Studio XIAO board",
+      "url": "https://www.seeedstudio.com/tag/Seeed-Studio-XIAO-board.html"
+    },
+    {
+      "text": "ESP32C3",
+      "url": "https://www.seeedstudio.com/tag/ESP32C3.html"
+    },
+    {
+      "text": "2.4GHz Wi-Fi",
+      "url": "https://www.seeedstudio.com/tag/2.4GHz-Wi-Fi.html"
+    },
+    {
+      "text": "BLE",
+      "url": "https://www.seeedstudio.com/tag/BLE.html"
+    },
+    {
+      "text": "Bluetooth Low Energy",
+      "url": "https://www.seeedstudio.com/tag/Bluetooth-Low-Energy.html"
+    },
+    {
+      "text": "Ultra low power",
+      "url": "https://www.seeedstudio.com/tag/Ultra-low-power.html"
+    },
+    {
+      "text": "Battery Charge",
+      "url": "https://www.seeedstudio.com/tag/Battery-Charge.html"
+    },
+    {
+      "text": "Bluetooth 5.0",
+      "url": "https://www.seeedstudio.com/tag/Bluetooth-5.0.html"
+    },
+    {
+      "text": "TinyML",
+      "url": "https://www.seeedstudio.com/tag/TinyML.html"
+    },
+    {
+      "text": "XIAO",
+      "url": "https://www.seeedstudio.com/tag/XIAO.html"
+    },
+    {
+      "text": "Product Details",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#detail-target-0"
+    },
+    {
+      "text": "Learn and Documents",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#detail-target-1"
+    },
+    {
+      "text": "Shared by Users",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#detail-target-2"
+    },
+    {
+      "text": "Reviews",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#detail-target-3"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html#detail-target-4"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/panel.href"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/panel.href"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.learn_url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/item.url"
+    },
+    {
+      "text": "CN warehouse \r\n                      ships to most countries in the world.\r\n                     \r\n                     \r\n                       US warehouse \r\n                      ships to USA only.\r\n                     \r\n                     \r\n                       DE warehouse \r\n                      ships to European Union only.",
+      "url": "https://www.seeedstudio.com/cn_warehouse"
+    },
+    {
+      "text": "Learn More >",
+      "url": "https://www.seeedstudio.com/get_help/PaymentInformation"
+    },
+    {
+      "text": "Learn More >",
+      "url": "https://www.seeedstudio.com/get_help/ShippingOrder"
+    },
+    {
+      "text": "US warehouse",
+      "url": "https://www.seeedstudio.com/us_warehouse"
+    },
+    {
+      "text": "DE warehouse",
+      "url": "https://www.seeedstudio.com/eu_warehouse"
+    },
+    {
+      "text": "Learn More >",
+      "url": "https://www.seeedstudio.com/get_help/ShippingOrder"
+    },
+    {
+      "text": "Learn More >",
+      "url": "https://aftersale.seeedstudio.com/home"
+    },
+    {
+      "text": "Learn More >",
+      "url": "https://www.seeedstudio.com/get_help/ReturnsRefund"
+    },
+    {
+      "text": "Learn More >",
+      "url": "https://www.seeedstudio.com/get_help/ReturnsRefund"
+    },
+    {
+      "text": "Contact Us \r\n       \r\n  \r\n         About Us \r\n       \r\n       \r\n         Become Distributor \r\n       \r\n       \r\n         Join Us \r\n       \r\n       \r\n         Community Events",
+      "url": "https://www.seeedstudio.com/contacts"
+    },
+    {
+      "text": "Seeedstudio Design System \r\n       \r\n     \r\n   \r\n\r\n   \r\n   \r\n     Products & Solutions \r\n     \r\n       \r\n         Product catalog",
+      "url": "https://www.seeedstudio.com/design-system"
+    },
+    {
+      "text": "Solution \r\n       \r\n       \r\n          Customization \r\n       \r\n     \r\n   \r\n\r\n   \r\n   \r\n     Customer Service \r\n     \r\n       \r\n         Shipping & Order \r\n       \r\n       \r\n         Warranty& Returns \r\n       \r\n       \r\n         Payment Information \r\n       \r\n     \r\n   \r\n\r\n   \r\n   \r\n     Support \r\n     \r\n       \r\n         Tech support",
+      "url": "https://www.seeedstudio.com/solutions-by-scenarios"
+    },
+    {
+      "text": "FAQ",
+      "url": "https://support.seeed.cc/portal/en/kb/bazaar-service"
+    },
+    {
+      "text": "Wiki \r\n       \r\n       \r\n         Forum",
+      "url": "https://www.seeedstudio.com/ranger-program"
+    },
+    {
+      "text": "",
+      "url": "https://www.reddit.com/r/Seeed_Studio/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/seeedstudio"
+    },
+    {
+      "text": "Site Map",
+      "url": "https://www.seeedstudio.com/sitemap.html/"
+    },
+    {
+      "text": "Privacy Policy",
+      "url": "https://www.seeedstudio.com/privacy_policy/"
+    },
+    {
+      "text": "Export Control Compliance",
+      "url": "https://www.seeedstudio.com/export_compliance/"
+    },
+    {
+      "text": "Security Policy",
+      "url": "https://www.seeedstudio.com/cvd-policy.html"
+    },
+    {
+      "text": "Explore Sensors in the REAL WORLD",
+      "url": "https://rooftop-garden.seeedstudio.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/get_help/ReturnsRefund"
+    },
+    {
+      "text": "Become an Affiliate",
+      "url": "https://www.seeedstudio.com/blog/affiliate-program/"
+    },
+    {
+      "text": "US warehouse.",
+      "url": "https://www.seeedstudio.com/US_Warehouse"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/US_Warehouse"
+    },
+    {
+      "text": "",
+      "url": "https://www.seeedstudio.com/eu_warehouse"
+    },
+    {
+      "text": "order@seeed.io",
+      "url": "mailto:order@seeed.io"
+    }
+  ],
+  "text": "Cost Effective RISC-V MCU with Wi-Fi, BLE - XIAO ESP32C3 getViewFileUrl('fonts/Blank-Theme-Icons/Blank-Theme-Icons.woff'); ?>\" rel=\"preload\" importance=\"low\" as=\"font\" crossorigin /> getViewFileUrl('fonts/Blank-Theme-Icons/Blank-Theme-Icons.woff2') ?>\" rel=\"preload\" importance=\"low\" as=\"font\" crossorigin /> --> The store will not work correctly in the case when cookies are disabled. JavaScript seems to be disabled in your browser. For the best experience on our site, be sure to turn on Javascript in your browser. By technology All Solutions All solutions Unable to load solutions. Please try again later. No solution entries for this category yet. All solutions Unable to load solutions. Please try again later. All No solution entries for this category yet. Software by SenseCraft Unable to load Bazaar posts. Please try again later. No Bazaar posts found for this category. View more Software by SenseCraft Browse SenseCraft posts from Bazaar. No posts found for this category. View more Products Documents Service Solution Support --> 0\"> Sign Out 0\" :list=\"freeShippingBars\" > the AI Hardware Partner For Industry 0}\" @click=\"toggleMiniCart()\" @mouseover=\"toggleMiniCart(true)\" > Quick Order Account 0\" style=\" width: 25px; height: 25px; transform: scale(0.75); transform-origin: left; margin-left: 1px; \" class=\"rounded-full bg-orange-600 text-white flex items-center justify-center\" v-html=\"msgCount > 99 ? '99+' : msgCount\" > 0\" class=\"px-14 pb-20\" > 0)\" > 0\" > 0\" > 0)\" > 0\" > All 0\" > \u2212 + SKU 0\"> Options ')\" > Subtotal 1\" v-html=\"'('+cart.summary_count+' items)'\" > Proceed To Checkout You have no picked items in your shopping cart. Get more with a SeeedStudio accountclear Sign In Create Account Hello, Sign Out 0\" > 99 ? '99+' : notifyMsgs.coupon_messages.unread_count\" > 0 && insurances[0].options && insurances[0].options.length > 0\" > Insurance Protection Free or low-cost shipping protection with 100% compensation for lost or damaged. items. 0\" class=\"mb-[10px]\" > Insurance Protection I have read and agree to the Statement for Export Control and Trade Compliance. You acknowledge and agree that any transfer, sale, re-sale, export or re-export of any Seeed Items received from Seeed will comply with all applicable Trade laws and regulations, including but not limited to those of the U.S., China, EU and other countries. You further certify to the following certifications: Before transferring, selling, re-selling, exporting or re-exporting Seeed Items, you will screen all parties to the onward transaction against the Sanctioned Entity, and you will comply with any restrictions related to any such parties. Any legal entity, natural person (individual) or organization listed in any of the following sanctions list shall be deemed to be the Sanctioned Entity: destinations embargoed by the U.S. government; Denied Persons List, Unverified List, Entity List and Military End User List of the U.S. Export Administration Regulations; Specially Designated Nationals and Blocked Persons Lists, Sectoral Sanctions Identifications (SSI) List, Non-SDN Chinese Military-Industrial Complex Companies (CMIC) and other negative lists issued by the U.S. Department of the Treasury; Chinese Military Companies List issued by the U.S. Department of Defense; Foreign End User List issued by China; and Other negative lists issued by U.S., China, EU or other countries. You certify that you shall not transfer, sell, resell, export or re-export Seeed Items to, or provide Seeed Items for ultimate end use in, the following countries and regions: Prohibited Regions (non-state entities) The Crimea region of Ukraine The so-called Donetsk People\u2019s Republic The so-called Luhansk People\u2019s Republic The Kherson region (the part under Russian control) The Zaporizhzhia region (the part under Russian control) Prohibited Countries Afghanistan Belarus Bosnia and Herzegovina Burundi Central African Republic Democratic Republic of the Congo Cuba Egypt Eritrea Guinea (Conakry) Guinea-Bissau Iran Iraq Lebanon Libya Mali Nicaragua North Korea (Democratic People\u2019s Republic of Korea) Russia Somalia South Sudan Sudan (including the Darfur region) Syria Tunisia Turkey Ukraine Venezuela Yemen Zimbabwe Furthermore, you certify that you shall not provide Seeed Items for ultimate end use in any other country or region subject to comprehensive sanctions administered by any competent sovereign governmental authority or the United Nations. You certify that you will use Seeed Items for civil end-uses and not for any of the following uses: to be used in the design, development, production, stockpiling, or use of chemical or biological weapons and their precursors; to be used in the design, development, production, stockpiling, or use of missiles, rocket systems or unmanned air vehicles of any range or payload; to be used in the nuclear explosive activities, including research on or development, design, manufacture, construction, testing or maintenance of any nuclear explosive device, or components or subsystems of such a device; to be used in the unsafeguarded nuclear activities, including research on or development, design, manufacture construction, operation, or maintenance of any nuclear reactor, critical facility, facility for the fabrication of nuclear fuel, facility for the conversion of nuclear material from one chemical form to another, or separate storage installation, where there is no obligation to accept International Atomic Energy Agency (IAEA) safeguards; to be used in the design, development, production, construction, support, or maintenance of a maritime nuclear propulsion project; to be used, directly or indirectly, contrary to the applicable Trade laws. You certify that it shall not transfer, sale, re-sale, export or re-export Seeed Items to, or provide Seeed Items for ultimate end use in, North Korea, Iran, Afghanistan, Cuba, the so-called Donetsk People\u2019s Republic, the so-called Luhansk People\u2019s Republic, Russia, Belarus, Syria, and the Crimea, Donetsk, Luhansk, and Zaporizhzhia regions, or any other country or region subject to comprehensive sanctions administered by any competent sovereign governmental authority or the United Nations. You certify that Seeed Items will not be exported or re-exported for use by or for by persons who commit, threaten to commit or support terrorism. You have informed or will inform all third parties receiving Seeed Items of the foregoing obligations. You undertake to cooperate fully with Seeed in any official or unofficial audits or inspections related to Trade compliance, and to indemnify and hold Seeed harmless from and against any damages caused by or in connection with any violation of the applicable Trade laws conducted by you, or employees, consultants or agents of you. Close I acknowledge that the shipping fee includes the \u20ac3 EU import duty for orders under $150. Under DAP terms, buyers cover customs duties, taxes, and import fees; check your country's regulations for details. DAP shipments with TAXES over $100 require payment within 5 days at customs clearance to avoid automatic return. ( ) 0\"> 0 || hasOpened\" v-show=\"query.length > 0\" :search-function=\"handleSearch\" :search-client=\"searchClient\" class=\"ais_instance\" :index-name=\"productIndex\" > 0\"> Category Search error 0\"> results for Help us enhance our search \u2318 K op.checked).map(op => op.value).join(',') handleChange(index); }\" /> Cancel Submitting Submitted Submit Tell Us About Your Search Experienc 0 --> 0 --> Skip to the end of the images gallery Skip to the beginning of the images gallery Seeed Studio XIAO ESP32-C3 SKU 113991054 Rating: 96.07 % of 100 326 Reviews Add Your Review Seeed Studio XIAO ESP32-C3 adopts new RISC-V architecture, supporting both Wi-Fi and BLE wireless connectivities . For Internet of Things applications, you will find it is flexible and suitable for all kinds of IoT scenarios. $4.99 In stock 10+: $4.99 XIAO Dev Board XIAO SAMD21 XIAO SAMD21 Plus XIAO RP2040 XIAO RP2040 Plus XIAO nRF52840 XIAO nRF52840 Plus XIAO nRF52840 Sense XIAO nRF52840 Sense Plus XIAO ESP32C3 XIAO ESP32S3 XIAO ESP32S3 Plus XIAO ESP32S3 Sense XIAO ESP32C6 XIAO RA4M1 XIAO RP2350 XIAO MG24 XIAO MG24 Sense XIAO nRF54L15 XIAO nRF54L15 Sense XIAO ESP32-C5 XIAO nRF54LM20A XIAO nRF54LM20A Sense Pin Header Un-Soldered Pre-Soldered Package 1pcs 3pcs Tape & Reel Selection Guide 0\"> --> - + United States Warehouse China Warehouse Germany Warehouse Add to Cart Also Add: $0.00 Seeed Studio Grove Base for XIAO - with embedded battery management chip $3.9 Round Display for Seeed Studio XIAO $18 Seeed Studio Expansion Board Base for XIAO with Grove OLED - IIC, Uart, Analog/Digital $14.9 L76K GNSS Module for Seeed Studio XIAO $10.9 CAN Bus Breakout Board for Seeed Studio XIAO $9.95 Seeed Studio XIAO board ESP32C3 2.4GHz Wi-Fi BLE Bluetooth Low Energy Ultra low power Battery Charge Bluetooth 5.0 TinyML XIAO Product Details Learn and Documents Shared by Users Reviews FAQ ^ BACK TO TOP --> 1\"> Collapse Read more Verified Purchase View Details Follow-up SeeedStudio Official Reply All Reviews Sort by: Filter: Verified Purchase With Image/Video Official Replies Reset 0\"> OOOPS There are no reviews matching the selection. Please adjust your selections to try again. Product Details / 5 = 0 ? p-1 : 0) }\" > Missing Typesense searchClient. Review Details No images and videos in this review Customer Images / Videos View All 0\"> View More Reviews OOOPS No customer reviews yet. Be the first to share your experience! Product Details Wiki & Learn Reviews --> 0\" class=\"pb-15 px-10 pt-5\"> No Data 0\" > Other things you might like handleAddCart(e, item)\" class=\"r_addcart_2981\" > 1\" :class=\"{'collapsed': isCollapsed}\" > 1\" :status=\"isSticky ? 'sticky' : ''\" :class=\"{'collapsed': isCollapsed}\" @click=\"toggleCollapsed()\" > Download PDF --> Subscribe 0\" :data=\"stockTypes\" size=\"small\" row-class-name=\"warehouse_switch_row\" :span-method=\"objectSpanMethod\" > Warehouse CN warehouse ships to most countries in the world. US warehouse ships to USA only. DE warehouse ships to European Union only. You\u2019re already subscribed! We\u2019ll notify you when it\u2019s back in stock. Subscribed Notify Me Back In Stock Notification Desired Quantity Email Cancel Submit Both options will be displayed at PayPal checkout if your order is eligible. You can select your preferred plan there and see the exact payment schedule. 1\ufe0f\u20e3 Pay in 4 \u2013 Interest-Free Installments Split your purchase into 4 interest-free payments. Payments are due every two weeks, starting today. Perfect for short-term budgeting. 2\ufe0f\u20e3 Pay Monthly \u2013 Long-Term Financing Spread the cost over 6 to 24 months with a fixed-term loan. Subject to credit approval and APR. Ideal for managing larger expenses over time. \u26a0\ufe0f Important Information: All payment plans are provided, approved, and serviced solely by PayPal. Seeed Studio is not the lender and does not set terms or rates. For full details, please review PayPal\u2019s Pay Later Terms. Learn More > Your orders are protected with complimentary AIG insurance. For enhanced coverage, you may upgrade to DHL or FedEx carrier insurance (premiums: DHL 1%, FedEx 1.22%). Learn More > Select our US warehouse or DE warehouse for local shipping. Plus, save on taxes by uploading your exemption certificate in your account or applying your tax ID at checkout. Learn More > 1 on 1 Support With 1-on-1 support, you get undivided attention and real-time collaboration to resolve complex issues faster and move your project forward. Learn More > 12-Month Warranty All SEEED products come with a 12-month warranty from the delivery date, covering free repair or replacement for defects in materials, design, or workmanship. Learn More > 30-Day Return Policy If unsatisfied, you may return unopened items within 30 days for a refund or exchange. Learn More > Membership Priority Orders will be dispatched within 1-2 business days after the product arrives. Delivery times will vary after shipment. --> Company Contact Us About Us Become Distributor Join Us Community Events Seeedstudio Design System Products & Solutions Product catalog Solution Customization Customer Service Shipping & Order Warranty& Returns Payment Information Support Tech support FAQ Wiki Forum Stay Tuned Stay up to date with the latest products,news and offers \u00a9 2008-2026 Seeed Technology Co.,Ltd. All rights reserved. Site Map Privacy Policy Export Control Compliance Security Policy Subscribe to Seeed Studio for the latest news and product updates. Your Coupon Code Shop Now -->",
+  "structured": [
+    "\n    {\n        \"@context\": \"https://schema.org/\",\n        \"@type\": \"Product\",\n        \"name\": \"Seeed Studio XIAO ESP32-C3 \",\n        \"image\": \"https://media-cdn.seeedstudio.com/media/catalog/product/cache/7f7f32ef807b8c2c2215b49801c56084/1/-/1-113991054-seeed-studio-xiao-esp32c3-45font_1.jpg\",\n        \"description\": \"\r\n\r\n\r\nSeeed Studio XIAO Series are diminutive development boards, sharing a similar hardware structure, where the size is literally thumb-sized. The code name &quot;XIAO&quot; here represents its half feature &quot;Tiny&quot;, and the other half will be &quot;Puissant&quot;.\r\nSeeed Studio XIAO ESP32C3 adopts new RISC-V architecture, supporting both Wi-Fi and BLE wireless connectivities. For Internet of Things applications, you will find it is flexible and suitable for all kinds of IoT scenarios.\r\n\r\n\r\nFeature\r\n\r\n\r\n\r\nFlexible MCU Board: Incorporate the ESP32-C3 32-bit RISC-V chip, operating up to 160 MHz, mounted multiple development ports, supported by Arduino / CircuitPython\r\nOutstanding RF performance: Implement complete Wi-Fi functions and Bluetooth Low Energy, while supporting communication over 100m with a U.FL antenna\r\nElaborate Power Design: Provide 4 working modes as low as 44 \u03bcA\u00a0in deep sleep mode, while supporting lithium battery charge management\r\nThumb-sized Design: 21 x 17.5mm, Seeed Studio XIAO series classic form factor, suitable for wearable devices\u00a0\r\nPerfect for Production:\u00a0Breadboard-friendly &amp; SMD design, no components on the back\r\n\r\n\r\n\r\n\u00a0\r\nDescription\r\nSeeed Studio XIAO ESP32C3 has equipped\u00a0a\u00a0highly-integrated\u00a0ESP32-C3 chip, built around a 32-bit RISC-V chip processor with a four-stage pipeline that operates at up to 160 MHz.\u00a0\r\nThe board equips highly-integrated ESP32-C3 SoC. The chip has been installed with a complete 2.4GHz Wi-Fi subsystem which means it\u00a0supports\u00a0Station mode, SoftAP mode, SoftAP &amp;\u00a0Station\u00a0mode, and promiscuous mode\u00a0for multiple Wi-Fi applications. It works under\u00a0an\u00a0ultra-low power state, also\u00a0supporting features of Bluetooth 5 and Bluetooth mesh. There are 400 KB SRAM &amp; 4 MB Flash on the chip, allowing for more\u00a0programming\u00a0space, and bringing more possibilities\u00a0to\u00a0the\u00a0IoT control scenarios.\r\nBeing a number to the\u00a0Seeed Studio XIAO family, the board deservedly\u00a0maintains the classic thumb-sized form-factor design and elegant productization of single-sided components mounting. Meanwhile, it has equipped\u00a0with\u00a0a battery charge chip and integrated circuit for enhancing its ability to carry. This board comes included with an external antenna to increase the signal strength for wireless applications. There are 11 digital I/O that can be used as PWM pins and 4 analog i/o that can be used as ADC pins. It supports UART, IIC, and SPI serial communication ports. Utilizing its small and exquisite hardware design and the powerful onboard chip, programming by Arduino, it will offer more ability to wearable and portable devices or other applications.\u00a0\r\nPlease be noted that the pins are not included in this product. If you require the pins, please visit the following page to make a purchase.\u00a0\r\nStarter Kit with free Course for all Electronics Neophytes and Enthusiasts\r\nSeeed Studio has provided the\u00a0Grove Starter Kit\u00a0along with\u00a0free and detailed courses\u00a0for you quickly get started with microcontrollers and electronics, regarding all the Seeed Studio XIAO boards, promising you a great learning experience.\r\nNot only programming but also electronics knowledge is not required, you will be taken step by step, from\u00a0understanding the basic concepts to exercising the simple projects individually, finally being able to\u00a0build complex, interesting, wearable projects\u00a0on your own, owing a\u00a0practical electronic product prototype\u00a0from the course.\r\n\r\nYou can have access to the\u00a0Seeed Studio Grove ecosystem\u00a0by connecting it to the compatible\u00a0Seeed Studio XIAO expansion board. We have developed more than\u00a0400 Grove modules, covering a wide range of applications that can fulfill various needs. Get started and explore the infinite possibilities of the Seeed Studio XIAO series!\r\n\r\n\u00a0\r\nIf you are interested in programming embedded machine learning, we have\u00a0Codecraft\u00a0visual programming that can help you quickly start your own TinyML project. And we have set up a\u00a0#tinyml\u00a0channel on our Discord server, please click to join for 24/7 making, sharing, discussing, and helping each other out.\u00a0\r\nWe already have 5 XIAO products based on different solutions in the XIAO family,\u00a0to help you better understand the differences and choose the most suitable part for your projects, please refer to the\u00a0Seeed Studio XIAO Series Page.\r\n\r\n\r\n\r\nAttention\r\n\r\nIt will be a little hard to connect the antenna at the first time using the board.\r\nPlease connect the antenna at the vertical direction and do not drag at the horizontal direction.\r\n\r\n\r\n\r\n\u00a0\r\nSpecification\r\n\r\n\r\n\r\n\r\n\r\n  \r\n\r\n\r\nParameter\u00a0\r\nDescription\r\n\r\n\r\nProcessor\r\nESP32-C3 SoC\r\n\r\n\r\nRISC-V single-core 32-bit chip processor with a four-stage pipeline that operates at up to 160 MHz\r\n\r\n\r\nWireless\r\nComplete 2.4GHz Wi-Fi subsystem\r\n\r\n\r\nBluetooth 5.0/ Bluetooth mesh\r\n\r\n\r\nOn-chip Memory\r\n400KB SRAM &amp; 4MB Flash\r\n\r\n\r\nInterface\r\n1x UART, 1x IIC, 1x SPI,11x GPIO(PWM), 4x ADC\r\n\r\n\r\n1x Reset button, 1x Boot button\r\n\r\n\r\nDimensions\r\n21 x 17.5mm\r\n\r\n\r\nPower\r\nCircuit operating voltage: 3.3V@200mA\r\n\r\n\r\nCharging current: 350mA/100mA\r\n\r\n\r\nInput voltage (VIN): 5V\r\n\r\n\r\nDeep Sleep Power Consumption\r\nDeep Sleep Model: &gt;44 \u03bcA\r\n\r\n\r\nWi-Fi Enabled Power Consumption\r\nActive Model: &lt;75 mA\r\n\r\n\r\nModem-sleep Model: &lt;25 mA\r\n\r\n\r\nLight-sleep Model: &lt;4 mA\r\n\r\n\r\nBLE Enabled Power Consumption\r\nModem-sleep Model: &lt;27 mA\r\n\r\n\r\nLight-sleep Model: &lt;10 mA\r\n\r\n\r\nWorking Temperature\u00a0\r\n-40\u00b0C ~ 85\u00b0C\r\n\r\n\r\n\r\nApplication\r\n\r\nInternet of Things\r\nWearable devices\r\nHealth\u00a0monitoring\r\nEducation\r\nLow-Power(LP) networking\u00a0\r\nRapid prototyping\r\n\r\n\r\nApplication 1: Smart Private Garage\r\n\r\nMaterials: XIAO ESP32C3\u00a0*2, Grove - Button *1, Grove - Relay*1\r\nDescription:\r\nThis is a\u00a0peer-to-peer WiFi communication application, since\u00a0two XIAOs detect each other via\u00a0Wifi, the garage door will open or keep opening, and vice versa.\r\nImprovement:\r\nIt is nice to add an ultrasonic distance sensor to measure the car-to-door distance\u00a0and\u00a0an\u00a0OLED screen to check the status of the garage. If you want an onboard\u00a0voice sensor to command the door to open with vocal instruction,\u00a0try our XIAO BLE Sense.\u00a0\r\n\r\n\u00a0\r\n\u00a0\r\n\u00a0\r\nApplication 2: Remote Forest Tracker\u00a0\r\n\r\n\r\nMaterials: XIAO ESP32C3\u00a0*1, Grove - Wio - E5\u00a0*1, Grove - GPS *1\r\nDescription:\r\nThanks to the tiny size of the XIAO series, it is suitable to make the wearable devices, such as a small pet trackers.\u00a0This wearable device can be used as a simple GPS-Tracker which will lock\u00a0its current location\u00a0and publish other data via\u00a0LoRa.\r\nImprovement:\r\nA compass that shows direction and distance is a great added value to the tracker that you could consider. Meanwhile, publishing\u00a0altitude,\u00a0speed,\u00a0or other parameters could bring more scenarios to this tracker.\u00a0Besides, the chip ESP32-C3 allows\u00a0this tracker\u00a0to communicate over WiFi\u00a0or BLE, and therefore,\u00a0we can\u00a0upload the tracker\u2019s data or realize the Long Range-to-MQTT bridge as well.\u00a0\u00a0\r\n\r\n\u00a0\r\nProbably you are worried about the wireless capability of the above application of XIAO ESP32C3, and We have a 2.4GHz Rod Antenna for XIAO ESP32C3 which increases the wireless capability of the XIAO ESP32C3, The antenna is certified TELEC and XIAO ESP32C3 is compatible with Antenna, Check here to see more!\u00a0\r\n\r\nHardware Overview\r\n\r\n\u00a0\r\nPart List\r\n\r\n\r\n\r\nSeeed Studio XIAO ESP32C3\r\nx1\r\n\r\n\r\n\r\n\r\nAntenna\r\nx1\r\n\r\n\r\n\r\nCheck five pieces of 7-pin male header compatible with Seeed Studio XIAO Series Board!\r\nFAQ\r\nDoes the XIAO microcontroller come with a pin header?\r\nCurrently, all XIAOs don&#039;t come with a pin header. You can purchase them through Also add or pin header.\r\n\u00a0\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\r\n\u00a0\r\n\r\n\",\n        \"sku\": \"113991054\",\n        \"aggregateRating\": {\n            \"@type\": \"AggregateRating\",\n            \"bestRating\": 5,\n            \"worstRating\": 1,\n            \"ratingValue\": \"4.8\",\n            \"reviewCount\": \"319\"\n        },\n        \"offers\": {\n            \"@type\": \"Offer\",\n            \"priceCurrency\": \"USD\",\n            \"url\": \"https://www.seeedstudio.com/Seeed-XIAO-ESP32C3-p-5431.html\",\n            \"availability\": \"https://schema.org/InStock\",\n             \"price\": \"4.99\"\n        }\n    }\n"
+  ]
+}

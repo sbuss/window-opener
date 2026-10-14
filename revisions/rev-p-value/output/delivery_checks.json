@@ -70,7 +70,9 @@
   "optional_fit_coupon": 1,
   "zip_matches_cut_masters": true,
   "baseline_O_unchanged": true,
-  "new_native_sha256": "07985afe1da9c61e9246c335a1c77c2ea489731181ed033e2cba7d34ec3f708a",
-  "scope": "Complete digital revision; prototype quote/fit package. Physical fit, force calibration, clamp grip and endpoint installation remain unverified.",
+  "new_native_sha256": "e42d1260f7235c0a838b2009cd3e2ab19b78f5dee59620e74336fc9a88fea416",
+  "motor_drawing_check_pass": true,
+  "manufacturing_release": false,
+  "scope": "Supplier audit and corrected motor representation; not a complete installation or fabrication release. Stock clamp, pivot retention, bearing bolt depth and protected controls remain open.",
   "physical_validation": false
 }

@@ -1,0 +1,572 @@
+{
+  "requested_url": "https://www.adafruit.com/product/753",
+  "final_url": "https://www.adafruit.com/product/753",
+  "retrieved_utc": "2026-10-14T22:03:23.709007+00:00",
+  "links": [
+    {
+      "text": "turn UP the TERROR!",
+      "url": "https://www.adafruit.com/explore/halloween-2026"
+    },
+    {
+      "text": "Shop",
+      "url": "https://www.adafruit.com/"
+    },
+    {
+      "text": "Learn",
+      "url": "https://learn.adafruit.com/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://blog.adafruit.com/"
+    },
+    {
+      "text": "Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "IO",
+      "url": "https://io.adafruit.com/"
+    },
+    {
+      "text": "LIVE!",
+      "url": "https://www.youtube.com/adafruit/live"
+    },
+    {
+      "text": "AdaBox",
+      "url": "https://www.adafruit.com/adabox"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Create Account",
+      "url": "https://accounts.adafruit.com/users/sign_up/"
+    },
+    {
+      "text": "New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "All Categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.adafruit.com/support"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Products",
+      "url": "https://www.adafruit.com/product/753#adafruit-header"
+    },
+    {
+      "text": "view all  categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "CircuitPython",
+      "url": "https://www.adafruit.com/category/956"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "STEMMA / STEMMA QT",
+      "url": "https://www.adafruit.com/category/1005"
+    },
+    {
+      "text": "LCDs & Displays",
+      "url": "https://www.adafruit.com/category/63"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "RP2040 / Pico",
+      "url": "https://www.adafruit.com/category/875"
+    },
+    {
+      "text": "Accessories",
+      "url": "https://www.adafruit.com/category/234"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.adafruit.com/category/889"
+    },
+    {
+      "text": "Books",
+      "url": "https://www.adafruit.com/category/40"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Cables",
+      "url": "https://www.adafruit.com/category/33"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Development Boards",
+      "url": "https://www.adafruit.com/category/851"
+    },
+    {
+      "text": "E-Ink / ThinkInk",
+      "url": "https://www.adafruit.com/category/150"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Kits & Projects",
+      "url": "https://www.adafruit.com/category/203"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "Mechanical Keyboards",
+      "url": "https://www.adafruit.com/category/1020"
+    },
+    {
+      "text": "Neopixels",
+      "url": "https://www.adafruit.com/category/168"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Prototyping",
+      "url": "https://www.adafruit.com/category/82"
+    },
+    {
+      "text": "Robotics & CNC",
+      "url": "https://www.adafruit.com/category/227"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Wearables",
+      "url": "https://www.adafruit.com/category/65"
+    },
+    {
+      "text": "Wireless",
+      "url": "https://www.adafruit.com/category/112"
+    },
+    {
+      "text": "Clearance Sale",
+      "url": "https://www.adafruit.com/category/1025"
+    },
+    {
+      "text": "view all  New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $8.95",
+      "url": "https://www.adafruit.com/product/6526"
+    },
+    {
+      "text": "NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6527"
+    },
+    {
+      "text": "Adafruit TCS3448 14-Channel Light / Color Sensor Breakout \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6525"
+    },
+    {
+      "text": "Adafruit TSL2585 Digital UVA and Ambient Light Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $7.50",
+      "url": "https://www.adafruit.com/product/6524"
+    },
+    {
+      "text": "view all  Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6407"
+    },
+    {
+      "text": "Adafruit STSPIN220 Stepper Motor Driver Breakout Board \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $6.50",
+      "url": "https://www.adafruit.com/product/6353"
+    },
+    {
+      "text": "Adafruit TPS61169 Constant Current Boost Converter for LEDs \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $4.50",
+      "url": "https://www.adafruit.com/product/6354"
+    },
+    {
+      "text": "Adafruit Sparkle Motion Stick + Enclosure Kit \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6333"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "What's New",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Passives",
+      "url": "https://www.adafruit.com/category/156"
+    },
+    {
+      "text": "Play video: Decoupling Capacitors - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=LrtR0OEsZpc&t=0"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=LrtR0OEsZpc&t=0"
+    },
+    {
+      "text": "Play video: Multimeter Capacitance Measurement - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=wSJ-P2JOcpI&t=0"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=wSJ-P2JOcpI&t=0"
+    },
+    {
+      "text": "Play video: Cap Types: Electrolytic &amp; Ceramic - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=7wBMDoM7C_U&t=0"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=7wBMDoM7C_U&t=0"
+    },
+    {
+      "text": "Play video: Capacitor Polarity - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=xTTVxRpm08A&t=0"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=xTTVxRpm08A&t=0"
+    },
+    {
+      "text": "Play video: Capacitor Polarity - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=xTTVxRpm08A"
+    },
+    {
+      "text": "Play video: Cap Types: Electrolytic & Ceramic - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=7wBMDoM7C_U"
+    },
+    {
+      "text": "Play video: Decoupling Capacitors - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=LrtR0OEsZpc&t=566"
+    },
+    {
+      "text": "Play video: Multimeter Capacitance Measurement - Collin\u2019s Lab Notes #adafruit #collinslabnotes",
+      "url": "https://www.youtube.com/watch?v=wSJ-P2JOcpI&t=566"
+    },
+    {
+      "text": "Datasheet for the 0.1uF capacitors",
+      "url": "https://cdn-shop.adafruit.com/datasheets/mkseries.pdf"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/the-picsellator"
+    },
+    {
+      "text": "The PICsellator",
+      "url": "https://learn.adafruit.com/the-picsellator"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/proximity-based-lighting"
+    },
+    {
+      "text": "Proximity Based Lighting",
+      "url": "https://learn.adafruit.com/proximity-based-lighting"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/humidity-and-temperature-monitor-redux-e-ink-display"
+    },
+    {
+      "text": "Humidity and Temperature Monitor with E-Ink Display",
+      "url": "https://learn.adafruit.com/humidity-and-temperature-monitor-redux-e-ink-display"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/clue-metal-detector-circuitpython"
+    },
+    {
+      "text": "CLUE Metal Detector in CircuitPython",
+      "url": "https://learn.adafruit.com/clue-metal-detector-circuitpython"
+    },
+    {
+      "text": "See All Guides",
+      "url": "https://learn.adafruit.com/products/753/guides"
+    },
+    {
+      "text": "10uF 50V Electrolytic Capacitors - Pack of 10",
+      "url": "https://www.adafruit.com/product/2195"
+    },
+    {
+      "text": "220uF 16V Electrolytic Capacitors - Pack of 10",
+      "url": "https://www.adafruit.com/product/2192"
+    },
+    {
+      "text": "100uF 16V Electrolytic Capacitors - Pack of 10",
+      "url": "https://www.adafruit.com/product/2193"
+    },
+    {
+      "text": "3.3V 800mA Linear Voltage Regulator - LD1117-3.3 TO-220",
+      "url": "https://www.adafruit.com/product/2165"
+    },
+    {
+      "text": "3.3V 250mA Linear Voltage Regulator - L4931-3.3 TO-92",
+      "url": "https://www.adafruit.com/product/2166"
+    },
+    {
+      "text": "5V 1.5A Linear Voltage Regulator - 7805 TO-220",
+      "url": "https://www.adafruit.com/product/2164"
+    },
+    {
+      "text": "Reset / Enable Controller - KA75330 3.3V Voltage Detector",
+      "url": "https://www.adafruit.com/product/3428"
+    },
+    {
+      "text": "Mouser Electronics \n\t\t\t\t\t United States",
+      "url": "https://www.mouser.com/manufacturer/adafruit/"
+    },
+    {
+      "text": "Little Bird Electronics \n\t\t\t\t\t Australia",
+      "url": "http://littlebirdelectronics.com.au/"
+    },
+    {
+      "text": "NTREX, Inc.- Devicemart \n\t\t\t\t\t South Korea",
+      "url": "http://www.devicemart.co.kr/"
+    },
+    {
+      "text": "Circuitrocks \n\t\t\t\t\t Philippines",
+      "url": "http://circuit.rocks/"
+    },
+    {
+      "text": "Core Electronics \n\t\t\t\t\t Australia",
+      "url": "http://www.core-electronics.com.au/"
+    },
+    {
+      "text": "The Pi Hut \n\t\t\t\t\t United Kingdom",
+      "url": "http://thepihut.com/"
+    },
+    {
+      "text": "Makersify \n\t\t\t\t\t United Kingdom",
+      "url": "http://makersify.com/"
+    },
+    {
+      "text": "SB Components Ltd \n\t\t\t\t\t United Kingdom",
+      "url": "https://shop.sb-components.co.uk"
+    },
+    {
+      "text": "Distributors page",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Description",
+      "url": "https://www.adafruit.com/product/753#description"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://www.adafruit.com/product/753#technical-details"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.adafruit.com/contact_us"
+    },
+    {
+      "text": "Tech Support Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.adafruit.com/faq"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "Freebies",
+      "url": "https://www.adafruit.com/free"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://www.adafruit.com/terms_of_service"
+    },
+    {
+      "text": "Privacy & Legal",
+      "url": "https://www.adafruit.com/privacy"
+    },
+    {
+      "text": "Website Accessibility",
+      "url": "https://www.adafruit.com/accessibility"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "Press",
+      "url": "https://www.adafruit.com/press"
+    },
+    {
+      "text": "Educators",
+      "url": "https://www.adafruit.com/educators"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://jobs.adafruit.com"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Isaac Asimov",
+      "url": "http://en.wikipedia.org/wiki/Isaac_Asimov"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.instagram.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://fosstodon.org/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.facebook.com/adafruitindustries"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://github.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.tiktok.com/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafruit.tumblr.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.threads.net/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafru.it/discord"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/adafruit.com"
+    },
+    {
+      "text": "A Minority and Woman-owned Business Enterprise (M/WBE)",
+      "url": "https://www.adafruit.com/about"
+    }
+  ],
+  "text": "0.1uF ceramic capacitors - 10 pack : Adafruit Industries, Unique & fun DIY electronics and kits \u23f0 The Halloween countdown has begun \ud83c\udf83\ud83d\udc7b\ud83d\udc0d Are you ready to turn UP the TERROR! ? Skip Navigation Shop Learn Blog Forums IO LIVE! AdaBox Sign In Shopping cart, 0 items. toggle menu Search Shopping cart, 0 items. Sign In | Create Account New Products Featured Products Gift Ideas Circuit Playground Feather Raspberry Pi Arduino LEDs All Categories Support Shipping & Returns About Us Products Products navigation Shop Categories view all categories Arduino CircuitPython Circuit Playground Feather STEMMA / STEMMA QT LCDs & Displays Raspberry Pi RP2040 / Pico Accessories Batteries Books Breakout Boards Cables Components & Parts Development Boards E-Ink / ThinkInk Gift Certificates Kits & Projects LEDs Mechanical Keyboards Neopixels Power Prototyping Robotics & CNC Sensors Tools Wearables Wireless Clearance Sale New Products view all New Products NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers $8.95 NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers $9.95 Adafruit TCS3448 14-Channel Light / Color Sensor Breakout $19.95 Adafruit TSL2585 Digital UVA and Ambient Light Sensor $7.50 Featured Products view all Featured Products Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor $9.95 Adafruit STSPIN220 Stepper Motor Driver Breakout Board $6.50 Adafruit TPS61169 Constant Current Boost Converter for LEDs $4.50 Adafruit Sparkle Motion Stick + Enclosure Kit $19.95 Gift Ideas What's New Search Components & Parts / Passives / 0.1uF ceramic capacitors - 10 pack 0.1uF ceramic capacitors - 10 pack Product ID: 753 $1.95 Product Images and Video Play video: Decoupling Capacitors - Collin\u2019s Lab Notes #adafruit #collinslabnotes Play video: Multimeter Capacitance Measurement - Collin\u2019s Lab Notes #adafruit #collinslabnotes Play video: Cap Types: Electrolytic &amp; Ceramic - Collin\u2019s Lab Notes #adafruit #collinslabnotes Play video: Capacitor Polarity - Collin\u2019s Lab Notes #adafruit #collinslabnotes Qty Discount 1-9 $1.95 10-99 $1.76 100+ $1.56 In stock Add to Cart Qty Discount 1-9 $1.95 10-99 $1.76 100+ $1.56 In stock Add to Wishlist Description As any engineer will tell you, 0.1uF ceramic capacitors are the magic fairy dust of electronics - sprinkle them over your circuit schematics for good luck! But seriously, a 0.1uF capacitor right next to the VCC pin of your chips will improve stability by filtering out power supply spikes and noise that can cause flaky behavior. We love these little guys, they have 0.1\" spacing so fit into any perf or breadboard, compact and good quality. We use these exclusively in all our kits, and are always handy for any project or prototype! So useful, we offer them in packs of 10. Each capacitor is coded 104 , 0.1uF value, -20%/+80% tolerance (so they're best used for power supplies, perhaps not great for precision filter design), 50V max voltage. Play video: Capacitor Polarity - Collin\u2019s Lab Notes #adafruit #collinslabnotes Play video: Cap Types: Electrolytic & Ceramic - Collin\u2019s Lab Notes #adafruit #collinslabnotes Play video: Decoupling Capacitors - Collin\u2019s Lab Notes #adafruit #collinslabnotes Play video: Multimeter Capacitance Measurement - Collin\u2019s Lab Notes #adafruit #collinslabnotes Technical Details Datasheet for the 0.1uF capacitors Learn The PICsellator Veni, vidi, blinki Proximity Based Lighting Have lights react when something gets close. Useful or spooky? You decide. Humidity and Temperature Monitor with E-Ink Display Revisiting a project with newer hardware and expanded features. CLUE Metal Detector in CircuitPython Metal detecting with a CLUE or Circuit Playground Bluefruit in CircuitPython See All Guides May We Also Suggest\u2026 10uF 50V Electrolytic Capacitors - Pack of 10 220uF 16V Electrolytic Capacitors - Pack of 10 100uF 16V Electrolytic Capacitors - Pack of 10 3.3V 800mA Linear Voltage Regulator - LD1117-3.3 TO-220 3.3V 250mA Linear Voltage Regulator - L4931-3.3 TO-92 5V 1.5A Linear Voltage Regulator - 7805 TO-220 Reset / Enable Controller - KA75330 3.3V Voltage Detector Distributors Mouser Electronics United States Little Bird Electronics Australia NTREX, Inc.- Devicemart South Korea Circuitrocks Philippines Core Electronics Australia The Pi Hut United Kingdom Makersify United Kingdom SB Components Ltd United Kingdom See our Distributors page for a complete list of distributors. 0.1uF ceramic capacitors - 10 pack Product ID: 753 $1.95 In stock Add to Cart Qty Discount 1-9 $1.95 10-99 $1.76 100+ $1.56 Add to Wishlist Description Technical Details Contact Us Tech Support Forums FAQs Shipping & Returns Freebies Terms of Service Privacy & Legal Website Accessibility About Us Press Educators Distributors Jobs Gift Cards \u201c The most exciting phrase to hear in science, the one that heralds new discoveries, is not 'Eureka!' but 'That's funny...'\u201d Isaac Asimov A Minority and Woman-owned Business Enterprise (M/WBE) \u00d7 Create New Wishlist Name Description Create Wishlist",
+  "structured": [
+    "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"WebSite\",\n  \"url\": \"https://www.adafruit.com/\",\n  \"potentialAction\": {\n    \"@type\": \"SearchAction\",\n    \"target\": \"https://www.adafruit.com/search?g=1&q={search_term}\",\n    \"query-input\": \"required name=search_term\"\n  }\n}\n",
+    "\n{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"Product\",\"name\":\"0.1uF ceramic capacitors - 10 pack\",\"description\":\"As any engineer will tell you, 0.1uF ceramic capacitors are the magic fairy dust of electronics - sprinkle them over your circuit schematics for good luck! But seriously, a 0.1uF capacitor right next to the VCC pin of your chips will improve stability by filtering out power supply spikes and noise that can cause flaky behavior. We love these little guys, they have 0.1&quot; spacing so fit into any perf or breadboard, compact and good quality. We use these exclusively in all our kits, and are always handy for any project or prototype! So useful, we offer them in packs of 10.\",\"sku\":753,\"image\":[\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/753-02.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/753-05.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/753-04.jpg\"],\"offers\":{\"@type\":\"Offer\",\"availability\":\"http:\\/\\/schema.org\\/InStock\",\"price\":\"1.9500\",\"priceCurrency\":\"USD\",\"itemCondition\":\"http:\\/\\/schema.org\\/NewCondition\",\"url\":\"https:\\/\\/adafruit.com\\/product\\/753\",\"description\":\"As any engineer will tell you, 0.1uF ceramic capacitors are the magic fairy dust of electronics - sprinkle them over your circuit schematics for good luck! But seriously, a 0.1uF capacitor right next to the VCC pin of your chips will improve stability by filtering out power supply spikes and noise that can cause flaky behavior. We love these little guys, they have 0.1&quot; spacing so fit into any perf or breadboard, compact and good quality. We use these exclusively in all our kits, and are always handy for any project or prototype! So useful, we offer them in packs of 10.Each capacitor is coded 104, 0.1uF value, -20%\\/+80% tolerance (so they&#39;re best used for power supplies, perhaps not great for precision filter design), 50V max voltage.\"}}"
+  ]
+}

@@ -1,4 +1,6 @@
-# Rev P — prototype assembly and fit checks
+# Rev P3 — retained prototype assembly instructions
+
+**HOLD:** the supplier audit found unresolved stock-clamp selection, pivot retention and bearing screw depth. Instructions below describe the existing prototype, not an approved installation. Correct those interfaces first; do not purchase the discontinued CADDY clamp solely to resolve missing design documentation.
 
 Use the native model or interactive cutaway alongside these instructions. Dimensions are millimeters unless stated. Keep motor power disconnected while fitting the mechanism or springs. The release stop protects spring travel; it is not a window end limit.
 
@@ -22,7 +24,7 @@ Deburr all cut edges and finish the four pivot pilots. Match P02/P04 pairs; keep
 
 ## Pivots and springs
 
-The20mm shoulder screws replace the40mm screws. At each pivot, from head toward thread: fixed bushing flange; fixed ear;2.825mm nominal gap; moving rib; moving bushing flange; one8mm spacer; one0.5mm shim; M5 end washer and M5 nyloc. The nominal axial freedom is0.325mm. Align both pivots and adjust purchased shims for real tolerances; tightening the nut must not clamp the moving ribs. Check that the6mm threaded tip reaches the nylon insert. Four8H7 bushing seats are retained: removing their controlled fit was not a worthwhile saving.
+The20mm shoulder screws replace the40mm screws. At each pivot, from head toward thread: fixed bushing flange; fixed ear;2.825mm nominal gap; moving rib; moving bushing flange; one8mm spacer; one0.5mm shim; M5 end washer and M5 nyloc. The nominal axial freedom is0.325mm. Align both pivots and adjust purchased shims for real tolerances; tightening the nut must not clamp the moving ribs. P3 audit:6mm thread minus1mm washer minus5mm nut leaves no nominal protrusion; this retention stack must be revised or documented before release. Four8H7 bushing seats are retained: removing their controlled fit was not a worthwhile saving.
 
 Two ServoCity2915-0001-0002 extension springs run along the LEFT side of the carriage, clear of the shaft. The fixed eye is at local(x,y)=(-26,-47); the moving eye has a vertical slot atx=-26,y=-107…-95. Model nominaly=-102 gives55mm eye separation. The rear spring is behind the rear ear atz=-171.5; the front spring is ahead of its ear atz=-34.325. Different pin spacer lengths put them in available space. These are stock8mm-OD,48–80mm eye-center springs with M4-compatible eyes; do not cut or bend them.
 
@@ -50,6 +52,6 @@ Remove the rope if desired. Clean only the pulley contact rims; keep grease on t
 
 Bench-test reversing and the two COM/NC limit loops using the [control specification](../../controls/CONTROL_SPEC.md). Each limit must disable only its approach direction and allow retreat. Final limit brackets/flags (E20) cannot be located from an assumed turn count: set them from actual output/window travel, before mechanical hard stops. Do not use roller turn count as the only endpoint detector because the friction drive can slip.
 
-For supervised hold-to-run testing, use the fused12V supply and accessible master disconnect. Record current in both directions, traction/slip, mounting movement and temperature. Stop if the clamps rotate or the old mechanism binds. At the assumed5lbf pull, the attachment must react roughly1.4Nm of torque about the housing. The shell and motor bearing ratings do not prove the old housing or clamp grip.
+The described manual circuit has no latched jam cutoff or timeout. A stock2A driver limit and2A fuse do not protect the1.6A-stall motor. Resolve protection before powered installation; any controlled bench test needs deliberate current limiting and immediate power isolation. Record current in both directions, traction/slip, mounting movement and temperature. Stop if the clamps rotate or the old mechanism binds. At the assumed5lbf pull, the attachment must react roughly1.4Nm of torque about the housing. The shell and motor bearing ratings do not prove the old housing or clamp grip.
 
 Automatic temperature control requires the separate specified current monitor, timeout/fault firmware and calibrated end limits. The existing Home Assistant template uses75F open /70F close, but firmware is not implemented and this package is not ready for unattended operation.

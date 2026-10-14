@@ -35,6 +35,15 @@ for o in src.Objects:
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  if o.SpringMoving:
   sh.rotate(OLD_S,V(0,0,1),-OLD_ENG);sh.translate(V(0,CY-OLD_CY,0))
+ if name=='GM37_motor_envelope':
+  # E-S Motor drawing retrieved 2026-10-14: 7mm eccentricity, L=26.5,
+  # 47mm body+encoder, and a 12mm-diameter boss projecting 6mm (not2).
+  boss=Part.makeCylinder(6,6,V(0,CY,-78),V(0,0,1)).cut(Part.makeCylinder(3,6,V(0,CY,-78),V(0,0,1)))
+  sh=sh.fuse(boss).removeSplitter()
+  q=q|{'note':'E-S Motor 37SG-3530-270K-EN drawing archived in research/interface-audit-2026-10-14/motor_drawing.pdf. Verified7mm eccentricity,26.5mm gearbox,47mm rear length and12mm-diameter x6mm boss. Rear connector/wire sweep remains unmodeled.'}
+ if name=='GM37_output_shaft':
+  sh=Part.makeCylinder(3,21.5,V(0,CY,-78),V(0,0,1)).cut(Part.makeBox(8,2,12.1,V(-4,CY+2.5,-68.5)))
+  q=q|{'note':'Manufacturer drawing:6mm D shaft,21.5+/-0.5mm projection,12mm flat from tip. Nominal shaft-end gap1.5mm; tolerance range1–2mm. Coupler insertion12–13mm on motor side.'}
  if name=='Motor_clamp_88':
   # Rev I inverted this clamp about its bore. Restore the supplier mounting
   # orientation: feet DOWN, 24 mm below the bore, onto the 10 mm spacers.

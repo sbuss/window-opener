@@ -21,11 +21,16 @@ d=json.loads((R/'output/model_data.json').read_text());
 for name in ('new_compare.html','motion_review.html'):
  embedded=json.loads(re.search(r'const D=(.*?),report=',(R/'output'/name).read_text()).group(1));assert embedded==d,name
 parts=d['parts'];bom=json.loads((R/'research/bom.json').read_text());byid={q['id']:q for q in bom}
-# P1/P2 repair existing-part representations; purchased quantities and cuts stay fixed.
+# P1/P2/P3 repair existing-part representations; purchased quantities and cuts stay fixed.
 prior=json.loads(subprocess.check_output(['git','show','rev-p-value-prototype:revisions/rev-p-value/output/model_data.json'],cwd=PR))
 prior_parts={q['name']:q for q in prior['parts']}
 geometry_changes=[q['name'] for q in parts if any(q[k]!=prior_parts[q['name']][k] for k in ('vertices','faces'))]
-assert geometry_changes==['Motor_clamp_88','Direct_pipe_clamp_-145','Direct_pipe_clamp_-40'],geometry_changes
+assert set(geometry_changes)=={'GM37_motor_envelope','GM37_output_shaft','Motor_clamp_88','Direct_pipe_clamp_-145','Direct_pipe_clamp_-40'},geometry_changes
+md=json.loads((R/'output/motor_drawing_checks.json').read_text());assert md['pass_all']
+assert md['native_sha256']==hashlib.sha256((R/'cad/transom_value_rev_p.FCStd').read_bytes()).hexdigest()
+assert 'HOLD' in byid['C01']['notes'] and 'HOLD' in byid['F34']['notes']
+assert '2800-series' in byid['F25']['url']
+assert 'next.henkel' in byid['F35']['url']
 prior_bom=json.loads(subprocess.check_output(['git','show','rev-p-value-prototype:revisions/rev-p-value/research/bom.json'],cwd=PR))
 assert [(q['id'],q['sku'],q['quantity']) for q in bom]==[(q['id'],q['sku'],q['quantity']) for q in prior_bom]
 assert len(byid)==len(bom);assert all(q['url'].startswith('https://') for q in bom)
@@ -55,5 +60,5 @@ with zipfile.ZipFile(R/'sendcutsend/Rev_P_SendCutSend.zip') as z:
  assert not any(n.endswith(('.FCStd1','.step','.FCStd')) for n in z.namelist())
 for rel,sha in json.loads((R/'sendcutsend/SHA256SUMS.json').read_text()).items():assert hashlib.sha256((R/rel).read_bytes()).hexdigest()==sha,rel
 old=PR/'revisions/rev-o-fabrication/cad/transom_integrated_rev_o.FCStd';assert hashlib.sha256(old.read_bytes()).hexdigest()=='09b69328e7d6a137ccb89e49aa8b882e07741aa1b3f98b7536f5bacf5ccea041'
-report=dict(housing_clamp_envelope_connectivity_pass=True,housing_clamp_vendor_geometry_verified=False,motor_mount_contact_pass=True,python_syntax='pass',browser_scripts=scripts,local_links_checked=len(links),bom_rows=len(bom),all_rows_linked=True,stock_inventory_checks=checks,plain_M4_nuts=nuts,M4_washers=washers,changed_cut_profiles=changed,cut_profiles=9,assembly_cut_pieces=11,optional_fit_coupon=1,zip_matches_cut_masters=True,baseline_O_unchanged=True,new_native_sha256=hashlib.sha256((R/'cad/transom_value_rev_p.FCStd').read_bytes()).hexdigest(),scope='Complete digital revision; prototype quote/fit package. Physical fit, force calibration, clamp grip and endpoint installation remain unverified.',physical_validation=False)
+report=dict(housing_clamp_envelope_connectivity_pass=True,housing_clamp_vendor_geometry_verified=False,motor_mount_contact_pass=True,python_syntax='pass',browser_scripts=scripts,local_links_checked=len(links),bom_rows=len(bom),all_rows_linked=True,stock_inventory_checks=checks,plain_M4_nuts=nuts,M4_washers=washers,changed_cut_profiles=changed,cut_profiles=9,assembly_cut_pieces=11,optional_fit_coupon=1,zip_matches_cut_masters=True,baseline_O_unchanged=True,new_native_sha256=hashlib.sha256((R/'cad/transom_value_rev_p.FCStd').read_bytes()).hexdigest(),motor_drawing_check_pass=True,manufacturing_release=False,scope='Supplier audit and corrected motor representation; not a complete installation or fabrication release. Stock clamp, pivot retention, bearing bolt depth and protected controls remain open.',physical_validation=False)
 (R/'output/delivery_checks.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

@@ -1,0 +1,656 @@
+{
+  "requested_url": "https://www.adafruit.com/product/3190",
+  "final_url": "https://www.adafruit.com/product/3190",
+  "retrieved_utc": "2026-10-14T22:03:23.544347+00:00",
+  "links": [
+    {
+      "text": "turn UP the TERROR!",
+      "url": "https://www.adafruit.com/explore/halloween-2026"
+    },
+    {
+      "text": "Shop",
+      "url": "https://www.adafruit.com/"
+    },
+    {
+      "text": "Learn",
+      "url": "https://learn.adafruit.com/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://blog.adafruit.com/"
+    },
+    {
+      "text": "Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "IO",
+      "url": "https://io.adafruit.com/"
+    },
+    {
+      "text": "LIVE!",
+      "url": "https://www.youtube.com/adafruit/live"
+    },
+    {
+      "text": "AdaBox",
+      "url": "https://www.adafruit.com/adabox"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Create Account",
+      "url": "https://accounts.adafruit.com/users/sign_up/"
+    },
+    {
+      "text": "New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "All Categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.adafruit.com/support"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Products",
+      "url": "https://www.adafruit.com/product/3190#adafruit-header"
+    },
+    {
+      "text": "view all  categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "CircuitPython",
+      "url": "https://www.adafruit.com/category/956"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "STEMMA / STEMMA QT",
+      "url": "https://www.adafruit.com/category/1005"
+    },
+    {
+      "text": "LCDs & Displays",
+      "url": "https://www.adafruit.com/category/63"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "RP2040 / Pico",
+      "url": "https://www.adafruit.com/category/875"
+    },
+    {
+      "text": "Accessories",
+      "url": "https://www.adafruit.com/category/234"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.adafruit.com/category/889"
+    },
+    {
+      "text": "Books",
+      "url": "https://www.adafruit.com/category/40"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Cables",
+      "url": "https://www.adafruit.com/category/33"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Development Boards",
+      "url": "https://www.adafruit.com/category/851"
+    },
+    {
+      "text": "E-Ink / ThinkInk",
+      "url": "https://www.adafruit.com/category/150"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Kits & Projects",
+      "url": "https://www.adafruit.com/category/203"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "Mechanical Keyboards",
+      "url": "https://www.adafruit.com/category/1020"
+    },
+    {
+      "text": "Neopixels",
+      "url": "https://www.adafruit.com/category/168"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Prototyping",
+      "url": "https://www.adafruit.com/category/82"
+    },
+    {
+      "text": "Robotics & CNC",
+      "url": "https://www.adafruit.com/category/227"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Wearables",
+      "url": "https://www.adafruit.com/category/65"
+    },
+    {
+      "text": "Wireless",
+      "url": "https://www.adafruit.com/category/112"
+    },
+    {
+      "text": "Clearance Sale",
+      "url": "https://www.adafruit.com/category/1025"
+    },
+    {
+      "text": "view all  New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $8.95",
+      "url": "https://www.adafruit.com/product/6526"
+    },
+    {
+      "text": "NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6527"
+    },
+    {
+      "text": "Adafruit TCS3448 14-Channel Light / Color Sensor Breakout \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6525"
+    },
+    {
+      "text": "Adafruit TSL2585 Digital UVA and Ambient Light Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $7.50",
+      "url": "https://www.adafruit.com/product/6524"
+    },
+    {
+      "text": "view all  Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6407"
+    },
+    {
+      "text": "Adafruit STSPIN220 Stepper Motor Driver Breakout Board \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $6.50",
+      "url": "https://www.adafruit.com/product/6353"
+    },
+    {
+      "text": "Adafruit TPS61169 Constant Current Boost Converter for LEDs \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $4.50",
+      "url": "https://www.adafruit.com/product/6354"
+    },
+    {
+      "text": "Adafruit Sparkle Motion Stick + Enclosure Kit \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6333"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "What's New",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Motor Control",
+      "url": "https://www.adafruit.com/category/865"
+    },
+    {
+      "text": "Play video: New Products 7/6/2016",
+      "url": "https://www.youtube.com/watch?v=9Ye1HgJaeVI&t=98"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=9Ye1HgJaeVI&t=98"
+    },
+    {
+      "text": "Play video: JP\u2019s Product Pick of the Week 1/23/24 DRV8871 DC Motor Driver",
+      "url": "https://www.youtube.com/watch?v=2Dj7P9SBb00&t=0"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=2Dj7P9SBb00&t=0"
+    },
+    {
+      "text": "Check out our tutorial for wiring diagrams, CAD files, example code and more!",
+      "url": "https://learn.adafruit.com/adafruit-drv8871-brushed-dc-motor-driver-breakout/"
+    },
+    {
+      "text": "Play video: JP\u2019s Product Pick of the Week 1/23/24 DRV8871 DC Motor Driver",
+      "url": "https://www.youtube.com/watch?v=2Dj7P9SBb00"
+    },
+    {
+      "text": "Play video: New Products 7/6/2016",
+      "url": "https://www.youtube.com/watch?v=9Ye1HgJaeVI&t=98"
+    },
+    {
+      "text": "EagleCAD and Fritzing files available in the tutorial",
+      "url": "https://learn.adafruit.com/adafruit-drv8871-brushed-dc-motor-driver-breakout/download"
+    },
+    {
+      "text": "Adafruit Pinguin",
+      "url": "https://github.com/adafruit/Adafruit_Pinguin"
+    },
+    {
+      "text": "DRV8871 Datasheet",
+      "url": "https://cdn-shop.adafruit.com/product-files/3190/drv8871.pdf"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/current-limiting-stepper-driver-with-drv8871"
+    },
+    {
+      "text": "Current Limiting Stepper Driver with DRV8871",
+      "url": "https://learn.adafruit.com/current-limiting-stepper-driver-with-drv8871"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/improve-low-speed-performance-of-brushed-dc-motors"
+    },
+    {
+      "text": "Improve the Low Speed of Brushed DC Motors",
+      "url": "https://learn.adafruit.com/improve-low-speed-performance-of-brushed-dc-motors"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/improve-brushed-dc-motor-performance"
+    },
+    {
+      "text": "Improve Brushed DC Motor Performance",
+      "url": "https://learn.adafruit.com/improve-brushed-dc-motor-performance"
+    },
+    {
+      "text": "See All Guides",
+      "url": "https://learn.adafruit.com/products/3190/guides"
+    },
+    {
+      "text": "Adafruit Motor/Stepper/Servo Shield for Arduino v3 Kit",
+      "url": "https://www.adafruit.com/product/1438"
+    },
+    {
+      "text": "Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board",
+      "url": "https://www.adafruit.com/product/2448"
+    },
+    {
+      "text": "Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/2305"
+    },
+    {
+      "text": "DC Toy / Hobby Motor - 130 Size",
+      "url": "https://www.adafruit.com/product/711"
+    },
+    {
+      "text": "Vibrating Mini Motor Disc",
+      "url": "https://www.adafruit.com/product/1201"
+    },
+    {
+      "text": "DC Motor in Micro Servo Body",
+      "url": "https://www.adafruit.com/product/2941"
+    },
+    {
+      "text": "Dual H-Bridge Motor Driver for DC or Steppers - 600mA - L293D",
+      "url": "https://www.adafruit.com/product/807"
+    },
+    {
+      "text": "Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit",
+      "url": "https://www.adafruit.com/product/2348"
+    },
+    {
+      "text": "DC Motor + Stepper FeatherWing Add-on For All Feather Boards",
+      "url": "https://www.adafruit.com/product/2927"
+    },
+    {
+      "text": "Rotating Door Lock DC Motor",
+      "url": "https://www.adafruit.com/product/3881"
+    },
+    {
+      "text": "L9110H H-Bridge Motor Driver for DC Motors - 8 DIP - 2.5V-12V 800mA - 2.5V-12V 800mA",
+      "url": "https://www.adafruit.com/product/4489"
+    },
+    {
+      "text": "Pimoroni Inventor 2350 W (Pico 2 W Aboard) - PIM733 - PIM733",
+      "url": "https://www.adafruit.com/product/6468"
+    },
+    {
+      "text": "van alles en meer \n\t\t\t\t\t Netherlands",
+      "url": "http://www.vanallesenmeer.nl/"
+    },
+    {
+      "text": "kjdelectronics \n\t\t\t\t\t United States",
+      "url": "https://kjdelectronics.com/"
+    },
+    {
+      "text": "Paradisetronic.com \n\t\t\t\t\t Germany",
+      "url": "https://paradisetronic.com/"
+    },
+    {
+      "text": "Letmeknow \n\t\t\t\t\t France",
+      "url": "https://letmeknow.fr/fr/133-adafruit-feather"
+    },
+    {
+      "text": "Play-Zone \n\t\t\t\t\t Switzerland",
+      "url": "http://www.play-zone.ch"
+    },
+    {
+      "text": "Sengoku Densyo Co., Ltd. \n\t\t\t\t\t Japan",
+      "url": "http://www.sengoku.co.jp/"
+    },
+    {
+      "text": "Pimoroni \n\t\t\t\t\t United Kingdom",
+      "url": "http://shop.pimoroni.com"
+    },
+    {
+      "text": "Pakronics \n\t\t\t\t\t Australia",
+      "url": "http://www.pakronics.com/"
+    },
+    {
+      "text": "BerryBase \n\t\t\t\t\t Germany",
+      "url": "https://www.berrybase.de/"
+    },
+    {
+      "text": "Kiwi Electronics \n\t\t\t\t\t Netherlands",
+      "url": "https://www.kiwi-electronics.com/en/"
+    },
+    {
+      "text": "Eckstein Komponente \n\t\t\t\t\t Germany",
+      "url": "https://eckstein-shop.de/"
+    },
+    {
+      "text": "Go Tronic \n\t\t\t\t\t France",
+      "url": "http://www.gotronic.fr/"
+    },
+    {
+      "text": "Electrokit Sweden AB \n\t\t\t\t\t Sweden",
+      "url": "https://www.electrokit.com/"
+    },
+    {
+      "text": "Core Electronics \n\t\t\t\t\t Australia",
+      "url": "http://www.core-electronics.com.au/"
+    },
+    {
+      "text": "Jameco \n\t\t\t\t\t United States",
+      "url": "http://www.jameco.com/"
+    },
+    {
+      "text": "Makersify \n\t\t\t\t\t United Kingdom",
+      "url": "http://makersify.com/"
+    },
+    {
+      "text": "The Pi Hut \n\t\t\t\t\t United Kingdom",
+      "url": "http://thepihut.com/"
+    },
+    {
+      "text": "Little Bird Electronics \n\t\t\t\t\t Australia",
+      "url": "http://littlebirdelectronics.com.au/"
+    },
+    {
+      "text": "Switch Science \n\t\t\t\t\t Japan",
+      "url": "http://www.switch-science.com"
+    },
+    {
+      "text": "Electronics123.com, Inc. \n\t\t\t\t\t United States",
+      "url": "https://www.electronics123.com"
+    },
+    {
+      "text": "nettop \n\t\t\t\t\t Greece",
+      "url": "http://www.nettop.gr/"
+    },
+    {
+      "text": "MicroCenter \n\t\t\t\t\t United States",
+      "url": "http://www.microcenter.com"
+    },
+    {
+      "text": "NTREX, Inc.- Devicemart \n\t\t\t\t\t South Korea",
+      "url": "http://www.devicemart.co.kr/"
+    },
+    {
+      "text": "SB Components Ltd \n\t\t\t\t\t United Kingdom",
+      "url": "https://shop.sb-components.co.uk"
+    },
+    {
+      "text": "DigiKey Electronics \n\t\t\t\t\t United States",
+      "url": "http://www.digikey.com/en/supplier-centers/a/adafruit?WT.z_link_source=Supplier%2520Index"
+    },
+    {
+      "text": "Mouser Electronics \n\t\t\t\t\t United States",
+      "url": "https://www.mouser.com/manufacturer/adafruit/"
+    },
+    {
+      "text": "BOTLAND B. DERKACZ SP.K.  \n\t\t\t\t\t Czech Republic",
+      "url": "https://botland.cz/"
+    },
+    {
+      "text": "BOTLAND B. DERKACZ SP.K.  \n\t\t\t\t\t Germany",
+      "url": "https://botland.de"
+    },
+    {
+      "text": "BOTLAND B. DERKACZ SP.K.  \n\t\t\t\t\t Poland",
+      "url": "https://botland.com.pl/"
+    },
+    {
+      "text": "Distributors page",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Description",
+      "url": "https://www.adafruit.com/product/3190#description"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://www.adafruit.com/product/3190#technical-details"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.adafruit.com/contact_us"
+    },
+    {
+      "text": "Tech Support Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.adafruit.com/faq"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "Freebies",
+      "url": "https://www.adafruit.com/free"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://www.adafruit.com/terms_of_service"
+    },
+    {
+      "text": "Privacy & Legal",
+      "url": "https://www.adafruit.com/privacy"
+    },
+    {
+      "text": "Website Accessibility",
+      "url": "https://www.adafruit.com/accessibility"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "Press",
+      "url": "https://www.adafruit.com/press"
+    },
+    {
+      "text": "Educators",
+      "url": "https://www.adafruit.com/educators"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://jobs.adafruit.com"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Marie Curie",
+      "url": "http://en.wikipedia.org/wiki/Marie_Curie"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.instagram.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://fosstodon.org/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.facebook.com/adafruitindustries"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://github.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.tiktok.com/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafruit.tumblr.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.threads.net/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafru.it/discord"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/adafruit.com"
+    },
+    {
+      "text": "A Minority and Woman-owned Business Enterprise (M/WBE)",
+      "url": "https://www.adafruit.com/about"
+    }
+  ],
+  "text": "Adafruit DRV8871 DC Motor Driver Breakout Board - 3.6A Max : Adafruit Industries, Unique & fun DIY electronics and kits \u23f0 The Halloween countdown has begun \ud83c\udf83\ud83d\udc7b\ud83d\udc0d Are you ready to turn UP the TERROR! ? Skip Navigation Shop Learn Blog Forums IO LIVE! AdaBox Sign In Shopping cart, 0 items. toggle menu Search Shopping cart, 0 items. Sign In | Create Account New Products Featured Products Gift Ideas Circuit Playground Feather Raspberry Pi Arduino LEDs All Categories Support Shipping & Returns About Us Products Products navigation Shop Categories view all categories Arduino CircuitPython Circuit Playground Feather STEMMA / STEMMA QT LCDs & Displays Raspberry Pi RP2040 / Pico Accessories Batteries Books Breakout Boards Cables Components & Parts Development Boards E-Ink / ThinkInk Gift Certificates Kits & Projects LEDs Mechanical Keyboards Neopixels Power Prototyping Robotics & CNC Sensors Tools Wearables Wireless Clearance Sale New Products view all New Products NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers $8.95 NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers $9.95 Adafruit TCS3448 14-Channel Light / Color Sensor Breakout $19.95 Adafruit TSL2585 Digital UVA and Ambient Light Sensor $7.50 Featured Products view all Featured Products Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor $9.95 Adafruit STSPIN220 Stepper Motor Driver Breakout Board $6.50 Adafruit TPS61169 Constant Current Boost Converter for LEDs $4.50 Adafruit Sparkle Motion Stick + Enclosure Kit $19.95 Gift Ideas What's New Search Breakout Boards / Motor Control / Adafruit DRV8871 DC Motor Driver Breakout Board - 3.6A Max Adafruit DRV8871 DC Motor Driver Breakout Board - 3.6A Max Product ID: 3190 $7.50 Product Images and Video Play video: New Products 7/6/2016 Play video: JP\u2019s Product Pick of the Week 1/23/24 DRV8871 DC Motor Driver Qty Discount 1-9 $7.50 10-99 $6.75 100+ $6.00 In stock Add to Cart Qty Discount 1-9 $7.50 10-99 $6.75 100+ $6.00 In stock Add to Wishlist Description Crank up your robotics with powerful Adafruit DRV8871 motor driver breakout board . This motor driver has a lot of great specs that make it useful for a wide variety of mechatronics. In particular, the simple resistor-set current limiting and auto-magic PWM support make it super easy to use with just about any brushed DC motor. Check out the specs for the DRV8871: 6.5V to 45V motor power voltage Up to 5.5V logic level on IN pins 565m\u03a9 Typical RDS(on) (high + low) 3.6A peak current PWM control Current limiting/regulation without an inline sense resistor Undervoltage lockout Overcurrent protection Thermal shutdown Using it is super simple. Connect your motor to the OUT terminal block. Power the board with 6.5-45VDC power on VMotor and provide the H-bridge input control on IN1 and IN2 . You can even PWM the inputs and the driver chip will do the right thing. You can set the current limiting with an external resistor Rlim . We solder in a 30K resistor by default for a ~2A current limit, however you can remove this resistor and/or solder a resistor over it to change the resistance and change the limit. Each order comes with one fully assembled and tested motor driver breakout with two pre-soldered 2-pin terminal blocks and a small strip of header. Some light soldering is required to attach the header, but it's a simple task that can be done with basic soldering equipment. Check out our tutorial for wiring diagrams, CAD files, example code and more! Play video: JP\u2019s Product Pick of the Week 1/23/24 DRV8871 DC Motor Driver Play video: New Products 7/6/2016 Technical Details EagleCAD and Fritzing files available in the tutorial Revision History: As of February 12, 2024 \u2013 We added two pre-soldered terminal blocks. As of August 22, 2023 \u2013 we've updated this PCB with Adafruit Pinguin to make a lovely and legible silkscreen - you may get the new PCB or the older version with vector fonts - both are identical other than the fancy silkscreen. DRV8871 Datasheet Learn Current Limiting Stepper Driver with DRV8871 Got big motors to drive? Call in the choppers! Improve the Low Speed of Brushed DC Motors Sometimes the lowest speed of your robot just isn't slow enough. Improve Brushed DC Motor Performance Sometimes the lowest speed of your robot just isn't slow enough. See All Guides May We Also Suggest\u2026 Adafruit Motor/Stepper/Servo Shield for Arduino v3 Kit Adafruit TB6612 1.2A DC/Stepper Motor Driver Breakout Board Adafruit DRV2605L Haptic Motor Controller - STEMMA QT / Qwiic DC Toy / Hobby Motor - 130 Size Vibrating Mini Motor Disc DC Motor in Micro Servo Body Dual H-Bridge Motor Driver for DC or Steppers - 600mA - L293D Adafruit DC & Stepper Motor HAT for Raspberry Pi - Mini Kit DC Motor + Stepper FeatherWing Add-on For All Feather Boards Rotating Door Lock DC Motor L9110H H-Bridge Motor Driver for DC Motors - 8 DIP - 2.5V-12V 800mA - 2.5V-12V 800mA Pimoroni Inventor 2350 W (Pico 2 W Aboard) - PIM733 - PIM733 Distributors van alles en meer Netherlands kjdelectronics United States Paradisetronic.com Germany Letmeknow France Play-Zone Switzerland Sengoku Densyo Co., Ltd. Japan Pimoroni United Kingdom Pakronics Australia BerryBase Germany Kiwi Electronics Netherlands Eckstein Komponente Germany Go Tronic France Electrokit Sweden AB Sweden Core Electronics Australia Jameco United States Makersify United Kingdom The Pi Hut United Kingdom Little Bird Electronics Australia Switch Science Japan Electronics123.com, Inc. United States nettop Greece MicroCenter United States NTREX, Inc.- Devicemart South Korea SB Components Ltd United Kingdom DigiKey Electronics United States Mouser Electronics United States BOTLAND B. DERKACZ SP.K. Czech Republic BOTLAND B. DERKACZ SP.K. Germany BOTLAND B. DERKACZ SP.K. Poland See our Distributors page for a complete list of distributors. Adafruit DRV8871 DC Motor Driver Breakout Board - 3.6A Max Product ID: 3190 $7.50 In stock Add to Cart Qty Discount 1-9 $7.50 10-99 $6.75 100+ $6.00 Add to Wishlist Description Technical Details Contact Us Tech Support Forums FAQs Shipping & Returns Freebies Terms of Service Privacy & Legal Website Accessibility About Us Press Educators Distributors Jobs Gift Cards \u201c Life is not easy for any of us. But what of that? We must have perseverance and above all confidence in ourselves. We must believe that we are gifted for something, and that this thing, at whatever cost, must be attained\u201d Marie Curie A Minority and Woman-owned Business Enterprise (M/WBE) \u00d7 Create New Wishlist Name Description Create Wishlist",
+  "structured": [
+    "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"WebSite\",\n  \"url\": \"https://www.adafruit.com/\",\n  \"potentialAction\": {\n    \"@type\": \"SearchAction\",\n    \"target\": \"https://www.adafruit.com/search?g=1&q={search_term}\",\n    \"query-input\": \"required name=search_term\"\n  }\n}\n",
+    "\n{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"Product\",\"name\":\"Adafruit DRV8871 DC Motor Driver Breakout Board - 3.6A Max\",\"description\":\"Crank up your robotics with powerful Adafruit DRV8871 motor driver breakout board. This motor driver has a lot of great specs that make it useful for a wide variety of mechatronics. In particular, the simple resistor-set current limiting and auto-magic PWM support make it super easy to use with just about any brushed DC motor.\",\"sku\":3190,\"image\":[\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/3190-09.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/3190-04.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/3190-13.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/3190-10.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/3190-12.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/3190-11.jpg\"],\"offers\":{\"@type\":\"Offer\",\"availability\":\"http:\\/\\/schema.org\\/InStock\",\"price\":\"7.5000\",\"priceCurrency\":\"USD\",\"itemCondition\":\"http:\\/\\/schema.org\\/NewCondition\",\"url\":\"https:\\/\\/adafruit.com\\/product\\/3190\",\"description\":\"Crank up your robotics with powerful Adafruit DRV8871 motor driver breakout board. This motor driver has a lot of great specs that make it useful for a wide variety of mechatronics. In particular, the simple resistor-set current limiting and auto-magic PWM support make it super easy to use with just about any brushed DC motor.Check out the specs for the DRV8871:6.5V to 45V motor power voltageUp to 5.5V logic level on IN pins565m&Omega; Typical RDS(on) (high + low)3.6A peak currentPWM controlCurrent limiting\\/regulation without an inline sense resistorUndervoltage lockoutOvercurrent protectionThermal shutdownUsing it is super simple. Connect your motor to the OUT terminal block. Power the board with 6.5-45VDC power on VMotor and provide the H-bridge input control on IN1 and IN2. You can even PWM the inputs and the driver chip will do the right thing.You can set the current limiting with an external resistor Rlim. We solder in a 30K resistor by default for a ~2A current limit, however you can remove this resistor and\\/or solder a resistor over it to change the resistance and change the limit.Each order comes with one fully assembled and tested motor driver breakout with&nbsp;two pre-soldered 2-pin terminal blocks&nbsp;and a small strip of header. Some light soldering is required to attach the header,&nbsp;but it&#39;s a simple task that can be done with basic soldering equipment.Check out our tutorial for wiring diagrams, CAD files, example code and more!\"}}"
+  ]
+}

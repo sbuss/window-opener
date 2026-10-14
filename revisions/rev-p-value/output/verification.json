@@ -6,7 +6,7 @@
     "step_valid": true,
     "step_solids": 817,
     "centroid_error_mm": 1.528784841013002e-05,
-    "volume_relative_error": 1.7420749341646636e-07
+    "volume_relative_error": 1.7418387283031033e-07
   },
   "spring_envelope_collisions": [],
   "changed_pair_checks": 8967,

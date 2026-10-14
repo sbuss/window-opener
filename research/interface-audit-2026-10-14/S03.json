@@ -1,0 +1,628 @@
+{
+  "requested_url": "https://www.adafruit.com/product/5776",
+  "final_url": "https://www.adafruit.com/product/5776",
+  "retrieved_utc": "2026-10-14T22:03:24.312590+00:00",
+  "links": [
+    {
+      "text": "turn UP the TERROR!",
+      "url": "https://www.adafruit.com/explore/halloween-2026"
+    },
+    {
+      "text": "Shop",
+      "url": "https://www.adafruit.com/"
+    },
+    {
+      "text": "Learn",
+      "url": "https://learn.adafruit.com/"
+    },
+    {
+      "text": "Blog",
+      "url": "https://blog.adafruit.com/"
+    },
+    {
+      "text": "Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "IO",
+      "url": "https://io.adafruit.com/"
+    },
+    {
+      "text": "LIVE!",
+      "url": "https://www.youtube.com/adafruit/live"
+    },
+    {
+      "text": "AdaBox",
+      "url": "https://www.adafruit.com/adabox"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Shopping cart,   0  items.",
+      "url": "https://www.adafruit.com/shopping_cart"
+    },
+    {
+      "text": "Sign In",
+      "url": "https://www.adafruit.com/login"
+    },
+    {
+      "text": "Create Account",
+      "url": "https://accounts.adafruit.com/users/sign_up/"
+    },
+    {
+      "text": "New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "All Categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Support",
+      "url": "https://www.adafruit.com/support"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com"
+    },
+    {
+      "text": "Products",
+      "url": "https://www.adafruit.com/product/5776#adafruit-header"
+    },
+    {
+      "text": "view all  categories",
+      "url": "https://www.adafruit.com/categories"
+    },
+    {
+      "text": "Arduino",
+      "url": "https://www.adafruit.com/category/17"
+    },
+    {
+      "text": "CircuitPython",
+      "url": "https://www.adafruit.com/category/956"
+    },
+    {
+      "text": "Circuit Playground",
+      "url": "https://www.adafruit.com/category/965"
+    },
+    {
+      "text": "Feather",
+      "url": "https://www.adafruit.com/category/943"
+    },
+    {
+      "text": "STEMMA / STEMMA QT",
+      "url": "https://www.adafruit.com/category/1005"
+    },
+    {
+      "text": "LCDs & Displays",
+      "url": "https://www.adafruit.com/category/63"
+    },
+    {
+      "text": "Raspberry Pi",
+      "url": "https://www.adafruit.com/category/105"
+    },
+    {
+      "text": "RP2040 / Pico",
+      "url": "https://www.adafruit.com/category/875"
+    },
+    {
+      "text": "Accessories",
+      "url": "https://www.adafruit.com/category/234"
+    },
+    {
+      "text": "Batteries",
+      "url": "https://www.adafruit.com/category/889"
+    },
+    {
+      "text": "Books",
+      "url": "https://www.adafruit.com/category/40"
+    },
+    {
+      "text": "Breakout Boards",
+      "url": "https://www.adafruit.com/category/42"
+    },
+    {
+      "text": "Cables",
+      "url": "https://www.adafruit.com/category/33"
+    },
+    {
+      "text": "Components & Parts",
+      "url": "https://www.adafruit.com/category/54"
+    },
+    {
+      "text": "Development Boards",
+      "url": "https://www.adafruit.com/category/851"
+    },
+    {
+      "text": "E-Ink / ThinkInk",
+      "url": "https://www.adafruit.com/category/150"
+    },
+    {
+      "text": "Gift Certificates",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Kits & Projects",
+      "url": "https://www.adafruit.com/category/203"
+    },
+    {
+      "text": "LEDs",
+      "url": "https://www.adafruit.com/category/37"
+    },
+    {
+      "text": "Mechanical Keyboards",
+      "url": "https://www.adafruit.com/category/1020"
+    },
+    {
+      "text": "Neopixels",
+      "url": "https://www.adafruit.com/category/168"
+    },
+    {
+      "text": "Power",
+      "url": "https://www.adafruit.com/category/44"
+    },
+    {
+      "text": "Prototyping",
+      "url": "https://www.adafruit.com/category/82"
+    },
+    {
+      "text": "Robotics & CNC",
+      "url": "https://www.adafruit.com/category/227"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Tools",
+      "url": "https://www.adafruit.com/category/8"
+    },
+    {
+      "text": "Wearables",
+      "url": "https://www.adafruit.com/category/65"
+    },
+    {
+      "text": "Wireless",
+      "url": "https://www.adafruit.com/category/112"
+    },
+    {
+      "text": "Clearance Sale",
+      "url": "https://www.adafruit.com/category/1025"
+    },
+    {
+      "text": "view all  New Products",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $8.95",
+      "url": "https://www.adafruit.com/product/6526"
+    },
+    {
+      "text": "NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6527"
+    },
+    {
+      "text": "Adafruit TCS3448 14-Channel Light / Color Sensor Breakout \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6525"
+    },
+    {
+      "text": "Adafruit TSL2585 Digital UVA and Ambient Light Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $7.50",
+      "url": "https://www.adafruit.com/product/6524"
+    },
+    {
+      "text": "view all  Featured Products",
+      "url": "https://www.adafruit.com/featured"
+    },
+    {
+      "text": "Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $9.95",
+      "url": "https://www.adafruit.com/product/6407"
+    },
+    {
+      "text": "Adafruit STSPIN220 Stepper Motor Driver Breakout Board \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $6.50",
+      "url": "https://www.adafruit.com/product/6353"
+    },
+    {
+      "text": "Adafruit TPS61169 Constant Current Boost Converter for LEDs \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $4.50",
+      "url": "https://www.adafruit.com/product/6354"
+    },
+    {
+      "text": "Adafruit Sparkle Motion Stick + Enclosure Kit \n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t $19.95",
+      "url": "https://www.adafruit.com/product/6333"
+    },
+    {
+      "text": "Gift Ideas",
+      "url": "https://www.adafruit.com/explore"
+    },
+    {
+      "text": "What's New",
+      "url": "https://www.adafruit.com/new"
+    },
+    {
+      "text": "Sensors",
+      "url": "https://www.adafruit.com/category/35"
+    },
+    {
+      "text": "Temperature",
+      "url": "https://www.adafruit.com/category/56"
+    },
+    {
+      "text": "I2C / SPI Digital",
+      "url": "https://www.adafruit.com/category/613"
+    },
+    {
+      "text": "Play video: #NewProds 7/5/23 Feat. Adafruit Sensirion SHT41 Temperature &amp; Humidity Sensor - STEMMA QT /Qwiic!",
+      "url": "https://www.youtube.com/watch?v=jkcHniM81rk&t=299"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/watch?v=jkcHniM81rk&t=299"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-Pin Cable - 50mm Long",
+      "url": "https://www.adafruit.com/product/4399"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-pin to Premium Male Headers Cable",
+      "url": "https://www.adafruit.com/product/4209"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-pin Cable - 100mm Long",
+      "url": "https://www.adafruit.com/product/4210"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-Pin Cable - 200mm Long",
+      "url": "https://www.adafruit.com/product/4401"
+    },
+    {
+      "text": "compared to the SHT40",
+      "url": "https://www.adafruit.com/product/4885"
+    },
+    {
+      "text": "If you need the 'best' of the SHT4x series, check out the SHT45",
+      "url": "https://www.adafruit.com/product/5665"
+    },
+    {
+      "text": "SparkFun Qwiic",
+      "url": "https://www.sparkfun.com/qwiic"
+    },
+    {
+      "text": "STEMMA QT",
+      "url": "https://learn.adafruit.com/introducing-adafruit-stemma-qt"
+    },
+    {
+      "text": "QT Cable is not included, but we have a variety in the shop",
+      "url": "https://www.adafruit.com/?q=stemma+qt+cable&sort=BestMatch"
+    },
+    {
+      "text": "Play video: What is Stemma QT? #adafruit #stemma",
+      "url": "https://www.youtube.com/watch?v=6GXRRuFuFy0"
+    },
+    {
+      "text": "Play video: #NewProds 7/5/23 Feat. Adafruit Sensirion SHT41 Temperature & Humidity Sensor - STEMMA QT /Qwiic!",
+      "url": "https://www.youtube.com/watch?v=jkcHniM81rk&t=299"
+    },
+    {
+      "text": "SHT4x Datasheet",
+      "url": "https://cdn-shop.adafruit.com/product-files/5776/Datasheet_SHT4x.pdf"
+    },
+    {
+      "text": "",
+      "url": "https://learn.adafruit.com/adafruit-sht40-temperature-humidity-sensor"
+    },
+    {
+      "text": "Primary Guide:                 Adafruit Sensirion SHT40, SHT41 & SHT45 Temperature & Humidity Sensors",
+      "url": "https://learn.adafruit.com/adafruit-sht40-temperature-humidity-sensor"
+    },
+    {
+      "text": "See All Guides",
+      "url": "https://learn.adafruit.com/products/5776/guides"
+    },
+    {
+      "text": "Adafruit Sensirion SHT41 Temperature & Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/5776"
+    },
+    {
+      "text": "Adafruit Sensirion SHT31-D - Temperature & Humidity Sensor - Temperature & Humidity Sensor",
+      "url": "https://www.adafruit.com/product/2857"
+    },
+    {
+      "text": "Adafruit Sensirion SHT40 Temperature & Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/4885"
+    },
+    {
+      "text": "Adafruit Sensirion SHTC3 Temperature & Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/4636"
+    },
+    {
+      "text": "SHT-30 Mesh-protected Weather-proof Temperature/Humidity Sensor - 1M Cable - 1M Cable",
+      "url": "https://www.adafruit.com/product/4099"
+    },
+    {
+      "text": "SHT30 Temperature And Humidity Sensor -  Wired Enclosed Shell",
+      "url": "https://www.adafruit.com/product/5064"
+    },
+    {
+      "text": "Adafruit SGP30 Air Quality Sensor Breakout - VOC and eCO2 - STEMMA QT / Qwiic - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/3709"
+    },
+    {
+      "text": "Adafruit BME680 - Temperature, Humidity, Pressure and Gas Sensor - STEMMA QT - STEMMA QT",
+      "url": "https://www.adafruit.com/product/3660"
+    },
+    {
+      "text": "Adafruit SCD-30 - NDIR True CO2 Temperature and Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/4867"
+    },
+    {
+      "text": "Adafruit PMSA003I Air Quality Breakout - STEMMA QT / Qwiic - STEMMA QT / Qwiic",
+      "url": "https://www.adafruit.com/product/4632"
+    },
+    {
+      "text": "Adafruit Si7021 Temperature & Humidity Sensor Breakout Board - STEMMA QT - STEMMA QT",
+      "url": "https://www.adafruit.com/product/3251"
+    },
+    {
+      "text": "Adafruit SHT41 Trinkey - USB Temperature and Humidity Sensor",
+      "url": "https://www.adafruit.com/product/5912"
+    },
+    {
+      "text": "Mouser Electronics \n\t\t\t\t\t United States",
+      "url": "https://www.mouser.com/manufacturer/adafruit/"
+    },
+    {
+      "text": "Jameco \n\t\t\t\t\t United States",
+      "url": "http://www.jameco.com/"
+    },
+    {
+      "text": "DigiKey Electronics \n\t\t\t\t\t United States",
+      "url": "http://www.digikey.com/en/supplier-centers/a/adafruit?WT.z_link_source=Supplier%2520Index"
+    },
+    {
+      "text": "ECOROBOTICS \n\t\t\t\t\t Namibia",
+      "url": "https://www.ecorobotics.com.na/"
+    },
+    {
+      "text": "Paradisetronic.com \n\t\t\t\t\t Germany",
+      "url": "https://paradisetronic.com/"
+    },
+    {
+      "text": "Kiwi Electronics \n\t\t\t\t\t Netherlands",
+      "url": "https://www.kiwi-electronics.com/en/"
+    },
+    {
+      "text": "Little Bird Electronics \n\t\t\t\t\t Australia",
+      "url": "http://littlebirdelectronics.com.au/"
+    },
+    {
+      "text": "Play-Zone \n\t\t\t\t\t Switzerland",
+      "url": "http://www.play-zone.ch"
+    },
+    {
+      "text": "Eckstein Komponente \n\t\t\t\t\t Germany",
+      "url": "https://eckstein-shop.de/"
+    },
+    {
+      "text": "Kamami \n\t\t\t\t\t Poland",
+      "url": "https://kamami.pl/"
+    },
+    {
+      "text": "VCTEC KOREA \n\t\t\t\t\t South Korea",
+      "url": "http://www.vctec.co.kr"
+    },
+    {
+      "text": "ROBU.IN \n\t\t\t\t\t India",
+      "url": "https://robu.in/"
+    },
+    {
+      "text": "Core Electronics \n\t\t\t\t\t Australia",
+      "url": "http://www.core-electronics.com.au/"
+    },
+    {
+      "text": "MicroCenter \n\t\t\t\t\t United States",
+      "url": "http://www.microcenter.com"
+    },
+    {
+      "text": "The Pi Hut \n\t\t\t\t\t United Kingdom",
+      "url": "http://thepihut.com/"
+    },
+    {
+      "text": "Makersify \n\t\t\t\t\t United Kingdom",
+      "url": "http://makersify.com/"
+    },
+    {
+      "text": "Electronilab \n\t\t\t\t\t Colombia",
+      "url": "https://electronilab.co/marca/adafruit"
+    },
+    {
+      "text": "Distributors page",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-Pin Cable - 50mm Long",
+      "url": "https://www.adafruit.com/product/4399"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-pin to Premium Male Headers Cable",
+      "url": "https://www.adafruit.com/product/4209"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-pin Cable - 100mm Long",
+      "url": "https://www.adafruit.com/product/4210"
+    },
+    {
+      "text": "STEMMA QT / Qwiic JST SH 4-Pin Cable - 200mm Long",
+      "url": "https://www.adafruit.com/product/4401"
+    },
+    {
+      "text": "Description",
+      "url": "https://www.adafruit.com/product/5776#description"
+    },
+    {
+      "text": "Technical Details",
+      "url": "https://www.adafruit.com/product/5776#technical-details"
+    },
+    {
+      "text": "Contact Us",
+      "url": "https://www.adafruit.com/contact_us"
+    },
+    {
+      "text": "Tech Support Forums",
+      "url": "https://forums.adafruit.com/"
+    },
+    {
+      "text": "FAQs",
+      "url": "https://www.adafruit.com/faq"
+    },
+    {
+      "text": "Shipping & Returns",
+      "url": "https://www.adafruit.com/shipping"
+    },
+    {
+      "text": "Freebies",
+      "url": "https://www.adafruit.com/free"
+    },
+    {
+      "text": "Terms of Service",
+      "url": "https://www.adafruit.com/terms_of_service"
+    },
+    {
+      "text": "Privacy & Legal",
+      "url": "https://www.adafruit.com/privacy"
+    },
+    {
+      "text": "Website Accessibility",
+      "url": "https://www.adafruit.com/accessibility"
+    },
+    {
+      "text": "About Us",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "Press",
+      "url": "https://www.adafruit.com/press"
+    },
+    {
+      "text": "Educators",
+      "url": "https://www.adafruit.com/educators"
+    },
+    {
+      "text": "Distributors",
+      "url": "https://www.adafruit.com/distributors"
+    },
+    {
+      "text": "Jobs",
+      "url": "https://jobs.adafruit.com"
+    },
+    {
+      "text": "Gift Cards",
+      "url": "https://www.adafruit.com/category/14"
+    },
+    {
+      "text": "Eben Upton",
+      "url": "http://lifehacker.com/5978324/im-eben-upton-executive-director-of-the-raspberry-pi-foundation-and-this-is-how-i-work"
+    },
+    {
+      "text": "",
+      "url": "https://www.adafruit.com/about"
+    },
+    {
+      "text": "",
+      "url": "https://www.instagram.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://twitter.com/adafruit/"
+    },
+    {
+      "text": "",
+      "url": "https://fosstodon.org/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.facebook.com/adafruitindustries"
+    },
+    {
+      "text": "",
+      "url": "https://www.youtube.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://github.com/adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://www.tiktok.com/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafruit.tumblr.com/"
+    },
+    {
+      "text": "",
+      "url": "https://www.threads.net/@adafruit"
+    },
+    {
+      "text": "",
+      "url": "https://adafru.it/discord"
+    },
+    {
+      "text": "",
+      "url": "https://bsky.app/profile/adafruit.com"
+    },
+    {
+      "text": "A Minority and Woman-owned Business Enterprise (M/WBE)",
+      "url": "https://www.adafruit.com/about"
+    }
+  ],
+  "text": "Adafruit Sensirion SHT41 Temperature & Humidity Sensor [STEMMA QT / Qwiic] : Adafruit Industries, Unique & fun DIY electronics and kits \u23f0 The Halloween countdown has begun \ud83c\udf83\ud83d\udc7b\ud83d\udc0d Are you ready to turn UP the TERROR! ? Skip Navigation Shop Learn Blog Forums IO LIVE! AdaBox Sign In Shopping cart, 0 items. toggle menu Search Shopping cart, 0 items. Sign In | Create Account New Products Featured Products Gift Ideas Circuit Playground Feather Raspberry Pi Arduino LEDs All Categories Support Shipping & Returns About Us Products Products navigation Shop Categories view all categories Arduino CircuitPython Circuit Playground Feather STEMMA / STEMMA QT LCDs & Displays Raspberry Pi RP2040 / Pico Accessories Batteries Books Breakout Boards Cables Components & Parts Development Boards E-Ink / ThinkInk Gift Certificates Kits & Projects LEDs Mechanical Keyboards Neopixels Power Prototyping Robotics & CNC Sensors Tools Wearables Wireless Clearance Sale New Products view all New Products NeoPixel Ring - 12 x 5050 WWA with Integrated Drivers $8.95 NeoPixel Ring - 16 x 5050 WWA LED with Integrated Drivers $9.95 Adafruit TCS3448 14-Channel Light / Color Sensor Breakout $19.95 Adafruit TSL2585 Digital UVA and Ambient Light Sensor $7.50 Featured Products view all Featured Products Adafruit BMP581 I2C or SPI Temperature and Pressure Sensor $9.95 Adafruit STSPIN220 Stepper Motor Driver Breakout Board $6.50 Adafruit TPS61169 Constant Current Boost Converter for LEDs $4.50 Adafruit Sparkle Motion Stick + Enclosure Kit $19.95 Gift Ideas What's New Search Sensors / Temperature / I2C / SPI Digital / Adafruit Sensirion SHT41 Temperature & Humidity Sensor Adafruit Sensirion SHT41 Temperature & Humidity Sensor - STEMMA QT / Qwiic Product ID: 5776 $5.95 Product Images and Video Play video: #NewProds 7/5/23 Feat. Adafruit Sensirion SHT41 Temperature &amp; Humidity Sensor - STEMMA QT /Qwiic! Qty Discount 1-9 $5.95 10-99 $5.36 100+ $4.76 In stock Add to Cart Also include 1 x STEMMA QT / Qwiic JST SH 4-Pin Cable - 50mm Long ($ 0.95 ) Also include 1 x STEMMA QT / Qwiic JST SH 4-pin to Premium Male Headers Cable ($ 0.95 ) Also include 1 x STEMMA QT / Qwiic JST SH 4-pin Cable - 100mm Long ($ 0.95 ) Also include 1 x STEMMA QT / Qwiic JST SH 4-Pin Cable - 200mm Long ($ 1.25 ) Qty Discount 1-9 $5.95 10-99 $5.36 100+ $4.76 In stock Add to Wishlist Description Sensirion Temperature/Humidity sensors are some of the finest & highest-accuracy devices you can get. The SHT41 sensor is the fourth generation of I2C temperature and humidity sensor from Sensirion. (They started at the SHT10 and worked its way up to the top!). The SHT41 has an excellent \u00b11.8% typical relative humidity accuracy from 25 to 75% and \u00b10.2 \u00b0C typical accuracy from 0 to 75 \u00b0C. Note that compared to the SHT40 , the SHT41 has the same typical accuracy of \u00b11.8% RH from 25-75% but has much better accuracy over the full humidity range, with a typical accuracy of \u00b12% over the 0-100% RH range, whereas the SHT40 has a worst-case typical accuracy of \u00b13%. Also, the SHT41 max accuracy is \u00b13% where as the SHT40 has a max accuracy of \u00b16%. So basically, you'll get better accuracy for not-much-more cost. If you need the 'best' of the SHT4x series, check out the SHT45 Unlike some earlier SHT sensors, this sensor has a true I2C interface for easy interfacing with only two wires (plus power and ground!). Thanks to the voltage regulator and level shifting circuitry we've included on the breakout It is also is 3V or 5V compliant, so you can power and communicate with it using any microcontroller or microcomputer. Such a lovely chip - so we spun up a breakout board with the SHT41 and some supporting circuitry such as pullup resistors and capacitors. To make things even easier, we've included SparkFun Qwiic compatible STEMMA QT connectors for the I2C bus so you don't even need to solder! QT Cable is not included, but we have a variety in the shop . If you prefer working on a breadboard, each order comes with one fully assembled and tested PCB breakout and a small piece of header. You'll need to solder the header onto the PCB, but it's fairly easy and takes only a few minutes even for a beginner. We've written both Arduino and CircuitPython/Python library code for this chip, so you can use it with just about any microcontroller or single-board computer like Raspberry Pi. Play video: What is Stemma QT? #adafruit #stemma Technical Details SHT41 Specifications & Features Relative humidity accuracy: up to \u00b11.8 %RH Temperature accuracy: up to \u00b10.2 \u00b0C Breakout supply voltage: 3.3 to 5V Average bare sensor current: 0.4 \u03bcA (at meas. rate 1 Hz) Idle bare sensor current: 80 nA I2C fast mode plus, CRC checksum Operating range: 0\u2026100 %RH, -40\u2026125 \u00b0C Fully functional in condensing environment Variable power heater NIST traceability for sensor JEDEC JESD47 qualification for sensor Mature technology from global market leader Sensirion I2C address 0x44 Play video: #NewProds 7/5/23 Feat. Adafruit Sensirion SHT41 Temperature & Humidity Sensor - STEMMA QT /Qwiic! Product Dimensions: 25.5mm x 17.6mm x 4.8mm / 1.0\" x 0.7\" x 0.2\" Product Weight: 1.7g / 0.1oz SHT4x Datasheet Learn Primary Guide: Adafruit Sensirion SHT40, SHT41 & SHT45 Temperature & Humidity Sensors Three of the finest temperature and humidity sensors you can get! See All Guides May We Also Suggest\u2026 Adafruit Sensirion SHT41 Temperature & Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic Adafruit Sensirion SHT31-D - Temperature & Humidity Sensor - Temperature & Humidity Sensor Adafruit Sensirion SHT40 Temperature & Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic Adafruit Sensirion SHTC3 Temperature & Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic SHT-30 Mesh-protected Weather-proof Temperature/Humidity Sensor - 1M Cable - 1M Cable SHT30 Temperature And Humidity Sensor - Wired Enclosed Shell Adafruit SGP30 Air Quality Sensor Breakout - VOC and eCO2 - STEMMA QT / Qwiic - STEMMA QT / Qwiic Adafruit BME680 - Temperature, Humidity, Pressure and Gas Sensor - STEMMA QT - STEMMA QT Adafruit SCD-30 - NDIR True CO2 Temperature and Humidity Sensor - STEMMA QT / Qwiic - STEMMA QT / Qwiic Adafruit PMSA003I Air Quality Breakout - STEMMA QT / Qwiic - STEMMA QT / Qwiic Adafruit Si7021 Temperature & Humidity Sensor Breakout Board - STEMMA QT - STEMMA QT Adafruit SHT41 Trinkey - USB Temperature and Humidity Sensor Distributors Mouser Electronics United States Jameco United States DigiKey Electronics United States ECOROBOTICS Namibia Paradisetronic.com Germany Kiwi Electronics Netherlands Little Bird Electronics Australia Play-Zone Switzerland Eckstein Komponente Germany Kamami Poland VCTEC KOREA South Korea ROBU.IN India Core Electronics Australia MicroCenter United States The Pi Hut United Kingdom Makersify United Kingdom Electronilab Colombia See our Distributors page for a complete list of distributors. Adafruit Sensirion SHT41 Temperature & Humidity Sensor - STEMMA QT / Qwiic Product ID: 5776 $5.95 In stock Add to Cart Also include 1 x STEMMA QT / Qwiic JST SH 4-Pin Cable - 50mm Long ($ 0.95 ) Also include 1 x STEMMA QT / Qwiic JST SH 4-pin to Premium Male Headers Cable ($ 0.95 ) Also include 1 x STEMMA QT / Qwiic JST SH 4-pin Cable - 100mm Long ($ 0.95 ) Also include 1 x STEMMA QT / Qwiic JST SH 4-Pin Cable - 200mm Long ($ 1.25 ) Qty Discount 1-9 $5.95 10-99 $5.36 100+ $4.76 Add to Wishlist Description Technical Details Contact Us Tech Support Forums FAQs Shipping & Returns Freebies Terms of Service Privacy & Legal Website Accessibility About Us Press Educators Distributors Jobs Gift Cards \u201c Get as much education as you can. Nobody can take that away from you\u201d Eben Upton A Minority and Woman-owned Business Enterprise (M/WBE) \u00d7 Create New Wishlist Name Description Create Wishlist",
+  "structured": [
+    "\n{\n  \"@context\": \"http://schema.org\",\n  \"@type\": \"WebSite\",\n  \"url\": \"https://www.adafruit.com/\",\n  \"potentialAction\": {\n    \"@type\": \"SearchAction\",\n    \"target\": \"https://www.adafruit.com/search?g=1&q={search_term}\",\n    \"query-input\": \"required name=search_term\"\n  }\n}\n",
+    "\n{\"@context\":\"http:\\/\\/schema.org\",\"@type\":\"Product\",\"name\":\"Adafruit Sensirion SHT41 Temperature & Humidity Sensor\",\"description\":\"Sensirion Temperature\\/Humidity sensors are some of the finest &amp; highest-accuracy devices you can get. The SHT41 sensor is the fourth generation of I2C temperature and humidity sensor from Sensirion. (They started at the SHT10 and worked its way up to the top!). The SHT41 has an excellent &plusmn;1.8% typical relative humidity accuracy from 25 to 75% and &plusmn;0.2 &deg;C typical accuracy from 0 to 75 &deg;C.\",\"sku\":5776,\"image\":[\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/5776-05.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/5776-00.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/5776-04.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/5776-01.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/5776-03.jpg\",\"https:\\/\\/cdn-shop.adafruit.com\\/\\/970x728\\/5776-02.jpg\"],\"offers\":{\"@type\":\"Offer\",\"availability\":\"http:\\/\\/schema.org\\/InStock\",\"price\":\"5.9500\",\"priceCurrency\":\"USD\",\"itemCondition\":\"http:\\/\\/schema.org\\/NewCondition\",\"url\":\"https:\\/\\/adafruit.com\\/product\\/5776\",\"description\":\"Sensirion Temperature\\/Humidity sensors are some of the finest &amp; highest-accuracy devices you can get. The&nbsp;SHT41 sensor is the fourth generation of I2C temperature and humidity sensor from Sensirion.&nbsp;(They started at the SHT10 and worked its way up to the top!). The SHT41 has an excellent &plusmn;1.8% typical relative humidity accuracy from 25 to 75% and &plusmn;0.2 &deg;C typical accuracy from 0 to 75 &deg;C.Note that compared to the SHT40, the SHT41&nbsp;has the same&nbsp;typical accuracy of&nbsp;&plusmn;1.8%&nbsp;RH from 25-75% but has much better accuracy over the full humidity range, with a typical accuracy of &plusmn;2% over the 0-100% RH range, whereas the SHT40 has a worst-case typical accuracy of &plusmn;3%. Also, the SHT41 max accuracy is &plusmn;3% where as the SHT40 has a max accuracy of&nbsp;&plusmn;6%. So basically, you&#39;ll get better accuracy for not-much-more cost. If you need the &#39;best&#39; of the SHT4x series, check out the SHT45Unlike some earlier SHT sensors, this sensor has a true I2C interface for easy interfacing with only two wires (plus power and ground!). Thanks to the voltage regulator and level shifting circuitry we&#39;ve included on the breakout It is also is 3V or 5V compliant, so you can power and communicate with it using any microcontroller or microcomputer.Such a lovely chip - so we spun up a breakout board with the&nbsp;SHT41 and some supporting circuitry such as pullup resistors and capacitors. To make things even easier, we&#39;ve included SparkFun Qwiic compatible STEMMA QT connectors for the I2C bus so you don&#39;t even need to solder! QT Cable is not included, but we have a variety in the shop.&nbsp;If you prefer working on a breadboard, each order comes with one fully assembled and tested PCB breakout and a small piece of header. You&#39;ll need to solder the header onto the PCB, but it&#39;s fairly easy and takes only a few minutes even for a beginner.&nbsp;We&#39;ve written both Arduino and CircuitPython\\/Python library code for this chip, so you can use it with just about any microcontroller or single-board computer like Raspberry Pi.\"}}"
+  ]
+}
