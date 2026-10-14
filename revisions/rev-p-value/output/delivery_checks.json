@@ -1,4 +1,5 @@
 {
+  "motor_mount_contact_pass": true,
   "python_syntax": "pass",
   "browser_scripts": 5,
   "local_links_checked": 30,
@@ -67,7 +68,7 @@
   "optional_fit_coupon": 1,
   "zip_matches_cut_masters": true,
   "baseline_O_unchanged": true,
-  "new_native_sha256": "2ff7e046594db9f80e340f125584bf54d72cdeb8211fbc40c18648d182f3c731",
+  "new_native_sha256": "587c3dbb5a887fc8a353a2a7a248275b51a2190a9926f906d77fcf677e832124",
   "scope": "Complete digital revision; prototype quote/fit package. Physical fit, force calibration, clamp grip and endpoint installation remain unverified.",
   "physical_validation": false
 }

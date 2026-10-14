@@ -35,6 +35,14 @@ for o in src.Objects:
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  if o.SpringMoving:
   sh.rotate(OLD_S,V(0,0,1),-OLD_ENG);sh.translate(V(0,CY-OLD_CY,0))
+ if name=='Motor_clamp_88':
+  # Rev I inverted this clamp about its bore. Restore the supplier mounting
+  # orientation: feet DOWN, 24 mm below the bore, onto the 10 mm spacers.
+  # Use full-precision STEP datums rather than accumulating legacy transforms.
+  sh=Part.read(str(PROJECT/'revisions/rev-g-catalog/cad/vendor/1400-0032-0037 assembly.STEP'))
+  origin=V(-1.9497408796570819,21.288738027109744,-13.60181501615898)
+  sh.translate(V(0,CY+7,-88)-origin)
+  q=q|{'note':'37 mm stock clamp, feet down on two 10 mm spacers. Bore is 24 mm above feet; motor body is 7 mm above output axis. M4x18 screws engage nominally 4.825 mm. Corrected inverted legacy placement; see motor_mount_checks.json.'}
  add(name,sh,o.Role,o.SpringMoving,q['color'],q['sku'],q['note'])
 A.closeDocument(src.Name)
 def poly(points):return Part.Face(Part.makePolygon([V(x,y,0) for x,y in points+[points[0]]]))

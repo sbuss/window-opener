@@ -20,7 +20,7 @@ font='/System/Library/Fonts/Supplemental/Arial.ttf';title=ImageFont.truetype(fon
 im=Image.new('RGB',(1900,1320),'#f5f4ee');draw=ImageDraw.Draw(im)
 draw.text((45,28),'TRANSOM DRIVE / INTEGRATED MECHANISM',font=title,fill='#263c43')
 draw.text((45,78),'Two direct clamps. Short internal pivots. Extension springs along the carriage side. Same scale.',font=small,fill='#586e74')
-for x,label,sub in [(35,'REV O  /  PRESERVED BASELINE','Torsion springs and 40 mm pivots'),(975,'REV P  /  VALUE ENGINEERED','Extension springs and 20 mm pivots')]:
+for x,label,sub in [(35,'REV O  /  PRESERVED BASELINE','Torsion springs and 40 mm pivots'),(975,'REV P1  /  MOTOR MOUNT FIXED','Extension springs; motor clamp feet seated')]:
  draw.text((x+15,126),label,font=head,fill='#263c43');draw.text((x+15,166),sub,font=small,fill='#586e74')
 for yy,h,pulley,ay,ax in [(210,525,True,1.05,.52),(770,400,False,1.05,.52)]:
  pa,pb=[q for q in parts(a,True) if pulley or not (q['name'].startswith('Enclosure_') or q['name']=='Custom_fixed_backbone')],[q for q in parts(b,True) if pulley or not (q['name'].startswith('Enclosure_') or q['name']=='Custom_fixed_backbone')];v=np.concatenate([np.array(q['vertices']) for q in pa+pb]);lo=v.min(0);hi=v.max(0)
@@ -60,7 +60,7 @@ def viewer(d,isnew,compact):
  t=template.replace('__DATA__',json.dumps(d,separators=(',',':'))).replace('__REPORT__','{}')
  t=t.replace("let t=+el('release').value*Math.PI/180,cy=P.roller_center_y_mm","let t=(P.engagement_angle_deg + +el('release').value)*Math.PI/180,cy=P.hinge_y").replace('[P.hinge_x,P.roller_center_y_mm,-64]','[P.hinge_x,P.hinge_y,-64]')
  t=t.replace("m.name==='Motor_swing_carriage'","(m.name.startsWith('Custom_')||m.name==='Stock_motor_channel'||m.name.startsWith('Hinge_support_plate_'))")
- t=t.replace('One housing clamp. One spring hinge.','Custom-cut carriage.' if isnew else 'Preserved stock-parts carriage.').replace('Rev F · Entire direct-drive carriage pivots','Rev P · Internal extension-spring carriage' if isnew else 'Rev O · Preserved enclosure')
+ t=t.replace('One housing clamp. One spring hinge.','Custom-cut carriage.' if isnew else 'Preserved stock-parts carriage.').replace('Rev F · Entire direct-drive carriage pivots','Rev P1 · Motor mount corrected' if isnew else 'Rev O · Preserved enclosure')
  t=t.replace('One wide housing collar supports a braced hinge. A tension spring pulls the entire motor and roller carriage toward the pulley. Clamp grip, spring choice and joint detail remain provisional.','Two directly mounted clamps carry a short structural roof. Short retained pivots and two adjustable extension springs load the cradle. Cover toggle is a cutaway, not a removal sequence. The spring force must be calibrated; no published rate is assumed. Clamp fit and physical testing remain required.' if isnew else 'Original Rev O model, preserved unchanged. Same camera and kinematics as the custom-cut comparison.')
  t=t.replace('<input id="structure" type="checkbox" checked>','<input id="structure" type="checkbox">')
  t=t.replace('<p><a href="../../rev-e-offset/output/motion_review.html">Previous belt-drive model</a></p>','<p><a href="comparison.html">Side-by-side comparison</a></p>')

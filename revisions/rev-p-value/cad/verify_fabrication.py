@@ -37,7 +37,7 @@ def local(q,r=0):
 def overlap(a,b):
  if not a.BoundBox.intersect(b.BoundBox):return 0.
  s=a.common(b);return 0 if s.isNull() else s.Volume
-changed=lambda q:q['name'].startswith(('Custom_','Joint_','Base_M4_','Compact_','Hybrid_','Enclosure_','Hinge_M4_','Stock_pivot_mount_','Direct_','Internal_','Torsion_','Extension_'))
+changed=lambda q:q['name'].startswith(('Motor_clamp_','Custom_','Joint_','Base_M4_','Compact_','Hybrid_','Enclosure_','Hinge_M4_','Stock_pivot_mount_','Direct_','Internal_','Torsion_','Extension_'))
 coll=[];checked=0
 # Spring rods have real wire envelopes; test against rigid parts separately.
 spring_checks=[]

@@ -16,7 +16,7 @@ for id,item,qty,sku,path,note,price in [
  ('D07','6mm to 6mm flexible clamp coupling',1,'4002-0006-0006','6mm-to-6mm-flexible-clamping-shaft-coupler/','Shaft engagement retained from manufacturer-based drivetrain.',6.99),
  ('D08','6mm clamping shaft collar',2,'2910-0919-0006','2910-series-aluminum-clamping-collar-6mm-id-x-19mm-od-9mm-length/','19mm OD, 9mm long.',4.49)]:add(id,'Drive',item,qty,sku,S+path,note,price=price)
 for id,item,qty,sku,path,note,price in [
- ('D09','4mm ID / 6mm OD / 10mm spacer',2,'1502-0006-0100','1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/','Under motor clamp.',None),
+ ('D09','4mm ID / 6mm OD / 10mm spacer',2,'1502-0006-0100','1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/','Under motor clamp; mounting feet DOWN, seated on spacer tops (P1 orientation correction).',None),
  ('D10','4mm ID / 6mm OD / 3mm spacer',4,'1502-0006-0030','1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/','Under bearing posts; these axle standoffs are stock.',None),
  ('P01','6mm ID / 8mm OD / 8mm spacer',6,'1521-0008-0080','1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/','Current replacement for discontinued 1512 series.',3.49),
  ('P02','6mm ID / 8mm OD / 2mm spacer',5,'1521-0008-0020','1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/','Four pivot spacers plus one wheel/bearing spacer.',None),

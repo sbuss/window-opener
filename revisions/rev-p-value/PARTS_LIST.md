@@ -23,7 +23,7 @@ Cost choices: all-flat cutting (no bends), shorter pivots and extension springs,
 
 | ID / item | Qty / packs | Purchase link | Fit / selection notes |
 |---|---:|---|---|
-| D09 — 4mm ID / 6mm OD / 10mm spacer | 2 / 1 × 4 | [1502-0006-0100](https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/) — Exact product | Under motor clamp. |
+| D09 — 4mm ID / 6mm OD / 10mm spacer | 2 / 1 × 4 | [1502-0006-0100](https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/) — Exact product | Under motor clamp; mounting feet DOWN, seated on spacer tops (P1 orientation correction). |
 | D10 — 4mm ID / 6mm OD / 3mm spacer | 4 / 1 × 4 | [1502-0006-0030](https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/) — Exact product | Under bearing posts; these axle standoffs are stock. |
 | P01 — 6mm ID / 8mm OD / 8mm spacer | 2 / 1 × 4 | [1521-0008-0080](https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/) — Exact product | One forward8mm spacer per short pivot; no rear mandrel stack. $3.49/pack observed. |
 | P02 — 6mm ID / 8mm OD / 2mm spacer | 1 / 1 × 4 | [1521-0008-0020](https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/) — Exact product | Only the wheel/bearing inner-race spacer remains. $2.29/pack observed. |

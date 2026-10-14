@@ -1,5 +1,13 @@
 # Model milestones
 
+## Rev P1 motor-clamp seating correction — 2026-10-14
+
+Branch: `codex/motor-mount-contact`; milestone tag: `rev-p1-motor-mount-contact`. Previous Rev P remains at `rev-p-value-prototype`. Corrects an inherited 180° inversion of the stock37mm motor clamp. Its mounting feet now point down and seat on both10mm spacers. Uses exact supplier STEP bore datums; motor and output shaft remain in place. No new purchased parts, quantity changes or cutting contours. Updated native FreeCAD, assembly STEP, tessellation, viewers, CAD render and assembly/BOM orientation notes together.
+
+The old collision-only checks did not establish support continuity. A new saved-CAD check measures six drivetrain support contacts, full annular seating area (~15.708mm² each), motor bore and M4 mounting-hole alignment, and nominal screw engagement (4.825mm motor /5.825mm bearings). It explicitly rejects the former inverted clamp, whose nearest spacer-to-clamp gaps were about5.795mm. Geometric contact is not a bolt-preload, torque capacity or stiffness rating.
+
+Validation passed:159 native shapes /823 matching STEP solids and nine DXF round trips;8,967 expanded interference pairs; nine release and45 combined site poses;22,824 spring-adjustment pair checks; repository export checks and delivery consistency checks. No unclassified interference in that checked scope. Browser cutaway visually inspected. Prior milestone and historical Rev I/O geometry are retained. Physical load, clamp fit/grip, spring calibration, tolerance, endpoint mounts and controls commissioning remain unresolved; manufacturing release and physical validation remain false. No supplier order, upload or remote push.
+
 ## Rev P implemented value engineering — 2026-10-14
 
 Branch: `codex/value-engineering-p`; milestone tag: `rev-p-value-prototype`. Preserves Rev O unchanged. Replaces torsion springs/mandrel sleeves with two catalog extension springs beside the drivetrain, changes fixed ears and moving ribs, shortens the pivot shoulders40→20mm and simplifies their spacer stacks. Retains the bushings, two support stations, actual drive and flat enclosure. The hardware-store hinge and unquoted bent tray from study P were deliberately rejected after integration review. Smaller PCB mounting kits replace the bulk assortment; their installation remains a dry-fit step in the separate controller box.

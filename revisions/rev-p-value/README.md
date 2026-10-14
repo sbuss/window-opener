@@ -2,6 +2,10 @@
 
 This is the revised CAD and fabrication package, with Rev O preserved. [Interactive comparison](output/comparison.html) · [FreeCAD](cad/transom_value_rev_p.FCStd) · [assembly STEP](cad/transom_value_rev_p.step) · [linked BOM](PARTS_LIST.html) · [cutting ZIP](sendcutsend/Rev_P_SendCutSend.zip) · [drawings](DRAWINGS.html) · [assembly](ASSEMBLY.md).
 
+## Motor-mount correction (P1)
+
+The inherited motor clamp was inverted, leaving its feet above the motor rather than seated on the spacers. The current model restores the supplier orientation. Both feet now contact their10mm spacers; motor/shaft alignment, BOM quantities and all cutting contours are unchanged. [Contact checks](output/motor_mount_checks.json) verify seating at all six drivetrain feet, hole alignment and screw engagement, and reject the former inverted orientation. The earlier model is preserved at Git tag `rev-p-value-prototype`.
+
 ## Implemented
 
 - Two internal extension springs replace the Lee torsion springs and their mandrels/long reaction sleeves. They run beside the drivetrain instead of crossing its shaft. Moving-eye slots provide independent preload adjustment.
@@ -25,6 +29,6 @@ The shaded metal enclosure is for sun/coarse dust exposure; it is not sealed or 
 
 ## Rebuild
 
-Run FreeCAD's bundled Python for `cad/build_fabrication.py`, `cad/verify_fabrication.py`, `cad/check_stops.py` and `cad/check_adjustment.py`. Run the bundled general Python for `research/analyze_value.py`, `research/build_bom.py`, `build_review.py`, `research/package_delivery.py` and `research/verify_delivery.py`. Run root `research/verify_exports.py` with FreeCAD Python. The generator is the editable source; `parameters.json` records the generated settings. Preserve native GUI edits before regenerating. `serve_review.py` serves the comparison on127.0.0.1:8774.
+Run FreeCAD's bundled Python for `cad/build_fabrication.py`, `cad/verify_fabrication.py`, `cad/check_stops.py`, `cad/check_motor_mount.py` and `cad/check_adjustment.py`. Run the bundled general Python for `research/analyze_value.py`, `research/build_bom.py`, `build_review.py`, `research/package_delivery.py` and `research/verify_delivery.py`. Run root `research/verify_exports.py` with FreeCAD Python. The generator is the editable source; `parameters.json` records the generated settings. Preserve native GUI edits before regenerating. `serve_review.py` serves the comparison on127.0.0.1:8774.
 
 No purchases, supplier uploads or remote push were made. Source, outputs and validation are kept in local Git.

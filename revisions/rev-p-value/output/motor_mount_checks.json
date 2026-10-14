@@ -1,0 +1,61 @@
+{
+  "pass_all": true,
+  "foot_checks": [
+    {
+      "z_mm": -88,
+      "x_mm": -16,
+      "spacer_mm": 10,
+      "seat_gap_mm": 0.0,
+      "bearing_contact_area_mm2": 15.70796326794894,
+      "screw_nominal_engagement_mm": 4.825000000000003
+    },
+    {
+      "z_mm": -88,
+      "x_mm": 16,
+      "spacer_mm": 10,
+      "seat_gap_mm": 0.0,
+      "bearing_contact_area_mm2": 15.707963267949125,
+      "screw_nominal_engagement_mm": 4.825000000000003
+    },
+    {
+      "z_mm": -24,
+      "x_mm": -16,
+      "spacer_mm": 3,
+      "seat_gap_mm": 0.0,
+      "bearing_contact_area_mm2": 15.707795681158949,
+      "screw_nominal_engagement_mm": 5.825000000000003
+    },
+    {
+      "z_mm": -24,
+      "x_mm": 16,
+      "spacer_mm": 3,
+      "seat_gap_mm": 0.0,
+      "bearing_contact_area_mm2": 15.707795681159723,
+      "screw_nominal_engagement_mm": 5.825000000000003
+    },
+    {
+      "z_mm": 24,
+      "x_mm": -16,
+      "spacer_mm": 3,
+      "seat_gap_mm": 0.0,
+      "bearing_contact_area_mm2": 15.707795681159,
+      "screw_nominal_engagement_mm": 5.825000000000003
+    },
+    {
+      "z_mm": 24,
+      "x_mm": 16,
+      "spacer_mm": 3,
+      "seat_gap_mm": 0.0,
+      "bearing_contact_area_mm2": 15.707795681159713,
+      "screw_nominal_engagement_mm": 5.825000000000003
+    }
+  ],
+  "motor_bore_center_y_mm": -82.41620252129866,
+  "shaft_center_y_mm": -89.41620252129866,
+  "legacy_inversion_gap_mm": [
+    5.794688127912259,
+    5.79468812791227
+  ],
+  "legacy_orientation_rejected": true,
+  "scope": "Nominal CAD contact, mounting-hole alignment and screw engagement. Six feet checked. Not a clamp torque, pullout, stiffness or physical fit test."
+}

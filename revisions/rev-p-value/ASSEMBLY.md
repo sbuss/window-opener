@@ -15,7 +15,7 @@ Deburr all cut edges and finish the four pivot pilots. Match P02/P04 pairs; keep
 
 - Fixed backbone P01: two clamps at z−145 and−40. Fixed ears P02 at z−166 and−54. Four M4x20 screws with9mm OD washers and plain M4 nuts.
 - Moving cradle P03: moving ribs P04 at z−160 and−48. Four M4x25 screws with12mm OD washers and plain M4 nuts.
-- Motor clamp at z−88: two10mm stock spacers and two M4x18 screws. Bearing posts at z−24,+24: four3mm stock spacers and four M4x12 screws. Receiving threaded holes are stock parts; check screws do not bottom before clamping.
+- Motor clamp at z−88: mounting feet point DOWN and seat on two10mm stock spacers; use two M4x18 screws (nominal4.825mm engagement). The clamp bore is24mm above its feet. Do not invert the clamp: the earlier model incorrectly put the feet on top. Bearing posts at z−24,+24: four3mm stock spacers and four M4x12 screws. Receiving threaded holes are stock parts; check screws do not bottom before clamping.
 - Retain the100mm6mm D-shaft,6-to-6 coupling, two6mm shaft collars, HD Nub,2in black60A Stealth tire and wheel's6-32x1-1/4 screws. One2mm6-ID spacer separates the wheel hub from the bearing inner race as modeled. Align the motor and bearing axes before tightening the coupling.
 
 ## Pivots and springs
