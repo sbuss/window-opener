@@ -1,0 +1,40 @@
+{
+  "removed_parts": [
+    "Stock_motor_channel",
+    "Hinge_support_plate_104",
+    "Hinge_support_plate_40",
+    "Motor_M4_88_m16",
+    "Motor_M4_88_16",
+    "Bearing_M4_m24_m16",
+    "Bearing_M4_m24_16",
+    "Bearing_M4_24_m16",
+    "Bearing_M4_24_16",
+    "Plate_M4_112",
+    "Plate_washer_112",
+    "Plate_nut_112",
+    "Plate_M4_96",
+    "Plate_washer_96",
+    "Plate_nut_96",
+    "Pivot_mount_M4_104_False",
+    "Pivot_mount_M4_104_True",
+    "Plate_M4_48",
+    "Plate_washer_48",
+    "Plate_nut_48",
+    "Plate_M4_32",
+    "Plate_washer_32",
+    "Plate_nut_32",
+    "Pivot_mount_M4_40_False",
+    "Pivot_mount_M4_40_True",
+    "Moving_spring_M4_anchor"
+  ],
+  "custom_parts": [
+    "Custom_base",
+    "Custom_hinge_inner",
+    "Custom_hinge_outer",
+    "Custom_spring_side"
+  ],
+  "custom_plate_mass_g": 173.1010447079487,
+  "old_model_sha256": "5c065992ff8b839e970bac087c19f41fe437db4e88361a8f87c26434c157a4d7",
+  "part_count": 100,
+  "old_geometry_preserved": true
+}

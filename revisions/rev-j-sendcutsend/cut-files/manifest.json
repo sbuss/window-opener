@@ -1,0 +1,62 @@
+{
+  "units": "mm",
+  "parts": [
+    {
+      "id": "J01_base",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        67.5,
+        189.0
+      ],
+      "area_mm2": 9652.036623147216,
+      "volume_mm3": 30645.21627849241,
+      "mass_g": 82.74208395192952,
+      "contours": 13,
+      "min_internal_feature_mm": 3.675,
+      "note": "Base: motor/bearing pads and five tab slots",
+      "dxf": "J01_base.dxf",
+      "step": "J01_base.step"
+    },
+    {
+      "id": "J02_hinge_cheek",
+      "quantity": 2,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        128.0,
+        49.5
+      ],
+      "area_mm2": 4417.532748764806,
+      "volume_mm3": 14025.666477328257,
+      "mass_g": 37.8692994887863,
+      "contours": 5,
+      "min_internal_feature_mm": 3.6,
+      "note": "Two identical plates laminated; 64 mm hinge support spacing",
+      "dxf": "J02_hinge_cheek.dxf",
+      "step": "J02_hinge_cheek.step"
+    },
+    {
+      "id": "J03_spring_side",
+      "quantity": 1,
+      "thickness_mm": 3.175,
+      "material": "6061-T6 aluminum",
+      "bounds_mm": [
+        84.0,
+        28.0
+      ],
+      "area_mm2": 1705.4956871912011,
+      "volume_mm3": 5414.948806832063,
+      "mass_g": 14.620361778446572,
+      "contours": 2,
+      "min_internal_feature_mm": 3.6,
+      "note": "Low side rail and spring anchor",
+      "dxf": "J03_spring_side.dxf",
+      "step": "J03_spring_side.step"
+    }
+  ],
+  "finish": "Deburred bare aluminum; optional clear anodize after fit test",
+  "status": "Prototype quote files, not approved production release",
+  "service": "Flat laser cutting only; no tapping, bends, welding, or kerf compensation"
+}

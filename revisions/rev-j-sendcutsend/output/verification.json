@@ -1,0 +1,48 @@
+{
+  "scope": "File integrity, actual changed-part interferences, sampled release/site motion. Not structural qualification or supplier acceptance.",
+  "export": {
+    "native_shapes": 100,
+    "native_valid": true,
+    "step_valid": true,
+    "step_solids": 245,
+    "centroid_error_mm": 9.706093796774265e-06,
+    "volume_relative_error": 7.482771710089324e-07
+  },
+  "changed_pair_checks": 1766,
+  "changed_pair_collisions": [],
+  "release_samples": 9,
+  "release_collisions": [],
+  "combined_site_poses": 45,
+  "site_collisions": [],
+  "axis_closure_max_mm": 7.105427357601002e-15,
+  "cut_files": [
+    {
+      "id": "J01_base",
+      "closed_contours": 13,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 9652.036623147216,
+      "step_valid": true
+    },
+    {
+      "id": "J02_hinge_cheek",
+      "closed_contours": 5,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 4417.5327487648065,
+      "step_valid": true
+    },
+    {
+      "id": "J03_spring_side",
+      "closed_contours": 2,
+      "duplicate_entities": 0,
+      "dxf_units": "mm",
+      "area_roundtrip_mm2": 1705.4956871912013,
+      "step_valid": true
+    }
+  ],
+  "old_model_sha256": "5c065992ff8b839e970bac087c19f41fe437db4e88361a8f87c26434c157a4d7",
+  "sampled_clearance_pass": true,
+  "manufacturing_release": false,
+  "physical_validation": false
+}

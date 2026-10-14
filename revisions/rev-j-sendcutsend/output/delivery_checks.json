@@ -1,0 +1,16 @@
+{
+  "python_syntax": true,
+  "javascript_syntax": [
+    "motion_review.html",
+    "new_compare.html",
+    "old_compare.html",
+    "comparison.html"
+  ],
+  "local_links": 40,
+  "bom_rows": 32,
+  "cut_profiles": 3,
+  "plate_quantity": 4,
+  "cad_check_pass": true,
+  "physical_validation": false,
+  "supplier_preflight": false
+}
