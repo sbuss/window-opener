@@ -1,0 +1,204 @@
+"""Rev Q machining study. Read P3 only; mill a structural tub and fixed bridge.
+Units mm. Precision pivot bores require secondary finishing, not standard SCS tolerance.
+"""
+import sys,json,math,hashlib,ast
+from pathlib import Path
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as A,Part,MeshPart
+R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-value';V=A.Vector
+sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
+from kinematics import solve,body_point
+D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
+P.update(revision='Q — machined structural housing study',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3)
+P['baseline_P_preload_reference_Nmm']=P['target_preload_total_Nmm']
+P['preload_note']='Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.'
+CY=P['roller_center_y_mm'];F=CY-27;S=V(18,-54,0);T=3.175
+p=solve(P,P['nominal_crank_angle_deg']);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
+path=OLD/'cad/transom_value_rev_p.FCStd';baseline_sha=hashlib.sha256(path.read_bytes()).hexdigest()
+src=A.openDocument(str(path));doc=A.newDocument('TransomMachinedRevQ');items=[];old={};meta={q['name']:q for q in D['parts']}
+def add(name,sh,role='follower',moving=True,color=(.72,.75,.76),sku='',note=''):
+ assert sh.isValid() and sh.Volume>0,name
+ o=doc.addObject('PartDesign::Feature',name);o.Label=name.replace('_',' ');o.Shape=sh
+ for k,v in [('Role',role),('CatalogSKU',sku),('DesignNote',note)]:o.addProperty('App::PropertyString',k);setattr(o,k,v)
+ o.addProperty('App::PropertyBool','SpringMoving');o.SpringMoving=moving
+ items.append(dict(name=name,base=sh,group=role,spring_moving=moving,color=color,sku=sku,note=note,opacity=1,ob=o));return sh
+remove=('Custom_','Joint_','Enclosure_','Base_M4_','Spacer_88_','Bearing_riser_','Direct_mount_bolt_')
+removed=[]
+for o in src.Objects:
+ if 'Role' not in o.PropertiesList or o.Role=='dynamic':continue
+ n=o.Label.replace(' ','_');sh=o.Shape.copy()
+ if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
+ old[n]=sh
+ if n.startswith(remove):removed.append(n);continue
+ q=meta[n];add(n,sh,o.Role,o.SpringMoving,q['color'],q['sku'],q['note'])
+A.closeDocument(src.Name)
+def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
+def poly(ps):return Part.Face(Part.makePolygon([V(x,y,0) for x,y in ps+[ps[0]]]))
+def rounded(x,y,w,h,r):
+ # Exact tangent arcs; supported inside corners, not cosmetic mesh smoothing.
+ pieces=[]
+ if w>2*r+1e-8:pieces.append(Part.makeBox(w-2*r,h,1,V(x+r,y,0)))
+ if h>2*r+1e-8:pieces.append(Part.makeBox(w,h-2*r,1,V(x,y+r,0)))
+ b=pieces[0] if pieces else cyl(r,1,(x+r,y+r,0))
+ for piece in pieces[1:]:b=b.fuse(piece)
+ for xx in (x+r,x+w-r):
+  for yy in (y+r,y+h-r):b=b.fuse(cyl(r,1,(xx,yy,0)))
+ b=b.removeSplitter();return max([f for f in b.Faces if abs(f.CenterOfMass.z)<1e-7],key=lambda f:f.Area)
+def xzface(face,y):
+ s=face.copy();s.Placement=A.Placement(V(0,y,0),A.Rotation(V(1,0,0),90));return s
+# Top-open tub: one pocket, generous 12mm inside plan radii, 8mm walls/floor.
+# x=-41..36; z=-190..52. Front roof drops away from the existing pulley.
+outer=rounded(-41,-190,77,242,20);inner=rounded(-33,-182,61,226,12)
+blank=xzface(outer,F-8).extrude(V(0,-58-(F-8),0))
+pocket=xzface(inner,F).extrude(V(0,90,0))
+body=blank.cut(pocket)
+# Cut height above a ramp: z=-38 -> y=-58, z=-18 -> y=-75.
+cap=poly([(-38,-58),(-18,-75),(60,-75),(60,10),(-38,10)]).extrude(V(0,0,100))
+# local axes (z,y,extrusion) -> world (x,y,z)
+side_rot=A.Rotation(V(0,0,1),V(0,1,0),V(-1,0,0),'ZXY')
+cap.Placement=A.Placement(V(50,0,0),side_rot);body=body.cut(cap)
+# Fixed-ear sweep openings, open from the top and radiused at their roots.
+slots=[]
+for z in (-166,-54):
+ slot=rounded(z-6,-96,10,80,4).extrude(V(0,0,100));slot.Placement=A.Placement(V(50,0,0),side_rot)
+ body=body.cut(slot);slots.append(slot)
+# Integrated motor and bearing pedestals. Their top datums match the stock mounts.
+for z,h in [(-88,10),(-24,3),(24,3)]:
+ for x in (-16,16):
+  boss=cyl(5,h+1,(x,F-1,z),(0,1,0));body=body.fuse(boss)
+  body=body.cut(cyl(2.4,40,(x,F-9,z),(0,1,0)))
+  cb=2 if z==-88 else 3
+  body=body.cut(cyl(4,cb,(x,F-8,z),(0,1,0)))
+# Clean integral ribs: no tabs, captured nuts, base screws or lamination joints.
+helpers=ast.parse((OLD/'cad/build_fabrication.py').read_text())
+exec(compile(ast.Module(body=[n for n in helpers.body if isinstance(n,ast.FunctionDef) and n.name=='arcslot'],type_ignores=[]),'<arcslot>','exec'))
+STOP=S+V(4,-17,0)
+for z in (-160,-48):
+ face=poly([(-33,F),(28,F),(28,F+72),(23,F+76),(13,F+76),(8,F+72),(8,F+57),(-12,F+57),(-12,F+43),(-19,F+43),(-19,-94),(-33,-94)])
+ sh=face.extrude(V(0,0,T));sh=sh.makeFillet(2,[e for e in sh.Edges if e.BoundBox.ZLength>T-.001]);sh.translate(V(0,0,z))
+ # Reinforce the lower web to7mm, preserving thin local bushing/anchor datums.
+ low=Part.makeBox(47,38,7,V(-19,F,z));sh=sh.fuse(low)
+ for x,y,rad in [(18,-54,4),(0,CY,14)]:sh=sh.cut(cyl(rad,9,(x,y,z-1)))
+ adjust=rounded(-28.25,-109.25,4.5,16.5,2.25).extrude(V(0,0,9));adjust.translate(V(0,0,z-1));sh=sh.cut(adjust)
+ arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),6.5).extrude(V(0,0,9));arc.translate(V(0,0,z-1));sh=sh.cut(arc)
+ body=body.fuse(sh)
+ # Tool radii at web/wall intersections; eliminate the former1mm side crevice.
+ for left,rad,xx,yy in [(True,5,-33,-94),(False,12,16,-58)]:
+  for front in (False,True):
+   facez=z+T if front else z;zz=facez if front else facez-rad
+   fil=Part.makeBox(rad,yy-F,rad,V(xx,F,zz))
+   ccx=xx+rad if left else xx;ccz=facez+rad if front else facez-rad
+   fil=fil.cut(cyl(rad,yy-F+2,(ccx,F-1,ccz),(0,1,0)))
+   # Stock spring-anchor hardware seats on the original thin web face.
+   if left:
+    fil=fil.cut(cyl(5.6,rad+2,(-26,-102,zz-1)))
+   body=body.fuse(fil)
+# Re-cut the moving joint reliefs through the new root radii, preserving the
+# original3.175mm bearing/stop web. Fillets must not fill a functional opening.
+for slot in slots:body=body.cut(slot)
+for z in (-160,-48):
+ body=body.cut(cyl(4,T+26,(18,-54,z-13)))
+ for zz in (z-13,z+T):
+  body=body.cut(cyl(6.5,13,(18,-54,zz)))
+  clearance=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),10).extrude(V(0,0,13));clearance.translate(V(0,0,zz));body=body.cut(clearance)
+ arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),6.5).extrude(V(0,0,T));arc.translate(V(0,0,z));body=body.cut(arc)
+# Rear gland and outside-access drive mounting screws; bearing insertion is shortened.
+body=body.cut(cyl(6.25,20,(-18,-108,-195)))
+body=body.cut(cyl(6.25,20,(0,CY,40))) # front shaft-tip/service clearance
+body=body.cut(cyl(6,34,(18,-54,-198))) # rear pivot-head withdrawal notch
+body=body.cut(cyl(4.5,65,(-26,-110,-180),(0,1,0))) # rear spring-pin end clearance, open to top pocket
+# Four cover screws into substantial integral rim bosses, not captured edge nuts.
+cover_xy=[(-36,-125),(31,-125),(-36,35),(31,35)] # x,z stations
+thread_specs=[]
+def top(z):return -58 if z<=-38 else (-75 if z>=-18 else -58-(z+38)*17/20)
+for x,z in cover_xy:
+ yy=top(z);boss=cyl(5,12,(x,yy-12,z),(0,1,0));body=body.fuse(boss)
+ body=body.cut(cyl(2,10,(x,yy-10,z),(0,1,0)));thread_specs.append(dict(part='Q01_body',x=x,y=yy,z=z,axis=[0,-1,0],thread='M4x0.7',thread_depth_mm=8,modeled_depth_mm=10))
+body=body.removeSplitter()
+# A single stepped service cover; machined as a thin open plate, not six wall panels.
+# Its underside follows the rim; extra straight material at the ramp is removed below.
+cover=xzface(outer,-58).extrude(V(0,3,0))
+# build the descending ramp/nose as one connected solid via cross-section sweep
+section=poly([(-190,-58),(-38,-58),(-18,-75),(52,-75),(52,-72),(-18,-72),(-38,-55),(-190,-55)]).extrude(V(0,0,77))
+section.Placement=A.Placement(V(36,0,0),side_rot)
+cover=section.common(xzface(outer,-130).extrude(V(0,100,0)))
+# Wheel mouth and openings for the stationary bridge / pivot ends / spring tops.
+cutouts=[(-28,-17,56,34,6),(-36,-178,68,40,3),(-36,-60,68,32,3),(12,-192,12,20,3),(12,-112,12,58,3)]
+for x,z,w,l,rad in cutouts:cover=cover.cut(xzface(rounded(x,z,w,l,rad),-135).extrude(V(0,120,0)))
+for x,z in cover_xy:
+ yy=top(z);cover=cover.cut(cyl(2.4,12,(x,yy-2,z),(0,1,0)))
+ # Flat-head90deg seat: diameter8.4, clearance4.8, depth1.8.
+ cover=cover.cut(Part.makeCone(2.4,4.2,1.8,V(x,yy+1.2,z),V(0,1,0)))
+cover=cover.removeSplitter()
+# One fixed machined bridge replaces the flat backbone and its two bolted ears.
+yoke=xzface(rounded(-31,-178,65,148,5),-43).extrude(V(0,8,0))
+for z in (-145,-40):
+ yoke=yoke.cut(cyl(5,12,(0,-45,z),(0,1,0)))
+ yoke=yoke.cut(cyl(11,4.825,(0,-43,z),(0,1,0)))
+for z in (-166,-54):
+ ear=poly([(-31,-43),(30,-43),(30,-88.175),(11,-88.175),(11,-63.175),(-23,-63.175),(-31,-50.175)]).extrude(V(0,0,T));ear=ear.makeFillet(2,[e for e in ear.Edges if e.BoundBox.ZLength>T-.001]);ear.translate(V(0,0,z))
+ for x,y,rad in [(18,-54,4),(-26,-47,2.25),(22,-71,2.25),(3,CY-1,14)]:ear=ear.cut(cyl(rad,10,(x,y,z-2)))
+ yoke=yoke.fuse(ear)
+# Local underside pockets retain the original pivot/spring clearance datums.
+for z in (-160,-48):
+ relief=xzface(rounded(6,z-1,26,14,3),-45).extrude(V(0,6.825,0));yoke=yoke.cut(relief)
+for z in (-178,-40):
+ relief=xzface(rounded(-32,z,13,20,3),-45).extrude(V(0,4,0));yoke=yoke.cut(relief)
+yoke=yoke.removeSplitter()
+# Store finished pivot bores in assembly. Quote solids have7.8mm finishing pilots.
+custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cover,'follower',True,'Q02_cover'),('Machined_fixed_bridge',yoke,'adapter',False,'Q03_bridge')]
+manifest=[]
+for n,sh,role,moving,sku in custom:
+ assert len(sh.Solids)==1,(n,len(sh.Solids))
+ add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'6061 machining study. Nominal geometry; supplier preflight, tooling and physical fit not released.')
+ quote=sh.copy()
+ stations=(-160,-48) if sku=='Q01_body' else ((-166,-54) if sku=='Q03_bridge' else ())
+ for z in stations:
+  # Add back0.1mm radial stock in the3.175mm local bearing web.
+  # Outer radius4.02 overlaps existing metal; a merely tangent ring can export as two solids.
+  quote=quote.fuse(cyl(4.02,T,(18,-54,z)).cut(cyl(3.9,T,(18,-54,z)))).removeSplitter()
+ assert quote.isValid() and len(quote.Solids)==1,(sku,'pilot union')
+ quote.exportStep(str(R/'machining'/f'{sku}.step'));sh.exportStep(str(R/'machining'/f'{sku}_finished_reference.step'))
+ b=quote.BoundBox
+ manifest.append(dict(id=sku,quantity=1,material='6061-T6',quote_step=sku+'.step',finished_reference=sku+'_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=quote.Volume,mass_g=quote.Volume*.0027,secondary_operation='Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient' if stations else 'None specified; verify cover flatness and fit',status='STUDY / supplier review required'))
+# Every changed fastener has a modeled head and a recorded grip stack.
+for z,h,L in [(-88,10,20),(-24,3,12),(24,3,12)]:
+ for x in (-16,16):
+  floor_grip=6 if z==-88 else 5
+  sh=cyl(2,L,(x,F-floor_grip,z),(0,1,0)).fuse(cyl(3.5,4,(x,F-floor_grip-4,z),(0,1,0)))
+  add(f'Q_drive_M4_{z}_{x}',sh,sku=f'M4x{L} ISO4762',note=f'Counterbored floor grip{floor_grip}mm plus{h}mm integrated pedestal; nominal{L-floor_grip-h}mm engagement. Stock ServoCity M4 screw.')
+for x,z in cover_xy:
+ yy=top(z);head=Part.makeCone(2,4,2,V(x,yy+1,z),V(0,1,0));sh=cyl(2,10,(x,yy-7,z),(0,1,0)).fuse(head)
+ add(f'Q_cover_M4_{x}_{z}',sh,sku='M4x10 DIN7991 (K.L. Jack .4C10KFC/10)',note='Overall10mm flat-head screw,3mm cover,nominal7mm thread engagement; M4 taps8mm deep. DIN7991 catalog item; head-envelope tolerance and corrosion finish need final procurement confirmation.')
+for z in (-145,-40):
+ sh=cyl(4.7625,15.875,(0,-38.175,z),(0,1,0)).fuse(cyl(8.5,7,(0,-45.175,z),(0,1,0)))
+ add('Q_clamp_bolt_'+str(z),sh,'adapter',False,sku='3/8-16 x5/8 bolt envelope',note='Counterbored bridge retains original3.175mm bolt grip and12.7mm nominal insertion. Conservative17mm-dia x7mm circular head envelope encloses ordinary3/8 hex head;22mm recess. Still conditional on selected stock-clamp thread/depth and socket access.')
+# Save posed native assembly and a mesh in mechanism coordinates for real linkage motion.
+for q in items:
+ sh=q['base'].copy()
+ if q['group'] in ('housing','adapter','follower','spring'):sh.Placement=nom.multiply(sh.Placement)
+ q['ob'].Shape=sh
+ if A.GuiUp:q['ob'].ViewObject.ShapeColor=q['color']
+def rod(a,b,r):
+ a,b=V(*a),V(*b);u=b-a;return Part.makeCylinder(r,u.Length,a,u.normalize())
+b,c=p['B'],p['C']
+for x in (-16,16):add('Crank_'+str(x).replace('-','m'),rod((x,c[1],c[2]),(x,b[1],b[2]),8),'dynamic',False,(.57,.59,.55))
+add('Crank_pin',rod((-20,b[1],b[2]),(20,b[1],b[2]),5),'dynamic',False)
+add('Straight_screw',rod(body_point(P,p,(0,0,P['pulley_width']/2)),b,6.35),'dynamic',False)
+for role in set(q['group'] for q in items):
+ g=doc.addObject('App::DocumentObjectGroup','Group_'+role)
+ for q in items:
+  if q['group']==role:g.addObject(q['ob'])
+doc.recompute();doc.saveAs(str(R/'cad/transom_machined_rev_q.FCStd'))
+Part.export([q['ob'] for q in items if q['group']!='glazing'],str(R/'cad/transom_machined_rev_q.step'))
+def mesh(sh):
+ m=MeshPart.meshFromShape(Shape=sh,LinearDeflection=.4,AngularDeflection=.3,Relative=False);v,f=m.Topology;return dict(vertices=[[round(c,4) for c in p] for p in v],faces=[list(t) for t in f])
+parts=[{k:q[k] for k in ('name','group','spring_moving','color','sku','note','opacity')}|mesh(q['base']) for q in items if q['group']!='dynamic']
+section=body.cut(Part.makeBox(32,120,260,V(-42,F+1,-195)))
+parts.append(dict(name='Q_body_cutaway',group='follower',spring_moving=True,color=[.72,.75,.76],sku='DISPLAY ONLY',note='Virtual near-wall section, not a separate physical part.',opacity=1,**mesh(section)))
+(R/'output/model_data.json').write_text(json.dumps(dict(parameters=P,parts=parts),separators=(',',':')))
+(R/'cad/parameters.json').write_text(json.dumps(P,indent=2)+'\n')
+(R/'machining/manifest.json').write_text(json.dumps(dict(parts=manifest,tapping=thread_specs,units='mm',manufacturing_release=False),indent=2)+'\n')
+(R/'output/build_report.json').write_text(json.dumps(dict(baseline_sha256=baseline_sha,removed_parts=removed,custom_parts=[n for n,*_ in custom],part_count=len(items),custom_mass_g=sum(q['mass_g'] for q in manifest),manufacturing_release=False),indent=2)+'\n')
+assert hashlib.sha256(path.read_bytes()).hexdigest()==baseline_sha
+print('Built Q:',len(items),'components; machined mass',sum(q['mass_g'] for q in manifest),'g',flush=True)

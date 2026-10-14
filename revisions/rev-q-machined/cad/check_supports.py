@@ -1,0 +1,51 @@
+"""Verify six real mounting seats and the two housing-clamp mounting faces."""
+import sys,json,math,hashlib
+from pathlib import Path
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as A,Part
+R=Path(__file__).resolve().parents[1];PR=R.parents[1];V=A.Vector
+sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
+from kinematics import solve
+P=json.loads((R/'cad/parameters.json').read_text());p=solve(P,P['nominal_crank_angle_deg']);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
+d=A.openDocument(str(R/'cad/transom_machined_rev_q.FCStd'));q={}
+for o in d.Objects:
+ if 'Role' not in o.PropertiesList:continue
+ s=o.Shape.copy()
+ if o.Role in ('follower','adapter','spring','housing'):s.Placement=nom.inverse().multiply(s.Placement)
+ q[o.Label.replace(' ','_')]=s
+F=P['roller_center_y_mm']-27;body=q['Machined_body'];checks=[]
+def annulus(x,y,z,r,R):
+ return Part.Face(Part.Wire(Part.makeCircle(R,V(x,y,z),V(0,1,0)))).cut(Part.Face(Part.Wire(Part.makeCircle(r,V(x,y,z),V(0,1,0)))))
+def area_at(shape,seat,y):
+ area=0
+ for face in shape.Faces:
+  if type(face.Surface).__name__!='Plane' or abs(face.normalAt(0,0).y)<.999 or abs(face.CenterOfMass.y-y)>.002:continue
+  s=face.copy();s.translate(V(0,y-face.CenterOfMass.y,0));area+=s.common(seat).Area
+ return area
+for z in (-88,-24,24):
+ target=q['Motor_clamp_88'] if z==-88 else q['Bearing_post_'+str(z).replace('-','m')]
+ height=10 if z==-88 else 3;grip=6 if z==-88 else 5
+ for x in (-16,16):
+  y=F+height;seat=annulus(x,y,z,2.4,3)
+  footarea=area_at(target,seat,y);basearea=area_at(body,seat,y)
+  assert footarea>9 and basearea>9,(z,x,footarea,basearea)
+  bolt=q[f'Q_drive_M4_{z}_{x}'];bb=bolt.BoundBox
+  engagement=bb.YMax-y
+  assert abs(engagement-4)<.002 and abs(bb.YMin-(F-grip-4))<.002
+  checks.append(dict(z_mm=z,x_mm=x,seat_y_mm=y,foot_contact_area_mm2=footarea,pedestal_contact_area_mm2=basearea,nominal_thread_engagement_mm=engagement))
+clamps=[]
+for z in (-145,-40):
+ seat=annulus(0,-35,z,5,7)
+ ca=area_at(q['Direct_pipe_clamp_'+str(z)],seat,-35);ba=area_at(q['Machined_fixed_bridge'],seat,-35)
+ assert ca>75 and ba>75,(z,ca,ba)
+ clamps.append(dict(z_mm=z,schematic_clamp_contact_area_mm2=ca,bridge_contact_area_mm2=ba))
+pivot_seats=[]
+for name,stations in [('Machined_body',(-160,-48)),('Machined_fixed_bridge',(-166,-54))]:
+ for z in stations:
+  ring=Part.makeCylinder(5.5,3.175,V(18,-54,z)).cut(Part.makeCylinder(4.05,3.175,V(18,-54,z)))
+  support=q[name].common(ring).Volume
+  aperture=q[name].common(Part.makeCylinder(3.9,3.175,V(18,-54,z))).Volume
+  assert abs(support-ring.Volume)<.002 and aperture<.002,(name,z,support,ring.Volume,aperture)
+  pivot_seats.append(dict(part=name,z_mm=z,continuous_support_volume_mm3=support,expected_volume_mm3=ring.Volume,clear_bore=True))
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,pivot_seats=pivot_seats,feet=checks,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
+(R/'output/support_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

@@ -1,0 +1,112 @@
+{
+  "parts": [
+    {
+      "id": "Q01_body",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q01_body.step",
+      "finished_reference": "Q01_body_finished_reference.step",
+      "dimensions_mm": [
+        77.00000000000003,
+        84.00000000000004,
+        242.00000000000003
+      ],
+      "volume_mm3": 402749.91099323175,
+      "mass_g": 1087.4247596817258,
+      "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
+      "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q02_cover",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q02_cover.step",
+      "finished_reference": "Q02_cover_finished_reference.step",
+      "dimensions_mm": [
+        77.00000000000004,
+        20.0,
+        242.00000000000006
+      ],
+      "volume_mm3": 31992.565487048618,
+      "mass_g": 86.37992681503127,
+      "secondary_operation": "None specified; verify cover flatness and fit",
+      "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q03_bridge",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q03_bridge.step",
+      "finished_reference": "Q03_bridge_finished_reference.step",
+      "dimensions_mm": [
+        65.0,
+        53.175000000000004,
+        148.0
+      ],
+      "volume_mm3": 78567.8439133348,
+      "mass_g": 212.13317856600398,
+      "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
+      "status": "STUDY / supplier review required"
+    }
+  ],
+  "tapping": [
+    {
+      "part": "Q01_body",
+      "x": -36,
+      "y": -58,
+      "z": -125,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10
+    },
+    {
+      "part": "Q01_body",
+      "x": 31,
+      "y": -58,
+      "z": -125,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10
+    },
+    {
+      "part": "Q01_body",
+      "x": -36,
+      "y": -75,
+      "z": 35,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10
+    },
+    {
+      "part": "Q01_body",
+      "x": 31,
+      "y": -75,
+      "z": 35,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10
+    }
+  ],
+  "units": "mm",
+  "manufacturing_release": false
+}

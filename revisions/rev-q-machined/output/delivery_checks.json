@@ -1,0 +1,12 @@
+{
+  "scope": "Local delivery integrity. Not online stock/price verification or manufacturing acceptance.",
+  "pass_all": true,
+  "html_scripts_checked": 4,
+  "local_links_checked": 28,
+  "bom_rows": 64,
+  "viewer_mesh_matches": true,
+  "archive_matches": true,
+  "prior_models_preserved": true,
+  "native_sha256": "15658ce17e3f17481725169e5215e20ffefb6e6aca6273d700adf98ca44e76c5",
+  "manufacturing_release": false
+}

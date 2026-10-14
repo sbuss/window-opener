@@ -1,0 +1,57 @@
+"""Comparative mass, fasteners, load changes and sampled bench service paths."""
+import sys,json,math,hashlib
+from pathlib import Path
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as A,Part
+R=Path(__file__).resolve().parents[1];PR=R.parents[1];V=A.Vector
+sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
+from kinematics import solve
+P=json.loads((R/'cad/parameters.json').read_text());p=solve(P,P['nominal_crank_angle_deg']);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
+def read(path):
+ d=A.openDocument(str(path));out={}
+ for o in d.Objects:
+  if 'Role' not in o.PropertiesList:continue
+  sh=o.Shape.copy()
+  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
+  out[o.Label.replace(' ','_')]=dict(shape=sh,moving=o.SpringMoving,role=o.Role)
+ A.closeDocument(d.Name);return out
+old=read(PR/'revisions/rev-p-value/cad/transom_value_rev_p.FCStd');new=read(R/'cad/transom_machined_rev_q.FCStd')
+oldcustom=[n for n in old if n.startswith('Custom_') or n in ('Enclosure_side_-32','Enclosure_side_33.6002','Enclosure_rear','Enclosure_front','Enclosure_nose')]
+newcustom=['Machined_body','Machined_cover','Machined_fixed_bridge']
+def bounds(shapes):
+ b=Part.makeCompound(shapes).BoundBox;return dict(x_mm=b.XLength,y_mm=b.YLength,z_mm=b.ZLength)
+removed=json.loads((R/'output/build_report.json').read_text())['removed_parts']
+def cx(sh):return sum(s.Volume*s.CenterOfMass.x for s in sh.Solids)/sh.Volume
+def density(n):return .0027 if n in oldcustom+newcustom or n.startswith(('Spacer_88_','Bearing_riser_')) else .00785
+rm=[n for n in removed if old[n]['moving']];add=[n for n in new if n not in old and new[n]['moving']]
+# These changes retain the1.2kg baseline assumption; no weighing is invented.
+dm=sum(new[n]['shape'].Volume*density(n) for n in add)-sum(old[n]['shape'].Volume*density(n) for n in rm)
+dmoment=(sum(new[n]['shape'].Volume*density(n)*(18-cx(new[n]['shape'])) for n in add)-sum(old[n]['shape'].Volume*density(n)*(18-cx(old[n]['shape'])) for n in rm))/1000*9.80665
+newtarget=P['target_preload_total_Nmm']+dmoment
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),scope='Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.',old_custom_pieces=len(oldcustom),new_custom_pieces=3,old_custom_mass_g=sum(old[n]['shape'].Volume*.0027 for n in oldcustom),new_custom_mass_g=sum(new[n]['shape'].Volume*.0027 for n in newcustom),old_custom_bounds=bounds([old[n]['shape'] for n in oldcustom]),new_custom_bounds=bounds([new[n]['shape'] for n in newcustom]),removed_screws_net=14,removed_nuts=18,removed_washers=8,removed_spacers=6,baseline_moving_mass_assumed_kg=1.2,estimated_moving_mass_change_g=dm,estimated_new_moving_mass_kg=1.2+dm/1000,gravity_moment_change_Nmm=dmoment,conditional_spring_torque_Nmm=newtarget,conditional_spring_force_each_N=newtarget/88,physical_validation=False,delivered_price_usd=None)
+# Once the body is supported on a bench and disconnected from fixed bridge/springs,
+# verify a straight upward lift after removing the four lid screws.
+coll=[];cover=new['Machined_cover']['shape']
+for lift in (0,1,2,5,10,20,30,60):
+ sh=cover.copy();sh.translate(V(0,lift,0))
+ for n,q in new.items():
+  if not q['moving'] or n.startswith(('Machined_cover','Q_cover_M4_')):continue
+  if not sh.BoundBox.intersect(q['shape'].BoundBox):continue
+  vol=sh.common(q['shape']).Volume
+  if vol>.05:coll.append(dict(lift_mm=lift,part=n,volume_mm3=vol))
+out['bench_cover_lift']=dict(samples_mm=[0,1,2,5,10,20,30,60],collisions=coll,pass_sampled=not coll,condition='Support and detach moving module first; remove springs and pivot retention hardware, then cover screws. Not an in-situ lid extraction claim.')
+print('Cover lift',coll,flush=True)
+# Head withdrawal from the nominal engaged assembly; its own loose retention removed.
+pincoll=[]
+for z in (-166,-54):
+ pin=new['Internal_pivot_pin_'+str(z)]['shape']
+ for distance in (0,2,5,10,20,30,40):
+  sh=pin.copy();sh.translate(V(0,0,-distance))
+  for n in ('Machined_body','Machined_cover','Machined_fixed_bridge'):
+   if not sh.BoundBox.intersect(new[n]['shape'].BoundBox):continue
+   v=sh.common(new[n]['shape']).Volume
+   if v>.05:pincoll.append(dict(pin=z,withdraw_mm=distance,part=n,volume_mm3=v))
+out['pivot_withdrawal']=dict(samples_mm=[0,2,5,10,20,30,40],collisions=pincoll,pass_sampled=not pincoll,condition='Power off; support module and unload/remove springs and own nut/washer/spacer retention first. Checks head/shaft against three machined parts only.')
+print('Pins',pincoll,flush=True)
+(R/'output/comparison_metrics.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({k:v for k,v in out.items() if k not in ('bench_cover_lift','pivot_withdrawal')},indent=2))
+assert not(coll or pincoll),'Service interference remains'

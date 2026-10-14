@@ -1,0 +1,24 @@
+"""Loopback-only revision review; no directory listing or arbitrary file serving."""
+from pathlib import Path
+from http.server import HTTPServer,BaseHTTPRequestHandler
+from urllib.parse import urlsplit,unquote
+import mimetypes
+R=Path(__file__).resolve().parent
+allowed={}
+for folder in ('output','cad','machining'):
+ for p in (R/folder).iterdir():
+  if p.suffix in ('.html','.json','.png','.step','.FCStd','.zip','.md','.csv'):allowed['/'+folder+'/'+p.name]=p
+for n in ('README.md','PARTS_CHANGES.md','PARTS_LIST.md','MANUFACTURING.md'):allowed['/'+n]=R/n
+for n in ('transom_value_rev_p.FCStd','transom_value_rev_p.step'):allowed['/revisions/rev-p-value/cad/'+n]=R.parent/'rev-p-value/cad'/n
+for n in ('verification.json','delivery_checks.json','support_checks.json','comparison.png','cutaway.png','motion_pose.png'):
+ allowed['/output/'+n]=R/'output'/n
+class Handler(BaseHTTPRequestHandler):
+ def do_GET(self):
+  path=unquote(urlsplit(self.path).path)
+  if path=='/':self.send_response(302);self.send_header('Location','/output/comparison.html');self.end_headers();return
+  p=allowed.get(path)
+  if not p or not p.is_file():self.send_error(404);return
+  data=p.read_bytes();typ=mimetypes.guess_type(p.name)[0] or 'application/octet-stream';self.send_response(200);self.send_header('Content-Type',typ+('; charset=utf-8' if typ.startswith('text/') else ''));self.send_header('Content-Length',str(len(data)));self.send_header('Cache-Control','no-store');self.end_headers();self.wfile.write(data)
+ def log_message(self,*args):pass
+print('Rev Q: http://127.0.0.1:8775/output/comparison.html',flush=True)
+HTTPServer(('127.0.0.1',8775),Handler).serve_forever()

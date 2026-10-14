@@ -1,0 +1,55 @@
+{
+  "scope": "Nominal CAD/STEP consistency and sampled interference, not machining acceptance, FEA or physical qualification.",
+  "changed_pair_checks": 1129,
+  "nominal_collisions": [],
+  "release_samples": 9,
+  "release_collisions": [],
+  "spring_collisions": [],
+  "site_poses": 27,
+  "site_collisions": [],
+  "axis_closure_mm": 7.105427357601002e-15,
+  "export": {
+    "native_components": 105,
+    "step_solids": 763,
+    "centroid_error_mm": 1.5287848412290425e-05,
+    "maximum_individual_volume_relative_error": 4.396723937387853e-06,
+    "volume_relative_error": 3.1581365504746597e-07
+  },
+  "machining_files": [
+    {
+      "id": "Q01_body",
+      "valid_single_solids": true,
+      "pilot_stock_volume_mm3": 15.75993027689401,
+      "bounds_mm": [
+        77.0,
+        83.99999999991002,
+        242.00000041711863
+      ]
+    },
+    {
+      "id": "Q02_cover",
+      "valid_single_solids": true,
+      "pilot_stock_volume_mm3": 0.0,
+      "bounds_mm": [
+        77.00000000000006,
+        20.000000000029814,
+        242.0000000000001
+      ]
+    },
+    {
+      "id": "Q03_bridge",
+      "valid_single_solids": true,
+      "pilot_stock_volume_mm3": 15.759799546722206,
+      "bounds_mm": [
+        65.0,
+        53.175000000000026,
+        148.0
+      ]
+    }
+  ],
+  "baseline_preserved": true,
+  "sampled_clearance_pass": true,
+  "manufacturing_release": false,
+  "physical_validation": false,
+  "native_sha256": "15658ce17e3f17481725169e5215e20ffefb6e6aca6273d700adf98ca44e76c5"
+}

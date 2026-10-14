@@ -15,4 +15,4 @@ Compare against the corrected flat-panel design on:
 
 SendCutSend currently advertises6061 billet CNC milling: <https://sendcutsend.com/services/cnc-machining/>. This confirms a possible process, not a quote or acceptance of a specific housing. Do not assume their general±0.005in tolerance provides precision bearing fits. Preserve the prior model, use a separate `codex/` experiment branch and show both designs side by side before choosing.
 
-Status: recorded for later; no housing geometry, quote, upload or order yet.
+Status: the user explicitly requested this follow-up on 2026-10-14. Rev Q comparison is implemented under `revisions/rev-q-machined/` on `codex/machined-housing-q`; see its README, CAD, parts list and validation reports. P3 is preserved. No quote, upload, order, fabrication release or physical proof is claimed. Remaining stock-clamp, pivot-retention and control issues from the P3 audit are carried forward rather than declared resolved.

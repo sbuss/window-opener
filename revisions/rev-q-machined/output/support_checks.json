@@ -1,0 +1,97 @@
+{
+  "native_sha256": "15658ce17e3f17481725169e5215e20ffefb6e6aca6273d700adf98ca44e76c5",
+  "pass_all": true,
+  "pivot_seats": [
+    {
+      "part": "Machined_body",
+      "z_mm": -160,
+      "continuous_support_volume_mm3": 138.12267355910643,
+      "expected_volume_mm3": 138.12267355910646,
+      "clear_bore": true
+    },
+    {
+      "part": "Machined_body",
+      "z_mm": -48,
+      "continuous_support_volume_mm3": 138.12267355910592,
+      "expected_volume_mm3": 138.12267355910626,
+      "clear_bore": true
+    },
+    {
+      "part": "Machined_fixed_bridge",
+      "z_mm": -166,
+      "continuous_support_volume_mm3": 138.12267355910646,
+      "expected_volume_mm3": 138.12267355910646,
+      "clear_bore": true
+    },
+    {
+      "part": "Machined_fixed_bridge",
+      "z_mm": -54,
+      "continuous_support_volume_mm3": 138.12267355910626,
+      "expected_volume_mm3": 138.12267355910626,
+      "clear_bore": true
+    }
+  ],
+  "feet": [
+    {
+      "z_mm": -88,
+      "x_mm": -16,
+      "seat_y_mm": -106.41620252129866,
+      "foot_contact_area_mm2": 10.178760197630922,
+      "pedestal_contact_area_mm2": 10.178760197630929,
+      "nominal_thread_engagement_mm": 4.0
+    },
+    {
+      "z_mm": -88,
+      "x_mm": 16,
+      "seat_y_mm": -106.41620252129866,
+      "foot_contact_area_mm2": 10.17876019763095,
+      "pedestal_contact_area_mm2": 10.178760197630929,
+      "nominal_thread_engagement_mm": 4.0
+    },
+    {
+      "z_mm": -24,
+      "x_mm": -16,
+      "seat_y_mm": -113.41620252129866,
+      "foot_contact_area_mm2": 10.178759659878406,
+      "pedestal_contact_area_mm2": 10.178760197630933,
+      "nominal_thread_engagement_mm": 4.0
+    },
+    {
+      "z_mm": -24,
+      "x_mm": 16,
+      "seat_y_mm": -113.41620252129866,
+      "foot_contact_area_mm2": 10.178759659878434,
+      "pedestal_contact_area_mm2": 10.178760197630933,
+      "nominal_thread_engagement_mm": 4.0
+    },
+    {
+      "z_mm": 24,
+      "x_mm": -16,
+      "seat_y_mm": -113.41620252129866,
+      "foot_contact_area_mm2": 10.178759659878406,
+      "pedestal_contact_area_mm2": 10.178760197630933,
+      "nominal_thread_engagement_mm": 4.0
+    },
+    {
+      "z_mm": 24,
+      "x_mm": 16,
+      "seat_y_mm": -113.41620252129866,
+      "foot_contact_area_mm2": 10.178759659878434,
+      "pedestal_contact_area_mm2": 10.178760197630933,
+      "nominal_thread_engagement_mm": 4.0
+    }
+  ],
+  "clamp_faces": [
+    {
+      "z_mm": -145,
+      "schematic_clamp_contact_area_mm2": 75.39822368615502,
+      "bridge_contact_area_mm2": 75.39822368615502
+    },
+    {
+      "z_mm": -40,
+      "schematic_clamp_contact_area_mm2": 75.39822368615502,
+      "bridge_contact_area_mm2": 75.39822368615502
+    }
+  ],
+  "scope": "Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength."
+}

@@ -1,0 +1,44 @@
+{
+  "batch": 0,
+  "poses": [
+    [
+      -68.0,
+      0
+    ],
+    [
+      -68.0,
+      4
+    ],
+    [
+      -68.0,
+      8
+    ],
+    [
+      -24.5,
+      0
+    ],
+    [
+      -24.5,
+      4
+    ],
+    [
+      -24.5,
+      8
+    ],
+    [
+      19.0,
+      0
+    ],
+    [
+      19.0,
+      4
+    ],
+    [
+      19.0,
+      8
+    ]
+  ],
+  "collisions": [],
+  "native_sha256": "15658ce17e3f17481725169e5215e20ffefb6e6aca6273d700adf98ca44e76c5",
+  "scope": "Changed parts against existing modeled structure and dynamic crank/screw, sampled exact-solid intersections."
+}
