@@ -1,0 +1,190 @@
+{
+  "scope": "Proposed suspension rigid-body feasibility only; no new dimensional CAD release, contact/strength/heat proof or supplier acceptance.",
+  "source_native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
+  "analysis_source_sha256": "8c9431608f97de8c39ccdaceb59055ea659baee2fc8adb06b4b3276e40c8ddfa",
+  "geometry_mm": {
+    "rear_seat": [
+      0.0,
+      -45.0,
+      -155.0
+    ],
+    "front_spring_fixed": [
+      -22.0,
+      -39.87103901827928,
+      -26.5
+    ],
+    "front_spring_moving": [
+      -29.0,
+      -107.5,
+      -26.5
+    ],
+    "tire_contact": [
+      0.0,
+      -64.01620252129865,
+      0.0
+    ]
+  },
+  "case_count": 1728,
+  "nominal_cases": [
+    {
+      "normal_N": 90.0,
+      "tangent_N": -22.2411081,
+      "axial_N": 0.0,
+      "mass_kg": 1.6,
+      "cg_mm": [
+        0.0,
+        -90.0,
+        -95.0
+      ],
+      "gravity_angle_deg": 0.0,
+      "rear_contact_span_mm": 44.0,
+      "spring_N": 116.50580127623594,
+      "rear_force_N": [
+        10.246146927836596,
+        -10.196040155642024,
+        -0.0
+      ],
+      "rear_required_moment_Nmm": [
+        1.8189894035458565e-12,
+        1906.0192448770026,
+        3033.9700671811015
+      ],
+      "rear_contacts_N": [
+        [
+          5.123073463918298,
+          -74.05188524102786,
+          43.31861920175006
+        ],
+        [
+          5.123073463918298,
+          63.855845085385845,
+          -43.31861920175006
+        ]
+      ],
+      "force_error_N": 7.105427357601002e-15,
+      "moment_error_Nmm": 1.8189894035458565e-12,
+      "point_hook_unbalanced_moment_Nmm": 3582.999264637435,
+      "rear_contact_needs_keeper": true
+    },
+    {
+      "normal_N": 90.0,
+      "tangent_N": 22.2411081,
+      "axial_N": 0.0,
+      "mass_kg": 1.6,
+      "cg_mm": [
+        0.0,
+        -90.0,
+        -95.0
+      ],
+      "gravity_angle_deg": 0.0,
+      "rear_contact_span_mm": 44.0,
+      "spring_N": 116.50580127623594,
+      "rear_force_N": [
+        -34.236069272163405,
+        -10.196040155642024,
+        -0.0
+      ],
+      "rear_required_moment_Nmm": [
+        1.8189894035458565e-12,
+        -4988.7242661229975,
+        2188.08723532571
+      ],
+      "rear_contacts_N": [
+        [
+          -17.118034636081703,
+          -54.8272754261326,
+          -113.38009695734085
+        ],
+        [
+          -17.118034636081703,
+          44.63123527049058,
+          113.38009695734085
+        ]
+      ],
+      "force_error_N": 0.0,
+      "moment_error_Nmm": 1.8331451766013172e-12,
+      "point_hook_unbalanced_moment_Nmm": 5447.4852503517395,
+      "rear_contact_needs_keeper": true
+    }
+  ],
+  "assumptions": {
+    "normal_N": [
+      60,
+      90,
+      120
+    ],
+    "tangent_N": [
+      22.2411081,
+      53.1496063
+    ],
+    "axial_sensitivity_N": 10,
+    "mass_kg": [
+      1.2,
+      1.6
+    ],
+    "gravity_angle_sensitivity_deg": [
+      -60,
+      0,
+      60
+    ],
+    "gravity_angles_are_not_linkage_extrema": true,
+    "cg_x_mm": [
+      -10,
+      10
+    ],
+    "cg_y_mm": -90,
+    "cg_z_mm": [
+      -125,
+      -60
+    ],
+    "rear_contact_span_mm": [
+      44,
+      52
+    ],
+    "rear_seat_position_is_assumed": true,
+    "tire_coefficient_for_comparison_only": 0.35,
+    "conduit_force_included": false,
+    "mass_and_CG_not_measured": true
+  },
+  "results": {
+    "spring_force_range_N": [
+      68.32976661515738,
+      158.6702120396073
+    ],
+    "worst_rear_contact_N": 255.83020616025595,
+    "worst_necessary_keeper_downforce_N": 119.50818778607578,
+    "worst_rear_moment_Nmm": 10777.778087627175,
+    "keeper_required_case_count": 1728,
+    "max_force_residual_N": 2.0097183471152322e-14,
+    "max_moment_residual_Nmm": 3.777415196472282e-12,
+    "full_width_tire_alignment_allowance_each_side_mm": 1.5874999999999986,
+    "five_lbf_mu_required_at_90N": 0.24712342333333334,
+    "rated_torque_mu_required_at_90N": 0.5905511811111112
+  },
+  "pitch_sensitivity": [
+    {
+      "wheel_lift_mm": 0.5,
+      "pitch_deg": 0.1848254157479948,
+      "lip_height_difference_mm": 0.07169392140534818
+    },
+    {
+      "wheel_lift_mm": 1.0,
+      "pitch_deg": 0.3696527547990348,
+      "lip_height_difference_mm": 0.14339008099007522
+    },
+    {
+      "wheel_lift_mm": 2.0,
+      "pitch_deg": 0.739320897103279,
+      "lip_height_difference_mm": 0.2867980695115913
+    },
+    {
+      "wheel_lift_mm": 3.0,
+      "pitch_deg": 1.1090198201837118,
+      "lip_height_difference_mm": 0.4302418842802353
+    }
+  ],
+  "conclusion": "One freely swivelling point hook is insufficient. A broad captured rear seat with bidirectional contacts, axial/side location and a keeper can replace the two pivot stations without precision joints; a new front spring and fit/motion design are required.",
+  "dimensional_model_changed": false,
+  "manufacturing_release": false,
+  "equilibrium_checks_pass": true
+}

@@ -1,5 +1,28 @@
 # Model milestones
 
+## Q18 suspension assessment — rear hook and one front spring — 2026-10-15
+
+Branch `codex/q18-hook-assessment`. This is an architecture/load assessment,
+not a released replacement model. Q17 native,matching exports,BOM and review
+remain unchanged;native SHA256
+`489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d`.
+No GUI edits were overwritten and no supplier action or remote push occurred.
+
+`research/q18/HOOK_SUSPENSION.md` evaluates the user's rear-hook/single-front-
+spring proposal.1,728 static cases balance all six equilibrium equations for
+a broad,bidirectionally retained rear seat. A freely swivelling point hook
+cannot transmit the calculated moments. The illustrative90N contact case
+requires116.51N spring force and10.20N net downward rear reaction;the rear
+keeper must carry working load. The previous pair of21N springs and Z-axis
+release animation cannot be reused as validation of this different layout.
+
+The study establishes loads and constraints,not hanger strength or fit.
+Stock stronger spring candidates are linked but not substituted in the BOM.
+Detailed rear-clamp engagement,front spring hardware,transverse rocking
+clearances,tire compression/axial location,manufacturing geometry and hot
+acceptance remain to be designed/verified before a dimensional Q18 release.
+The old machining package is not relabeled as implementing the proposal.
+
 ## Rev Q17 — closed sidewalls and unified wall controls — 2026-10-15
 
 Branch `codex/q17-unified-controls`; milestone `rev-q17-unified-system`. Q16 was clean before regeneration and is retained byte-for-byte at `rev-q16-stock-bearings-v2` and in reference/q16 native,mesh,BOM and review ZIP snapshots. Its native SHA256 is `c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656`. No saved GUI edits were replaced. No remote push,order,supplier upload or external message.
