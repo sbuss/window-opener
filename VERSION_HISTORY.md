@@ -2,7 +2,7 @@
 
 ## Rev Q16 — purchased bearing cartridge and ordinary-clearance pivots — 2026-10-15
 
-Branch `codex/q16-stock-bearings-clearance-pivots`; milestone tag `rev-q16-stock-bearings`. Q15 was clean before work and is preserved byte-for-byte at `rev-q15-cover-load-dfm` and in reference/q15.FCStd, mesh, BOM and machining ZIP snapshots. Its native SHA256 remains `e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e`. No saved GUI edits were replaced. Recovery files remain local. No push, supplier upload, order or external message.
+Branch `codex/q16-stock-bearings-clearance-pivots`; milestone tag `rev-q16-stock-bearings-v2` (the first Q16 tag is retained). Q15 was clean before work and is preserved byte-for-byte at `rev-q15-cover-load-dfm` and in reference/q15.FCStd, mesh, BOM and machining ZIP snapshots. Its native SHA256 remains `e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e`. No saved GUI edits were replaced. Recovery files remain local. No push, supplier upload, order or external message. Vendor STEP files are explicitly stored without line-ending conversion; the v2 tag includes the byte-preserving index refresh, with unchanged model geometry and checks.
 
 Replaces the integral bearing saddle and two loose F626 bearings with a stock goBILDA 1614-0016-0006 dual-bearing cartridge held in a 1400-0032-0032 stock clamp. Two M4x12 screws attach it to low floor pads. Supplier CAD is retained with source hashes. The two bearings now share a purchased housing; no separately aligned bearing posts or precision enclosure bore. The products total $18.98 before mounting hardware, shipping and tax, checked 2026-10-15. No complete project-price saving is claimed.
 
