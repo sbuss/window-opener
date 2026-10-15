@@ -1,0 +1,33 @@
+{
+  "native_sha256": "a8995a417fc662a533298f71d2c33258fb58535ef48fd5afb892dccb4c85dfbc",
+  "rows": [
+    {
+      "case": "5lbf estimate,assumedmu0.4",
+      "radial_N": 59.88601623858251,
+      "front_resultant_N": 74.85752029822814,
+      "rolling_couple_triangle_bound_Nm": 2.5536395690372906,
+      "half_pad_forces_N": [
+        207.67139808493346,
+        -132.8138777867053
+      ],
+      "upper4mm_dynamic_bending_K2_MPa": 47.19059095519795,
+      "lower6mm_dynamic_bending_K2_MPa": 20.973595980087975,
+      "lower37x6_stem_bending_K2_MPa": 15.511017719452678
+    },
+    {
+      "case": "150N axle sensitivity,not mount duty",
+      "radial_N": 150.0,
+      "front_resultant_N": 187.5,
+      "rolling_couple_triangle_bound_Nm": 6.102435960777685,
+      "half_pad_forces_N": [
+        500.57906405184565,
+        -313.07906405184565
+      ],
+      "upper4mm_dynamic_bending_K2_MPa": 114.90017156348897,
+      "lower6mm_dynamic_bending_K2_MPa": 51.066742917106204,
+      "lower37x6_stem_bending_K2_MPa": 38.851351351351354
+    }
+  ],
+  "scope": "Ideal gross beam sensitivities at bolt axes with assumed half-pad resultants. Stem uses23mm contact-centre-to-web arm. K2 is an engineering assumption. Does not include bolt preload,old-yoke compliance,3D notch effects,web torsion,clamp slip,fatigue or thermal strength;not an assembly rating.",
+  "physical_validation": false
+}

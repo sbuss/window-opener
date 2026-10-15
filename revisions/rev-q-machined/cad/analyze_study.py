@@ -33,7 +33,7 @@ prior=read(R/'reference/q4.FCStd')
 prior_body=prior['Machined_body']['shape'];current_body=new['Machined_body']['shape']
 out['q4_to_q8']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q4.FCStd').read_bytes()).hexdigest(),prior_body_mass_g=prior_body.Volume*.0027,new_body_mass_g=current_body.Volume*.0027,body_mass_removed_g=(prior_body.Volume-current_body.Volume)*.0027,nominal_housing_length_before_mm=215.5,nominal_housing_length_after_mm=192.5,nominal_width_mm=71,shaft_length_before_mm=80,shaft_length_after_mm=60,pivot_shoulder_before_mm=20,pivot_shoulder_after_mm=10,component_groups_before=len(prior),component_groups_after=len(new),custom_mass_removed_g=sum(prior[n]['shape'].Volume*.0027 for n in newcustom if n in prior)-sum(new[n]['shape'].Volume*.0027 for n in newcustom),scope='Geometric comparison; cantilever axle loads are higher and require physical qualification.')
 prior8=read(R/'reference/q8.FCStd')
-out['q8_to_q9']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q8.FCStd').read_bytes()).hexdigest(),
+out['q8_to_current']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q8.FCStd').read_bytes()).hexdigest(),
  aluminum_mass_before_g=sum(prior8[n]['shape'].Volume*.0027 for n in ('Machined_body','Machined_cover','Machined_fixed_bridge','Front_capture_keeper')),
  aluminum_mass_after_g=out['new_custom_mass_g'],component_groups_before=len(prior8),component_groups_after=len(new),
  fixed_mount_mass_before_g=prior8['Machined_fixed_bridge']['shape'].Volume*.0027,
@@ -43,6 +43,13 @@ out['q8_to_q9']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q8.FCStd')
  front_drop_bounds=bounds([new['Machined_front_drop']['shape']]),rear_drop_bounds=bounds([new['Machined_rear_drop']['shape']]),
  body_unchanged_volume_error_mm3=abs(prior8['Machined_body']['shape'].Volume-new['Machined_body']['shape'].Volume),
  cover_unchanged_volume_error_mm3=abs(prior8['Machined_cover']['shape'].Volume-new['Machined_cover']['shape'].Volume))
+prior9=read(R/'reference/q9.FCStd')
+fixed_names=('Machined_front_drop','Machined_rear_drop','Front_capture_keeper')
+out['q9_to_q10']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q9.FCStd').read_bytes()).hexdigest(),
+ fixed_mount_mass_before_g=sum(prior9[n]['shape'].Volume*.0027 for n in fixed_names),
+ fixed_mount_mass_after_g=sum(new[n]['shape'].Volume*.0027 for n in fixed_names),
+ component_groups_before=len(prior9),component_groups_after=len(new),new_fastener_SKUs=0,deleted_fastener_SKUs=['2800-0004-0016'],added_nuts=2,
+ changes='Front:plain upper jaw and load-bearing lowerjaw,2M4nuts;rear:plain web and small foot,no ribs. All spring/pivot datums retained.')
 # Once the body is supported on a bench and disconnected from fixed bridge/springs,
 # verify a straight upward lift after removing the four lid screws.
 coll=[];cover=new['Machined_cover']['shape']

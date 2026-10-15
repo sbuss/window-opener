@@ -1,6 +1,6 @@
 {
-  "revision": "Q9",
-  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
+  "revision": "Q10",
+  "native_sha256": "a8995a417fc662a533298f71d2c33258fb58535ef48fd5afb892dccb4c85dfbc",
   "scope": "Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.",
   "calculated_budgets_pass": true,
   "physical_validation": false,
@@ -60,14 +60,20 @@
       3.0,
       5.0
     ],
-    "M4_insertion_mm": [
-      6.6,
-      9.4
+    "lower_jaw_thickness_mm": [
+      5.9,
+      6.1
     ],
-    "through_wing_thickness_mm": 8,
-    "minimum_effective_full_thread_required_mm": 6.0,
-    "entry_break_max_mm": 0.4,
-    "maximum_through_tip_projection_mm": 1.4000000000000004,
+    "nut_height_mm": [
+      2.9,
+      3.2
+    ],
+    "M4_tip_beyond_nut_mm": [
+      1.2999999999999998,
+      4.6
+    ],
+    "minimum_complete_threads_beyond_nut": 1.857142857142857,
+    "nut_full_height_engaged": true,
     "lower_gap_is_measurement_gate": true
   },
   "clamp": {

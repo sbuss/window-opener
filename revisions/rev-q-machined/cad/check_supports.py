@@ -51,19 +51,20 @@ assert frontdrop.BoundBox.ZMin>-66 and reardrop.BoundBox.ZMax<-137
 assert frontdrop.distToShape(reardrop)[0]>60
 # Lower-leg capture:upper finger and lowerpressureplate touch opposing faces of one leg.
 front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_front_drop'];keeper=q['Front_capture_keeper'];w=P['existing_yoke_strip_width_mm'];bx=P['keeper_bolt_x_mm']
-for y,part in [(-26,bridge),(-30,keeper)]:
+for y,part in [(-26,keeper),(-30,bridge)]:
  land=Part.Face(Part.makePolygon([V(-w/2,y,cz-11),V(w/2,y,cz-11),V(w/2,y,cz+11),V(-w/2,y,cz+11),V(-w/2,y,cz-11)]))
  oldarea=area_at(q['Existing_cover_flange_-1'],land,y);newarea=area_at(part,land,y)
  assert abs(oldarea-w*22)<.002 and abs(newarea-w*22)<.002,(y,oldarea,newarea)
  front.append(dict(y_mm=y,opposed_contact_area_mm2=newarea,existing_contact_area_mm2=oldarea,single_lower_leg_only=True))
 for x in (-bx,bx):
- bolt=q['Front_capture_M4_'+str(int(x))];headseat=annulus(x,-34,cz,2.4,3.5)
- assert area_at(keeper,headseat,-34)>20 and area_at(bolt,headseat,-34)>20
- insertion=bolt.BoundBox.YMax-(-26);assert abs(insertion-8)<.002
- front.append(dict(x_mm=x,nominal_M4_insertion_mm=insertion,bolt_head_seated=True,full_yoke_wrap=False))
+ bolt=q['Front_capture_M4_'+str(int(x))];headseat=annulus(x,-36,cz,2.4,3.5)
+ assert area_at(bridge,headseat,-36)>20 and area_at(bolt,headseat,-36)>20
+ nut=q['Front_capture_nut_'+str(int(x))];insertion=bolt.BoundBox.YMax-nut.BoundBox.YMax;assert abs(insertion-2.8)<.002
+ assert area_at(keeper,annulus(x,-22,cz,2.4,3.5),-22)>20 and area_at(nut,annulus(x,-22,cz,2.4,3.5),-22)>20
+ front.append(dict(x_mm=x,nominal_M4_tip_beyond_nut_mm=insertion,bolt_head_seated=True,full_yoke_wrap=False))
 assert not any(n.startswith('Front_capture_spacer_') for n in q)
 collar=q['Existing_worm_head_casting']
-finger_gap=bridge.distToShape(collar)[0];bolt_gap=min(q['Front_capture_M4_'+str(int(x))].distToShape(collar)[0] for x in (-bx,bx))
+finger_gap=keeper.distToShape(collar)[0];bolt_gap=min(q['Front_capture_M4_'+str(int(x))].distToShape(collar)[0] for x in (-bx,bx))
 assert finger_gap>.99 and bolt_gap>4
 front.append(dict(upper_jaw_to_collar_gap_mm=finger_gap,bolt_to_collar_gap_mm=bolt_gap,lower_gap_finger_thickness_mm=4,physical_gap_is_unmeasured=True))
 pivot_seats=[]

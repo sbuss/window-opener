@@ -39,12 +39,12 @@
       "quote_step": "Q03_front_drop.step",
       "finished_reference": "Q03_front_drop_finished_reference.step",
       "dimensions_mm": [
-        65.82392200292394,
-        70.17500000000001,
-        45.0
+        60.0,
+        47.0,
+        41.525
       ],
-      "volume_mm3": 25565.352505902432,
-      "mass_g": 69.02645176593657,
+      "volume_mm3": 17867.68755616649,
+      "mass_g": 48.24275640164952,
       "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     },
@@ -55,12 +55,12 @@
       "quote_step": "Q06_rear_drop.step",
       "finished_reference": "Q06_rear_drop_finished_reference.step",
       "dimensions_mm": [
-        61.0,
-        62.275,
+        60.0,
+        51.09999999999997,
         29.0
       ],
-      "volume_mm3": 14628.855677648327,
-      "mass_g": 39.49791032965049,
+      "volume_mm3": 8440.355037768835,
+      "mass_g": 22.788958601975857,
       "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     },
@@ -72,17 +72,17 @@
       "finished_reference": "Q05_keeper_finished_reference.step",
       "dimensions_mm": [
         56.0,
-        4.0000000000000036,
+        4.000000000000007,
         22.0
       ],
       "volume_mm3": 4769.50089298002,
       "mass_g": 12.877652411046054,
-      "secondary_operation": "Flatcut56x22x4mm pressureplate,R2corners,two4.8holes44apart;inspectlowerlegthickness/gap before machining",
+      "secondary_operation": "Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap",
       "status": "STUDY / supplier review required",
       "flat_cut_dxf": "Q05_keeper_4mm_6061.dxf",
       "flat_material_thickness_mm": 4,
       "flat_units": "mm",
-      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;lowergapfitprovisional"
+      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;plain upperjaw now enterslowergap;fitprovisional"
     },
     {
       "id": "Q04_axle",
@@ -97,7 +97,7 @@
       ],
       "volume_mm3": 1653.6121216256834,
       "mass_g": 12.898174548680329,
-      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ9_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ10_INTERFACE_CONTROL.md",
       "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
@@ -189,21 +189,6 @@
       "modeled_depth_mm": 11
     },
     {
-      "part": "Q06_rear_drop",
-      "x": 18,
-      "y": -54,
-      "z": -151.025,
-      "axis": [
-        0,
-        0,
-        -1
-      ],
-      "thread": "M5x0.8",
-      "thread_depth_mm": 7,
-      "modeled_depth_mm": 7,
-      "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
-    },
-    {
       "part": "Q03_front_drop",
       "x": 18,
       "y": -54,
@@ -216,37 +201,22 @@
       "thread": "M5x0.8",
       "thread_depth_mm": 7,
       "modeled_depth_mm": 7,
-      "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
+      "note": "6mm engagement; matched shoulder register and runout relief per Q10_INTERFACE_CONTROL.md."
     },
     {
-      "part": "Q03_front_drop",
-      "x": -22.0,
-      "y": -26,
-      "z": -31.0,
+      "part": "Q06_rear_drop",
+      "x": 18,
+      "y": -54,
+      "z": -151.025,
       "axis": [
         0,
-        1,
-        0
-      ],
-      "thread": "M4x0.7 through",
-      "thread_depth_mm": 8,
-      "modeled_depth_mm": 10,
-      "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
-    },
-    {
-      "part": "Q03_front_drop",
-      "x": 22.0,
-      "y": -26,
-      "z": -31.0,
-      "axis": [
         0,
-        1,
-        0
+        -1
       ],
-      "thread": "M4x0.7 through",
-      "thread_depth_mm": 8,
-      "modeled_depth_mm": 10,
-      "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
+      "thread": "M5x0.8",
+      "thread_depth_mm": 7,
+      "modeled_depth_mm": 7,
+      "note": "6mm engagement; matched shoulder register and runout relief per Q10_INTERFACE_CONTROL.md."
     }
   ],
   "units": "mm",

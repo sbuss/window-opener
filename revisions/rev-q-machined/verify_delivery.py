@@ -22,7 +22,7 @@ for p in (R/'output').glob('*.html'):
    assert embedded==json.loads((R/'output/model_data.json').read_text()),n
 # Exercise actual shipped spring transform, including the relocated rear station.
 # Syntax/mesh equality alone missed a legacy component-name to station-index mismatch.
-for filename,datafile in [('old_compare.html','reference/q8_model_data.json'),('new_compare.html','output/model_data.json')]:
+for filename,datafile in [('old_compare.html','reference/q9_model_data.json'),('new_compare.html','output/model_data.json')]:
  htmltext=(R/'output'/filename).read_text();start=htmltext.index('function spring(');brace=htmltext.index('{',start);depth=1;end=brace+1
  while depth:
   depth+=(htmltext[end]=='{')-(htmltext[end]=='}');end+=1
@@ -32,18 +32,18 @@ for filename,datafile in [('old_compare.html','reference/q8_model_data.json'),('
  subprocess.run(['/Users/sbuss/.nvm/versions/node/v22.21.1/bin/node',f.name],check=True,capture_output=True)
 report['both_springs_animate_finitely_at_nine_poses']=True
 old=(R/'output/old_compare.html').read_text()
-expected_old=json.loads((R/'reference/q8_model_data.json').read_text())
+expected_old=json.loads((R/'reference/q9_model_data.json').read_text())
 assert json.JSONDecoder().raw_decode(old[old.index('const D=')+8:])[0]==expected_old
-assert hashlib.sha256((R/'reference/q8.FCStd').read_bytes()).hexdigest()=='3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53'
+assert hashlib.sha256((R/'reference/q9.FCStd').read_bytes()).hexdigest()=='f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510'
 rows=json.loads((R/'output/bom.json').read_text());ids={r['id']:r for r in rows}
-assert len(ids)==len(rows)==66 and all(r['url'].startswith('https://') for r in rows)
-for n,num in [('F18',2),('F43',2),('P02',2),('P07',2),('P08',2),('E30',1),('F30',10),('F32',8),('F40',4),('V02',2),('V03',2),('B20',2),('B30',2),('Q01_body',1),('Q02_cover',1),('Q03_front_drop',1),('Q06_rear_drop',1),('F44',2),('Q04_axle',1),('Q05_keeper',1),('C01',1),('C02',1),('E15',4),('S10',2),('S11',1)]:assert ids[n]['quantity']==num
-assert not {'D09','D10','F16','F20','F25','F31','V01','B25','D08','F12','P01','P06','F33','F34'}&ids.keys()
+assert len(ids)==len(rows)==65 and all(r['url'].startswith('https://') for r in rows)
+for n,num in [('F18',4),('P02',2),('P07',2),('P08',2),('E30',1),('F30',12),('F32',8),('F40',4),('V02',2),('V03',2),('B20',2),('B30',2),('Q01_body',1),('Q02_cover',1),('Q03_front_drop',1),('Q06_rear_drop',1),('F44',2),('Q04_axle',1),('Q05_keeper',1),('C01',1),('C02',1),('E15',4),('S10',2),('S11',1)]:assert ids[n]['quantity']==num
+assert not {'D09','D10','F16','F20','F25','F31','V01','B25','D08','F12','P01','P06','F33','F34','F43'}&ids.keys()
 with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip') as z:
- expected={'Q01_body.step','Q02_cover.step','Q03_front_drop.step','Q06_rear_drop.step','manifest.json','READ_BEFORE_QUOTING.md','FIT_AUDIT.md','Q9_INTERFACE_CONTROL.md','Q04_axle.step','Q05_keeper.step','Q05_keeper_4mm_6061.dxf'}
+ expected={'Q01_body.step','Q02_cover.step','Q03_front_drop.step','Q06_rear_drop.step','manifest.json','READ_BEFORE_QUOTING.md','FIT_AUDIT.md','Q10_INTERFACE_CONTROL.md','Q04_axle.step','Q05_keeper.step','Q05_keeper_4mm_6061.dxf'}
  assert set(z.namelist())==expected
  for n in expected:
-  p=R/'MANUFACTURING.md' if n=='READ_BEFORE_QUOTING.md' else (R/'audit/FIT_AUDIT.md' if n=='FIT_AUDIT.md' else (R/'Q9_INTERFACE_CONTROL.md' if n=='Q9_INTERFACE_CONTROL.md' else R/'machining'/n))
+  p=R/'MANUFACTURING.md' if n=='READ_BEFORE_QUOTING.md' else (R/'audit/FIT_AUDIT.md' if n=='FIT_AUDIT.md' else (R/'Q10_INTERFACE_CONTROL.md' if n=='Q10_INTERFACE_CONTROL.md' else R/'machining'/n))
   assert z.read(n)==p.read_bytes(),n
 v=json.loads((R/'output/verification.json').read_text());s=json.loads((R/'output/support_checks.json').read_text());m=json.loads((R/'output/comparison_metrics.json').read_text())
 drive=json.loads((R/'output/drivetrain_checks.json').read_text())
@@ -60,8 +60,15 @@ assert json.loads((R/'output/tolerance_checks.json').read_text())['calculated_bu
 assert json.loads((R/'output/interface_envelopes.json').read_text())['nominal_envelope_checks_pass']
 assert json.loads((R/'output/export_verification.json').read_text())['keeper_dxf_matches_step']
 assert json.loads((R/'output/direct_drop_checks.json').read_text())['pass_all']
+direct=json.loads((R/'output/direct_drop_checks.json').read_text())
+assert direct['front_lower_stem_continuous'] and len(direct['plain_web_seats'])==4
+assert direct['rear_foot_neck_area_mm2']>30
+assert all(x['side_approach_clear'] and not x['axial_socket_approach'] for x in direct['nut_tool_checks'])
+assert all(v<.002 for v in direct['q10_vs_q9_unchanged_geometry_mm3'].values())
+loads=json.loads((PR/'research/site-structure-audit-2026-10-15/q10_jaw_loads.json').read_text())
+assert loads['native_sha256']==v['native_sha256'] and not loads['physical_validation']
 assert len(s['front_capture'])==5
-assert v['export']['native_components']==105 and len(v['machining_files'])==6
+assert v['export']['native_components']==107 and len(v['machining_files'])==6
 assert v['sampled_clearance_pass'] and s['pass_all'] and m['bench_cover_lift']['pass_sampled'] and m['pivot_withdrawal']['pass_sampled']
 assert hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()==v['native_sha256']
 assert not subprocess.check_output(['git','diff','a62d462','--','revisions/rev-p-value','revisions/rev-o-fabrication','revisions/rev-i-load-path'],cwd=PR).strip()

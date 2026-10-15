@@ -1,18 +1,18 @@
 {
-  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
+  "native_sha256": "a8995a417fc662a533298f71d2c33258fb58535ef48fd5afb892dccb4c85dfbc",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
   "new_custom_pieces": 6,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 748.2618742806176,
+  "new_custom_mass_g": 710.7692271886559,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
     "z_mm": 248.00000000000006
   },
   "new_custom_bounds": {
-    "x_mm": 73.81262840643267,
-    "y_mm": 103.41620252129869,
+    "x_mm": 73.8013348099414,
+    "y_mm": 99.41620252129869,
     "z_mm": 196.9006674049707
   },
   "baseline_moving_mass_assumed_kg": 1.2,
@@ -38,35 +38,48 @@
     "pivot_shoulder_before_mm": 20,
     "pivot_shoulder_after_mm": 10,
     "component_groups_before": 105,
-    "component_groups_after": 105,
-    "custom_mass_removed_g": -70.82352710298039,
+    "component_groups_after": 107,
+    "custom_mass_removed_g": -33.330880011018735,
     "scope": "Geometric comparison; cantilever axle loads are higher and require physical qualification."
   },
-  "q8_to_q9": {
+  "q8_to_current": {
     "prior_native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
     "aluminum_mass_before_g": 928.6503638099074,
-    "aluminum_mass_after_g": 748.2618742806176,
+    "aluminum_mass_after_g": 710.7692271886559,
     "component_groups_before": 103,
-    "component_groups_after": 105,
+    "component_groups_after": 107,
     "fixed_mount_mass_before_g": 288.9128516248769,
-    "fixed_mount_mass_after_g": 108.52436209558711,
+    "fixed_mount_mass_after_g": 71.03171500362538,
     "rear_clamp_before_z_mm": -175,
     "rear_clamp_after_z_mm": -155,
     "continuous_bridge_removed": true,
     "custom_piece_count_before": 5,
     "custom_piece_count_after": 6,
     "front_drop_bounds": {
-      "x_mm": 65.82392200292394,
-      "y_mm": 70.17500000000001,
-      "z_mm": 45.0
+      "x_mm": 60.0,
+      "y_mm": 47.0,
+      "z_mm": 41.525000000000006
     },
     "rear_drop_bounds": {
-      "x_mm": 61.0,
-      "y_mm": 62.275,
+      "x_mm": 60.0,
+      "y_mm": 51.1,
       "z_mm": 29.0
     },
     "body_unchanged_volume_error_mm3": 0.0,
     "cover_unchanged_volume_error_mm3": 0.0
+  },
+  "q9_to_q10": {
+    "prior_native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
+    "fixed_mount_mass_before_g": 121.40201450663317,
+    "fixed_mount_mass_after_g": 83.90936741467144,
+    "component_groups_before": 105,
+    "component_groups_after": 107,
+    "new_fastener_SKUs": 0,
+    "deleted_fastener_SKUs": [
+      "2800-0004-0016"
+    ],
+    "added_nuts": 2,
+    "changes": "Front:plain upper jaw and load-bearing lowerjaw,2M4nuts;rear:plain web and small foot,no ribs. All spring/pivot datums retained."
   },
   "bench_cover_lift": {
     "samples_mm": [

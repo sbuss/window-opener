@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q9 \u2014 independent direct pivot drops",
+  "revision": "Q10 \u2014 simple lower jaw and rear drop",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -127,7 +127,7 @@
   "keeper_width_mm": 56.0,
   "keeper_length_mm": 22.0,
   "keeper_bolt_x_mm": 22.0,
-  "keeper_bolt_length_mm": 16.0,
+  "keeper_bolt_length_mm": 20.0,
   "front_capture_note": "User-selected lower-gap attachment to the vertical gear-tube C-yoke,plusone rearpipeclamp. Capturesone lowerleg only;30mm stripwidth user-confirmed. Other contact dimensionsphoto-estimated;physicalfitrequireschecking.",
   "clear_tube_mount_zone_estimate_z_mm": [
     -195,

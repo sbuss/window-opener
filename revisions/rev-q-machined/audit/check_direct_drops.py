@@ -1,4 +1,4 @@
-"""Q9 independent-mount geometry, fitting allowance and conditional hot clearance."""
+"""Q10 simple-jaw and independent-mount geometry, fitting allowance and conditional hot clearance."""
 from pathlib import Path
 import sys,json,math,hashlib
 sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
@@ -40,6 +40,40 @@ for dx in (-1,0,1):
  assert shifted.common(tool).Volume<.002
  assert all(q[n].common(tool).Volume<.002 for n in ('Machined_body','Machined_cover'))
  contacts.append(dict(lateral_adjustment_mm=dx,minimum_hex_head_contact_mm2=head_area,shim_to_drop_contact_mm2=shim_area,local_socket_clear=True))
+# Q10:the moving assembly and spring/pivot datums remain exactly Q9.
+q9=read(R/'reference/q9.FCStd');q10_unchanged={}
+for name in ('Machined_body','Machined_cover','Stock_6mm_D_shaft','Internal_pivot_pin_-166','Internal_pivot_pin_-54'):
+ error=q[name].cut(q9[name]).Volume+q9[name].cut(q[name]).Volume
+ assert error<.002,(name,error)
+ q10_unchanged[name]=error
+for name in q9:
+ if name.startswith('Extension_anchor_'):
+  assert q[name].cut(q9[name]).Volume+q9[name].cut(q[name]).Volume<.002,name
+# The front has a continuous37x6 stem under the old strip, not upper bypass posts.
+stem=Part.makeBox(30,5,6,V(-8,-35.5,-48))
+assert abs(front.common(stem).Volume-stem.Volume)<.002
+assert front.BoundBox.YMax<-29.999
+# Both plain webs retain full9mm washer seats at the spring and stop holes.
+web_seats=[]
+for name,z in [('Machined_front_drop',-54),('Machined_rear_drop',-151.5)]:
+ for x,y,kind in [(-26,-47,'spring'),(22,-71,'stop')]:
+  probe=Part.makeCylinder(4.5,3.175,V(x,y,z)).cut(Part.makeCylinder(2.26,3.175,V(x,y,z)))
+  v=q[name].common(probe).Volume
+  assert abs(v-probe.Volume)<.002,(name,kind,v,probe.Volume)
+  web_seats.append(dict(part=name,seat=kind,continuous_material_mm3=v))
+# Positive neck area immediately below the rear foot, including its socket relief.
+plane=Part.Face(Part.makePolygon([V(-50,-30.6,-180),V(50,-30.6,-180),V(50,-30.6,-130),V(-50,-30.6,-130),V(-50,-30.6,-180)]))
+neck=rear.common(plane).Area
+assert neck>30,neck
+# Local7mm open-ended spanner envelope,15mm head width,5mm thickness.
+# A long axial socket approach would hit the collar;hold nuts from the side.
+nut_tools=[]
+for x in (-22,22):
+ tool=Part.makeCylinder(7.5,5,V(x,-22,-31),V(0,1,0)).cut(Part.makeCylinder(4.1,5,V(x,-22,-31),V(0,1,0)))
+ tool=tool.fuse(Part.makeBox(22,5,6,V(x+6 if x>0 else x-28,-22,-34)))
+ for name in ['Existing_worm_head_casting','Existing_cover_flange_-1','Existing_yoke_front_return','Machined_front_drop','Front_capture_keeper']:
+  assert q[name].common(tool).Volume<.002,(x,name)
+ nut_tools.append(dict(x_mm=x,local_spanner_head_width_mm=15,local_spanner_thickness_mm=5,side_approach_clear=True,axial_socket_approach=False))
 # Exact XY fitting with selectable inspected shims, lateral seat adjustment and clamp clocking.
 # The +/-0.5mm initial mount-height error is a drawing acceptance sensitivity, not a measured site bound.
 target=(18.,-54.);rr=sum(c*c for c in target);maxdx=maxclock=maxres=0
@@ -66,7 +100,7 @@ hot_end_margin=.200-span_growth-local_growth-.030
 assert hot_end_margin>.05
 out=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),pass_all=True,physical_validation=False,
  scope='Nominal solid contacts and conditional adjustment/heat arithmetic; not supplier inspection, preload/slip, strength or installed thermal proof.',
- independent_solids=True,no_longitudinal_bridge=True,drop_separation_mm=gap,unchanged_geometry_symmetric_difference_mm3=unchanged,
+ q10_vs_q9_unchanged_geometry_mm3=q10_unchanged,plain_web_seats=web_seats,rear_foot_neck_area_mm2=neck,front_lower_stem_continuous=True,nut_tool_checks=nut_tools,independent_solids=True,no_longitudinal_bridge=True,drop_separation_mm=gap,unchanged_geometry_symmetric_difference_mm3=unchanged,
  rear_clamp_band_z_mm=[-165,-145],nominal_margin_to_photo_swivel_zone_mm=5,seat_adjustment=contacts,
  fitting_sensitivity=dict(initial_mount_height_error_mm=[-.5,.5],two_stock_shim_thickness_bands_mm=[.45,.55],maximum_residual_after_shim_selection_mm=maxres,maximum_required_lateral_mm=maxdx,maximum_required_clock_deg=maxclock,actual_hardware_must_be_inspected=True),
  hot_pivots=dict(cold_axis_requirement_mm=.020,additional_radial_shift_allowance_mm=.025,differential_drop_temperature_screen_K=30,computed_radial_shift_screen_mm=radial_gradient,combined_release_mismatch_mm=hot_mismatch,minimum_radial_clearance_mm=.010,minimum_cold_axial_freedom_mm=.200,body70C_tube20C_span_growth_mm=span_growth,remaining_axial_margin_mm=hot_end_margin,actual_temperature_distribution_unverified=True),
