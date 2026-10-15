@@ -9,11 +9,11 @@
       "dimensions_mm": [
         73.8013348099414,
         81.00000000000004,
-        218.3013348099414
+        195.3013348099414
       ],
-      "volume_mm3": 225655.61352363758,
-      "mass_g": 609.2701565138215,
-      "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
+      "volume_mm3": 213054.93560387605,
+      "mass_g": 575.2483261304653,
+      "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -23,13 +23,13 @@
       "quote_step": "Q02_cover.step",
       "finished_reference": "Q02_cover_finished_reference.step",
       "dimensions_mm": [
-        73.80133480994141,
-        20.0,
-        218.3013348099414
+        73.8013348099414,
+        20.000000000000014,
+        195.3013348099414
       ],
-      "volume_mm3": 25263.238068468323,
-      "mass_g": 68.21074278486448,
-      "secondary_operation": "None specified; verify cover flatness and fit",
+      "volume_mm3": 20099.45904570463,
+      "mass_g": 54.2685394234025,
+      "secondary_operation": "Verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
     {
@@ -43,9 +43,9 @@
         53.175000000000004,
         134.32392200292395
       ],
-      "volume_mm3": 70645.25734906111,
-      "mass_g": 190.742194842465,
-      "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
+      "volume_mm3": 71827.67551049702,
+      "mass_g": 193.93472387834197,
+      "secondary_operation": "M5x0.8 pivot taps with stepped 6.1 mm shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     }
   ],
@@ -80,9 +80,9 @@
     },
     {
       "part": "Q01_body",
-      "x": -33,
+      "x": -27,
       "y": -75,
-      "z": 35,
+      "z": 22,
       "axis": [
         0,
         -1,
@@ -94,9 +94,9 @@
     },
     {
       "part": "Q01_body",
-      "x": 28,
+      "x": 22,
       "y": -75,
-      "z": 35,
+      "z": 22,
       "axis": [
         0,
         -1,
@@ -105,6 +105,36 @@
       "thread": "M4x0.7",
       "thread_depth_mm": 8,
       "modeled_depth_mm": 10
+    },
+    {
+      "part": "Q03_bridge",
+      "x": 18,
+      "y": -54,
+      "z": -151.025,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "thread": "M5x0.8",
+      "thread_depth_mm": 7,
+      "modeled_depth_mm": 7,
+      "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
+    },
+    {
+      "part": "Q03_bridge",
+      "x": 18,
+      "y": -54,
+      "z": -53.525,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "thread": "M5x0.8",
+      "thread_depth_mm": 7,
+      "modeled_depth_mm": 7,
+      "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
     }
   ],
   "units": "mm",

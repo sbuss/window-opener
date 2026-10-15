@@ -29,9 +29,9 @@ dm=sum(new[n]['shape'].Volume*density(n) for n in add)-sum(old[n]['shape'].Volum
 dmoment=(sum(new[n]['shape'].Volume*density(n)*(18-cx(new[n]['shape'])) for n in add)-sum(old[n]['shape'].Volume*density(n)*(18-cx(old[n]['shape'])) for n in rm))/1000*9.80665
 newtarget=P['target_preload_total_Nmm']+dmoment
 out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),scope='Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.',old_custom_pieces=len(oldcustom),new_custom_pieces=3,old_custom_mass_g=sum(old[n]['shape'].Volume*.0027 for n in oldcustom),new_custom_mass_g=sum(new[n]['shape'].Volume*.0027 for n in newcustom),old_custom_bounds=bounds([old[n]['shape'] for n in oldcustom]),new_custom_bounds=bounds([new[n]['shape'] for n in newcustom]),removed_screws_net=14,removed_nuts=18,removed_washers=8,removed_spacers=5,baseline_moving_mass_assumed_kg=1.2,estimated_moving_mass_change_g=dm,estimated_new_moving_mass_kg=1.2+dm/1000,gravity_moment_change_Nmm=dmoment,conditional_spring_torque_Nmm=newtarget,conditional_spring_force_each_N=newtarget/88,physical_validation=False,delivered_price_usd=None)
-prior=read(R/'reference/q3.FCStd')
+prior=read(R/'reference/q4.FCStd')
 prior_body=prior['Machined_body']['shape'];current_body=new['Machined_body']['shape']
-out['q3_to_q4']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q3.FCStd').read_bytes()).hexdigest(),prior_body_mass_g=prior_body.Volume*.0027,new_body_mass_g=current_body.Volume*.0027,body_mass_removed_g=(prior_body.Volume-current_body.Volume)*.0027,hinge_axis_unchanged=True,rear_station_forward_shift_mm=14.5,motor_forward_shift_mm=14.5,nominal_housing_length_before_mm=230,nominal_housing_length_after_mm=215.5,floor_thickness_before_mm=8,floor_thickness_after_mm=5,side_wall_before_mm=8,side_wall_after_mm=5,nominal_width_before_mm=77,nominal_width_after_mm=71,shaft_length_before_mm=100,shaft_length_after_mm=80,custom_mass_removed_g=sum(prior[n]['shape'].Volume*.0027-new[n]['shape'].Volume*.0027 for n in newcustom),scope='Geometric mass change only; side-wall stiffness/strength not validated.')
+out['q4_to_q5']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q4.FCStd').read_bytes()).hexdigest(),prior_body_mass_g=prior_body.Volume*.0027,new_body_mass_g=current_body.Volume*.0027,body_mass_removed_g=(prior_body.Volume-current_body.Volume)*.0027,nominal_housing_length_before_mm=215.5,nominal_housing_length_after_mm=192.5,nominal_width_mm=71,shaft_length_before_mm=80,shaft_length_after_mm=60,pivot_shoulder_before_mm=20,pivot_shoulder_after_mm=10,component_groups_before=len(prior),component_groups_after=len(new),custom_mass_removed_g=sum(prior[n]['shape'].Volume*.0027-new[n]['shape'].Volume*.0027 for n in newcustom),scope='Geometric comparison; cantilever axle loads are higher and require physical qualification.')
 # Once the body is supported on a bench and disconnected from fixed bridge/springs,
 # verify a straight upward lift after removing the four lid screws.
 coll=[];cover=new['Machined_cover']['shape']
@@ -48,13 +48,13 @@ print('Cover lift',coll,flush=True)
 pincoll=[]
 for z in (-166,-54):
  pin=new['Internal_pivot_pin_'+str(z)]['shape']
- for distance in (0,2,5,10,20,30,40):
-  sh=pin.copy();sh.translate(V(0,0,-distance))
+ for distance in (0,2,5,10,16,17):
+  sh=pin.copy();sh.translate(V(0,0,distance))
   for n in ('Machined_body','Machined_cover','Machined_fixed_bridge'):
    if not sh.BoundBox.intersect(new[n]['shape'].BoundBox):continue
    v=sh.common(new[n]['shape']).Volume
    if v>.05:pincoll.append(dict(pin=z,withdraw_mm=distance,part=n,volume_mm3=v))
-out['pivot_withdrawal']=dict(samples_mm=[0,2,5,10,20,30,40],collisions=pincoll,pass_sampled=not pincoll,condition='Power off; support module and unload/remove springs and own nut/washer/spacer retention first. Checks head/shaft against three machined parts only.')
+out['pivot_withdrawal']=dict(samples_mm=[0,2,5,10,16,17],collisions=pincoll,pass_sampled=not pincoll,condition='Power off; support module and unload springs. Unscrew short shoulder pins toward wheel, then withdraw 17 mm (16 mm frees the tip) and lift away. Thread bores modeled at major diameter; checks three machined parts only.')
 print('Pins',pincoll,flush=True)
 (R/'output/comparison_metrics.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps({k:v for k,v in out.items() if k not in ('bench_cover_lift','pivot_withdrawal')},indent=2))
 assert not(coll or pincoll),'Service interference remains'

@@ -1,10 +1,10 @@
 {
-  "native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
+  "native_sha256": "048c37899f1200da0ccc1fdfe512fe9a888b26efe8086d0440609b22597b065c",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
   "new_custom_pieces": 3,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 868.1379905612324,
+  "new_custom_mass_g": 823.4090373783976,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
@@ -13,40 +13,36 @@
   "new_custom_bounds": {
     "x_mm": 73.81262840643267,
     "y_mm": 86.41620252129869,
-    "z_mm": 218.3013348099414
+    "z_mm": 195.3013348099414
   },
   "removed_screws_net": 14,
   "removed_nuts": 18,
   "removed_washers": 8,
   "removed_spacers": 5,
   "baseline_moving_mass_assumed_kg": 1.2,
-  "estimated_moving_mass_change_g": 202.70244963367645,
-  "estimated_new_moving_mass_kg": 1.4027024496336764,
-  "gravity_moment_change_Nmm": 53.35858048921615,
-  "conditional_spring_torque_Nmm": 1766.958580489216,
-  "conditional_spring_force_each_N": 20.079074778286547,
+  "estimated_moving_mass_change_g": 153.4410329292034,
+  "estimated_new_moving_mass_kg": 1.3534410329292035,
+  "gravity_moment_change_Nmm": 43.515016811436105,
+  "conditional_spring_torque_Nmm": 1757.115016811436,
+  "conditional_spring_force_each_N": 19.967216100129953,
   "physical_validation": false,
   "delivered_price_usd": null,
-  "q3_to_q4": {
-    "prior_native_sha256": "f686c68624b42d858dbb75fcf719abcbc80c67e46c8560e7a8b5333c673d4718",
-    "prior_body_mass_g": 971.4201285214209,
-    "new_body_mass_g": 609.2276043927727,
-    "body_mass_removed_g": 362.19252412864813,
-    "hinge_axis_unchanged": true,
-    "rear_station_forward_shift_mm": 14.5,
-    "motor_forward_shift_mm": 14.5,
-    "nominal_housing_length_before_mm": 230,
-    "nominal_housing_length_after_mm": 215.5,
-    "floor_thickness_before_mm": 8,
-    "floor_thickness_after_mm": 5,
-    "side_wall_before_mm": 8,
-    "side_wall_after_mm": 5,
-    "nominal_width_before_mm": 77,
-    "nominal_width_after_mm": 71,
-    "shaft_length_before_mm": 100,
-    "shaft_length_after_mm": 80,
-    "custom_mass_removed_g": 398.6950926488471,
-    "scope": "Geometric mass change only; side-wall stiffness/strength not validated."
+  "q4_to_q5": {
+    "prior_native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
+    "prior_body_mass_g": 609.2276043927727,
+    "new_body_mass_g": 575.2057740766529,
+    "body_mass_removed_g": 34.021830316119754,
+    "nominal_housing_length_before_mm": 215.5,
+    "nominal_housing_length_after_mm": 192.5,
+    "nominal_width_mm": 71,
+    "shaft_length_before_mm": 80,
+    "shaft_length_after_mm": 60,
+    "pivot_shoulder_before_mm": 20,
+    "pivot_shoulder_after_mm": 10,
+    "component_groups_before": 105,
+    "component_groups_after": 92,
+    "custom_mass_removed_g": 44.7289531828349,
+    "scope": "Geometric comparison; cantilever axle loads are higher and require physical qualification."
   },
   "bench_cover_lift": {
     "samples_mm": [
@@ -69,12 +65,11 @@
       2,
       5,
       10,
-      20,
-      30,
-      40
+      16,
+      17
     ],
     "collisions": [],
     "pass_sampled": true,
-    "condition": "Power off; support module and unload/remove springs and own nut/washer/spacer retention first. Checks head/shaft against three machined parts only."
+    "condition": "Power off; support module and unload springs. Unscrew short shoulder pins toward wheel, then withdraw 17 mm (16 mm frees the tip) and lift away. Thread bores modeled at major diameter; checks three machined parts only."
   }
 }

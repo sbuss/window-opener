@@ -54,28 +54,28 @@
   {
     "id": "D05",
     "group": "Drive",
-    "item": "6mm bearing post",
+    "item": "Sealed flanged bearing, 6 x 19 x 6 mm",
     "quantity": 2,
-    "sku": "1602-0032-0006",
+    "sku": "SMB F626-2RS",
     "pack_size": 1,
     "packs": 2,
-    "pack_price_usd": 7.99,
-    "url": "https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/",
-    "link_type": "Exact product",
-    "notes": "Both stock bearing posts retained at48mm spacing. Front post rotated180 degrees about vertical; its projecting inner race faces the front collar. 24mm shaft height plus3mm integral pedestal; no separate riser. Bearings are carbon steel; inspect for humidity corrosion."
+    "pack_price_usd": "",
+    "url": "https://www.smbbearings.com/products/flanged-miniature-bearings.html",
+    "link_type": "Supplier catalog / quote required",
+    "notes": "Two bearings in integral body bore, both behind wheel. Supplier datasheet: flange 22 x 1.5 mm, included in 6 mm width; static 89 kgf. Centres Z=-36.7/-24.7 (12 mm spacing). Chrome steel with rubber contact seals. SMB price unquoted. AMPEC F626-2RS at Bearings Direct is a US $4.38 each candidate; confirm its flange and abutment dimensions before substitution. See research/Q5_SELECTION.md."
   },
   {
     "id": "D06",
     "group": "Drive",
-    "item": "6mm D-shaft, 80mm",
+    "item": "6mm D-shaft, 60mm",
     "quantity": 1,
-    "sku": "2101-0006-0080",
+    "sku": "2101-0006-0060",
     "pack_size": 1,
     "packs": 1,
-    "pack_price_usd": 3.79,
-    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-80mm-length/",
+    "pack_price_usd": "",
+    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
     "link_type": "Exact product",
-    "notes": "Stock80mm length; no cutting. Q4 nominal Z=-40.5..39.5,11mm coupling engagement and2.5mm projection beyond front collar. Page checked2026-10-14."
+    "notes": "Stock 60 mm, Z=-52.85..7.15. No cutting. 11 mm coupling insertion, full 10 mm wheel hub engagement. Supplier stainless grade/strength not specified; cantilever stress/fatigue is an unresolved release gate. Price not retrieved in this audit."
   },
   {
     "id": "D07",
@@ -88,46 +88,20 @@
     "pack_price_usd": 6.99,
     "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/",
     "link_type": "Exact product",
-    "notes": "Retained25mm flexible coupling, moved14.5mm toward wheel. Its wheel-side hub also acts as the rear shaft stop through2mm inner-ring spacer. Motor/axle insertions12.5/11mm, shaft-end gap1.5mm. Axial grip/endplay and published torque capacity remain to qualify."
-  },
-  {
-    "id": "D08",
-    "group": "Drive",
-    "item": "6mm clamping shaft collar",
-    "quantity": 1,
-    "sku": "2910-0919-0006",
-    "pack_size": 1,
-    "packs": 1,
-    "pack_price_usd": 4.49,
-    "url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-6mm-id-x-19mm-od-9mm-length/",
-    "link_type": "Exact product",
-    "notes": "One front collar only. Front bearing block is reversed so its projecting inner ring faces the collar. Rear location is provided by the coupling wheel-side hub and2mm spacer. Do not preload bearings or coupling."
-  },
-  {
-    "id": "P01",
-    "group": "Spacers",
-    "item": "6mm ID / 8mm OD / 8mm spacer",
-    "quantity": 2,
-    "sku": "1521-0008-0080",
-    "pack_size": 4,
-    "packs": 1,
-    "pack_price_usd": 3.49,
-    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/",
-    "link_type": "Exact product",
-    "notes": "One forward8mm spacer per short pivot; no rear mandrel stack."
+    "notes": "Retained 25 mm flexible coupling. Moved 12.35 mm back from Q4 to accommodate two rear bearings. Motor/axle insertions 12.5/11 mm, shaft-end gap 1.5 mm. Coupling opposes wheel hub as axial stop through two 2 mm spacers; set 0.10-0.20 mm free axial float, 0.15 mm modeled. Grip/torque and thermal endplay require qualification."
   },
   {
     "id": "P02",
     "group": "Spacers",
     "item": "6mm ID / 8mm OD / 2mm spacer",
-    "quantity": 1,
+    "quantity": 2,
     "sku": "1521-0008-0020",
     "pack_size": 4,
     "packs": 1,
     "pack_price_usd": 2.29,
     "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
     "link_type": "Exact product",
-    "notes": "One2mm spacer relocated from front to rear bearing, between coupling and projecting inner ring. Do not contact bearing outer ring or preload shaft."
+    "notes": "Two stock 2 mm spacers, one outside each bearing, contact inner rings only. Rear spacer reused, one front spacer added; available in same four-pack. No separate shaft collars."
   },
   {
     "id": "P05",
@@ -143,43 +117,30 @@
     "notes": "Release-stop sleeves."
   },
   {
-    "id": "P06",
-    "group": "Pivot",
-    "item": "6mm ID / 9mm OD / 0.5mm stainless shim",
-    "quantity": 2,
-    "sku": "2807-0609-0500",
-    "pack_size": 12,
-    "packs": 1,
-    "pack_price_usd": 2.49,
-    "url": "https://www.servocity.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-50mm-thickness-12-pack/",
-    "link_type": "Exact product",
-    "notes": "Fit stack for free rotation; do not clamp the moving rib."
-  },
-  {
     "id": "P07",
     "group": "Pivot",
-    "item": "6mm x20mm low-head shoulder screw, M5 thread",
+    "item": "6 x 10mm low-head shoulder screw, M5 thread",
     "quantity": 2,
-    "sku": "90323A338",
+    "sku": "90323A335",
     "pack_size": 1,
     "packs": 2,
     "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/90323A338/",
+    "url": "https://www.mcmaster.com/90323A335/",
     "link_type": "Exact product",
-    "notes": "20mm shoulder replaces40mm. Same10mm OD x3mm head, M5x0.8 x6mm thread.0.325mm nominal axial clearance; verify purchased tolerances."
+    "notes": "Catalog checked 2026-10-14: 6 mm shoulder diameter, 10 mm shoulder, M5 x0.8 x6 mm thread, 10 mm head diameter x3 mm high. Head faces wheel; threads into fixed bridge. 6 mm nominal engagement and 0.30 mm bushing endplay. Replaces 20 mm shoulder, nut, washer, shim and 8 mm spacer. Use removable low-strength threadlocker; qualify torque/runout and loosening resistance."
   },
   {
     "id": "P08",
     "group": "Pivot",
     "item": "Dry-running flanged bushing",
-    "quantity": 4,
+    "quantity": 2,
     "sku": "QFM-0608-03",
     "pack_size": 1,
-    "packs": 4,
+    "packs": 2,
     "pack_price_usd": "",
     "url": "https://www.igus.com/iglide-ibh/flange-bearings/product-details/iglide-q-m",
     "link_type": "Manufacturer size selector",
-    "notes": "Four stock flanged bushings retained. Finish the four 7.8 mm pilots in Q01/Q03 to 8 H7; generic machining tolerance is insufficient. Supplier size selector remains required."
+    "notes": "Two QFM-0608-03 moving-side flanged bushings only. Fixed-side bushings removed: shoulder screws seat in machined fixed-bridge registers. Finish the body's two pivot pilots to 8H7. Bushing 3 mm overall includes 1 mm flange; 2 mm cylindrical support length."
   },
   {
     "id": "P09",
@@ -192,7 +153,7 @@
     "pack_price_usd": 5.49,
     "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
     "link_type": "Exact product",
-    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 20.08 N per spring / 1.767 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
+    "notes": "Candidate spring retained; conditional gravity-adjusted reference 19.97 N per spring. Uses approximate CAD mass/envelopes, not weighing or measured load. Force/extension curve, preload, fatigue and humidity corrosion require testing."
   },
   {
     "id": "C01",
@@ -234,19 +195,6 @@
     "notes": "Wheel to HD Nub. Hub clamps include their own supplied screws."
   },
   {
-    "id": "F12",
-    "group": "Fasteners",
-    "item": "M4x0.7 x12 socket-head screw",
-    "quantity": 4,
-    "sku": "2800-0004-0012",
-    "pack_size": 25,
-    "packs": 1,
-    "pack_price_usd": "",
-    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length/",
-    "link_type": "Exact product",
-    "notes": "Four bearing bolts. Q has 5 mm uncounterbored floor grip + 3 mm integral pedestal; M4x12 gives 4 mm nominal engagement, replacing the marginal P3 bottoming reserve. Verify purchased tolerances/runout."
-  },
-  {
     "id": "F18",
     "group": "Fasteners",
     "item": "M4x0.7 x18 socket-head screw",
@@ -257,7 +205,7 @@
     "pack_price_usd": 3.89,
     "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-18mm-length-25-pack/",
     "link_type": "Exact product",
-    "notes": "Two motor-clamp bolts. Q4 has 4 mm floor grip + 10 mm integral pedestal; M4x18 gives 4 mm nominal engagement. No loose spacers."
+    "notes": "Two M4x18 motor-clamp bolts at Z=-85.85. 4 mm floor grip +10 mm integral pedestal gives 4 mm nominal thread engagement. Bearing mounting bolts eliminated."
   },
   {
     "id": "B16",
@@ -297,32 +245,6 @@
     "url": "https://www.mcmaster.com/washers/for-screw-size~m4/",
     "link_type": "Size selector",
     "notes": "Eight spring-eye retainer washers; former four fixed-ear joint washers eliminated. 9 mm OD, 0.8 mm nominal; CAD uses 1 mm envelope."
-  },
-  {
-    "id": "F33",
-    "group": "Fasteners",
-    "item": "M5 washer, 10mm OD x1mm",
-    "quantity": 2,
-    "sku": "DIN125A M5",
-    "pack_size": "",
-    "packs": "Check seller",
-    "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/washers/for-screw-size~m5/",
-    "link_type": "Size selector",
-    "notes": "Exact dimensional specification; shoulder-screw end washers."
-  },
-  {
-    "id": "F34",
-    "group": "Fasteners",
-    "item": "M5x0.8 nyloc nut, standard 5mm height",
-    "quantity": 2,
-    "sku": "DIN985 M5",
-    "pack_size": "",
-    "packs": "Check seller",
-    "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/locknuts/thread-size~m5/",
-    "link_type": "Size selector",
-    "notes": "HOLD: 6mm pivot thread minus1mm washer minus5mm nut leaves zero nominal protrusion. Locking engagement/tolerances not established; revise retention stack before fabrication release."
   },
   {
     "id": "F35",
@@ -699,7 +621,7 @@
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/hand-reamers/",
     "link_type": "Tool size selector",
-    "notes": "Finish Q01/Q03 pivot pilots to 8 H7 with suitable alignment/fixturing. A shop can quote finished-reference STEP files instead. Tool selector is not a proven hand-reaming sequence."
+    "notes": "Finish two body pivot pilots to 8H7 with alignment/fixturing, or order finished bores from machinist. The 19H7 wheel-bearing bore is a separate shop operation, not this reamer."
   },
   {
     "id": "V02",
@@ -767,6 +689,19 @@
     "notes": "Four cover screws; nominal 7 mm engagement into 8 mm taps. Catalog confirms DIN7991, class10.9, black oxide, 100-pack $6 on 2026-10-14. CAD uses nominal 8 mm head/90-degree countersink. Confirm head tolerances and select a documented corrosion-resistant finish before humid installation; this candidate is not corrosion-qualified."
   },
   {
+    "id": "E30",
+    "group": "Enclosure",
+    "item": "1 inch snap-in access-hole plug, black nylon",
+    "quantity": 1,
+    "sku": "Heyco 2713 / DP1000",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": 0.16,
+    "url": "https://www.digikey.com/en/products/detail/heyco-products-corporation/2713/15906727",
+    "link_type": "Exact product",
+    "notes": "25.4 mm hole, manufacturer head 30.6 mm, 11.5 mm overall height; panel up to 3.2 mm. Body uses 2 mm local land. CAD uses a conservative 13.5 mm envelope, not detailed snap fingers. 85 C standard nylon rating; no UV or ingress certification claimed. Price $0.16 each observed 2026-10-14, before freight/tax. Remove for machining/inspection access."
+  },
+  {
     "id": "Q01_body",
     "group": "CNC study",
     "item": "Q01_body",
@@ -777,7 +712,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Service / unquoted custom geometry",
-    "notes": "6061-T6; machining/Q01_body.step. Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient. Not an order release; read MANUFACTURING.md."
+    "notes": "6061-T6; machining/Q01_body.step. Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md. Read MANUFACTURING.md; not released for ordering."
   },
   {
     "id": "Q02_cover",
@@ -790,7 +725,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Service / unquoted custom geometry",
-    "notes": "6061-T6; machining/Q02_cover.step. None specified; verify cover flatness and fit. Not an order release; read MANUFACTURING.md."
+    "notes": "6061-T6; machining/Q02_cover.step. Verify cover flatness and fit. Read MANUFACTURING.md; not released for ordering."
   },
   {
     "id": "Q03_bridge",
@@ -803,6 +738,6 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Service / unquoted custom geometry",
-    "notes": "6061-T6; machining/Q03_bridge.step. Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient. Not an order release; read MANUFACTURING.md."
+    "notes": "6061-T6; machining/Q03_bridge.step. M5x0.8 pivot taps with stepped 6.1 mm shoulder registers; see tapping table. Read MANUFACTURING.md; not released for ordering."
   }
 ]

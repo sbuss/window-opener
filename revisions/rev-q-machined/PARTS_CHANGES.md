@@ -1,14 +1,10 @@
-# Changes from the preserved Rev P3 parts list
+# Changes from preserved Q4
 
-Eleven custom flat structural/enclosure pieces become three machined parts: Q01 tub, Q02 service cover and Q03 fixed bridge. The optional old fit coupon is not included in either installed-piece count.
+- Two purchased bearing-post assemblies become two sealed F626-2RS bearings seated directly in Q01. Remove all four M4 bearing screws and four integral mounting pedestals.
+- Both bearings are behind the wheel; the outer bearing support is gone. Their centres are 12 mm apart and the wheel centre overhang is 24.7 mm. This increases bending and bearing reaction loads; see the conditional calculations.
+- Stock shaft changes 80 → 60 mm. Remove the front shaft collar and its included screw. The existing wheel hub provides one axial stop; coupling provides the other. Add one 2 mm inner-ring spacer from the existing four-pack.
+- Two 20 mm shoulder screws become 10 mm shoulder screws, inserted from the wheel side into threaded fixed-bridge bosses. Remove two 8 mm spacers, two shims, two washers, two nyloc nuts and two fixed-side bushings. Moving-side bushings remain.
+- Add one stock nylon access plug. It covers the straight tool-access bore in the nose; no fourth custom machined part.
+- Three custom machined parts remain. Native component groups fall 105 → 92. This counts modeled subassemblies, not individual bearing balls/seals or every hidden vendor component.
 
-- Remove D09/D10: two motor spacers and four bearing risers. Their heights are integrated in Q01.
-- Remove F16/F20/F25/F31. Retain F18 M4×18 motor screws, quantity two.
-- Retain F12 M4×12, quantity four, with revised floor grip giving 4 mm nominal bearing-thread engagement.
-- F30 nuts: 28 → 10. F32 washers: 12 → 8; four F31 washers also disappear.
-- Add F40: four M4×10 flat-head cover screws, into tapped body bosses.
-- Keep stock motor clamp, two bearing posts,25mm flexible coupling, wheel/hub, pivot bushings and springs. Replace100mm shaft with stock80mm; remove one clamping collar; relocate the existing2mm spacer to the rear. Pipe clamps remain stock candidates, not newly fabricated clamps.
-
-Q3 removed B25 and V01; B30, V02 and V03 become quantity two. Both spring stations now use the front-style anchor stack. Net reduction from P3: 14 assembly screws, 18 nuts, eight washers and five separate spacers. Q4 additionally removes the rear collar and its included clamp screw (two modeled solids); no replacement fastener is added. This is a part-count comparison, not a strength or price claim.
-
-The full Q list is in [PARTS_LIST.md](PARTS_LIST.md), [browser table](output/parts_list.html), [CSV](output/bom.csv) and [JSON](output/bom.json). The inherited open purchasing/fit issues are carried forward explicitly. The new body also changes the cable-gland wall from 3.175 to 8 mm; that stack must be checked.
+Q4 is preserved in reference/q4.FCStd, reference/q4_model_data.json, reference/q4_bom.json and Git tag rev-q4-compact-drivetrain. No prior milestone is overwritten in Git.

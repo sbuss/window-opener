@@ -1,124 +1,84 @@
-"""Derive a complete Q purchasing list, comparison notes and machining-review archive."""
+"""Q5 documents derived from preserved Q4 BOM and current measured CAD reports."""
 from pathlib import Path
-import json,csv,math,html,zipfile,hashlib
-R=Path(__file__).resolve().parent;PR=R.parents[1]
+import json,csv,math,html,zipfile
+R=Path(__file__).resolve().parent
 M=json.loads((R/'output/comparison_metrics.json').read_text())
-rows=json.loads((PR/'revisions/rev-p-value/research/bom.json').read_text())
-removed={'D09','D10','F16','F20','F25','F31','V01','B25'}
-rows=[r for r in rows if r['id'] not in removed and r['group']!='SendCutSend']
+rows=json.loads((R/'reference/q4_bom.json').read_text())
+removed={'D08','F12','P01','P06','F33','F34'}
+rows=[r for r in rows if r['id'] not in removed and r['group']!='CNC study']
 by={r['id']:r for r in rows}
-def note(k,text):by[k]['notes']=text
-for k,n in [('F18',2),('F30',10),('F32',8),('V02',2),('V03',2),('B30',2),('D08',1)]:
- by[k]['quantity']=n
- if isinstance(by[k]['pack_size'],int):by[k]['packs']=math.ceil(n/by[k]['pack_size'])
-note('V02','Two 11 mm fixed-eye spacers: front and rear. Both springs sit on the wheel side of their mounting ears.')
-note('V03','Two 5 mm moving-eye spacers: front and rear. Replaces the old rear 6 mm spacer.')
-note('B20','Two M4x20 moving spring-eye pins, one at each station. Retain supplier property-class/head-envelope requirements.')
-note('B30','Two M4x30 fixed spring-eye pins, one at each station. Replaces the old rear M4x20 fixed pin and M4x25 moving pin arrangement.')
-note('D05','Both stock bearing posts retained at48mm spacing. Front post rotated180 degrees about vertical; its projecting inner race faces the front collar. 24mm shaft height plus3mm integral pedestal; no separate riser. Bearings are carbon steel; inspect for humidity corrosion.')
-note('F12','Four bearing bolts. Q has 5 mm uncounterbored floor grip + 3 mm integral pedestal; M4x12 gives 4 mm nominal engagement, replacing the marginal P3 bottoming reserve. Verify purchased tolerances/runout.')
-note('F18','Two motor-clamp bolts. Q4 has 4 mm floor grip + 10 mm integral pedestal; M4x18 gives 4 mm nominal engagement. No loose spacers.')
-by['F18']['pack_price_usd']=3.89
-by['D06'].update(item='6mm D-shaft, 80mm',sku='2101-0006-0080',url='https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-80mm-length/',pack_price_usd=3.79,notes='Stock80mm length; no cutting. Q4 nominal Z=-40.5..39.5,11mm coupling engagement and2.5mm projection beyond front collar. Page checked2026-10-14.')
-note('D08','One front collar only. Front bearing block is reversed so its projecting inner ring faces the collar. Rear location is provided by the coupling wheel-side hub and2mm spacer. Do not preload bearings or coupling.')
-note('D07','Retained25mm flexible coupling, moved14.5mm toward wheel. Its wheel-side hub also acts as the rear shaft stop through2mm inner-ring spacer. Motor/axle insertions12.5/11mm, shaft-end gap1.5mm. Axial grip/endplay and published torque capacity remain to qualify.')
-note('P02','One2mm spacer relocated from front to rear bearing, between coupling and projecting inner ring. Do not contact bearing outer ring or preload shaft.')
-note('F30','Eight extension-spring anchor nuts plus two release-stop nuts. Structural and cover joint nuts eliminated. Retain removable threadlocker where specified.')
-note('F32','Eight spring-eye retainer washers; former four fixed-ear joint washers eliminated. 9 mm OD, 0.8 mm nominal; CAD uses 1 mm envelope.')
-note('P08','Four stock flanged bushings retained. Finish the four 7.8 mm pilots in Q01/Q03 to 8 H7; generic machining tolerance is insufficient. Supplier size selector remains required.')
-note('T01','Finish Q01/Q03 pivot pilots to 8 H7 with suitable alignment/fixturing. A shop can quote finished-reference STEP files instead. Tool selector is not a proven hand-reaming sequence.')
-note('P09',f"Retained candidate, not a calibrated selection. Q conditional target is {M['conditional_spring_force_each_N']:.2f} N per spring / {M['conditional_spring_torque_Nmm']/1000:.3f} Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion.")
-by['C02']['notes']+=' Q03 22 mm counterbore retains 3.175 mm grip and 12.7 mm nominal insertion. CAD uses a conservative 17 mm diameter x7 mm head envelope; still conditional on actual clamp and socket access.'
-by['E15']['notes']='Q rear wall is 8 mm thick. 15 mm gland thread less 8 mm wall and about 5 mm nut leaves only 2 mm nominal reserve before seals/runout. 12.5 mm clearance hole retained; body, nut/tool and cable bend envelopes are not modeled. Verify or change gland/spotface before release. Second gland remains at controller.'
-rows.append(dict(id='F40',group='Fasteners',item='M4x0.7 x10 DIN7991 flat-head socket screw',quantity=4,sku='K.L. Jack .4C10KFC/10',pack_size=100,packs=1,pack_price_usd=6.0,url='https://www.kljack.com/products/-4c10kfc-10/',link_type='Exact catalog candidate',notes='Four cover screws; nominal 7 mm engagement into 8 mm taps. Catalog confirms DIN7991, class10.9, black oxide, 100-pack $6 on 2026-10-14. CAD uses nominal 8 mm head/90-degree countersink. Confirm head tolerances and select a documented corrosion-resistant finish before humid installation; this candidate is not corrosion-qualified.'))
+def update(k,**kw):by[k].update(kw)
+update('D05',item='Sealed flanged bearing, 6 x 19 x 6 mm',sku='SMB F626-2RS',url='https://www.smbbearings.com/products/flanged-miniature-bearings.html',pack_size=1,packs=2,pack_price_usd='',link_type='Supplier catalog / quote required',notes='Two bearings in integral body bore, both behind wheel. Supplier datasheet: flange 22 x 1.5 mm, included in 6 mm width; static 89 kgf. Centres Z=-36.7/-24.7 (12 mm spacing). Chrome steel with rubber contact seals. SMB price unquoted. AMPEC F626-2RS at Bearings Direct is a US $4.38 each candidate; confirm its flange and abutment dimensions before substitution. See research/Q5_SELECTION.md.')
+update('D06',item='6mm D-shaft, 60mm',sku='2101-0006-0060',url='https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/',pack_price_usd='',notes='Stock 60 mm, Z=-52.85..7.15. No cutting. 11 mm coupling insertion, full 10 mm wheel hub engagement. Supplier stainless grade/strength not specified; cantilever stress/fatigue is an unresolved release gate. Price not retrieved in this audit.')
+update('D07',notes='Retained 25 mm flexible coupling. Moved 12.35 mm back from Q4 to accommodate two rear bearings. Motor/axle insertions 12.5/11 mm, shaft-end gap 1.5 mm. Coupling opposes wheel hub as axial stop through two 2 mm spacers; set 0.10-0.20 mm free axial float, 0.15 mm modeled. Grip/torque and thermal endplay require qualification.')
+update('P02',quantity=2,packs=1,notes='Two stock 2 mm spacers, one outside each bearing, contact inner rings only. Rear spacer reused, one front spacer added; available in same four-pack. No separate shaft collars.')
+update('P07',item='6 x 10mm low-head shoulder screw, M5 thread',sku='90323A335',url='https://www.mcmaster.com/90323A335/',pack_price_usd='',notes='Catalog checked 2026-10-14: 6 mm shoulder diameter, 10 mm shoulder, M5 x0.8 x6 mm thread, 10 mm head diameter x3 mm high. Head faces wheel; threads into fixed bridge. 6 mm nominal engagement and 0.30 mm bushing endplay. Replaces 20 mm shoulder, nut, washer, shim and 8 mm spacer. Use removable low-strength threadlocker; qualify torque/runout and loosening resistance.')
+update('P08',quantity=2,packs=2,notes='Two QFM-0608-03 moving-side flanged bushings only. Fixed-side bushings removed: shoulder screws seat in machined fixed-bridge registers. Finish the body\'s two pivot pilots to 8H7. Bushing 3 mm overall includes 1 mm flange; 2 mm cylindrical support length.')
+update('T01',notes='Finish two body pivot pilots to 8H7 with alignment/fixturing, or order finished bores from machinist. The 19H7 wheel-bearing bore is a separate shop operation, not this reamer.')
+update('F18',notes='Two M4x18 motor-clamp bolts at Z=-85.85. 4 mm floor grip +10 mm integral pedestal gives 4 mm nominal thread engagement. Bearing mounting bolts eliminated.')
+update('P09',notes=f"Candidate spring retained; conditional gravity-adjusted reference {M['conditional_spring_force_each_N']:.2f} N per spring. Uses approximate CAD mass/envelopes, not weighing or measured load. Force/extension curve, preload, fatigue and humidity corrosion require testing.")
+# Add a stock dust plug rather than a fourth machined part.
+rows.append(dict(id='E30',group='Enclosure',item='1 inch snap-in access-hole plug, black nylon',quantity=1,sku='Heyco 2713 / DP1000',pack_size=1,packs=1,pack_price_usd=.16,url='https://www.digikey.com/en/products/detail/heyco-products-corporation/2713/15906727',link_type='Exact product',notes='25.4 mm hole, manufacturer head 30.6 mm, 11.5 mm overall height; panel up to 3.2 mm. Body uses 2 mm local land. CAD uses a conservative 13.5 mm envelope, not detailed snap fingers. 85 C standard nylon rating; no UV or ingress certification claimed. Price $0.16 each observed 2026-10-14, before freight/tax. Remove for machining/inspection access.'))
 for p in json.loads((R/'machining/manifest.json').read_text())['parts']:
- rows.append(dict(id=p['id'],group='CNC study',item=p['id'],quantity=1,sku=p['id'],pack_size=1,packs=1,pack_price_usd='',url='https://sendcutsend.com/services/cnc-machining/',link_type='Service / unquoted custom geometry',notes=f"6061-T6; machining/{p['quote_step']}. {p['secondary_operation']}. Not an order release; read MANUFACTURING.md."))
+ rows.append(dict(id=p['id'],group='CNC study',item=p['id'],quantity=1,sku=p['id'],pack_size=1,packs=1,pack_price_usd='',url='https://sendcutsend.com/services/cnc-machining/',link_type='Service / unquoted custom geometry',notes=f"6061-T6; machining/{p['quote_step']}. {p['secondary_operation']}. Read MANUFACTURING.md; not released for ordering."))
 assert len({r['id'] for r in rows})==len(rows) and all(r['url'].startswith('https://') for r in rows)
 (R/'output/bom.json').write_text(json.dumps(rows,indent=2)+'\n')
 with (R/'output/bom.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-intro='Rev Q4 machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.'
-md=['# Rev Q4 parts list','',intro,'','| ID | Qty | Part / purchase link | SKU | Fit / purchase notes |','|---|---:|---|---|---|']
+intro='Rev Q5 design study; not an order release. Changed items audited 2026-10-14 where stated; other stock/prices remain inherited observations. Stock pipe clamp C01/C02, cantilever shaft strength/fatigue, spring calibration, protection controls and field-limit mounts remain open. No delivered project total or CNC quote is available.'
+md=['# Rev Q5 parts list','',intro,'','| ID | Qty | Part / purchase link | SKU | Fit / purchase notes |','|---|---:|---|---|---|']
 for r in rows:md.append(f"| {r['id']} | {r['quantity']} | [{r['item']}]({r['url']}) | {r['sku']} | {r['notes'].replace('|','/')} |")
 (R/'PARTS_LIST.md').write_text('\n'.join(md)+'\n')
 table=''.join('<tr>'+''.join('<td>'+x+'</td>' for x in [html.escape(r['id']),str(r['quantity']),f'<a href="{html.escape(r["url"])}">{html.escape(r["item"])}</a>',html.escape(r['sku']),html.escape(r['notes'])])+'</tr>' for r in rows)
-(R/'output/parts_list.html').write_text('<!doctype html><meta charset="utf-8"><title>Rev Q4 parts</title><style>body{font:16px system-ui;max-width:1400px;margin:40px auto;background:#f7f6f0;color:#21343e}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccc;vertical-align:top}a{color:#266173}</style><h1>Rev Q4 parts list</h1><p>'+intro+'</p><p><a href="comparison.html">Back to comparison</a> · <a href="bom.csv">CSV</a></p><table><thead><tr><th>ID</th><th>Qty</th><th>Part</th><th>SKU</th><th>Notes</th></tr></thead><tbody>'+table+'</tbody></table>')
-changes='''# Changes from the preserved Rev P3 parts list
+(R/'output/parts_list.html').write_text('<!doctype html><meta charset="utf-8"><title>Rev Q5 parts</title><style>body{font:16px system-ui;max-width:1400px;margin:40px auto;background:#f7f6f0;color:#21343e}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccc;vertical-align:top}a{color:#266173}</style><h1>Rev Q5 parts list</h1><p>'+intro+'</p><p><a href="comparison.html">Back to comparison</a> · <a href="bom.csv">CSV</a></p><table><thead><tr><th>ID</th><th>Qty</th><th>Part</th><th>SKU</th><th>Notes</th></tr></thead><tbody>'+table+'</tbody></table>')
+(R/'PARTS_CHANGES.md').write_text('''# Changes from preserved Q4
 
-Eleven custom flat structural/enclosure pieces become three machined parts: Q01 tub, Q02 service cover and Q03 fixed bridge. The optional old fit coupon is not included in either installed-piece count.
+- Two purchased bearing-post assemblies become two sealed F626-2RS bearings seated directly in Q01. Remove all four M4 bearing screws and four integral mounting pedestals.
+- Both bearings are behind the wheel; the outer bearing support is gone. Their centres are 12 mm apart and the wheel centre overhang is 24.7 mm. This increases bending and bearing reaction loads; see the conditional calculations.
+- Stock shaft changes 80 → 60 mm. Remove the front shaft collar and its included screw. The existing wheel hub provides one axial stop; coupling provides the other. Add one 2 mm inner-ring spacer from the existing four-pack.
+- Two 20 mm shoulder screws become 10 mm shoulder screws, inserted from the wheel side into threaded fixed-bridge bosses. Remove two 8 mm spacers, two shims, two washers, two nyloc nuts and two fixed-side bushings. Moving-side bushings remain.
+- Add one stock nylon access plug. It covers the straight tool-access bore in the nose; no fourth custom machined part.
+- Three custom machined parts remain. Native component groups fall 105 → 92. This counts modeled subassemblies, not individual bearing balls/seals or every hidden vendor component.
 
-- Remove D09/D10: two motor spacers and four bearing risers. Their heights are integrated in Q01.
-- Remove F16/F20/F25/F31. Retain F18 M4×18 motor screws, quantity two.
-- Retain F12 M4×12, quantity four, with revised floor grip giving 4 mm nominal bearing-thread engagement.
-- F30 nuts: 28 → 10. F32 washers: 12 → 8; four F31 washers also disappear.
-- Add F40: four M4×10 flat-head cover screws, into tapped body bosses.
-- Keep stock motor clamp, two bearing posts,25mm flexible coupling, wheel/hub, pivot bushings and springs. Replace100mm shaft with stock80mm; remove one clamping collar; relocate the existing2mm spacer to the rear. Pipe clamps remain stock candidates, not newly fabricated clamps.
+Q4 is preserved in reference/q4.FCStd, reference/q4_model_data.json, reference/q4_bom.json and Git tag rev-q4-compact-drivetrain. No prior milestone is overwritten in Git.
+''')
+change=M['q4_to_q5'];new=M['new_custom_mass_g'];old=new+change['custom_mass_removed_g']
+(R/'README.md').write_text(f'''# Rev Q5 — enclosure-integrated wheel bearings
 
-Q3 removed B25 and V01; B30, V02 and V03 become quantity two. Both spring stations now use the front-style anchor stack. Net reduction from P3: 14 assembly screws, 18 nuts, eight washers and five separate spacers. Q4 additionally removes the rear collar and its included clamp screw (two modeled solids); no replacement fastener is added. This is a part-count comparison, not a strength or price claim.
+Two sealed flanged bearings now seat directly in one integral boss in the enclosure. Both are on the motor side of the wheel. The axle projects beyond them; there is no outer bearing post. Short shoulder screws seat in the fixed bridge, removing the former external pivot spacer/nut stacks.
 
-The full Q list is in [PARTS_LIST.md](PARTS_LIST.md), [browser table](output/parts_list.html), [CSV](output/bom.csv) and [JSON](output/bom.json). The inherited open purchasing/fit issues are carried forward explicitly. The new body also changes the cable-gland wall from 3.175 to 8 mm; that stack must be checked.
-'''
-(R/'PARTS_CHANGES.md').write_text(changes)
-old=M['old_custom_mass_g'];new=M['new_custom_mass_g'];ob=M['old_custom_bounds'];nb=M['new_custom_bounds']
-size=lambda d:' × '.join(f'{d[k]:.1f}' for k in ('x_mm','y_mm','z_mm'))
-readme=f'''# Rev Q4 — machined housing comparison
+[Interactive Q4/Q5 comparison](http://127.0.0.1:8775/output/comparison.html) · [Q5 only](output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [Assembly STEP](cad/transom_machined_rev_q.step) · [Parts list](PARTS_LIST.md) · [Machining notes](MANUFACTURING.md) · [Research](research/Q5_SELECTION.md)
 
-The moving body combines the tray, side walls, compact pivot supports and motor/bearing pedestals into one 6061 part. A separate fixed bridge attaches to stock pipe clamps; a stepped cover closes the top with four screws. The purchased motor clamp and bearing posts remain. Rev P3 is preserved unchanged. Q4 retains Q1’s 2 mm radius around the body’s outside bottom perimeter, the 0.5 mm radius on the cover’s exposed upper perimeter, and 1 mm radii on the bridge perimeter. Internal floor junctions and functional seating faces remain flat; the original Q milestone is preserved as `rev-q-machined-study`.
-
-[Interactive Q3/Q4 comparison](http://127.0.0.1:8775/output/comparison.html) · [new model only](http://127.0.0.1:8775/output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [assembly STEP](cad/transom_machined_rev_q.step) · [parts list](PARTS_LIST.md) · [machining notes](MANUFACTURING.md)
-
-| Comparison | P3 flat panels | Q machined |
+| Metric | Preserved Q4 | Q5 |
 |---|---:|---:|
-| Custom installed pieces | 11 | 3 |
-| Calculated custom-part mass | {old/1000:.3f} kg | {new/1000:.3f} kg |
-| Custom-part envelope, X × Y × Z | {size(ob)} mm | {size(nb)} mm |
-| Modeled component groups | 159 | 105 |
+| Nominal housing length × width | 215.5 × 71 mm | 192.5 × 71 mm |
+| Custom finished aluminum mass | {old:.1f} g | {new:.1f} g |
+| Pivot shoulder length | 20 mm | 10 mm |
+| Stock axle length | 80 mm | 60 mm |
+| Modeled component groups | 105 | 92 |
+| Custom machined pieces | 3 | 3 |
 
-Q4 eliminates 14 net assembly screws, 18 nuts, eight washers and five net loose spacers versus P3. Six drivetrain spacers remain integrated into the body; the revised rear spring adds one anchor spacer. The reported CAD bounds are {nb['x_mm']-ob['x_mm']:.1f} mm wider, {ob['y_mm']-nb['y_mm']:.1f} mm shallower and {ob['z_mm']-nb['z_mm']:.1f} mm shorter than P3; it is not uniformly smaller. Curved-face bounding boxes can be conservative. These dimensions exclude retained projecting hardware and are not an installed swept envelope.
+The housing is 23 mm shorter and uses {change['custom_mass_removed_g']:.1f} g ({100*change['custom_mass_removed_g']/old:.1f}%) less custom aluminum. These are CAD values, not measured weight or a CNC price quote. The motor moves 12.35 mm rearward from Q4 to accommodate the bearing pair; the shorter nose more than offsets this in overall housing length. The rear enclosure boundary stays fixed. Width, floor/side wall thickness and stock pipe-clamp positions are retained.
 
-## Compact drivetrain revision
+## Actual support and retention
 
-| Dimension / count | Q3 | Q4 |
-|---|---:|---:|
-| Nominal body length |230 mm|215.5 mm|
-| Nominal body width |77 mm|71 mm|
-| Floor / side-wall thickness |8 /8 mm|5 /5 mm|
-| Stock wheel shaft length |100 mm|80 mm|
-| Shaft collars |2|1|
-| Flexible coupling length |25 mm|25 mm|
+Wheel load passes through the shaft, two bearings, integral saddle, enclosure floor/walls and two sidewall pivots/springs into the fixed bridge and pipe clamps. The flexible coupling transmits motor torque and supplies one light axial stop; it is not a radial wheel support. Bearing flanges face outward and seat against opposite saddle faces. The wheel hub and coupling capture the shaft/bearing stack through 2 mm inner-ring spacers. Set 0.10–0.20 mm measured endplay; do not preload the bearing pair or coupling.
 
-The motor and coupling move14.5mm toward the wheel. The coupling's wheel-side hub takes over the rear collar's axial-location role through the existing2mm spacer. The front bearing is reversed so its protruding inner ring meets the remaining front collar directly. Both bearings remain48mm apart, and the wheel's load path stays through them rather than the gearbox bearings. No smaller bearings, custom shaft or rigid coupling is introduced. Motor/shaft insertion remains12.5/11mm with1.5mm shaft-end gap; front shaft projection beyond the collar is2.5mm nominal.
-
-The rear hinge/spring station moves forward14.5mm. The pipe clamps remain in their old positions because moving the rear clamp forward hits the modeled housing swivel bosses. A larger open socket recess in the fixed bridge and a simple R2 relief in the moving ear clear the stationary rear bolt. Width drops6mm by bringing in both outside side walls while retaining the61mm internal pocket width. End walls remain8mm nominal. The motor moves with its mounting pedestals; rear cover screw stations move forward and all cover screws move inwards with the walls. This is a complete CAD/BOM change, not merely a shortened display mesh.
-
-Compared with Q3, custom aluminum falls by {M['q3_to_q4']['custom_mass_removed_g']:.1f}g, to {new/1000:.3f}kg. Q3 is preserved at `rev-q3-compact-rear-spring` and in the comparison's left panel. The physical shaft-stop arrangement needs an assembly/endplay check: locate with the coupling's wheel-side hub, then tighten its motor-side clamp at the flexure's free length. Do not squeeze the two bearing inner rings together or stretch the coupling to take up a gap.
-
-## Cost and alternatives
-
-Shortening and narrowing the housing reduces the minimum stock envelope; thinner walls reduce finished mass. Neither implies a proportional price reduction: CNC setup, pocketing, fixturing and finishing still require a quote. The updated three-part machining package includes all geometric changes.
-
-The verified shaft/collar purchase subset falls **$4.99** before freight/tax:100mm shaft$4.29→80mm shaft$3.79, plus one$4.49 collar eliminated. M4×18 motor screws are a$3.89/25pack; their price difference from the old pack is excluded. Those prices were checked2026-10-14; the remaining BOM prices are inherited audit observations. See [selection evidence](research/Q4_SELECTION.md). No total delivered-project saving or CNC quote is asserted.
-
-A shorter rigid coupler would sacrifice alignment compliance. The checked23mm NBK flexible option is rated0.5Nm, below this motor's1.35Nm rated torque, so it was rejected. The retained25mm coupling still needs torque/slip qualification. Replacing the stock bearing posts with machined bearing seats could remove more bolts, but adds precision bores and bearing-retention features; it has no demonstrated cost advantage here. The implemented change reduces the space around the coupling without buying a premium miniature coupling.
-
-## Loads and service
-
-The tire reaction reaches the floor through two stock bearing posts; motor torque reaches it through the stock motor clamp. Integral side-wall pivot supports transfer these loads through the pivots and springs to the fixed bridge, two stock pipe clamps and original swiveling housing. The cover is not the primary support.
-
-Added moving mass is approximately {M['estimated_moving_mass_change_g']/1000:.3f} kg relative to P3, using modeled materials. Adding that change to the prior assumed 1.2 kg moving mass gives {M['estimated_new_moving_mass_kg']:.3f} kg; this is not measured. The conditional spring target is {M['conditional_spring_force_each_N']:.2f} N each ({M['conditional_spring_torque_Nmm']/1000:.3f} Nm combined). Spring force at the actual extension, traction, housing grip and overload behavior remain untested.
-
-The cover lifts off on the bench after detaching the moving module. Hinge-pin access slots allow the sampled withdrawal path. In the viewer, **Cover OFF** creates a virtual near-wall section; it is not a physical removable wall or proof of in-situ lid removal.
+The 19H7 through-bore is accessible from a 25.4 mm nose port with drivetrain removed. A stock Heyco plug closes the port. Its snap fingers are represented by a conservative envelope, not exact manufacturer CAD. The two integral pivot bosses have M5 taps and shoulder registers. The screw heads remain accessible from the wheel side; 17 mm withdrawal frees each screw. Their shoulders bottom against the stationary bridge, leaving 0.30 mm nominal freedom at the moving bushings.
 
 ## Validation and limits
 
-Saved reports: [CAD/STEP and motion](output/verification.json), [mounting-seat continuity](output/support_checks.json), [mass and sampled service paths](output/comparison_metrics.json), [drivetrain contacts and conditional floor screen](output/drivetrain_checks.json), and [delivery consistency](output/delivery_checks.json). They record their own scope; CAD validity does not establish machinability, load capacity or physical operation.
+[Assembly/export/motion checks](output/verification.json), [support checks](output/support_checks.json), [drivetrain checks](output/drivetrain_checks.json), [mass/service checks](output/comparison_metrics.json), and [delivery integrity](output/delivery_checks.json) are tied to the saved native SHA. Geometry checks do not establish physical strength.
 
-Open release conditions include the discontinued/undimensioned pipe-clamp connection, inherited short pivot-thread retention stack, CNC supplier/tooling approval, finished bushing fits, cover screw corrosion finish, cable-gland and wire access, actual site/load/travel, spring calibration, heat/dust performance and protected end-limit/jam/runtime controls. Q resolves the former marginal bearing-bolt insertion by changing the floor grip to give 4 mm nominal engagement; it does not resolve those unrelated issues. No FEA, environmental test, working controls or physical proof is claimed.
+The overhung wheel is the key tradeoff. The conservative 5 mm circular-core shaft screen gives about 302 MPa bending and 0.192 mm wheel-centre deflection at an assumed 150 N radial load; including 1.35 Nm torque gives about 317 MPa equivalent stress. At 50 N, those become about 101 MPa bending and 0.064 mm deflection (138 MPa equivalent with the same torque). The actual 6 mm D section is larger, but stainless alloy/yield/fatigue strength is unspecified. **No load capacity or fatigue life is established. Before fabrication release, qualify the shaft at the measured spring/contact load or revise its material/diameter.** The 150 N case is a sensitivity screen, not an operating rating.
 
-See [MANUFACTURING.md](MANUFACTURING.md) before using the individual STEP files. The three-part archive is a **machining review package**, not an approved production order. Previous CAD milestones are retained in Git; this comparison is on `codex/compact-drivetrain-q4`.
-'''
-(R/'README.md').write_text(readme)
+The benchmark bearings have a published static rating; the load split is checked, but bearing flange strength, installed fits, temperature-dependent clearance, boss/root fatigue and axial clamp grip remain unqualified. C01 is still an obsolete stock-clamp placeholder and must be replaced by a dimensioned purchasable clamp. Existing control/jam/runtime/end-limit, spring-calibration, cable-gland and surrounding-site measurement gates remain. This revision is a complete comparative CAD/BOM package, **not a fabrication release**.
+
+## Purchasing and cost
+
+Every BOM row has a supplier or service link. Selected SMB bearings are quote-only; the US AMPEC alternative is listed in the research notes with its remaining flange-fit confirmation. The plug was listed at $0.16 each before shipping/tax. There is no new delivered total and no claimed CNC savings: precise bearing boring and additional setups may offset material savings. The matching STEP archive is for supplier review, not checkout.
+''')
 with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip','w',zipfile.ZIP_DEFLATED) as z:
  for n in ('Q01_body.step','Q02_cover.step','Q03_bridge.step','manifest.json'):z.write(R/'machining'/n,n)
  z.write(R/'MANUFACTURING.md','READ_BEFORE_QUOTING.md')
-print(f'Wrote {len(rows)} linked BOM rows, comparison, manufacturing-review ZIP.')
+print('Q5 BOM rows',len(rows),'mass',new)

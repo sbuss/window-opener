@@ -22,9 +22,9 @@ def area_at(shape,seat,y):
   if type(face.Surface).__name__!='Plane' or abs(face.normalAt(0,0).y)<.999 or abs(face.CenterOfMass.y-y)>.002:continue
   s=face.copy();s.translate(V(0,y-face.CenterOfMass.y,0));area+=s.common(seat).Area
  return area
-for z in (-73.5,-24,24):
- target=q['Motor_clamp_88'] if z==-73.5 else q['Bearing_post_'+str(z).replace('-','m')]
- height=10 if z==-73.5 else 3;grip=4 if z==-73.5 else 5
+for z in (-85.85,):
+ target=q['Motor_clamp_88'] if z==-85.85 else q['Bearing_post_'+str(z).replace('-','m')]
+ height=10 if z==-85.85 else 3;grip=4 if z==-85.85 else 5
  for x in (-16,16):
   y=F+height;seat=annulus(x,y,z,2.4,3)
   footarea=area_at(target,seat,y);basearea=area_at(body,seat,y)
@@ -40,13 +40,25 @@ for z in (-145,-40):
  assert ca>75 and ba>75,(z,ca,ba)
  clamps.append(dict(z_mm=z,schematic_clamp_contact_area_mm2=ca,bridge_contact_area_mm2=ba))
 pivot_seats=[]
-for name,stations in [('Machined_body',(-145.5,-48)),('Machined_fixed_bridge',(-151.5,-54))]:
+for name,stations in [('Machined_body',(-145.5,-48))]:
  for z in stations:
   ring=Part.makeCylinder(5.5,3.175,V(18,-54,z)).cut(Part.makeCylinder(4.05,3.175,V(18,-54,z)))
   support=q[name].common(ring).Volume
   aperture=q[name].common(Part.makeCylinder(3.9,3.175,V(18,-54,z))).Volume
   assert abs(support-ring.Volume)<.002 and aperture<.002,(name,z,support,ring.Volume,aperture)
   pivot_seats.append(dict(part=name,z_mm=z,continuous_support_volume_mm3=support,expected_volume_mm3=ring.Volume,clear_bore=True))
+# Both bearing seats are in the same single solid and coaxial with the axle.
+bearing_seats=[]
+for z in (-37.8,-27.3):
+ ring=Part.makeCylinder(11,3.6,V(0,P['roller_center_y_mm'],z)).cut(Part.makeCylinder(9.51,3.6,V(0,P['roller_center_y_mm'],z)))
+ assert abs(body.common(ring).Volume-ring.Volume)<.002
+ bearing_seats.append(dict(z_mm=z,radial_backing_mm=4,continuous_support=True))
+root=Part.makeBox(16,10,12,V(-8,F-1,-36.7));assert abs(body.common(root).Volume-root.Volume)<.002
+for z in (-151.5,-54):
+ bridge=q['Machined_fixed_bridge'];stop=z+.475
+ ring=Part.makeCylinder(5.5,6,V(18,-54,stop-6)).cut(Part.makeCylinder(2.51,6,V(18,-54,stop-6)))
+ assert abs(bridge.common(ring).Volume-ring.Volume)<.002
+ pivot_seats.append(dict(part='Machined_fixed_bridge',z_mm=z,nominal_M5_engagement_mm=6,thread_backing_continuous=True,nominal_bushing_endplay_mm=.3))
 # Q2 wall load paths and the removed full-width web, checked in saved CAD.
 wall_paths=[]
 for z in (-145.5,-48):
@@ -61,5 +73,5 @@ for z in (-145.5,-48):
  obstruction=body.common(opening).Volume
  assert obstruction<.002,(z,'middle web not removed',obstruction)
  wall_paths.append(dict(station_z_mm=z,central_opening_clear=True))
-out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,integral_bearing_seats=bearing_seats,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
 (R/'output/support_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

@@ -1,55 +1,34 @@
-# Rev Q4 — machined housing comparison
+# Rev Q5 — enclosure-integrated wheel bearings
 
-The moving body combines the tray, side walls, compact pivot supports and motor/bearing pedestals into one 6061 part. A separate fixed bridge attaches to stock pipe clamps; a stepped cover closes the top with four screws. The purchased motor clamp and bearing posts remain. Rev P3 is preserved unchanged. Q4 retains Q1’s 2 mm radius around the body’s outside bottom perimeter, the 0.5 mm radius on the cover’s exposed upper perimeter, and 1 mm radii on the bridge perimeter. Internal floor junctions and functional seating faces remain flat; the original Q milestone is preserved as `rev-q-machined-study`.
+Two sealed flanged bearings now seat directly in one integral boss in the enclosure. Both are on the motor side of the wheel. The axle projects beyond them; there is no outer bearing post. Short shoulder screws seat in the fixed bridge, removing the former external pivot spacer/nut stacks.
 
-[Interactive Q3/Q4 comparison](http://127.0.0.1:8775/output/comparison.html) · [new model only](http://127.0.0.1:8775/output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [assembly STEP](cad/transom_machined_rev_q.step) · [parts list](PARTS_LIST.md) · [machining notes](MANUFACTURING.md)
+[Interactive Q4/Q5 comparison](http://127.0.0.1:8775/output/comparison.html) · [Q5 only](output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [Assembly STEP](cad/transom_machined_rev_q.step) · [Parts list](PARTS_LIST.md) · [Machining notes](MANUFACTURING.md) · [Research](research/Q5_SELECTION.md)
 
-| Comparison | P3 flat panels | Q machined |
+| Metric | Preserved Q4 | Q5 |
 |---|---:|---:|
-| Custom installed pieces | 11 | 3 |
-| Calculated custom-part mass | 0.514 kg | 0.868 kg |
-| Custom-part envelope, X × Y × Z | 67.6 × 92.0 × 248.0 mm | 73.8 × 86.4 × 218.3 mm |
-| Modeled component groups | 159 | 105 |
+| Nominal housing length × width | 215.5 × 71 mm | 192.5 × 71 mm |
+| Custom finished aluminum mass | 868.1 g | 823.4 g |
+| Pivot shoulder length | 20 mm | 10 mm |
+| Stock axle length | 80 mm | 60 mm |
+| Modeled component groups | 105 | 92 |
+| Custom machined pieces | 3 | 3 |
 
-Q4 eliminates 14 net assembly screws, 18 nuts, eight washers and five net loose spacers versus P3. Six drivetrain spacers remain integrated into the body; the revised rear spring adds one anchor spacer. The reported CAD bounds are 6.2 mm wider, 5.6 mm shallower and 29.7 mm shorter than P3; it is not uniformly smaller. Curved-face bounding boxes can be conservative. These dimensions exclude retained projecting hardware and are not an installed swept envelope.
+The housing is 23 mm shorter and uses 44.7 g (5.2%) less custom aluminum. These are CAD values, not measured weight or a CNC price quote. The motor moves 12.35 mm rearward from Q4 to accommodate the bearing pair; the shorter nose more than offsets this in overall housing length. The rear enclosure boundary stays fixed. Width, floor/side wall thickness and stock pipe-clamp positions are retained.
 
-## Compact drivetrain revision
+## Actual support and retention
 
-| Dimension / count | Q3 | Q4 |
-|---|---:|---:|
-| Nominal body length |230 mm|215.5 mm|
-| Nominal body width |77 mm|71 mm|
-| Floor / side-wall thickness |8 /8 mm|5 /5 mm|
-| Stock wheel shaft length |100 mm|80 mm|
-| Shaft collars |2|1|
-| Flexible coupling length |25 mm|25 mm|
+Wheel load passes through the shaft, two bearings, integral saddle, enclosure floor/walls and two sidewall pivots/springs into the fixed bridge and pipe clamps. The flexible coupling transmits motor torque and supplies one light axial stop; it is not a radial wheel support. Bearing flanges face outward and seat against opposite saddle faces. The wheel hub and coupling capture the shaft/bearing stack through 2 mm inner-ring spacers. Set 0.10–0.20 mm measured endplay; do not preload the bearing pair or coupling.
 
-The motor and coupling move14.5mm toward the wheel. The coupling's wheel-side hub takes over the rear collar's axial-location role through the existing2mm spacer. The front bearing is reversed so its protruding inner ring meets the remaining front collar directly. Both bearings remain48mm apart, and the wheel's load path stays through them rather than the gearbox bearings. No smaller bearings, custom shaft or rigid coupling is introduced. Motor/shaft insertion remains12.5/11mm with1.5mm shaft-end gap; front shaft projection beyond the collar is2.5mm nominal.
-
-The rear hinge/spring station moves forward14.5mm. The pipe clamps remain in their old positions because moving the rear clamp forward hits the modeled housing swivel bosses. A larger open socket recess in the fixed bridge and a simple R2 relief in the moving ear clear the stationary rear bolt. Width drops6mm by bringing in both outside side walls while retaining the61mm internal pocket width. End walls remain8mm nominal. The motor moves with its mounting pedestals; rear cover screw stations move forward and all cover screws move inwards with the walls. This is a complete CAD/BOM change, not merely a shortened display mesh.
-
-Compared with Q3, custom aluminum falls by 398.7g, to 0.868kg. Q3 is preserved at `rev-q3-compact-rear-spring` and in the comparison's left panel. The physical shaft-stop arrangement needs an assembly/endplay check: locate with the coupling's wheel-side hub, then tighten its motor-side clamp at the flexure's free length. Do not squeeze the two bearing inner rings together or stretch the coupling to take up a gap.
-
-## Cost and alternatives
-
-Shortening and narrowing the housing reduces the minimum stock envelope; thinner walls reduce finished mass. Neither implies a proportional price reduction: CNC setup, pocketing, fixturing and finishing still require a quote. The updated three-part machining package includes all geometric changes.
-
-The verified shaft/collar purchase subset falls **$4.99** before freight/tax:100mm shaft$4.29→80mm shaft$3.79, plus one$4.49 collar eliminated. M4×18 motor screws are a$3.89/25pack; their price difference from the old pack is excluded. Those prices were checked2026-10-14; the remaining BOM prices are inherited audit observations. See [selection evidence](research/Q4_SELECTION.md). No total delivered-project saving or CNC quote is asserted.
-
-A shorter rigid coupler would sacrifice alignment compliance. The checked23mm NBK flexible option is rated0.5Nm, below this motor's1.35Nm rated torque, so it was rejected. The retained25mm coupling still needs torque/slip qualification. Replacing the stock bearing posts with machined bearing seats could remove more bolts, but adds precision bores and bearing-retention features; it has no demonstrated cost advantage here. The implemented change reduces the space around the coupling without buying a premium miniature coupling.
-
-## Loads and service
-
-The tire reaction reaches the floor through two stock bearing posts; motor torque reaches it through the stock motor clamp. Integral side-wall pivot supports transfer these loads through the pivots and springs to the fixed bridge, two stock pipe clamps and original swiveling housing. The cover is not the primary support.
-
-Added moving mass is approximately 0.203 kg relative to P3, using modeled materials. Adding that change to the prior assumed 1.2 kg moving mass gives 1.403 kg; this is not measured. The conditional spring target is 20.08 N each (1.767 Nm combined). Spring force at the actual extension, traction, housing grip and overload behavior remain untested.
-
-The cover lifts off on the bench after detaching the moving module. Hinge-pin access slots allow the sampled withdrawal path. In the viewer, **Cover OFF** creates a virtual near-wall section; it is not a physical removable wall or proof of in-situ lid removal.
+The 19H7 through-bore is accessible from a 25.4 mm nose port with drivetrain removed. A stock Heyco plug closes the port. Its snap fingers are represented by a conservative envelope, not exact manufacturer CAD. The two integral pivot bosses have M5 taps and shoulder registers. The screw heads remain accessible from the wheel side; 17 mm withdrawal frees each screw. Their shoulders bottom against the stationary bridge, leaving 0.30 mm nominal freedom at the moving bushings.
 
 ## Validation and limits
 
-Saved reports: [CAD/STEP and motion](output/verification.json), [mounting-seat continuity](output/support_checks.json), [mass and sampled service paths](output/comparison_metrics.json), [drivetrain contacts and conditional floor screen](output/drivetrain_checks.json), and [delivery consistency](output/delivery_checks.json). They record their own scope; CAD validity does not establish machinability, load capacity or physical operation.
+[Assembly/export/motion checks](output/verification.json), [support checks](output/support_checks.json), [drivetrain checks](output/drivetrain_checks.json), [mass/service checks](output/comparison_metrics.json), and [delivery integrity](output/delivery_checks.json) are tied to the saved native SHA. Geometry checks do not establish physical strength.
 
-Open release conditions include the discontinued/undimensioned pipe-clamp connection, inherited short pivot-thread retention stack, CNC supplier/tooling approval, finished bushing fits, cover screw corrosion finish, cable-gland and wire access, actual site/load/travel, spring calibration, heat/dust performance and protected end-limit/jam/runtime controls. Q resolves the former marginal bearing-bolt insertion by changing the floor grip to give 4 mm nominal engagement; it does not resolve those unrelated issues. No FEA, environmental test, working controls or physical proof is claimed.
+The overhung wheel is the key tradeoff. The conservative 5 mm circular-core shaft screen gives about 302 MPa bending and 0.192 mm wheel-centre deflection at an assumed 150 N radial load; including 1.35 Nm torque gives about 317 MPa equivalent stress. At 50 N, those become about 101 MPa bending and 0.064 mm deflection (138 MPa equivalent with the same torque). The actual 6 mm D section is larger, but stainless alloy/yield/fatigue strength is unspecified. **No load capacity or fatigue life is established. Before fabrication release, qualify the shaft at the measured spring/contact load or revise its material/diameter.** The 150 N case is a sensitivity screen, not an operating rating.
 
-See [MANUFACTURING.md](MANUFACTURING.md) before using the individual STEP files. The three-part archive is a **machining review package**, not an approved production order. Previous CAD milestones are retained in Git; this comparison is on `codex/compact-drivetrain-q4`.
+The benchmark bearings have a published static rating; the load split is checked, but bearing flange strength, installed fits, temperature-dependent clearance, boss/root fatigue and axial clamp grip remain unqualified. C01 is still an obsolete stock-clamp placeholder and must be replaced by a dimensioned purchasable clamp. Existing control/jam/runtime/end-limit, spring-calibration, cable-gland and surrounding-site measurement gates remain. This revision is a complete comparative CAD/BOM package, **not a fabrication release**.
+
+## Purchasing and cost
+
+Every BOM row has a supplier or service link. Selected SMB bearings are quote-only; the US AMPEC alternative is listed in the research notes with its remaining flange-fit confirmation. The plug was listed at $0.16 each before shipping/tax. There is no new delivered total and no claimed CNC savings: precise bearing boring and additional setups may offset material savings. The matching STEP archive is for supplier review, not checkout.

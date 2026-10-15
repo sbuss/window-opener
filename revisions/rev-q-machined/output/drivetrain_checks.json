@@ -1,59 +1,99 @@
 {
-  "native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
+  "native_sha256": "048c37899f1200da0ccc1fdfe512fe9a888b26efe8086d0440609b22597b065c",
   "pass_geometry": true,
   "contacts": [
     {
-      "a": "Flexible_6_to_6_coupler",
-      "b": "Rear_inner_race_spacer",
-      "z_mm": -29.5,
-      "annular_contact_area_mm2": [
-        15.425942058844935,
+      "a": "Rear_inner_race_spacer",
+      "b": "Integral_bearing_rear",
+      "z_mm": -39.7,
+      "annular_area_mm2": [
+        21.040816797417623,
         21.040816797417623
       ]
     },
     {
-      "a": "Rear_inner_race_spacer",
-      "b": "Bearing_post_m24",
-      "z_mm": -27.5,
-      "annular_contact_area_mm2": [
+      "a": "Integral_bearing_front",
+      "b": "Front_inner_race_spacer",
+      "z_mm": -21.7,
+      "annular_area_mm2": [
         21.040816797417623,
-        19.093029352191937
+        21.040816797417623
       ]
     },
     {
-      "a": "Bearing_post_24",
-      "b": "Shaft_collar_front",
-      "z_mm": 27.5,
-      "annular_contact_area_mm2": [
-        19.093029352191976,
-        16.491189486043282
+      "a": "Front_inner_race_spacer",
+      "b": "HD_Nub_0",
+      "z_mm": -19.7,
+      "annular_area_mm2": [
+        21.040816797417623,
+        21.040816797417648
+      ]
+    },
+    {
+      "a": "Machined_body",
+      "b": "Integral_bearing_rear",
+      "z_mm": -38.2,
+      "annular_area_mm2": [
+        65.34512719466767,
+        65.34512719466761
+      ]
+    },
+    {
+      "a": "Machined_body",
+      "b": "Integral_bearing_front",
+      "z_mm": -23.2,
+      "annular_area_mm2": [
+        65.34512719466773,
+        65.34512719466761
       ]
     }
   ],
-  "motor_shaft_insertion_mm": 12.499999911589889,
-  "wheel_shaft_insertion_mm": 11.00000008841015,
-  "shaft_end_gap_mm": 1.5,
-  "front_shaft_tip_reserve_mm": 2.4999969958386927,
-  "modeled_solid_reduction": 2,
-  "retention": "Coupling wheel-side hub -> rear2mm spacer -> rear inner race, opposed by front collar -> reversed front inner race. Light axial location only. Assemble without bearing/flexure preload; allow free rotation and measured endplay. No axial holding-force rating established.",
-  "floor_screen": {
-    "load_N": 150.0,
-    "span_mm": 61.0,
-    "effective_strip_width_mm": 20.0,
-    "thickness_mm": 5.0,
-    "E_MPa_assumed": 69000.0,
-    "bending_stress_MPa": 27.450000000000003,
-    "deflection_mm": 0.04934369565217391,
-    "scope": "Simple elastic strip approximation, ignores holes/roots/local contact and does not qualify fatigue or mounting-ear strength."
-  },
+  "motor_shaft_insertion_mm": 12.499999911589882,
+  "wheel_shaft_insertion_mm": 11.000000088410161,
+  "shaft_end_gap_mm": 1.499999999999993,
+  "axial_float_mm": 0.1499999115898305,
+  "plug_to_wheel_screw_clearance_mm": 1.79999999999999,
+  "tool_access_diameter_mm": 18.98,
   "shaft_screen": {
-    "bearing_span_mm": 48.0,
-    "load_N": 150.0,
-    "conservative_diameter_mm": 5.0,
+    "bearing_span_mm": 12.0,
+    "overhang_mm": 24.7,
+    "conservative_core_diameter_mm": 5.0,
     "E_MPa_assumed": 190000.0,
-    "bending_stress_MPa": 146.67719555349075,
-    "deflection_mm": 0.059288466413200465,
-    "scope": "Conditional bending only; alloy/strength, torsion, fatigue, bearing capacities and real load are unverified. Not a150N load rating."
+    "assumed_torque_Nmm": 1350.0,
+    "cases": [
+      {
+        "radial_load_N": 50,
+        "front_bearing_N": 152.91666666666666,
+        "rear_bearing_N": 102.91666666666667,
+        "bending_MPa": 100.63685361586727,
+        "torsion_MPa": 55.003948332559034,
+        "von_mises_MPa": 138.57878373767744,
+        "tip_deflection_mm": 0.06401845714684035,
+        "SMB_static_rating_to_larger_reaction": 5.707630626702997
+      },
+      {
+        "radial_load_N": 100,
+        "front_bearing_N": 305.8333333333333,
+        "rear_bearing_N": 205.83333333333334,
+        "bending_MPa": 201.27370723173453,
+        "torsion_MPa": 55.003948332559034,
+        "von_mises_MPa": 222.68230333665596,
+        "tip_deflection_mm": 0.1280369142936807,
+        "SMB_static_rating_to_larger_reaction": 2.8538153133514985
+      },
+      {
+        "radial_load_N": 150,
+        "front_bearing_N": 458.74999999999994,
+        "rear_bearing_N": 308.75,
+        "bending_MPa": 301.9105608476018,
+        "torsion_MPa": 55.003948332559034,
+        "von_mises_MPa": 316.58535933903505,
+        "tip_deflection_mm": 0.19205537144052104,
+        "SMB_static_rating_to_larger_reaction": 1.9025435422343326
+      }
+    ],
+    "scope": "Conditional elastic beam calculation. Cantilever bending is higher than Q4; no shaft alloy/yield/fatigue rating supplied. Bearing flange capacity, fits, thermal clearance and local boss fatigue not qualified. Static bearing ratios are not system safety factors."
   },
-  "physical_validation": false
+  "physical_validation": false,
+  "manufacturing_release": false
 }
