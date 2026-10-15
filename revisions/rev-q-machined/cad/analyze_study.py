@@ -22,16 +22,16 @@ def bounds(shapes):
  b=Part.makeCompound(shapes).BoundBox;return dict(x_mm=b.XLength,y_mm=b.YLength,z_mm=b.ZLength)
 removed=json.loads((R/'output/build_report.json').read_text())['removed_parts']
 def cx(sh):return sum(s.Volume*s.CenterOfMass.x for s in sh.Solids)/sh.Volume
-def density(n):return .0027 if n in oldcustom+newcustom or n.startswith(('Spacer_88_','Bearing_riser_')) else .00785
-rm=[n for n in removed if old[n]['moving']];add=[n for n in new if n not in old and new[n]['moving']]
+def density(n):return .0027 if n in oldcustom+newcustom or n.startswith(('Spacer_88_','Bearing_riser_')) or (n.startswith('Extension_anchor_') and n.endswith('_spacer')) else .00785
+rm=[n for n in old if old[n]['moving']];add=[n for n in new if new[n]['moving']]
 # These changes retain the1.2kg baseline assumption; no weighing is invented.
 dm=sum(new[n]['shape'].Volume*density(n) for n in add)-sum(old[n]['shape'].Volume*density(n) for n in rm)
 dmoment=(sum(new[n]['shape'].Volume*density(n)*(18-cx(new[n]['shape'])) for n in add)-sum(old[n]['shape'].Volume*density(n)*(18-cx(old[n]['shape'])) for n in rm))/1000*9.80665
 newtarget=P['target_preload_total_Nmm']+dmoment
-out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),scope='Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.',old_custom_pieces=len(oldcustom),new_custom_pieces=3,old_custom_mass_g=sum(old[n]['shape'].Volume*.0027 for n in oldcustom),new_custom_mass_g=sum(new[n]['shape'].Volume*.0027 for n in newcustom),old_custom_bounds=bounds([old[n]['shape'] for n in oldcustom]),new_custom_bounds=bounds([new[n]['shape'] for n in newcustom]),removed_screws_net=14,removed_nuts=18,removed_washers=8,removed_spacers=6,baseline_moving_mass_assumed_kg=1.2,estimated_moving_mass_change_g=dm,estimated_new_moving_mass_kg=1.2+dm/1000,gravity_moment_change_Nmm=dmoment,conditional_spring_torque_Nmm=newtarget,conditional_spring_force_each_N=newtarget/88,physical_validation=False,delivered_price_usd=None)
-prior=read(R/'reference/q1.FCStd')
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),scope='Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.',old_custom_pieces=len(oldcustom),new_custom_pieces=3,old_custom_mass_g=sum(old[n]['shape'].Volume*.0027 for n in oldcustom),new_custom_mass_g=sum(new[n]['shape'].Volume*.0027 for n in newcustom),old_custom_bounds=bounds([old[n]['shape'] for n in oldcustom]),new_custom_bounds=bounds([new[n]['shape'] for n in newcustom]),removed_screws_net=14,removed_nuts=18,removed_washers=8,removed_spacers=5,baseline_moving_mass_assumed_kg=1.2,estimated_moving_mass_change_g=dm,estimated_new_moving_mass_kg=1.2+dm/1000,gravity_moment_change_Nmm=dmoment,conditional_spring_torque_Nmm=newtarget,conditional_spring_force_each_N=newtarget/88,physical_validation=False,delivered_price_usd=None)
+prior=read(R/'reference/q2.FCStd')
 prior_body=prior['Machined_body']['shape'];current_body=new['Machined_body']['shape']
-out['q1_to_q2']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q1.FCStd').read_bytes()).hexdigest(),prior_body_mass_g=prior_body.Volume*.0027,new_body_mass_g=current_body.Volume*.0027,body_mass_removed_g=(prior_body.Volume-current_body.Volume)*.0027,hinge_axis_unchanged=True,stock_parts_unchanged=True,scope='Geometric mass change only; side-wall stiffness/strength not validated.')
+out['q2_to_q3']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q2.FCStd').read_bytes()).hexdigest(),prior_body_mass_g=prior_body.Volume*.0027,new_body_mass_g=current_body.Volume*.0027,body_mass_removed_g=(prior_body.Volume-current_body.Volume)*.0027,hinge_axis_unchanged=True,stock_drivetrain_unchanged=True,rear_spring_forward_shift_mm=25.175,nominal_housing_length_before_mm=242,nominal_housing_length_after_mm=230,custom_mass_removed_g=sum(prior[n]['shape'].Volume*.0027-new[n]['shape'].Volume*.0027 for n in newcustom),scope='Geometric mass change only; side-wall stiffness/strength not validated.')
 # Once the body is supported on a bench and disconnected from fixed bridge/springs,
 # verify a straight upward lift after removing the four lid screws.
 coll=[];cover=new['Machined_cover']['shape']

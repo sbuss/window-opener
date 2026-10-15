@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Machined_','Q_'))
+custom=lambda q:q['name'].startswith(('Machined_','Q_','Extension_anchor_-166_'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -40,7 +40,7 @@ for i,a in enumerate(rigid):
   if v>.05:coll.append(dict(a=a['name'],b=b['name'],volume_mm3=round(v,5)))
 report.update(changed_pair_checks=count,nominal_collisions=coll)
 print('Nominal',coll,flush=True)
-release=[];spring=[]
+release=[];spring=[];motor_clearance=[]
 for t in range(9):
  for a in [q for q in rigid if q['moving']]:
   for b in [q for q in rigid if not q['moving']]:
@@ -50,9 +50,11 @@ for t in range(9):
  for z,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm']):
   aa=V(*P['spring_fixed_xy_mm'],z+off);bb=V(*P['spring_moving_xy_mm'],z+off);bb=S+A.Rotation(V(0,0,1),t).multVec(bb-S)
   sh=spring_shape(tuple(aa),tuple(bb),True)
-  for q in [q for q in rigid if custom(q)]:
+  for q in rigid:
+   if z==-166 and q['name']=='GM37_motor_envelope':motor_clearance.append(sh.distToShape(at(q,t))[0])
    v=ov(sh,at(q,t))
    if v>.05:spring.append(dict(angle=t,spring=z,part=q['name'],volume_mm3=round(v,5)))
+report['rear_spring_motor_clearance_mm']=min(motor_clearance)
 report.update(release_samples=9,release_collisions=release,spring_collisions=spring)
 print('Release',release,flush=True);print('Spring',spring,flush=True)
 # Site batches run independently against the exact same saved native SHA.

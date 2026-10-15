@@ -192,7 +192,7 @@
     "pack_price_usd": 5.49,
     "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
     "link_type": "Exact product",
-    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 21.12 N per spring / 1.858 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
+    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 20.98 N per spring / 1.846 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
   },
   {
     "id": "C01",
@@ -258,19 +258,6 @@
     "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
     "link_type": "Exact product",
     "notes": "Two motor-clamp bolts. Q has 6 mm floor grip + 10 mm integral pedestal; M4x20 gives 4 mm nominal engagement. No loose spacers."
-  },
-  {
-    "id": "B25",
-    "group": "Fasteners",
-    "item": "M4x25 button-head screw",
-    "quantity": 1,
-    "sku": "ISO7380-1 M4x25",
-    "pack_size": "",
-    "packs": "Check seller",
-    "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
-    "link_type": "Size selector",
-    "notes": "Rear moving eye pin. Keep eye free; inner nut locks screw to plate, outer nut uses removable threadlocker. Select steel class10.9 or12.9, head7.6mm OD x2.2mm maximum."
   },
   {
     "id": "B16",
@@ -715,43 +702,30 @@
     "notes": "Finish Q01/Q03 pivot pilots to 8 H7 with suitable alignment/fixturing. A shop can quote finished-reference STEP files instead. Tool selector is not a proven hand-reaming sequence."
   },
   {
-    "id": "V01",
-    "group": "Spacers",
-    "item": "4mm ID /6mm OD /6mm spacer",
-    "quantity": 1,
-    "sku": "1502-0006-0060",
-    "pack_size": 4,
-    "packs": 1,
-    "pack_price_usd": 1.99,
-    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-6mm-length-4-pack/",
-    "link_type": "Exact product",
-    "notes": "Rear moving spring eye offset."
-  },
-  {
     "id": "V02",
     "group": "Spacers",
     "item": "4mm ID /6mm OD /11mm spacer",
-    "quantity": 1,
+    "quantity": 2,
     "sku": "1502-0006-0110",
     "pack_size": 4,
     "packs": 1,
     "pack_price_usd": 2.34,
     "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-11mm-length-4-pack/",
     "link_type": "Exact product",
-    "notes": "Front fixed spring eye offset."
+    "notes": "Two 11 mm fixed-eye spacers: front and rear. Both springs sit on the wheel side of their mounting ears."
   },
   {
     "id": "V03",
     "group": "Spacers",
     "item": "4mm ID /6mm OD /5mm spacer",
-    "quantity": 1,
+    "quantity": 2,
     "sku": "1502-0006-0050",
     "pack_size": 4,
     "packs": 1,
     "pack_price_usd": 1.94,
     "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
     "link_type": "Exact product",
-    "notes": "Front moving spring eye offset."
+    "notes": "Two 5 mm moving-eye spacers: front and rear. Replaces the old rear 6 mm spacer."
   },
   {
     "id": "B20",
@@ -764,20 +738,20 @@
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
     "link_type": "Size and property-class selector",
-    "notes": "Rear fixed and front moving eye pins.Select steel property class10.9 or12.9; head7.6mm OD x2.2mm maximum. Indoor protected service, light corrosion protection."
+    "notes": "Two M4x20 moving spring-eye pins, one at each station. Retain supplier property-class/head-envelope requirements."
   },
   {
     "id": "B30",
     "group": "Fasteners",
     "item": "M4x30 button-head screw",
-    "quantity": 1,
+    "quantity": 2,
     "sku": "ISO7380-1 M4x30",
     "pack_size": "",
     "packs": "Check seller",
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
     "link_type": "Size and property-class selector",
-    "notes": "Front fixed eye pin.Select steel property class10.9 or12.9; head7.6mm OD x2.2mm maximum. Indoor protected service, light corrosion protection."
+    "notes": "Two M4x30 fixed spring-eye pins, one at each station. Replaces the old rear M4x20 fixed pin and M4x25 moving pin arrangement."
   },
   {
     "id": "F40",

@@ -1,10 +1,10 @@
 {
-  "native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64",
+  "native_sha256": "f686c68624b42d858dbb75fcf719abcbc80c67e46c8560e7a8b5333c673d4718",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
   "new_custom_pieces": 3,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 1329.3914942699985,
+  "new_custom_mass_g": 1266.8330832100796,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
@@ -13,27 +13,31 @@
   "new_custom_bounds": {
     "x_mm": 80.29568801169577,
     "y_mm": 89.41620252129869,
-    "z_mm": 245.29568801169574
+    "z_mm": 233.29568801169574
   },
   "removed_screws_net": 14,
   "removed_nuts": 18,
   "removed_washers": 8,
-  "removed_spacers": 6,
+  "removed_spacers": 5,
   "baseline_moving_mass_assumed_kg": 1.2,
-  "estimated_moving_mass_change_g": 664.9766460861383,
-  "estimated_new_moving_mass_kg": 1.8649766460861383,
-  "gravity_moment_change_Nmm": 144.713778897984,
-  "conditional_spring_torque_Nmm": 1858.3137788979839,
-  "conditional_spring_force_each_N": 21.117202032931633,
+  "estimated_moving_mass_change_g": 601.7217494982779,
+  "estimated_new_moving_mass_kg": 1.8017217494982778,
+  "gravity_moment_change_Nmm": 132.71288207538223,
+  "conditional_spring_torque_Nmm": 1846.312882075382,
+  "conditional_spring_force_each_N": 20.98082820540207,
   "physical_validation": false,
   "delivered_price_usd": null,
-  "q1_to_q2": {
-    "prior_native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22",
-    "prior_body_mass_g": 1085.9896037170201,
-    "new_body_mass_g": 1031.4580534842514,
-    "body_mass_removed_g": 54.53155023276856,
+  "q2_to_q3": {
+    "prior_native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64",
+    "prior_body_mass_g": 1031.4580534842514,
+    "new_body_mass_g": 971.4201285214209,
+    "body_mass_removed_g": 60.037924962830616,
     "hinge_axis_unchanged": true,
-    "stock_parts_unchanged": true,
+    "stock_drivetrain_unchanged": true,
+    "rear_spring_forward_shift_mm": 25.175,
+    "nominal_housing_length_before_mm": 242,
+    "nominal_housing_length_after_mm": 230,
+    "custom_mass_removed_g": 62.558411059918996,
     "scope": "Geometric mass change only; side-wall stiffness/strength not validated."
   },
   "bench_cover_lift": {

@@ -1,5 +1,17 @@
 # Model milestones
 
+## Rev Q3 shorter housing / forward rear spring — 2026-10-14
+
+Branch: `codex/compact-rear-spring-q3`; milestone tag: `rev-q3-compact-rear-spring`. Q2 remains at `rev-q2-sidewall-pivots`; its byte-identical native file and mesh are also retained in `revisions/rev-q-machined/reference/`. The working tree was clean before regeneration.
+
+Moves the rear spring eye plane 25.175 mm toward the wheel, using the same stock anchor layout as the front station. Both fixed pins are now M4×30 with 11 mm spacers; both moving pins are M4×20 with 5 mm spacers. Removes the former M4×25 and 6 mm spacer from the BOM. A shallow bridge relief clears the relocated upper washers. The rear body and cover move forward 12 mm: nominal housing length 242→230 mm, with width/height, pivot stations and drivetrain mounts unchanged. The rear wall keeps its nominal 8 mm thickness, gland opening and pin-withdrawal access. Custom aluminum mass falls 62.6 g to approximately 1.267 kg. This does not establish a machining-price saving or structural rating.
+
+Regenerated native FreeCAD, assembly STEP, all six part STEP files, manufacturing manifest/review ZIP, 62-row linked BOM, documents, mesh and synchronized Q2/Q3 comparison. Native Q3 SHA256: `f686c68624b42d858dbb75fcf719abcbc80c67e46c8560e7a8b5333c673d4718`.
+
+Validation: 106 valid native components / 764 matching assembly STEP solids; 1,918 changed-interface checks; nine release/spring poses, 27 combined site poses and 1,001 linkage samples pass. The rear spring envelope has at least 4.54 mm nominal motor clearance across the sampled release poses. Six drivetrain seats, two schematic clamp faces, four pivot lands and sidewall material-continuity checks pass. Six part STEP round trips, pilot-stock volume, sampled bench cover lifting/pivot withdrawal, root export integrity, linked BOM/archive and embedded mesh checks pass. Comparison, cutaway, housing-only and motion controls inspected in the browser. These are digital checks, not measured tolerances or a physical load test.
+
+Physical/release inputs remain unresolved: stock clamp replacement/dimensions/grip, site dimensions/travel, estimated 5 lbf operating effort, short pivot retention, bushing fits, spring curve/preload, local ear/sidewall strength and fatigue, supplier machining acceptance, actual cable-gland/nut/wire/tool access, environmental behavior and protected controls. No supplier upload, purchase, manufacturing release or remote push.
+
 ## Rev Q2 integral side-wall pivots — 2026-10-14
 
 Branch: `codex/sidewall-pivots-q2`; milestone tag: `rev-q2-sidewall-pivots`. Preserves Q1 at `rev-q1-softened-edges`; the working tree was clean before regeneration. A byte-identical Q1 native file and physical mesh snapshot are also retained in `revisions/rev-q-machined/reference/` for direct comparison.

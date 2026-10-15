@@ -3,10 +3,10 @@
   "pass_all": true,
   "html_scripts_checked": 4,
   "local_links_checked": 27,
-  "bom_rows": 64,
+  "bom_rows": 62,
   "viewer_mesh_matches": true,
   "archive_matches": true,
   "prior_models_preserved": true,
-  "native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64",
+  "native_sha256": "f686c68624b42d858dbb75fcf719abcbc80c67e46c8560e7a8b5333c673d4718",
   "manufacturing_release": false
 }

@@ -9,7 +9,11 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q2 — integral side-wall pivot supports',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q3 — shorter enclosure with forward rear spring',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P['spring_eye_plane_offsets_mm']=[19.675,19.675]
+P['body_rear_z_mm']=-178
+P['body_length_mm']=230
+P['rear_spring_forward_shift_mm']=25.175
 P['baseline_P_preload_reference_Nmm']=P['target_preload_total_Nmm']
 P['preload_note']='Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.'
 CY=P['roller_center_y_mm'];F=CY-27;S=V(18,-54,0);T=3.175
@@ -30,8 +34,13 @@ for o in src.Objects:
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  old[n]=sh
  if n.startswith(remove):removed.append(n);continue
+ if n.startswith('Extension_anchor_-166_') or n=='Extension_spring_-166':continue
  q=meta[n];add(n,sh,o.Role,o.SpringMoving,q['color'],q['sku'],q['note'])
 A.closeDocument(src.Name)
+for n,sh in old.items():
+ if not (n.startswith('Extension_anchor_-54_') or n=='Extension_spring_-54'):continue
+ q=meta[n];shifted=sh.copy();shifted.translate(V(0,0,-112))
+ add(n.replace('-54','-166'),shifted,q['group'],q['spring_moving'],q['color'],q['sku'],'Q3 rear spring/anchor uses the front assembly on the wheel side of the ear; '+q['note'])
 def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
 def poly(ps):return Part.Face(Part.makePolygon([V(x,y,0) for x,y in ps+[ps[0]]]))
 def rounded(x,y,w,h,r):
@@ -47,8 +56,8 @@ def rounded(x,y,w,h,r):
 def xzface(face,y):
  s=face.copy();s.Placement=A.Placement(V(0,y,0),A.Rotation(V(1,0,0),90));return s
 # Top-open tub: one pocket, generous 12mm inside plan radii, 8mm walls/floor.
-# x=-41..36; z=-190..52. Front roof drops away from the existing pulley.
-outer=rounded(-41,-190,77,242,20);inner=rounded(-33,-182,61,226,12)
+# x=-41..36; z=-178..52; rear shortened12mm. Front roof drops away from the existing pulley.
+outer=rounded(-41,-178,77,230,20);inner=rounded(-33,-170,61,214,12)
 blank=xzface(outer,F-8).extrude(V(0,-58-(F-8),0))
 # Round only the exposed underside perimeter; floor and cover seating remain flat.
 bottom_edges=[e for e in blank.Edges if e.BoundBox.YLength<1e-6 and abs(e.BoundBox.YMin-(F-8))<1e-6]
@@ -109,10 +118,10 @@ for z in (-160,-48):
   clearance=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),10).extrude(V(0,0,13));clearance.translate(V(0,0,zz));body=body.cut(clearance)
  arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),6.5).extrude(V(0,0,T));arc.translate(V(0,0,z));body=body.cut(arc)
 # Rear gland and outside-access drive mounting screws; bearing insertion is shortened.
-body=body.cut(cyl(6.25,20,(-18,-108,-195)))
+body=body.cut(cyl(6.25,20,(-18,-108,-183)))
 body=body.cut(cyl(6.25,20,(0,CY,40))) # front shaft-tip/service clearance
-body=body.cut(cyl(6,34,(18,-54,-198))) # rear pivot-head withdrawal notch
-body=body.cut(cyl(4.5,65,(-26,-110,-180),(0,1,0))) # rear spring-pin end clearance, open to top pocket
+body=body.cut(cyl(6,22,(18,-54,-186))) # rear pivot-head withdrawal notch
+# Rear anchor now points forward; no rear-wall spring-pin clearance hole is needed.
 # Four cover screws into substantial integral rim bosses, not captured edge nuts.
 cover_xy=[(-36,-125),(31,-125),(-36,35),(31,35)] # x,z stations
 thread_specs=[]
@@ -125,7 +134,7 @@ body=body.removeSplitter()
 # Its underside follows the rim; extra straight material at the ramp is removed below.
 cover=xzface(outer,-58).extrude(V(0,3,0))
 # build the descending ramp/nose as one connected solid via cross-section sweep
-section=poly([(-190,-58),(-38,-58),(-18,-75),(52,-75),(52,-72),(-18,-72),(-38,-55),(-190,-55)]).extrude(V(0,0,77))
+section=poly([(-178,-58),(-38,-58),(-18,-75),(52,-75),(52,-72),(-18,-72),(-38,-55),(-178,-55)]).extrude(V(0,0,77))
 section.Placement=A.Placement(V(36,0,0),side_rot)
 cover=section.common(xzface(outer,-130).extrude(V(0,100,0)))
 # Break the exposed upper outside rim, keeping the cover underside flat.
@@ -139,7 +148,7 @@ cover_edges=[e for e in cover.Edges if exterior_top_edge(e)]
 assert cover_edges
 cover=cover.makeFillet(P['cover_outer_radius_mm'],cover_edges)
 # Wheel mouth and openings for the stationary bridge / pivot ends / spring tops.
-cutouts=[(-28,-17,56,34,6),(-36,-178,68,40,3),(-36,-60,68,32,3),(12,-192,12,20,3),(12,-112,12,58,3)]
+cutouts=[(-28,-17,56,34,6),(-36,-170,68,32,3),(-36,-60,68,32,3),(12,-180,12,12,3),(12,-112,12,58,3)]
 for x,z,w,l,rad in cutouts:cover=cover.cut(xzface(rounded(x,z,w,l,rad),-135).extrude(V(0,120,0)))
 for x,z in cover_xy:
  yy=top(z);cover=cover.cut(cyl(2.4,12,(x,yy-2,z),(0,1,0)))
@@ -160,7 +169,7 @@ for z in (-166,-54):
 # Local underside pockets retain the original pivot/spring clearance datums.
 for z in (-160,-48):
  relief=xzface(rounded(6,z-1,26,14,3),-45).extrude(V(0,6.825,0));yoke=yoke.cut(relief)
-for z in (-178,-40):
+for z in (-154,-40):
  relief=xzface(rounded(-32,z,13,20,3),-45).extrude(V(0,4,0));yoke=yoke.cut(relief)
 yoke=yoke.removeSplitter()
 # Store finished pivot bores in assembly. Quote solids have7.8mm finishing pilots.

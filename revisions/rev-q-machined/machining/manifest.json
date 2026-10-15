@@ -9,10 +9,10 @@
       "dimensions_mm": [
         80.29568801169577,
         84.00000000000004,
-        245.29568801169574
+        233.29568801169574
       ],
-      "volume_mm3": 382037.26137785654,
-      "mass_g": 1031.5006057202127,
+      "volume_mm3": 359800.9929440193,
+      "mass_g": 971.4626809488523,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     },
@@ -24,11 +24,11 @@
       "finished_reference": "Q02_cover_finished_reference.step",
       "dimensions_mm": [
         80.29568801169577,
-        20.000000000000014,
-        245.29568801169574
+        20.000000000000007,
+        233.29568801169574
       ],
-      "volume_mm3": 31960.194804464678,
-      "mass_g": 86.29252597205463,
+      "volume_mm3": 30965.821537554308,
+      "mass_g": 83.60771815139664,
       "secondary_operation": "None specified; verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
@@ -43,8 +43,8 @@
         53.175000000000004,
         148.82392200292395
       ],
-      "volume_mm3": 78401.28380465334,
-      "mass_g": 211.68346627256403,
+      "volume_mm3": 78462.14370227251,
+      "mass_g": 211.8477879961358,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     }

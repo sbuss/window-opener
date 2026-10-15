@@ -1,4 +1,4 @@
-# Rev Q2 machining comparison — not an order release
+# Rev Q3 machining comparison — not an order release
 
 This study compares a machined housing with the preserved Rev P3 flat-panel design. No supplier upload, quote, order, tolerance approval or physical test has occurred. Units are millimeters. Material is 6061-T6 aluminum, uncoated for the dimensional study.
 
@@ -29,6 +29,8 @@ The motor and roller bearings remain purchased clamping/bearing blocks. This avo
 The bridge uses 22 mm underside counterbores and a conservative 17 mm diameter × 7 mm head envelope. [Atlanta Rod's hex-bolt dimensions](https://atlrod.com/references/technical-information/finished-hex-bolt-dimensions/) list a 3/8-inch head up to 0.650 inch across corners and 0.268 inch high (16.51 × 6.807 mm). This corrects the earlier simplified 14 × 5 mm head. The recess is open at the front edge; actual socket and installation access still require review. The counterbores preserve the previous 3.175 mm pipe-clamp bolt grip. They do not validate the old clamp choice. CADDY 454005 is discontinued; its modeled mounting boss remains a placeholder pending a purchasable stock fitting with a documented connection. A change to M8/M10 hardware requires revising the bridge holes and bolt stack.
 
 Q2 changes the load path from broad transverse webs to localized right-wall ears and left-wall spring tabs. Pivot locations, bushing/stop/anchor hardware and adjustment range are retained. Digital material-continuity checks do not qualify bending stiffness or strength of these ears, the wall, or their roots. Review local wall bending and out-of-plane ear loading before manufacture; no FEA or physical load test has been performed.
+
+Q3 shortens the body/cover rear by12 mm (nominal length230 mm). The rear spring shifts25.175 mm toward the wheel and uses the same stock anchor layout as the front: fixed M4×30/11 mm spacer, moving M4×20/5 mm spacer, with existing nuts/washers. A local bridge underside pocket clears the upper washers. Pivot axis, spring X/Y geometry and spring operating length are retained. The rear wall stays8 mm nominal; actual gland nut, cable bend and tool access are still unmodeled. Confirm those physical envelopes before ordering.
 
 ## Assembly and service
 

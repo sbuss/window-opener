@@ -4,13 +4,17 @@ import json,csv,math,html,zipfile,hashlib
 R=Path(__file__).resolve().parent;PR=R.parents[1]
 M=json.loads((R/'output/comparison_metrics.json').read_text())
 rows=json.loads((PR/'revisions/rev-p-value/research/bom.json').read_text())
-removed={'D09','D10','F16','F18','F25','F31'}
+removed={'D09','D10','F16','F18','F25','F31','V01','B25'}
 rows=[r for r in rows if r['id'] not in removed and r['group']!='SendCutSend']
 by={r['id']:r for r in rows}
 def note(k,text):by[k]['notes']=text
-for k,n in [('F20',2),('F30',10),('F32',8)]:
+for k,n in [('F20',2),('F30',10),('F32',8),('V02',2),('V03',2),('B30',2)]:
  by[k]['quantity']=n
  if isinstance(by[k]['pack_size'],int):by[k]['packs']=math.ceil(n/by[k]['pack_size'])
+note('V02','Two 11 mm fixed-eye spacers: front and rear. Both springs sit on the wheel side of their mounting ears.')
+note('V03','Two 5 mm moving-eye spacers: front and rear. Replaces the old rear 6 mm spacer.')
+note('B20','Two M4x20 moving spring-eye pins, one at each station. Retain supplier property-class/head-envelope requirements.')
+note('B30','Two M4x30 fixed spring-eye pins, one at each station. Replaces the old rear M4x20 fixed pin and M4x25 moving pin arrangement.')
 note('D05','Stock bearing post retained. 24 mm shaft height plus 3 mm integral machined pedestal; no separate riser. Bearings are carbon steel; inspect for humidity corrosion.')
 note('F12','Four bearing bolts. Q has 5 mm counterbored floor grip + 3 mm integral pedestal; M4x12 gives 4 mm nominal engagement, replacing the marginal P3 bottoming reserve. Verify purchased tolerances/runout.')
 note('F20','Two motor-clamp bolts. Q has 6 mm floor grip + 10 mm integral pedestal; M4x20 gives 4 mm nominal engagement. No loose spacers.')
@@ -28,12 +32,12 @@ assert len({r['id'] for r in rows})==len(rows) and all(r['url'].startswith('http
 (R/'output/bom.json').write_text(json.dumps(rows,indent=2)+'\n')
 with (R/'output/bom.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=list(rows[0]));w.writeheader();w.writerows(rows)
-intro='Rev Q2 machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.'
-md=['# Rev Q2 parts list','',intro,'','| ID | Qty | Part / purchase link | SKU | Fit / purchase notes |','|---|---:|---|---|---|']
+intro='Rev Q3 machining study; not an order-ready list. All retained prices and availability observations are inherited from the P3 audit unless explicitly dated otherwise. An exact product link is not a dimensional or stock guarantee. C01/C02, pivot retention, spring calibration, controls and field-limit mounting remain on hold. No delivered project total or CNC quote is available.'
+md=['# Rev Q3 parts list','',intro,'','| ID | Qty | Part / purchase link | SKU | Fit / purchase notes |','|---|---:|---|---|---|']
 for r in rows:md.append(f"| {r['id']} | {r['quantity']} | [{r['item']}]({r['url']}) | {r['sku']} | {r['notes'].replace('|','/')} |")
 (R/'PARTS_LIST.md').write_text('\n'.join(md)+'\n')
 table=''.join('<tr>'+''.join('<td>'+x+'</td>' for x in [html.escape(r['id']),str(r['quantity']),f'<a href="{html.escape(r["url"])}">{html.escape(r["item"])}</a>',html.escape(r['sku']),html.escape(r['notes'])])+'</tr>' for r in rows)
-(R/'output/parts_list.html').write_text('<!doctype html><meta charset="utf-8"><title>Rev Q2 parts</title><style>body{font:16px system-ui;max-width:1400px;margin:40px auto;background:#f7f6f0;color:#21343e}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccc;vertical-align:top}a{color:#266173}</style><h1>Rev Q2 parts list</h1><p>'+intro+'</p><p><a href="comparison.html">Back to comparison</a> · <a href="bom.csv">CSV</a></p><table><thead><tr><th>ID</th><th>Qty</th><th>Part</th><th>SKU</th><th>Notes</th></tr></thead><tbody>'+table+'</tbody></table>')
+(R/'output/parts_list.html').write_text('<!doctype html><meta charset="utf-8"><title>Rev Q3 parts</title><style>body{font:16px system-ui;max-width:1400px;margin:40px auto;background:#f7f6f0;color:#21343e}td,th{padding:12px;text-align:left;border-bottom:1px solid #ccc;vertical-align:top}a{color:#266173}</style><h1>Rev Q3 parts list</h1><p>'+intro+'</p><p><a href="comparison.html">Back to comparison</a> · <a href="bom.csv">CSV</a></p><table><thead><tr><th>ID</th><th>Qty</th><th>Part</th><th>SKU</th><th>Notes</th></tr></thead><tbody>'+table+'</tbody></table>')
 changes='''# Changes from the preserved Rev P3 parts list
 
 Eleven custom flat structural/enclosure pieces become three machined parts: Q01 tub, Q02 service cover and Q03 fixed bridge. The optional old fit coupon is not included in either installed-piece count.
@@ -45,37 +49,39 @@ Eleven custom flat structural/enclosure pieces become three machined parts: Q01 
 - Add F40: four M4×10 flat-head cover screws, into tapped body bosses.
 - Keep the stock motor clamp, bearing posts, coupling, shaft, wheel/hub, pivot bushings and candidate springs. Pipe clamps remain stock candidates, not newly fabricated clamps.
 
-Net reduction: 14 assembly screws, 18 nuts, eight washers and six separate spacers. Manufacturer-supplied screws internal to purchased components are unchanged. This is a part-count comparison, not a strength or price claim.
+Q3 also removes B25 and V01; B30, V02 and V03 become quantity two. Both spring stations now use the front-style anchor stack. Net reduction from P3: 14 assembly screws, 18 nuts, eight washers and five separate spacers. Manufacturer-supplied screws internal to purchased components are unchanged. This is a part-count comparison, not a strength or price claim.
 
 The full Q list is in [PARTS_LIST.md](PARTS_LIST.md), [browser table](output/parts_list.html), [CSV](output/bom.csv) and [JSON](output/bom.json). The inherited open purchasing/fit issues are carried forward explicitly. The new body also changes the cable-gland wall from 3.175 to 8 mm; that stack must be checked.
 '''
 (R/'PARTS_CHANGES.md').write_text(changes)
 old=M['old_custom_mass_g'];new=M['new_custom_mass_g'];ob=M['old_custom_bounds'];nb=M['new_custom_bounds']
 size=lambda d:' × '.join(f'{d[k]:.1f}' for k in ('x_mm','y_mm','z_mm'))
-readme=f'''# Rev Q2 — machined housing comparison
+readme=f'''# Rev Q3 — machined housing comparison
 
-The moving body combines the tray, side walls, compact pivot supports and motor/bearing pedestals into one 6061 part. A separate fixed bridge attaches to stock pipe clamps; a stepped cover closes the top with four screws. The purchased motor clamp and bearing posts remain. Rev P3 is preserved unchanged. Q2 retains Q1’s 2 mm radius around the body’s outside bottom perimeter, the 0.5 mm radius on the cover’s exposed upper perimeter, and 1 mm radii on the bridge perimeter. Internal floor junctions and functional seating faces remain flat; the original Q milestone is preserved as `rev-q-machined-study`.
+The moving body combines the tray, side walls, compact pivot supports and motor/bearing pedestals into one 6061 part. A separate fixed bridge attaches to stock pipe clamps; a stepped cover closes the top with four screws. The purchased motor clamp and bearing posts remain. Rev P3 is preserved unchanged. Q3 retains Q1’s 2 mm radius around the body’s outside bottom perimeter, the 0.5 mm radius on the cover’s exposed upper perimeter, and 1 mm radii on the bridge perimeter. Internal floor junctions and functional seating faces remain flat; the original Q milestone is preserved as `rev-q-machined-study`.
 
-[Interactive Q1/Q2 comparison](http://127.0.0.1:8775/output/comparison.html) · [new model only](http://127.0.0.1:8775/output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [assembly STEP](cad/transom_machined_rev_q.step) · [parts list](PARTS_LIST.md) · [machining notes](MANUFACTURING.md)
+[Interactive Q2/Q3 comparison](http://127.0.0.1:8775/output/comparison.html) · [new model only](http://127.0.0.1:8775/output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [assembly STEP](cad/transom_machined_rev_q.step) · [parts list](PARTS_LIST.md) · [machining notes](MANUFACTURING.md)
 
 | Comparison | P3 flat panels | Q machined |
 |---|---:|---:|
 | Custom installed pieces | 11 | 3 |
 | Calculated custom-part mass | {old/1000:.3f} kg | {new/1000:.3f} kg |
 | Custom-part envelope, X × Y × Z | {size(ob)} mm | {size(nb)} mm |
-| Modeled component groups | 159 | 105 |
+| Modeled component groups | 159 | 106 |
 
-Q eliminates 14 net assembly screws, 18 nuts, eight washers and six loose spacers. The reported CAD bounds are {nb['x_mm']-ob['x_mm']:.1f} mm wider, {ob['y_mm']-nb['y_mm']:.1f} mm shallower and {ob['z_mm']-nb['z_mm']:.1f} mm shorter than P3; it is not uniformly smaller. Curved-face bounding boxes can be conservative. These dimensions exclude retained projecting hardware and are not an installed swept envelope.
+Q3 eliminates 14 net assembly screws, 18 nuts, eight washers and five net loose spacers versus P3. Six drivetrain spacers remain integrated into the body; the revised rear spring adds one anchor spacer. The reported CAD bounds are {nb['x_mm']-ob['x_mm']:.1f} mm wider, {ob['y_mm']-nb['y_mm']:.1f} mm shallower and {ob['z_mm']-nb['z_mm']:.1f} mm shorter than P3; it is not uniformly smaller. Curved-face bounding boxes can be conservative. These dimensions exclude retained projecting hardware and are not an installed swept envelope.
 
-## Side-wall revision
+## Shorter housing revision
 
-Q2 removes both broad internal moving uprights. Compact pivot/stop ears grow from the right wall with radiused roots; separate low left-wall tabs retain the spring-anchor adjustment slots. The hinge axis, bushings, fixed bridge, spring endpoints, motor and axle mounts remain in the same positions. The spring slots now have closed upper ends. The virtual section is a viewing aid; the actual left wall and spring tabs are present in the machined body.
+Q3 moves the rear spring eye plane 25.175 mm toward the wheel, from Z=-171.5 to -146.325 mm. Both stations now use the front-style stock anchor stack: M4×30 fixed pin with 11 mm spacer and M4×20 moving pin with 5 mm spacer. The rear spring stays at the same X/Y coordinates and operating length. A shallow underside pocket in the bridge clears its upper washers.
 
-Compared with Q1, the body loses {M['q1_to_q2']['body_mass_removed_g']:.1f} g of aluminum. The load path now uses the enclosure side wall between each pivot ear and the floor. Saved checks confirm continuous CAD material there and clear central openings; they do not establish wall stiffness, stress concentration, fatigue life or a load rating. The thin local bushing lands remain a supplier/structural review item. Preserve Q1 at `rev-q1-softened-edges`; the comparison's left model uses its unchanged physical geometry and native file, with a matching virtual wall section to keep spring anchors visible.
+The rear of the body and cover moves 12 mm toward the wheel: nominal housing length 242 → 230 mm (9.53 → 9.06 inches). Width and height, pivot stations, drivetrain mounts and side-wall supports are unchanged. The rear wall retains 8 mm nominal thickness, a cable-gland opening and pivot-pin withdrawal access. Actual gland/nut/cable/tool clearance still needs qualification; this is not a demonstrated wire-installation sequence.
+
+Compared with Q2, the custom aluminum loses {M['q2_to_q3']['custom_mass_removed_g']:.1f} g. The spring's force curve and physical installation remain unverified. Q2 is preserved at `rev-q2-sidewall-pivots`; the comparison uses its unchanged model. The housing-only view hides purchased hardware for inspection, and the section view removes near-wall skin while retaining the spring tabs.
 
 ## Recommendation and cost
 
-The machined version is useful if fewer joints, a unified appearance and easier bench assembly justify its mass and machining cost. Keep P3 as the lighter baseline. This first machined version is **not a demonstrated value-engineering saving**: roughly 0.82 kg more custom aluminum remains in the mechanism, and a large fraction of each bounding billet must be removed. Deep pockets, several machining directions, bore finishing and thin-cover workholding are likely price drivers. That is a manufacturing inference, not a vendor quote. There is no defensible delivered total yet, and no supplier upload or order was performed.
+The machined version is useful if fewer joints, a unified appearance and easier bench assembly justify its mass and machining cost. Keep P3 as the lighter baseline. This first machined version is **not a demonstrated value-engineering saving**: roughly 0.75 kg more custom aluminum remains in the mechanism, and a large fraction of each bounding billet must be removed. Deep pockets, several machining directions, bore finishing and thin-cover workholding are likely price drivers. That is a manufacturing inference, not a vendor quote. There is no defensible delivered total yet, and no supplier upload or order was performed.
 
 The one newly linked fastener candidate is a $6/100-pack M4×10 DIN7991 screw; this does not establish net fastener-pack savings. Retained stock prices/availability come from the prior audit. Compare actual three-part CNC quotes including finishing and freight against the retained flat-part package before choosing fabrication. A machined body with a formed sheet cover could reduce machining effort, but is not the design delivered here.
 
@@ -93,7 +99,7 @@ Saved reports: [CAD/STEP and motion](output/verification.json), [mounting-seat c
 
 Open release conditions include the discontinued/undimensioned pipe-clamp connection, inherited short pivot-thread retention stack, CNC supplier/tooling approval, finished bushing fits, cover screw corrosion finish, cable-gland and wire access, actual site/load/travel, spring calibration, heat/dust performance and protected end-limit/jam/runtime controls. Q resolves the former marginal bearing-bolt insertion by changing the floor grip to give 4 mm nominal engagement; it does not resolve those unrelated issues. No FEA, environmental test, working controls or physical proof is claimed.
 
-See [MANUFACTURING.md](MANUFACTURING.md) before using the individual STEP files. The three-part archive is a **machining review package**, not an approved production order. Previous CAD milestones are retained in Git; this comparison is on `codex/sidewall-pivots-q2`.
+See [MANUFACTURING.md](MANUFACTURING.md) before using the individual STEP files. The three-part archive is a **machining review package**, not an approved production order. Previous CAD milestones are retained in Git; this comparison is on `codex/compact-rear-spring-q3`.
 '''
 (R/'README.md').write_text(readme)
 with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip','w',zipfile.ZIP_DEFLATED) as z:

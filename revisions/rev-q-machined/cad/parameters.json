@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q2 \u2014 integral side-wall pivot supports",
+  "revision": "Q3 \u2014 shorter enclosure with forward rear spring",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -72,7 +72,7 @@
     -95
   ],
   "spring_eye_plane_offsets_mm": [
-    -5.5,
+    19.675,
     19.675
   ],
   "cover_thickness_mm": 3,
@@ -81,6 +81,9 @@
   "body_bottom_radius_mm": 2,
   "cover_outer_radius_mm": 0.5,
   "bridge_outer_radius_mm": 1,
+  "body_rear_z_mm": -178,
+  "body_length_mm": 230,
+  "rear_spring_forward_shift_mm": 25.175,
   "baseline_P_preload_reference_Nmm": 1713.6,
   "preload_note": "Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json."
 }
