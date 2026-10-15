@@ -11,8 +11,8 @@
         81.00000000000004,
         195.3013348099414
       ],
-      "volume_mm3": 212576.35854252486,
-      "mass_g": 573.9561680648171,
+      "volume_mm3": 210311.91573177848,
+      "mass_g": 567.8421724758019,
       "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md",
       "status": "STUDY / supplier review required"
     },
@@ -39,12 +39,12 @@
       "quote_step": "Q03_front_drop.step",
       "finished_reference": "Q03_front_drop_finished_reference.step",
       "dimensions_mm": [
-        57.0,
+        57.12358830043859,
         47.0,
         41.525
       ],
-      "volume_mm3": 16281.596691676446,
-      "mass_g": 43.960311067526405,
+      "volume_mm3": 15267.846288659166,
+      "mass_g": 41.22318497937975,
       "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     },
@@ -55,12 +55,12 @@
       "quote_step": "Q06_rear_drop.step",
       "finished_reference": "Q06_rear_drop_finished_reference.step",
       "dimensions_mm": [
-        56.0,
+        57.1235883004386,
         51.09999999999997,
         29.0
       ],
-      "volume_mm3": 9864.633146006068,
-      "mass_g": 26.634509494216385,
+      "volume_mm3": 8408.722402615376,
+      "mass_g": 22.703550487061516,
       "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     },
@@ -78,11 +78,7 @@
       "volume_mm3": 4769.500892980019,
       "mass_g": 12.877652411046052,
       "secondary_operation": "Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap",
-      "status": "STUDY / supplier review required",
-      "flat_cut_dxf": "Q05_keeper_4mm_6061.dxf",
-      "flat_material_thickness_mm": 4,
-      "flat_units": "mm",
-      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;plain upperjaw now enterslowergap;fitprovisional"
+      "status": "STUDY / supplier review required"
     },
     {
       "id": "Q04_axle",
@@ -97,7 +93,7 @@
       ],
       "volume_mm3": 1653.6121216256834,
       "mass_g": 12.898174548680329,
-      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ11_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ12_INTERFACE_CONTROL.md",
       "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
@@ -201,7 +197,7 @@
       "thread": "M5x0.8",
       "thread_depth_mm": 7,
       "modeled_depth_mm": 7,
-      "note": "6mm engagement; matched shoulder register and runout relief per Q11_INTERFACE_CONTROL.md."
+      "note": "6mm engagement; matched shoulder register and runout relief per Q12_INTERFACE_CONTROL.md."
     },
     {
       "part": "Q06_rear_drop",
@@ -216,7 +212,7 @@
       "thread": "M5x0.8",
       "thread_depth_mm": 7,
       "modeled_depth_mm": 7,
-      "note": "6mm engagement; matched shoulder register and runout relief per Q11_INTERFACE_CONTROL.md."
+      "note": "6mm engagement; matched shoulder register and runout relief per Q12_INTERFACE_CONTROL.md."
     }
   ],
   "units": "mm",

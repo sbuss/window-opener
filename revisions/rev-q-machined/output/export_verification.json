@@ -1,8 +1,8 @@
 {
   "scope": "File/solid and DXF/STEP integrity only; not physical fit or manufacturing acceptance.",
-  "native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02",
-  "native_components": 99,
-  "assembly_solids": 749,
+  "native_sha256": "71744412534e59fca07f261eca0aeff9230bf0ba989dc82a2ccb46c70d612934",
+  "native_components": 83,
+  "assembly_solids": 813,
   "valid_custom_pairs": [
     "Q01_body",
     "Q02_cover",

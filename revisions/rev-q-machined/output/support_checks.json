@@ -1,5 +1,5 @@
 {
-  "native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02",
+  "native_sha256": "71744412534e59fca07f261eca0aeff9230bf0ba989dc82a2ccb46c70d612934",
   "pass_all": true,
   "front_capture": [
     {
@@ -64,23 +64,13 @@
     },
     {
       "station_z_mm": -143.5,
-      "path": "double_cheek_to_floor",
-      "continuous_material_mm3": 47.99999999999999
-    },
-    {
-      "station_z_mm": -143.5,
-      "path": "double_cheek_to_floor",
-      "continuous_material_mm3": 47.99999999999999
+      "path": "single_holed_plate_to_floor",
+      "continuous_material_mm3": 31.999999999999996
     },
     {
       "station_z_mm": -26.5,
-      "path": "double_cheek_to_floor",
-      "continuous_material_mm3": 47.99999999999999
-    },
-    {
-      "station_z_mm": -26.5,
-      "path": "double_cheek_to_floor",
-      "continuous_material_mm3": 47.99999999999999
+      "path": "single_holed_plate_to_floor",
+      "continuous_material_mm3": 31.999999999999996
     }
   ],
   "pivot_seats": [

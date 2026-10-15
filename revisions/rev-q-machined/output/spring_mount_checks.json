@@ -1,81 +1,100 @@
 {
-  "native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02",
+  "native_sha256": "71744412534e59fca07f261eca0aeff9230bf0ba989dc82a2ccb46c70d612934",
   "pass_geometry": true,
   "physical_validation": false,
-  "forks": [
+  "holes": [
     {
       "station": -151.5,
       "end": 0,
       "parent": "Machined_rear_drop",
-      "eye_z_mm": -143.5,
-      "two_supported_pin_sections": true,
-      "eye_to_washer_nominal_clearance_mm": 0.4,
-      "pin_capture_free_play_mm": 0.2,
-      "tip_beyond_locknut_mm": 3
+      "hole_center_mm": [
+        -22.0,
+        -39.52103901827928,
+        -143.5
+      ],
+      "hole_diameter_mm": 4.5,
+      "local_plate_thickness_mm": 1,
+      "edge_ligament_nominal_mm": 2.25,
+      "root_continuous": true
     },
     {
       "station": -151.5,
       "end": 1,
       "parent": "Machined_body",
-      "eye_z_mm": -143.5,
-      "two_supported_pin_sections": true,
-      "eye_to_washer_nominal_clearance_mm": 0.4,
-      "pin_capture_free_play_mm": 0.2,
-      "tip_beyond_locknut_mm": 3
+      "hole_center_mm": [
+        -29.0,
+        -107.5,
+        -143.5
+      ],
+      "hole_diameter_mm": 4.5,
+      "local_plate_thickness_mm": 1,
+      "edge_ligament_nominal_mm": 2.25,
+      "root_continuous": true
     },
     {
       "station": -54,
       "end": 0,
       "parent": "Machined_front_drop",
-      "eye_z_mm": -26.5,
-      "two_supported_pin_sections": true,
-      "eye_to_washer_nominal_clearance_mm": 0.4,
-      "pin_capture_free_play_mm": 0.2,
-      "tip_beyond_locknut_mm": 3
+      "hole_center_mm": [
+        -22.0,
+        -39.52103901827928,
+        -26.5
+      ],
+      "hole_diameter_mm": 4.5,
+      "local_plate_thickness_mm": 1,
+      "edge_ligament_nominal_mm": 2.25,
+      "root_continuous": true
     },
     {
       "station": -54,
       "end": 1,
       "parent": "Machined_body",
-      "eye_z_mm": -26.5,
-      "two_supported_pin_sections": true,
-      "eye_to_washer_nominal_clearance_mm": 0.4,
-      "pin_capture_free_play_mm": 0.2,
-      "tip_beyond_locknut_mm": 3
+      "hole_center_mm": [
+        -29.0,
+        -107.5,
+        -26.5
+      ],
+      "hole_diameter_mm": 4.5,
+      "local_plate_thickness_mm": 1,
+      "edge_ligament_nominal_mm": 2.25,
+      "root_continuous": true
     }
   ],
-  "eye_side_freedom_band_mm": [
-    0.44999999999999973,
-    1.15
+  "removed_spring_fasteners": 16,
+  "added_spring_fasteners": 0,
+  "insertion_gauge": {
+    "finished_plate_band_mm": [
+      0.95,
+      1.05
+    ],
+    "required_hook_throat_min_mm": 1.25,
+    "minimum_insertion_clearance_mm": 0.19999999999999996,
+    "required_eye_ID_min_mm": 7.4,
+    "ligament_diagonal_max_mm": 2.4079296086057003,
+    "relative_loop_plane_error_max_deg": 10,
+    "catalog_loop_position": "180deg coplanar hooks specified by AUS series",
+    "scope": "Geometric throat/ligament fit. Bench assembly inspection remains required;final dimensional/assembly inspection still required."
+  },
+  "spring_overall_length_range_mm": [
+    64.85865497540189,
+    71.97102645363825
   ],
-  "minimum_pin_tip_beyond_nut_mm": 2.4499999999999993,
-  "removed_cantilever_spacers": true,
-  "spring_length_range_mm": [
-    55.83242999523143,
-    62.6919515203228
+  "spring_force_reference_range_N": [
+    20.051481875893852,
+    27.021605924565478
   ],
   "spring_lever_range_mm": [
-    38.67523952819711,
-    39.794209961899554
+    39.82031883232892,
+    41.56239761951243
   ],
-  "nominal_spring_force_each_N": 22.313062773088102,
-  "old_fixed_tab_out_of_plane_moment_Nmm": 395.8521202719484,
-  "new_simple_pin_bending_bound_Nmm": 53.55135065541145,
-  "fixed_foot_moment_from_axial_offset_Nmm": {
-    "front": 100.40878247889646,
-    "rear": 256.6002218905132
+  "strength_screen": {
+    "load_N": 81.703,
+    "net_tension_MPa": 13.437993421052632,
+    "edge_shear_MPa": 20.000734394124848,
+    "bearing_MPa": 74.78535469107553,
+    "weak_bending_MPa": 13.168522863777927,
+    "K2_combined_MPa": 53.21303256966112,
+    "scope": "Gross-section static screen;not FEA,fatigue,wear or old-clamp grip qualification."
   },
-  "spring_plane_shift_sensitivity_mm": 0.6,
-  "one_cheek_gross_screen": {
-    "load_N": 78.45,
-    "root_arm_mm": 20,
-    "out_of_plane_deg": 2,
-    "K_assumed": 2,
-    "axial_MPa": 3.486666666666667,
-    "strong_bending_MPa": 2.5948917418902653,
-    "weak_bending_MPa": 3.0420727959013347,
-    "combined_K2_MPa": 18.247262408916534,
-    "scope": "Conservative gross section screen;omits root fillets,bolt preload,3D body stress,fatigue and material certification. No assembly strength rating."
-  },
-  "scope": "Solid support and ideal moment arithmetic only. Old-tab moment is not an old bolt deflection calculation:its spacers also carry load. New pin bound is a simple beam,not fatigue or complete-frame FEA. Stock clamp still carries roll/axial reactions;actual grip,preload,wear,free motion and hot qualification remain physical acceptance."
+  "scope": "Direct hook holes front/rear and floor. All spring pins,washers,nuts removed. Require rounded R0.2 edges,free rocking,positive spring tension and purchased-spring acceptance."
 }

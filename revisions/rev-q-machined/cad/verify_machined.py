@@ -29,10 +29,11 @@ def spring_overlap(a,b):
  # OCCT common(compound,solid) can miss overlapping torus/link constituents.
  # Sum nonnegative component intersections;duplicates are acceptable for collision detection.
  return sum(ov(sol,b) for sol in a.Solids)
-# Regression witness:a shifted spring eye must collide with its nominal washer.
-witness=spring_shape((-21,-45,-142.9),(-26,-102,-142.9),True)
-washer=next(q['shape'] for q in Q if q['name']=='Clevis_anchor_-166_0_washer_1')
-assert spring_overlap(witness,washer)>1.0,'Hook-intersection regression failed'
+# Positive collision witness:translate a hook crown into solid lip material.
+witness=spring_shape((*P['spring_fixed_xy_mm'],-143.5),(*P['spring_moving_xy_mm'],-143.5),True)
+witness.translate(V(0,-.8,0))
+parent=next(q['shape'] for q in Q if q['name']=='Machined_rear_drop')
+assert spring_overlap(witness,parent)>.1,'Hook-intersection regression failed'
 report={'scope':'Nominal CAD/STEP consistency and sampled interference, not machining acceptance, FEA or physical qualification.'}
 # Check only changed interfaces, retaining declared thread engagement.
 coll=[];count=0;rigid=[q for q in Q if q['role'] in ('housing','adapter','follower')]
@@ -66,10 +67,9 @@ for t in range(-2,9):
  for z,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm']):
   aa=V(*P['spring_fixed_xy_mm'],z+off);bb=V(*P['spring_moving_xy_mm'],z+off);bb=S+A.Rotation(V(0,0,1),t).multVec(bb-S)
   for side_shift in (-.6,0,.6):
-   sh=spring_shape(tuple(aa+V(0,0,side_shift)),tuple(bb+V(0,0,side_shift)),True)
+   sh=spring_shape(tuple(aa),tuple(bb),True,side_shift=side_shift)
    for q in rigid:
     if z==P['hinge_stations_z_mm'][0] and q['name']=='GM37_motor_envelope':motor_clearance.append(sh.distToShape(at(q,t))[0])
-    if side_shift and q['name'].startswith('Clevis_anchor_') and '_washer_' in q['name']:continue # nominal washers are replaced by thinner/thicker ones in this envelope sensitivity
     v=spring_overlap(sh,at(q,t))
     if v>.05:spring.append(dict(angle=t,spring=z,side_shift_mm=side_shift,part=q['name'],volume_mm3=round(v,5)))
 report['rear_spring_motor_clearance_mm']=min(motor_clearance)

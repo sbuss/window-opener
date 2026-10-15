@@ -51,11 +51,12 @@ out['q9_to_q10']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q9.FCStd'
  component_groups_before=len(prior9),component_groups_after=len(new),new_fastener_SKUs=0,deleted_fastener_SKUs=['2800-0004-0016'],added_nuts=2,
  changes='Front:plain upper jaw and load-bearing lowerjaw,2M4nuts;rear:plain web and small foot,no ribs. All spring/pivot datums retained.')
 prior10=read(R/'reference/q10.FCStd')
-out['q10_to_q11']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q10.FCStd').read_bytes()).hexdigest(),
- aluminum_before_g=sum(prior10[n]['shape'].Volume*.0027 for n in newcustom),aluminum_after_g=out['new_custom_mass_g'],
- component_groups_before=len(prior10),component_groups_after=len(new),
- old_spring_pin_offset_mm=19.675,new_fork_support_span_mm=9.6,old_cantilever_anchor_components=24,new_crosspin_components=16,
- old_fixed_eye_xy_mm=[-26,-47],new_fixed_eye_xy_mm=P['spring_fixed_xy_mm'],eye_planes_mm=[z+off for z,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm'])])
+prior11=read(R/'reference/q11.FCStd')
+out['q11_to_q12']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q11.FCStd').read_bytes()).hexdigest(),aluminum_before_g=sum(prior11[n]['shape'].Volume*.0027 for n in newcustom),aluminum_after_g=out['new_custom_mass_g'],component_groups_before=len(prior11),component_groups_after=len(new),removed_spring_hardware=16,added_spring_hardware=0)
+span=math.dist(P['spring_fixed_xy_mm'],P['spring_moving_xy_mm'])
+from spring_geometry import SEAT
+working=span-2*SEAT+P['spring_outer_diameter_mm']
+out['selected_spring']=dict(sku=P['spring_sku'],nominal_overall_length_mm=working,published_force_at_nominal_length_N=P['spring_initial_tension_N']+P['spring_rate_N_per_mm']*(working-P['spring_free_overall_length_mm']),catalog_coplanar_hooks=True)
 # Once the body is supported on a bench and disconnected from fixed bridge/springs,
 # verify a straight upward lift after removing the four lid screws.
 coll=[];cover=new['Machined_cover']['shape']

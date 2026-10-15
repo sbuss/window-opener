@@ -1,0 +1,28 @@
+{
+  "sku": "MISUMI AUS10-50",
+  "url": "https://us.misumi-ec.com/vona2/detail/110300266030/?HissuCode=AUS10-50",
+  "manufacturer_drawing_url": "https://us.misumi-ec.com/pdf/fa/2019/2019_US_2514.pdf",
+  "retrieved": "2026-10-15",
+  "material": "304 stainless steel-WPB",
+  "hook_orientation": "AUS series180degree coplanar;BUSS90degree must not be substituted",
+  "OD_mm": 10,
+  "wire_mm": 1.2,
+  "free_overall_L_mm": 50,
+  "free_length_tolerance_mm": 1,
+  "max_deflection_mm": 24.8,
+  "max_force_N": 30.99,
+  "reference_initial_tension_N": 5.49,
+  "reference_rate_N_per_mm": 0.98,
+  "force_curve_status": "Manufacturer says initial tension and rate are reference values,not guaranteed tolerance",
+  "hook_opening": "Open-hook dimensional drawing. Require actual>=1.25mm admission for finished lip<=1.05mm;no hand forming",
+  "thermal_note": "Older MISUMI general40C recommendation lists piano-wire AW/BW/WFSP/LWS families,not stainless AU. No complete assembly hot qualification is implied.",
+  "live_US_purchase_check": {
+    "checked": "2026-10-15",
+    "unit_price_USD": 8.06,
+    "quantity_tier": "1-9",
+    "displayed_ship_date": "2026-10-20",
+    "two_before_tax_shipping_USD": 16.12,
+    "verified_configured_part": "AUS10-50",
+    "verified_hook_angle_deg": 180
+  }
+}

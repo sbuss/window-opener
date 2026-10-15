@@ -1,0 +1,31 @@
+{
+  "native_sha256": "71744412534e59fca07f261eca0aeff9230bf0ba989dc82a2ccb46c70d612934",
+  "pass_all": true,
+  "poses": 60,
+  "hook_plane_tilt_deg": [
+    -10,
+    10
+  ],
+  "axial_seat_shift_mm": [
+    -0.6,
+    0,
+    0.6
+  ],
+  "collisions": [],
+  "rear_spring_motor_gap_mm": 3.4853138701819684,
+  "thermal_sensitivity": {
+    "reference_C": 20,
+    "screen_C": 70,
+    "aluminum_alpha_per_K": 2.36e-05,
+    "stainless_alpha_per_K": 1.72e-05,
+    "max_hot_lip_mm": 1.051239,
+    "min_hot_throat_mm": 1.2510750000000002,
+    "hot_admission_clearance_mm": 0.19983600000000012,
+    "span_growth_bound_mm": 0.08063933118014593,
+    "maximum_sampled_overall_length_mm": 72.85434627670999,
+    "minimum_hot_extension_reserve_mm": 0.8650143921098616,
+    "additional_hole_position_diameter_wire_budget_mm": 0.44284271247461904,
+    "minimum_hot_extension_reserve_after_stack_mm": 0.4221716796352426,
+    "scope": "Dimensional screen only. Spring hot force/relaxation,whole mechanism temperature and physical hook retention/wear remain commissioning requirements."
+  }
+}

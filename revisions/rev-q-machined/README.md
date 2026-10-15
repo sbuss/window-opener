@@ -1,11 +1,13 @@
-# Q11 — springs directly on clamp saddles
+# Q12 — spring hooks directly through plate holes
 
-[Interactive Q10/Q11 comparison](http://127.0.0.1:8775/output/comparison.html) · [Spring mount detail](http://127.0.0.1:8775/output/lower_clip_detail.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [STEP](cad/transom_machined_rev_q.step) · [Parts](PARTS_LIST.md) · [Fit specification](Q11_INTERFACE_CONTROL.md)
+[Interactive Q11/Q12 comparison](http://127.0.0.1:8775/output/comparison.html) · [Spring detail](http://127.0.0.1:8775/output/lower_clip_detail.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [STEP](cad/transom_machined_rev_q.step) · [Parts](PARTS_LIST.md) · [Fit specification](Q12_INTERFACE_CONTROL.md)
 
-The old offset spring tabs and long stud/spacer assemblies are removed. A short integral fork directly under each clamp saddle supports both sides of the fixed spring pin. Each moving pin is supported by two cheeks integral with the floor. The spring load reaches the clamp and floor through short paired sections. The separate hinge webs retain only pivot and stop loads.
+Front and rear springs hook directly through single short plates on their clamp saddles and enclosure floor. Four spring pins,eight washers,four nuts,and all fork cheeks are deleted. No spring-anchor fasteners are added. Local thin lips admit hooks;3mm roots carry the load directly into the parent metal.
 
-Fixed eyes areX=-21,Y=-45;rear/front planes areZ=-143.5/-26.5. The new nominal force reference is22.31N each,subject to purchased-spring calibration and real traction/load. Six custom pieces remain;modeled component groups change107to99. Custom aluminum changes710.8to710.4g. The design changes the load path,not the aluminum alloy;mass alone is not a CNC quote or stiffness rating.
+The stainless replacement has specified coplanar hooks and a reference load curve:nominal66.30mm overall span gives21.47N,versus conditional target21.36N. AUS hooks are specified coplanar;the90degree BUSS variant is not interchangeable. Published initial tension/rate are reference values,so real force still needs calibration.
 
-Native,assembly/custom STEP,updated jaw DXF,BOM,source/specification and machining ZIP are synchronized. Q10 remains inreference/ and atrev-q10-simple-jaws. [Fork/load-path checks](output/spring_mount_checks.json) · [Motion/export checks](output/verification.json) · [Mount contacts](output/support_checks.json) · [Tolerances](output/tolerance_checks.json) · [Delivery](output/delivery_checks.json).
+Six custom pieces remain. Component groups change99to83. Finished custom aluminum changes710.4to697.6g. This simplifies hardware;it is not a new supplier quote.
 
-Checked digital prototype;physical old-yoke gap/thickness,site positions,clamp grip,actual spring calibration,wear/retention and hot commissioning remain required. [Thermal audit](../../controls/rev-b/THERMAL_AUDIT.md) remains applicable;no new heat qualification or supplier order is claimed.
+Native,assembly/custom STEP,jaw DXF,BOM and machining ZIP are synchronized. Q11 is preserved inreference/ and atrev-q11-direct-springs. [Spring-hole checks](output/spring_mount_checks.json) · [Motion/export checks](output/verification.json) · [Mount contacts](output/support_checks.json) · [Delivery](output/delivery_checks.json).
+
+Digital prototype;physical site fit,old-yoke gap,clamp grip,spring force/retention/wear and hot commissioning remain required. [Thermal audit](../../controls/rev-b/THERMAL_AUDIT.md) remains applicable;no new heat qualification or order is claimed.

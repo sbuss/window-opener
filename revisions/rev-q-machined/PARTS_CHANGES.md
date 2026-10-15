@@ -1,8 +1,7 @@
-# Q11 changes from Q10
+# Q12 changes from Q11
 
-- Delete projecting fixed spring tabs and all four old cantilever stud/spacer/nut assemblies.
-- Integral3mm ears on both sides of each spring eye:fixed forks connect directly to the front clamp saddle and rear clamp foot;moving forks connect directly to the enclosure floor.
-- Retain stock rear pipe clamp and front lower-leg jaw. Main hinge webs no longer carry spring pins. Rear foot grows10mm on its left side to support the fork directly;no separate mounting shelf.
-- Four stockM4x16cross-pins with all-metal self-locking nuts replace long anchor screws/spacers. Eight ordinary washers retained at their correct0.8mm thickness. Eight component groups deleted overall;one locknutSKU added,four old hardwareSKUs removed.
-- Fixed eyes move toX=-21,Y=-45. Rear/front planes areZ=-143.5/-26.5. Recalculate spring leverage/preload;old20.12N setting is not retained.
-- Shift two jaw holes5mm capward toZ=-36 and add the front spring opening to the cover. Body gains four short floor cheeks and loses old left tabs/roots. Keep Q10 inreference/ and at its original tag.
+- Both front and rear springs now hook directly through4.5mm holes in short plates integral with the front saddle,rear clamp foot,and floor.
+- Remove four cross-pins,eight washers,four locknuts and all paired fork cheeks. No new spring-anchor hardware.
+- Local hook lips are1.00+/-0.05mm with R0.2 contact edges;roots thicken to3mm. Spring load acts predominantly along the plate,not across a long cantilever.
+- Change P09 to304stainless MISUMI AUS10-50 with180degree coplanar hooks and a catalog reference rate. Reject90degree BUSS substitutes;do not reform hooks by hand.
+- Motor,axle,bearing,pivot,jaw-bolt locations and the cover remain unchanged. Six custom pieces remain. Q11 is preserved in reference/ and at rev-q11-direct-springs.

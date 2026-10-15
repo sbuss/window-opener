@@ -1,8 +1,9 @@
-"""Q11 fork continuity, stock pin seating and conditional load-path arithmetic."""
+"""Q12 direct-hole roots, hook insertion gauge and conditional strength screen."""
 from pathlib import Path
 import json,math,hashlib,sys
 sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
 import FreeCAD as A,Part
+from spring_geometry import spring_shape,SEAT
 R=Path(__file__).resolve().parents[1];PR=R.parents[1];V=A.Vector
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'));from kinematics import solve
 P=json.loads((R/'cad/parameters.json').read_text());p=solve(P,18);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
@@ -12,49 +13,46 @@ for o in d.Objects:
  s=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):s.Placement=nom.inverse().multiply(s.Placement)
  q[o.Label.replace(' ','_')]=s
-assert not any(n.startswith('Extension_anchor_') for n in q)
+assert not any(n.startswith(('Extension_anchor_','Clevis_anchor_')) for n in q)
 checks=[]
-for ident,station,off,part in zip((-166,-54),P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm'],('Machined_rear_drop','Machined_front_drop')):
+for station,off,part in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm'],('Machined_rear_drop','Machined_front_drop')):
  E=station+off
  for j,(xy,parent) in enumerate(((P['spring_fixed_xy_mm'],part),(P['spring_moving_xy_mm'],'Machined_body'))):
   x,y=xy
-  for zz in (E-4.8,E+1.8):
-   ring=Part.makeCylinder(4.5,3,V(x,y,zz)).cut(Part.makeCylinder(2.26,3,V(x,y,zz)))
-   vol=q[parent].common(ring).Volume
-   assert abs(vol-ring.Volume)<.002,(parent,j,zz,vol,ring.Volume)
-  pin=q[f'Clevis_anchor_{ident}_{j}_pin'];nut=q[f'Clevis_anchor_{ident}_{j}_locknut']
-  assert abs(pin.BoundBox.ZMax-(E+11.2))<.002
-  assert abs(nut.BoundBox.ZMin-(E+5.0))<.002
-  assert abs(pin.BoundBox.ZMax-nut.BoundBox.ZMax-3)<.002
-  checks.append(dict(station=station,end=j,parent=parent,eye_z_mm=E,two_supported_pin_sections=True,eye_to_washer_nominal_clearance_mm=.4,pin_capture_free_play_mm=.2,tip_beyond_locknut_mm=3))
-# Nominal main web no longer extends to the previous fixed spring anchor.
-for part,station in [('Machined_rear_drop',-151.5),('Machined_front_drop',-54)]:
- probe=Part.makeCylinder(1,3.175,V(-29,-47,station))
- assert q[part].common(probe).Volume<.002
-# Conservative eye/washer incoming acceptance bands;capture nut does not preload ears.
-eye_free=(3.55-2*.9-1.3,3.65-2*.7-1.1)
-assert eye_free[0]>.44
-pin_tip_min=15.7-9.75-.30-3.2
-assert pin_tip_min>2.4
-# Both supports now share the load:midspan simple-pin bound compared with old offset moment.
-S=(18,-54);B=P['spring_moving_xy_mm'];Axy=P['spring_fixed_xy_mm'];lever=abs((B[0]-S[0])*(Axy[1]-B[1])-(B[1]-S[1])*(Axy[0]-B[0]))/math.dist(Axy,B)
-M=json.loads((R/'output/comparison_metrics.json').read_text());F=M['conditional_spring_force_each_N'];oldF=20.119548679641596
-old_moment=oldF*19.675;new_pin_moment=F*9.6/4
-lengths=[];levers=[]
+  # Probe the full bearing land away from the intentional0.2 edge radius.
+  ring=Part.makeCylinder(3.7,.4,V(x,y,E-.2)).cut(Part.makeCylinder(2.26,.4,V(x,y,E-.2)))
+  assert abs(q[parent].common(ring).Volume-ring.Volume)<.002,(parent,j)
+  bore=Part.makeCylinder(2.24,2,V(x,y,E-1))
+  assert q[parent].common(bore).Volume<.002
+  yr=y+3.8 if j==0 else y-4.0
+  probe=Part.makeBox(8,.3,.5,V(x-4,yr,E-.25));assert abs(q[parent].common(probe).Volume-probe.Volume)<.002
+  checks.append(dict(station=station,end=j,parent=parent,hole_center_mm=[x,y,E],hole_diameter_mm=4.5,local_plate_thickness_mm=1,edge_ligament_nominal_mm=2.25,root_continuous=True))
+# Purchased hooks must admit the actual finished plate through their open throats.
+# A specification/incoming gauge is not a made-up vendor manufacturing tolerance.
+plate_max=1.05;throat_min=1.25;assert throat_min-plate_max>=.19
+# 6.5mm eye bore encloses the2.25mm ligament+halfplate diagonal with margin.
+lig_max=2.35;diag=math.hypot(lig_max,plate_max/2);assert diag<3.7
+lengths=[];forces=[];levers=[];S=V(18,-54,0)
 for t in range(-2,9):
- c=math.cos(math.radians(t));s=math.sin(math.radians(t));b=(18+c*(B[0]-18)-s*(B[1]+54),-54+s*(B[0]-18)+c*(B[1]+54))
- L=math.dist(Axy,b);lengths.append(L);levers.append(abs((b[0]-18)*(Axy[1]-b[1])-(b[1]+54)*(Axy[0]-b[0]))/L)
-assert min(lengths)>48 and max(lengths)<80
-# One-cheek load screen at the candidate's published maximum78.45N.
-# Assume20mm root arm,2degree out-of-plane pull andK2;not a whole-mount rating.
-Fscreen=78.45;maxfx=max(abs((Axy[0]-(18+math.cos(math.radians(t))*(B[0]-18)-math.sin(math.radians(t))*(B[1]+54)))/lengths[t+2])*Fscreen for t in range(-2,9))
-axial=Fscreen/(3*(12-4.5));strong=maxfx*20/(3*12**2/6);weak=Fscreen*math.sin(math.radians(2))*20/(12*3**2/6)
-stress=2*(axial+strong+weak)
-out=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),pass_geometry=True,physical_validation=False,forks=checks,
- eye_side_freedom_band_mm=eye_free,minimum_pin_tip_beyond_nut_mm=pin_tip_min,removed_cantilever_spacers=True,
- spring_length_range_mm=[min(lengths),max(lengths)],spring_lever_range_mm=[min(levers),max(levers)],nominal_spring_force_each_N=F,
- old_fixed_tab_out_of_plane_moment_Nmm=old_moment,new_simple_pin_bending_bound_Nmm=new_pin_moment,
- fixed_foot_moment_from_axial_offset_Nmm=dict(front=F*4.5,rear=F*11.5),
- spring_plane_shift_sensitivity_mm=.6,one_cheek_gross_screen=dict(load_N=Fscreen,root_arm_mm=20,out_of_plane_deg=2,K_assumed=2,axial_MPa=axial,strong_bending_MPa=strong,weak_bending_MPa=weak,combined_K2_MPa=stress,scope="Conservative gross section screen;omits root fillets,bolt preload,3D body stress,fatigue and material certification. No assembly strength rating."),
- scope='Solid support and ideal moment arithmetic only. Old-tab moment is not an old bolt deflection calculation:its spacers also carry load. New pin bound is a simple beam,not fatigue or complete-frame FEA. Stock clamp still carries roll/axial reactions;actual grip,preload,wear,free motion and hot qualification remain physical acceptance.')
+ aa=V(*P['spring_fixed_xy_mm'],0);bb=V(*P['spring_moving_xy_mm'],0);bb=S+A.Rotation(V(0,0,1),t).multVec(bb-S)
+ L=(bb-aa).Length-2*SEAT+10
+ lengths.append(L);forces.append(5.49+.98*(L-50))
+ levers.append(abs((bb.x-18)*(aa.y-bb.y)-(bb.y+54)*(aa.x-bb.x))/(bb-aa).Length)
+assert min(lengths)>50 and max(lengths)<73.8 and max(forces)<30.99
+# Conservative at the full catalog maximum81.703N,not merely nominal23N.
+# Thin lip carries force in-plane;root thickens to3mm within3.2mm of hole.
+Fs=81.703 # retain prior larger spring maximum as a conservative mount screen
+# Actual AUS10-50 catalog maximum is30.99N.
+Fs=81.703;t=.95;net=11-4.6;lig=2.15
+net_stress=Fs/(net*t);shear=Fs/(2*lig*t);bearing=Fs/(1.15*t)
+# Bound10degree eye-plane mismatch and2degree out-of-plane pull over6mm.
+E=193000;I=math.pi*1.2**4/64;coil_bend=E*I/(math.pi*8.8*26.5);twist=coil_bend*math.radians(10)
+weak=(Fs*math.sin(math.radians(2))*6+twist)/(11*t*t/6)
+combined=2*(net_stress+weak)
+assert combined<100 and bearing<80
+out=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),pass_geometry=True,physical_validation=False,holes=checks,removed_spring_fasteners=16,added_spring_fasteners=0,
+ insertion_gauge=dict(finished_plate_band_mm=[.95,1.05],required_hook_throat_min_mm=throat_min,minimum_insertion_clearance_mm=throat_min-plate_max,required_eye_ID_min_mm=7.4,ligament_diagonal_max_mm=diag,relative_loop_plane_error_max_deg=10,catalog_loop_position='180deg coplanar hooks specified by AUS series',scope='Geometric throat/ligament fit. Bench assembly inspection remains required;final dimensional/assembly inspection still required.'),
+ spring_overall_length_range_mm=[min(lengths),max(lengths)],spring_force_reference_range_N=[min(forces),max(forces)],spring_lever_range_mm=[min(levers),max(levers)],
+ strength_screen=dict(load_N=Fs,net_tension_MPa=net_stress,edge_shear_MPa=shear,bearing_MPa=bearing,weak_bending_MPa=weak,K2_combined_MPa=combined,scope='Gross-section static screen;not FEA,fatigue,wear or old-clamp grip qualification.'),
+ scope='Direct hook holes front/rear and floor. All spring pins,washers,nuts removed. Require rounded R0.2 edges,free rocking,positive spring tension and purchased-spring acceptance.')
 (R/'output/spring_mount_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

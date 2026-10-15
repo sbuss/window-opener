@@ -101,10 +101,9 @@ for z in (-145.5,-48):
  assert obstruction<.002,(z,'middle web not removed',obstruction)
  wall_paths.append(dict(station_z_mm=z,central_opening_clear=True))
 for station,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm']):
- E=station+off
- for zz in (E-4.8,E+1.8):
-  probe=Part.makeBox(8,3,2,V(-30,F-0.5,zz+.5))
-  assert abs(body.common(probe).Volume-probe.Volume)<.002
-  wall_paths.append(dict(station_z_mm=E,path='double_cheek_to_floor',continuous_material_mm3=probe.Volume))
+ E=station+off;x,y=P['spring_moving_xy_mm']
+ probe=Part.makeBox(8,2,2,V(x-4,F-.5,E-1))
+ assert abs(body.common(probe).Volume-probe.Volume)<.002
+ wall_paths.append(dict(station_z_mm=E,path='single_holed_plate_to_floor',continuous_material_mm3=probe.Volume))
 out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,front_capture=front,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,integral_bearing_seats=bearing_seats,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
 (R/'output/support_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

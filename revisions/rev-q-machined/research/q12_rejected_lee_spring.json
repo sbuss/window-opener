@@ -1,0 +1,11 @@
+{
+  "url": "https://www.leespring.com/extension-specific/272971",
+  "retrieved": "2026-10-15",
+  "manufacturer_text": "LEM150D 08 S Series: Standard Extension Series (metric) Outside Diameter (cm): 0.95 Outside Diameter (inch): 0.374 Outside Diameter (mm): 9.5 Wire Diameter (cm): 0.15 Wire Diameter (inch): 0.059 Wire Diameter (mm): 1.5 Max Load (gm): 8331.5 Max Load (kg): 8.3315 Max Load (lb): 18.3676 Max Load (N): 81.703 Rate (gm/cm): 2863 Rate (gm/mm): 286.3 Rate (kg/cm): 2.863 Rate (kg/mm): 0.2863 Rate (lb/inch): 16.03 Rate (N/cm): 28.07 Rate (N/mm): 2.807 Max Extended Length(cm): 8.463 Max Extended Length(inch): 3.332 Max Extended Length(mm): 84.63 Initial Tension (gm): 1246.9 Initial Tension (kg): 1.2469 Initial Tension (lb): 2.7489 Initial Tension (N): 12.228 Free Length (cm): 5.999 Free Length (inch): 2.362 Free Length (mm): 59.99 Material: Stainless Steel Loop Inside Diameter(cm): 0.65 Loop Inside Diameter(in): 0.256 Loop Inside Diameter(mm): 6.5 Loop Position: Random Direction of Wind: Factory Option Body Length (cm): 4.699 Body Length (in): 1.85 Body Length (mm): 46.99 Total Coils: 30.2 Finish: Passivate per ASTM A967 ",
+  "cad_link": [
+    "https://v2.leespring.com/extenssion_cad.php?config=LEM150D08S&amp;p_size_dimension=0.059&amp;p_od_front_dimension=0.374&amp;p_fl_dimension=2.362&amp;p_od_front_tolerance=0.01&amp;p_ACTIVE_COILS_DIMENSION=30.231&amp;p_fl_tolerance=0.05&amp;p_rate_dimension=16.03&amp;p_rate_tolerance=1.603&amp;p_max_load=18.3676&amp;p_MAX_EXTENDED_LEN=3.332&amp;p_stock_code=LEM150D%2008%20S&amp;p_IT_DIMENSION=2.7489&amp;p_IT_TOLERANCE=0.54978"
+  ],
+  "opening_basis": "Lee stock-extension catalog:approximately one wire diameter. Actual required>=1.25mm is incoming acceptance,not a catalog tolerance.",
+  "orientation_basis": "Manufacturer explicitly says random loop position. Require selected purchased units with<=10deg loop-plane mismatch;no hand-bending permitted.",
+  "status": "Rejected:random loop orientation"
+}

@@ -1,10 +1,10 @@
 {
-  "native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02",
+  "native_sha256": "71744412534e59fca07f261eca0aeff9230bf0ba989dc82a2ccb46c70d612934",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
   "new_custom_pieces": 6,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 710.4295116247916,
+  "new_custom_mass_g": 697.6474309367456,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
@@ -16,11 +16,11 @@
     "z_mm": 196.9006674049707
   },
   "baseline_moving_mass_assumed_kg": 1.2,
-  "estimated_moving_mass_change_g": 222.77772937602208,
-  "estimated_new_moving_mass_kg": 1.422777729376022,
-  "gravity_moment_change_Nmm": 55.2576964444932,
-  "conditional_spring_torque_Nmm": 1768.857696444493,
-  "conditional_spring_force_each_N": 22.313062773088102,
+  "estimated_moving_mass_change_g": 209.20628362596085,
+  "estimated_new_moving_mass_kg": 1.409206283625961,
+  "gravity_moment_change_Nmm": 49.425551147739974,
+  "conditional_spring_torque_Nmm": 1763.0255511477399,
+  "conditional_spring_force_each_N": 21.358251551660544,
   "physical_validation": false,
   "delivered_price_usd": null,
   "axle_mass_g": 12.898174548680332,
@@ -28,8 +28,8 @@
   "q4_to_q8": {
     "prior_native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
     "prior_body_mass_g": 609.2276043927727,
-    "new_body_mass_g": 573.9136161565792,
-    "body_mass_removed_g": 35.31398823619347,
+    "new_body_mass_g": 567.7996205638348,
+    "body_mass_removed_g": 41.42798382893795,
     "nominal_housing_length_before_mm": 215.5,
     "nominal_housing_length_after_mm": 192.5,
     "nominal_width_mm": 71,
@@ -38,42 +38,42 @@
     "pivot_shoulder_before_mm": 20,
     "pivot_shoulder_after_mm": 10,
     "component_groups_before": 105,
-    "component_groups_after": 99,
-    "custom_mass_removed_g": -32.99116444715446,
+    "component_groups_after": 83,
+    "custom_mass_removed_g": -20.209083759108466,
     "scope": "Geometric comparison; cantilever axle loads are higher and require physical qualification."
   },
   "q8_to_current": {
     "prior_native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
     "aluminum_mass_before_g": 928.6503638099074,
-    "aluminum_mass_after_g": 710.4295116247916,
+    "aluminum_mass_after_g": 697.6474309367456,
     "component_groups_before": 103,
-    "component_groups_after": 99,
+    "component_groups_after": 83,
     "fixed_mount_mass_before_g": 288.9128516248769,
-    "fixed_mount_mass_after_g": 70.59482056174281,
+    "fixed_mount_mass_after_g": 63.92673546644127,
     "rear_clamp_before_z_mm": -175,
     "rear_clamp_after_z_mm": -155,
     "continuous_bridge_removed": true,
     "custom_piece_count_before": 5,
     "custom_piece_count_after": 6,
     "front_drop_bounds": {
-      "x_mm": 57.0,
+      "x_mm": 57.12358830043859,
       "y_mm": 47.0,
       "z_mm": 41.525000000000006
     },
     "rear_drop_bounds": {
-      "x_mm": 56.0,
+      "x_mm": 57.1235883004386,
       "y_mm": 51.1,
       "z_mm": 29.0
     },
-    "body_unchanged_volume_error_mm3": 430.8441508699616,
+    "body_unchanged_volume_error_mm3": 1833.5986612576235,
     "cover_unchanged_volume_error_mm3": 394.8519738261384
   },
   "q9_to_q10": {
     "prior_native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
     "fixed_mount_mass_before_g": 121.40201450663317,
-    "fixed_mount_mass_after_g": 83.47247297278886,
+    "fixed_mount_mass_after_g": 76.80438787748733,
     "component_groups_before": 105,
-    "component_groups_after": 99,
+    "component_groups_after": 83,
     "new_fastener_SKUs": 0,
     "deleted_fastener_SKUs": [
       "2800-0004-0016"
@@ -81,28 +81,20 @@
     "added_nuts": 2,
     "changes": "Front:plain upper jaw and load-bearing lowerjaw,2M4nuts;rear:plain web and small foot,no ribs. All spring/pivot datums retained."
   },
-  "q10_to_q11": {
-    "prior_native_sha256": "a8995a417fc662a533298f71d2c33258fb58535ef48fd5afb892dccb4c85dfbc",
-    "aluminum_before_g": 710.7692271886559,
-    "aluminum_after_g": 710.4295116247916,
-    "component_groups_before": 107,
-    "component_groups_after": 99,
-    "old_spring_pin_offset_mm": 19.675,
-    "new_fork_support_span_mm": 9.6,
-    "old_cantilever_anchor_components": 24,
-    "new_crosspin_components": 16,
-    "old_fixed_eye_xy_mm": [
-      -26,
-      -47
-    ],
-    "new_fixed_eye_xy_mm": [
-      -21.0,
-      -45.0
-    ],
-    "eye_planes_mm": [
-      -143.5,
-      -26.5
-    ]
+  "q11_to_q12": {
+    "prior_native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02",
+    "aluminum_before_g": 710.4295116247916,
+    "aluminum_after_g": 697.6474309367456,
+    "component_groups_before": 99,
+    "component_groups_after": 83,
+    "removed_spring_hardware": 16,
+    "added_spring_hardware": 0
+  },
+  "selected_spring": {
+    "sku": "MISUMI AUS10-50",
+    "nominal_overall_length_mm": 66.30449297362603,
+    "published_force_at_nominal_length_N": 21.468403114153503,
+    "catalog_coplanar_hooks": true
   },
   "bench_cover_lift": {
     "samples_mm": [
