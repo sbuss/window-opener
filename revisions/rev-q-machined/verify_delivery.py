@@ -40,16 +40,19 @@ assert len(ids)==len(rows)==57 and all(r['url'].startswith('https://') for r in 
 for n,num in [('F18',2),('P02',2),('P07',2),('P08',2),('E30',1),('F30',10),('F32',8),('F40',4),('V02',2),('V03',2),('B20',2),('B30',2),('Q01_body',1),('Q02_cover',1),('Q03_bridge',1)]:assert ids[n]['quantity']==num
 assert not {'D09','D10','F16','F20','F25','F31','V01','B25','D08','F12','P01','P06','F33','F34'}&ids.keys()
 with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip') as z:
- expected={'Q01_body.step','Q02_cover.step','Q03_bridge.step','manifest.json','READ_BEFORE_QUOTING.md'}
+ expected={'Q01_body.step','Q02_cover.step','Q03_bridge.step','manifest.json','READ_BEFORE_QUOTING.md','FIT_AUDIT.md'}
  assert set(z.namelist())==expected
  for n in expected:
-  p=R/'MANUFACTURING.md' if n=='READ_BEFORE_QUOTING.md' else R/'machining'/n
+  p=R/'MANUFACTURING.md' if n=='READ_BEFORE_QUOTING.md' else (R/'audit/FIT_AUDIT.md' if n=='FIT_AUDIT.md' else R/'machining'/n)
   assert z.read(n)==p.read_bytes(),n
 v=json.loads((R/'output/verification.json').read_text());s=json.loads((R/'output/support_checks.json').read_text());m=json.loads((R/'output/comparison_metrics.json').read_text())
 drive=json.loads((R/'output/drivetrain_checks.json').read_text())
 assert drive['pass_geometry'] and drive['native_sha256']==v['native_sha256']
 assert ids['D06']['sku']=='2101-0006-0060' and ids['F18']['sku']=='2800-0004-0018'
 assert s['native_sha256']==m['native_sha256']==v['native_sha256']
+fit=json.loads((R/'output/fit_audit.json').read_text())
+assert fit['native_sha256']==v['native_sha256'] and fit['nominal_checks_pass'] and not fit['all_fits_qualified']
+assert ids['E22']['quantity']==1
 assert v['sampled_clearance_pass'] and s['pass_all'] and m['bench_cover_lift']['pass_sampled'] and m['pivot_withdrawal']['pass_sampled']
 assert hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()==v['native_sha256']
 assert not subprocess.check_output(['git','diff','a62d462','--','revisions/rev-p-value','revisions/rev-o-fabrication','revisions/rev-i-load-path'],cwd=PR).strip()

@@ -3,6 +3,10 @@
   "poses": [
     [
       -68.0,
+      -2
+    ],
+    [
+      -68.0,
       0
     ],
     [
@@ -15,6 +19,10 @@
     ],
     [
       -24.5,
+      -2
+    ],
+    [
+      -24.5,
       0
     ],
     [
@@ -24,6 +32,10 @@
     [
       -24.5,
       8
+    ],
+    [
+      19.0,
+      -2
     ],
     [
       19.0,
@@ -39,6 +51,6 @@
     ]
   ],
   "collisions": [],
-  "native_sha256": "048c37899f1200da0ccc1fdfe512fe9a888b26efe8086d0440609b22597b065c",
+  "native_sha256": "6b6e63432d1646e6b53cd41eeb55667085d8a39a0ea3d3372f3c597a3eb82239",
   "scope": "Changed parts against existing modeled structure and dynamic crank/screw, sampled exact-solid intersections."
 }

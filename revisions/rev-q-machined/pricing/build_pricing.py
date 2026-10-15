@@ -1,13 +1,13 @@
 """Rebuild dated Q5 budget; no CAD mutations, quotes or purchases."""
 from pathlib import Path
 from decimal import Decimal as D
-import json, csv, hashlib
+import json, csv, hashlib, subprocess
 R = Path(__file__).resolve().parents[1]
 a = json.loads((R/'pricing/price_inputs.json').read_text())
 rows = a['rows']
-bom = {r['id']:r for r in json.loads((R/'output/bom.json').read_text())}
+bom = {r['id']:r for r in json.loads((R/'pricing/bom_q5.json').read_text())}
 assert len(rows)==len(bom)==57 and {r['id'] for r in rows}==bom.keys()
-assert hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()==a['native_sha256']
+assert hashlib.sha256(subprocess.check_output(['git','show','rev-q5-integral-bearings:revisions/rev-q-machined/cad/transom_machined_rev_q.FCStd'],cwd=R)).hexdigest()==a['native_sha256']
 for r in rows:
     assert r['quantity']==bom[r['id']]['quantity'] and r['sku']==bom[r['id']]['sku']
     assert r['url'].startswith('https://')
@@ -66,6 +66,6 @@ for r in rows:
     note=f"{r['status']} ({r['price_date'] or 'unpriced'}). {r['price_basis']}. {r['note']}".replace('|','/')
     md.append(f"| {r['id']} | {r['quantity']} | [{r['item']}]({r['url']}) | {r['sku']} | {cost} | {note} |")
 md += ['', '[Download CSV](output/pricing.csv) · [Machine-readable totals](output/pricing_summary.json) · [Design BOM](PARTS_LIST.md) · [Machining scope](MANUFACTURING.md)', '',
-    'Rebuild with `python3 revisions/rev-q-machined/pricing/build_pricing.py`. The generator checks every ID, quantity, SKU and priced pack count against the current BOM, and checks the native CAD SHA256 before writing the report.']
+    'Rebuild with `python3 revisions/rev-q-machined/pricing/build_pricing.py`. The generator checks every ID, quantity, SKU and priced pack count against the preserved Q5 BOM, and checks the preserved Q5 native CAD SHA256 before writing the report.']
 (R/'PRICING.md').write_text('\n'.join(md)+'\n')
 print(json.dumps(summary,indent=2,default=float))

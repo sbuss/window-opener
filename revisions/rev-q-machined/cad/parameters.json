@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q5 \u2014 integral bearing housing and short pivots",
+  "revision": "Q6 \u2014 cable-entry fit correction and tolerance audit",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -101,5 +101,12 @@
   "front_end_wall_mm": 8,
   "rear_spring_forward_shift_mm": 25.175,
   "baseline_P_preload_reference_Nmm": 1713.6,
+  "contact_overtravel_deg": 2,
+  "gland_center_xy_mm": [
+    -12.5,
+    -104.5
+  ],
+  "gland_sku": "LAPP 53111200",
+  "gland_thread_length_mm": 8,
   "preload_note": "Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json."
 }

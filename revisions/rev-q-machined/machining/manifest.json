@@ -11,8 +11,8 @@
         81.00000000000004,
         195.3013348099414
       ],
-      "volume_mm3": 213054.93560387605,
-      "mass_g": 575.2483261304653,
+      "volume_mm3": 213107.53977993244,
+      "mass_g": 575.3903574058177,
       "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md",
       "status": "STUDY / supplier review required"
     },
@@ -50,6 +50,21 @@
     }
   ],
   "tapping": [
+    {
+      "part": "Q01_body",
+      "x": -12.5,
+      "y": -104.5,
+      "z": -163.5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "thread": "M12x1.5",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 8,
+      "notes": "Through thread; nominal major diameter in STEP. Select proper tap drill, nominal 10.5mm. Keep entry/exit breaks small enough for >=6mm usable thread; external gland seated against rear face."
+    },
     {
       "part": "Q01_body",
       "x": -33,

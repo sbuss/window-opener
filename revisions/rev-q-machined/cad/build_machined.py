@@ -9,7 +9,7 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q5 — integral bearing housing and short pivots',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q6 — cable-entry fit correction and tolerance audit',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['spring_eye_plane_offsets_mm']=[19.675,19.675]
 P['body_rear_z_mm']=-163.5
 P['body_length_mm']=192.5
@@ -30,6 +30,10 @@ P['rear_end_wall_mm']=8
 P['front_end_wall_mm']=8
 P['rear_spring_forward_shift_mm']=25.175
 P['baseline_P_preload_reference_Nmm']=P['target_preload_total_Nmm']
+P['contact_overtravel_deg']=2
+P['gland_center_xy_mm']=[-12.5,-104.5]
+P['gland_sku']='LAPP 53111200'
+P['gland_thread_length_mm']=8
 P['preload_note']='Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.'
 CY=P['roller_center_y_mm'];F=CY-27;S=V(18,-54,0);T=3.175
 p=solve(P,P['nominal_crank_angle_deg']);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
@@ -140,7 +144,7 @@ for z in (-145.5,-48):
  sh=poly([(8,-84),(28,-84),(28,F+72),(23,F+76),(13,F+76),(8,F+72)]).extrude(V(0,0,T))
  sh=sh.makeFillet(2,[e for e in sh.Edges if e.BoundBox.ZLength>T-.001]);sh.translate(V(0,0,z))
  sh=sh.cut(cyl(4,9,(18,-54,z-1)))
- arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),6.5).extrude(V(0,0,9));arc.translate(V(0,0,z-1));sh=sh.cut(arc)
+ arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4)+math.radians(2),6.5).extrude(V(0,0,9));arc.translate(V(0,0,z-1));sh=sh.cut(arc)
  body=body.fuse(sh)
  # Independent low left-wall tab retains the adjustable spring anchor.
  tab=poly([(-33,F-1),(-19,F-1),(-19,-90),(-33,-90)]).extrude(V(0,0,T))
@@ -164,7 +168,7 @@ for z in (-145.5,-48):
  for zz in (z-13,z+T):
   body=body.cut(cyl(6.5,13,(18,-54,zz)))
   clearance=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),10).extrude(V(0,0,13));clearance.translate(V(0,0,zz));body=body.cut(clearance)
- arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),6.5).extrude(V(0,0,T));arc.translate(V(0,0,z));body=body.cut(arc)
+ arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4)+math.radians(2),6.5).extrude(V(0,0,T));arc.translate(V(0,0,z));body=body.cut(arc)
 # Simple R2 cutter relief clears the fixed rear clamp head throughout release.
 # It removes the upper inner corner only; the full pivot land remains below it.
 headclear=rounded(-5,-48,17,30,2).extrude(V(0,0,20));headclear.translate(V(0,0,-155));body=body.cut(headclear)
@@ -172,7 +176,12 @@ headclear=rounded(-5,-48,17,30,2).extrude(V(0,0,20));headclear.translate(V(0,0,-
 body=body.cut(cyl(20,83,(0,CY+7,-151)))
 for z in (-151.5,-54):body=body.cut(cyl(7,12,(18,-54,z-8)))
 # Rear gland and outside-access drive mounting screws; bearing insertion is shortened.
-body=body.cut(cyl(6.25,20,(-18,-108,-168.5)))
+# Q6: threaded cable entry removes the inaccessible internal nut.
+# Cylinder is the nominal M12 major diameter, NOT the tap-drill size.
+body=body.cut(cyl(6,20,(-12.5,-104.5,-168.5)))
+gland=cyl(8.5,22,(-12.5,-104.5,-185.5)).fuse(cyl(6,8,(-12.5,-104.5,-163.5)))
+gland=gland.cut(cyl(3.5,30.2,(-12.5,-104.5,-185.6)))
+add('Cable_gland_threaded_entry',gland,color=(.12,.12,.12),sku='LAPP 53111200',note='M12x1.5,8mm mounting thread,30mm overall;17mm diameter body envelope. Screws into tapped rear wall from outside. No internal nut at motor; no enclosure ingress certification.')
 # Front machining/service access; bore both bearing seats from one direction.
 # Locally 2mm panel land accepts a stock 1-inch plug. 31mm inner recess clears fingers.
 body=body.cut(cyl(12.7,12,(0,CY,20)))
@@ -183,7 +192,7 @@ body=body.cut(cyl(7,22,(18,-54,-171.5))) # rear pivot-head withdrawal notch
 # Rear anchor now points forward; no rear-wall spring-pin clearance hole is needed.
 # Four cover screws into substantial integral rim bosses, not captured edge nuts.
 cover_xy=[(-33,-118.5),(28,-118.5),(-27,22),(22,22)] # x,z stations
-thread_specs=[]
+thread_specs=[dict(part='Q01_body',x=-12.5,y=-104.5,z=-163.5,axis=[0,0,1],thread='M12x1.5',thread_depth_mm=8,modeled_depth_mm=8,notes='Through thread; nominal major diameter in STEP. Select proper tap drill, nominal 10.5mm. Keep entry/exit breaks small enough for >=6mm usable thread; external gland seated against rear face.')]
 def top(z):return -58 if z<=-38 else (-75 if z>=-18 else -58-(z+38)*17/20)
 for x,z in cover_xy:
  yy=top(z);boss=cyl(5,12,(x,yy-12,z),(0,1,0));body=body.fuse(boss)

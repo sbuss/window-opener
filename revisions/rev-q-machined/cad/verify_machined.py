@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole'))
+custom=lambda q:q['name'].startswith(('Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -47,7 +47,7 @@ for i,a in enumerate(rigid):
 report.update(changed_pair_checks=count,nominal_collisions=coll)
 print('Nominal',coll,flush=True)
 release=[];spring=[];motor_clearance=[]
-for t in range(9):
+for t in range(-2,9):
  for a in [q for q in rigid if q['moving']]:
   for b in [q for q in rigid if not q['moving']]:
    if not(custom(a) or custom(b)):continue
@@ -61,7 +61,7 @@ for t in range(9):
    v=ov(sh,at(q,t))
    if v>.05:spring.append(dict(angle=t,spring=z,part=q['name'],volume_mm3=round(v,5)))
 report['rear_spring_motor_clearance_mm']=min(motor_clearance)
-report.update(release_samples=9,release_collisions=release,spring_collisions=spring)
+report.update(release_samples=11,release_collisions=release,spring_collisions=spring)
 print('Release',release,flush=True);print('Spring',spring,flush=True)
 # Site batches run independently against the exact same saved native SHA.
 site=[];poses=[];sha=hashlib.sha256(native.read_bytes()).hexdigest()
@@ -76,9 +76,9 @@ for batch in range(3):
   time.sleep(2)
  assert result['native_sha256']==sha and result['batch']==batch
  site.extend(result['collisions']);poses.extend(result['poses'])
-expected={(round(-68+116*i/8,8),rel) for i in range(9) for rel in (0,4,8)}
-assert len(poses)==27 and {(round(t,8),rel) for t,rel in poses}==expected
-report.update(site_poses=27,site_collisions=site,axis_closure_mm=max(alignment_error(P,solve(P,-68+116*i/1000)) for i in range(1001)))
+expected={(round(-68+116*i/8,8),rel) for i in range(9) for rel in (-2,0,4,8)}
+assert len(poses)==36 and {(round(t,8),rel) for t,rel in poses}==expected
+report.update(site_poses=36,site_collisions=site,axis_closure_mm=max(alignment_error(P,solve(P,-68+116*i/1000)) for i in range(1001)))
 step=Part.read(str(R/'cad/transom_machined_rev_q.step'));ns=[s for q in Q if q['role']!='glazing' for s in q['posed'].Solids];ss=list(step.Solids);assert step.isValid() and len(ns)==len(ss)
 # Cache mass properties once. Recomputing OCCT integrals inside an O(n^2)
 # assignment loop made export verification needlessly slow.

@@ -1,0 +1,53 @@
+{
+  "revision": "Q6",
+  "native_sha256": "6b6e63432d1646e6b53cd41eeb55667085d8a39a0ea3d3372f3c597a3eb82239",
+  "nominal_checks_pass": true,
+  "manufacturing_release": false,
+  "all_fits_qualified": false,
+  "gland": {
+    "sku": "53111200",
+    "thread": "M12x1.5",
+    "thread_mm": 8,
+    "wall_mm": 8,
+    "internal_nut": false,
+    "proposed_usable_thread_min_mm": 6.9,
+    "thread_note": "Wall tolerance +/-0.1 and <=0.5 end allowances each; shop to verify usable thread and gland seating. No strength or sealing certification.",
+    "center_xy_mm": [
+      -12.5,
+      -104.5
+    ],
+    "motor_clearance_mm": 6.593036636714809,
+    "external_tool_od_mm": 24,
+    "tool_body_overlap_mm3": 0.0,
+    "assembly_order": "Gland installed and tightened from exterior"
+  },
+  "pulley_contact": [
+    {
+      "pulley_od_mm": 127.73240504259732,
+      "angle_for_nominal_035mm_indent_deg": -1.5661699657267496,
+      "indent_at_zero_mm": -0.15000000000000568
+    },
+    {
+      "pulley_od_mm": 129.73240504259732,
+      "angle_for_nominal_035mm_indent_deg": 1.618782304733473,
+      "indent_at_zero_mm": 0.8499999999999943
+    }
+  ],
+  "thermal_sensitivity": {
+    "reference_C": 20,
+    "hot_C": 70,
+    "aluminum_CTE_per_K": 2.36e-05,
+    "steel_CTE_per_K": 1.2e-05,
+    "bearing_seat_additional_diametral_clearance_mm": 0.01102,
+    "axial_seat_differential_growth_mm": 0.0087
+  },
+  "wheel_each_side_nominal_overlap_mm": 1.5874999999999986,
+  "open_fit_gates": [
+    "6mm stock shaft actual diameter/roundness/straightness and alloy; bearing bore and flange tolerances",
+    "8H7 pivot housings, installed E10 bushes, shoulder diameter and length tolerances, paired-axis alignment",
+    "Purchased motor mount thread depth and hardware tolerance stacks; cover screw head/runout",
+    "Dimensioned replacement for obsolete C01 pipe clamps and bridge mounting interface",
+    "Measured site travel, operating load, actual tire contact/preload and shaft fatigue",
+    "Cable OD/bend radius and connector access; supplier machining capability and inspection"
+  ]
+}

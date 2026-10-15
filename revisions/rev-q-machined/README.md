@@ -1,19 +1,23 @@
-# Rev Q5 — enclosure-integrated wheel bearings
+# Rev Q6 — enclosure-integrated wheel bearings
 
 Two sealed flanged bearings now seat directly in one integral boss in the enclosure. Both are on the motor side of the wheel. The axle projects beyond them; there is no outer bearing post. Short shoulder screws seat in the fixed bridge, removing the former external pivot spacer/nut stacks.
 
-[Interactive Q4/Q5 comparison](http://127.0.0.1:8775/output/comparison.html) · [Q5 only](output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [Assembly STEP](cad/transom_machined_rev_q.step) · [Parts list](PARTS_LIST.md) · [Dated purchase budget](PRICING.md) · [Machining notes](MANUFACTURING.md) · [Research](research/Q5_SELECTION.md)
+[Interactive Q4/Q6 comparison](http://127.0.0.1:8775/output/comparison.html) · [Q6 only](output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [Assembly STEP](cad/transom_machined_rev_q.step) · [Parts list](PARTS_LIST.md) · [Dated purchase budget](PRICING.md) · [Machining notes](MANUFACTURING.md) · [Research](audit/FIT_AUDIT.md)
 
-| Metric | Preserved Q4 | Q5 |
+| Metric | Preserved Q4 | Q6 |
 |---|---:|---:|
 | Nominal housing length × width | 215.5 × 71 mm | 192.5 × 71 mm |
-| Custom finished aluminum mass | 868.1 g | 823.4 g |
+| Custom finished aluminum mass | 868.1 g | 823.6 g |
 | Pivot shoulder length | 20 mm | 10 mm |
 | Stock axle length | 80 mm | 60 mm |
-| Modeled component groups | 105 | 92 |
+| Modeled component groups | 105 | 93 |
 | Custom machined pieces | 3 | 3 |
 
-The housing is 23 mm shorter and uses 44.7 g (5.2%) less custom aluminum. These are CAD values, not measured weight or a CNC price quote. The motor moves 12.35 mm rearward from Q4 to accommodate the bearing pair; the shorter nose more than offsets this in overall housing length. The rear enclosure boundary stays fixed. Width, floor/side wall thickness and stock pipe-clamp positions are retained.
+The housing is 23 mm shorter and uses 44.6 g (5.1%) less custom aluminum. These are CAD values, not measured weight or a CNC price quote. The motor moves 12.35 mm rearward from Q4 to accommodate the bearing pair; the shorter nose more than offsets this in overall housing length. The rear enclosure boundary stays fixed. Width, floor/side wall thickness and stock pipe-clamp positions are retained.
+
+## Q6 fit corrections
+
+The stock cable gland now screws into an M12x1.5 tapped rear entry, eliminating its inaccessible internal nut. The entry moved to X=-12.5,Y=-104.5; its conservative envelope clears the motor by6.59mm. Both contact-side stop slots gain2degrees of inward travel to accommodate the inferred pulley diameter range. See [fit audit](audit/FIT_AUDIT.md), [machine-readable checks](output/fit_audit.json), and [Rev B electronics work](../../controls/rev-b/BOARD_DESIGN.md). Q5 is preserved at tag `rev-q5-integral-bearings`; PRICING.md remains a historical Q5 budget, not a Q6/control-board quote.
 
 ## Actual support and retention
 

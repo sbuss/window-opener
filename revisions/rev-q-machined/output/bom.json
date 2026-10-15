@@ -62,7 +62,7 @@
     "pack_price_usd": "",
     "url": "https://www.smbbearings.com/products/flanged-miniature-bearings.html",
     "link_type": "Supplier catalog / quote required",
-    "notes": "Two bearings in integral body bore, both behind wheel. Supplier datasheet: flange 22 x 1.5 mm, included in 6 mm width; static 89 kgf. Centres Z=-36.7/-24.7 (12 mm spacing). Chrome steel with rubber contact seals. SMB price unquoted. AMPEC F626-2RS at Bearings Direct is a US $4.38 each candidate; confirm its flange and abutment dimensions before substitution. See research/Q5_SELECTION.md."
+    "notes": "Two bearings in integral body bore, both behind wheel. Supplier datasheet: flange 22 x 1.5 mm, included in 6 mm width; static 89 kgf. Centres Z=-36.7/-24.7 (12 mm spacing). Chrome steel with rubber contact seals. SMB price unquoted. AMPEC F626-2RS at Bearings Direct is a US $4.38 each candidate; confirm its flange and abutment dimensions before substitution. See audit/FIT_AUDIT.md."
   },
   {
     "id": "D06",
@@ -153,7 +153,7 @@
     "pack_price_usd": 5.49,
     "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
     "link_type": "Exact product",
-    "notes": "Candidate spring retained; conditional gravity-adjusted reference 19.97 N per spring. Uses approximate CAD mass/envelopes, not weighing or measured load. Force/extension curve, preload, fatigue and humidity corrosion require testing."
+    "notes": "Candidate spring retained; conditional gravity-adjusted reference 20.10 N per spring. Uses approximate CAD mass/envelopes, not weighing or measured load. Force/extension curve, preload, fatigue and humidity corrosion require testing."
   },
   {
     "id": "C01",
@@ -452,20 +452,20 @@
     "pack_price_usd": "",
     "url": "https://www.digikey.com/en/products?keywords=53010000",
     "link_type": "Exact SKU search",
-    "notes": "Q rear wall is 8 mm thick. 15 mm gland thread less 8 mm wall and about 5 mm nut leaves only 2 mm nominal reserve before seals/runout. 12.5 mm clearance hole retained; body, nut/tool and cable bend envelopes are not modeled. Verify or change gland/spotface before release. Second gland remains at controller."
+    "notes": "Two stock LAPP53111200 M12x1.5 glands. Q6 motor entry is tapped M12x1.5 in the8mm rear wall atX=-12.5,Y=-104.5; no internal nut at motor. Other gland fits separate control box. Catalog8mm thread/30mm overall; model17mm envelope. Check cable OD3.5\u20137mm and wire bend routing."
   },
   {
     "id": "E22",
     "group": "Controls",
     "item": "M12x1.5 gland locknut,black",
-    "quantity": 2,
+    "quantity": 1,
     "sku": "LAPP53119100",
     "pack_size": 1,
-    "packs": 2,
+    "packs": 1,
     "pack_price_usd": "",
     "url": "https://www.digikey.com/en/products?keywords=53119100",
     "link_type": "Exact SKU search",
-    "notes": "17mm AF /18.7mm overall /5mm thick; buy separately from gland."
+    "notes": "One M12 gland nut for separate electronics box only. Q6 motor housing uses tapped cable entry; second nut removed."
   },
   {
     "id": "E16",

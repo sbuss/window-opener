@@ -1,6 +1,6 @@
-# Q5 machining review — NOT a fabrication release
+# Q6 machining review — NOT a fabrication release
 
-Units mm. Material 6061-T6 for Q01 body, Q02 cover, Q03 fixed bridge. Use the matching Q5 files/manifest as one set; older Q4 files are preserved in Git. No vendor upload, order or supplier acceptance is implied.
+Units mm. Material 6061-T6 for Q01 body, Q02 cover, Q03 fixed bridge. Use the matching Q6 files/manifest as one set; older Q4 files are preserved in Git. No vendor upload, order or supplier acceptance is implied.
 
 ## Files and geometry
 
@@ -37,7 +37,7 @@ Body pivot bores: finish two 7.8 mm pilots to 8 H7 (8.000–8.015 mm) for the re
 - Both old wheel-bearing pedestals and all four M4 bearing screws are removed. No unsupported or floating mounts remain in the modeled load path.
 - Four cover M4x10 flat-head screws have 7 mm nominal engagement into 8 mm taps. M4 screw centres and axes are in the manifest. CAD hole cylinders show nominal major thread diameter: **do not drill the tapped holes to the CAD major diameter**. Use the shop's appropriate M4x0.7/M5x0.8 tap drill and process, and preserve the depth table. Model does not represent helical threads.
 - C01 stock pipe clamps remain unresolved, obsolete placeholders. The 26–28 mm nominal range covers inferred 27.375 mm old housing OD; mounting boss size/thread are not confirmed. Q03 assumes original clamp spacing -145/-40 and 3/8-16 connections with original grip. Resolve a current dimensioned clamp before releasing Q03; no custom clamp is required.
-- Rear gland Ø12.5 clearance remains. Its nut/tool/cable routing envelopes are not modeled. The 8 mm rear wall leaves marginal thread reserve and needs final gland selection or spotface.
+- Rear gland entry is now a through M12x1.5 tap at X=-12.5,Y=-104.5,Z=-163.5, directed+Z. It accepts the stock LAPP53111200 8mm thread directly, without an internal nut. The STEP has the nominal12mm major diameter, not the tap-drill diameter (nominal10.5mm). Wall8±0.1mm; combined thread-end allowances≤1mm, and inspect≥6mm usable engagement with the actual gland. External body/tool envelopes checked; gland-to-motor gap6.593mm. Cable bend/stripped-lead routing and sealing are not qualified.
 - Bench cover removal requires supporting/disconnecting the moving module first. It is not verified as an in-place extraction with surrounding fixed bridge attached.
 
 ## Load and release gates
@@ -45,3 +45,7 @@ Body pivot bores: finish two 7.8 mm pilots to 8 H7 (8.000–8.015 mm) for the re
 This revision is a smaller comparative prototype, not a load-rated mechanism. Moving the supports behind the wheel increases axle bending: bearing spacing 12 mm, wheel centre overhang 24.7 mm. The conditional 150 N radial screen produces 459 N front and 309 N rear reactions. A conservative 5 mm circular core inside the 6 mm D shaft gives 302 MPa bending and 0.192 mm tip deflection; adding 1.35 Nm torque gives 317 MPa equivalent stress. The selected shaft's alloy/yield/fatigue properties are unspecified. Do not interpret the supplier bearing static rating as a complete mechanism safety factor. Establish actual preload/traction force and qualify the shaft, hub, bearing flanges, boss and pivot roots; use a stronger shaft/material or a larger axle redesign if required. No FEA or fatigue proof is claimed.
 
 Other existing gates: real window load and travel, site dimensions, obsolete clamp replacement, spring force curve/preload calibration, coupling torque/axial grip, humidity corrosion, sun/heat tolerance, gland/wiring/service access, locally enforced end limits, latched jam cutoff and runtime timeout. A valid STEP file does not resolve these. Supplier must review tooling, setups, minimum fillets, thin cover machining, precision fits, surface finish and cost before fabrication release.
+
+## Q6 contact travel and tolerance requirements
+
+Contact-side stop-slot angular extent increases2degrees. Clearance verification includes−2…8degrees; do not restore the old stop-slot outline. Actual spring tension sets tire contact; the nominal0.35mm tire indentation is not a certified preload. The full interface disposition and proposed inspection requirements are in audit/FIT_AUDIT.md (retained in the source package). Shaft/bearing fit, paired-pivot alignment, actual purchased fastener stacks and clamp replacement remain open. These requirements must be agreed with the shop before fabrication; ordinary default machining tolerance does not close them.

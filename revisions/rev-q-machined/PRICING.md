@@ -113,4 +113,4 @@ Each amount below is the **whole line purchase cost**, not the cost of only the 
 
 [Download CSV](output/pricing.csv) · [Machine-readable totals](output/pricing_summary.json) · [Design BOM](PARTS_LIST.md) · [Machining scope](MANUFACTURING.md)
 
-Rebuild with `python3 revisions/rev-q-machined/pricing/build_pricing.py`. The generator checks every ID, quantity, SKU and priced pack count against the current BOM, and checks the native CAD SHA256 before writing the report.
+Rebuild with `python3 revisions/rev-q-machined/pricing/build_pricing.py`. The generator checks every ID, quantity, SKU and priced pack count against the preserved Q5 BOM, and checks the preserved Q5 native CAD SHA256 before writing the report.
