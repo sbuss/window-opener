@@ -1,0 +1,227 @@
+[
+  {
+    "id": "D04",
+    "url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"8.99\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"8.99\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"8.99\">",
+      "\"sku\":\"1400-0032-0037\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$8.99\"",
+      "\"sku\": \"1400-0032-0037\"",
+      "\"price\": \"8.99\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "D06",
+    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"3.39\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"3.39\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"3.39\">",
+      "\"sku\":\"2101-0006-0060\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$3.39\"",
+      "\"sku\": \"2101-0006-0060\"",
+      "\"price\": \"3.39\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "D07",
+    "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"6.99\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"6.99\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"6.99\">",
+      "\"sku\":\"4002-0006-0006\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$6.99\"",
+      "\"sku\": \"4002-0006-0006\"",
+      "\"price\": \"6.99\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "P02",
+    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"2.29\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"2.29\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"2.29\">",
+      "\"sku\":\"1521-0008-0020\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$2.29\"",
+      "\"sku\": \"1521-0008-0020\"",
+      "\"price\": \"2.29\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "P05",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-8mm-length-4-pack/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"2.14\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"2.14\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"2.14\">",
+      "\"sku\":\"1502-0006-0080\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$2.14\"",
+      "\"sku\": \"1502-0006-0080\"",
+      "\"price\": \"2.14\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "P09",
+    "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"5.49\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"5.49\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"5.49\">",
+      "\"sku\":\"2915-0001-0002\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$5.49\"",
+      "\"sku\": \"2915-0001-0002\"",
+      "\"price\": \"5.49\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "F01",
+    "url": "https://www.servocity.com/6-32-x-1-25-1-1-4-zinc-plated-socket-head-machine-screw/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"4.79\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"4.79\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"4.79\">",
+      "\"sku\":\"632128\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$4.79\"",
+      "\"sku\": \"632128\"",
+      "\"price\": \"4.79\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "F18",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-18mm-length-25-pack/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"3.89\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"3.89\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"3.89\">",
+      "\"sku\":\"2800-0004-0018\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$3.89\"",
+      "\"sku\": \"2800-0004-0018\"",
+      "\"price\": \"3.89\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "E01",
+    "url": "https://www.adafruit.com/product/3190",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E02",
+    "url": "https://www.adafruit.com/product/4739",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E04",
+    "url": "https://www.adafruit.com/product/1505",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E05",
+    "url": "https://www.adafruit.com/product/352",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E09",
+    "url": "https://www.adafruit.com/product/368",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E11",
+    "url": "https://www.adafruit.com/product/753",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E14",
+    "url": "https://www.adafruit.com/product/1609",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E17",
+    "url": "https://www.adafruit.com/product/2976",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E18",
+    "url": "https://www.adafruit.com/product/1649",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E19",
+    "url": "https://www.adafruit.com/product/2137",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "E21",
+    "url": "https://www.adafruit.com/product/5248",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "S02",
+    "url": "https://www.adafruit.com/product/904",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "S03",
+    "url": "https://www.adafruit.com/product/5776",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "V02",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-11mm-length-4-pack/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"2.34\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"2.34\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"2.34\">",
+      "\"sku\":\"1502-0006-0110\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$2.34\"",
+      "\"sku\": \"1502-0006-0110\"",
+      "\"price\": \"2.34\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  },
+  {
+    "id": "V03",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
+    "price_fields": [
+      "<meta property=\"product:price:amount\" content=\"1.94\" />",
+      "<meta property=\"product:price:currency\" content=\"USD\" />",
+      "<meta itemprop=\"price\" content=\"1.94\">",
+      "<meta itemprop=\"priceCurrency\" content=\"USD\">",
+      "<meta itemprop=\"price\" content=\"1.94\">",
+      "\"sku\":\"1502-0006-0050\"",
+      "\"price\":{\"without_tax\":{\"formatted\":\"$1.94\"",
+      "\"sku\": \"1502-0006-0050\"",
+      "\"price\": \"1.94\"",
+      "\"availability\" : \"https://schema.org/InStock\""
+    ]
+  }
+]

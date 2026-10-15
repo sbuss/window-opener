@@ -8,7 +8,7 @@ allowed={}
 for folder in ('output','cad','machining','reference','research'):
  for p in (R/folder).iterdir():
   if p.suffix in ('.html','.json','.png','.step','.FCStd','.zip','.md','.csv'):allowed['/'+folder+'/'+p.name]=p
-for n in ('README.md','PARTS_CHANGES.md','PARTS_LIST.md','MANUFACTURING.md'):allowed['/'+n]=R/n
+for n in ('README.md','PARTS_CHANGES.md','PARTS_LIST.md','MANUFACTURING.md','PRICING.md'):allowed['/'+n]=R/n
 for n in ('transom_value_rev_p.FCStd','transom_value_rev_p.step'):allowed['/revisions/rev-p-value/cad/'+n]=R.parent/'rev-p-value/cad'/n
 for n in ('verification.json','delivery_checks.json','support_checks.json','comparison.png','cutaway.png','motion_pose.png'):
  allowed['/output/'+n]=R/'output'/n

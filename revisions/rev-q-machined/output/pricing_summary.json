@@ -1,0 +1,103 @@
+{
+  "date": "2026-10-15",
+  "model_commit": "aa1a9ff",
+  "currency": "USD",
+  "categories": {
+    "Mechanical": [
+      154.68,
+      246.68
+    ],
+    "Controls and wiring": [
+      135.04,
+      170.84
+    ],
+    "Protection controller": [
+      15.35,
+      16.85
+    ],
+    "Optional room sensor": [
+      5.95,
+      5.95
+    ]
+  },
+  "stock_base": [
+    305.07,
+    434.37
+  ],
+  "shipping_allowance": [
+    40.0,
+    80.0
+  ],
+  "stock_plus_shipping": [
+    345.07,
+    514.37
+  ],
+  "optional_room_sensor": [
+    5.95,
+    5.95
+  ],
+  "cnc_quote": null,
+  "cnc_scenarios": [
+    {
+      "hypothetical_cnc_usd": 300,
+      "total_before_tax": [
+        645.07,
+        814.37
+      ]
+    },
+    {
+      "hypothetical_cnc_usd": 600,
+      "total_before_tax": [
+        945.07,
+        1114.37
+      ]
+    },
+    {
+      "hypothetical_cnc_usd": 1000,
+      "total_before_tax": [
+        1345.07,
+        1514.37
+      ]
+    }
+  ],
+  "manufacturing_release": false,
+  "native_sha256": "048c37899f1200da0ccc1fdfe512fe9a888b26efe8086d0440609b22597b065c",
+  "price_status_totals": {
+    "Observed listing": {
+      "rows": 29,
+      "amount": [
+        167.03,
+        167.03
+      ]
+    },
+    "Allowance, not a quote": {
+      "rows": 18,
+      "amount": [
+        99.7,
+        229.0
+      ]
+    },
+    "Listed, out of stock": {
+      "rows": 4,
+      "amount": [
+        37.35,
+        37.35
+      ]
+    },
+    "Prior observation": {
+      "rows": 2,
+      "amount": [
+        6.94,
+        6.94
+      ]
+    },
+    "Included in machining scope instead": {
+      "rows": 1,
+      "amount": null
+    },
+    "Quote required": {
+      "rows": 3,
+      "amount": null
+    }
+  }
+}

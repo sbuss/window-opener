@@ -2,7 +2,7 @@
 
 Two sealed flanged bearings now seat directly in one integral boss in the enclosure. Both are on the motor side of the wheel. The axle projects beyond them; there is no outer bearing post. Short shoulder screws seat in the fixed bridge, removing the former external pivot spacer/nut stacks.
 
-[Interactive Q4/Q5 comparison](http://127.0.0.1:8775/output/comparison.html) · [Q5 only](output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [Assembly STEP](cad/transom_machined_rev_q.step) · [Parts list](PARTS_LIST.md) · [Machining notes](MANUFACTURING.md) · [Research](research/Q5_SELECTION.md)
+[Interactive Q4/Q5 comparison](http://127.0.0.1:8775/output/comparison.html) · [Q5 only](output/motion_review.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [Assembly STEP](cad/transom_machined_rev_q.step) · [Parts list](PARTS_LIST.md) · [Dated purchase budget](PRICING.md) · [Machining notes](MANUFACTURING.md) · [Research](research/Q5_SELECTION.md)
 
 | Metric | Preserved Q4 | Q5 |
 |---|---:|---:|

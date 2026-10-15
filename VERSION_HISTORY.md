@@ -1,5 +1,11 @@
 # Model milestones
 
+## Rev Q5 pricing audit — 2026-10-15
+
+Documentation-only update on `codex/integral-bearing-q5`, tied to model commit `aa1a9ff` / tag `rev-q5-integral-bearings`. Preserves all native CAD, source geometry and machining exports. Adds a dated 57-line linked price ledger, reproducible pricing generator, CSV and JSON totals. Stock hardware including the protection controller budgets $305.07–$434.37; shipping allowance $40–$80; optional room sensor $5.95. Three CNC parts remain unquoted. CNC scenarios are arithmetic examples, not supplier estimates. Eighteen rows use explicit allowances, four listing prices are out of stock, and two observations are retained from 2026-10-14. Whole packs are counted. Shop finishing replaces buying a hand reamer in this budget; its cost remains within the unknown machining quote.
+
+Validation: all BOM IDs, quantities, SKUs and priced purchase-pack counts checked; native SHA256 unchanged; delivery integrity checks pass. Physical status is unchanged: shaft strength, replacement clamp fit/grip, actual operating loads, travel, spring calibration and protected controls remain unqualified. No manufacturing release, vendor upload, purchase or remote push.
+
 ## Rev Q5 integral bearing support / short pivots — 2026-10-14
 
 Branch: `codex/integral-bearing-q5`; milestone tag: `rev-q5-integral-bearings`. Q4 remains at `rev-q4-compact-drivetrain`, with byte-identical native, mesh and BOM snapshots in `revisions/rev-q-machined/reference/`. Git status was inspected and clean before regeneration. FreeCAD recovery files were retained.
