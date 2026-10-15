@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q12 \u2014 spring hooks directly through plate holes",
+  "revision": "Q13 \u2014 thicker contoured spring bearing seats",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -60,7 +60,7 @@
   "spring_sku": "MISUMI AUS10-50",
   "spring_fixed_xy_mm": [
     -22.0,
-    -39.52103901827928
+    -39.87103901827928
   ],
   "spring_moving_xy_mm": [
     -29.0,
@@ -78,7 +78,9 @@
   "bridge_outer_radius_mm": 1,
   "spring_anchor_datum": "Hole centres;AUS catalog L is overall length including hook wire",
   "spring_hole_diameter_mm": 4.5,
-  "spring_lug_thickness_mm": 1.0,
+  "spring_lug_thickness_mm": 2.0,
+  "spring_seat_profile_radius_mm": 3.4,
+  "spring_seat_edge_radius_mm": 0.2,
   "spring_loop_inside_diameter_mm": 7.6,
   "spring_wire_diameter_mm": 1.2,
   "spring_outer_diameter_mm": 10.0,
@@ -88,7 +90,7 @@
   "spring_rate_N_per_mm": 0.98,
   "spring_initial_tension_N": 5.49,
   "spring_max_working_length_mm": 74.8,
-  "spring_hook_opening_accept_min_mm": 1.25,
+  "spring_hook_opening_accept_min_mm": 2.3,
   "spring_loop_alignment_accept_deg": 10,
   "jaw_bolt_z_mm": -36.0,
   "spring_anchor_adjustment": "Direct4.5mm holes;stock coplanar-hook spring selected by reference rate and drawing",

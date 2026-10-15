@@ -9,16 +9,18 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q12 — spring hooks directly through plate holes',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q13 — thicker contoured spring bearing seats',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['spring_eye_plane_offsets_mm']=[8.0,27.5]
 # These are hole centres,not eye centres. Loaded hook seats are solved from them.
 u=(-5/math.hypot(5,57),-57/math.hypot(5,57));seat=5.5
-P['spring_fixed_xy_mm']=[-22.0,-45-u[1]*seat]
+P['spring_fixed_xy_mm']=[-22.0,-45-u[1]*seat-.35]
 P['spring_moving_xy_mm']=[-29.0,-107.5]
 P['spring_sku']='MISUMI AUS10-50'
 P['spring_anchor_datum']='Hole centres;AUS catalog L is overall length including hook wire'
 P['spring_hole_diameter_mm']=4.5
-P['spring_lug_thickness_mm']=1.0
+P['spring_lug_thickness_mm']=2.0
+P['spring_seat_profile_radius_mm']=3.4
+P['spring_seat_edge_radius_mm']=.2
 P['spring_loop_inside_diameter_mm']=7.6
 P['spring_wire_diameter_mm']=1.2
 P['spring_outer_diameter_mm']=10.0
@@ -28,7 +30,7 @@ P['spring_max_force_N']=30.99
 P['spring_rate_N_per_mm']=.98
 P['spring_initial_tension_N']=5.49
 P['spring_max_working_length_mm']=74.8
-P['spring_hook_opening_accept_min_mm']=1.25
+P['spring_hook_opening_accept_min_mm']=2.30
 P['spring_loop_alignment_accept_deg']=10
 
 P['jaw_bolt_z_mm']=-36.0
@@ -123,7 +125,7 @@ for o in src.Objects:
   for x in (-29.21,16):sh=sh.fuse(Part.makeBox(13.21,7,20,V(x,-3.5,z-10)))
   sh=sh.cut(Part.makeCylinder(P['tube_od']/2+2.5,20,center)).cut(Part.makeCylinder(4.7625,12,V(0,-25.4,z),V(0,1,0))).removeSplitter()
  q=meta[n];sku=q['sku'];note=q['note']
- if n=='Stock_6mm_D_shaft':sku='Q04_axle';note='Specified 17-4PH H1025 axle,60mm long; full-round5.985+/-0.002mm journals,forward5.45+/-0.025mm D-flat and R2 runout. See Q12_INTERFACE_CONTROL.md;150N static calculation is not a fatigue proof.'
+ if n=='Stock_6mm_D_shaft':sku='Q04_axle';note='Specified 17-4PH H1025 axle,60mm long; full-round5.985+/-0.002mm journals,forward5.45+/-0.025mm D-flat and R2 runout. See Q13_INTERFACE_CONTROL.md;150N static calculation is not a fatigue proof.'
  if n.startswith('Direct_pipe_clamp_'):sku='Walraven CR3379028';note='Current BISMAT Flash25-28mm,3/8-16 connection;58.42mm width,43.18mm height,20mm band,h25.4mm. Catalog outer envelope and simplified boss/latch; no detailed latch/tool geometry claimed.'
  if n=='Motor_clamp_88':note='Q5 motor clamp at Z=-85.85; feet seat on integral 10 mm pedestals. M4x20 gives 6 mm nominal engagement.'
  if n=='Flexible_6_to_6_coupler':note='Q5 25 mm coupling; rear axial stop via 2 mm spacer. Rear spacer meets coupling; nominal0.15mm free gap is at the rear OUTER bearing flange. Opposing inner-ring stop is wheel hub via second2mm spacer.'
@@ -134,7 +136,7 @@ A.closeDocument(src.Name)
 def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
 # The existing stock2mm spacer is reused at the rear bearing.
 for name,z in [('Rear_inner_race_spacer',-41.85),('Front_inner_race_spacer',-21.7)]:
- add(name,cyl(4,2,(0,CY,z)).cut(cyl(3.05,2,(0,CY,z))),sku='1521-0008-0020',note='Stock 2 mm spacer touches inner ring only; Rear bearing/spacer shift0.15mm back:rear outer ring floats axially with0.15mm flange gap;locating front ring retained. See Q12_INTERFACE_CONTROL.md.')
+ add(name,cyl(4,2,(0,CY,z)).cut(cyl(3.05,2,(0,CY,z))),sku='1521-0008-0020',note='Stock 2 mm spacer touches inner ring only; Rear bearing/spacer shift0.15mm back:rear outer ring floats axially with0.15mm flange gap;locating front ring retained. See Q13_INTERFACE_CONTROL.md.')
 # Catalog boundary envelopes; races and seals are simplified, no internal balls modeled.
 for name,z,front in [('Integral_bearing_rear',-39.85,False),('Integral_bearing_front',-27.7,True)]:
  sh=cyl(9.5,6,(0,CY,z)).cut(cyl(3,6,(0,CY,z)))
@@ -235,19 +237,20 @@ for z in (-145.5,-48):
   fil=fil.cut(cyl(rad,yy-ybase+2,(xx,ybase-1,facez+rad if front else facez-rad),(0,1,0)))
   body=body.fuse(fil)
 # One short plate per spring end. The spring hooks pass through the holes;
-# no cross-pin,washer,nut or second cheek. Thin only the local hook lip.
+# no cross-pin,washer,nut or second cheek. Contour the2mm bearing lip;no added parts.
 def spring_lug(x,y,z,yroot,fixed):
+ from spring_geometry import seat_bore,LIP_T,EDGE_R
  tip=y-4.5 if fixed else y+4.5
  lo,hi=sorted((tip,yroot))
- sh=rounded(x-6,lo,12,hi-lo,1.5).extrude(V(0,0,1));sh.translate(V(0,0,z-.5))
- # A broad3mm root stops clear of the hook's circular sweep.
+ sh=rounded(x-6,lo,12,hi-lo,1.5).extrude(V(0,0,LIP_T));sh.translate(V(0,0,z-LIP_T/2))
+ # Thick root joins the saddle/floor directly. A shallow curved bore follows
+ # the hook's inner bend, with clearance, instead of two flat sharp rims.
  stop=y+3.2 if fixed else y-3.2
  a,b=sorted((stop,yroot))
  root=rounded(x-6,a,12,b-a,1).extrude(V(0,0,3));root.translate(V(0,0,z-1.5))
- sh=sh.cut(cyl(2.25,5,(x,y,z-2.5))).removeSplitter()
- # R0.2 on both hole rims and free lip edges removes the wire-cutting edge.
- edges=[e for e in sh.Edges if e.BoundBox.ZLength<1e-5 and abs(abs(e.CenterOfMass.z-z)-.5)<1e-5]
- sh=sh.makeFillet(.2,edges)
+ sh=sh.cut(seat_bore(x,y,z)).removeSplitter()
+ edges=[e for e in sh.Edges if e.BoundBox.ZLength<1e-5 and abs(abs(e.CenterOfMass.z-z)-LIP_T/2)<1e-5]
+ sh=sh.makeFillet(EDGE_R,edges)
  return sh.fuse(root).removeSplitter()
 for z,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm']):
  E=z+off;x,y=P['spring_moving_xy_mm']
@@ -322,7 +325,7 @@ for x,z in cover_xy:
 for z in (-151.5,-54):cover=cover.cut(cyl(7,12,(18,-54,z-8)))
 cover=cover.cut(xzface(rounded(-32,-32.5,18,12,3),-135).extrude(V(0,120,0)))
 cover=cover.removeSplitter()
-# Q12: design the local supports directly; do not trim pieces from an old bridge.
+# Q13: design the local supports directly; do not trim pieces from an old bridge.
 # One simple transverse web carries each existing pivot, spring and stop.
 def local_web(z,rear=False):
  pts=([(0,-30.45),(17,-30.45),(29,-43),(29,-77),(15,-77),(11,-63.175),(0,-50)] if rear else
@@ -333,7 +336,7 @@ def local_web(z,rear=False):
  stop=z+.475
  sh=sh.fuse(cyl(6.5,10.7,(18,-54,z-7.525)))
  sh=sh.cut(cyl(3,3.175-.475+.1,(18,-54,stop))).cut(cyl(2.5,7,(18,-54,stop-7)))
- thread_specs.append(dict(part='Q06_rear_drop' if rear else 'Q03_front_drop',x=18,y=-54,z=stop,axis=[0,0,-1],thread='M5x0.8',thread_depth_mm=7,modeled_depth_mm=7,note='6mm engagement; matched shoulder register and runout relief per Q12_INTERFACE_CONTROL.md.'))
+ thread_specs.append(dict(part='Q06_rear_drop' if rear else 'Q03_front_drop',x=18,y=-54,z=stop,axis=[0,0,-1],thread='M5x0.8',thread_depth_mm=7,modeled_depth_mm=7,note='6mm engagement; matched shoulder register and runout relief per Q13_INTERFACE_CONTROL.md.'))
  if rear:
   sh=sh.cut(cyl(22,5,(0,CY+7,z-.5)))
   # Preserve the complete stop-screw/sleeve bearing seat beside the motor relief.
@@ -368,7 +371,7 @@ custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cove
 manifest=[]
 for n,sh,role,moving,sku in custom:
  assert len(sh.Solids)==1,(n,len(sh.Solids))
- add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'Q12 direct spring hook holes in short integral plates on clamp saddle/foot and floor. Four cross-pins,eight washers,four nuts and paired fork ears removed. See Q12_INTERFACE_CONTROL.md.')
+ add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'Q13 contoured2mm spring bearing seats in short integral plates on clamp saddle/foot and floor. Four cross-pins,eight washers,four nuts and paired fork ears removed. See Q13_INTERFACE_CONTROL.md.')
  quote=sh.copy()
  stations=(-145.5,-48) if sku=='Q01_body' else ()
  for z in stations:
@@ -379,9 +382,11 @@ for n,sh,role,moving,sku in custom:
  quote.exportStep(str(R/'machining'/f'{sku}.step'));sh.exportStep(str(R/'machining'/f'{sku}_finished_reference.step'))
  b=quote.BoundBox
  manifest.append(dict(id=sku,quantity=1,material='6061-T6',quote_step=sku+'.step',finished_reference=sku+'_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=quote.Volume,mass_g=quote.Volume*.0027,secondary_operation='Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md' if stations else ('M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table' if sku in ('Q03_front_drop','Q06_rear_drop') else ('Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap' if sku=='Q05_keeper' else 'Verify cover flatness and fit')),status='STUDY / supplier review required'))
+ for_profile=sku in ('Q01_body','Q03_front_drop','Q06_rear_drop')
+ if for_profile:manifest[-1]['secondary_operation']+=';spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q13_INTERFACE_CONTROL.md'
 axle=next(q['base'] for q in items if q['name']=='Stock_6mm_D_shaft')
 axle.exportStep(str(R/'machining/Q04_axle.step'));axle.exportStep(str(R/'machining/Q04_axle_finished_reference.step'))
-b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ12_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
+b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ13_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
 for x in (-bx,bx):
  bolt=cyl(2,20,(x,-36,jz),(0,1,0)).fuse(cyl(3.5,4,(x,-40,jz),(0,1,0)))
  add('Front_capture_M4_'+str(int(x)),bolt,'adapter',False,sku='2800-0004-0020',note='Same stock M4x20 SKU as motor;6mm lowerjaw+4mm oldstrip+4mm upperjaw+3.2mm nut leaves2.8mm nominal tip projection. No tapped aluminum clip threads.')

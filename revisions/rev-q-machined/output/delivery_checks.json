@@ -2,12 +2,12 @@
   "scope": "Local delivery integrity. Not online stock/price verification or manufacturing acceptance.",
   "both_springs_animate_finitely_at_nine_poses": true,
   "pass_all": true,
-  "html_scripts_checked": 5,
-  "local_links_checked": 33,
+  "html_scripts_checked": 6,
+  "local_links_checked": 41,
   "bom_rows": 60,
   "viewer_mesh_matches": true,
   "archive_matches": true,
   "prior_models_preserved": true,
-  "native_sha256": "71744412534e59fca07f261eca0aeff9230bf0ba989dc82a2ccb46c70d612934",
+  "native_sha256": "759f44f302fdd9a48a450e36ccaf8edfb843033ac74a2d48a0fb7f22487ff3fb",
   "manufacturing_release": false
 }
