@@ -13,7 +13,7 @@
       ],
       "volume_mm3": 210430.8367363338,
       "mass_g": 568.1632591881013,
-      "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q13_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q14_INTERFACE_CONTROL.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -27,8 +27,8 @@
         20.000000000000085,
         195.3013348099414
       ],
-      "volume_mm3": 19645.712035342036,
-      "mass_g": 53.0434224954235,
+      "volume_mm3": 19033.4586988305,
+      "mass_g": 51.39033848684236,
       "secondary_operation": "Verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
@@ -43,9 +43,9 @@
         47.0,
         41.525
       ],
-      "volume_mm3": 15351.464659658763,
-      "mass_g": 41.44895458107866,
-      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q13_INTERFACE_CONTROL.md",
+      "volume_mm3": 17020.97945016271,
+      "mass_g": 45.95664451543932,
+      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q14_INTERFACE_CONTROL.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -59,9 +59,9 @@
         51.09999999999997,
         29.0
       ],
-      "volume_mm3": 8495.961370128856,
-      "mass_g": 22.939095699347913,
-      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q13_INTERFACE_CONTROL.md",
+      "volume_mm3": 10887.09123323924,
+      "mass_g": 29.39514632974595,
+      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q14_INTERFACE_CONTROL.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -93,7 +93,7 @@
       ],
       "volume_mm3": 1653.6121216256834,
       "mass_g": 12.898174548680329,
-      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ13_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ14_INTERFACE_CONTROL.md",
       "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
@@ -197,7 +197,7 @@
       "thread": "M5x0.8",
       "thread_depth_mm": 7,
       "modeled_depth_mm": 7,
-      "note": "6mm engagement; matched shoulder register and runout relief per Q13_INTERFACE_CONTROL.md."
+      "note": "6mm engagement; matched shoulder register and runout relief per Q14_INTERFACE_CONTROL.md."
     },
     {
       "part": "Q06_rear_drop",
@@ -212,7 +212,7 @@
       "thread": "M5x0.8",
       "thread_depth_mm": 7,
       "modeled_depth_mm": 7,
-      "note": "6mm engagement; matched shoulder register and runout relief per Q13_INTERFACE_CONTROL.md."
+      "note": "6mm engagement; matched shoulder register and runout relief per Q14_INTERFACE_CONTROL.md."
     }
   ],
   "units": "mm",

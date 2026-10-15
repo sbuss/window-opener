@@ -1,0 +1,5438 @@
+{
+  "native_sha256": "ff705e0a1a7b7c0e29f9f6e9959c9e15eb322ce61d3eca66e3307cdd133989df",
+  "prior_sha256": "759f44f302fdd9a48a450e36ccaf8edfb843033ac74a2d48a0fb7f22487ff3fb",
+  "pass_all": true,
+  "physical_validation": false,
+  "force_vector_sensitivity_N": 150,
+  "load_cases": "150Nforce-vector envelope at pivot or release stop separately,not simultaneous loads",
+  "pivot_load_z_offset_from_web_datum_mm": 10.675,
+  "K_allowance": 2,
+  "acceptance_screen_MPa": 200,
+  "screen_limit_note": "Engineering comparison threshold,not certified hot yield or a safety-factor claim.",
+  "excluded_old_spring_tab_area_mm2": 36.0,
+  "cover_local_relief_removed_mm3": 612.2530248637559,
+  "root_sections": {
+    "Machined_rear_drop": {
+      "Q13": {
+        "junction": {
+          "y_mm": -30.46,
+          "load_point_xy_mm": [
+            18,
+            -54
+          ],
+          "area_mm2": 16.65983460764198,
+          "centroid_xz_mm": [
+            13.704148907025548,
+            -149.8388650395452
+          ],
+          "I_xx_mm4": 14.003481844415791,
+          "I_zz_mm4": 39.74037068603138,
+          "I_xz_mm4": -3.2430516672721397,
+          "normal_stress_bound_MPa": 568.519626837761,
+          "rectangle_torsion_screen_MPa": 184.574762572996,
+          "direct_shear_screen_MPa": 13.504940171996727,
+          "torsion_rectangle_xz_mm": [
+            12.3,
+            16.294956641471458,
+            -151.475,
+            -148.35
+          ],
+          "K2_combined_screen_MPa": 1328.0380597232613
+        },
+        "worst": {
+          "y_mm": -30.46,
+          "load_point_xy_mm": [
+            22,
+            -71
+          ],
+          "area_mm2": 16.65983460764198,
+          "centroid_xz_mm": [
+            13.704148907025548,
+            -149.8388650395452
+          ],
+          "I_xx_mm4": 14.003481844415791,
+          "I_zz_mm4": 39.74037068603138,
+          "I_xz_mm4": -3.2430516672721397,
+          "normal_stress_bound_MPa": 937.5619462468303,
+          "rectangle_torsion_screen_MPa": 226.44569370086975,
+          "direct_shear_screen_MPa": 13.504940171996727,
+          "torsion_rectangle_xz_mm": [
+            12.3,
+            16.294956641471458,
+            -151.475,
+            -148.35
+          ],
+          "K2_combined_screen_MPa": 2051.098557493633
+        },
+        "samples": [
+          {
+            "y_mm": -30.46,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 16.65983460764198,
+            "centroid_xz_mm": [
+              13.704148907025548,
+              -149.8388650395452
+            ],
+            "I_xx_mm4": 14.003481844415791,
+            "I_zz_mm4": 39.74037068603138,
+            "I_xz_mm4": -3.2430516672721397,
+            "normal_stress_bound_MPa": 568.519626837761,
+            "rectangle_torsion_screen_MPa": 184.574762572996,
+            "direct_shear_screen_MPa": 13.504940171996727,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              16.294956641471458,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1328.0380597232613
+          },
+          {
+            "y_mm": -30.46,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 16.65983460764198,
+            "centroid_xz_mm": [
+              13.704148907025548,
+              -149.8388650395452
+            ],
+            "I_xx_mm4": 14.003481844415791,
+            "I_zz_mm4": 39.74037068603138,
+            "I_xz_mm4": -3.2430516672721397,
+            "normal_stress_bound_MPa": 937.5619462468303,
+            "rectangle_torsion_screen_MPa": 226.44569370086975,
+            "direct_shear_screen_MPa": 13.504940171996727,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              16.294956641471458,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 2051.098557493633
+          },
+          {
+            "y_mm": -30.599999999999998,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 18.438419963735686,
+            "centroid_xz_mm": [
+              13.985890111562828,
+              -149.84596764594994
+            ],
+            "I_xx_mm4": 15.506299658618051,
+            "I_zz_mm4": 53.49749542950351,
+            "I_xz_mm4": -3.58869189172588,
+            "normal_stress_bound_MPa": 492.3823120091629,
+            "rectangle_torsion_screen_MPa": 160.0693474016698,
+            "direct_shear_screen_MPa": 12.202294336801122,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              16.855141005595467,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1151.473658962797
+          },
+          {
+            "y_mm": -30.599999999999998,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 18.438419963735686,
+            "centroid_xz_mm": [
+              13.985890111562828,
+              -149.84596764594994
+            ],
+            "I_xx_mm4": 15.506299658618051,
+            "I_zz_mm4": 53.49749542950351,
+            "I_xz_mm4": -3.58869189172588,
+            "normal_stress_bound_MPa": 813.2404646348791,
+            "rectangle_torsion_screen_MPa": 195.61962947414793,
+            "direct_shear_screen_MPa": 12.202294336801122,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              16.855141005595467,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1778.6848055448227
+          },
+          {
+            "y_mm": -31.297916666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 21.313750657424293,
+            "centroid_xz_mm": [
+              14.440781888196687,
+              -149.85494288091434
+            ],
+            "I_xx_mm4": 17.93273802003258,
+            "I_zz_mm4": 81.97823321247053,
+            "I_xz_mm4": -4.146753308536059,
+            "normal_stress_bound_MPa": 396.6524064952231,
+            "rectangle_torsion_screen_MPa": 131.25585880362536,
+            "direct_shear_screen_MPa": 10.556201088768487,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              17.760756972111565,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 933.0918766578635
+          },
+          {
+            "y_mm": -31.297916666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 21.313750657424293,
+            "centroid_xz_mm": [
+              14.440781888196687,
+              -149.85494288091434
+            ],
+            "I_xx_mm4": 17.93273802003258,
+            "I_zz_mm4": 81.97823321247053,
+            "I_xz_mm4": -4.146753308536059,
+            "normal_stress_bound_MPa": 662.8889440665209,
+            "rectangle_torsion_screen_MPa": 159.25186497864135,
+            "direct_shear_screen_MPa": 10.556201088768487,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              17.760756972111565,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1450.4152371928374
+          },
+          {
+            "y_mm": -31.99583333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 23.43252555782267,
+            "centroid_xz_mm": [
+              14.77565548564088,
+              -149.86014704690447
+            ],
+            "I_xx_mm4": 19.719003762182485,
+            "I_zz_mm4": 108.4921836482562,
+            "I_xz_mm4": -4.557576374243917,
+            "normal_stress_bound_MPa": 342.89720793714747,
+            "rectangle_torsion_screen_MPa": 115.60278141529835,
+            "direct_shear_screen_MPa": 9.601736661712552,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              18.428087649402396,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 811.4357873591255
+          },
+          {
+            "y_mm": -31.99583333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 23.43252555782267,
+            "centroid_xz_mm": [
+              14.77565548564088,
+              -149.86014704690447
+            ],
+            "I_xx_mm4": 19.719003762182485,
+            "I_zz_mm4": 108.4921836482562,
+            "I_xz_mm4": -4.557576374243917,
+            "normal_stress_bound_MPa": 581.1232144785934,
+            "rectangle_torsion_screen_MPa": 139.40283196948673,
+            "direct_shear_screen_MPa": 9.601736661712552,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              18.428087649402396,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1271.7095184433315
+          },
+          {
+            "y_mm": -32.69375,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 25.55130045822107,
+            "centroid_xz_mm": [
+              15.11032870543697,
+              -149.86448815396838
+            ],
+            "I_xx_mm4": 21.504210703290283,
+            "I_zz_mm4": 140.22384677077045,
+            "I_xz_mm4": -4.968153616571472,
+            "normal_stress_bound_MPa": 300.58918787249087,
+            "rectangle_torsion_screen_MPa": 103.1297094685105,
+            "direct_shear_screen_MPa": 8.805560622285077,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              19.09541832669324,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 715.3806649239037
+          },
+          {
+            "y_mm": -32.69375,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 25.55130045822107,
+            "centroid_xz_mm": [
+              15.11032870543697,
+              -149.86448815396838
+            ],
+            "I_xx_mm4": 21.504210703290283,
+            "I_zz_mm4": 140.22384677077045,
+            "I_xz_mm4": -4.968153616571472,
+            "normal_stress_bound_MPa": 515.12986673625,
+            "rectangle_torsion_screen_MPa": 123.51200835898632,
+            "direct_shear_screen_MPa": 8.805560622285077,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              19.09541832669324,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1127.6215620269902
+          },
+          {
+            "y_mm": -33.391666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 27.67007535861948,
+            "centroid_xz_mm": [
+              15.444847576789133,
+              -149.86816445733018
+            ],
+            "I_xx_mm4": 23.28860206294565,
+            "I_zz_mm4": 177.64501295030036,
+            "I_xz_mm4": -5.378541504165152,
+            "normal_stress_bound_MPa": 265.79715673350995,
+            "rectangle_torsion_screen_MPa": 92.9882669299303,
+            "direct_shear_screen_MPa": 8.131312185825246,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              19.76274900398408,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 636.6274777898318
+          },
+          {
+            "y_mm": -33.391666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 27.67007535861948,
+            "centroid_xz_mm": [
+              15.444847576789133,
+              -149.86816445733018
+            ],
+            "I_xx_mm4": 23.28860206294565,
+            "I_zz_mm4": 177.64501295030036,
+            "I_xz_mm4": -5.378541504165152,
+            "normal_stress_bound_MPa": 460.81444895881737,
+            "rectangle_torsion_screen_MPa": 110.5216386081846,
+            "direct_shear_screen_MPa": 8.131312185825246,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              19.76274900398408,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 1009.1293763746959
+          },
+          {
+            "y_mm": -34.08958333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 29.78885025901785,
+            "centroid_xz_mm": [
+              15.779245033650888,
+              -149.8713178088523
+            ],
+            "I_xx_mm4": 25.072351865071084,
+            "I_zz_mm4": 221.22746882723737,
+            "I_xz_mm4": -5.788780440412545,
+            "normal_stress_bound_MPa": 236.7145036837191,
+            "rectangle_torsion_screen_MPa": 84.60809514762302,
+            "direct_shear_screen_MPa": 7.552975165144239,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.430079681274908,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 571.0157437332667
+          },
+          {
+            "y_mm": -34.08958333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 29.78885025901785,
+            "centroid_xz_mm": [
+              15.779245033650888,
+              -149.8713178088523
+            ],
+            "I_xx_mm4": 25.072351865071084,
+            "I_zz_mm4": 221.22746882723737,
+            "I_xz_mm4": -5.788780440412545,
+            "normal_stress_bound_MPa": 415.3679951105007,
+            "rectangle_torsion_screen_MPa": 99.72114296639526,
+            "direct_shear_screen_MPa": 7.552975165144239,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.430079681274908,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 910.0632519222286
+          },
+          {
+            "y_mm": -34.7875,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 31.907625159416263,
+            "centroid_xz_mm": [
+              16.11354526247097,
+              -149.8740523834797
+            ],
+            "I_xx_mm4": 26.855587911531554,
+            "I_zz_mm4": 271.4429985504413,
+            "I_xz_mm4": -6.198900097258797,
+            "normal_stress_bound_MPa": 212.0648497253529,
+            "rectangle_torsion_screen_MPa": 77.59146823213426,
+            "direct_shear_screen_MPa": 7.051443467286173,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              21.09741035856575,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 515.6152363610066
+          },
+          {
+            "y_mm": -34.7875,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 31.907625159416263,
+            "centroid_xz_mm": [
+              16.11354526247097,
+              -149.8740523834797
+            ],
+            "I_xx_mm4": 26.855587911531554,
+            "I_zz_mm4": 271.4429985504413,
+            "I_xz_mm4": -6.198900097258797,
+            "normal_stress_bound_MPa": 376.8051053502573,
+            "rectangle_torsion_screen_MPa": 90.61550645956758,
+            "direct_shear_screen_MPa": 7.051443467286173,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              21.09741035856575,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 826.0716354943128
+          },
+          {
+            "y_mm": -35.485416666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 34.02640005981467,
+            "centroid_xz_mm": [
+              16.447766425607046,
+              -149.87644640942318
+            ],
+            "I_xx_mm4": 28.63840617272797,
+            "I_zz_mm4": 328.7633845529393,
+            "I_xz_mm4": -6.608922756291697,
+            "normal_stress_bound_MPa": 190.92296009445624,
+            "rectangle_torsion_screen_MPa": 71.65245584284085,
+            "direct_shear_screen_MPa": 6.612369731966272,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              21.764741035856588,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 468.30641873881797
+          },
+          {
+            "y_mm": -35.485416666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 34.02640005981467,
+            "centroid_xz_mm": [
+              16.447766425607046,
+              -149.87644640942318
+            ],
+            "I_xx_mm4": 28.63840617272797,
+            "I_zz_mm4": 328.7633845529393,
+            "I_xz_mm4": -6.608922756291697,
+            "normal_stress_bound_MPa": 343.68589280033007,
+            "rectangle_torsion_screen_MPa": 82.84931776024844,
+            "direct_shear_screen_MPa": 6.612369731966272,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              21.764741035856588,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 754.003112717246
+          },
+          {
+            "y_mm": -36.18333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 36.14517496021304,
+            "centroid_xz_mm": [
+              16.78192242690483,
+              -149.87855977279423
+            ],
+            "I_xx_mm4": 30.42088011696619,
+            "I_zz_mm4": 393.6604080548142,
+            "I_xz_mm4": -7.018865474754833,
+            "normal_stress_bound_MPa": 172.60301405119978,
+            "rectangle_torsion_screen_MPa": 66.58010982893401,
+            "direct_shear_screen_MPa": 6.224770611771938,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              22.432071713147415,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 427.52053661790393
+          },
+          {
+            "y_mm": -36.18333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 36.14517496021304,
+            "centroid_xz_mm": [
+              16.78192242690483,
+              -149.87855977279423
+            ],
+            "I_xx_mm4": 30.42088011696619,
+            "I_zz_mm4": 393.6604080548142,
+            "I_xz_mm4": -7.018865474754833,
+            "normal_stress_bound_MPa": 314.94243559359234,
+            "rectangle_torsion_screen_MPa": 76.16081014619154,
+            "direct_shear_screen_MPa": 6.224770611771938,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              22.432071713147415,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 691.5226373390963
+          },
+          {
+            "y_mm": -36.88125,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 38.26394986061145,
+            "centroid_xz_mm": [
+              17.116024090700158,
+              -149.88043909575723
+            ],
+            "I_xx_mm4": 32.20306694033654,
+            "I_zz_mm4": 466.6058493990223,
+            "I_xz_mm4": -7.428741531947826,
+            "normal_stress_bound_MPa": 156.5866511454205,
+            "rectangle_torsion_screen_MPa": 62.21529135193056,
+            "direct_shear_screen_MPa": 5.880095419140234,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              23.09940239043826,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 392.07307694072944
+          },
+          {
+            "y_mm": -36.88125,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 38.26394986061145,
+            "centroid_xz_mm": [
+              17.116024090700158,
+              -149.88043909575723
+            ],
+            "I_xx_mm4": 32.20306694033654,
+            "I_zz_mm4": 466.6058493990223,
+            "I_xz_mm4": -7.428741531947826,
+            "normal_stress_bound_MPa": 289.7669688132364,
+            "rectangle_torsion_screen_MPa": 70.35293175174213,
+            "direct_shear_screen_MPa": 5.880095419140234,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              23.09940239043826,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 636.8651961290414
+          },
+          {
+            "y_mm": -37.579166666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 40.38272476100986,
+            "centroid_xz_mm": [
+              17.450079969672974,
+              -149.88212121608746
+            ],
+            "I_xx_mm4": 33.9850118354367,
+            "I_zz_mm4": 548.0714882814847,
+            "I_xz_mm4": -7.838561420301865,
+            "normal_stress_bound_MPa": 142.48268053008812,
+            "rectangle_torsion_screen_MPa": 58.43558656300445,
+            "direct_shear_screen_MPa": 5.571587961794836,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              23.766733067729103,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 361.0654756300219
+          },
+          {
+            "y_mm": -37.579166666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 40.38272476100986,
+            "centroid_xz_mm": [
+              17.450079969672974,
+              -149.88212121608746
+            ],
+            "I_xx_mm4": 33.9850118354367,
+            "I_zz_mm4": 548.0714882814847,
+            "I_xz_mm4": -7.838561420301865,
+            "normal_stress_bound_MPa": 267.5378124203402,
+            "rectangle_torsion_screen_MPa": 65.27451023527843,
+            "direct_shear_screen_MPa": 5.571587961794836,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              23.766733067729103,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 588.6730500503966
+          },
+          {
+            "y_mm": -38.27708333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 42.50149966140823,
+            "centroid_xz_mm": [
+              17.78409691106785,
+              -149.88363562597434
+            ],
+            "I_xx_mm4": 35.76675098329662,
+            "I_zz_mm4": 638.5291039123656,
+            "I_xz_mm4": -8.248333540019445,
+            "normal_stress_bound_MPa": 130.2121925103554,
+            "rectangle_torsion_screen_MPa": 55.145200059105385,
+            "direct_shear_screen_MPa": 5.293839256671001,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              24.43406374501993,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 334.1487542912333
+          },
+          {
+            "y_mm": -38.27708333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 42.50149966140823,
+            "centroid_xz_mm": [
+              17.78409691106785,
+              -149.88363562597434
+            ],
+            "I_xx_mm4": 35.76675098329662,
+            "I_zz_mm4": 638.5291039123656,
+            "I_xz_mm4": -8.248333540019445,
+            "normal_stress_bound_MPa": 247.7690682483128,
+            "rectangle_torsion_screen_MPa": 60.807627171428905,
+            "direct_shear_screen_MPa": 5.293839256671001,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              24.43406374501993,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 545.8854193783627
+          },
+          {
+            "y_mm": -38.975,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 44.62027456180664,
+            "centroid_xz_mm": [
+              18.11808046159674,
+              -149.88500621600298
+            ],
+            "I_xx_mm4": 37.54831369289594,
+            "I_zz_mm4": 738.4504751314072,
+            "I_xz_mm4": -8.658064695809015,
+            "normal_stress_bound_MPa": 119.27487794349757,
+            "rectangle_torsion_screen_MPa": 52.2680117149702,
+            "direct_shear_screen_MPa": 5.042467676883189,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.101394422310772,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 310.35444029566196
+          },
+          {
+            "y_mm": -38.975,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 44.62027456180664,
+            "centroid_xz_mm": [
+              18.11808046159674,
+              -149.88500621600298
+            ],
+            "I_xx_mm4": 37.54831369289594,
+            "I_zz_mm4": 738.4504751314072,
+            "I_xz_mm4": -8.658064695809015,
+            "normal_stress_bound_MPa": 230.07569523581267,
+            "rectangle_torsion_screen_MPa": 56.85893705141599,
+            "direct_shear_screen_MPa": 5.042467676883189,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.101394422310772,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 507.66200275479616
+          },
+          {
+            "y_mm": -39.672916666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 46.73904946220505,
+            "centroid_xz_mm": [
+              18.452035162213082,
+              -149.886252544794
+            ],
+            "I_xx_mm4": 39.329723958758336,
+            "I_zz_mm4": 848.307380491878,
+            "I_xz_mm4": -9.067760458514094,
+            "normal_stress_bound_MPa": 109.47330163361504,
+            "rectangle_torsion_screen_MPa": 49.74270103583542,
+            "direct_shear_screen_MPa": 4.813886094802793,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.76872509960161,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 289.2311696106989
+          },
+          {
+            "y_mm": -39.672916666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 46.73904946220505,
+            "centroid_xz_mm": [
+              18.452035162213082,
+              -149.886252544794
+            ],
+            "I_xx_mm4": 39.329723958758336,
+            "I_zz_mm4": 848.307380491878,
+            "I_xz_mm4": -9.067760458514094,
+            "normal_stress_bound_MPa": 214.14877587507493,
+            "rectangle_torsion_screen_MPa": 53.35356338289513,
+            "direct_shear_screen_MPa": 4.813886094802793,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.76872509960161,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 473.3288697935705
+          },
+          {
+            "y_mm": -40.37083333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 48.85782436260343,
+            "centroid_xz_mm": [
+              18.785964766187803,
+              -149.88739077829206
+            ],
+            "I_xx_mm4": 41.11100161327131,
+            "I_zz_mm4": 968.571598322692,
+            "I_xz_mm4": -9.477425432649019,
+            "normal_stress_bound_MPa": 100.64874542053886,
+            "rectangle_torsion_screen_MPa": 47.51925656162606,
+            "direct_shear_screen_MPa": 4.605129612849298,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              26.436055776892445,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 270.41468049590765
+          },
+          {
+            "y_mm": -40.37083333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 48.85782436260343,
+            "centroid_xz_mm": [
+              18.785964766187803,
+              -149.88739077829206
+            ],
+            "I_xx_mm4": 41.11100161327131,
+            "I_zz_mm4": 968.571598322692,
+            "I_xz_mm4": -9.477425432649019,
+            "normal_stress_bound_MPa": 199.73768398245383,
+            "rectangle_torsion_screen_MPa": 50.23072075701848,
+            "direct_shear_screen_MPa": 4.605129612849298,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              26.436055776892445,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 442.3394798569722
+          },
+          {
+            "y_mm": -41.06875,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 50.976599263001816,
+            "centroid_xz_mm": [
+              19.11987240280187,
+              -149.88843439481627
+            ],
+            "I_xx_mm4": 42.89216319164225,
+            "I_zz_mm4": 1099.7149067750377,
+            "I_xz_mm4": -9.887063457216907,
+            "normal_stress_bound_MPa": 92.67235450018737,
+            "rectangle_torsion_screen_MPa": 45.556433593774415,
+            "direct_shear_screen_MPa": 4.413726254512151,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.103386454183283,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 253.60769636900477
+          },
+          {
+            "y_mm": -41.06875,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 50.976599263001816,
+            "centroid_xz_mm": [
+              19.11987240280187,
+              -149.88843439481627
+            ],
+            "I_xx_mm4": 42.89216319164225,
+            "I_zz_mm4": 1099.7149067750377,
+            "I_xz_mm4": -9.887063457216907,
+            "normal_stress_bound_MPa": 186.63701821893994,
+            "rectangle_torsion_screen_MPa": 47.44051870455872,
+            "direct_shear_screen_MPa": 4.413726254512151,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.103386454183283,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 414.2461332612914
+          },
+          {
+            "y_mm": -41.766666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 53.0953741634002,
+            "centroid_xz_mm": [
+              19.45376070184641,
+              -149.88939472130215
+            ],
+            "I_xx_mm4": 44.67322258976021,
+            "I_zz_mm4": 1242.2090838578317,
+            "I_xz_mm4": -10.2966777584466,
+            "normal_stress_bound_MPa": 85.43864002487929,
+            "rectangle_torsion_screen_MPa": 43.81987390734786,
+            "direct_shear_screen_MPa": 4.237598615450912,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.770717131474115,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 238.56507041173973
+          },
+          {
+            "y_mm": -41.766666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 53.0953741634002,
+            "centroid_xz_mm": [
+              19.45376070184641,
+              -149.88939472130215
+            ],
+            "I_xx_mm4": 44.67322258976021,
+            "I_zz_mm4": 1242.2090838578317,
+            "I_xz_mm4": -10.2966777584466,
+            "normal_stress_bound_MPa": 174.6768856308307,
+            "rectangle_torsion_screen_MPa": 44.94159100009999,
+            "direct_shear_screen_MPa": 4.237598615450912,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.770717131474115,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 388.678748826911
+          },
+          {
+            "y_mm": -42.46458333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 55.21011005991839,
+            "centroid_xz_mm": [
+              19.78699544847687,
+              -149.89027972065205
+            ],
+            "I_xx_mm4": 46.4507966028923,
+            "I_zz_mm4": 1396.220188368482,
+            "I_xz_mm4": -10.705490281309677,
+            "normal_stress_bound_MPa": 78.86699737922521,
+            "rectangle_torsion_screen_MPa": 42.28345805173573,
+            "direct_shear_screen_MPa": 4.075286268180818,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.436775681558583,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 225.09911417304954
+          },
+          {
+            "y_mm": -42.46458333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 55.21011005991839,
+            "centroid_xz_mm": [
+              19.78699544847687,
+              -149.89027972065205
+            ],
+            "I_xx_mm4": 46.4507966028923,
+            "I_zz_mm4": 1396.220188368482,
+            "I_xz_mm4": -10.705490281309677,
+            "normal_stress_bound_MPa": 163.72863312694085,
+            "rectangle_torsion_screen_MPa": 42.70336158678859,
+            "direct_shear_screen_MPa": 4.075286268180818,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.436775681558583,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 365.3589522156757
+          },
+          {
+            "y_mm": -43.1625,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.50590822144066,
+            "centroid_xz_mm": [
+              19.991176454196232,
+              -149.89078927130532
+            ],
+            "I_xx_mm4": 47.53995966500753,
+            "I_zz_mm4": 1496.6112489879804,
+            "I_xz_mm4": -10.955979622270272,
+            "normal_stress_bound_MPa": 74.04106485531244,
+            "rectangle_torsion_screen_MPa": 41.428547935636956,
+            "direct_shear_screen_MPa": 3.981832682482814,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.84490108676245,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 216.04061922292397
+          },
+          {
+            "y_mm": -43.1625,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.50590822144066,
+            "centroid_xz_mm": [
+              19.991176454196232,
+              -149.89078927130532
+            ],
+            "I_xx_mm4": 47.53995966500753,
+            "I_zz_mm4": 1496.6112489879804,
+            "I_xz_mm4": -10.955979622270272,
+            "normal_stress_bound_MPa": 156.0812762313154,
+            "rectangle_torsion_screen_MPa": 41.445516375152955,
+            "direct_shear_screen_MPa": 3.981832682482814,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.84490108676245,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 349.58430695446856
+          },
+          {
+            "y_mm": -43.860416666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 70.81484746356765,
+            "rectangle_torsion_screen_MPa": 41.218247993138704,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 211.06915060503817
+          },
+          {
+            "y_mm": -43.860416666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 151.55122491481526,
+            "rectangle_torsion_screen_MPa": 41.13463550687068,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 340.9864201968952
+          },
+          {
+            "y_mm": -44.55833333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 68.15012012938769,
+            "rectangle_torsion_screen_MPa": 41.218247993138704,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 207.5306515832752
+          },
+          {
+            "y_mm": -44.55833333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 148.02652814376737,
+            "rectangle_torsion_screen_MPa": 41.13463550687068,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 334.7358000022706
+          },
+          {
+            "y_mm": -45.25625,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 65.57844100544652,
+            "rectangle_torsion_screen_MPa": 41.218247993138704,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 204.18947953016138
+          },
+          {
+            "y_mm": -45.25625,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 144.5110371350094,
+            "rectangle_torsion_screen_MPa": 41.13463550687068,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 328.53371681048833
+          },
+          {
+            "y_mm": -45.954166666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 63.111185810860206,
+            "rectangle_torsion_screen_MPa": 41.218247993138704,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 201.05547231993106
+          },
+          {
+            "y_mm": -45.954166666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 141.00544043332664,
+            "rectangle_torsion_screen_MPa": 41.13463550687068,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 322.38297193424404
+          },
+          {
+            "y_mm": -46.65208333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 60.76107654489218,
+            "rectangle_torsion_screen_MPa": 41.218247993138704,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 198.1384605359491
+          },
+          {
+            "y_mm": -46.65208333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 137.51049475650447,
+            "rectangle_torsion_screen_MPa": 41.13463550687068,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 316.2865604774956
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 58.54222296794689,
+            "rectangle_torsion_screen_MPa": 41.218247993138704,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 195.44816021670326
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 56.8395972709699,
+            "centroid_xz_mm": [
+              20.043755502423412,
+              -149.89091672714687
+            ],
+            "I_xx_mm4": 47.82043220912902,
+            "I_zz_mm4": 1523.2212334156882,
+            "I_xz_mm4": -11.02048362004484,
+            "normal_stress_bound_MPa": 134.02703332903678,
+            "rectangle_torsion_screen_MPa": 41.13463550687068,
+            "direct_shear_screen_MPa": 3.9584567819062846,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -151.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 310.24768543520327
+          }
+        ]
+      },
+      "Q14": {
+        "junction": {
+          "y_mm": -30.46,
+          "load_point_xy_mm": [
+            18,
+            -54
+          ],
+          "area_mm2": 186.6634872212873,
+          "centroid_xz_mm": [
+            15.082195301083924,
+            -150.3515387288399
+          ],
+          "I_xx_mm4": 5473.037384285913,
+          "I_zz_mm4": 2626.4530526066787,
+          "I_xz_mm4": -1317.3635166106217,
+          "normal_stress_bound_MPa": 20.333950214968986,
+          "rectangle_torsion_screen_MPa": 6.857976375570176,
+          "direct_shear_screen_MPa": 1.2053413675914744,
+          "torsion_rectangle_xz_mm": [
+            12.3,
+            20.0,
+            -160.24790126184814,
+            -142.57709879333257
+          ],
+          "K2_combined_screen_MPa": 49.336429154384234
+        },
+        "worst": {
+          "y_mm": -38.27708333333333,
+          "load_point_xy_mm": [
+            22,
+            -71
+          ],
+          "area_mm2": 105.7322923390322,
+          "centroid_xz_mm": [
+            18.327668762146025,
+            -151.29065899079475
+          ],
+          "I_xx_mm4": 490.008074080363,
+          "I_zz_mm4": 1814.480779340178,
+          "I_xz_mm4": -91.01494854522745,
+          "normal_stress_bound_MPa": 50.06440453502198,
+          "rectangle_torsion_screen_MPa": 17.342939464624042,
+          "direct_shear_screen_MPa": 2.1279771783533854,
+          "torsion_rectangle_xz_mm": [
+            12.3,
+            20.0,
+            -155.30182855410547,
+            -147.5231714461751
+          ],
+          "K2_combined_screen_MPa": 120.72769998968182
+        },
+        "samples": [
+          {
+            "y_mm": -30.46,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 186.6634872212873,
+            "centroid_xz_mm": [
+              15.082195301083924,
+              -150.3515387288399
+            ],
+            "I_xx_mm4": 5473.037384285913,
+            "I_zz_mm4": 2626.4530526066787,
+            "I_xz_mm4": -1317.3635166106217,
+            "normal_stress_bound_MPa": 20.333950214968986,
+            "rectangle_torsion_screen_MPa": 6.857976375570176,
+            "direct_shear_screen_MPa": 1.2053413675914744,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -160.24790126184814,
+              -142.57709879333257
+            ],
+            "K2_combined_screen_MPa": 49.336429154384234
+          },
+          {
+            "y_mm": -30.46,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 186.6634872212873,
+            "centroid_xz_mm": [
+              15.082195301083924,
+              -150.3515387288399
+            ],
+            "I_xx_mm4": 5473.037384285913,
+            "I_zz_mm4": 2626.4530526066787,
+            "I_xz_mm4": -1317.3635166106217,
+            "normal_stress_bound_MPa": 35.272990992067044,
+            "rectangle_torsion_screen_MPa": 8.1038051539661,
+            "direct_shear_screen_MPa": 1.2053413675914744,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -160.24790126184814,
+              -142.57709879333257
+            ],
+            "K2_combined_screen_MPa": 77.56711984870716
+          },
+          {
+            "y_mm": -30.599999999999998,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 172.21708382778252,
+            "centroid_xz_mm": [
+              15.427344133242048,
+              -150.56101096539626
+            ],
+            "I_xx_mm4": 4250.927277567391,
+            "I_zz_mm4": 2070.6666175604782,
+            "I_xz_mm4": -910.6523021331855,
+            "normal_stress_bound_MPa": 20.215609412055482,
+            "rectangle_torsion_screen_MPa": 7.44333451574518,
+            "direct_shear_screen_MPa": 1.3064542758687547,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -159.64034406921064,
+              -143.18465598674624
+            ],
+            "K2_combined_screen_MPa": 50.53107066327982
+          },
+          {
+            "y_mm": -30.599999999999998,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 172.21708382778252,
+            "centroid_xz_mm": [
+              15.427344133242048,
+              -150.56101096539626
+            ],
+            "I_xx_mm4": 4250.927277567391,
+            "I_zz_mm4": 2070.6666175604782,
+            "I_xz_mm4": -910.6523021331855,
+            "normal_stress_bound_MPa": 35.119166607220365,
+            "rectangle_torsion_screen_MPa": 8.68267979871364,
+            "direct_shear_screen_MPa": 1.3064542758687547,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -159.64034406921064,
+              -143.18465598674624
+            ],
+            "K2_combined_screen_MPa": 78.29953414588495
+          },
+          {
+            "y_mm": -31.297916666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 149.0173754819892,
+            "centroid_xz_mm": [
+              15.89289142212771,
+              -150.82457683765853
+            ],
+            "I_xx_mm4": 2631.518666713738,
+            "I_zz_mm4": 1592.8814903458813,
+            "I_xz_mm4": -514.4641609476236,
+            "normal_stress_bound_MPa": 20.482371846655276,
+            "rectangle_torsion_screen_MPa": 8.728517533640863,
+            "direct_shear_screen_MPa": 1.509852950372127,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -158.53269077561538,
+              -144.29230922968753
+            ],
+            "K2_combined_screen_MPa": 54.18487785234481
+          },
+          {
+            "y_mm": -31.297916666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 149.0173754819892,
+            "centroid_xz_mm": [
+              15.89289142212771,
+              -150.82457683765853
+            ],
+            "I_xx_mm4": 2631.518666713738,
+            "I_zz_mm4": 1592.8814903458813,
+            "I_xz_mm4": -514.4641609476236,
+            "normal_stress_bound_MPa": 35.83516177948634,
+            "rectangle_torsion_screen_MPa": 10.007869438230976,
+            "direct_shear_screen_MPa": 1.509852950372127,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -158.53269077561538,
+              -144.29230922968753
+            ],
+            "K2_combined_screen_MPa": 82.02761990512089
+          },
+          {
+            "y_mm": -31.99583333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 136.43453216892087,
+            "centroid_xz_mm": [
+              16.140188236434987,
+              -150.94486184486388
+            ],
+            "I_xx_mm4": 1943.4290083577814,
+            "I_zz_mm4": 1424.3962134966614,
+            "I_xz_mm4": -368.57785930791243,
+            "normal_stress_bound_MPa": 21.30546850403767,
+            "rectangle_torsion_screen_MPa": 9.664874348887352,
+            "direct_shear_screen_MPa": 1.6491018007981553,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -157.88702264369985,
+              -144.93797732243206
+            ],
+            "K2_combined_screen_MPa": 57.89442657539666
+          },
+          {
+            "y_mm": -31.99583333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 136.43453216892087,
+            "centroid_xz_mm": [
+              16.140188236434987,
+              -150.94486184486388
+            ],
+            "I_xx_mm4": 1943.4290083577814,
+            "I_zz_mm4": 1424.3962134966614,
+            "I_xz_mm4": -368.57785930791243,
+            "normal_stress_bound_MPa": 36.730430014103845,
+            "rectangle_torsion_screen_MPa": 10.98425986163616,
+            "direct_shear_screen_MPa": 1.6491018007981553,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -157.88702264369985,
+              -144.93797732243206
+            ],
+            "K2_combined_screen_MPa": 85.50859535046932
+          },
+          {
+            "y_mm": -32.69375,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 127.99428835910989,
+            "centroid_xz_mm": [
+              16.36448443368564,
+              -151.02673862110916
+            ],
+            "I_xx_mm4": 1522.8529600132008,
+            "I_zz_mm4": 1355.0999905213666,
+            "I_xz_mm4": -285.36052129271644,
+            "normal_stress_bound_MPa": 22.350010433516218,
+            "rectangle_torsion_screen_MPa": 10.501601845179392,
+            "direct_shear_screen_MPa": 1.7578490490498433,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -157.39586707251644,
+              -145.42913288751828
+            ],
+            "K2_combined_screen_MPa": 61.657290730694214
+          },
+          {
+            "y_mm": -32.69375,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 127.99428835910989,
+            "centroid_xz_mm": [
+              16.36448443368564,
+              -151.02673862110916
+            ],
+            "I_xx_mm4": 1522.8529600132008,
+            "I_zz_mm4": 1355.0999905213666,
+            "I_xz_mm4": -285.36052129271644,
+            "normal_stress_bound_MPa": 39.15260143516825,
+            "rectangle_torsion_screen_MPa": 11.846113361103109,
+            "direct_shear_screen_MPa": 1.7578490490498433,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -157.39586707251644,
+              -145.42913288751828
+            ],
+            "K2_combined_screen_MPa": 91.39211298381721
+          },
+          {
+            "y_mm": -33.391666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 121.83064391667175,
+            "centroid_xz_mm": [
+              16.586239949637076,
+              -151.08818243867177
+            ],
+            "I_xx_mm4": 1235.5712833462392,
+            "I_zz_mm4": 1336.9632992529944,
+            "I_xz_mm4": -230.74042939548715,
+            "normal_stress_bound_MPa": 23.488158656727354,
+            "rectangle_torsion_screen_MPa": 11.29049899620983,
+            "direct_shear_screen_MPa": 1.8467829355572687,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.99292409589407,
+              -145.8320758717101
+            ],
+            "K2_combined_screen_MPa": 65.40514128867238
+          },
+          {
+            "y_mm": -33.391666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 121.83064391667175,
+            "centroid_xz_mm": [
+              16.586239949637076,
+              -151.08818243867177
+            ],
+            "I_xx_mm4": 1235.5712833462392,
+            "I_zz_mm4": 1336.9632992529944,
+            "I_xz_mm4": -230.74042939548715,
+            "normal_stress_bound_MPa": 41.53673711634828,
+            "rectangle_torsion_screen_MPa": 12.645589612467266,
+            "direct_shear_screen_MPa": 1.8467829355572687,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.99292409589407,
+              -145.8320758717101
+            ],
+            "K2_combined_screen_MPa": 97.0646612621675
+          },
+          {
+            "y_mm": -34.08958333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 117.1648619351248,
+            "centroid_xz_mm": [
+              16.812481502480775,
+              -151.13648566969007
+            ],
+            "I_xx_mm4": 1027.9607549230398,
+            "I_zz_mm4": 1351.7817563444232,
+            "I_xz_mm4": -192.14502227739294,
+            "normal_stress_bound_MPa": 24.40971807358812,
+            "rectangle_torsion_screen_MPa": 12.052200207083272,
+            "direct_shear_screen_MPa": 1.920328511866951,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.65010150208875,
+              -146.1748984950801
+            ],
+            "K2_combined_screen_MPa": 68.7467530240584
+          },
+          {
+            "y_mm": -34.08958333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 117.1648619351248,
+            "centroid_xz_mm": [
+              16.812481502480775,
+              -151.13648566969007
+            ],
+            "I_xx_mm4": 1027.9607549230398,
+            "I_zz_mm4": 1351.7817563444232,
+            "I_xz_mm4": -192.14502227739294,
+            "normal_stress_bound_MPa": 43.58788079818545,
+            "rectangle_torsion_screen_MPa": 13.402832390853503,
+            "direct_shear_screen_MPa": 1.920328511866951,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.65010150208875,
+              -146.1748984950801
+            ],
+            "K2_combined_screen_MPa": 102.06470756591244
+          },
+          {
+            "y_mm": -34.7875,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 113.58685240147437,
+            "centroid_xz_mm": [
+              17.046025557660037,
+              -151.17548174227318
+            ],
+            "I_xx_mm4": 872.7828135756224,
+            "I_zz_mm4": 1390.5652304481225,
+            "I_xz_mm4": -163.57266926636288,
+            "normal_stress_bound_MPa": 25.15261622843946,
+            "rectangle_torsion_screen_MPa": 12.796843127077809,
+            "direct_shear_screen_MPa": 1.9808206832042645,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.35231885486192,
+              -146.47268113636042
+            ],
+            "K2_combined_screen_MPa": 71.77164192644105
+          },
+          {
+            "y_mm": -34.7875,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 113.58685240147437,
+            "centroid_xz_mm": [
+              17.046025557660037,
+              -151.17548174227318
+            ],
+            "I_xx_mm4": 872.7828135756224,
+            "I_zz_mm4": 1390.5652304481225,
+            "I_xz_mm4": -163.57266926636288,
+            "normal_stress_bound_MPa": 45.370280836864836,
+            "rectangle_torsion_screen_MPa": 14.127197646668233,
+            "direct_shear_screen_MPa": 1.9808206832042645,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.35231885486192,
+              -146.47268113636042
+            ],
+            "K2_combined_screen_MPa": 106.52449759116463
+          },
+          {
+            "y_mm": -35.485416666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 110.85016886660563,
+            "centroid_xz_mm": [
+              17.287803772661352,
+              -151.20749244180666
+            ],
+            "I_xx_mm4": 754.2524134646771,
+            "I_zz_mm4": 1448.1276150729934,
+            "I_xz_mm4": -141.72451637842514,
+            "normal_stress_bound_MPa": 25.726962897825732,
+            "rectangle_torsion_screen_MPa": 13.529769870200692,
+            "direct_shear_screen_MPa": 2.029724093237878,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.09035828234784,
+              -146.7346417467307
+            ],
+            "K2_combined_screen_MPa": 74.51631169457988
+          },
+          {
+            "y_mm": -35.485416666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 110.85016886660563,
+            "centroid_xz_mm": [
+              17.287803772661352,
+              -151.20749244180666
+            ],
+            "I_xx_mm4": 754.2524134646771,
+            "I_zz_mm4": 1448.1276150729934,
+            "I_xz_mm4": -141.72451637842514,
+            "normal_stress_bound_MPa": 46.900027758678554,
+            "rectangle_torsion_screen_MPa": 14.823223933115846,
+            "direct_shear_screen_MPa": 2.029724093237878,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -156.09035828234784,
+              -146.7346417467307
+            ],
+            "K2_combined_screen_MPa": 110.48399296371866
+          },
+          {
+            "y_mm": -36.18333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 108.79367238795683,
+            "centroid_xz_mm": [
+              17.537732318219525,
+              -151.2340582833265
+            ],
+            "I_xx_mm4": 662.4206274183707,
+            "I_zz_mm4": 1521.1764625648025,
+            "I_xz_mm4": -124.6178609543562,
+            "normal_stress_bound_MPa": 26.126813784935393,
+            "rectangle_torsion_screen_MPa": 14.253632505386777,
+            "direct_shear_screen_MPa": 2.068092900101279,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.85809821345467,
+              -146.96690177059503
+            ],
+            "K2_combined_screen_MPa": 76.98848119528408
+          },
+          {
+            "y_mm": -36.18333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 108.79367238795683,
+            "centroid_xz_mm": [
+              17.537732318219525,
+              -151.2340582833265
+            ],
+            "I_xx_mm4": 662.4206274183707,
+            "I_zz_mm4": 1521.1764625648025,
+            "I_xz_mm4": -124.6178609543562,
+            "normal_stress_bound_MPa": 48.16347333906746,
+            "rectangle_torsion_screen_MPa": 15.492890086920571,
+            "direct_shear_screen_MPa": 2.068092900101279,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.85809821345467,
+              -146.96690177059503
+            ],
+            "K2_combined_screen_MPa": 113.9277759722268
+          },
+          {
+            "y_mm": -36.88125,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 107.30565816111009,
+            "centroid_xz_mm": [
+              17.795114092592087,
+              -151.25626858076262
+            ],
+            "I_xx_mm4": 590.641477689963,
+            "I_zz_mm4": 1607.5060395263197,
+            "I_xz_mm4": -110.9853804052956,
+            "normal_stress_bound_MPa": 26.33917313329717,
+            "rectangle_torsion_screen_MPa": 14.969292458979474,
+            "direct_shear_screen_MPa": 2.096773814152186,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.65123330277828,
+              -147.17376675257745
+            ],
+            "K2_combined_screen_MPa": 79.18342997022974
+          },
+          {
+            "y_mm": -36.88125,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 107.30565816111009,
+            "centroid_xz_mm": [
+              17.795114092592087,
+              -151.25626858076262
+            ],
+            "I_xx_mm4": 590.641477689963,
+            "I_zz_mm4": 1607.5060395263197,
+            "I_xz_mm4": -110.9853804052956,
+            "normal_stress_bound_MPa": 49.131801674858906,
+            "rectangle_torsion_screen_MPa": 16.136623132045926,
+            "direct_shear_screen_MPa": 2.096773814152186,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.65123330277828,
+              -147.17376675257745
+            ],
+            "K2_combined_screen_MPa": 116.81274294203605
+          },
+          {
+            "y_mm": -37.579166666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 106.30531669521886,
+            "centroid_xz_mm": [
+              18.058861030106737,
+              -151.27492959892516
+            ],
+            "I_xx_mm4": 534.282798854304,
+            "I_zz_mm4": 1705.6142464592356,
+            "I_xz_mm4": -99.97997162594743,
+            "normal_stress_bound_MPa": 26.35125506758853,
+            "rectangle_torsion_screen_MPa": 15.676229493008774,
+            "direct_shear_screen_MPa": 2.116505032171021,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.46660618778225,
+              -147.3583938222094
+            ],
+            "K2_combined_screen_MPa": 81.09581615071608
+          },
+          {
+            "y_mm": -37.579166666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 106.30531669521886,
+            "centroid_xz_mm": [
+              18.058861030106737,
+              -151.27492959892516
+            ],
+            "I_xx_mm4": 534.282798854304,
+            "I_zz_mm4": 1705.6142464592356,
+            "I_xz_mm4": -99.97997162594743,
+            "normal_stress_bound_MPa": 49.773469887491835,
+            "rectangle_torsion_screen_MPa": 16.753791098371362,
+            "direct_shear_screen_MPa": 2.116505032171021,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.46660618778225,
+              -147.3583938222094
+            ],
+            "K2_combined_screen_MPa": 119.09093219559824
+          },
+          {
+            "y_mm": -38.27708333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 105.7322923390322,
+            "centroid_xz_mm": [
+              18.327668762146025,
+              -151.29065899079475
+            ],
+            "I_xx_mm4": 490.008074080363,
+            "I_zz_mm4": 1814.480779340178,
+            "I_xz_mm4": -91.01494854522745,
+            "normal_stress_bound_MPa": 26.156003664566704,
+            "rectangle_torsion_screen_MPa": 16.37273302083351,
+            "direct_shear_screen_MPa": 2.1279771783533854,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.30182855410547,
+              -147.5231714461751
+            ],
+            "K2_combined_screen_MPa": 82.7276341091348
+          },
+          {
+            "y_mm": -38.27708333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 105.7322923390322,
+            "centroid_xz_mm": [
+              18.327668762146025,
+              -151.29065899079475
+            ],
+            "I_xx_mm4": 490.008074080363,
+            "I_zz_mm4": 1814.480779340178,
+            "I_xz_mm4": -91.01494854522745,
+            "normal_stress_bound_MPa": 50.06440453502198,
+            "rectangle_torsion_screen_MPa": 17.342939464624042,
+            "direct_shear_screen_MPa": 2.1279771783533854,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              20.0,
+              -155.30182855410547,
+              -147.5231714461751
+            ],
+            "K2_combined_screen_MPa": 120.72769998968182
+          },
+          {
+            "y_mm": -38.975,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 105.54039309440539,
+            "centroid_xz_mm": [
+              18.6000877557207,
+              -151.3039417984543
+            ],
+            "I_xx_mm4": 455.355912066177,
+            "I_zz_mm4": 1933.476836523215,
+            "I_xz_mm4": -83.67400274063372,
+            "normal_stress_bound_MPa": 25.755059244419414,
+            "rectangle_torsion_screen_MPa": 15.761111285045056,
+            "direct_shear_screen_MPa": 2.1318491681971277,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.101394422310772,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 80.59273361854454
+          },
+          {
+            "y_mm": -38.975,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 105.54039309440539,
+            "centroid_xz_mm": [
+              18.6000877557207,
+              -151.3039417984543
+            ],
+            "I_xx_mm4": 455.355912066177,
+            "I_zz_mm4": 1933.476836523215,
+            "I_xz_mm4": -83.67400274063372,
+            "normal_stress_bound_MPa": 49.99411188216607,
+            "rectangle_torsion_screen_MPa": 16.542832980444125,
+            "direct_shear_screen_MPa": 2.1318491681971277,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.101394422310772,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 119.0905954799938
+          },
+          {
+            "y_mm": -39.672916666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 105.6936105049286,
+            "centroid_xz_mm": [
+              18.874595030715824,
+              -151.31516607450138
+            ],
+            "I_xx_mm4": 428.47549847444634,
+            "I_zz_mm4": 2062.3026955718556,
+            "I_xz_mm4": -77.65586620372811,
+            "normal_stress_bound_MPa": 25.159820962515013,
+            "rectangle_torsion_screen_MPa": 15.02366145177551,
+            "direct_shear_screen_MPa": 2.1287595020444323,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.76872509960161,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 77.86226877241465
+          },
+          {
+            "y_mm": -39.672916666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 105.6936105049286,
+            "centroid_xz_mm": [
+              18.874595030715824,
+              -151.31516607450138
+            ],
+            "I_xx_mm4": 428.47549847444634,
+            "I_zz_mm4": 2062.3026955718556,
+            "I_xz_mm4": -77.65586620372811,
+            "normal_stress_bound_MPa": 49.56870274446539,
+            "rectangle_torsion_screen_MPa": 15.622082884381431,
+            "direct_shear_screen_MPa": 2.1287595020444323,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              25.76872509960161,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 116.65905036562522
+          },
+          {
+            "y_mm": -40.37083333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 106.1634894264582,
+            "centroid_xz_mm": [
+              19.14968343572564,
+              -151.3246465247291
+            ],
+            "I_xx_mm4": 407.9527360809863,
+            "I_zz_mm4": 2200.920990639517,
+            "I_xz_mm4": -72.73872639025781,
+            "normal_stress_bound_MPa": 24.39084577199765,
+            "rectangle_torsion_screen_MPa": 14.36316686646363,
+            "direct_shear_screen_MPa": 2.1193395968026056,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              26.436055776892445,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 75.0981335429374
+          },
+          {
+            "y_mm": -40.37083333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 106.1634894264582,
+            "centroid_xz_mm": [
+              19.14968343572564,
+              -151.3246465247291
+            ],
+            "I_xx_mm4": 407.9527360809863,
+            "I_zz_mm4": 2200.920990639517,
+            "I_xz_mm4": -72.73872639025781,
+            "normal_stress_bound_MPa": 48.81103527343911,
+            "rectangle_torsion_screen_MPa": 14.794578314922246,
+            "direct_shear_screen_MPa": 2.1193395968026056,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              26.436055776892445,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 113.85532963965485
+          },
+          {
+            "y_mm": -41.06875,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 106.92733648681906,
+            "centroid_xz_mm": [
+              19.423859130229143,
+              -151.33264062314112
+            ],
+            "I_xx_mm4": 392.6980807987537,
+            "I_zz_mm4": 2349.563481575495,
+            "I_xz_mm4": -68.75875683775635,
+            "normal_stress_bound_MPa": 23.475586194683853,
+            "rectangle_torsion_screen_MPa": 13.769272582453931,
+            "direct_shear_screen_MPa": 2.1041998403242768,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.103386454183283,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 72.30503516226604
+          },
+          {
+            "y_mm": -41.06875,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 106.92733648681906,
+            "centroid_xz_mm": [
+              19.423859130229143,
+              -151.33264062314112
+            ],
+            "I_xx_mm4": 392.6980807987537,
+            "I_zz_mm4": 2349.563481575495,
+            "I_xz_mm4": -68.75875683775635,
+            "normal_stress_bound_MPa": 47.757554931919636,
+            "rectangle_torsion_screen_MPa": 14.048657643108262,
+            "direct_shear_screen_MPa": 2.1041998403242768,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.103386454183283,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 110.6983011200365
+          },
+          {
+            "y_mm": -41.766666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 107.96696326899472,
+            "centroid_xz_mm": [
+              19.695719135988377,
+              -151.33936029086595
+            ],
+            "I_xx_mm4": 381.8641683030559,
+            "I_zz_mm4": 2508.6724868177375,
+            "I_xz_mm4": -65.59408531762145,
+            "normal_stress_bound_MPa": 22.4458720436417,
+            "rectangle_torsion_screen_MPa": 13.233172282838272,
+            "direct_shear_screen_MPa": 2.083939487771466,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.770717131474115,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 69.50277435554901
+          },
+          {
+            "y_mm": -41.766666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 107.96696326899472,
+            "centroid_xz_mm": [
+              19.695719135988377,
+              -151.33936029086595
+            ],
+            "I_xx_mm4": 381.8641683030559,
+            "I_zz_mm4": 2508.6724868177375,
+            "I_xz_mm4": -65.59408531762145,
+            "normal_stress_bound_MPa": 46.454525374933354,
+            "rectangle_torsion_screen_MPa": 13.374416181965099,
+            "direct_shear_screen_MPa": 2.083939487771466,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              27.770717131474115,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 107.23628505028617
+          },
+          {
+            "y_mm": -42.46458333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 109.2677883447713,
+            "centroid_xz_mm": [
+              19.963932364007338,
+              -151.34498026065532
+            ],
+            "I_xx_mm4": 374.7922506082508,
+            "I_zz_mm4": 2678.9175690220845,
+            "I_xz_mm4": -63.15561238861134,
+            "normal_stress_bound_MPa": 21.334936345786137,
+            "rectangle_torsion_screen_MPa": 12.748319724542506,
+            "direct_shear_screen_MPa": 2.0591312379492552,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.436775681558583,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 66.72214987239367
+          },
+          {
+            "y_mm": -42.46458333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 109.2677883447713,
+            "centroid_xz_mm": [
+              19.963932364007338,
+              -151.34498026065532
+            ],
+            "I_xx_mm4": 374.7922506082508,
+            "I_zz_mm4": 2678.9175690220845,
+            "I_xz_mm4": -63.15561238861134,
+            "normal_stress_bound_MPa": 44.95290946212528,
+            "rectangle_torsion_screen_MPa": 12.764368776782705,
+            "direct_shear_screen_MPa": 2.0591312379492552,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.436775681558583,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 103.53690215899464
+          },
+          {
+            "y_mm": -43.1625,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 109.90217493402447,
+            "centroid_xz_mm": [
+              20.153921528069493,
+              -151.34912078256443
+            ],
+            "I_xx_mm4": 368.0561587007977,
+            "I_zz_mm4": 2789.590869156838,
+            "I_xz_mm4": -60.86852281974344,
+            "normal_stress_bound_MPa": 20.795242870967712,
+            "rectangle_torsion_screen_MPa": 12.480956632798522,
+            "direct_shear_screen_MPa": 2.047247211316671,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.84490108676245,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 65.28853641707781
+          },
+          {
+            "y_mm": -43.1625,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 109.90217493402447,
+            "centroid_xz_mm": [
+              20.153921528069493,
+              -151.34912078256443
+            ],
+            "I_xx_mm4": 368.0561587007977,
+            "I_zz_mm4": 2789.590869156838,
+            "I_xz_mm4": -60.86852281974344,
+            "normal_stress_bound_MPa": 43.716285892576806,
+            "rectangle_torsion_screen_MPa": 12.414187176514698,
+            "direct_shear_screen_MPa": 2.047247211316671,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.84490108676245,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 100.76731426215873
+          },
+          {
+            "y_mm": -43.860416666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 109.22219291593717,
+            "centroid_xz_mm": [
+              20.212106060979988,
+              -151.35164141813556
+            ],
+            "I_xx_mm4": 359.23249707160653,
+            "I_zz_mm4": 2786.5873936211824,
+            "I_xz_mm4": -58.411733326861274,
+            "normal_stress_bound_MPa": 20.49416259968595,
+            "rectangle_torsion_screen_MPa": 12.418665302748455,
+            "direct_shear_screen_MPa": 2.0599923644010842,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 64.77361451053633
+          },
+          {
+            "y_mm": -43.860416666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 109.22219291593717,
+            "centroid_xz_mm": [
+              20.212106060979988,
+              -151.35164141813556
+            ],
+            "I_xx_mm4": 359.23249707160653,
+            "I_zz_mm4": 2786.5873936211824,
+            "I_xz_mm4": -58.411733326861274,
+            "normal_stress_bound_MPa": 43.04463256121637,
+            "rectangle_torsion_screen_MPa": 12.32726613086269,
+            "direct_shear_screen_MPa": 2.0599923644010842,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 99.47502225903239
+          },
+          {
+            "y_mm": -44.55833333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 108.49925206938711,
+            "centroid_xz_mm": [
+              20.239730683281216,
+              -151.35339535588852
+            ],
+            "I_xx_mm4": 352.0929019035854,
+            "I_zz_mm4": 2767.972169609486,
+            "I_xz_mm4": -56.48590211380286,
+            "normal_stress_bound_MPa": 20.14479182568443,
+            "rectangle_torsion_screen_MPa": 12.427244022054236,
+            "direct_shear_screen_MPa": 2.0737191340548358,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 64.39398838601817
+          },
+          {
+            "y_mm": -44.55833333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 108.49925206938711,
+            "centroid_xz_mm": [
+              20.239730683281216,
+              -151.35339535588852
+            ],
+            "I_xx_mm4": 352.0929019035854,
+            "I_zz_mm4": 2767.972169609486,
+            "I_xz_mm4": -56.48590211380286,
+            "normal_stress_bound_MPa": 42.372902252387455,
+            "rectangle_torsion_screen_MPa": 12.323963071429528,
+            "direct_shear_screen_MPa": 2.0737191340548358,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 98.33295691599527
+          },
+          {
+            "y_mm": -45.25625,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 108.00458503318094,
+            "centroid_xz_mm": [
+              20.25881223534861,
+              -151.3545798765719
+            ],
+            "I_xx_mm4": 347.3039003855664,
+            "I_zz_mm4": 2755.1820077340744,
+            "I_xz_mm4": -55.191849330812694,
+            "normal_stress_bound_MPa": 19.69672131125252,
+            "rectangle_torsion_screen_MPa": 12.433183751921762,
+            "direct_shear_screen_MPa": 2.0832159136181096,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 63.87921127134265
+          },
+          {
+            "y_mm": -45.25625,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 108.00458503318094,
+            "centroid_xz_mm": [
+              20.25881223534861,
+              -151.3545798765719
+            ],
+            "I_xx_mm4": 347.3039003855664,
+            "I_zz_mm4": 2755.1820077340744,
+            "I_xz_mm4": -55.191849330812694,
+            "normal_stress_bound_MPa": 41.6059463098346,
+            "rectangle_torsion_screen_MPa": 12.32169862722614,
+            "direct_shear_screen_MPa": 2.0832159136181096,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 97.02699535951668
+          },
+          {
+            "y_mm": -45.954166666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 107.7347566658895,
+            "centroid_xz_mm": [
+              20.269289033433946,
+              -151.35522068556958
+            ],
+            "I_xx_mm4": 344.72410275374096,
+            "I_zz_mm4": 2748.1812141599507,
+            "I_xz_mm4": -54.4939368950222,
+            "normal_stress_bound_MPa": 19.162057521699634,
+            "rectangle_torsion_screen_MPa": 12.436449650237742,
+            "direct_shear_screen_MPa": 2.0884337864360494,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 63.24875224103025
+          },
+          {
+            "y_mm": -45.954166666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 107.7347566658895,
+            "centroid_xz_mm": [
+              20.269289033433946,
+              -151.35522068556958
+            ],
+            "I_xx_mm4": 344.72410275374096,
+            "I_zz_mm4": 2748.1812141599507,
+            "I_xz_mm4": -54.4939368950222,
+            "normal_stress_bound_MPa": 40.92146551425684,
+            "rectangle_torsion_screen_MPa": 12.320461077543884,
+            "direct_shear_screen_MPa": 2.0884337864360494,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 95.8627162861181
+          },
+          {
+            "y_mm": -46.65208333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 107.67858927379854,
+            "centroid_xz_mm": [
+              20.271475520714688,
+              -151.3553536046035
+            ],
+            "I_xx_mm4": 344.1900147448044,
+            "I_zz_mm4": 2746.722172951309,
+            "I_xz_mm4": -54.349374344773835,
+            "normal_stress_bound_MPa": 18.55773521461743,
+            "rectangle_torsion_screen_MPa": 12.437131696387464,
+            "direct_shear_screen_MPa": 2.0895231495983384,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 62.5287338537751
+          },
+          {
+            "y_mm": -46.65208333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 107.67858927379854,
+            "centroid_xz_mm": [
+              20.271475520714688,
+              -151.3553536046035
+            ],
+            "I_xx_mm4": 344.1900147448044,
+            "I_zz_mm4": 2746.722172951309,
+            "I_xz_mm4": -54.349374344773835,
+            "normal_stress_bound_MPa": 40.032164945342,
+            "rectangle_torsion_screen_MPa": 12.320203360774975,
+            "direct_shear_screen_MPa": 2.0895231495983384,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 94.35030226813977
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 107.67858927379854,
+            "centroid_xz_mm": [
+              20.271475520714688,
+              -151.3553536046035
+            ],
+            "I_xx_mm4": 344.1900147448044,
+            "I_zz_mm4": 2746.722172951309,
+            "I_xz_mm4": -54.349374344773835,
+            "normal_stress_bound_MPa": 17.992820931599372,
+            "rectangle_torsion_screen_MPa": 12.437131696387464,
+            "direct_shear_screen_MPa": 2.0895231495983384,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 61.8647786101206
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 107.67858927379854,
+            "centroid_xz_mm": [
+              20.271475520714688,
+              -151.3553536046035
+            ],
+            "I_xx_mm4": 344.1900147448044,
+            "I_zz_mm4": 2746.722172951309,
+            "I_xz_mm4": -54.349374344773835,
+            "normal_stress_bound_MPa": 39.09434785945398,
+            "rectangle_torsion_screen_MPa": 12.320203360774975,
+            "direct_shear_screen_MPa": 2.0895231495983384,
+            "torsion_rectangle_xz_mm": [
+              12.3,
+              28.950000000000003,
+              -154.475,
+              -148.35
+            ],
+            "K2_combined_screen_MPa": 92.76397337042567
+          }
+        ]
+      }
+    },
+    "Machined_front_drop": {
+      "Q13": {
+        "junction": {
+          "y_mm": -36.01,
+          "load_point_xy_mm": [
+            18,
+            -54
+          ],
+          "area_mm2": 80.64341150657138,
+          "centroid_xz_mm": [
+            14.499999999999998,
+            -52.4125
+          ],
+          "I_xx_mm4": 67.74466584320217,
+          "I_zz_mm4": 4335.487813608105,
+          "I_xz_mm4": 4.031785171556132e-28,
+          "normal_stress_bound_MPa": 72.87101455396102,
+          "rectangle_torsion_screen_MPa": 33.324442619304506,
+          "direct_shear_screen_MPa": 2.7900605368321556,
+          "torsion_rectangle_xz_mm": [
+            2.5,
+            24.5,
+            -53.96,
+            -50.865
+          ],
+          "K2_combined_screen_MPa": 192.07245275434386
+        },
+        "worst": {
+          "y_mm": -36.01,
+          "load_point_xy_mm": [
+            22,
+            -71
+          ],
+          "area_mm2": 80.64341150657138,
+          "centroid_xz_mm": [
+            14.499999999999998,
+            -52.4125
+          ],
+          "I_xx_mm4": 67.74466584320217,
+          "I_zz_mm4": 4335.487813608105,
+          "I_xz_mm4": 4.031785171556132e-28,
+          "normal_stress_bound_MPa": 129.3811201051327,
+          "rectangle_torsion_screen_MPa": 40.32085688855925,
+          "direct_shear_screen_MPa": 2.7900605368321556,
+          "torsion_rectangle_xz_mm": [
+            2.5,
+            24.5,
+            -53.96,
+            -50.865
+          ],
+          "K2_combined_screen_MPa": 298.7649768191414
+        },
+        "samples": [
+          {
+            "y_mm": -36.01,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 80.64341150657138,
+            "centroid_xz_mm": [
+              14.499999999999998,
+              -52.4125
+            ],
+            "I_xx_mm4": 67.74466584320217,
+            "I_zz_mm4": 4335.487813608105,
+            "I_xz_mm4": 4.031785171556132e-28,
+            "normal_stress_bound_MPa": 72.87101455396102,
+            "rectangle_torsion_screen_MPa": 33.324442619304506,
+            "direct_shear_screen_MPa": 2.7900605368321556,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 192.07245275434386
+          },
+          {
+            "y_mm": -36.01,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 80.64341150657138,
+            "centroid_xz_mm": [
+              14.499999999999998,
+              -52.4125
+            ],
+            "I_xx_mm4": 67.74466584320217,
+            "I_zz_mm4": 4335.487813608105,
+            "I_xz_mm4": 4.031785171556132e-28,
+            "normal_stress_bound_MPa": 129.3811201051327,
+            "rectangle_torsion_screen_MPa": 40.32085688855925,
+            "direct_shear_screen_MPa": 2.7900605368321556,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 298.7649768191414
+          },
+          {
+            "y_mm": -36.15,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 84.20058221875908,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 70.73287451074772,
+            "I_zz_mm4": 4934.879792091501,
+            "I_xz_mm4": 0.0,
+            "normal_stress_bound_MPa": 69.313480237197,
+            "rectangle_torsion_screen_MPa": 33.3244426193045,
+            "direct_shear_screen_MPa": 2.6721905486999495,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 186.4578380319576
+          },
+          {
+            "y_mm": -36.15,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 84.20058221875908,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 70.73287451074772,
+            "I_zz_mm4": 4934.879792091501,
+            "I_xz_mm4": 0.0,
+            "normal_stress_bound_MPa": 123.34987564180835,
+            "rectangle_torsion_screen_MPa": 40.32085688855925,
+            "direct_shear_screen_MPa": 2.6721905486999495,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 288.1693821673416
+          },
+          {
+            "y_mm": -36.61666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 88.54715438009138,
+            "centroid_xz_mm": [
+              14.499999999999998,
+              -52.4125
+            ],
+            "I_xx_mm4": 74.38422151023359,
+            "I_zz_mm4": 5739.249716940047,
+            "I_xz_mm4": -2.6215223882084927e-14,
+            "normal_stress_bound_MPa": 64.5358012736365,
+            "rectangle_torsion_screen_MPa": 33.324442619304506,
+            "direct_shear_screen_MPa": 2.5410189810751183,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 179.1520432867593
+          },
+          {
+            "y_mm": -36.61666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 88.54715438009138,
+            "centroid_xz_mm": [
+              14.499999999999998,
+              -52.4125
+            ],
+            "I_xx_mm4": 74.38422151023359,
+            "I_zz_mm4": 5739.249716940047,
+            "I_xz_mm4": -2.6215223882084927e-14,
+            "normal_stress_bound_MPa": 115.741671152458,
+            "rectangle_torsion_screen_MPa": 40.32085688855925,
+            "direct_shear_screen_MPa": 2.5410189810751183,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 275.00949547501494
+          },
+          {
+            "y_mm": -37.08333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 90.66251076657574,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 76.1612310496922,
+            "I_zz_mm4": 6160.479558200532,
+            "I_xz_mm4": 0.0,
+            "normal_stress_bound_MPa": 61.73161055806776,
+            "rectangle_torsion_screen_MPa": 33.3244426193045,
+            "direct_shear_screen_MPa": 2.4817314025120853,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 175.00900589780835
+          },
+          {
+            "y_mm": -37.08333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 90.66251076657574,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 76.1612310496922,
+            "I_zz_mm4": 6160.479558200532,
+            "I_xz_mm4": 0.0,
+            "normal_stress_bound_MPa": 111.58803739465137,
+            "rectangle_torsion_screen_MPa": 40.32085688855925,
+            "direct_shear_screen_MPa": 2.4817314025120853,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 267.94085006086686
+          },
+          {
+            "y_mm": -37.55,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 91.74935629639006,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.07423790127424,
+            "I_zz_mm4": 6384.698189822734,
+            "I_xz_mm4": 1.358163304730591e-14,
+            "normal_stress_bound_MPa": 59.740615212138934,
+            "rectangle_torsion_screen_MPa": 33.3244426193045,
+            "direct_shear_screen_MPa": 2.4523332814799685,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 172.1496347656852
+          },
+          {
+            "y_mm": -37.55,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 91.74935629639006,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.07423790127424,
+            "I_zz_mm4": 6384.698189822734,
+            "I_xz_mm4": 1.358163304730591e-14,
+            "normal_stress_bound_MPa": 108.85659402634899,
+            "rectangle_torsion_screen_MPa": 40.32085688855925,
+            "direct_shear_screen_MPa": 2.4523332814799685,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 263.35068220898444
+          },
+          {
+            "y_mm": -38.016666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 58.29314848985582,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 170.1312748278229
+          },
+          {
+            "y_mm": -38.016666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 107.08523545601288,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 260.41243735376565
+          },
+          {
+            "y_mm": -38.483333333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 57.07096783978418,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 168.46562709282094
+          },
+          {
+            "y_mm": -38.483333333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 105.70745446358083,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 258.1509454457413
+          },
+          {
+            "y_mm": -38.95,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 55.859441749237746,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 166.83343478225407
+          },
+          {
+            "y_mm": -38.95,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 104.3314998393477,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 255.9021186953349
+          },
+          {
+            "y_mm": -39.416666666666664,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 54.65927869960225,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 165.23568931360396
+          },
+          {
+            "y_mm": -39.416666666666664,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 102.9574448077608,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 253.6662939438791
+          },
+          {
+            "y_mm": -39.88333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 53.4712438273377,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 163.67339947856246
+          },
+          {
+            "y_mm": -39.88333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 101.58536645115728,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 251.44381803081515
+          },
+          {
+            "y_mm": -40.35,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 52.29616370233968,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 162.14759012401734
+          },
+          {
+            "y_mm": -40.35,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 100.21534595932009,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 249.23504805872486
+          },
+          {
+            "y_mm": -40.81666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 51.13493143222863,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 160.65930063775824
+          },
+          {
+            "y_mm": -40.81666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 98.8474688979643,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 247.04035165937188
+          },
+          {
+            "y_mm": -41.28333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 49.988512082607926,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 159.20958322924798
+          },
+          {
+            "y_mm": -41.28333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 97.48182549777844,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 244.86010725997681
+          },
+          {
+            "y_mm": -41.75,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 48.8579483906647,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 157.79950099692365
+          },
+          {
+            "y_mm": -41.75,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 96.11851096579753,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 242.69470434885596
+          },
+          {
+            "y_mm": -42.21666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 47.74436673277985,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 156.4301257749139
+          },
+          {
+            "y_mm": -42.21666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 94.75762582105173,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 240.5445437394493
+          },
+          {
+            "y_mm": -42.68333333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 46.648983285179916,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 155.10253575381245
+          },
+          {
+            "y_mm": -42.68333333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 93.39927625661915,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 238.41003783165482
+          },
+          {
+            "y_mm": -43.15,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 45.57311028913125,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 153.81781287224172
+          },
+          {
+            "y_mm": -43.15,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 92.04357453041239,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 236.29161086926544
+          },
+          {
+            "y_mm": -43.61666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 44.51816229773131,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 152.57703997839016
+          },
+          {
+            "y_mm": -43.61666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 90.69063938725098,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 234.18969919217975
+          },
+          {
+            "y_mm": -44.083333333333336,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 43.48566223902395,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 151.38129776351033
+          },
+          {
+            "y_mm": -44.083333333333336,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 89.34059651501504,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 232.1047514819223
+          },
+          {
+            "y_mm": -44.55,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 42.47724707915174,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 150.23166147251354
+          },
+          {
+            "y_mm": -44.55,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 87.99357903794198,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 230.03722899886492
+          },
+          {
+            "y_mm": -45.016666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 41.49467280914065,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 149.1291974002718
+          },
+          {
+            "y_mm": -45.016666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 86.64972805042072,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 227.98760580938935
+          },
+          {
+            "y_mm": -45.483333333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 40.53981840992225,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 148.07495918600338
+          },
+          {
+            "y_mm": -45.483333333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 85.30919319495813,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 225.95636900107243
+          },
+          {
+            "y_mm": -45.95,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 39.61468837361727,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 147.06998392212435
+          },
+          {
+            "y_mm": -45.95,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 83.97213328834171,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 223.94401888380528
+          },
+          {
+            "y_mm": -46.41666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 38.72141327774137,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 146.11528809813595
+          },
+          {
+            "y_mm": -46.41666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 82.63871700040394,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 221.9510691745851
+          },
+          {
+            "y_mm": -46.88333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 37.86224782775037,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 145.21186340440178
+          },
+          {
+            "y_mm": -46.88333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 81.3091235902109,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 219.97804716353585
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 37.03956570981671,
+            "rectangle_torsion_screen_MPa": 33.32444261930434,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 144.36067242495793
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 92.07500000000034,
+            "centroid_xz_mm": [
+              14.5,
+              -52.4125
+            ],
+            "I_xx_mm4": 77.34779557291645,
+            "I_zz_mm4": 6452.92291666666,
+            "I_xz_mm4": 1.5946910458808364e-12,
+            "normal_stress_bound_MPa": 79.9835437049461,
+            "rectangle_torsion_screen_MPa": 40.32085688855906,
+            "direct_shear_screen_MPa": 2.443660059733915,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -53.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 218.02549385852595
+          }
+        ]
+      },
+      "Q14": {
+        "junction": {
+          "y_mm": -36.01,
+          "load_point_xy_mm": [
+            18,
+            -54
+          ],
+          "area_mm2": 273.94476804722245,
+          "centroid_xz_mm": [
+            13.459627139299602,
+            -53.41249999999999
+          ],
+          "I_xx_mm4": 2684.1387598131982,
+          "I_zz_mm4": 14761.99909335362,
+          "I_xz_mm4": -2.8421711623521367e-12,
+          "normal_stress_bound_MPa": 7.177592702664802,
+          "rectangle_torsion_screen_MPa": 3.111677452679317,
+          "direct_shear_screen_MPa": 0.8213334832173554,
+          "torsion_rectangle_xz_mm": [
+            2.5,
+            24.5,
+            -58.81004688644407,
+            -48.01495311355591
+          ],
+          "K2_combined_screen_MPa": 19.79126697015585
+        },
+        "worst": {
+          "y_mm": -43.61666666666667,
+          "load_point_xy_mm": [
+            22,
+            -71
+          ],
+          "area_mm2": 150.2473056961371,
+          "centroid_xz_mm": [
+            14.497706470408025,
+            -53.412500000000016
+          ],
+          "I_xx_mm4": 336.08029249851654,
+          "I_zz_mm4": 10527.418523344366,
+          "I_xz_mm4": 3.6948224064503326e-12,
+          "normal_stress_bound_MPa": 35.12371740723719,
+          "rectangle_torsion_screen_MPa": 15.83175570916332,
+          "direct_shear_screen_MPa": 1.4975310872623881,
+          "torsion_rectangle_xz_mm": [
+            2.5,
+            24.5,
+            -55.96344596624795,
+            -50.86155403375208
+          ],
+          "K2_combined_screen_MPa": 92.40320486047614
+        },
+        "samples": [
+          {
+            "y_mm": -36.01,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 273.94476804722245,
+            "centroid_xz_mm": [
+              13.459627139299602,
+              -53.41249999999999
+            ],
+            "I_xx_mm4": 2684.1387598131982,
+            "I_zz_mm4": 14761.99909335362,
+            "I_xz_mm4": -2.8421711623521367e-12,
+            "normal_stress_bound_MPa": 7.177592702664802,
+            "rectangle_torsion_screen_MPa": 3.111677452679317,
+            "direct_shear_screen_MPa": 0.8213334832173554,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -58.81004688644407,
+              -48.01495311355591
+            ],
+            "K2_combined_screen_MPa": 19.79126697015585
+          },
+          {
+            "y_mm": -36.01,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 273.94476804722245,
+            "centroid_xz_mm": [
+              13.459627139299602,
+              -53.41249999999999
+            ],
+            "I_xx_mm4": 2684.1387598131982,
+            "I_zz_mm4": 14761.99909335362,
+            "I_xz_mm4": -2.8421711623521367e-12,
+            "normal_stress_bound_MPa": 12.295376966520418,
+            "rectangle_torsion_screen_MPa": 3.717863313910192,
+            "direct_shear_screen_MPa": 0.8213334832173554,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -58.81004688644407,
+              -48.01495311355591
+            ],
+            "K2_combined_screen_MPa": 29.188300220327992
+          },
+          {
+            "y_mm": -36.15,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 258.3294361746696,
+            "centroid_xz_mm": [
+              13.562521769413067,
+              -53.41249999999999
+            ],
+            "I_xx_mm4": 2112.510723274949,
+            "I_zz_mm4": 14607.50939656359,
+            "I_xz_mm4": -5.016431910866312e-12,
+            "normal_stress_bound_MPa": 8.166970697105237,
+            "rectangle_torsion_screen_MPa": 3.6572502792990655,
+            "direct_shear_screen_MPa": 0.8709809179027054,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -58.381782125720704,
+              -48.44321787427926
+            ],
+            "K2_combined_screen_MPa": 22.646328063799636
+          },
+          {
+            "y_mm": -36.15,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 258.3294361746696,
+            "centroid_xz_mm": [
+              13.562521769413067,
+              -53.41249999999999
+            ],
+            "I_xx_mm4": 2112.510723274949,
+            "I_zz_mm4": 14607.50939656359,
+            "I_xz_mm4": -5.016431910866312e-12,
+            "normal_stress_bound_MPa": 14.036658328557323,
+            "rectangle_torsion_screen_MPa": 4.364320023444192,
+            "direct_shear_screen_MPa": 0.8709809179027054,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -58.381782125720704,
+              -48.44321787427926
+            ],
+            "K2_combined_screen_MPa": 33.42172376596161
+          },
+          {
+            "y_mm": -36.61666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 236.57493388102526,
+            "centroid_xz_mm": [
+              13.720119923147111,
+              -53.412500015824094
+            ],
+            "I_xx_mm4": 1484.7909205189244,
+            "I_zz_mm4": 14384.326674066026,
+            "I_xz_mm4": 4.56761983376341e-06,
+            "normal_stress_bound_MPa": 9.836011090654642,
+            "rectangle_torsion_screen_MPa": 4.65423089165728,
+            "direct_shear_screen_MPa": 0.9510729015842994,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -57.805000720829106,
+              -49.01999931295393
+            ],
+            "K2_combined_screen_MPa": 27.640941085213896
+          },
+          {
+            "y_mm": -36.61666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 236.57493388102526,
+            "centroid_xz_mm": [
+              13.720119923147111,
+              -53.412500015824094
+            ],
+            "I_xx_mm4": 1484.7909205189244,
+            "I_zz_mm4": 14384.326674066026,
+            "I_xz_mm4": 4.56761983376341e-06,
+            "normal_stress_bound_MPa": 17.056572844907276,
+            "rectangle_torsion_screen_MPa": 5.543024995071107,
+            "direct_shear_screen_MPa": 0.9510729015842994,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -57.805000720829106,
+              -49.01999931295393
+            ],
+            "K2_combined_screen_MPa": 40.86301994163725
+          },
+          {
+            "y_mm": -37.08333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 222.39934421626634,
+            "centroid_xz_mm": [
+              13.828895646160483,
+              -53.41250002603694
+            ],
+            "I_xx_mm4": 1173.0401283852589,
+            "I_zz_mm4": 14126.239567653669,
+            "I_xz_mm4": 7.695099175011512e-06,
+            "normal_stress_bound_MPa": 11.103824236082293,
+            "rectangle_torsion_screen_MPa": 5.480665032465471,
+            "direct_shear_screen_MPa": 1.0116936741032205,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -57.45253164619653,
+              -49.37246841057359
+            ],
+            "K2_combined_screen_MPa": 31.606776323445793
+          },
+          {
+            "y_mm": -37.08333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 222.39934421626634,
+            "centroid_xz_mm": [
+              13.828895646160483,
+              -53.41250002603694
+            ],
+            "I_xx_mm4": 1173.0401283852589,
+            "I_zz_mm4": 14126.239567653669,
+            "I_xz_mm4": 7.695099175011512e-06,
+            "normal_stress_bound_MPa": 19.416677818724043,
+            "rectangle_torsion_screen_MPa": 6.517895309530806,
+            "direct_shear_screen_MPa": 1.0116936741032205,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -57.45253164619653,
+              -49.37246841057359
+            ],
+            "K2_combined_screen_MPa": 46.77997470300808
+          },
+          {
+            "y_mm": -37.55,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 210.8079910224084,
+            "centroid_xz_mm": [
+              13.918771952515755,
+              -53.412500009761494
+            ],
+            "I_xx_mm4": 968.800054234787,
+            "I_zz_mm4": 13771.214539977253,
+            "I_xz_mm4": 2.919549194672595e-06,
+            "normal_stress_bound_MPa": 12.226993088915329,
+            "rectangle_torsion_screen_MPa": 6.265057820835605,
+            "direct_shear_screen_MPa": 1.0673220123286402,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -57.185275130892556,
+              -49.63972489069592
+            ],
+            "K2_combined_screen_MPa": 35.25851625067421
+          },
+          {
+            "y_mm": -37.55,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 210.8079910224084,
+            "centroid_xz_mm": [
+              13.918771952515755,
+              -53.412500009761494
+            ],
+            "I_xx_mm4": 968.800054234787,
+            "I_zz_mm4": 13771.214539977253,
+            "I_xz_mm4": 2.919549194672595e-06,
+            "normal_stress_bound_MPa": 21.555326307230636,
+            "rectangle_torsion_screen_MPa": 7.441572632740387,
+            "direct_shear_screen_MPa": 1.0673220123286402,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -57.185275130892556,
+              -49.63972489069592
+            ],
+            "K2_combined_screen_MPa": 52.2239774989934
+          },
+          {
+            "y_mm": -38.016666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 200.50611366971606,
+            "centroid_xz_mm": [
+              13.996961922793906,
+              -53.4125
+            ],
+            "I_xx_mm4": 821.2863661732529,
+            "I_zz_mm4": 13295.36302533889,
+            "I_xz_mm4": -9.663381787649702e-13,
+            "normal_stress_bound_MPa": 13.269702579892154,
+            "rectangle_torsion_screen_MPa": 7.032849850871737,
+            "direct_shear_screen_MPa": 1.1221603619144724,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.96862204024274,
+              -49.85637795975725
+            ],
+            "K2_combined_screen_MPa": 38.76068014216152
+          },
+          {
+            "y_mm": -38.016666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 200.50611366971606,
+            "centroid_xz_mm": [
+              13.996961922793906,
+              -53.4125
+            ],
+            "I_xx_mm4": 821.2863661732529,
+            "I_zz_mm4": 13295.36302533889,
+            "I_xz_mm4": -9.663381787649702e-13,
+            "normal_stress_bound_MPa": 23.581190317354043,
+            "rectangle_torsion_screen_MPa": 8.344348215349143,
+            "direct_shear_screen_MPa": 1.1221603619144724,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.96862204024274,
+              -49.85637795975725
+            ],
+            "K2_combined_screen_MPa": 57.442732898548236
+          },
+          {
+            "y_mm": -38.483333333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 191.4440568340053,
+            "centroid_xz_mm": [
+              14.067820988113109,
+              -53.4125
+            ],
+            "I_xx_mm4": 709.9021659031955,
+            "I_zz_mm4": 12802.112813231206,
+            "I_xz_mm4": -9.237056640873534e-13,
+            "normal_stress_bound_MPa": 14.23646411488586,
+            "rectangle_torsion_screen_MPa": 7.789841180880484,
+            "direct_shear_screen_MPa": 1.1752781020338148,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.78738100460033,
+              -50.03761899539967
+            ],
+            "K2_combined_screen_MPa": 42.13298004011006
+          },
+          {
+            "y_mm": -38.483333333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 191.4440568340053,
+            "centroid_xz_mm": [
+              14.067820988113109,
+              -53.4125
+            ],
+            "I_xx_mm4": 709.9021659031955,
+            "I_zz_mm4": 12802.112813231206,
+            "I_xz_mm4": -9.237056640873534e-13,
+            "normal_stress_bound_MPa": 25.50001950607299,
+            "rectangle_torsion_screen_MPa": 9.233045048124973,
+            "direct_shear_screen_MPa": 1.1752781020338148,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.78738100460033,
+              -50.03761899539967
+            ],
+            "K2_combined_screen_MPa": 62.45800404125951
+          },
+          {
+            "y_mm": -38.95,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 183.73809475112955,
+            "centroid_xz_mm": [
+              14.133575310767457,
+              -53.4125
+            ],
+            "I_xx_mm4": 624.0343627142684,
+            "I_zz_mm4": 12381.024319756874,
+            "I_xz_mm4": 1.2789779935463818e-13,
+            "normal_stress_bound_MPa": 15.109660105041433,
+            "rectangle_torsion_screen_MPa": 8.534465416502778,
+            "direct_shear_screen_MPa": 1.2245691984763545,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.633261708524955,
+              -50.19173829147505
+            ],
+            "K2_combined_screen_MPa": 45.34393447150185
+          },
+          {
+            "y_mm": -38.95,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 183.73809475112955,
+            "centroid_xz_mm": [
+              14.133575310767457,
+              -53.4125
+            ],
+            "I_xx_mm4": 624.0343627142684,
+            "I_zz_mm4": 12381.024319756874,
+            "I_xz_mm4": 1.2789779935463818e-13,
+            "normal_stress_bound_MPa": 27.277755317123074,
+            "rectangle_torsion_screen_MPa": 10.105796171380426,
+            "direct_shear_screen_MPa": 1.2245691984763545,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.633261708524955,
+              -50.19173829147505
+            ],
+            "K2_combined_screen_MPa": 67.20736487570943
+          },
+          {
+            "y_mm": -39.416666666666664,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 177.1329638713427,
+            "centroid_xz_mm": [
+              14.194489852827,
+              -53.4125
+            ],
+            "I_xx_mm4": 556.6116727369911,
+            "I_zz_mm4": 12018.723768590313,
+            "I_xz_mm4": -9.094946623342927e-13,
+            "normal_stress_bound_MPa": 15.886278653060144,
+            "rectangle_torsion_screen_MPa": 9.261519939770015,
+            "direct_shear_screen_MPa": 1.270232273483508,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.50115916079987,
+              -50.32384083920012
+            ],
+            "K2_combined_screen_MPa": 48.378807901261304
+          },
+          {
+            "y_mm": -39.416666666666664,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 177.1329638713427,
+            "centroid_xz_mm": [
+              14.194489852827,
+              -53.4125
+            ],
+            "I_xx_mm4": 556.6116727369911,
+            "I_zz_mm4": 12018.723768590313,
+            "I_xz_mm4": -9.094946623342927e-13,
+            "normal_stress_bound_MPa": 28.90504337700476,
+            "rectangle_torsion_screen_MPa": 10.956635841144276,
+            "direct_shear_screen_MPa": 1.270232273483508,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.50115916079987,
+              -50.32384083920012
+            ],
+            "K2_combined_screen_MPa": 71.66562479470981
+          },
+          {
+            "y_mm": -39.88333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 171.4589513034705,
+            "centroid_xz_mm": [
+              14.250564864821103,
+              -53.4125
+            ],
+            "I_xx_mm4": 503.06167593818304,
+            "I_zz_mm4": 11706.371196159642,
+            "I_xz_mm4": -1.0231817036762936e-12,
+            "normal_stress_bound_MPa": 16.56132060765605,
+            "rectangle_torsion_screen_MPa": 9.963300482715812,
+            "direct_shear_screen_MPa": 1.3122675148583984,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.38767884428891,
+              -50.43732115571109
+            ],
+            "K2_combined_screen_MPa": 51.212992151341126
+          },
+          {
+            "y_mm": -39.88333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 171.4589513034705,
+            "centroid_xz_mm": [
+              14.250564864821103,
+              -53.4125
+            ],
+            "I_xx_mm4": 503.06167593818304,
+            "I_zz_mm4": 11706.371196159642,
+            "I_xz_mm4": -1.0231817036762936e-12,
+            "normal_stress_bound_MPa": 30.368448267514303,
+            "rectangle_torsion_screen_MPa": 11.776701215997193,
+            "direct_shear_screen_MPa": 1.3122675148583984,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.38767884428891,
+              -50.43732115571109
+            ],
+            "K2_combined_screen_MPa": 75.7946161013733
+          },
+          {
+            "y_mm": -40.35,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 166.5972613158187,
+            "centroid_xz_mm": [
+              14.301650315507906,
+              -53.41249999999998
+            ],
+            "I_xx_mm4": 460.2726302000447,
+            "I_zz_mm4": 11437.825108141195,
+            "I_xz_mm4": -7.503331498174217e-12,
+            "normal_stress_bound_MPa": 17.129451264100396,
+            "rectangle_torsion_screen_MPa": 10.63040536859845,
+            "direct_shear_screen_MPa": 1.3505624554032294,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.29044513293088,
+              -50.53455486706907
+            ],
+            "K2_combined_screen_MPa": 53.81631241950646
+          },
+          {
+            "y_mm": -40.35,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 166.5972613158187,
+            "centroid_xz_mm": [
+              14.301650315507906,
+              -53.41249999999998
+            ],
+            "I_xx_mm4": 460.2726302000447,
+            "I_zz_mm4": 11437.825108141195,
+            "I_xz_mm4": -7.503331498174217e-12,
+            "normal_stress_bound_MPa": 31.653378153650838,
+            "rectangle_torsion_screen_MPa": 12.555186532954423,
+            "direct_shear_screen_MPa": 1.3505624554032294,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.29044513293088,
+              -50.53455486706907
+            ],
+            "K2_combined_screen_MPa": 79.54988154157489
+          },
+          {
+            "y_mm": -40.81666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 162.4617721803105,
+            "centroid_xz_mm": [
+              14.347511638346495,
+              -53.412499999999994
+            ],
+            "I_xx_mm4": 426.050018110242,
+            "I_zz_mm4": 11208.669596389927,
+            "I_xz_mm4": -2.7426950989040863e-12,
+            "normal_stress_bound_MPa": 17.585982648171903,
+            "rectangle_torsion_screen_MPa": 11.252344484578247,
+            "direct_shear_screen_MPa": 1.384941258130806,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.20773528242161,
+              -50.61726471757837
+            ],
+            "K2_combined_screen_MPa": 56.15584594787744
+          },
+          {
+            "y_mm": -40.81666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 162.4617721803105,
+            "centroid_xz_mm": [
+              14.347511638346495,
+              -53.412499999999994
+            ],
+            "I_xx_mm4": 426.050018110242,
+            "I_zz_mm4": 11208.669596389927,
+            "I_xz_mm4": -2.7426950989040863e-12,
+            "normal_stress_bound_MPa": 32.74590045307269,
+            "rectangle_torsion_screen_MPa": 13.28005805446232,
+            "direct_shear_screen_MPa": 1.384941258130806,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.20773528242161,
+              -50.61726471757837
+            ],
+            "K2_combined_screen_MPa": 82.88499528859532
+          },
+          {
+            "y_mm": -41.28333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 158.98861078853668,
+            "centroid_xz_mm": [
+              14.38787115262102,
+              -53.4125
+            ],
+            "I_xx_mm4": 398.809252592816,
+            "I_zz_mm4": 11015.661957059932,
+            "I_xz_mm4": 8.81073028382857e-13,
+            "normal_stress_bound_MPa": 17.927452431113945,
+            "rectangle_torsion_screen_MPa": 11.818077147640548,
+            "direct_shear_screen_MPa": 1.4151957665824746,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.138272089671354,
+              -50.686727910328656
+            ],
+            "K2_combined_screen_MPa": 58.198009819469924
+          },
+          {
+            "y_mm": -41.28333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 158.98861078853668,
+            "centroid_xz_mm": [
+              14.38787115262102,
+              -53.4125
+            ],
+            "I_xx_mm4": 398.809252592816,
+            "I_zz_mm4": 11015.661957059932,
+            "I_xz_mm4": 8.81073028382857e-13,
+            "normal_stress_bound_MPa": 33.63388833191674,
+            "rectangle_torsion_screen_MPa": 13.938677467383126,
+            "direct_shear_screen_MPa": 1.4151957665824746,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.138272089671354,
+              -50.686727910328656
+            ],
+            "K2_combined_screen_MPa": 85.75459670893218
+          },
+          {
+            "y_mm": -41.75,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 156.1298265057806,
+            "centroid_xz_mm": [
+              14.422438640960753,
+              -53.4125
+            ],
+            "I_xx_mm4": 377.38995666969896,
+            "I_zz_mm4": 10856.391528038996,
+            "I_xz_mm4": 9.094947376952757e-13,
+            "normal_stress_bound_MPa": 18.151969947526386,
+            "rectangle_torsion_screen_MPa": 12.316562569555504,
+            "direct_shear_screen_MPa": 1.4411084265073115,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.08109641067138,
+              -50.74390358932863
+            ],
+            "K2_combined_screen_MPa": 59.91041801502057
+          },
+          {
+            "y_mm": -41.75,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 156.1298265057806,
+            "centroid_xz_mm": [
+              14.422438640960753,
+              -53.4125
+            ],
+            "I_xx_mm4": 377.38995666969896,
+            "I_zz_mm4": 10856.391528038996,
+            "I_xz_mm4": 9.094947376952757e-13,
+            "normal_stress_bound_MPa": 34.30778516306398,
+            "rectangle_torsion_screen_MPa": 14.518432860338054,
+            "direct_shear_screen_MPa": 1.4411084265073115,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.08109641067138,
+              -50.74390358932863
+            ],
+            "K2_combined_screen_MPa": 88.11685416660126
+          },
+          {
+            "y_mm": -42.21666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 153.84938075137316,
+            "centroid_xz_mm": [
+              14.45093417154786,
+              -53.4125
+            ],
+            "I_xx_mm4": 360.93960594356054,
+            "I_zz_mm4": 10729.065310670472,
+            "I_xz_mm4": -9.09494745157575e-13,
+            "normal_stress_bound_MPa": 18.259363400082826,
+            "rectangle_torsion_screen_MPa": 12.737306440363986,
+            "direct_shear_screen_MPa": 1.462469393963914,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.035487469668055,
+              -50.78951253033194
+            ],
+            "K2_combined_screen_MPa": 61.26353737784889
+          },
+          {
+            "y_mm": -42.21666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 153.84938075137316,
+            "centroid_xz_mm": [
+              14.45093417154786,
+              -53.4125
+            ],
+            "I_xx_mm4": 360.93960594356054,
+            "I_zz_mm4": 10729.065310670472,
+            "I_xz_mm4": -9.09494745157575e-13,
+            "normal_stress_bound_MPa": 34.761029373390556,
+            "rectangle_torsion_screen_MPa": 15.007359478838959,
+            "direct_shear_screen_MPa": 1.462469393963914,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.035487469668055,
+              -50.78951253033194
+            ],
+            "K2_combined_screen_MPa": 89.93542021686349
+          },
+          {
+            "y_mm": -42.68333333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 152.12052903983755,
+            "centroid_xz_mm": [
+              14.473106547478169,
+              -53.41250000000001
+            ],
+            "I_xx_mm4": 348.83795940313985,
+            "I_zz_mm4": 10632.365977684683,
+            "I_xz_mm4": 1.861622040503927e-12,
+            "normal_stress_bound_MPa": 18.251194648472925,
+            "rectangle_torsion_screen_MPa": 13.070903558256761,
+            "direct_shear_screen_MPa": 1.4790903654259133,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.00091046063755,
+              -50.82408953936247
+            ],
+            "K2_combined_screen_MPa": 62.23224487784624
+          },
+          {
+            "y_mm": -42.68333333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 152.12052903983755,
+            "centroid_xz_mm": [
+              14.473106547478169,
+              -53.41250000000001
+            ],
+            "I_xx_mm4": 348.83795940313985,
+            "I_zz_mm4": 10632.365977684683,
+            "I_xz_mm4": 1.861622040503927e-12,
+            "normal_stress_bound_MPa": 34.990248510629726,
+            "rectangle_torsion_screen_MPa": 15.394752037373877,
+            "direct_shear_screen_MPa": 1.4790903654259133,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -56.00091046063755,
+              -50.82408953936247
+            ],
+            "K2_combined_screen_MPa": 91.18107617568896
+          },
+          {
+            "y_mm": -43.15,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.9240890770758,
+            "centroid_xz_mm": [
+              14.488748205278831,
+              -53.4125
+            ],
+            "I_xx_mm4": 340.6473278545495,
+            "I_zz_mm4": 10565.35657006381,
+            "I_xz_mm4": 9.23705670188389e-13,
+            "normal_stress_bound_MPa": 18.23030622515816,
+            "rectangle_torsion_screen_MPa": 13.309546840773589,
+            "direct_shear_screen_MPa": 1.4908157460860811,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.976981668049255,
+              -50.848018331950755
+            ],
+            "K2_combined_screen_MPa": 62.912519045753896
+          },
+          {
+            "y_mm": -43.15,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.9240890770758,
+            "centroid_xz_mm": [
+              14.488748205278831,
+              -53.4125
+            ],
+            "I_xx_mm4": 340.6473278545495,
+            "I_zz_mm4": 10565.35657006381,
+            "I_xz_mm4": 9.23705670188389e-13,
+            "normal_stress_bound_MPa": 35.168031693846494,
+            "rectangle_torsion_screen_MPa": 15.671736357534122,
+            "direct_shear_screen_MPa": 1.4908157460860811,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.976981668049255,
+              -50.848018331950755
+            ],
+            "K2_combined_screen_MPa": 92.09668913371048
+          },
+          {
+            "y_mm": -43.61666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.2473056961371,
+            "centroid_xz_mm": [
+              14.497706470408025,
+              -53.412500000000016
+            ],
+            "I_xx_mm4": 336.08029249851654,
+            "I_zz_mm4": 10527.418523344366,
+            "I_xz_mm4": 3.6948224064503326e-12,
+            "normal_stress_bound_MPa": 18.088562119848614,
+            "rectangle_torsion_screen_MPa": 13.447462085362442,
+            "direct_shear_screen_MPa": 1.4975310872623881,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96344596624795,
+              -50.86155403375208
+            ],
+            "K2_combined_screen_MPa": 63.15867453811964
+          },
+          {
+            "y_mm": -43.61666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.2473056961371,
+            "centroid_xz_mm": [
+              14.497706470408025,
+              -53.412500000000016
+            ],
+            "I_xx_mm4": 336.08029249851654,
+            "I_zz_mm4": 10527.418523344366,
+            "I_xz_mm4": 3.6948224064503326e-12,
+            "normal_stress_bound_MPa": 35.12371740723719,
+            "rectangle_torsion_screen_MPa": 15.83175570916332,
+            "direct_shear_screen_MPa": 1.4975310872623881,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96344596624795,
+              -50.86155403375208
+            ],
+            "K2_combined_screen_MPa": 92.40320486047614
+          },
+          {
+            "y_mm": -44.083333333333336,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 17.78140970514339,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 62.915008985140084
+          },
+          {
+            "y_mm": -44.083333333333336,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 34.73782476120987,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 91.91496002926888
+          },
+          {
+            "y_mm": -44.55,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 17.42570237412356,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 62.51563519726669
+          },
+          {
+            "y_mm": -44.55,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 34.23750850891525,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 91.16096728431621
+          },
+          {
+            "y_mm": -45.016666666666666,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 17.080258020693478,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 62.133123914748104
+          },
+          {
+            "y_mm": -45.016666666666666,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 33.73871733406772,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 90.41403757167623
+          },
+          {
+            "y_mm": -45.483333333333334,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 16.745711796395895,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 61.76778841324496
+          },
+          {
+            "y_mm": -45.483333333333334,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 33.24151988839801,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 89.67434738308964
+          },
+          {
+            "y_mm": -45.95,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 16.422729729707005,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 61.41993518631876
+          },
+          {
+            "y_mm": -45.95,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 32.74598876696137,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 88.94207734207602
+          },
+          {
+            "y_mm": -46.41666666666667,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 16.112007282601766,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 61.08986287339363
+          },
+          {
+            "y_mm": -46.41666666666667,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 32.25220077535361,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 88.2174122270364
+          },
+          {
+            "y_mm": -46.88333333333333,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 15.81426711127592,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 60.777861168839436
+          },
+          {
+            "y_mm": -46.88333333333333,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 31.760237216904432,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 87.50054098641996
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              18,
+              -54
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 15.530255907470245,
+            "rectangle_torsion_screen_MPa": 13.482917445609754,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 60.48420971954288
+          },
+          {
+            "y_mm": -47.35,
+            "load_point_xy_mm": [
+              22,
+              -71
+            ],
+            "area_mm2": 150.07500000000036,
+            "centroid_xz_mm": [
+              14.5,
+              -53.4125
+            ],
+            "I_xx_mm4": 334.9251914062494,
+            "I_zz_mm4": 10517.756249999995,
+            "I_xz_mm4": 2.621436401284426e-12,
+            "normal_stress_bound_MPa": 31.270184201359008,
+            "rectangle_torsion_screen_MPa": 15.872887280592186,
+            "direct_shear_screen_MPa": 1.4992503748125945,
+            "torsion_rectangle_xz_mm": [
+              2.5,
+              24.5,
+              -55.96000000000001,
+              -50.865
+            ],
+            "K2_combined_screen_MPa": 86.79165674514852
+          }
+        ]
+      }
+    }
+  },
+  "unchanged_component_volume_errors_mm3": {},
+  "scope": "Actual local net-section integrals and ideal beam/inscribed-rectangle torsion sensitivity. No FEA,cutting-force,fillet peak stress,fatigue,thermal-strength or installed-load qualification."
+}

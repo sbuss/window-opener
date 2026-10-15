@@ -55,6 +55,8 @@ prior11=read(R/'reference/q11.FCStd')
 out['q11_to_q12']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q11.FCStd').read_bytes()).hexdigest(),aluminum_before_g=sum(prior11[n]['shape'].Volume*.0027 for n in newcustom),aluminum_after_g=out['new_custom_mass_g'],component_groups_before=len(prior11),component_groups_after=len(new),removed_spring_hardware=16,added_spring_hardware=0)
 prior12=read(R/'reference/q12.FCStd')
 out['q12_to_q13']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q12.FCStd').read_bytes()).hexdigest(),aluminum_before_g=sum(prior12[n]['shape'].Volume*.0027 for n in newcustom),aluminum_after_g=out['new_custom_mass_g'],component_groups_before=len(prior12),component_groups_after=len(new),old_lip_thickness_mm=1,new_lip_thickness_mm=2,added_hardware=0)
+prior13=read(R/'reference/q13.FCStd')
+out['q13_to_q14']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q13.FCStd').read_bytes()).hexdigest(),aluminum_before_g=sum(prior13[n]['shape'].Volume*.0027 for n in newcustom),aluminum_after_g=out['new_custom_mass_g'],component_groups_before=len(prior13),component_groups_after=len(new),added_hardware=0,reinforced_parts=['Q03_front_drop','Q06_rear_drop'])
 span=math.dist(P['spring_fixed_xy_mm'],P['spring_moving_xy_mm'])
 from spring_geometry import SEAT
 working=span-2*SEAT+P['spring_outer_diameter_mm']

@@ -1,5 +1,5 @@
 {
-  "native_sha256": "759f44f302fdd9a48a450e36ccaf8edfb843033ac74a2d48a0fb7f22487ff3fb",
+  "native_sha256": "ff705e0a1a7b7c0e29f9f6e9959c9e15eb322ce61d3eca66e3307cdd133989df",
   "pass_all": true,
   "physical_validation": false,
   "scope": "Nominal solid contacts and conditional adjustment/heat arithmetic; not supplier inspection, preload/slip, strength or installed thermal proof.",
@@ -17,10 +17,10 @@
     {
       "part": "Machined_rear_drop",
       "seat": "stop",
-      "continuous_material_mm3": 151.03872699775496
+      "continuous_material_mm3": 151.0387269977554
     }
   ],
-  "rear_foot_neck_area_mm2": 54.43841996373568,
+  "rear_foot_neck_area_mm2": 172.21708382778192,
   "front_lower_stem_continuous": true,
   "nut_tool_checks": [
     {
@@ -52,20 +52,20 @@
   "seat_adjustment": [
     {
       "lateral_adjustment_mm": -1,
-      "minimum_hex_head_contact_mm2": 45.270350138228906,
-      "shim_to_drop_contact_mm2": 87.96459430051426,
+      "minimum_hex_head_contact_mm2": 45.27035013822897,
+      "shim_to_drop_contact_mm2": 87.96459430051424,
       "local_socket_clear": true
     },
     {
       "lateral_adjustment_mm": 0,
-      "minimum_hex_head_contact_mm2": 45.27035013822892,
-      "shim_to_drop_contact_mm2": 87.96459430051426,
+      "minimum_hex_head_contact_mm2": 45.27035013822895,
+      "shim_to_drop_contact_mm2": 87.96459430051424,
       "local_socket_clear": true
     },
     {
       "lateral_adjustment_mm": 1,
-      "minimum_hex_head_contact_mm2": 45.27035013822892,
-      "shim_to_drop_contact_mm2": 87.96459430051424,
+      "minimum_hex_head_contact_mm2": 45.27035013822891,
+      "shim_to_drop_contact_mm2": 87.96459430051422,
       "local_socket_clear": true
     }
   ],
@@ -96,8 +96,9 @@
     "actual_temperature_distribution_unverified": true
   },
   "ideal_support_reactions": {
-    "span_mm": 124,
-    "front_per_N": 1.25,
-    "rear_opposing_per_N": 0.25
+    "span_mm": 97.5,
+    "front_per_N": 1.5538461538461539,
+    "rear_opposing_per_N": 0.5538461538461539,
+    "scope": "AxleZ0 simple support screen only;other spring/mass/moment reactions remain separate."
   }
 }

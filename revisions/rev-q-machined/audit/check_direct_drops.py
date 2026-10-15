@@ -1,4 +1,4 @@
-"""Q11 simple-jaw and independent-mount geometry, fitting allowance and conditional hot clearance."""
+"""Q14 reinforced-jaw and independent-mount geometry, fitting allowance and conditional hot clearance."""
 from pathlib import Path
 import sys,json,math,hashlib
 sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
@@ -59,9 +59,9 @@ for name,z in [('Machined_front_drop',-54),('Machined_rear_drop',-151.5)]:
   assert abs(v-probe.Volume)<.002,(name,kind,v,probe.Volume)
   web_seats.append(dict(part=name,seat=kind,continuous_material_mm3=v))
 # Positive neck area immediately below the rear foot, including its socket relief.
-plane=Part.Face(Part.makePolygon([V(-50,-30.6,-180),V(50,-30.6,-180),V(50,-30.6,-130),V(-50,-30.6,-130),V(-50,-30.6,-180)]))
+plane=Part.Face(Part.makePolygon([V(-1,-30.6,-180),V(35,-30.6,-180),V(35,-30.6,-130),V(-1,-30.6,-130),V(-1,-30.6,-180)]))
 neck=rear.common(plane).Area
-assert neck>30,neck
+assert neck>85,neck # Excludes the separate spring tab atX=-22
 # Local7mm open-ended spanner envelope,15mm head width,5mm thickness.
 # A long axial socket approach would hit the collar;hold nuts from the side.
 nut_tools=[]
@@ -101,5 +101,5 @@ out=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),pass_all=
  rear_clamp_band_z_mm=[-165,-145],nominal_margin_to_photo_swivel_zone_mm=5,seat_adjustment=contacts,
  fitting_sensitivity=dict(initial_mount_height_error_mm=[-.5,.5],two_stock_shim_thickness_bands_mm=[.45,.55],maximum_residual_after_shim_selection_mm=maxres,maximum_required_lateral_mm=maxdx,maximum_required_clock_deg=maxclock,actual_hardware_must_be_inspected=True),
  hot_pivots=dict(cold_axis_requirement_mm=.020,additional_radial_shift_allowance_mm=.025,differential_drop_temperature_screen_K=30,computed_radial_shift_screen_mm=radial_gradient,combined_release_mismatch_mm=hot_mismatch,minimum_radial_clearance_mm=.010,minimum_cold_axial_freedom_mm=.200,body70C_tube20C_span_growth_mm=span_growth,remaining_axial_margin_mm=hot_end_margin,actual_temperature_distribution_unverified=True),
- ideal_support_reactions=dict(span_mm=124,front_per_N=155/124,rear_opposing_per_N=31/124))
+ ideal_support_reactions=dict(span_mm=97.5,front_per_N=151.5/97.5,rear_opposing_per_N=54/97.5,scope="AxleZ0 simple support screen only;other spring/mass/moment reactions remain separate."))
 (R/'output/direct_drop_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
