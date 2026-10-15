@@ -1,5 +1,11 @@
 # Model milestones
 
+## Q13 machining-notes follow-up — 2026-10-15
+
+Checks the user's concern about breaking the 2 mm spring seats during milling. Geometry is unchanged from tag `rev-q13-rounded-seats`: native SHA256 `759f44f302fdd9a48a450e36ccaf8edfb843033ac74a2d48a0fb7f22487ff3fb`. The 12 mm wide lip projects 7.7 mm beyond its 3 mm root; gross nominal projection/thickness ratio 3.85. General primary-source milling guidance supports considering 2 mm a reasonable local aluminum thickness, but does not certify this geometry.
+
+Adds stock-support, heavy-roughing-before-finishing, light-pass, opposed-face sequencing, handling and free-state inspection requirements to `MANUFACTURING.md`, included in the regenerated machining ZIP. Explicitly distinguishes lip robustness from access to the shaped bores inside Q01: open top access does not establish a bore-axis tool path; indexed/5-axis or suitable undercut tooling and supplier setup review may be necessary. The earlier ball-end interpolation suggestion remains conditional. No cutter-force, CAM/holder-clearance, physical machining yield or supplier approval is claimed. Targeted delivery/archive/native-preservation checks apply; no CAD regeneration or geometry requalification is needed.
+
 ## Rev Q13 — thicker contoured spring bearing seats — 2026-10-15
 
 Branch `codex/q13-rounded-spring-seats`; milestone tag `rev-q13-rounded-seats`. Inspected clean Git status and the Q12 native fingerprint before regeneration. Q12 remains unchanged at `rev-q12-hook-holes` and in native, mesh, BOM, specification, machining ZIP and image snapshots under `revisions/rev-q-machined/reference/`. Recovery files remain local. No order, upload or remote push.
