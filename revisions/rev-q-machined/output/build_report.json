@@ -27,12 +27,14 @@
     "Internal_M5_endwasher_-166",
     "Internal_M5_locknut_-166",
     "Internal_fixed_bush_-166",
+    "Internal_moving_bush_-166",
     "Internal_shaft_spacer_-166_0",
     "Internal_shaft_spacer_-166_1",
     "Internal_pivot_pin_-54",
     "Internal_M5_endwasher_-54",
     "Internal_M5_locknut_-54",
     "Internal_fixed_bush_-54",
+    "Internal_moving_bush_-54",
     "Internal_shaft_spacer_-54_0",
     "Internal_shaft_spacer_-54_1",
     "Base_M4_-88_-16",
@@ -93,7 +95,7 @@
     "Machined_rear_drop",
     "Front_capture_keeper"
   ],
-  "part_count": 83,
-  "custom_mass_g": 724.3113270334485,
+  "part_count": 85,
+  "custom_mass_g": 692.4240568985985,
   "manufacturing_release": false
 }

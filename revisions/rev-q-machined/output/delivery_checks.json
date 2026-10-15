@@ -1,14 +1,17 @@
 {
-  "scope": "Local delivery integrity. Not online stock/price verification or manufacturing acceptance.",
-  "both_springs_animate_finitely_at_nine_poses": true,
-  "root_comparison_meshes_match_native_snapshots": true,
+  "revision": "Q16",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
   "pass_all": true,
-  "html_scripts_checked": 9,
-  "local_links_checked": 69,
-  "bom_rows": 60,
-  "viewer_mesh_matches": true,
-  "archive_matches": true,
-  "prior_models_preserved": true,
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
-  "manufacturing_release": false
+  "current_report_fingerprints": 20,
+  "bom_rows": 63,
+  "local_links_checked": 38,
+  "browser_scripts_parsed": 6,
+  "review_archive_matches_parts_and_specification": true,
+  "q15_preserved": true,
+  "physical_validation": false,
+  "historical_artifacts": [
+    "pricing_summary.json is historical Q5 costing,not Q16 total",
+    "q13/q14/q15 root detail data and root comparison pages are preserved historical views"
+  ],
+  "scope": "Delivery integrity and declared current report results. Not supplier quote/approval,physical fit,wear/fatigue or hot-service qualification."
 }

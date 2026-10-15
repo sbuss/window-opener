@@ -22,16 +22,16 @@ def area_at(shape,seat,y):
   if type(face.Surface).__name__!='Plane' or abs(face.normalAt(0,0).y)<.999 or abs(face.CenterOfMass.y-y)>.002:continue
   s=face.copy();s.translate(V(0,y-face.CenterOfMass.y,0));area+=s.common(seat).Area
  return area
-for z in (-85.85,):
- target=q['Motor_clamp_88'] if z==-85.85 else q['Bearing_post_'+str(z).replace('-','m')]
- height=10 if z==-85.85 else 3;grip=4 if z==-85.85 else 5
+for z in (-85.85,-29.7):
+ target=q['Motor_clamp_88'] if z==-85.85 else q['Stock_bearing_floor_clamp']
+ height=10 if z==-85.85 else 3;grip=4
  for x in (-16,16):
-  y=F+height;seat=annulus(x,y,z,2.4,3)
+  y=F+height;seat=annulus(x,y,z,2.55 if z==-29.7 else 2.4,3)
   footarea=area_at(target,seat,y);basearea=area_at(body,seat,y)
-  assert footarea>9 and basearea>9,(z,x,footarea,basearea)
+  assert footarea>5 and basearea>5,(z,x,footarea,basearea)
   bolt=q[f'Q_drive_M4_{z}_{x}'];bb=bolt.BoundBox
   engagement=bb.YMax-y
-  assert abs(engagement-6)<.002 and abs(bb.YMin-(F-grip-4))<.002
+  assert abs(engagement-(6 if z==-85.85 else 5))<.002 and abs(bb.YMin-(F-grip-4))<.002
   checks.append(dict(z_mm=z,x_mm=x,seat_y_mm=y,foot_contact_area_mm2=footarea,pedestal_contact_area_mm2=basearea,nominal_thread_engagement_mm=engagement))
 clamps=[]
 for z in P['clamp_centres_z_mm']:
@@ -70,23 +70,18 @@ front.append(dict(upper_jaw_to_collar_gap_mm=finger_gap,bolt_to_collar_gap_mm=bo
 pivot_seats=[]
 for name,stations in [('Machined_body',(-145.5,-48))]:
  for z in stations:
-  ring=Part.makeCylinder(5.5,3.175,V(18,-54,z)).cut(Part.makeCylinder(4.05,3.175,V(18,-54,z)))
+  ring=Part.makeCylinder(5.5,3.175,V(18,-54,z)).cut(Part.makeCylinder(4.65,3.175,V(18,-54,z)))
   support=q[name].common(ring).Volume
-  aperture=q[name].common(Part.makeCylinder(3.9,3.175,V(18,-54,z))).Volume
+  aperture=q[name].common(Part.makeCylinder(4.55,3.175,V(18,-54,z))).Volume
   assert abs(support-ring.Volume)<.002 and aperture<.002,(name,z,support,ring.Volume,aperture)
   pivot_seats.append(dict(part=name,z_mm=z,continuous_support_volume_mm3=support,expected_volume_mm3=ring.Volume,clear_bore=True))
-# Both bearing seats are in the same single solid and coaxial with the axle.
-bearing_seats=[]
-for z in (-37.8,-27.3):
- ring=Part.makeCylinder(11,3.6,V(0,P['roller_center_y_mm'],z)).cut(Part.makeCylinder(9.51,3.6,V(0,P['roller_center_y_mm'],z)))
- assert abs(body.common(ring).Volume-ring.Volume)<.002
- bearing_seats.append(dict(z_mm=z,radial_backing_mm=4,continuous_support=True))
-root=Part.makeBox(16,10,12,V(-8,F-1,-36.7));assert abs(body.common(root).Volume-root.Volume)<.002
+# Q16 precision seats live inside the purchased dual-bearing cartridge.
+bearing_seats=[dict(stock_cartridge='1614-0016-0006',precision_fit_in_housing=False)]
 for z in (-151.5,-54):
  name='Machined_rear_drop' if z<-100 else 'Machined_front_drop';bridge=q[name];stop=z+.475
- ring=Part.makeCylinder(5.5,6,V(18,-54,stop-6)).cut(Part.makeCylinder(2.51,6,V(18,-54,stop-6)))
+ ring=Part.makeCylinder(5.5,6,V(18,-54,stop-6)).cut(Part.makeCylinder(3.01,6,V(18,-54,stop-6)))
  assert abs(bridge.common(ring).Volume-ring.Volume)<.002
- pivot_seats.append(dict(part=name,z_mm=z,nominal_M5_engagement_mm=6,thread_backing_continuous=True,nominal_bushing_endplay_mm=.3))
+ pivot_seats.append(dict(part=name,z_mm=z,nominal_M6_engagement_mm=8,thread_backing_continuous=True,nominal_plain_pivot_endplay_mm=.8))
 # Q2 wall load paths and the removed full-width web, checked in saved CAD.
 wall_paths=[]
 for z in (-145.5,-48):

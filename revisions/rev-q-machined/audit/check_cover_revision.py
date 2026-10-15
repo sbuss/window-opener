@@ -14,16 +14,16 @@ def read(path):
   if o.Role in ('housing','adapter','follower','spring'):s.Placement=nom.inverse().multiply(s.Placement)
   out[o.Label.replace(' ','_')]=s
  A.closeDocument(d.Name);return out
-native=R/'cad/transom_machined_rev_q.FCStd';q=read(native);old=read(R/'reference/q14.FCStd')
-probe=Part.makeBox(10.8,2.8,52.8,V(12.6,-57.9,-117.9))
+native=R/'cad/transom_machined_rev_q.FCStd';q=read(native);old=read(R/'reference/q15.FCStd')
+probe=Part.makeBox(10.8,2.8,48.8,V(12.6,-57.9,-113.9))
 new_volume=q['Machined_cover'].common(probe).Volume;old_volume=old['Machined_cover'].common(probe).Volume
-assert abs(new_volume-probe.Volume)<.002 and old_volume<.002
+assert abs(new_volume-probe.Volume)<.002 and abs(old_volume-probe.Volume)<.002
 print('Cover fill witness passed',flush=True)
-changed={'Machined_cover','Machined_front_drop','Machined_rear_drop'};errors={}
+changed={'Machined_body','Machined_cover','Machined_front_drop','Machined_rear_drop','Rear_inner_race_spacer','Internal_pivot_pin_-166','Internal_pivot_pin_-54'};errors={}
 new_mesh={p['name']:p for p in json.loads((R/'output/model_data.json').read_text())['parts']}
-old_mesh={p['name']:p for p in json.loads((R/'reference/q14_model_data.json').read_text())['parts']}
+old_mesh={p['name']:p for p in json.loads((R/'reference/q15_model_data.json').read_text())['parts']}
 for n in q:
- if n in changed:continue
+ if n in changed or n not in old:continue
  # Coincident complex supplier solids can produce spurious OCCT cut remnants.
  # Compare saved tessellation exactly plus independent native mass properties.
  def center(shape):return sum((s.CenterOfMass*s.Volume for s in shape.Solids),V())/shape.Volume
@@ -47,5 +47,5 @@ for name,radius in [('Machined_front_drop',3),('Machined_rear_drop',6)]:
   assert new_height<=old_height+1e-9
  assert q[name].Volume<old[name].Volume
  fillets.append(dict(part=name,radius_mm=radius,cylindrical_faces=len(faces),analytic_profile_samples=257,removed_aluminum_g=(old[name].Volume-q[name].Volume)*.0027))
-report=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),pass_all=True,closed_central_length_mm=53,probe_volume_mm3=probe.Volume,current_cover_material_mm3=new_volume,old_cover_material_mm3=old_volume,circular_root_faces=fillets,unchanged_components=errors,physical_validation=False,scope='CAD material/geometry regression;service and motion checked separately.')
+report=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),pass_all=True,closed_central_length_mm=49,probe_volume_mm3=probe.Volume,current_cover_material_mm3=new_volume,old_cover_material_mm3=old_volume,circular_root_faces=fillets,unchanged_components=errors,physical_validation=False,scope='CAD material/geometry regression;service and motion checked separately.')
 (R/'output/cover_revision_checks.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({k:v for k,v in report.items() if k!='unchanged_components'},indent=2))

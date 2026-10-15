@@ -54,15 +54,15 @@
   {
     "id": "D05",
     "group": "Drive",
-    "item": "SMB sealed flanged bearing,6x19x6mm",
-    "quantity": 2,
-    "sku": "SMB F626-2RS",
+    "item": "Stock dual-bearing6mm cartridge",
+    "quantity": 1,
+    "sku": "1614-0016-0006",
     "pack_size": 1,
-    "packs": 2,
-    "pack_price_usd": "",
-    "url": "https://www.smbbearings.com/products/flanged-miniature-bearings.html",
+    "packs": 1,
+    "pack_price_usd": 9.99,
+    "url": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
     "link_type": "Exact product",
-    "notes": "Two bearings,front locating/rear outer ring axially floating. Order dimensional acceptance and grease/seal data per Q15_INTERFACE_CONTROL.md;do not substitute another brand by nominal size alone. Front outer and both inner journals use641;rear outer remains unbonded. Rear centreZ=-36.85/front=-24.7."
+    "notes": "Both bearings installed in one nominal32ODx16 stock body;11mm centre spacing. No enclosure bearing bore. Front inner journal only may use641;rear inner journal floats. Supplier load/grease/temperature ratings unpublished;do not reuse SMB capacity. Price checked2026-10-15."
   },
   {
     "id": "D07",
@@ -75,20 +75,20 @@
     "pack_price_usd": 6.99,
     "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/",
     "link_type": "Exact product",
-    "notes": "25mm flexible6-to-6clamp coupling retained;11mm axle insertion,12.5mm motor insertion,1.5mm shaft-end gap. Rear spacer now meets coupling;0.10-0.20mm float is at REAR OUTER FLANGE, not coupling. Axle5.985mm fit and torque require incoming/bench acceptance."
+    "notes": "25mm6-to-6 coupling;12.5mm motor and11mm axle insertion,1.5mm shaft-end gap. Rear4mm spacer meets coupling,then0.15mm nominal gap before rear INNER bearing ring. No rear outer-flange float instruction remains."
   },
   {
     "id": "P02",
     "group": "Spacers",
     "item": "6mm ID / 8mm OD / 2mm spacer",
-    "quantity": 2,
+    "quantity": 1,
     "sku": "1521-0008-0020",
     "pack_size": 4,
     "packs": 1,
     "pack_price_usd": 2.29,
     "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
     "link_type": "Exact product",
-    "notes": "Two stock2mm inner-ring spacers. Rear moves0.15mm rearward with its bearing;front remains atZ=-21.7..-19.7. No separate shaft collars."
+    "notes": "Stock2mm inner-ring spacer between front bearing faceZ=-21.7 andNubZ=-19.7. Rear now uses separate4mm spacer."
   },
   {
     "id": "P05",
@@ -106,28 +106,15 @@
   {
     "id": "P07",
     "group": "Pivot",
-    "item": "6x10mm precision shoulder screw,M5 thread",
+    "item": "8x10mm alloy shoulder screw,M6x11 thread",
     "quantity": 2,
-    "sku": "90323A335",
-    "pack_size": 1,
-    "packs": 2,
-    "pack_price_usd": 5.78,
-    "url": "https://www.mcmaster.com/90323A335/",
-    "link_type": "Exact product",
-    "notes": "Exact item checked2026-10-15:diameter5.975-6.000,shoulder10.000-10.050,threadM5x0.8x6,head10x3. Meets igus h9shaftbasis;worst installed bush clearance0.020-0.093mm. Match registers and common-axis inspection per Q15_INTERFACE_CONTROL.md."
-  },
-  {
-    "id": "P08",
-    "group": "Pivot",
-    "item": "Dry-running flanged bushing",
-    "quantity": 2,
-    "sku": "QFM-0608-03",
+    "sku": "90833A121",
     "pack_size": 1,
     "packs": 2,
     "pack_price_usd": "",
-    "url": "https://www.igus.com/iglide-ibh/flange-bearings/product-details/iglide-q-m",
-    "link_type": "Manufacturer size selector",
-    "notes": "Two igusQFM-0608-03 moving-side bushes;8H7housing,installedE10bore6.020-6.068. Positive axial capture required above50C;flange/head/localdrops provide it with controlled0.20-0.50mm freedom. Q15coldaxiserror<=0.020mm;independent-mount hotspan growth and30Kdropgradient are checked. Common-axis requirement in Q15_INTERFACE_CONTROL.md."
+    "url": "https://www.mcmaster.com/90833A121/",
+    "link_type": "Exact product",
+    "notes": "Two stock low-head screws;13diameterx3.5head,7.928-7.990shoulder,140000psi tensile.9.2mm plain moving holes and fixed reliefs;no matched register. M6throughthread supports screw;see load/heat/endplay acceptance. Blackoxide limited corrosion resistance;inspect in humidity."
   },
   {
     "id": "P09",
@@ -192,7 +179,7 @@
     "pack_price_usd": 3.89,
     "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
     "link_type": "Exact product",
-    "notes": "Two motor mount bolts and two lower-jaw screws use this one SKU. Clip uses standard nuts,not tapped wings. Motor length changed18to20mm. Controlled14mm total grip gives5.6-6.4mm insertion;require>=6.8mm usable purchased mount thread. ManufacturerSTEPthread7.4mm/tapdrill9.5mm is nominal evidence,not a lot tolerance."
+    "notes": "Two motor and two front-jaw M4x20 screws. At ordinary+/-0.127 floor/pedestal machining,motor insertion5.446-6.554. Require7.1mm usable purchased thread for0.5mm tip reserve. Do not assume nominal supplierCAD is a lot tolerance."
   },
   {
     "id": "B16",
@@ -585,19 +572,6 @@
     "notes": "Two command-output pull-downs in addition to1k driver pull-downs."
   },
   {
-    "id": "T01",
-    "group": "Tools",
-    "item": "8mm H7 hand reamer",
-    "quantity": 1,
-    "sku": "8mm H7 straight hand reamer",
-    "pack_size": "",
-    "packs": "Check seller",
-    "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/hand-reamers/",
-    "link_type": "Tool size selector",
-    "notes": "Finish8H7pivotbores asanassembledcommon-axisfunctionalset;shopoperationpreferredtohandreaming. Commonbearingbore19.010-19.021isaseparateoperation."
-  },
-  {
     "id": "F40",
     "group": "Fasteners",
     "item": "A2stainlessM4x10ISO10642countersunk screw",
@@ -608,7 +582,7 @@
     "pack_price_usd": "",
     "url": "https://www.accu.co.uk/countersunk-socket-head-screws/5447-SSK-M4-10-A2",
     "link_type": "Exact catalog candidate",
-    "notes": "Head7.53-8.96mm,90-92degrees. Q15covercountersink9.10+/-0.05,usablebodytap>=9.5mm,drill11mm. Maximum calculated insertion8.16mm includes small-head settlement;1.34mm thread reserve. A2stainless replaces unqualified black-oxide steel finish."
+    "notes": "Stock M4x10ISO10642,A2stainless. Nominal9.1 countersink/3mmcover,ordinary+/-0.127 machining. Worst8.276 insertion leaves1.224mm reserve in9.5 usable thread;minimum0.596 countersinkweb. No tighter enclosure tolerance needed for this budget."
   },
   {
     "id": "F44",
@@ -621,7 +595,7 @@
     "pack_price_usd": "",
     "url": "https://www.accu.co.uk/shim-washers/62786-HSHN-10-16-0-5-A2",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "One nominally installed,one spare for fitting. Select none/one/two for0/0.5/1mm coarse height adjustment;catalog thickness tolerance +/-0.05mm is not residual pivot alignment. Finish adjustment by clamp clocking and +/-1mm lateral seat;verify actual insertion and free motion."
+    "notes": "Rear-foot coarse fitting only;0/0.5/1mm selectedstack. No0.020mm assembled-axis inspection. Clock/slide clamp forfree plain-pivot movement;inspect bolt engagement and contact."
   },
   {
     "id": "E30",
@@ -686,7 +660,7 @@
     "pack_price_usd": "",
     "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-641/BP000000153498.html",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "MeteredbondonbothinnerjournalsandfrontouterringONLY;leave rearouterunbondedforaxialfloat. Maskgrease/seals,activateinactive stainless,fulldry/cure/witnessacceptance. Treatbearingsassacrificialifheateddisassemblyneeded."
+    "notes": "Q16:front axle journal/inner ring ONLY,after fit inspection. Rear inner journal remains unbonded for axial slip. No outer-ring or cartridge/clamp bonds. Maskgrease/seals,activate stainless,clean/cure/witness per manufacturer. Grip/creep acceptance remains physical."
   },
   {
     "id": "F42",
@@ -699,7 +673,7 @@
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/products/loctite-7649/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "Forinactive stainless per641TDS;maskpolymersealsandgrease. Use manufacturercompatiblecleaning/activationmethod;do not wick into assembled bearing."
+    "notes": "641activator on inactive stainless wherefrontinnerjournalbondisused. Maskseals/grease and polymerparts;manufacturerTDS/cureacceptance. Never wick into assembled bearing."
   },
   {
     "id": "Q01_body",
@@ -712,7 +686,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q01_body.step. Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q15_INTERFACE_CONTROL.md. ReadMANUFACTURING.md and Q15_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q01_body.step. Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q02_cover",
@@ -725,7 +699,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q02_cover.step. Verify cover flatness and fit. ReadMANUFACTURING.md and Q15_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q02_cover.step. Verify cover flatness and fit. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q03_front_drop",
@@ -738,7 +712,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q03_front_drop.step. M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q15_INTERFACE_CONTROL.md. ReadMANUFACTURING.md and Q15_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q03_front_drop.step. M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q06_rear_drop",
@@ -751,7 +725,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q06_rear_drop.step. M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q15_INTERFACE_CONTROL.md. ReadMANUFACTURING.md and Q15_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q06_rear_drop.step. M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q05_keeper",
@@ -764,7 +738,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/laser-cutting/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q05_keeper.step. Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap. ReadMANUFACTURING.md and Q15_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q05_keeper.step. Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q04_axle",
@@ -777,6 +751,71 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "17-4PH H1025 wrought;certified;machining/Q04_axle.step. Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ15_INTERFACE_CONTROL.md. ReadMANUFACTURING.md and Q15_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "17-4PH H1025 wrought;certified;machining/Q04_axle.step. Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+  },
+  {
+    "id": "D10",
+    "group": "Stock drive",
+    "item": "Stock32mm bearing-cartridge clamp",
+    "quantity": 1,
+    "sku": "1400-0032-0032",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": 8.99,
+    "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/",
+    "link_type": "Exact product",
+    "notes": "Supplier lists compatibility with1614 block.24mm shaft height,32mm M4feet. Bolts to3mm floor pads with two M4x12 screws. ManufacturerSTEP retained,not a measured lot certificate. Price checked2026-10-15."
+  },
+  {
+    "id": "P03",
+    "group": "Stock drive",
+    "item": "Rear6IDx8ODx4mm inner-ring spacer",
+    "quantity": 1,
+    "sku": "1521-0008-0040",
+    "pack_size": 4,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-4mm-length-4-pack/",
+    "link_type": "Exact product",
+    "notes": "Z=-41.85..-37.85;0.15mm nominal gap before rear inner bearing face-37.7. Do not clamp both races axially."
+  },
+  {
+    "id": "P06",
+    "group": "Stock drive",
+    "item": "Pivot endplay shim,8IDx11ODx0.5mm",
+    "quantity": 2,
+    "sku": "2807-0811-0500",
+    "pack_size": 12,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.servocity.com/2807-series-stainless-steel-shim-8mm-id-x-11mm-od-0-50mm-thickness-12-pack/",
+    "link_type": "Exact product",
+    "notes": "Two nominally installed. Selectactualstockstack with0.25mm shims to establish0.5-0.8mm cold endplay,screw fully seated. No pressed bushings remain."
+  },
+  {
+    "id": "P10",
+    "group": "Stock drive",
+    "item": "Pivot fitting shim,8IDx11ODx0.25mm",
+    "quantity": 2,
+    "sku": "2807-0811-0250",
+    "pack_size": 12,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.servocity.com/2807-series-stainless-steel-shim-8mm-id-x-11mm-od-0-25mm-thickness-12-pack/",
+    "link_type": "Exact product",
+    "notes": "Fitting stock;nominal assembly uses only0.5mm shims. Select0/0.25/0.5/0.75/1/1.25mm total asactualstackrequires. Set0.5-0.8mm endplay with a feeler gauge."
+  },
+  {
+    "id": "F45",
+    "group": "Stock drive",
+    "item": "M4x12 socket-head mounting screw",
+    "quantity": 2,
+    "sku": "2800-0004-0012",
+    "pack_size": 25,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length-25-pack/",
+    "link_type": "Exact product",
+    "notes": "Two bearing-clamp screws through4mm counterbored floor grip+3mm pad. Nominal5mm insertion;ordinary-toleranceband4.446-5.554. Require6.1mm usable purchased thread;inspect seating/clearance."
   }
 ]

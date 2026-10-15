@@ -1,89 +1,62 @@
 {
-  "revision": "Q15",
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
-  "scope": "Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.",
+  "revision": "Q16",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
   "calculated_budgets_pass": true,
   "physical_validation": false,
+  "machined_housing_tolerance_mm": 0.127,
   "pivot": {
-    "diametral_clearance_mm": [
-      0.019999999999999574,
-      0.09299999999999997
+    "machined_tolerance_mm": 0.127,
+    "hole_mm": [
+      9.072999999999999,
+      9.327
     ],
-    "total_sweep_deg": 10,
-    "combined_axis_error_requirement_mm": 0.02,
-    "short_bush_mismatch_bound_mm": 0.003896486120162737,
-    "minimum_radial_clearance_mm": 0.009999999999999787,
-    "axial_freedom_mm": [
-      0.1999999999999993,
-      0.5
+    "stock_pin_shoulder_mm": [
+      7.928,
+      7.99
     ],
-    "minimum_uniform70C_axial_freedom_mm": 0.1984999999999993,
-    "minimum_axial_freedom_with_independent_span_growth_mm": 0.053449999999999276
-  },
-  "axle": {
-    "diametral_journal_clearance_mm": [
-      0.004999999999999893,
-      0.017000000000000348
+    "minimum_radial_clearance_mm": 0.5414999999999992,
+    "conservative_combined_transverse_error_mm": 0.7184204896855323,
+    "cold_sweep_mismatch_bound_mm": 0.15062757212989988,
+    "hot_sweep_mismatch_bound_mm": 0.4374325700596189,
+    "angular_edge_budget_mm": 0.2815633750120656,
+    "remaining_radial_margin_mm": 0.10406742994038032,
+    "selected_cold_axial_freedom_mm": [
+      0.5,
+      0.8
     ],
-    "outer_ring_clearance_mm": [
-      0.010000000000001563,
-      0.028999999999999915
-    ],
-    "rear_flange_min_gap_at70C_mm": 0.0913,
-    "intended_retention": "641 on both inner journals/front outer only;rear outer unbonded axial slide"
+    "hot_min_axial_freedom_mm": 0.34895,
+    "method": "4independent+/-0.127 feature positions pertransversecoordinate,10degree sweep,3.429maximumwebdepth,plus entry/exit axis tilt from independent+/-0.127 errors in movingweb and M6thread boss. Short plain hinge;not a rigid close-fit bearing pair."
   },
   "motor_screws": {
-    "sku": "2800-0004-0020",
     "insertion_mm": [
-      5.599999999999998,
-      6.400000000000002
+      5.446,
+      6.554
     ],
-    "purchased_usable_thread_acceptance_mm": 6.8
+    "purchased_usable_thread_accept_min_mm": 7.1
+  },
+  "bearing_mount_screws": {
+    "insertion_mm": [
+      4.446,
+      5.553999999999999
+    ],
+    "purchased_usable_thread_accept_min_mm": 6.1
   },
   "cover_screws": {
-    "sku": "SSK-M4-10-A2",
     "insertion_mm": [
-      6.6499999999999995,
-      8.16
+      6.5729999999999995,
+      8.275500000000001
     ],
-    "usable_thread_mm": 9.5,
-    "thread_reserve_mm": 1.3399999999999999,
-    "countersink_settlement_bound_mm": 0.81,
-    "minimum_counterbore_web_mm": 0.75
+    "thread_reserve_mm": 1.224499999999999,
+    "minimum_web_mm": 0.5960000000000001
   },
-  "front_capture": {
-    "keeper_thickness_mm": [
-      3.9,
-      4.1
-    ],
-    "old_strip_acceptance_assumed_mm": [
-      3.0,
-      5.0
-    ],
-    "lower_jaw_thickness_mm": [
-      5.9,
-      6.1
-    ],
-    "nut_height_mm": [
-      2.9,
-      3.2
-    ],
-    "M4_tip_beyond_nut_mm": [
-      1.2999999999999998,
-      4.6
-    ],
-    "minimum_complete_threads_beyond_nut": 1.857142857142857,
-    "nut_full_height_engaged": true,
-    "lower_gap_is_measurement_gate": true
-  },
-  "clamp": {
-    "sku": "CR3379028",
-    "insertion_mm": [
-      6.238,
-      8.708
-    ],
-    "pipe_clearance_min_mm": 3.0046748940969987,
-    "unpublished_thread_depth_is_inspection_gate": true
-  },
-  "status": "Drawing budgets closed;actual hardware,load,thermal and installation acceptance remain required"
+  "front_jaw_tip_projection_mm": [
+    1.2460000000000004,
+    4.654
+  ],
+  "rear_clamp_insertion_mm": [
+    6.161000000000001,
+    8.785
+  ],
+  "rear_clamp_nominal_bare_tube_reserve_mm": 2.9276748940969988,
+  "scope": "Worst-case arithmetic for explicitly bounded dimensions. Selected shims and purchased-thread inspection required;not a manufactured lot certificate or force rating."
 }

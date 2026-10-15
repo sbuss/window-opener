@@ -1,91 +1,141 @@
 {
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
-  "pass_geometry": true,
-  "contacts": [
+  "revision": "Q16",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "nominal_geometry_pass": true,
+  "physical_validation": false,
+  "manufacturing_release": false,
+  "mounts": [
     {
-      "a": "Rear_inner_race_spacer",
-      "b": "Integral_bearing_rear",
-      "z_mm": -39.85,
-      "annular_area_mm2": [
-        21.040816797417623,
-        21.040816797417623
-      ]
+      "part": "Motor_clamp_88",
+      "x_mm": -16,
+      "z_mm": -85.85,
+      "seat_y_mm": -106.41620252129866,
+      "contact_area_mm2": [
+        10.178760197630922,
+        10.178760197630929
+      ],
+      "nominal_engagement_mm": 6
     },
     {
-      "a": "Integral_bearing_front",
-      "b": "Front_inner_race_spacer",
-      "z_mm": -21.7,
-      "annular_area_mm2": [
-        21.040816797417623,
-        21.040816797417623
-      ]
+      "part": "Motor_clamp_88",
+      "x_mm": 16,
+      "z_mm": -85.85,
+      "seat_y_mm": -106.41620252129866,
+      "contact_area_mm2": [
+        10.17876019763095,
+        10.178760197630929
+      ],
+      "nominal_engagement_mm": 6
     },
     {
-      "a": "Front_inner_race_spacer",
-      "b": "HD_Nub_0",
-      "z_mm": -19.7,
-      "annular_area_mm2": [
-        21.040816797417623,
-        21.040816797417648
-      ]
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": -16,
+      "z_mm": -29.7,
+      "seat_y_mm": -113.41620252129866,
+      "contact_area_mm2": [
+        7.846127647518411,
+        7.846127652340492
+      ],
+      "nominal_engagement_mm": 5
     },
     {
-      "a": "Machined_body",
-      "b": "Integral_bearing_front",
-      "z_mm": -23.2,
-      "annular_area_mm2": [
-        65.34512719466773,
-        65.34512719466761
-      ]
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": 16,
+      "z_mm": -29.7,
+      "seat_y_mm": -113.41620252129866,
+      "contact_area_mm2": [
+        7.8461276475183865,
+        7.846127652340492
+      ],
+      "nominal_engagement_mm": 5
     }
   ],
-  "motor_shaft_insertion_mm": 12.499999911589882,
-  "wheel_shaft_insertion_mm": 11.000000088410168,
-  "shaft_end_gap_mm": 1.4999999999999858,
-  "rear_coupling_spacer_gap_mm": -8.841016807537017e-08,
-  "rear_outer_flange_float_mm": 0.15000000000000568,
-  "plug_to_wheel_screw_clearance_mm": 1.79999999999999,
-  "tool_access_diameter_mm": 18.98,
-  "shaft_screen": {
-    "bearing_span_mm": 12.15,
-    "overhang_mm": 24.7,
-    "conservative_core_diameter_mm": 5.983,
-    "E_MPa_assumed": 190000.0,
-    "assumed_torque_Nmm": 1350.0,
-    "cases": [
-      {
-        "radial_load_N": 50,
-        "front_bearing_N": 151.6460905349794,
-        "rear_bearing_N": 101.64609053497942,
-        "bending_MPa": 58.73676921370402,
-        "torsion_MPa": 32.103092485222845,
-        "von_mises_MPa": 80.88160297007127,
-        "tip_deflection_mm": 0.031353110804863686,
-        "SMB_static_rating_to_larger_reaction": 5.755452362279512
-      },
-      {
-        "radial_load_N": 100,
-        "front_bearing_N": 303.2921810699588,
-        "rear_bearing_N": 203.29218106995884,
-        "bending_MPa": 117.47353842740804,
-        "torsion_MPa": 32.103092485222845,
-        "von_mises_MPa": 129.96868035030604,
-        "tip_deflection_mm": 0.06270622160972737,
-        "SMB_static_rating_to_larger_reaction": 2.877726181139756
-      },
-      {
-        "radial_load_N": 150,
-        "front_bearing_N": 454.9382716049382,
-        "rear_bearing_N": 304.9382716049383,
-        "bending_MPa": 176.21030764111205,
-        "torsion_MPa": 32.103092485222845,
-        "von_mises_MPa": 184.77526392977947,
-        "tip_deflection_mm": 0.09405933241459104,
-        "SMB_static_rating_to_larger_reaction": 1.9184841207598373
-      }
+  "inner_ring_contacts": [
+    {
+      "part": "Front_inner_race_spacer",
+      "bearing_face_z_mm": -21.7,
+      "inner_ring_face_area_mm2": 11.466813185602746
+    },
+    {
+      "part": "Rear_inner_race_spacer",
+      "bearing_face_z_mm": -37.7,
+      "inner_ring_face_area_mm2": 11.466813185602753
+    }
+  ],
+  "rear_inner_ring_cold_gap_mm": 0.15000000000000568,
+  "stock_clamp_radial_closure_needed_mm": 0.024985511761098422,
+  "pivot_seats": [
+    {
+      "station_z_mm": -151.5,
+      "shoulder_annular_seat_mm2": [
+        17.592918860102788,
+        17.592918860102788
+      ],
+      "moving_plain_hole_mm": 9.2,
+      "nominal_axial_freedom_mm": 0.8
+    },
+    {
+      "station_z_mm": -54,
+      "shoulder_annular_seat_mm2": [
+        17.592918860102788,
+        17.592918860102788
+      ],
+      "moving_plain_hole_mm": 9.2,
+      "nominal_axial_freedom_mm": 0.8
+    }
+  ],
+  "pivot_budget": {
+    "machined_tolerance_mm": 0.127,
+    "hole_mm": [
+      9.072999999999999,
+      9.327
     ],
-    "scope": "Round-journal elastic screen only;specified17-4PH H1025 axle and exact D/runout K=2 static calculation in research/shaft-audit-2026-10-15/shaft_calculations.json. Fatigue and actual load require commissioning. Static bearing ratios are not system safety factors."
+    "stock_pin_shoulder_mm": [
+      7.928,
+      7.99
+    ],
+    "minimum_radial_clearance_mm": 0.5414999999999992,
+    "conservative_combined_transverse_error_mm": 0.7184204896855323,
+    "cold_sweep_mismatch_bound_mm": 0.15062757212989988,
+    "hot_sweep_mismatch_bound_mm": 0.4374325700596189,
+    "angular_edge_budget_mm": 0.2815633750120656,
+    "remaining_radial_margin_mm": 0.10406742994038032,
+    "selected_cold_axial_freedom_mm": [
+      0.5,
+      0.8
+    ],
+    "hot_min_axial_freedom_mm": 0.34895,
+    "method": "4independent+/-0.127 feature positions pertransversecoordinate,10degree sweep,3.429maximumwebdepth,plus entry/exit axis tilt from independent+/-0.127 errors in movingweb and M6thread boss. Short plain hinge;not a rigid close-fit bearing pair."
   },
-  "physical_validation": false,
-  "manufacturing_release": false
+  "pivot_load_screen": {
+    "max_force_N": 242.04,
+    "minimum_projected_depth_mm": 3.048,
+    "projected_pressure_MPa": 10.016328054855908,
+    "M6_root_assumed_mm": 4.773131,
+    "unsupported_lever_mm": 7.1125,
+    "K2_thread_von_MPa": 325.88613615875096,
+    "supplier_minimum_tensile_MPa": 965.2659799999999,
+    "scope": "Nominal static screen;no support credit to loose fixed shoulder relief. Tensile is not yield/fatigue or allowable;thread/preload/corrosion/wear qualification required."
+  },
+  "wheel_support_screen": {
+    "bearing_span_mm": 11.0,
+    "overhang_mm": 24.2,
+    "static_radial_N": 150.0,
+    "front_bearing_N": 479.99999999999994,
+    "rear_bearing_N": 330.0,
+    "rating_qualified": false,
+    "notes": "Supplier does not state load/grease/temperature ratings. Do not inherit SMB F626 capacity. Current stronger Q04 shaft retained;round-journal bending moment decreases24.7to24.2mm."
+  },
+  "service": {
+    "pin_withdrawal_mm": 21,
+    "pin_collisions": [],
+    "bench_cover_lift_collisions": []
+  },
+  "remaining_process_constraints": [
+    "Q04 certified17-4shaft andjournalfit remain separateprecisionpart",
+    "2mm contoured spring seats andtwo-faceaccess",
+    "M12x1.5 glands absentfrom SCSmenu",
+    "Tall5mm walls andthin steppedcover processacceptance"
+  ],
+  "scope": "Stock-part nominal interfaces and conservative pivot clearance arithmetic,not lifetime,thermal qualification or as-finished SCS acceptance."
 }

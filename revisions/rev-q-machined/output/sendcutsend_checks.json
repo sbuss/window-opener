@@ -1,122 +1,115 @@
 {
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
-  "as_finished_sendcutsend_compatible": false,
-  "supplier_acceptance": false,
-  "parts": [
+  "revision": "Q16",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "manufacturing_release": false,
+  "custom_parts": [
     {
       "id": "Q01_body",
+      "quantity": 1,
       "material": "6061-T6",
-      "sorted_bounds_mm": [
+      "quote_step": "Q01_body.step",
+      "finished_reference": "Q01_body_finished_reference.step",
+      "dimensions_mm": [
         73.8013348099414,
         81.00000000000004,
         195.3013348099414
       ],
-      "size_within_milling_bounds": true,
-      "material_supported_for_milling": true
+      "volume_mm3": 199296.70285588817,
+      "mass_g": 538.1010977108981,
+      "secondary_operation": "Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md",
+      "status": "STUDY / supplier review required"
     },
     {
       "id": "Q02_cover",
+      "quantity": 1,
       "material": "6061-T6",
-      "sorted_bounds_mm": [
-        20.000000000000085,
+      "quote_step": "Q02_cover.step",
+      "finished_reference": "Q02_cover_finished_reference.step",
+      "dimensions_mm": [
         73.8013348099414,
+        20.000000000000085,
         195.3013348099414
       ],
-      "size_within_milling_bounds": true,
-      "material_supported_for_milling": true
+      "volume_mm3": 20513.45816197707,
+      "mass_g": 55.38633703733809,
+      "secondary_operation": "Verify cover flatness and fit",
+      "status": "STUDY / supplier review required"
     },
     {
       "id": "Q03_front_drop",
+      "quantity": 1,
       "material": "6061-T6",
-      "sorted_bounds_mm": [
-        41.525,
+      "quote_step": "Q03_front_drop.step",
+      "finished_reference": "Q03_front_drop_finished_reference.step",
+      "dimensions_mm": [
+        57.12358830043859,
         47.0,
-        57.12358830043859
+        41.525
       ],
-      "size_within_milling_bounds": true,
-      "material_supported_for_milling": true
+      "volume_mm3": 16668.133630949065,
+      "mass_g": 45.00396080356248,
+      "secondary_operation": "M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md",
+      "status": "STUDY / supplier review required"
     },
     {
       "id": "Q06_rear_drop",
+      "quantity": 1,
       "material": "6061-T6",
-      "sorted_bounds_mm": [
-        29.0,
+      "quote_step": "Q06_rear_drop.step",
+      "finished_reference": "Q06_rear_drop_finished_reference.step",
+      "dimensions_mm": [
+        57.1235883004386,
         51.09999999999997,
-        57.1235883004386
+        29.0
       ],
-      "size_within_milling_bounds": true,
-      "material_supported_for_milling": true
+      "volume_mm3": 10428.457180397589,
+      "mass_g": 28.15683438707349,
+      "secondary_operation": "M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md",
+      "status": "STUDY / supplier review required"
     },
     {
       "id": "Q05_keeper",
+      "quantity": 1,
       "material": "6061-T6",
-      "sorted_bounds_mm": [
+      "quote_step": "Q05_keeper.step",
+      "finished_reference": "Q05_keeper_finished_reference.step",
+      "dimensions_mm": [
+        56.0,
         4.000000000000007,
-        22.0,
-        56.0
+        22.0
       ],
-      "size_within_milling_bounds": false,
-      "material_supported_for_milling": true
+      "volume_mm3": 4769.500892980019,
+      "mass_g": 12.877652411046052,
+      "secondary_operation": "Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap",
+      "status": "STUDY / supplier review required"
     },
     {
       "id": "Q04_axle",
+      "quantity": 1,
       "material": "17-4PH H1025 wrought;certified",
-      "sorted_bounds_mm": [
+      "quote_step": "Q04_axle.step",
+      "finished_reference": "Q04_axle_finished_reference.step",
+      "dimensions_mm": [
         6.3159537882461905,
         6.3159537882461905,
         60.0
       ],
-      "size_within_milling_bounds": false,
-      "material_supported_for_milling": false
+      "volume_mm3": 1653.6121216256834,
+      "mass_g": 12.898174548680329,
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ16_INTERFACE_CONTROL.md",
+      "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
-  "bearing_bore": {
-    "required_mm": [
-      19.01,
-      19.021
-    ],
-    "modeled_mm": 19.0155,
-    "SCS_size_band_mm": [
-      18.8885,
-      19.1425
-    ],
-    "oversize_cannot_be_fixed_by_boring": true,
-    "recommended_near_net_bore_diameter_mm": 18.7,
-    "proposed_near_net_diameter_band_mm": [
-      18.573,
-      18.826999999999998
-    ],
-    "near_net_revision_prepared": false
-  },
-  "pivot_quote_pilot": {
-    "nominal_mm": 7.8,
-    "size_band_mm": [
-      7.673,
-      7.927
-    ],
-    "below_finished_min_8mm": true,
-    "position_still_needs_finish_alignment": true
-  },
-  "front_haunch": {
-    "minimum_radius_mm": 3.0,
-    "below_published_minimum_internal_radius": false
-  },
-  "rear_haunch": {
-    "minimum_radius_mm": 6.0
-  },
-  "main_tub_wall": {
-    "height_mm": 58.41620252129866,
-    "thickness_mm": 5,
-    "height_to_thickness": 11.683240504259732,
-    "recommended_thickness_at_one_eighth_height_mm": 7.302025315162332,
-    "plan_internal_radius_mm": 12,
-    "height_divided_by_5_mm": 11.683240504259732
-  },
-  "threads": {
-    "body_gland": "M12x1.5 not in CNC table;do not substituteM12x1.75",
-    "body_cover": "M4x0.7 listed,but blind-depth/major-diameter setup must be corrected for checkout",
-    "drop_pivot": "M5x0.8 listed;matched register and alignment still need finishing"
-  },
-  "spring_seats": "ContouredR3.4 bore,2+/-0.05lip,R0.2rims and internal reverse-side access require DFM redesign or precision-shop process;not accepted by a valid STEP alone",
-  "quote_file_scope": "Current machine review exports still reflect precision-finished geometry except8H7 pivot pilots;not SCS near-net manufacturing instructions."
+  "resolved": [
+    "integral bearing bore removed",
+    "8H7 bushes/matchedregisters removed",
+    "ordinary0.127pivot/fastenerbudgets"
+  ],
+  "remaining": [
+    "Q04 certified17-4shaft andjournalfit remain separateprecisionpart",
+    "2mm contoured spring seats andtwo-faceaccess",
+    "M12x1.5 glands absentfrom SCSmenu",
+    "Tall5mm walls andthin steppedcover processacceptance"
+  ],
+  "supplier_acceptance": false
 }

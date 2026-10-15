@@ -69,29 +69,22 @@ def section(sh,y,rear,current=False,load_xy=(18,-54)):
 rows={}
 for name,rear,root in [('Machined_rear_drop',True,-30.45),('Machined_front_drop',False,-36)]:
  group={}
- for label,data in [('Q13',old),('Q15',new)]:
+ for label,data in [('Q13',old),('Q16',new)]:
   ys=[root-.01]+[root-.15+i*((-47.35)-(root-.15))/24 for i in range(25)]
-  samples=[section(data[name],y,rear,label=='Q15',load_xy) for y in ys for load_xy in [(18,-54),(22,-71)]]
+  samples=[section(data[name],y,rear,label=='Q16',load_xy) for y in ys for load_xy in [(18,-54),(22,-71)]]
   group[label]=dict(junction=samples[0],worst=max(samples,key=lambda q:q['K2_combined_screen_MPa']),samples=samples)
  rows[name]=group
 # Scope the old area-check regression to exactly the web:the adjacent spring tab is excluded.
 old_web=old['Machined_rear_drop'].common(plane(-30.6)).Area
 old_total=old['Machined_rear_drop'].common(plane(-30.6,-50,50)).Area
-assert old_total-old_web>35 and old_web<20 and rows['Machined_rear_drop']['Q15']['junction']['area_mm2']>95
-passes=all(rows[n]['Q15']['worst']['K2_combined_screen_MPa']<200 for n in rows)
-assert all(rows[n]['Q15']['worst']['K2_combined_screen_MPa']<rows[n]['Q13']['worst']['K2_combined_screen_MPa'] for n in rows)
-# Cover rear opening extends4mm backward to clear the reinforced web.
-# All other body,shaft,spring-seat and purchased geometry is unchanged.
-changed={'Machined_front_drop','Machined_rear_drop','Machined_cover'};errors={}
+assert old_total-old_web>35 and old_web<20 and rows['Machined_rear_drop']['Q16']['junction']['area_mm2']>95
+passes=all(rows[n]['Q16']['worst']['K2_combined_screen_MPa']<200 for n in rows)
+assert all(rows[n]['Q16']['worst']['K2_combined_screen_MPa']<rows[n]['Q13']['worst']['K2_combined_screen_MPa'] for n in rows)
+# Q16 changes purchased drive supports and pivots;this audit concerns local roots.
+errors={}
 cover_removed=old['Machined_cover'].cut(new['Machined_cover'])
 cover_added=new['Machined_cover'].cut(old['Machined_cover'])
-old_channel=Part.makeBox(11.002,120,83.002,V(12.499,-135,-137.001))
-assert cover_added.cut(old_channel).Volume<.002
-# The shiftedR3 opening corner also removes material in the original corner band.
-window=Part.makeBox(64.002,120,7.002,V(-33.001,-135,-156.501))
-assert cover_removed.cut(window).Volume<.002
-for n in old:
- if n in changed:continue
+for n in ('Operator_tube','Stock_6mm_D_shaft','HD_Nub_0','Stealth_tire'):
  err=abs(old[n].Volume-new[n].Volume)
  if err>.002:errors[n]=err
 assert not errors,errors

@@ -1,0 +1,14 @@
+[
+  {
+    "sku": "1614-0016-0006",
+    "url": "https://www.gobilda.com/content/step_files/1614-0016-0006.zip",
+    "sha256": "691227d05b8aed47fdc988657b1abc8337acb1b87d863be34885a95ebebf8dba",
+    "step_sha256": "fd95a6892ac679289f161147d545b9750ffa24a75ac6b90a174a91224d1523c6"
+  },
+  {
+    "sku": "1400-0032-0032",
+    "url": "https://www.gobilda.com/content/step_files/1400-0032-0032.zip",
+    "sha256": "2ea410bfba5823b43eecd11aff3efc82c7674960da9cc54d384ee88dc7a1070b",
+    "step_sha256": "33b0e2592eae0ff6903ec7b2aac5efb20a74e367f2aa7ebba2f7c66473deeb43"
+  }
+]

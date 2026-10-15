@@ -1,6 +1,6 @@
 {
-  "revision": "Q15",
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
+  "revision": "Q16",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
   "nominal_checks_pass": true,
   "manufacturing_release": false,
   "all_fits_qualified": false,
@@ -38,14 +38,14 @@
     "hot_C": 70,
     "aluminum_CTE_per_K": 2.36e-05,
     "steel_CTE_per_K": 1.2e-05,
-    "bearing_seat_additional_diametral_clearance_mm": 0.01102,
-    "axial_seat_differential_growth_mm": 0.0087
+    "purchased_cartridge_internal_fit_and_grease_ratings_unpublished": true,
+    "rear_inner_ring_differential_growth_mm": 0.00638
   },
   "wheel_each_side_nominal_overlap_mm": 1.5874999999999986,
   "open_fit_gates": [
     "Specified Q04 axle material certificate and dimensional inspection; selected bearing class/actual acceptance",
-    "8H7 pivot housings, installed E10 bushes, shoulder tolerance and paired-axis alignment after independently clocking/shimming the rear drop",
-    "Incoming purchased fastener checks against Q15_INTERFACE_CONTROL.md acceptance bands",
+    "Plain8.8mm pivots accept standard machining tolerance;selected0.5-0.8mm endplay,hot free movement,wear andM6seating still require assembly acceptance",
+    "Incoming purchased fastener checks against Q16_INTERFACE_CONTROL.md acceptance bands",
     "Local lower-leg gap and strip thickness;30mm transverse width confirmed;rear absolute clamp station remains provisional",
     "Walraven CR3379028 catalog interface selected;clamp thread depth and installed grip acceptance",
     "Measured site travel, operating load, actual tire contact/preload and shaft fatigue",

@@ -58,10 +58,10 @@ for crank,mass,cgx,cgz in itertools.product((-68,18,48),(1.2,1.6),(-10,10),(-125
   assert np.linalg.norm(residual[0])<1e-8 and np.linalg.norm(residual[1])<1e-7,(mode,residual)
   # Replace tire contact by exact bearing-force distribution plus motor torque.
   # This preserves the full wrench but follows where the load enters Q01.
-  bearing_z=(-36.85,-24.7);bearing_span=bearing_z[1]-bearing_z[0];rad=tire[1]
-  bearing_forces=[rad*(-24.7/bearing_span),rad*(1+24.7/bearing_span)]
+  bearing_z=P['stock_bearing_centres_z_mm'];bearing_span=bearing_z[1]-bearing_z[0];rad=tire[1]
+  bearing_forces=[rad*(bearing_z[1]/bearing_span),rad*(1-bearing_z[1]/bearing_span)]
   bearing_loads=[load([*wc,z],f) for z,f in zip(bearing_z,bearing_forces)]
-  bearing_loads.append(load([*wc,-24.7],ax[1]))
+  bearing_loads.append(load([*wc,bearing_z[1]],ax[1]))
   motor_torque=load([*wc,-85.85],[0,0,0],[0,0,-25.4*tangent])
   wb=wrench(bearing_loads+[motor_torque],S);wt=wrench([tire,ax],S)
   assert np.linalg.norm(wb[0]-wt[0])<1e-7 and np.linalg.norm(wb[1]-wt[1])<1e-6
@@ -118,7 +118,7 @@ for z in (-140,-125,-118,-105,-95,-85.85,-75,-65,-43,-35):
  sec,ar,xx,yy,xy,points,origin=properties(shapes['Machined_body'],'Z',z,(-40,35,F-6,-20));det=xx*yy-xy*xy
  # Three contained equal-depth floor strips;parallel rigid-twist idealization.
  # No torsional credit for the tall sidewalls or lid. Not a3D local stress solution.
- strips=[(-30,-18.5),(-13.5,13.5),(18.5,28)]
+ strips=[(-30,-20.5),(-12.5,12.5),(20.5,28)]
  modulus=0
  for xl,xh in strips:
   rect=face2('Z',z,(xl,xh,F-3.9,F-.1));assert abs(sec.common(rect).Area-rect.Area)<.002,(z,xl)

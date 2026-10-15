@@ -1,0 +1,141 @@
+{
+  "revision": "Q16",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "nominal_geometry_pass": true,
+  "physical_validation": false,
+  "manufacturing_release": false,
+  "mounts": [
+    {
+      "part": "Motor_clamp_88",
+      "x_mm": -16,
+      "z_mm": -85.85,
+      "seat_y_mm": -106.41620252129866,
+      "contact_area_mm2": [
+        10.178760197630922,
+        10.178760197630929
+      ],
+      "nominal_engagement_mm": 6
+    },
+    {
+      "part": "Motor_clamp_88",
+      "x_mm": 16,
+      "z_mm": -85.85,
+      "seat_y_mm": -106.41620252129866,
+      "contact_area_mm2": [
+        10.17876019763095,
+        10.178760197630929
+      ],
+      "nominal_engagement_mm": 6
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": -16,
+      "z_mm": -29.7,
+      "seat_y_mm": -113.41620252129866,
+      "contact_area_mm2": [
+        7.846127647518411,
+        7.846127652340492
+      ],
+      "nominal_engagement_mm": 5
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": 16,
+      "z_mm": -29.7,
+      "seat_y_mm": -113.41620252129866,
+      "contact_area_mm2": [
+        7.8461276475183865,
+        7.846127652340492
+      ],
+      "nominal_engagement_mm": 5
+    }
+  ],
+  "inner_ring_contacts": [
+    {
+      "part": "Front_inner_race_spacer",
+      "bearing_face_z_mm": -21.7,
+      "inner_ring_face_area_mm2": 11.466813185602746
+    },
+    {
+      "part": "Rear_inner_race_spacer",
+      "bearing_face_z_mm": -37.7,
+      "inner_ring_face_area_mm2": 11.466813185602753
+    }
+  ],
+  "rear_inner_ring_cold_gap_mm": 0.15000000000000568,
+  "stock_clamp_radial_closure_needed_mm": 0.024985511761098422,
+  "pivot_seats": [
+    {
+      "station_z_mm": -151.5,
+      "shoulder_annular_seat_mm2": [
+        17.592918860102788,
+        17.592918860102788
+      ],
+      "moving_plain_hole_mm": 9.2,
+      "nominal_axial_freedom_mm": 0.8
+    },
+    {
+      "station_z_mm": -54,
+      "shoulder_annular_seat_mm2": [
+        17.592918860102788,
+        17.592918860102788
+      ],
+      "moving_plain_hole_mm": 9.2,
+      "nominal_axial_freedom_mm": 0.8
+    }
+  ],
+  "pivot_budget": {
+    "machined_tolerance_mm": 0.127,
+    "hole_mm": [
+      9.072999999999999,
+      9.327
+    ],
+    "stock_pin_shoulder_mm": [
+      7.928,
+      7.99
+    ],
+    "minimum_radial_clearance_mm": 0.5414999999999992,
+    "conservative_combined_transverse_error_mm": 0.7184204896855323,
+    "cold_sweep_mismatch_bound_mm": 0.15062757212989988,
+    "hot_sweep_mismatch_bound_mm": 0.4374325700596189,
+    "angular_edge_budget_mm": 0.2815633750120656,
+    "remaining_radial_margin_mm": 0.10406742994038032,
+    "selected_cold_axial_freedom_mm": [
+      0.5,
+      0.8
+    ],
+    "hot_min_axial_freedom_mm": 0.34895,
+    "method": "4independent+/-0.127 feature positions pertransversecoordinate,10degree sweep,3.429maximumwebdepth,plus entry/exit axis tilt from independent+/-0.127 errors in movingweb and M6thread boss. Short plain hinge;not a rigid close-fit bearing pair."
+  },
+  "pivot_load_screen": {
+    "max_force_N": 242.04,
+    "minimum_projected_depth_mm": 3.048,
+    "projected_pressure_MPa": 10.016328054855908,
+    "M6_root_assumed_mm": 4.773131,
+    "unsupported_lever_mm": 7.1125,
+    "K2_thread_von_MPa": 325.88613615875096,
+    "supplier_minimum_tensile_MPa": 965.2659799999999,
+    "scope": "Nominal static screen;no support credit to loose fixed shoulder relief. Tensile is not yield/fatigue or allowable;thread/preload/corrosion/wear qualification required."
+  },
+  "wheel_support_screen": {
+    "bearing_span_mm": 11.0,
+    "overhang_mm": 24.2,
+    "static_radial_N": 150.0,
+    "front_bearing_N": 479.99999999999994,
+    "rear_bearing_N": 330.0,
+    "rating_qualified": false,
+    "notes": "Supplier does not state load/grease/temperature ratings. Do not inherit SMB F626 capacity. Current stronger Q04 shaft retained;round-journal bending moment decreases24.7to24.2mm."
+  },
+  "service": {
+    "pin_withdrawal_mm": 21,
+    "pin_collisions": [],
+    "bench_cover_lift_collisions": []
+  },
+  "remaining_process_constraints": [
+    "Q04 certified17-4shaft andjournalfit remain separateprecisionpart",
+    "2mm contoured spring seats andtwo-faceaccess",
+    "M12x1.5 glands absentfrom SCSmenu",
+    "Tall5mm walls andthin steppedcover processacceptance"
+  ],
+  "scope": "Stock-part nominal interfaces and conservative pivot clearance arithmetic,not lifetime,thermal qualification or as-finished SCS acceptance."
+}

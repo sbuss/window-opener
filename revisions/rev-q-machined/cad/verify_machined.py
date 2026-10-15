@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Clevis_anchor_','Rear_drop_','Front_capture_','Direct_pipe_','Existing_yoke_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
+custom=lambda q:q['name'].startswith(('Clevis_anchor_','Rear_drop_','Front_capture_','Direct_pipe_','Existing_yoke_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Stock_bearing','Pivot_end_shim','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -46,9 +46,9 @@ for i,a in enumerate(rigid):
   if a['name'].startswith('Internal_') and b['name'].startswith('Internal_'):continue
   if 'Motor_clamp' in pair and 'GM37_motor_envelope' in pair:continue
   if 'GM37_output_shaft' in pair and 'Flexible_' in pair:continue
-  if 'Stock_6mm' in pair and any(x in pair for x in ('Flexible_','Bearing_post','Shaft_collar','HD_Nub','Integral_bearing')):continue
+  if 'Stock_6mm' in pair and any(x in pair for x in ('Flexible_','Bearing_post','Shaft_collar','HD_Nub','Integral_bearing','Stock_bearing')):continue
   if 'Q_clamp_bolt_' in pair and 'Direct_pipe_clamp_' in pair:continue
-  if 'Q_drive_M4_' in pair and ('Motor_clamp_' in pair or 'Bearing_post_' in pair):continue
+  if 'Q_drive_M4_' in pair and ('Motor_clamp_' in pair or 'Bearing_post_' in pair or 'Stock_bearing_' in pair):continue
   # M4 threaded bodies modeled at major diameter; intended contact, not interference.
   if 'Internal_pivot_pin_' in pair and any(n in pair for n in ('Machined_front_drop','Machined_rear_drop')):continue # modeled major-diameter M5 threaded engagement
   if 'Q_cover_M4_' in pair and 'Machined_body' in pair:continue
@@ -105,7 +105,7 @@ report['export']=dict(native_components=len(Q),step_solids=len(ns),centroid_erro
 checks=[]
 for m in json.loads((R/'machining/manifest.json').read_text())['parts']:
  a=Part.read(str(R/'machining'/m['quote_step']));b=Part.read(str(R/'machining'/m['finished_reference']));assert a.isValid() and b.isValid() and len(a.Solids)==len(b.Solids)==1
- expected=2*math.pi*(4**2-3.9**2)*3.175 if m['id']=='Q01_body' else 0
+ expected=0 # Q16 final clearance holes;no precision finishing pilots
  assert abs((a.Volume-b.Volume)-expected)<.002,(m['id'],a.Volume-b.Volume,expected)
  checks.append(dict(id=m['id'],valid_single_solids=True,pilot_stock_volume_mm3=a.Volume-b.Volume,bounds_mm=[a.BoundBox.XLength,a.BoundBox.YLength,a.BoundBox.ZLength]))
 report['machining_files']=checks

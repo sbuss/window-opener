@@ -1,24 +1,24 @@
 {
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
   "pass_all": true,
-  "closed_central_length_mm": 53,
-  "probe_volume_mm3": 1596.6719999999978,
-  "current_cover_material_mm3": 1596.6719999999978,
-  "old_cover_material_mm3": 0.0,
+  "closed_central_length_mm": 49,
+  "probe_volume_mm3": 1475.7119999999982,
+  "current_cover_material_mm3": 1475.7119999999982,
+  "old_cover_material_mm3": 1475.7119999999982,
   "circular_root_faces": [
     {
       "part": "Machined_front_drop",
       "radius_mm": 3,
       "cylindrical_faces": 2,
       "analytic_profile_samples": 257,
-      "removed_aluminum_g": 0.43456785321692626
+      "removed_aluminum_g": 0.5181158586599078
     },
     {
       "part": "Machined_rear_drop",
       "radius_mm": 6,
       "cylindrical_faces": 2,
       "analytic_profile_samples": 257,
-      "removed_aluminum_g": 0.7201960884593533
+      "removed_aluminum_g": 0.5181158542130954
     }
   ],
   "unchanged_components": {
@@ -187,11 +187,6 @@
       "centroid_error_mm": 0.0,
       "mesh_identical": true
     },
-    "Internal_moving_bush_-166": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
     "Internal_stop_screw_-166": {
       "volume_error_mm3": 0.0,
       "centroid_error_mm": 0.0,
@@ -203,11 +198,6 @@
       "mesh_identical": true
     },
     "Internal_stop_nut_-166": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Internal_moving_bush_-54": {
       "volume_error_mm3": 0.0,
       "centroid_error_mm": 0.0,
       "mesh_identical": true
@@ -227,32 +217,7 @@
       "centroid_error_mm": 0.0,
       "mesh_identical": true
     },
-    "Rear_inner_race_spacer": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
     "Front_inner_race_spacer": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Integral_bearing_rear": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Integral_bearing_front": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Internal_pivot_pin_-166": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Internal_pivot_pin_-54": {
       "volume_error_mm3": 0.0,
       "centroid_error_mm": 0.0,
       "mesh_identical": true
@@ -323,11 +288,6 @@
       "mesh_identical": true
     },
     "Rear_drop_alignment_shim": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Machined_body": {
       "volume_error_mm3": 0.0,
       "centroid_error_mm": 0.0,
       "mesh_identical": true

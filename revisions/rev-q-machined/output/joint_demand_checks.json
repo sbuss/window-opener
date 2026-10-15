@@ -1,17 +1,326 @@
 {
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
-  "pin_sensitivity": {
-    "radial_N": 242.0350431013084,
-    "cantilever_from_register_face_mm": 7.5,
-    "minimum_shoulder_diameter_mm": 5.975,
-    "K2_gross_von_mises_MPa": 175.9227057214947,
-    "no_strength_claim_without_purchased_pin_material": true
-  },
-  "bearing_housing_average_pressure_MPa": 3.990686593025774,
-  "moving_bush_average_projected_pressure_MPa": 20.25397850220154,
-  "motor_torque_Nm": 1.35,
-  "motor_clamp_wrap_normal_demand_mu02_N": 364.86486486486484,
-  "motor_two_foot_force_from_torque_each_N": 42.1875,
-  "cover_structural_credit": false,
-  "mechanism_joint_capacity_qualified": false
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "capacity_qualified": false,
+  "joint_demands": [
+    {
+      "joint": "rear_clamp",
+      "worst_no_lift": {
+        "force_N": [
+          11.556200744630413,
+          64.00658556419894,
+          0.0
+        ],
+        "moment_Nmm": [
+          -963.3881795329116,
+          169.6152942586313,
+          3499.660728736996
+        ],
+        "no_lift_preload_bound_N": 1369.117773865684,
+        "combined_friction_preload_bound_N": 249.9851954130607,
+        "tube_wrap_normal_demand_at_mu02_N": 1278.431213425215,
+        "case": {
+          "mode": "static",
+          "crank_deg": -68,
+          "mass_kg": 1.6,
+          "cg_xz_mm": [
+            -10,
+            -60
+          ],
+          "release_deg": 0,
+          "tangent_N": -22.2411080763,
+          "normal_N": 148.34194656784825,
+          "axial_N": -10,
+          "stop_share_front": 0,
+          "axial_locator": 1,
+          "pivot_forces_N": [
+            [
+              50.23599545257538,
+              -69.92656360933495,
+              0.0
+            ],
+            [
+              31.62678594111918,
+              207.06134784793457,
+              10.494516569467713
+            ]
+          ],
+          "stop_forces_N": [
+            [
+              -63.96271907701703,
+              -15.050051547533418,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.0
+            ]
+          ],
+          "bearing_reactions_N": [
+            329.9999999999999,
+            479.99999999999994
+          ],
+          "spring_forces_N": [
+            21.082061348198742,
+            21.082061348198742
+          ]
+        }
+      },
+      "worst_friction": {
+        "force_N": [
+          -26.167106982226247,
+          52.48064200339226,
+          11.352619253726568
+        ],
+        "moment_Nmm": [
+          -1124.6928402150568,
+          -569.4597393366407,
+          2821.688014145415
+        ],
+        "no_lift_preload_bound_N": 1144.642164751338,
+        "combined_friction_preload_bound_N": 625.504582778803,
+        "tube_wrap_normal_demand_at_mu02_N": 1032.3285380886923,
+        "case": {
+          "mode": "static",
+          "crank_deg": 18,
+          "mass_kg": 1.6,
+          "cg_xz_mm": [
+            -10,
+            -60
+          ],
+          "release_deg": 0,
+          "tangent_N": 53.1496062992126,
+          "normal_N": 140.26802682806476,
+          "axial_N": 10,
+          "stop_share_front": 0,
+          "axial_locator": 0,
+          "pivot_forces_N": [
+            [
+              121.8690566166375,
+              -50.42185453389169,
+              -11.352619253726568
+            ],
+            [
+              -81.48723616125008,
+              187.41086891865248,
+              0.0
+            ]
+          ],
+          "stop_forces_N": [
+            [
+              -97.87247251422248,
+              -23.028817062169995,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.0
+            ]
+          ],
+          "bearing_reactions_N": [
+            329.99999999999983,
+            479.99999999999983
+          ],
+          "spring_forces_N": [
+            21.082061348198742,
+            21.082061348198742
+          ]
+        }
+      },
+      "worst_tube_wrap": {
+        "force_N": [
+          11.556200744630413,
+          64.00658556419894,
+          -10.494516569467713
+        ],
+        "moment_Nmm": [
+          -663.2450056461352,
+          358.5165925090501,
+          3499.660728736996
+        ],
+        "no_lift_preload_bound_N": 1344.7092914900063,
+        "combined_friction_preload_bound_N": 413.02979863105384,
+        "tube_wrap_normal_demand_at_mu02_N": 1279.5076160033352,
+        "case": {
+          "mode": "static",
+          "crank_deg": -68,
+          "mass_kg": 1.6,
+          "cg_xz_mm": [
+            -10,
+            -60
+          ],
+          "release_deg": 0,
+          "tangent_N": -22.2411080763,
+          "normal_N": 148.34194656784825,
+          "axial_N": -10,
+          "stop_share_front": 0,
+          "axial_locator": 0,
+          "pivot_forces_N": [
+            [
+              50.23599545257538,
+              -69.92656360933495,
+              10.494516569467713
+            ],
+            [
+              31.62678594111918,
+              207.06134784793457,
+              0.0
+            ]
+          ],
+          "stop_forces_N": [
+            [
+              -63.96271907701703,
+              -15.050051547533418,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.0
+            ]
+          ],
+          "bearing_reactions_N": [
+            329.9999999999999,
+            479.99999999999994
+          ],
+          "spring_forces_N": [
+            21.082061348198742,
+            21.082061348198742
+          ]
+        }
+      },
+      "capacity_qualified": false
+    },
+    {
+      "joint": "front_jaw",
+      "worst_no_lift": {
+        "force_N": [
+          -74.49496876212793,
+          -208.3808985113219,
+          11.352619253726568
+        ],
+        "moment_Nmm": [
+          -1446.0321957882084,
+          304.80945216268503,
+          -4669.267006709303
+        ],
+        "no_lift_preload_bound_N": 1536.60671688633,
+        "combined_friction_preload_bound_N": 775.6620154484372,
+        "tube_wrap_normal_demand_at_mu02_N": 1706.6343464513639,
+        "case": {
+          "mode": "static",
+          "crank_deg": 18,
+          "mass_kg": 1.6,
+          "cg_xz_mm": [
+            10,
+            -60
+          ],
+          "release_deg": 0,
+          "tangent_N": -53.1496062992126,
+          "normal_N": 140.26802682806476,
+          "axial_N": 10,
+          "stop_share_front": 0,
+          "axial_locator": 1,
+          "pivot_forces_N": [
+            [
+              -2.4142442784745413,
+              -68.48557958094358,
+              0.0
+            ],
+            [
+              72.3244458823167,
+              187.41086891865248,
+              -11.352619253726568
+            ]
+          ],
+          "stop_forces_N": [
+            [
+              -21.101641064252014,
+              -4.96509201511812,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.0
+            ]
+          ],
+          "bearing_reactions_N": [
+            329.99999999999983,
+            479.99999999999983
+          ],
+          "spring_forces_N": [
+            21.082061348198742,
+            21.082061348198742
+          ]
+        }
+      },
+      "worst_friction": {
+        "force_N": [
+          79.31671328143885,
+          -208.3808985113219,
+          11.352619253726568
+        ],
+        "moment_Nmm": [
+          -1446.0321957882084,
+          -821.861118806442,
+          -977.7866376637003
+        ],
+        "no_lift_preload_bound_N": 798.3106430772096,
+        "combined_friction_preload_bound_N": 1122.669326928779,
+        "tube_wrap_normal_demand_at_mu02_N": 361.66908739082606,
+        "case": {
+          "mode": "static",
+          "crank_deg": 18,
+          "mass_kg": 1.6,
+          "cg_xz_mm": [
+            -10,
+            -60
+          ],
+          "release_deg": 0,
+          "tangent_N": 53.1496062992126,
+          "normal_N": 140.26802682806476,
+          "axial_N": 10,
+          "stop_share_front": 0,
+          "axial_locator": 1,
+          "pivot_forces_N": [
+            [
+              121.8690566166375,
+              -50.42185453389169,
+              0.0
+            ],
+            [
+              -81.48723616125008,
+              187.41086891865248,
+              -11.352619253726568
+            ]
+          ],
+          "stop_forces_N": [
+            [
+              -97.87247251422248,
+              -23.028817062169995,
+              -0.0
+            ],
+            [
+              -0.0,
+              -0.0,
+              -0.0
+            ]
+          ],
+          "bearing_reactions_N": [
+            329.99999999999983,
+            479.99999999999983
+          ],
+          "spring_forces_N": [
+            21.082061348198742,
+            21.082061348198742
+          ]
+        }
+      },
+      "worst_tube_wrap": null,
+      "capacity_qualified": false
+    }
+  ],
+  "scope": "CurrentQ16loadpathdemands;notinstalledpreloadcapacityorbolt-torqueinstructions."
 }

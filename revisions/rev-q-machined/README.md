@@ -1,9 +1,9 @@
-# Q15 — closed cover channel and load-path review
+# Q16 — stock bearings and clearance pivots
 
-[Interactive Q14/Q15 comparison](http://127.0.0.1:8775/output/comparison.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [STEP](cad/transom_machined_rev_q.step) · [Parts](PARTS_LIST.md) · [Fit specification](Q15_INTERFACE_CONTROL.md)
+[Interactive Q15/Q16 comparison](http://127.0.0.1:8775/output/comparison.html) · [FreeCAD](cad/transom_machined_rev_q.FCStd) · [STEP](cad/transom_machined_rev_q.step) · [Parts](PARTS_LIST.md) · [Interfaces](Q16_INTERFACE_CONTROL.md)
 
-The long cover channel is closed;local pivot and spring openings remain. Root transitions are simplified to circularR6 rear/R3 front fillets;all controlled interfaces and purchased parts are retained. Six custom pieces,83component groups and60BOMrows remain. Finished custom aluminum changes707.740to711.371g;cover addition4.785g.
+A stock dual-bearing cartridge and mounting clamp replace the integral bearing saddle. Plain 9.2 mm pivot holes, stock 8 mm shoulder screws and selected shims replace the pressed bushes and matched registers. The housing remains 71 × 192.5 mm. Finished custom aluminum falls from 711.371 to 679.526 g. Six custom pieces remain, including the separate certified axle.
 
-[Load-path audit](LOAD_PATH_AUDIT.md) · [SendCutSend feasibility](SENDCUTSEND_FEASIBILITY.md) · [Correlated load calculations](output/load_path_checks.json) · [Motion/export checks](output/verification.json) · [Delivery checks](output/delivery_checks.json).
+[Fit and clearance checks](output/stock_interface_checks.json) · [Motion and exports](output/verification.json) · [Load paths](LOAD_PATH_AUDIT.md) · [Machining feasibility](SENDCUTSEND_FEASIBILITY.md) · [Delivery checks](output/delivery_checks.json).
 
-Digital prototype,not a fabrication or hot-operation release. Existing installation fit,grip,preload,wear,fatigue and hot service still need physical acceptance. No new quote,upload,order or thermal qualification is represented. [Thermal audit](../../controls/rev-b/THERMAL_AUDIT.md) remains applicable.
+This is a digital prototype. Installed loads, grip, wear and hot operation remain unqualified. The axle, spring seats and gland threads still require their specified manufacturing route. Wall and lid machining also need process review. The controller [thermal audit](../../controls/rev-b/THERMAL_AUDIT.md) remains applicable.

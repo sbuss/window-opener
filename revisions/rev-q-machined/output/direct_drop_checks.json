@@ -1,12 +1,10 @@
 {
-  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
+  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
   "pass_all": true,
   "physical_validation": false,
   "scope": "Nominal solid contacts and conditional adjustment/heat arithmetic; not supplier inspection, preload/slip, strength or installed thermal proof.",
   "q10_vs_q9_unchanged_geometry_mm3": {
-    "Stock_6mm_D_shaft": 0.0,
-    "Internal_pivot_pin_-166": 0.0,
-    "Internal_pivot_pin_-54": 0.0
+    "Stock_6mm_D_shaft": 0.0
   },
   "plain_web_seats": [
     {
@@ -84,16 +82,27 @@
     "actual_hardware_must_be_inspected": true
   },
   "hot_pivots": {
-    "cold_axis_requirement_mm": 0.02,
-    "additional_radial_shift_allowance_mm": 0.025,
-    "differential_drop_temperature_screen_K": 30,
-    "computed_radial_shift_screen_mm": 0.024925372252903404,
-    "combined_release_mismatch_mm": 0.008767093770366156,
-    "minimum_radial_clearance_mm": 0.01,
-    "minimum_cold_axial_freedom_mm": 0.2,
-    "body70C_tube20C_span_growth_mm": 0.11505,
-    "remaining_axial_margin_mm": 0.05345000000000001,
-    "actual_temperature_distribution_unverified": true
+    "machined_tolerance_mm": 0.127,
+    "hole_mm": [
+      9.072999999999999,
+      9.327
+    ],
+    "stock_pin_shoulder_mm": [
+      7.928,
+      7.99
+    ],
+    "minimum_radial_clearance_mm": 0.5414999999999992,
+    "conservative_combined_transverse_error_mm": 0.7184204896855323,
+    "cold_sweep_mismatch_bound_mm": 0.15062757212989988,
+    "hot_sweep_mismatch_bound_mm": 0.4374325700596189,
+    "angular_edge_budget_mm": 0.2815633750120656,
+    "remaining_radial_margin_mm": 0.10406742994038032,
+    "selected_cold_axial_freedom_mm": [
+      0.5,
+      0.8
+    ],
+    "hot_min_axial_freedom_mm": 0.34895,
+    "method": "4independent+/-0.127 feature positions pertransversecoordinate,10degree sweep,3.429maximumwebdepth,plus entry/exit axis tilt from independent+/-0.127 errors in movingweb and M6thread boss. Short plain hinge;not a rigid close-fit bearing pair."
   },
   "ideal_support_reactions": {
     "span_mm": 97.5,

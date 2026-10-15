@@ -1,44 +1,18 @@
-"""Q11 specified tolerance budgets; input bands are source limits or explicit acceptance requirements."""
+"""Q16 ordinary housing machining budgets;functional shim selection replaces fine pivot fits."""
 from pathlib import Path
-import json,math,hashlib
-R=Path(__file__).resolve().parents[1]
-pivot_min=6.020-6.000;pivot_max=6.068-5.975
-mismatch=2*.020*math.sin(math.radians(10)/2)+.020*2/97.5
-pivot_end_min=10.000-9.800;pivot_end_max=10.050-9.550
-hot_end_consumed=3*50e-6*50-10*12e-6*50
-span_hot_consumed=97.5*23.6e-6*50 # extreme body70C/tube20C sensitivity
-hot_end_total=hot_end_consumed+span_hot_consumed+.030
-assert pivot_end_min-hot_end_total>.05
-journal=(5.992-5.987,6.000-5.983)
-outer=(19.010-19.000,19.021-18.992)
-float_min=.10-15*(23.6e-6-12e-6)*50
-motor_insertion=(19.7-4.05-10.05,20.3-3.95-9.95)
-settle_max=(9.15-7.53)/2
-cover_insertion=(9.7-3.05,10.3-2.95+settle_max)
-clamp_insertion=(11.938-5.70,13.208-4.50) # all0..1.1mm selected shim stacks and pad tolerance
-keeper_tip=(19.7-6.1-5.0-4.1-3.2,20.3-5.9-3.0-3.9-2.9)
-assert keeper_tip[0]>=1.29 and keeper_tip[1]<=4.601
-assert pivot_min>0 and mismatch<pivot_min/2
-assert pivot_end_min-hot_end_consumed>.19 and pivot_end_max<=.501
-assert journal[0]>0 and journal[1]<.02 and outer[0]>.009
-assert float_min>.09
-assert motor_insertion[0]>5.5 and motor_insertion[1]<6.8
-assert cover_insertion[1]<9.5 and 9.5-cover_insertion[1]>1
-assert 25.4-86/math.pi/2-clamp_insertion[1]>3
-out=dict(revision='Q15',native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),
- scope='Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.',
- calculated_budgets_pass=True,physical_validation=False,
- pivot=dict(diametral_clearance_mm=[pivot_min,pivot_max],total_sweep_deg=10,combined_axis_error_requirement_mm=.020,
- short_bush_mismatch_bound_mm=mismatch,minimum_radial_clearance_mm=pivot_min/2,axial_freedom_mm=[pivot_end_min,pivot_end_max],
- minimum_uniform70C_axial_freedom_mm=pivot_end_min-hot_end_consumed,minimum_axial_freedom_with_independent_span_growth_mm=pivot_end_min-hot_end_total),
- axle=dict(diametral_journal_clearance_mm=journal,outer_ring_clearance_mm=outer,rear_flange_min_gap_at70C_mm=float_min,
- intended_retention='641 on both inner journals/front outer only;rear outer unbonded axial slide'),
- motor_screws=dict(sku='2800-0004-0020',insertion_mm=motor_insertion,purchased_usable_thread_acceptance_mm=6.8),
- cover_screws=dict(sku='SSK-M4-10-A2',insertion_mm=cover_insertion,usable_thread_mm=9.5,thread_reserve_mm=9.5-cover_insertion[1],
- countersink_settlement_bound_mm=settle_max,minimum_counterbore_web_mm=2.95-(9.15-4.75)/2),
- front_capture=dict(keeper_thickness_mm=[3.9,4.1],old_strip_acceptance_assumed_mm=[3.0,5.0],lower_jaw_thickness_mm=[5.9,6.1],nut_height_mm=[2.9,3.2],M4_tip_beyond_nut_mm=keeper_tip,minimum_complete_threads_beyond_nut=keeper_tip[0]/.7,nut_full_height_engaged=True,lower_gap_is_measurement_gate=True),
- clamp=dict(sku='CR3379028',insertion_mm=clamp_insertion,pipe_clearance_min_mm=25.4-86/math.pi/2-clamp_insertion[1],
- unpublished_thread_depth_is_inspection_gate=True),
- status='Drawing budgets closed;actual hardware,load,thermal and installation acceptance remain required')
-(R/'output/tolerance_checks.json').write_text(json.dumps(out,indent=2)+'\n')
-print(json.dumps(out,indent=2))
+import json,hashlib
+R=Path(__file__).resolve().parents[1];sha=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()
+s=json.loads((R/'output/stock_interface_checks.json').read_text());assert s['native_sha256']==sha
+t=.127
+motor=[19.7-(4+t)-(10+t),20.3-(4-t)-(10-t)]
+bearing=[11.7-(4+t)-(3+t),12.3-(4-t)-(3-t)]
+cover=[9.7-(3+t),10.3-(3-t)+(9.1+t-7.53)/2]
+web=3-t-(9.1+t-(4.8-t))/2
+keeper=[19.7-(6+t)-5-(4+t)-3.2,20.3-(6-t)-3-(4-t)-2.9]
+clamp=[11.938-(4.55+t+1.1),13.208-(4.55-t)]
+pipe=25.4-86/3.141592653589793/2-clamp[1]
+assert min(motor)>5.4 and 7.1-max(motor)>.5
+assert min(bearing)>4.4 and 6.1-max(bearing)>.5
+assert 9.5-max(cover)>1.2 and web>.59 and min(keeper)>1.2 and pipe>2.9
+out=dict(revision='Q16',native_sha256=sha,calculated_budgets_pass=True,physical_validation=False,machined_housing_tolerance_mm=t,pivot=s['pivot_budget'],motor_screws=dict(insertion_mm=motor,purchased_usable_thread_accept_min_mm=7.1),bearing_mount_screws=dict(insertion_mm=bearing,purchased_usable_thread_accept_min_mm=6.1),cover_screws=dict(insertion_mm=cover,thread_reserve_mm=9.5-max(cover),minimum_web_mm=web),front_jaw_tip_projection_mm=keeper,rear_clamp_insertion_mm=clamp,rear_clamp_nominal_bare_tube_reserve_mm=pipe,scope='Worst-case arithmetic for explicitly bounded dimensions. Selected shims and purchased-thread inspection required;not a manufactured lot certificate or force rating.')
+(R/'output/tolerance_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
