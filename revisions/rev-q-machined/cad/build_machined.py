@@ -9,15 +9,15 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q14 — reinforced clamp-to-web junctions',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q15 — closed cover channel and full load-path audit',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['spring_eye_plane_offsets_mm']=[8.0,27.5]
-P['rear_root_haunch_reach_mm']=16.0
+P['rear_root_haunch_reach_mm']=6.0
 P['rear_root_width_mm']=21.0
 P['rear_web_back_reinforcement_mm']=3.0
 P['front_web_back_reinforcement_mm']=2.0
 P['rear_foot_width_mm']=48.0
 P['rear_root_haunch_spread_each_side_mm']=6.0
-P['front_root_haunch_reach_mm']=8.0
+P['front_root_haunch_reach_mm']=3.0
 P['front_root_haunch_spread_each_side_mm']=3.0
 # These are hole centres,not eye centres. Loaded hook seats are solved from them.
 u=(-5/math.hypot(5,57),-57/math.hypot(5,57));seat=5.5
@@ -133,7 +133,7 @@ for o in src.Objects:
   for x in (-29.21,16):sh=sh.fuse(Part.makeBox(13.21,7,20,V(x,-3.5,z-10)))
   sh=sh.cut(Part.makeCylinder(P['tube_od']/2+2.5,20,center)).cut(Part.makeCylinder(4.7625,12,V(0,-25.4,z),V(0,1,0))).removeSplitter()
  q=meta[n];sku=q['sku'];note=q['note']
- if n=='Stock_6mm_D_shaft':sku='Q04_axle';note='Specified 17-4PH H1025 axle,60mm long; full-round5.985+/-0.002mm journals,forward5.45+/-0.025mm D-flat and R2 runout. See Q14_INTERFACE_CONTROL.md;150N static calculation is not a fatigue proof.'
+ if n=='Stock_6mm_D_shaft':sku='Q04_axle';note='Specified 17-4PH H1025 axle,60mm long; full-round5.985+/-0.002mm journals,forward5.45+/-0.025mm D-flat and R2 runout. See Q15_INTERFACE_CONTROL.md;150N static calculation is not a fatigue proof.'
  if n.startswith('Direct_pipe_clamp_'):sku='Walraven CR3379028';note='Current BISMAT Flash25-28mm,3/8-16 connection;58.42mm width,43.18mm height,20mm band,h25.4mm. Catalog outer envelope and simplified boss/latch; no detailed latch/tool geometry claimed.'
  if n=='Motor_clamp_88':note='Q5 motor clamp at Z=-85.85; feet seat on integral 10 mm pedestals. M4x20 gives 6 mm nominal engagement.'
  if n=='Flexible_6_to_6_coupler':note='Q5 25 mm coupling; rear axial stop via 2 mm spacer. Rear spacer meets coupling; nominal0.15mm free gap is at the rear OUTER bearing flange. Opposing inner-ring stop is wheel hub via second2mm spacer.'
@@ -144,7 +144,7 @@ A.closeDocument(src.Name)
 def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
 # The existing stock2mm spacer is reused at the rear bearing.
 for name,z in [('Rear_inner_race_spacer',-41.85),('Front_inner_race_spacer',-21.7)]:
- add(name,cyl(4,2,(0,CY,z)).cut(cyl(3.05,2,(0,CY,z))),sku='1521-0008-0020',note='Stock 2 mm spacer touches inner ring only; Rear bearing/spacer shift0.15mm back:rear outer ring floats axially with0.15mm flange gap;locating front ring retained. See Q14_INTERFACE_CONTROL.md.')
+ add(name,cyl(4,2,(0,CY,z)).cut(cyl(3.05,2,(0,CY,z))),sku='1521-0008-0020',note='Stock 2 mm spacer touches inner ring only; Rear bearing/spacer shift0.15mm back:rear outer ring floats axially with0.15mm flange gap;locating front ring retained. See Q15_INTERFACE_CONTROL.md.')
 # Catalog boundary envelopes; races and seals are simplified, no internal balls modeled.
 for name,z,front in [('Integral_bearing_rear',-39.85,False),('Integral_bearing_front',-27.7,True)]:
  sh=cyl(9.5,6,(0,CY,z)).cut(cyl(3,6,(0,CY,z)))
@@ -323,8 +323,9 @@ def exterior_top_edge(e):
 cover_edges=[e for e in cover.Edges if exterior_top_edge(e)]
 assert cover_edges
 cover=cover.makeFillet(P['cover_outer_radius_mm'],cover_edges)
-# Wheel mouth and openings for the stationary bridge / pivot ends / spring tops.
-cutouts=[(-28,-17,56,34,6),(-33,-156.5,64,33,3),(-33,-60,64,32,3),(12,-165.5,12,16,3),(12.5,-137,11,83,3)]
+# Wheel mouth and local pivot/spring openings. The old continuous bridge
+# channel is closed;short front-pivot and rear screw-withdrawal reliefs remain.
+cutouts=[(-28,-17,56,34,6),(-33,-156.5,64,33,3),(-33,-60,64,32,3),(12,-165.5,12,16,3),(12.5,-65,11,11,3),(12.5,-128,11,10,3)]
 for x,z,w,l,rad in cutouts:cover=cover.cut(xzface(rounded(x,z,w,l,rad),-135).extrude(V(0,120,0)))
 for x,z in cover_xy:
  yy=top(z);cover=cover.cut(cyl(2.4,12,(x,yy-2,z),(0,1,0)))
@@ -347,14 +348,14 @@ def local_web(z,rear=False):
  stop=z+.475
  sh=sh.fuse(cyl(6.5,10.7,(18,-54,z-7.525)))
  sh=sh.cut(cyl(3,3.175-.475+.1,(18,-54,stop))).cut(cyl(2.5,7,(18,-54,stop-7)))
- thread_specs.append(dict(part='Q06_rear_drop' if rear else 'Q03_front_drop',x=18,y=-54,z=stop,axis=[0,0,-1],thread='M5x0.8',thread_depth_mm=7,modeled_depth_mm=7,note='6mm engagement; matched shoulder register and runout relief per Q14_INTERFACE_CONTROL.md.'))
+ thread_specs.append(dict(part='Q06_rear_drop' if rear else 'Q03_front_drop',x=18,y=-54,z=stop,axis=[0,0,-1],thread='M5x0.8',thread_depth_mm=7,modeled_depth_mm=7,note='6mm engagement; matched shoulder register and runout relief per Q15_INTERFACE_CONTROL.md.'))
  if rear:
   sh=sh.cut(cyl(22,T+back+1,(0,CY+7,z-back-.5)))
   # Preserve the complete stop-screw/sleeve bearing seat beside the motor relief.
   sh=sh.fuse(cyl(4.5,T,(22,-71,z)).cut(cyl(2.25,T,(22,-71,z))))
  return sh.removeSplitter()
 def root_haunch(z,yroot,width,reach,spread,back):
- # Smooth elliptical root transitions on both faces of the thin pivot web.
+ # Smooth constant-radius root transitions on both faces of the thin pivot web.
  # At the foot they are tangent to its underside;at the toe tangent to the web.
  # Keep a small overlap in the foot for a robust Boolean union.
  added=[]
@@ -363,7 +364,7 @@ def root_haunch(z,yroot,width,reach,spread,back):
   centerz=facez+side*spread
   lowz=facez-spread if side<0 else facez
   block=Part.makeBox(width,reach+.1,spread,V(0,yroot-reach,lowz))
-  curve=Part.Ellipse(V(0,reach,0),V(0,0,spread),V()).toShape()
+  curve=Part.makeCircle(reach,V(),V(1,0,0)) if abs(reach-spread)<1e-8 else Part.Ellipse(V(0,reach,0),V(0,0,spread),V()).toShape()
   tool=Part.Face(Part.Wire([curve])).extrude(V(width+2,0,0))
   tool.translate(V(-1,yroot-reach,centerz))
   added.append(block.cut(tool))
@@ -373,13 +374,13 @@ cz=P['front_capture_z_mm'];bx=P['keeper_bolt_x_mm'];jz=P['jaw_bolt_z_mm']
 front_drop=xzface(rounded(-28,cz-11,56,22,2),-36).extrude(V(0,6,0))
 # Short flat stem under the yoke, without upper posts, wraps or pockets.
 front_drop=front_drop.fuse(xzface(rounded(-12,-61.525,37,23,2),-36).extrude(V(0,6,0)))
-front_drop=front_drop.fuse(local_web(-54)).fuse(root_haunch(-54,-36,25,8,3,2)).removeSplitter()
+front_drop=front_drop.fuse(local_web(-54)).fuse(root_haunch(-54,-36,25,3,3,2)).removeSplitter()
 for x in (-bx,bx):front_drop=front_drop.cut(cyl(2.4,8,(x,-37,jz),(0,1,0)))
 keeper=xzface(rounded(-28,cz-11,56,22,2),-26).extrude(V(0,4,0))
 for x in (-bx,bx):keeper=keeper.cut(cyl(2.4,6,(x,-27,jz),(0,1,0)))
 # Rear uses a reinforced web and local rounded foot;all original fastener seats remain.
 rear_z=P['clamp_centres_z_mm'][0]
-rear_drop=xzface(rounded(-27,-166.5,48,29,3),-30.45).extrude(V(0,4.55,0)).fuse(local_web(-151.5,True)).fuse(root_haunch(-151.5,-30.45,21,16,6,3))
+rear_drop=xzface(rounded(-27,-166.5,48,29,3),-30.45).extrude(V(0,4.55,0)).fuse(local_web(-151.5,True)).fuse(root_haunch(-151.5,-30.45,21,6,6,3))
 rear_drop=rear_drop.cut(cyl(6,40,(0,-65,rear_z),(0,1,0)))
 rear_drop=rear_drop.cut(cyl(12.25,34.55,(0,-65,rear_z),(0,1,0))).removeSplitter()
 # Direct holed lips grow from the front saddle and rear stock-clamp foot.
@@ -397,7 +398,7 @@ custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cove
 manifest=[]
 for n,sh,role,moving,sku in custom:
  assert len(sh.Solids)==1,(n,len(sh.Solids))
- add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'Q14 integral rounded haunches reinforce front/rear clamp-to-web junctions. Rear spreads6mm per side over16mm reach;front3mm per side over8mm. Spring seats and hardware unchanged. See Q14_INTERFACE_CONTROL.md.')
+ add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'Q15 circular root fillets reinforce front/rear clamp-to-web junctions. RearR6/frontR3;thicker webs and original hardware datums retained. Spring seats and hardware unchanged. See Q15_INTERFACE_CONTROL.md.')
  quote=sh.copy()
  stations=(-145.5,-48) if sku=='Q01_body' else ()
  for z in stations:
@@ -409,10 +410,10 @@ for n,sh,role,moving,sku in custom:
  b=quote.BoundBox
  manifest.append(dict(id=sku,quantity=1,material='6061-T6',quote_step=sku+'.step',finished_reference=sku+'_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=quote.Volume,mass_g=quote.Volume*.0027,secondary_operation='Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md' if stations else ('M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table' if sku in ('Q03_front_drop','Q06_rear_drop') else ('Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap' if sku=='Q05_keeper' else 'Verify cover flatness and fit')),status='STUDY / supplier review required'))
  for_profile=sku in ('Q01_body','Q03_front_drop','Q06_rear_drop')
- if for_profile:manifest[-1]['secondary_operation']+=';spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q14_INTERFACE_CONTROL.md'
+ if for_profile:manifest[-1]['secondary_operation']+=';spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q15_INTERFACE_CONTROL.md'
 axle=next(q['base'] for q in items if q['name']=='Stock_6mm_D_shaft')
 axle.exportStep(str(R/'machining/Q04_axle.step'));axle.exportStep(str(R/'machining/Q04_axle_finished_reference.step'))
-b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ14_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
+b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ15_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
 for x in (-bx,bx):
  bolt=cyl(2,20,(x,-36,jz),(0,1,0)).fuse(cyl(3.5,4,(x,-40,jz),(0,1,0)))
  add('Front_capture_M4_'+str(int(x)),bolt,'adapter',False,sku='2800-0004-0020',note='Same stock M4x20 SKU as motor;6mm lowerjaw+4mm oldstrip+4mm upperjaw+3.2mm nut leaves2.8mm nominal tip projection. No tapped aluminum clip threads.')

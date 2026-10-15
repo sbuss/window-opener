@@ -1,8 +1,7 @@
-# Q14 changes from Q13
+# Q15 changes from Q14
 
-- Reinforce the rear foot/web root with integral smooth haunches on both faces:6mm spread per side over16mm reach. Widen the rear foot44to48mm and its root17to21mm,within the existing assembly envelope.
-- Add smaller smooth front stem/web haunches:3mm spread per side over8mm reach. Rear/front webs thicken3.175to6.175/5.175mm on their back faces.Ø11mm reliefs preserve original stop-head seats and hardware stacks.
-- Preserve socket clearance by re-cutting the exact original recess after adding metal. No new hardware;83component groups and six custom pieces remain.
-- Correct the local root-area check:exclude the separate spring tab and examine multiple net sections for bending/twisting. The old broad-plane area was not a strength qualification.
-- Extend the rear cover opening4mm backward,retaining its R3corners,to clear the thicker rear web throughout release motion. Body,motor,shaft,bearings,pivots,spring seats,hook holes and purchased hardware retain their geometry/datums.
-- Q13 native,mesh,BOM,specification,machining ZIP and comparison image remain inreference/ and Git. Physical manufacturing/grip/load/fatigue/hot acceptance remains required.
+- Close the obsolete continuous cover channel. Retain the local front pivot relief11x11mm and rear withdrawal notch11x10mm,bothR3;the53mm straight middle is covered.
+- Simplify the root transitions to circularR6 rear/R3 front fillets. Keep reinforced web thicknesses and all spring,bearing,pivot and hardware datums. No hardware is added or removed.
+- Reconcile wheel,spring,gravity and stop reactions through both mounts;include asymmetric stop sharing and either pivot taking axial load. See LOAD_PATH_AUDIT.md.
+- Compare actual features and tolerances with SendCutSend's published machining envelope. See SENDCUTSEND_FEASIBILITY.md;the current files are not an as-finished SendCutSend order release.
+- Preserve Q14 native,mesh,BOM,specification,review ZIP and image inreference/ and atrev-q14-reinforced-roots.

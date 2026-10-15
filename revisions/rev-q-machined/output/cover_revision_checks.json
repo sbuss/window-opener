@@ -1,0 +1,428 @@
+{
+  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
+  "pass_all": true,
+  "closed_central_length_mm": 53,
+  "probe_volume_mm3": 1596.6719999999978,
+  "current_cover_material_mm3": 1596.6719999999978,
+  "old_cover_material_mm3": 0.0,
+  "circular_root_faces": [
+    {
+      "part": "Machined_front_drop",
+      "radius_mm": 3,
+      "cylindrical_faces": 2,
+      "analytic_profile_samples": 257,
+      "removed_aluminum_g": 0.43456785321692626
+    },
+    {
+      "part": "Machined_rear_drop",
+      "radius_mm": 6,
+      "cylindrical_faces": 2,
+      "analytic_profile_samples": 257,
+      "removed_aluminum_g": 0.7201960884593533
+    }
+  ],
+  "unchanged_components": {
+    "Motor_clamp_88": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "GM37_motor_envelope": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "GM37_output_shaft": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Stock_6mm_D_shaft": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Flexible_6_to_6_coupler": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Stealth_hub": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Stealth_tire": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "HD_Nub_0": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "HD_Nub_1": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Wheel_6_32_screw_0": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Wheel_6_32_screw_1": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Wheel_6_32_screw_2": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Wheel_6_32_screw_3": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Carrier_web": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Carrier_flange_left": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Carrier_flange_right": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Roof_rail_envelope": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_roof_attachment_m85": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_bridge_top_m85": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_roof_attachment_25": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_bridge_top_25": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Adjacent_frame_m320": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Adjacent_frame_320": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Screen_plane": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_pulley": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Operator_tube": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Tube_cap": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Housing_trunnion_boss_left": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Fixed_trunnion_stub_left": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Housing_trunnion_boss_right": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Fixed_trunnion_stub_right": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Cross_shaft": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Direct_pipe_clamp_-155.0": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_moving_bush_-166": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_stop_screw_-166": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_stop_sleeve_-166": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_stop_nut_-166": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_moving_bush_-54": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_stop_screw_-54": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_stop_sleeve_-54": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_stop_nut_-54": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Rear_inner_race_spacer": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Front_inner_race_spacer": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Integral_bearing_rear": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Integral_bearing_front": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_pivot_pin_-166": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Internal_pivot_pin_-54": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Direct_pipe_liner_-155.0": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_worm_head_casting": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_cover_flange_-1": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_cover_bolt_-1_-55": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_cover_bolt_-1_-85": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_cover_flange_1": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_cover_bolt_1_-55": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_cover_bolt_1_-85": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_yoke_front_return": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Existing_swivel_pad": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Cable_gland_threaded_entry": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Cable_gland_sensor_entry": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Access_hole_plug": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Rear_drop_alignment_shim": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Machined_body": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Front_capture_keeper": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Front_capture_M4_-22": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Front_capture_nut_-22": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Front_capture_M4_22": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Front_capture_nut_22": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Extension_spring_-166": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Extension_spring_-54": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_drive_M4_-85.85_-16": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_drive_M4_-85.85_16": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_cover_M4_-33_-118.5": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_cover_M4_28_-118.5": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_cover_M4_-27_22": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_cover_M4_22_22": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Q_clamp_bolt_-155.0": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": true
+    },
+    "Crank_m16": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": false
+    },
+    "Crank_16": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": false
+    },
+    "Crank_pin": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": false
+    },
+    "Straight_screw": {
+      "volume_error_mm3": 0.0,
+      "centroid_error_mm": 0.0,
+      "mesh_identical": false
+    }
+  },
+  "physical_validation": false,
+  "scope": "CAD material/geometry regression;service and motion checked separately."
+}

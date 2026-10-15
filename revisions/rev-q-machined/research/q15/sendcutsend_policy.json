@@ -1,0 +1,36 @@
+{
+  "retrieved": "2026-10-15",
+  "url": "https://sendcutsend.com/guidelines/cnc-machining/",
+  "primary": true,
+  "material": "6061-T6",
+  "axes": [
+    3,
+    "3+2",
+    5
+  ],
+  "bounds_min_mm": [
+    12.7,
+    12.7,
+    12.7
+  ],
+  "bounds_max_mm": [
+    177.8,
+    177.8,
+    304.8
+  ],
+  "size_and_position_tolerance_mm": 0.127,
+  "custom_tolerances": false,
+  "drawings_used_only_for_tapping": true,
+  "single_solid_step": true,
+  "minimum_cutout_mm": 3.175,
+  "minimum_internal_radius_mm": 1.5875,
+  "minimum_drilled_hole_mm": 1.597,
+  "wall_thickness_recommendation_ratio": 0.125,
+  "supported_wall_height_thickness_example_ratio": 10,
+  "wall_corner_radius_recommendation_height_ratio": 0.2,
+  "M12x1_5_in_thread_table": false,
+  "M12x1_75_in_thread_table": true,
+  "smallest_listed_ball_end_mill_diameter_mm": 3,
+  "default_edge_break_mm": 0.254,
+  "supplier_upload_or_acceptance": false
+}

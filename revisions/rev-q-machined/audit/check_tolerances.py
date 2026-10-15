@@ -25,7 +25,7 @@ assert float_min>.09
 assert motor_insertion[0]>5.5 and motor_insertion[1]<6.8
 assert cover_insertion[1]<9.5 and 9.5-cover_insertion[1]>1
 assert 25.4-86/math.pi/2-clamp_insertion[1]>3
-out=dict(revision='Q11',native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),
+out=dict(revision='Q15',native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),
  scope='Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.',
  calculated_budgets_pass=True,physical_validation=False,
  pivot=dict(diametral_clearance_mm=[pivot_min,pivot_max],total_sweep_deg=10,combined_axis_error_requirement_mm=.020,

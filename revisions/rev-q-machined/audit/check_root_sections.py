@@ -69,22 +69,24 @@ def section(sh,y,rear,current=False,load_xy=(18,-54)):
 rows={}
 for name,rear,root in [('Machined_rear_drop',True,-30.45),('Machined_front_drop',False,-36)]:
  group={}
- for label,data in [('Q13',old),('Q14',new)]:
+ for label,data in [('Q13',old),('Q15',new)]:
   ys=[root-.01]+[root-.15+i*((-47.35)-(root-.15))/24 for i in range(25)]
-  samples=[section(data[name],y,rear,label=='Q14',load_xy) for y in ys for load_xy in [(18,-54),(22,-71)]]
+  samples=[section(data[name],y,rear,label=='Q15',load_xy) for y in ys for load_xy in [(18,-54),(22,-71)]]
   group[label]=dict(junction=samples[0],worst=max(samples,key=lambda q:q['K2_combined_screen_MPa']),samples=samples)
  rows[name]=group
 # Scope the old area-check regression to exactly the web:the adjacent spring tab is excluded.
 old_web=old['Machined_rear_drop'].common(plane(-30.6)).Area
 old_total=old['Machined_rear_drop'].common(plane(-30.6,-50,50)).Area
-assert old_total-old_web>35 and old_web<20 and rows['Machined_rear_drop']['Q14']['junction']['area_mm2']>95
-passes=all(rows[n]['Q14']['worst']['K2_combined_screen_MPa']<200 for n in rows)
-assert all(rows[n]['Q14']['worst']['K2_combined_screen_MPa']<rows[n]['Q13']['worst']['K2_combined_screen_MPa'] for n in rows)
+assert old_total-old_web>35 and old_web<20 and rows['Machined_rear_drop']['Q15']['junction']['area_mm2']>95
+passes=all(rows[n]['Q15']['worst']['K2_combined_screen_MPa']<200 for n in rows)
+assert all(rows[n]['Q15']['worst']['K2_combined_screen_MPa']<rows[n]['Q13']['worst']['K2_combined_screen_MPa'] for n in rows)
 # Cover rear opening extends4mm backward to clear the reinforced web.
 # All other body,shaft,spring-seat and purchased geometry is unchanged.
 changed={'Machined_front_drop','Machined_rear_drop','Machined_cover'};errors={}
 cover_removed=old['Machined_cover'].cut(new['Machined_cover'])
-assert new['Machined_cover'].cut(old['Machined_cover']).Volume<.002
+cover_added=new['Machined_cover'].cut(old['Machined_cover'])
+old_channel=Part.makeBox(11.002,120,83.002,V(12.499,-135,-137.001))
+assert cover_added.cut(old_channel).Volume<.002
 # The shiftedR3 opening corner also removes material in the original corner band.
 window=Part.makeBox(64.002,120,7.002,V(-33.001,-135,-156.501))
 assert cover_removed.cut(window).Volume<.002
@@ -93,7 +95,7 @@ for n in old:
  err=abs(old[n].Volume-new[n].Volume)
  if err>.002:errors[n]=err
 assert not errors,errors
-out=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),prior_sha256=hashlib.sha256((R/'reference/q13.FCStd').read_bytes()).hexdigest(),pass_all=passes,physical_validation=False,force_vector_sensitivity_N=150,load_cases="150Nforce-vector envelope at pivot or release stop separately,not simultaneous loads",pivot_load_z_offset_from_web_datum_mm=10.675,K_allowance=2,acceptance_screen_MPa=200,screen_limit_note='Engineering comparison threshold,not certified hot yield or a safety-factor claim.',excluded_old_spring_tab_area_mm2=old_total-old_web,cover_local_relief_removed_mm3=cover_removed.Volume,root_sections=rows,unchanged_component_volume_errors_mm3=errors,scope='Actual local net-section integrals and ideal beam/inscribed-rectangle torsion sensitivity. No FEA,cutting-force,fillet peak stress,fatigue,thermal-strength or installed-load qualification.')
+out=dict(native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),prior_sha256=hashlib.sha256((R/'reference/q13.FCStd').read_bytes()).hexdigest(),pass_all=passes,physical_validation=False,force_vector_sensitivity_N=150,load_cases="150Nforce-vector envelope at pivot or release stop separately,not simultaneous loads",pivot_load_z_offset_from_web_datum_mm=10.675,K_allowance=2,acceptance_screen_MPa=200,screen_limit_note='Engineering comparison threshold,not certified hot yield or a safety-factor claim.',excluded_old_spring_tab_area_mm2=old_total-old_web,cover_local_relief_removed_mm3=cover_removed.Volume,cover_channel_added_mm3=cover_added.Volume,root_sections=rows,unchanged_component_volume_errors_mm3=errors,scope='Actual local net-section integrals and ideal beam/inscribed-rectangle torsion sensitivity. No FEA,cutting-force,fillet peak stress,fatigue,thermal-strength or installed-load qualification.')
 (R/'output/root_section_checks.json').write_text(json.dumps(out,indent=2)+'\n')
 print(json.dumps({n:{lab:dict(area=g[lab]['junction']['area_mm2'],worst=g[lab]['worst']['K2_combined_screen_MPa'],y=g[lab]['worst']['y_mm']) for lab in g} for n,g in rows.items()},indent=2))
 

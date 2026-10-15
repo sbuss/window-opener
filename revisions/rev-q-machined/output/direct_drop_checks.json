@@ -1,5 +1,5 @@
 {
-  "native_sha256": "ff705e0a1a7b7c0e29f9f6e9959c9e15eb322ce61d3eca66e3307cdd133989df",
+  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
   "pass_all": true,
   "physical_validation": false,
   "scope": "Nominal solid contacts and conditional adjustment/heat arithmetic; not supplier inspection, preload/slip, strength or installed thermal proof.",
@@ -20,7 +20,7 @@
       "continuous_material_mm3": 151.0387269977554
     }
   ],
-  "rear_foot_neck_area_mm2": 172.21708382778192,
+  "rear_foot_neck_area_mm2": 158.52323510309725,
   "front_lower_stem_continuous": true,
   "nut_tool_checks": [
     {

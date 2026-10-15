@@ -1,0 +1,122 @@
+{
+  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
+  "as_finished_sendcutsend_compatible": false,
+  "supplier_acceptance": false,
+  "parts": [
+    {
+      "id": "Q01_body",
+      "material": "6061-T6",
+      "sorted_bounds_mm": [
+        73.8013348099414,
+        81.00000000000004,
+        195.3013348099414
+      ],
+      "size_within_milling_bounds": true,
+      "material_supported_for_milling": true
+    },
+    {
+      "id": "Q02_cover",
+      "material": "6061-T6",
+      "sorted_bounds_mm": [
+        20.000000000000085,
+        73.8013348099414,
+        195.3013348099414
+      ],
+      "size_within_milling_bounds": true,
+      "material_supported_for_milling": true
+    },
+    {
+      "id": "Q03_front_drop",
+      "material": "6061-T6",
+      "sorted_bounds_mm": [
+        41.525,
+        47.0,
+        57.12358830043859
+      ],
+      "size_within_milling_bounds": true,
+      "material_supported_for_milling": true
+    },
+    {
+      "id": "Q06_rear_drop",
+      "material": "6061-T6",
+      "sorted_bounds_mm": [
+        29.0,
+        51.09999999999997,
+        57.1235883004386
+      ],
+      "size_within_milling_bounds": true,
+      "material_supported_for_milling": true
+    },
+    {
+      "id": "Q05_keeper",
+      "material": "6061-T6",
+      "sorted_bounds_mm": [
+        4.000000000000007,
+        22.0,
+        56.0
+      ],
+      "size_within_milling_bounds": false,
+      "material_supported_for_milling": true
+    },
+    {
+      "id": "Q04_axle",
+      "material": "17-4PH H1025 wrought;certified",
+      "sorted_bounds_mm": [
+        6.3159537882461905,
+        6.3159537882461905,
+        60.0
+      ],
+      "size_within_milling_bounds": false,
+      "material_supported_for_milling": false
+    }
+  ],
+  "bearing_bore": {
+    "required_mm": [
+      19.01,
+      19.021
+    ],
+    "modeled_mm": 19.0155,
+    "SCS_size_band_mm": [
+      18.8885,
+      19.1425
+    ],
+    "oversize_cannot_be_fixed_by_boring": true,
+    "recommended_near_net_bore_diameter_mm": 18.7,
+    "proposed_near_net_diameter_band_mm": [
+      18.573,
+      18.826999999999998
+    ],
+    "near_net_revision_prepared": false
+  },
+  "pivot_quote_pilot": {
+    "nominal_mm": 7.8,
+    "size_band_mm": [
+      7.673,
+      7.927
+    ],
+    "below_finished_min_8mm": true,
+    "position_still_needs_finish_alignment": true
+  },
+  "front_haunch": {
+    "minimum_radius_mm": 3.0,
+    "below_published_minimum_internal_radius": false
+  },
+  "rear_haunch": {
+    "minimum_radius_mm": 6.0
+  },
+  "main_tub_wall": {
+    "height_mm": 58.41620252129866,
+    "thickness_mm": 5,
+    "height_to_thickness": 11.683240504259732,
+    "recommended_thickness_at_one_eighth_height_mm": 7.302025315162332,
+    "plan_internal_radius_mm": 12,
+    "height_divided_by_5_mm": 11.683240504259732
+  },
+  "threads": {
+    "body_gland": "M12x1.5 not in CNC table;do not substituteM12x1.75",
+    "body_cover": "M4x0.7 listed,but blind-depth/major-diameter setup must be corrected for checkout",
+    "drop_pivot": "M5x0.8 listed;matched register and alignment still need finishing"
+  },
+  "spring_seats": "ContouredR3.4 bore,2+/-0.05lip,R0.2rims and internal reverse-side access require DFM redesign or precision-shop process;not accepted by a valid STEP alone",
+  "quote_file_scope": "Current machine review exports still reflect precision-finished geometry except8H7 pivot pilots;not SCS near-net manufacturing instructions."
+}

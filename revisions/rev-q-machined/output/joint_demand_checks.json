@@ -1,0 +1,17 @@
+{
+  "native_sha256": "e47a1902fc0290f00b2aa60d14f2f6601bf66dc371664acbc0ba28fbb81bd93e",
+  "pin_sensitivity": {
+    "radial_N": 242.0350431013084,
+    "cantilever_from_register_face_mm": 7.5,
+    "minimum_shoulder_diameter_mm": 5.975,
+    "K2_gross_von_mises_MPa": 175.9227057214947,
+    "no_strength_claim_without_purchased_pin_material": true
+  },
+  "bearing_housing_average_pressure_MPa": 3.990686593025774,
+  "moving_bush_average_projected_pressure_MPa": 20.25397850220154,
+  "motor_torque_Nm": 1.35,
+  "motor_clamp_wrap_normal_demand_mu02_N": 364.86486486486484,
+  "motor_two_foot_force_from_torque_each_N": 42.1875,
+  "cover_structural_credit": false,
+  "mechanism_joint_capacity_qualified": false
+}
