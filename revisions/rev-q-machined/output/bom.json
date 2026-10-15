@@ -192,7 +192,7 @@
     "pack_price_usd": 5.49,
     "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
     "link_type": "Exact product",
-    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 21.18 N per spring / 1.864 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
+    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 21.12 N per spring / 1.858 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
   },
   {
     "id": "C01",

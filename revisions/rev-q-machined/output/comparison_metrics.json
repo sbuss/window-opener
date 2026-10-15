@@ -1,10 +1,10 @@
 {
-  "native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22",
+  "native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
   "new_custom_pieces": 3,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 1383.9230445027672,
+  "new_custom_mass_g": 1329.3914942699985,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
@@ -20,13 +20,22 @@
   "removed_washers": 8,
   "removed_spacers": 6,
   "baseline_moving_mass_assumed_kg": 1.2,
-  "estimated_moving_mass_change_g": 719.508196318907,
-  "estimated_new_moving_mass_kg": 1.919508196318907,
-  "gravity_moment_change_Nmm": 150.36893535158842,
-  "conditional_spring_torque_Nmm": 1863.9689353515882,
-  "conditional_spring_force_each_N": 21.181465174449865,
+  "estimated_moving_mass_change_g": 664.9766460861383,
+  "estimated_new_moving_mass_kg": 1.8649766460861383,
+  "gravity_moment_change_Nmm": 144.713778897984,
+  "conditional_spring_torque_Nmm": 1858.3137788979839,
+  "conditional_spring_force_each_N": 21.117202032931633,
   "physical_validation": false,
   "delivered_price_usd": null,
+  "q1_to_q2": {
+    "prior_native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22",
+    "prior_body_mass_g": 1085.9896037170201,
+    "new_body_mass_g": 1031.4580534842514,
+    "body_mass_removed_g": 54.53155023276856,
+    "hinge_axis_unchanged": true,
+    "stock_parts_unchanged": true,
+    "scope": "Geometric mass change only; side-wall stiffness/strength not validated."
+  },
   "bench_cover_lift": {
     "samples_mm": [
       0,

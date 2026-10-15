@@ -1,18 +1,58 @@
 {
-  "native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22",
+  "native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64",
   "pass_all": true,
+  "sidewall_paths": [
+    {
+      "station_z_mm": -160,
+      "path": "pivot_to_right_wall",
+      "continuous_material_mm3": 50.800000000000175
+    },
+    {
+      "station_z_mm": -160,
+      "path": "right_wall_to_floor",
+      "continuous_material_mm3": 406.4000000000014
+    },
+    {
+      "station_z_mm": -160,
+      "path": "spring_tab_to_floor",
+      "continuous_material_mm3": 38.100000000000136
+    },
+    {
+      "station_z_mm": -160,
+      "central_opening_clear": true
+    },
+    {
+      "station_z_mm": -48,
+      "path": "pivot_to_right_wall",
+      "continuous_material_mm3": 50.79999999999995
+    },
+    {
+      "station_z_mm": -48,
+      "path": "right_wall_to_floor",
+      "continuous_material_mm3": 406.39999999999964
+    },
+    {
+      "station_z_mm": -48,
+      "path": "spring_tab_to_floor",
+      "continuous_material_mm3": 38.099999999999966
+    },
+    {
+      "station_z_mm": -48,
+      "central_opening_clear": true
+    }
+  ],
   "pivot_seats": [
     {
       "part": "Machined_body",
       "z_mm": -160,
-      "continuous_support_volume_mm3": 138.12267355910643,
+      "continuous_support_volume_mm3": 138.12267355910765,
       "expected_volume_mm3": 138.12267355910646,
       "clear_bore": true
     },
     {
       "part": "Machined_body",
       "z_mm": -48,
-      "continuous_support_volume_mm3": 138.12267355910623,
+      "continuous_support_volume_mm3": 138.12267355910635,
       "expected_volume_mm3": 138.12267355910626,
       "clear_bore": true
     },

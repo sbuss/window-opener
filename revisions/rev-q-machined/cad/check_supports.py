@@ -47,5 +47,19 @@ for name,stations in [('Machined_body',(-160,-48)),('Machined_fixed_bridge',(-16
   aperture=q[name].common(Part.makeCylinder(3.9,3.175,V(18,-54,z))).Volume
   assert abs(support-ring.Volume)<.002 and aperture<.002,(name,z,support,ring.Volume,aperture)
   pivot_seats.append(dict(part=name,z_mm=z,continuous_support_volume_mm3=support,expected_volume_mm3=ring.Volume,clear_bore=True))
-out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,pivot_seats=pivot_seats,feet=checks,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
+# Q2 wall load paths and the removed full-width web, checked in saved CAD.
+wall_paths=[]
+for z in (-160,-48):
+ probes=[('pivot_to_right_wall',Part.makeBox(4,4,3.175,V(26,-64,z))),
+         ('right_wall_to_floor',Part.makeBox(4,32,3.175,V(30,F,z))),
+         ('spring_tab_to_floor',Part.makeBox(3,4,3.175,V(-32,F,z)))]
+ for label,probe in probes:
+  present=body.common(probe).Volume
+  assert abs(present-probe.Volume)<.002,(z,label,present,probe.Volume)
+  wall_paths.append(dict(station_z_mm=z,path=label,continuous_material_mm3=present))
+ opening=Part.makeBox(16,60,7,V(-10,F+2,z))
+ obstruction=body.common(opening).Volume
+ assert obstruction<.002,(z,'middle web not removed',obstruction)
+ wall_paths.append(dict(station_z_mm=z,central_opening_clear=True))
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
 (R/'output/support_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

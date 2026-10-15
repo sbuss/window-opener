@@ -1,0 +1,1 @@
+Preserved Rev Q1 before the side-wall pivot experiment. Native SHA256: a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22. Full matching sources and exports remain at Git tag rev-q1-softened-edges.

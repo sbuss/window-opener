@@ -21,7 +21,10 @@ for p in (R/'output').glob('*.html'):
    embedded=json.JSONDecoder().raw_decode(s[s.index('const D=')+8:])[0]
    assert embedded==json.loads((R/'output/model_data.json').read_text()),n
 old=(R/'output/old_compare.html').read_text()
-assert json.JSONDecoder().raw_decode(old[old.index('const D=')+8:])[0]==json.loads((PR/'revisions/rev-p-value/output/model_data.json').read_text())
+expected_old=json.loads((R/'reference/q1_model_data.json').read_text())
+next(q for q in expected_old['parts'] if q['name']=='Q_body_cutaway').update(json.loads((R/'reference/q1_cutaway.json').read_text()))
+assert json.JSONDecoder().raw_decode(old[old.index('const D=')+8:])[0]==expected_old
+assert hashlib.sha256((R/'reference/q1.FCStd').read_bytes()).hexdigest()=='a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22'
 rows=json.loads((R/'output/bom.json').read_text());ids={r['id']:r for r in rows}
 assert len(ids)==len(rows)==64 and all(r['url'].startswith('https://') for r in rows)
 for n,num in [('F12',4),('F20',2),('F30',10),('F32',8),('F40',4),('Q01_body',1),('Q02_cover',1),('Q03_bridge',1)]:assert ids[n]['quantity']==num

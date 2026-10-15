@@ -5,7 +5,7 @@ from urllib.parse import urlsplit,unquote
 import mimetypes
 R=Path(__file__).resolve().parent
 allowed={}
-for folder in ('output','cad','machining'):
+for folder in ('output','cad','machining','reference'):
  for p in (R/folder).iterdir():
   if p.suffix in ('.html','.json','.png','.step','.FCStd','.zip','.md','.csv'):allowed['/'+folder+'/'+p.name]=p
 for n in ('README.md','PARTS_CHANGES.md','PARTS_LIST.md','MANUFACTURING.md'):allowed['/'+n]=R/n

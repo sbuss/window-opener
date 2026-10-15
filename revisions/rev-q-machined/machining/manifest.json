@@ -7,12 +7,12 @@
       "quote_step": "Q01_body.step",
       "finished_reference": "Q01_body_finished_reference.step",
       "dimensions_mm": [
-        80.29568801169576,
+        80.29568801169577,
         84.00000000000004,
         245.29568801169574
       ],
-      "volume_mm3": 402234.1318293533,
-      "mass_g": 1086.032155939254,
+      "volume_mm3": 382037.26137785654,
+      "mass_g": 1031.5006057202127,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     },

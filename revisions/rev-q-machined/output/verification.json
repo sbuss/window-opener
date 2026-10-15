@@ -13,13 +13,13 @@
     "step_solids": 763,
     "centroid_error_mm": 1.5287848412290425e-05,
     "maximum_individual_volume_relative_error": 4.396723937387853e-06,
-    "volume_relative_error": 3.212437802416236e-07
+    "volume_relative_error": 3.2275619805487883e-07
   },
   "machining_files": [
     {
       "id": "Q01_body",
       "valid_single_solids": true,
-      "pilot_stock_volume_mm3": 15.75992797903018,
+      "pilot_stock_volume_mm3": 15.759929666703101,
       "bounds_mm": [
         80.29568801169576,
         83.99999999991005,
@@ -51,5 +51,5 @@
   "sampled_clearance_pass": true,
   "manufacturing_release": false,
   "physical_validation": false,
-  "native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22"
+  "native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64"
 }

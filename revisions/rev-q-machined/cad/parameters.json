@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q1 \u2014 softly rounded machined housing",
+  "revision": "Q2 \u2014 integral side-wall pivot supports",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,

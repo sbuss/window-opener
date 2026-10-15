@@ -1,5 +1,17 @@
 # Model milestones
 
+## Rev Q2 integral side-wall pivots — 2026-10-14
+
+Branch: `codex/sidewall-pivots-q2`; milestone tag: `rev-q2-sidewall-pivots`. Preserves Q1 at `rev-q1-softened-edges`; the working tree was clean before regeneration. A byte-identical Q1 native file and physical mesh snapshot are also retained in `revisions/rev-q-machined/reference/` for direct comparison.
+
+Both broad internal moving uprights are removed. Short pivot/stop ears attach to the right side wall through radiused roots; separate low left-side tabs retain the spring-anchor adjustment slots, now with closed upper ends. The wall provides the load path to the floor. Pivot axis, fixed bridge, spring endpoint positions, bushings, motor and bearing mounts and purchased-part quantities remain unchanged. Q1's exterior edge radii are retained. Body mass drops54.5g (1086.0→1031.5g); total custom aluminum is1.329kg. No stiffness, fatigue, CNC-cost reduction or load rating is inferred from the mass reduction.
+
+Regenerated native FreeCAD, assembly STEP and six part STEP files, manufacturing manifest/review ZIP, BOM/documents, meshes and synchronized Q1/Q2 viewer. The viewer adds a Housing only control and starts in virtual section. Both versions' virtual cuts remove the near-wall skin while keeping their real spring tabs visible. This display operation does not modify either native model. Native Q2 SHA256: `801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64`.
+
+Validation:105 valid components,763 assembly STEP solids,1,129 changed-interface checks, nine release/spring poses,27 combined site poses and1,001 straight-linkage samples pass. Six motor/bearing seats, two schematic clamp faces and four pivot lands remain supported. Added material-continuity probes verify each pivot-to-wall, wall-to-floor and spring-tab-to-floor path, plus removal of the central web. All six part exports return valid single solids; export matching, pilot-stock volume, bench cover lift, pivot withdrawal, root export integrity, linked BOM/archive and embedded mesh checks pass. Browser cutaway, housing-only and motion controls inspected. Digital continuity is not a structural calculation or physical test.
+
+Unresolved physical inputs and release gates remain: stock clamp replacement/dimensions/grip, old housing/site measurements and travel, estimated5lbf operating effort, pivot retention, bushing fits, spring curve/preload, local side-wall and ear bending/fatigue, supplier cutter reach/workholding/finishing acceptance, cable/tool access, environmental performance and protected controls. No purchase, supplier upload, manufacturing release or remote push.
+
 ## Rev Q1 softened exterior edges — 2026-10-14
 
 Branch: `codex/softened-edges-q1`; milestone tag: `rev-q1-softened-edges`. Prior Q is preserved at `rev-q-machined-study`; the working tree was clean before regeneration. Adds R2 mm to the moving body's outside bottom perimeter, R0.5 mm to the cover's exposed upper perimeter, and R1 mm to the fixed bridge slab's upper/lower perimeter. Internal wall-to-floor junctions, cover underside and mounting seats remain flat. Purchased parts and quantities are unchanged. Custom-part mass is now1.384kg.

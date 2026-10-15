@@ -9,7 +9,7 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q1 — softly rounded machined housing',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q2 — integral side-wall pivot supports',status='Comparative machining study; NOT a fabrication release',body_floor_mm=8,body_wall_mm=8,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['baseline_P_preload_reference_Nmm']=P['target_preload_total_Nmm']
 P['preload_note']='Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.'
 CY=P['roller_center_y_mm'];F=CY-27;S=V(18,-54,0);T=3.175
@@ -73,29 +73,31 @@ for z,h in [(-88,10),(-24,3),(24,3)]:
   body=body.cut(cyl(2.4,40,(x,F-9,z),(0,1,0)))
   cb=2 if z==-88 else 3
   body=body.cut(cyl(4,cb,(x,F-8,z),(0,1,0)))
-# Clean integral ribs: no tabs, captured nuts, base screws or lamination joints.
+# Compact side-wall supports replace the two full-width internal uprights.
 helpers=ast.parse((OLD/'cad/build_fabrication.py').read_text())
 exec(compile(ast.Module(body=[n for n in helpers.body if isinstance(n,ast.FunctionDef) and n.name=='arcslot'],type_ignores=[]),'<arcslot>','exec'))
 STOP=S+V(4,-17,0)
 for z in (-160,-48):
- face=poly([(-33,F),(28,F),(28,F+72),(23,F+76),(13,F+76),(8,F+72),(8,F+57),(-12,F+57),(-12,F+43),(-19,F+43),(-19,-94),(-33,-94)])
- sh=face.extrude(V(0,0,T));sh=sh.makeFillet(2,[e for e in sh.Edges if e.BoundBox.ZLength>T-.001]);sh.translate(V(0,0,z))
- # Reinforce the lower web to7mm, preserving thin local bushing/anchor datums.
- low=Part.makeBox(47,38,7,V(-19,F,z));sh=sh.fuse(low)
- for x,y,rad in [(18,-54,4),(0,CY,14)]:sh=sh.cut(cyl(rad,9,(x,y,z-1)))
- adjust=rounded(-28.25,-109.25,4.5,16.5,2.25).extrude(V(0,0,9));adjust.translate(V(0,0,z-1));sh=sh.cut(adjust)
+ # The short right-wall ear carries the existing pivot and release-stop slot.
+ # It ends at y=-84, well above the floor; its load reaches the floor via the wall.
+ sh=poly([(8,-84),(28,-84),(28,F+72),(23,F+76),(13,F+76),(8,F+72)]).extrude(V(0,0,T))
+ sh=sh.makeFillet(2,[e for e in sh.Edges if e.BoundBox.ZLength>T-.001]);sh.translate(V(0,0,z))
+ sh=sh.cut(cyl(4,9,(18,-54,z-1)))
  arc=arcslot(18,-54,math.hypot(4,17),math.atan2(-17,4)-math.radians(8),math.atan2(-17,4),6.5).extrude(V(0,0,9));arc.translate(V(0,0,z-1));sh=sh.cut(arc)
  body=body.fuse(sh)
- # Tool radii at web/wall intersections; eliminate the former1mm side crevice.
- for left,rad,xx,yy in [(True,5,-33,-94),(False,12,16,-58)]:
+ # Independent low left-wall tab retains the adjustable spring anchor.
+ tab=poly([(-33,F-1),(-19,F-1),(-19,-90),(-33,-90)]).extrude(V(0,0,T))
+ tab=tab.makeFillet(2,[e for e in tab.Edges if e.BoundBox.ZLength>T-.001]);tab.translate(V(0,0,z))
+ adjust=rounded(-28.25,-109.25,4.5,16.5,2.25).extrude(V(0,0,9));adjust.translate(V(0,0,z-1));tab=tab.cut(adjust)
+ body=body.fuse(tab)
+ # Radiused roots spread the pivot into the wall and spring load into wall/floor.
+ for left,rad,xx,yy,ybase in [(True,5,-33,-94,F),(False,12,16,-58,-84)]:
   for front in (False,True):
    facez=z+T if front else z;zz=facez if front else facez-rad
-   fil=Part.makeBox(rad,yy-F,rad,V(xx,F,zz))
+   fil=Part.makeBox(rad,yy-ybase,rad,V(xx,ybase,zz))
    ccx=xx+rad if left else xx;ccz=facez+rad if front else facez-rad
-   fil=fil.cut(cyl(rad,yy-F+2,(ccx,F-1,ccz),(0,1,0)))
-   # Stock spring-anchor hardware seats on the original thin web face.
-   if left:
-    fil=fil.cut(cyl(5.6,rad+2,(-26,-102,zz-1)))
+   fil=fil.cut(cyl(rad,yy-ybase+2,(ccx,ybase-1,ccz),(0,1,0)))
+   if left:fil=fil.cut(cyl(5.6,rad+2,(-26,-102,zz-1)))
    body=body.fuse(fil)
 # Re-cut the moving joint reliefs through the new root radii, preserving the
 # original3.175mm bearing/stop web. Fillets must not fill a functional opening.
@@ -166,7 +168,7 @@ custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cove
 manifest=[]
 for n,sh,role,moving,sku in custom:
  assert len(sh.Solids)==1,(n,len(sh.Solids))
- add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'6061 machining study. Nominal geometry; supplier preflight, tooling and physical fit not released.')
+ add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'6061 side-wall pivot study. Compact wall ears carry pivot/stop loads; separate low tabs carry spring anchors. Supplier preflight, tooling and physical fit not released.')
  quote=sh.copy()
  stations=(-160,-48) if sku=='Q01_body' else ((-166,-54) if sku=='Q03_bridge' else ())
  for z in stations:
@@ -210,7 +212,7 @@ Part.export([q['ob'] for q in items if q['group']!='glazing'],str(R/'cad/transom
 def mesh(sh):
  m=MeshPart.meshFromShape(Shape=sh,LinearDeflection=.4,AngularDeflection=.3,Relative=False);v,f=m.Topology;return dict(vertices=[[round(c,4) for c in p] for p in v],faces=[list(t) for t in f])
 parts=[{k:q[k] for k in ('name','group','spring_moving','color','sku','note','opacity')}|mesh(q['base']) for q in items if q['group']!='dynamic']
-section=body.cut(Part.makeBox(32,120,260,V(-42,F+1,-195)))
+section=body.cut(Part.makeBox(9,120,260,V(-42,F+1,-195)))
 parts.append(dict(name='Q_body_cutaway',group='follower',spring_moving=True,color=[.72,.75,.76],sku='DISPLAY ONLY',note='Virtual near-wall section, not a separate physical part.',opacity=1,**mesh(section)))
 (R/'output/model_data.json').write_text(json.dumps(dict(parameters=P,parts=parts),separators=(',',':')))
 (R/'cad/parameters.json').write_text(json.dumps(P,indent=2)+'\n')

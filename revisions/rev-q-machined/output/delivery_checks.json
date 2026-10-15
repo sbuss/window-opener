@@ -2,11 +2,11 @@
   "scope": "Local delivery integrity. Not online stock/price verification or manufacturing acceptance.",
   "pass_all": true,
   "html_scripts_checked": 4,
-  "local_links_checked": 28,
+  "local_links_checked": 27,
   "bom_rows": 64,
   "viewer_mesh_matches": true,
   "archive_matches": true,
   "prior_models_preserved": true,
-  "native_sha256": "a23ee38a0fb1a76d14e03ea9593a9b92d4979034faa6e2232dff64cf958a7c22",
+  "native_sha256": "801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64",
   "manufacturing_release": false
 }
