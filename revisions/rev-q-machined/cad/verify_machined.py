@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Machined_','Q_','Extension_anchor_-166_'))
+custom=lambda q:q['name'].startswith(('Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -32,6 +32,11 @@ for i,a in enumerate(rigid):
  for b in rigid[i+1:]:
   if not(custom(a) or custom(b)):continue
   pair=a['name']+' '+b['name']
+  # Existing coaxial grip/thread engagements retained at the moved station.
+  if a['name'].startswith('Internal_') and b['name'].startswith('Internal_'):continue
+  if 'Motor_clamp' in pair and 'GM37_motor_envelope' in pair:continue
+  if 'GM37_output_shaft' in pair and 'Flexible_' in pair:continue
+  if 'Stock_6mm' in pair and any(x in pair for x in ('Flexible_','Bearing_post','Shaft_collar','HD_Nub')):continue
   if 'Q_clamp_bolt_' in pair and 'Direct_pipe_clamp_' in pair:continue
   if 'Q_drive_M4_' in pair and ('Motor_clamp_' in pair or 'Bearing_post_' in pair):continue
   # M4 threaded bodies modeled at major diameter; intended contact, not interference.
@@ -51,7 +56,7 @@ for t in range(9):
   aa=V(*P['spring_fixed_xy_mm'],z+off);bb=V(*P['spring_moving_xy_mm'],z+off);bb=S+A.Rotation(V(0,0,1),t).multVec(bb-S)
   sh=spring_shape(tuple(aa),tuple(bb),True)
   for q in rigid:
-   if z==-166 and q['name']=='GM37_motor_envelope':motor_clearance.append(sh.distToShape(at(q,t))[0])
+   if z==P['hinge_stations_z_mm'][0] and q['name']=='GM37_motor_envelope':motor_clearance.append(sh.distToShape(at(q,t))[0])
    v=ov(sh,at(q,t))
    if v>.05:spring.append(dict(angle=t,spring=z,part=q['name'],volume_mm3=round(v,5)))
 report['rear_spring_motor_clearance_mm']=min(motor_clearance)

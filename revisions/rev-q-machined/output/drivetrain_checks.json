@@ -1,0 +1,59 @@
+{
+  "native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
+  "pass_geometry": true,
+  "contacts": [
+    {
+      "a": "Flexible_6_to_6_coupler",
+      "b": "Rear_inner_race_spacer",
+      "z_mm": -29.5,
+      "annular_contact_area_mm2": [
+        15.425942058844935,
+        21.040816797417623
+      ]
+    },
+    {
+      "a": "Rear_inner_race_spacer",
+      "b": "Bearing_post_m24",
+      "z_mm": -27.5,
+      "annular_contact_area_mm2": [
+        21.040816797417623,
+        19.093029352191937
+      ]
+    },
+    {
+      "a": "Bearing_post_24",
+      "b": "Shaft_collar_front",
+      "z_mm": 27.5,
+      "annular_contact_area_mm2": [
+        19.093029352191976,
+        16.491189486043282
+      ]
+    }
+  ],
+  "motor_shaft_insertion_mm": 12.499999911589889,
+  "wheel_shaft_insertion_mm": 11.00000008841015,
+  "shaft_end_gap_mm": 1.5,
+  "front_shaft_tip_reserve_mm": 2.4999969958386927,
+  "modeled_solid_reduction": 2,
+  "retention": "Coupling wheel-side hub -> rear2mm spacer -> rear inner race, opposed by front collar -> reversed front inner race. Light axial location only. Assemble without bearing/flexure preload; allow free rotation and measured endplay. No axial holding-force rating established.",
+  "floor_screen": {
+    "load_N": 150.0,
+    "span_mm": 61.0,
+    "effective_strip_width_mm": 20.0,
+    "thickness_mm": 5.0,
+    "E_MPa_assumed": 69000.0,
+    "bending_stress_MPa": 27.450000000000003,
+    "deflection_mm": 0.04934369565217391,
+    "scope": "Simple elastic strip approximation, ignores holes/roots/local contact and does not qualify fatigue or mounting-ear strength."
+  },
+  "shaft_screen": {
+    "bearing_span_mm": 48.0,
+    "load_N": 150.0,
+    "conservative_diameter_mm": 5.0,
+    "E_MPa_assumed": 190000.0,
+    "bending_stress_MPa": 146.67719555349075,
+    "deflection_mm": 0.059288466413200465,
+    "scope": "Conditional bending only; alloy/strength, torsion, fatigue, bearing capacities and real load are unverified. Not a150N load rating."
+  },
+  "physical_validation": false
+}

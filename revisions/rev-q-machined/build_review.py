@@ -3,13 +3,15 @@ from pathlib import Path
 import ast,json,re,itertools
 import numpy as np
 R=Path(__file__).resolve().parent;PR=R.parents[1]
-a=json.loads((R/'reference/q2_model_data.json').read_text());b=json.loads((R/'output/model_data.json').read_text())
+a=json.loads((R/'reference/q3_model_data.json').read_text());b=json.loads((R/'output/model_data.json').read_text())
 template=(PR/'revisions/rev-f-direct/viewer_template.html').read_text()
 tree=ast.parse((PR/'revisions/rev-p-value/build_review.py').read_text())
 exec(compile(ast.Module(body=[n for n in tree.body if isinstance(n,ast.FunctionDef) and n.name=='viewer'],type_ignores=[]),'<inherited viewer>','exec'))
 def page(d,isnew,compact):
  t=viewer(d,isnew,compact)
  t=t.replace("P.revision.startsWith('P')","(P.revision.startsWith('P')||P.revision.startsWith('Q'))")
+ # Stable component IDs retain the old station number; map them to the current datum.
+ t=t.replace("let z=+m.name.split('_').pop(),i=P.hinge_stations_z_mm.indexOf(z),off=", "let id=+m.name.split('_').pop(),i=id===-166?0:1,z=P.hinge_stations_z_mm[i],off=")
  # One switch hides cosmetic/structural skins for a deliberately labeled virtual cutaway.
  t=t.replace("m.name.startsWith('Enclosure_')||m.name==='Custom_fixed_backbone'","m.name.startsWith('Enclosure_')||m.name==='Custom_fixed_backbone'||m.name==='Machined_cover'||m.name.startsWith('Q_cover_M4_')")
  t=t.replace("P.revision.startsWith('O')||P.revision.startsWith('P')","P.revision.startsWith('O')||P.revision.startsWith('P')||P.revision.startsWith('Q')")
@@ -17,14 +19,14 @@ def page(d,isnew,compact):
  t=t.replace('function visible(m){',"let housingOnly=false;function visible(m){if(housingOnly&&!['Machined_body','Q_body_cutaway'].includes(m.name))return false;")
  t=t.replace("if(m.kind==='controls'){", "if(m.kind==='controls'){housingOnly=!!m.detail;")
  t=t.replace('Rev P springs follow','Springs follow')
- t=t.replace('Transom · Simple spring mount','Transom · '+('Rev Q3 machined housing' if isnew else 'Rev P3 flat-panel housing'))
+ t=t.replace('Transom · Simple spring mount','Transom · '+('Rev Q4 machined housing' if isnew else 'Rev P3 flat-panel housing'))
  if isnew:
   t=t.replace('Custom-cut carriage.','Machined structural housing.')
-  t=t.replace('Rev P3 · Supplier audit / fabrication hold','Rev Q3 · Machining study / not released')
+  t=t.replace('Rev P3 · Supplier audit / fabrication hold','Rev Q4 · Machining study / not released')
   start='Motor boss and D-flat now match the manufacturer drawing.'
   end='Clamp fit and physical testing remain required.'
   st=t.find(start);en=t.find(end,st)
-  if st>=0 and en>=0:t=t[:st]+'Rear spring moved toward the wheel; housing shortened12 mm. Compact pivot supports join the right wall; separate low tabs carry the spring anchors on the left. The broad internal uprights have been removed. Stock motor and bearing mounts are retained. One fixed bridge reacts those loads into stock pipe clamps. Four screws retain the stepped cover. Cover OFF also sections the near wall for visibility; it is not an assembly-removal animation. The existing clamp selection, pivot retention and protected controls remain unresolved.'+t[en+len(end):]
+  if st>=0 and en>=0:t=t[:st]+'Motor/coupling and rear pivot moved14.5mm toward the wheel; stock80mm shaft replaces100mm, one shaft collar removed. Enclosure narrowed6mm; floor and side walls5mm. Compact pivot supports join the right wall; separate low tabs carry the spring anchors on the left. The broad internal uprights have been removed. Stock motor and bearing mounts are retained. One fixed bridge reacts those loads into stock pipe clamps. Four screws retain the stepped cover. Cover OFF also sections the near wall for visibility; it is not an assembly-removal animation. The existing clamp selection, pivot retention and protected controls remain unresolved.'+t[en+len(end):]
   t=t.replace('transom_value_rev_p','transom_machined_rev_q')
  else:
   t=t.replace('Rev O · Preserved enclosure','Rev P3 · Preserved flat-panel baseline').replace('Preserved stock-parts carriage.','Preserved flat-panel housing.').replace('Original Rev O model, preserved unchanged.','Audited Rev P3 model, preserved unchanged.')
@@ -32,21 +34,21 @@ def page(d,isnew,compact):
  t=t.replace('<a href="cut_layout.png">Cut layout</a>','<a href="../machining/manifest.json">Machined parts</a>')
  t=t.replace('Cover / roof on','Cover on / OFF = section')
  return t
-oldpage=page(a,True,True).replace('Rev Q3','Rev Q2')
-oldpage=oldpage.replace('../cad/transom_machined_rev_q.FCStd','../reference/q2.FCStd').replace('New FreeCAD model','Preserved Q2 FreeCAD model')
+oldpage=page(a,True,True).replace('Rev Q4','Rev Q3')
+oldpage=oldpage.replace('../cad/transom_machined_rev_q.FCStd','../reference/q3.FCStd').replace('New FreeCAD model','Preserved Q3 FreeCAD model')
 oldpage=oldpage.replace('<a href="../cad/transom_machined_rev_q.step">STEP</a>','').replace('<a href="../machining/manifest.json">Machined parts</a>','').replace('<a href="verification.json">Checks</a>','')
 (R/'output/old_compare.html').write_text(oldpage);(R/'output/new_compare.html').write_text(page(b,True,True));(R/'output/motion_review.html').write_text(page(b,True,False))
 t=(PR/'revisions/rev-p-value/output/comparison.html').read_text()
-t=t.replace('Rev O vs Rev P','Rev Q2 vs Rev Q3').replace('Rev O → Rev P · value-engineered mechanism','Rear spring forward → shorter housing')
-t=t.replace('Rev O / preserved torsion-spring mechanism','Rev Q2 / 242 mm housing').replace('Rev P / extension springs + shorter pivots','Rev Q3 / 230 mm housing')
-t=t.replace('Preserved Rev O enclosure','Preserved Rev Q2 enclosure').replace('New custom-cut model','Machined Rev Q3 model')
+t=t.replace('Rev O vs Rev P','Rev Q3 vs Rev Q4').replace('Rev O → Rev P · value-engineered mechanism','Shorter drivetrain · lighter enclosure')
+t=t.replace('Rev O / preserved torsion-spring mechanism','Rev Q3 / 230 × 77 mm housing').replace('Rev P / extension springs + shorter pivots','Rev Q4 / 215.5 × 71 mm housing')
+t=t.replace('Preserved Rev O enclosure','Preserved Rev Q3 enclosure').replace('New custom-cut model','Machined Rev Q4 model')
 t=t.replace('Cover / roof on','Cover on / OFF = section')
 st=t.index('<footer>');en=t.index('<script>',st)
-t=t[:st]+'''<footer><p>Same scale and unchanged hinge axis. Q3 moves the rear spring 25.2 mm toward the wheel and shortens the housing by 12 mm (242 → 230 mm). Side-wall pivots and purchased drivetrain mounts stay in place; the rear spring uses the same anchor hardware layout as the front. Cover OFF shows a virtual section of the near wall. Stock clamp, pivot retention, spring calibration and controls remain open; this is a machining comparison, not an order release.</p><p><a href="motion_review.html">Inspect Q3</a> · <a href="../README.md">Design and cost comparison</a> · <a href="../machining/manifest.json">Three machined parts</a> · <a href="../cad/transom_machined_rev_q.FCStd">FreeCAD</a> · <a href="../cad/transom_machined_rev_q.step">Assembly STEP</a> · <a href="parts_list.html">Parts list</a> · <a href="../machining/rev-q-machining-review.zip">Machining review ZIP</a> · <a href="verification.json">Checks</a></p></footer>'''+t[en:]
+t=t[:st]+'''<footer><p>Same scale. Q4 moves the motor/coupling 14.5 mm toward the wheel, uses a stock 80 mm shaft and removes one shaft collar. The 25 mm flexible coupling also locates the rear shaft through the existing spacer; both wheel bearings remain. Body length: 230 → 215.5 mm; width: 77 → 71 mm; floor/sidewalls: 8 → 5 mm. Pipe clamps stay clear of the old swivel. Cover OFF shows a virtual section. Physical fit, clamp selection, retention and protected controls remain open; not an order release.</p><p><a href="motion_review.html">Inspect Q4</a> · <a href="../README.md">Design and cost comparison</a> · <a href="../machining/manifest.json">Three machined parts</a> · <a href="../cad/transom_machined_rev_q.FCStd">FreeCAD</a> · <a href="../cad/transom_machined_rev_q.step">Assembly STEP</a> · <a href="parts_list.html">Parts list</a> · <a href="../machining/rev-q-machining-review.zip">Machining review ZIP</a> · <a href="verification.json">Checks</a></p></footer>'''+t[en:]
 t=t.replace('id="cover" type="checkbox" checked','id="cover" type="checkbox"')
 t=t.replace('<footer>', '<label style="display:block;margin:0 28px 12px;font:14px system-ui"><input id="detail" type="checkbox"> Housing only — inspect pivot supports</label><footer>',1)
 t=t.replace("cover:document.getElementById('cover').checked", "cover:document.getElementById('cover').checked,detail:document.getElementById('detail').checked")
 t=t.replace("['crank','release','site','cover'].forEach", "['crank','release','site','cover','detail'].forEach")
 t=t.replace('</script></html>',"frames.forEach(f=>f.addEventListener('load',control));control();</script></html>")
 (R/'output/comparison.html').write_text(t)
-print('Built Q2/Q3 side-wall comparison')
+print('Built Q3/Q4 compact drivetrain comparison')

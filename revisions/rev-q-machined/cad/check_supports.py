@@ -22,9 +22,9 @@ def area_at(shape,seat,y):
   if type(face.Surface).__name__!='Plane' or abs(face.normalAt(0,0).y)<.999 or abs(face.CenterOfMass.y-y)>.002:continue
   s=face.copy();s.translate(V(0,y-face.CenterOfMass.y,0));area+=s.common(seat).Area
  return area
-for z in (-88,-24,24):
- target=q['Motor_clamp_88'] if z==-88 else q['Bearing_post_'+str(z).replace('-','m')]
- height=10 if z==-88 else 3;grip=6 if z==-88 else 5
+for z in (-73.5,-24,24):
+ target=q['Motor_clamp_88'] if z==-73.5 else q['Bearing_post_'+str(z).replace('-','m')]
+ height=10 if z==-73.5 else 3;grip=4 if z==-73.5 else 5
  for x in (-16,16):
   y=F+height;seat=annulus(x,y,z,2.4,3)
   footarea=area_at(target,seat,y);basearea=area_at(body,seat,y)
@@ -40,7 +40,7 @@ for z in (-145,-40):
  assert ca>75 and ba>75,(z,ca,ba)
  clamps.append(dict(z_mm=z,schematic_clamp_contact_area_mm2=ca,bridge_contact_area_mm2=ba))
 pivot_seats=[]
-for name,stations in [('Machined_body',(-160,-48)),('Machined_fixed_bridge',(-166,-54))]:
+for name,stations in [('Machined_body',(-145.5,-48)),('Machined_fixed_bridge',(-151.5,-54))]:
  for z in stations:
   ring=Part.makeCylinder(5.5,3.175,V(18,-54,z)).cut(Part.makeCylinder(4.05,3.175,V(18,-54,z)))
   support=q[name].common(ring).Volume
@@ -49,9 +49,9 @@ for name,stations in [('Machined_body',(-160,-48)),('Machined_fixed_bridge',(-16
   pivot_seats.append(dict(part=name,z_mm=z,continuous_support_volume_mm3=support,expected_volume_mm3=ring.Volume,clear_bore=True))
 # Q2 wall load paths and the removed full-width web, checked in saved CAD.
 wall_paths=[]
-for z in (-160,-48):
+for z in (-145.5,-48):
  probes=[('pivot_to_right_wall',Part.makeBox(4,4,3.175,V(26,-64,z))),
-         ('right_wall_to_floor',Part.makeBox(4,32,3.175,V(30,F,z))),
+         ('right_wall_to_floor',Part.makeBox(3,32,3.175,V(29,F,z))),
          ('spring_tab_to_floor',Part.makeBox(3,4,3.175,V(-32,F,z)))]
  for label,probe in probes:
   present=body.common(probe).Volume

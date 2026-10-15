@@ -20,14 +20,25 @@ for p in (R/'output').glob('*.html'):
   if p.name==n:
    embedded=json.JSONDecoder().raw_decode(s[s.index('const D=')+8:])[0]
    assert embedded==json.loads((R/'output/model_data.json').read_text()),n
+# Exercise actual shipped spring transform, including the relocated rear station.
+# Syntax/mesh equality alone missed a legacy component-name to station-index mismatch.
+for filename,datafile in [('old_compare.html','reference/q3_model_data.json'),('new_compare.html','output/model_data.json')]:
+ htmltext=(R/'output'/filename).read_text();start=htmltext.index('function spring(');brace=htmltext.index('{',start);depth=1;end=brace+1
+ while depth:
+  depth+=(htmltext[end]=='{')-(htmltext[end]=='}');end+=1
+ fn=htmltext[start:end];data=json.loads((R/datafile).read_text());springs=[p for p in data['parts'] if p['group']=='spring']
+ code='const P='+json.dumps(data['parameters'])+';const springs='+json.dumps(springs)+';let release=0;const el=()=>({value:release});'+fn+";for(release=0;release<=8;release++){for(const m of springs){for(const p of m.vertices){const q=spring(p,m);if(!q.every(Number.isFinite))throw Error('Nonfinite spring '+m.name);if(release===0&&q.some((v,i)=>Math.abs(v-p[i])>1e-6))throw Error('Nominal spring moved');}}}"
+ with tempfile.NamedTemporaryFile(suffix='.js',mode='w',delete=False) as f:f.write(code)
+ subprocess.run(['/Users/sbuss/.nvm/versions/node/v22.21.1/bin/node',f.name],check=True,capture_output=True)
+report['both_springs_animate_finitely_at_nine_poses']=True
 old=(R/'output/old_compare.html').read_text()
-expected_old=json.loads((R/'reference/q2_model_data.json').read_text())
+expected_old=json.loads((R/'reference/q3_model_data.json').read_text())
 assert json.JSONDecoder().raw_decode(old[old.index('const D=')+8:])[0]==expected_old
-assert hashlib.sha256((R/'reference/q2.FCStd').read_bytes()).hexdigest()=='801d5f53a84b8a3ea1005f0142dae6000614ddbdca39abe4e92f430637175e64'
+assert hashlib.sha256((R/'reference/q3.FCStd').read_bytes()).hexdigest()=='f686c68624b42d858dbb75fcf719abcbc80c67e46c8560e7a8b5333c673d4718'
 rows=json.loads((R/'output/bom.json').read_text());ids={r['id']:r for r in rows}
 assert len(ids)==len(rows)==62 and all(r['url'].startswith('https://') for r in rows)
-for n,num in [('F12',4),('F20',2),('F30',10),('F32',8),('F40',4),('V02',2),('V03',2),('B20',2),('B30',2),('Q01_body',1),('Q02_cover',1),('Q03_bridge',1)]:assert ids[n]['quantity']==num
-assert not {'D09','D10','F16','F18','F25','F31','V01','B25'}&ids.keys()
+for n,num in [('F12',4),('F18',2),('D08',1),('P02',1),('F30',10),('F32',8),('F40',4),('V02',2),('V03',2),('B20',2),('B30',2),('Q01_body',1),('Q02_cover',1),('Q03_bridge',1)]:assert ids[n]['quantity']==num
+assert not {'D09','D10','F16','F20','F25','F31','V01','B25'}&ids.keys()
 with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip') as z:
  expected={'Q01_body.step','Q02_cover.step','Q03_bridge.step','manifest.json','READ_BEFORE_QUOTING.md'}
  assert set(z.namelist())==expected
@@ -35,6 +46,9 @@ with zipfile.ZipFile(R/'machining/rev-q-machining-review.zip') as z:
   p=R/'MANUFACTURING.md' if n=='READ_BEFORE_QUOTING.md' else R/'machining'/n
   assert z.read(n)==p.read_bytes(),n
 v=json.loads((R/'output/verification.json').read_text());s=json.loads((R/'output/support_checks.json').read_text());m=json.loads((R/'output/comparison_metrics.json').read_text())
+drive=json.loads((R/'output/drivetrain_checks.json').read_text())
+assert drive['pass_geometry'] and drive['native_sha256']==v['native_sha256']
+assert ids['D06']['sku']=='2101-0006-0080' and ids['F18']['sku']=='2800-0004-0018'
 assert s['native_sha256']==m['native_sha256']==v['native_sha256']
 assert v['sampled_clearance_pass'] and s['pass_all'] and m['bench_cover_lift']['pass_sampled'] and m['pivot_withdrawal']['pass_sampled']
 assert hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()==v['native_sha256']

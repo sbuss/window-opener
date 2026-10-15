@@ -1,5 +1,19 @@
 # Model milestones
 
+## Rev Q4 compact drivetrain / lighter enclosure — 2026-10-14
+
+Branch: `codex/compact-drivetrain-q4`; milestone tag: `rev-q4-compact-drivetrain`. Q3 remains at `rev-q3-compact-rear-spring`, with a byte-identical native and mesh snapshot in `revisions/rev-q-machined/reference/`. Git was clean before regeneration; native GUI/recovery files were not deleted.
+
+The motor, coupling and motor mounting pedestals move14.5mm toward the wheel. A purchased80mm shaft replaces100mm. The retained25mm flexible coupling's wheel-side hub provides rear axial location through the existing2mm spacer; the rear clamping collar and its included screw are removed. Rotating the front bearing block180° about vertical exposes its inner ring directly to the remaining front collar, permitting the spacer relocation. Both radial wheel bearings retain48mm spacing. The modeled shaft insertions stay12.5/11mm, shaft-end gap1.5mm, and front collar has2.5mm shaft-tip reserve. This geometry does not establish axial grip or torque capacity.
+
+The rear pivot/spring station moves forward14.5mm; the two housing clamps stay in place to avoid the original swivel bosses. Bridge socket relief and an R2 moving-ear relief clear the rear clamp bolt. Nominal body length230→215.5mm and width77→71mm; floor and side walls8→5mm, with8mm nominal end walls. Mounting supports, bushing lands and local load paths remain. Cover apertures, screw locations, withdrawal openings and all matching exports follow the new geometry. Motor screws change from M4×20 to M4×18; bearing screws retain4mm nominal engagement. Custom finished aluminum1.267→0.868kg:398.7g /31.5% less. Smaller stock envelope and finished volume are not a supplier quote. Verified shaft/collar subset saving is$4.99 before tax/freight; screw-pack difference and CNC cost remain excluded.
+
+Saved native FreeCAD, matching assembly STEP, six single-part STEP files, machining manifest/review ZIP,62-row linked BOM/CSV, selection evidence, source parameters/generators and synchronized Q3/Q4 comparison. Native Q4 SHA256: `73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb`.
+
+Validation:105 native components /762 assembly STEP solids,2,881 changed-interface checks, nine release/spring poses,27 combined site poses and1,001 linkage samples pass. Six drivetrain mounting seats, two schematic clamp faces, four pivot lands and sidewall continuity probes pass. New checks confirm three bearing-inner-ring contact interfaces, coupling insertions/end gap and floor thickness. A conditional150N floor-strip screen gives27.45MPa /0.049mm under its stated assumptions; it is not FEA or a mechanism load rating. The shaft-strength screen is also conditional and does not qualify its unknown alloy, fatigue or combined load. Six part STEP round trips, pilot stock, bench cover lift, pin withdrawal, repository export integrity, BOM/archive/mesh consistency pass. Both shipped viewer spring transforms are tested at nine release angles; this caught and fixed a legacy station-ID mismatch. Browser assembled, cutaway, housing-only and motion views inspected.
+
+Remaining physical/release gates: stock clamp selection/dimensions/grip, site geometry/travel and estimated5lbf effort; coupling torque/slip and new axial-stop grip/endplay; pivot retention, bushing fits, spring calibration, thin-wall/ear strength and fatigue, CNC supplier tooling/tolerance/workholding approval, cable-gland/nut/wire/tool access, heat/dust/humidity and protected controls. No manufacturing release, supplier upload, purchase or remote push.
+
 ## Rev Q3 shorter housing / forward rear spring — 2026-10-14
 
 Branch: `codex/compact-rear-spring-q3`; milestone tag: `rev-q3-compact-rear-spring`. Q2 remains at `rev-q2-sidewall-pivots`; its byte-identical native file and mesh are also retained in `revisions/rev-q-machined/reference/`. The working tree was clean before regeneration.

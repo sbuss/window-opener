@@ -62,20 +62,20 @@
     "pack_price_usd": 7.99,
     "url": "https://www.servocity.com/1602-series-1-side-2-post-pillow-block-6mm-bore/",
     "link_type": "Exact product",
-    "notes": "Stock bearing post retained. 24 mm shaft height plus 3 mm integral machined pedestal; no separate riser. Bearings are carbon steel; inspect for humidity corrosion."
+    "notes": "Both stock bearing posts retained at48mm spacing. Front post rotated180 degrees about vertical; its projecting inner race faces the front collar. 24mm shaft height plus3mm integral pedestal; no separate riser. Bearings are carbon steel; inspect for humidity corrosion."
   },
   {
     "id": "D06",
     "group": "Drive",
-    "item": "6mm D-shaft, 100mm",
+    "item": "6mm D-shaft, 80mm",
     "quantity": 1,
-    "sku": "2101-0006-0100",
+    "sku": "2101-0006-0080",
     "pack_size": 1,
     "packs": 1,
-    "pack_price_usd": "",
-    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-100mm-length/",
+    "pack_price_usd": 3.79,
+    "url": "https://www.servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-80mm-length/",
     "link_type": "Exact product",
-    "notes": "No cutting or machining."
+    "notes": "Stock80mm length; no cutting. Q4 nominal Z=-40.5..39.5,11mm coupling engagement and2.5mm projection beyond front collar. Page checked2026-10-14."
   },
   {
     "id": "D07",
@@ -88,20 +88,20 @@
     "pack_price_usd": 6.99,
     "url": "https://www.servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/",
     "link_type": "Exact product",
-    "notes": "Shaft engagement retained from manufacturer-based drivetrain."
+    "notes": "Retained25mm flexible coupling, moved14.5mm toward wheel. Its wheel-side hub also acts as the rear shaft stop through2mm inner-ring spacer. Motor/axle insertions12.5/11mm, shaft-end gap1.5mm. Axial grip/endplay and published torque capacity remain to qualify."
   },
   {
     "id": "D08",
     "group": "Drive",
     "item": "6mm clamping shaft collar",
-    "quantity": 2,
+    "quantity": 1,
     "sku": "2910-0919-0006",
     "pack_size": 1,
-    "packs": 2,
+    "packs": 1,
     "pack_price_usd": 4.49,
     "url": "https://www.servocity.com/2910-series-aluminum-clamping-collar-6mm-id-x-19mm-od-9mm-length/",
     "link_type": "Exact product",
-    "notes": "19mm OD, 9mm long."
+    "notes": "One front collar only. Front bearing block is reversed so its projecting inner ring faces the collar. Rear location is provided by the coupling wheel-side hub and2mm spacer. Do not preload bearings or coupling."
   },
   {
     "id": "P01",
@@ -127,7 +127,7 @@
     "pack_price_usd": 2.29,
     "url": "https://www.servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
     "link_type": "Exact product",
-    "notes": "Only the wheel/bearing inner-race spacer remains."
+    "notes": "One2mm spacer relocated from front to rear bearing, between coupling and projecting inner ring. Do not contact bearing outer ring or preload shaft."
   },
   {
     "id": "P05",
@@ -192,7 +192,7 @@
     "pack_price_usd": 5.49,
     "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
     "link_type": "Exact product",
-    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 20.98 N per spring / 1.846 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
+    "notes": "Retained candidate, not a calibrated selection. Q conditional target is 20.08 N per spring / 1.767 Nm combined, using prior load assumptions and CAD mass change. Published force/extension curve is absent; check force at operating span, fatigue and humidity corrosion."
   },
   {
     "id": "C01",
@@ -244,20 +244,20 @@
     "pack_price_usd": "",
     "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length/",
     "link_type": "Exact product",
-    "notes": "Four bearing bolts. Q has 5 mm counterbored floor grip + 3 mm integral pedestal; M4x12 gives 4 mm nominal engagement, replacing the marginal P3 bottoming reserve. Verify purchased tolerances/runout."
+    "notes": "Four bearing bolts. Q has 5 mm uncounterbored floor grip + 3 mm integral pedestal; M4x12 gives 4 mm nominal engagement, replacing the marginal P3 bottoming reserve. Verify purchased tolerances/runout."
   },
   {
-    "id": "F20",
+    "id": "F18",
     "group": "Fasteners",
-    "item": "M4x0.7 x20 socket-head screw",
+    "item": "M4x0.7 x18 socket-head screw",
     "quantity": 2,
-    "sku": "2800-0004-0020",
+    "sku": "2800-0004-0018",
     "pack_size": 25,
     "packs": 1,
-    "pack_price_usd": "",
-    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
+    "pack_price_usd": 3.89,
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-18mm-length-25-pack/",
     "link_type": "Exact product",
-    "notes": "Two motor-clamp bolts. Q has 6 mm floor grip + 10 mm integral pedestal; M4x20 gives 4 mm nominal engagement. No loose spacers."
+    "notes": "Two motor-clamp bolts. Q4 has 4 mm floor grip + 10 mm integral pedestal; M4x18 gives 4 mm nominal engagement. No loose spacers."
   },
   {
     "id": "B16",

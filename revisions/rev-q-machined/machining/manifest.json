@@ -7,12 +7,12 @@
       "quote_step": "Q01_body.step",
       "finished_reference": "Q01_body_finished_reference.step",
       "dimensions_mm": [
-        80.29568801169577,
-        84.00000000000004,
-        233.29568801169574
+        73.8013348099414,
+        81.00000000000004,
+        218.3013348099414
       ],
-      "volume_mm3": 359800.9929440193,
-      "mass_g": 971.4626809488523,
+      "volume_mm3": 225655.61352363758,
+      "mass_g": 609.2701565138215,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     },
@@ -23,12 +23,12 @@
       "quote_step": "Q02_cover.step",
       "finished_reference": "Q02_cover_finished_reference.step",
       "dimensions_mm": [
-        80.29568801169577,
-        20.000000000000007,
-        233.29568801169574
+        73.80133480994141,
+        20.0,
+        218.3013348099414
       ],
-      "volume_mm3": 30965.821537554308,
-      "mass_g": 83.60771815139664,
+      "volume_mm3": 25263.238068468323,
+      "mass_g": 68.21074278486448,
       "secondary_operation": "None specified; verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
@@ -41,10 +41,10 @@
       "dimensions_mm": [
         65.82392200292394,
         53.175000000000004,
-        148.82392200292395
+        134.32392200292395
       ],
-      "volume_mm3": 78462.14370227251,
-      "mass_g": 211.8477879961358,
+      "volume_mm3": 70645.25734906111,
+      "mass_g": 190.742194842465,
       "secondary_operation": "Finish two7.8mm pilot bores to8H7; standard CNC tolerance is insufficient",
       "status": "STUDY / supplier review required"
     }
@@ -52,9 +52,9 @@
   "tapping": [
     {
       "part": "Q01_body",
-      "x": -36,
+      "x": -33,
       "y": -58,
-      "z": -125,
+      "z": -118.5,
       "axis": [
         0,
         -1,
@@ -66,9 +66,9 @@
     },
     {
       "part": "Q01_body",
-      "x": 31,
+      "x": 28,
       "y": -58,
-      "z": -125,
+      "z": -118.5,
       "axis": [
         0,
         -1,
@@ -80,7 +80,7 @@
     },
     {
       "part": "Q01_body",
-      "x": -36,
+      "x": -33,
       "y": -75,
       "z": 35,
       "axis": [
@@ -94,7 +94,7 @@
     },
     {
       "part": "Q01_body",
-      "x": 31,
+      "x": 28,
       "y": -75,
       "z": 35,
       "axis": [

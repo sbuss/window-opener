@@ -1,6 +1,6 @@
 {
   "scope": "Nominal CAD/STEP consistency and sampled interference, not machining acceptance, FEA or physical qualification.",
-  "changed_pair_checks": 1918,
+  "changed_pair_checks": 2881,
   "nominal_collisions": [],
   "rear_spring_motor_clearance_mm": 4.543431683263396,
   "release_samples": 9,
@@ -10,21 +10,21 @@
   "site_collisions": [],
   "axis_closure_mm": 7.105427357601002e-15,
   "export": {
-    "native_components": 106,
-    "step_solids": 764,
-    "centroid_error_mm": 1.7373660546871965e-05,
+    "native_components": 105,
+    "step_solids": 762,
+    "centroid_error_mm": 1.5287848412290425e-05,
     "maximum_individual_volume_relative_error": 4.396723937387853e-06,
-    "volume_relative_error": 2.6978041159927023e-07
+    "volume_relative_error": 3.0848870509897346e-07
   },
   "machining_files": [
     {
       "id": "Q01_body",
       "valid_single_solids": true,
-      "pilot_stock_volume_mm3": 15.759917595481966,
+      "pilot_stock_volume_mm3": 15.759922079945682,
       "bounds_mm": [
-        80.29568801169576,
-        83.99999999991005,
-        233.29568801169574
+        73.8013348099414,
+        80.99999999991005,
+        218.3013348099414
       ]
     },
     {
@@ -32,19 +32,19 @@
       "valid_single_solids": true,
       "pilot_stock_volume_mm3": 0.0,
       "bounds_mm": [
-        80.29568801169576,
+        73.8013348099414,
         20.000001598786923,
-        233.29568801169574
+        218.3013348099414
       ]
     },
     {
       "id": "Q03_bridge",
       "valid_single_solids": true,
-      "pilot_stock_volume_mm3": 15.759799551859032,
+      "pilot_stock_volume_mm3": 15.759799551640754,
       "bounds_mm": [
         65.82392200292394,
         53.175000000000026,
-        148.82392200292395
+        134.32392200292395
       ]
     }
   ],
@@ -52,5 +52,5 @@
   "sampled_clearance_pass": true,
   "manufacturing_release": false,
   "physical_validation": false,
-  "native_sha256": "f686c68624b42d858dbb75fcf719abcbc80c67e46c8560e7a8b5333c673d4718"
+  "native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb"
 }
