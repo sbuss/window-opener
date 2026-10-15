@@ -50,9 +50,13 @@ if len(sys.argv)>1:
     for circle in circles:
         vals={c:float(v) for c,v in circle if c in (10,20,30,40)};assert vals[40]==2.4
         centers.append([vals[10],vals[20]]);area-=math.pi*vals[40]**2
-    assert sorted(centers)==[[-22,0],[22,0]]
+    pars=json.loads((rev/'cad/parameters.json').read_text());dy=pars.get('jaw_bolt_z_mm',pars['front_capture_z_mm'])-pars['front_capture_z_mm']
+    assert sorted(centers)==[[-22,dy],[22,dy]]
     keeper=Part.read(str(rev/'machining/Q05_keeper.step'))
     assert abs(keeper.Volume-area*4)<.002
+    for x,y in centers:
+        probe=Part.makeCylinder(2.3,4.2,App.Vector(x,-26.1,pars['front_capture_z_mm']+y),App.Vector(0,1,0))
+        assert keeper.common(probe).Volume<.002
     sha=hashlib.sha256((rev/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()
     out=dict(scope='File/solid and DXF/STEP integrity only; not physical fit or manufacturing acceptance.',native_sha256=sha,native_components=len(native),assembly_solids=len(ns),valid_custom_pairs=parts,keeper_dxf_area_mm2=area,keeper_dxf_matches_step=True,pass_all=True)
     (rev/'output/export_verification.json').write_text(json.dumps(out,indent=2)+'\n')

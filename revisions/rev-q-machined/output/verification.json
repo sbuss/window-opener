@@ -1,8 +1,11 @@
 {
   "scope": "Nominal CAD/STEP consistency and sampled interference, not machining acceptance, FEA or physical qualification.",
-  "changed_pair_checks": 3293,
+  "changed_pair_checks": 2855,
   "nominal_collisions": [],
-  "rear_spring_motor_clearance_mm": 4.043431683263289,
+  "rear_spring_motor_clearance_mm": 2.782358816924329,
+  "spring_constituent_checks": true,
+  "shifted_eye_collision_regression": true,
+  "spring_plane_sensitivity_mm": 0.6,
   "release_samples": 11,
   "release_collisions": [],
   "spring_collisions": [],
@@ -10,17 +13,17 @@
   "site_collisions": [],
   "axis_closure_mm": 7.105427357601002e-15,
   "export": {
-    "native_components": 107,
-    "step_solids": 757,
+    "native_components": 99,
+    "step_solids": 749,
     "centroid_error_mm": 9.473667585146818e-06,
     "maximum_individual_volume_relative_error": 4.396723937387853e-06,
-    "volume_relative_error": 5.355587009096365e-07
+    "volume_relative_error": 5.695183201415119e-07
   },
   "machining_files": [
     {
       "id": "Q01_body",
       "valid_single_solids": true,
-      "pilot_stock_volume_mm3": 15.759906169929309,
+      "pilot_stock_volume_mm3": 15.759899647906423,
       "bounds_mm": [
         73.8013348099414,
         80.99999999991003,
@@ -42,7 +45,7 @@
       "valid_single_solids": true,
       "pilot_stock_volume_mm3": 0.0,
       "bounds_mm": [
-        60.0,
+        57.0,
         47.0,
         41.525
       ]
@@ -52,7 +55,7 @@
       "valid_single_solids": true,
       "pilot_stock_volume_mm3": 0.0,
       "bounds_mm": [
-        60.0,
+        56.0,
         51.10000000000001,
         29.0
       ]
@@ -82,5 +85,5 @@
   "sampled_clearance_pass": true,
   "manufacturing_release": false,
   "physical_validation": false,
-  "native_sha256": "a8995a417fc662a533298f71d2c33258fb58535ef48fd5afb892dccb4c85dfbc"
+  "native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02"
 }

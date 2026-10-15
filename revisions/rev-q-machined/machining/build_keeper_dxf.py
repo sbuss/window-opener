@@ -9,7 +9,7 @@ pair(0,'SECTION');pair(2,'ENTITIES');pair(0,'LWPOLYLINE');pair(8,'CUT');pair(90,
 for x,y,b in [(-26,-11,0),(26,-11,math.tan(math.pi/8)),(28,-9,0),(28,9,math.tan(math.pi/8)),(26,11,0),(-26,11,math.tan(math.pi/8)),(-28,9,0),(-28,-9,math.tan(math.pi/8))]:
  pair(10,x);pair(20,y);pair(42,b)
 for x in (-22,22):
- pair(0,'CIRCLE');pair(8,'CUT');pair(10,x);pair(20,0);pair(30,0);pair(40,2.4)
+ pair(0,'CIRCLE');pair(8,'CUT');pair(10,x);pair(20,-5);pair(30,0);pair(40,2.4)
 pair(0,'ENDSEC');pair(0,'EOF')
 (R/'Q05_keeper_4mm_6061.dxf').write_text('\n'.join(pairs)+'\n')
 m=json.loads((R/'manifest.json').read_text())

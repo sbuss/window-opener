@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q10 \u2014 simple lower jaw and rear drop",
+  "revision": "Q11 \u2014 spring clevises directly on clamp saddles",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -59,20 +59,16 @@
   "target_preload_total_Nmm": 1713.6,
   "spring_sku": "2915-0001-0002",
   "spring_fixed_xy_mm": [
-    -26,
-    -47
+    -21.0,
+    -45.0
   ],
   "spring_moving_xy_mm": [
     -26,
     -102
   ],
-  "spring_anchor_y_range_mm": [
-    -107,
-    -95
-  ],
   "spring_eye_plane_offsets_mm": [
-    19.675,
-    19.675
+    8.0,
+    27.5
   ],
   "cover_thickness_mm": 3,
   "body_floor_mm": 5,
@@ -80,6 +76,10 @@
   "body_bottom_radius_mm": 2,
   "cover_outer_radius_mm": 0.5,
   "bridge_outer_radius_mm": 1,
+  "spring_clevis_ear_thickness_mm": 3.0,
+  "spring_clevis_gap_mm": 3.6,
+  "spring_pin_axial_play_mm": 0.2,
+  "jaw_bolt_z_mm": -36.0,
   "body_rear_z_mm": -163.5,
   "body_length_mm": 192.5,
   "motor_forward_shift_mm": 2.15,
@@ -137,5 +137,6 @@
   "site_structure_source": "User7408/7410/7411/7412:vertical C-yoke,roughly60mm mouth,20mm tail-to-swivel gap,80mm cap-side baretube;readingsnot metrology. AbsoluteZstations remain provisional.",
   "clamp_sku": "Walraven CR3379028",
   "clamp_boss_radius_mm": 25.4,
-  "preload_note": "Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json."
+  "preload_note": "Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.",
+  "spring_anchor_adjustment": "Fixed fork holes;select and calibrate spring before machining"
 }

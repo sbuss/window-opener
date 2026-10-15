@@ -1,5 +1,5 @@
 {
-  "native_sha256": "a8995a417fc662a533298f71d2c33258fb58535ef48fd5afb892dccb4c85dfbc",
+  "native_sha256": "b05c7274c48a7e70c65df641cc57edd517f4da91a5098b078df916d795c41d02",
   "pass_all": true,
   "front_capture": [
     {
@@ -16,13 +16,13 @@
     },
     {
       "x_mm": -22.0,
-      "nominal_M4_tip_beyond_nut_mm": 2.799999999999999,
+      "nominal_M4_tip_beyond_nut_mm": 2.8000000000000007,
       "bolt_head_seated": true,
       "full_yoke_wrap": false
     },
     {
       "x_mm": 22.0,
-      "nominal_M4_tip_beyond_nut_mm": 2.799999999999999,
+      "nominal_M4_tip_beyond_nut_mm": 2.8000000000000007,
       "bolt_head_seated": true,
       "full_yoke_wrap": false
     },
@@ -46,11 +46,6 @@
     },
     {
       "station_z_mm": -145.5,
-      "path": "spring_tab_to_floor",
-      "continuous_material_mm3": 38.100000000000136
-    },
-    {
-      "station_z_mm": -145.5,
       "central_opening_clear": true
     },
     {
@@ -65,12 +60,27 @@
     },
     {
       "station_z_mm": -48,
-      "path": "spring_tab_to_floor",
-      "continuous_material_mm3": 38.099999999999966
+      "central_opening_clear": true
     },
     {
-      "station_z_mm": -48,
-      "central_opening_clear": true
+      "station_z_mm": -143.5,
+      "path": "double_cheek_to_floor",
+      "continuous_material_mm3": 47.99999999999999
+    },
+    {
+      "station_z_mm": -143.5,
+      "path": "double_cheek_to_floor",
+      "continuous_material_mm3": 47.99999999999999
+    },
+    {
+      "station_z_mm": -26.5,
+      "path": "double_cheek_to_floor",
+      "continuous_material_mm3": 47.99999999999999
+    },
+    {
+      "station_z_mm": -26.5,
+      "path": "double_cheek_to_floor",
+      "continuous_material_mm3": 47.99999999999999
     }
   ],
   "pivot_seats": [
@@ -141,9 +151,9 @@
         38.947894922879414,
         38.947894922879414,
         38.947894922879414,
-        38.947894922879456
+        38.947894922879485
       ],
-      "minimum_hex_head_seat_area_mm2": 43.37754056444108,
+      "minimum_hex_head_seat_area_mm2": 43.37754056444105,
       "bolt_clearance_diameter_mm": 12,
       "alignment_adjustment_lateral_mm": 1.0
     }

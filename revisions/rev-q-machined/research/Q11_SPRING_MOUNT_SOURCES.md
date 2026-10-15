@@ -1,0 +1,5 @@
+# Q11 spring mount evidence — 2026-10-15
+
+Stock rear clamp remainsWalravenCR3379028;front mount remains the custom lower-leg saddle. Forks are integral custom metal,not purchased clamp accessories. StockM4x16ISO7380-1cross-pins and8DIN125A washers replace four long stud/spacer assemblies. [Accu HLN-M4-A2](https://www.accu.co.uk/metal-locking-nuts/7974-HLN-M4-A2) publishes7AF/3.2mm maximum for an all-metal prevailing-torque nut. Primary page inspected2026-10-15;templated availability flags are ambiguous and no stock/price/order is confirmed. Incoming envelope/retention acceptance is specified. No nylon temperature dependence introduced.
+
+P09spring remainsServoCity2915-0001-0002,8OD/48–80mm eye span,78.45N catalogmaximum as previously archived. Catalog maximum does not supply force at57.2mm or fatigue/service-temperature evidence. Computed reference22.31N each is conditional on the modeled gravity/load screen,not a measured preload. Root/pin screens and direct support probes are inoutput/spring_mount_checks.json.

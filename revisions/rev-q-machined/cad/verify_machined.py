@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Rear_drop_','Front_capture_','Direct_pipe_','Existing_yoke_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
+custom=lambda q:q['name'].startswith(('Clevis_anchor_','Rear_drop_','Front_capture_','Direct_pipe_','Existing_yoke_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -25,6 +25,14 @@ def at(q,t=0):
 def ov(a,b):
  if not a.BoundBox.intersect(b.BoundBox):return 0
  return a.common(b).Volume
+def spring_overlap(a,b):
+ # OCCT common(compound,solid) can miss overlapping torus/link constituents.
+ # Sum nonnegative component intersections;duplicates are acceptable for collision detection.
+ return sum(ov(sol,b) for sol in a.Solids)
+# Regression witness:a shifted spring eye must collide with its nominal washer.
+witness=spring_shape((-21,-45,-142.9),(-26,-102,-142.9),True)
+washer=next(q['shape'] for q in Q if q['name']=='Clevis_anchor_-166_0_washer_1')
+assert spring_overlap(witness,washer)>1.0,'Hook-intersection regression failed'
 report={'scope':'Nominal CAD/STEP consistency and sampled interference, not machining acceptance, FEA or physical qualification.'}
 # Check only changed interfaces, retaining declared thread engagement.
 coll=[];count=0;rigid=[q for q in Q if q['role'] in ('housing','adapter','follower')]
@@ -57,13 +65,15 @@ for t in range(-2,9):
    if v>.05:release.append(dict(angle=t,a=a['name'],b=b['name'],volume_mm3=round(v,5)))
  for z,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm']):
   aa=V(*P['spring_fixed_xy_mm'],z+off);bb=V(*P['spring_moving_xy_mm'],z+off);bb=S+A.Rotation(V(0,0,1),t).multVec(bb-S)
-  sh=spring_shape(tuple(aa),tuple(bb),True)
-  for q in rigid:
-   if z==P['hinge_stations_z_mm'][0] and q['name']=='GM37_motor_envelope':motor_clearance.append(sh.distToShape(at(q,t))[0])
-   v=ov(sh,at(q,t))
-   if v>.05:spring.append(dict(angle=t,spring=z,part=q['name'],volume_mm3=round(v,5)))
+  for side_shift in (-.6,0,.6):
+   sh=spring_shape(tuple(aa+V(0,0,side_shift)),tuple(bb+V(0,0,side_shift)),True)
+   for q in rigid:
+    if z==P['hinge_stations_z_mm'][0] and q['name']=='GM37_motor_envelope':motor_clearance.append(sh.distToShape(at(q,t))[0])
+    if side_shift and q['name'].startswith('Clevis_anchor_') and '_washer_' in q['name']:continue # nominal washers are replaced by thinner/thicker ones in this envelope sensitivity
+    v=spring_overlap(sh,at(q,t))
+    if v>.05:spring.append(dict(angle=t,spring=z,side_shift_mm=side_shift,part=q['name'],volume_mm3=round(v,5)))
 report['rear_spring_motor_clearance_mm']=min(motor_clearance)
-report.update(release_samples=11,release_collisions=release,spring_collisions=spring)
+report.update(spring_constituent_checks=True,shifted_eye_collision_regression=True,spring_plane_sensitivity_mm=.6,release_samples=11,release_collisions=release,spring_collisions=spring)
 print('Release',release,flush=True);print('Spring',spring,flush=True)
 # Site batches run independently against the exact same saved native SHA.
 site=[];poses=[];sha=hashlib.sha256(native.read_bytes()).hexdigest()

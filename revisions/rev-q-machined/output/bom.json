@@ -62,7 +62,7 @@
     "pack_price_usd": "",
     "url": "https://www.smbbearings.com/products/flanged-miniature-bearings.html",
     "link_type": "Exact product",
-    "notes": "Two bearings,front locating/rear outer ring axially floating. Order dimensional acceptance and grease/seal data per Q10_INTERFACE_CONTROL.md;do not substitute another brand by nominal size alone. Front outer and both inner journals use641;rear outer remains unbonded. Rear centreZ=-36.85/front=-24.7."
+    "notes": "Two bearings,front locating/rear outer ring axially floating. Order dimensional acceptance and grease/seal data per Q11_INTERFACE_CONTROL.md;do not substitute another brand by nominal size alone. Front outer and both inner journals use641;rear outer remains unbonded. Rear centreZ=-36.85/front=-24.7."
   },
   {
     "id": "D07",
@@ -114,7 +114,7 @@
     "pack_price_usd": 5.78,
     "url": "https://www.mcmaster.com/90323A335/",
     "link_type": "Exact product",
-    "notes": "Exact item checked2026-10-15:diameter5.975-6.000,shoulder10.000-10.050,threadM5x0.8x6,head10x3. Meets igus h9shaftbasis;worst installed bush clearance0.020-0.093mm. Match registers and common-axis inspection per Q10_INTERFACE_CONTROL.md."
+    "notes": "Exact item checked2026-10-15:diameter5.975-6.000,shoulder10.000-10.050,threadM5x0.8x6,head10x3. Meets igus h9shaftbasis;worst installed bush clearance0.020-0.093mm. Match registers and common-axis inspection per Q11_INTERFACE_CONTROL.md."
   },
   {
     "id": "P08",
@@ -127,7 +127,7 @@
     "pack_price_usd": "",
     "url": "https://www.igus.com/iglide-ibh/flange-bearings/product-details/iglide-q-m",
     "link_type": "Manufacturer size selector",
-    "notes": "Two igusQFM-0608-03 moving-side bushes;8H7housing,installedE10bore6.020-6.068. Positive axial capture required above50C;flange/head/localdrops provide it with controlled0.20-0.50mm freedom. Q10coldaxiserror<=0.020mm;independent-mount hotspan growth and30Kdropgradient are checked. Common-axis requirement in Q10_INTERFACE_CONTROL.md."
+    "notes": "Two igusQFM-0608-03 moving-side bushes;8H7housing,installedE10bore6.020-6.068. Positive axial capture required above50C;flange/head/localdrops provide it with controlled0.20-0.50mm freedom. Q11coldaxiserror<=0.020mm;independent-mount hotspan growth and30Kdropgradient are checked. Common-axis requirement in Q11_INTERFACE_CONTROL.md."
   },
   {
     "id": "P09",
@@ -140,7 +140,7 @@
     "pack_price_usd": 5.49,
     "url": "https://www.servocity.com/extension-spring-8mm-od-8kg-max-load-48-80mm-length/",
     "link_type": "Exact product",
-    "notes": "Two48-80mmcandidate springs;calculated reference20.12N each. Adjust against measured actualload/traction;catalogmaxloadisnotforce/extensioncurve. Noverifiedpreloadorfatiguelifeclaimed."
+    "notes": "Two48-80mmcandidate springs;calculated reference22.31N each. Adjust against measured actualload/traction;catalogmaxloadisnotforce/extensioncurve. Noverifiedpreloadorfatiguelifeclaimed."
   },
   {
     "id": "C01",
@@ -198,27 +198,27 @@
     "id": "B16",
     "group": "Fasteners",
     "item": "M4x16 button-head screw",
-    "quantity": 2,
+    "quantity": 6,
     "sku": "ISO7380-1 M4x16",
     "pack_size": "",
     "packs": "Check seller",
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
     "link_type": "Size selector",
-    "notes": "Select length 16mm; 7.6mm OD x2.2mm head maximum. Release stops."
+    "notes": "Two release-stop screws plus four short spring cross-pins. ISO7380-1M4x16;forks support both sides. UseF45self-locking nuts set for0.15-0.30mm captured-pin freedom,not clamping preload."
   },
   {
     "id": "F30",
     "group": "Fasteners",
     "item": "M4 plain hex nut, 7mm AF x3.2mm",
-    "quantity": 12,
+    "quantity": 4,
     "sku": "90592A090",
     "pack_size": "",
     "packs": "Check seller",
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/90592A090/",
     "link_type": "Exact product",
-    "notes": "Eight extension-spring anchor nuts plus two release-stop nuts. Structural and cover joint nuts eliminated. Retain removable threadlocker where specified.;Q10 adds two7AFx3.2M4 nuts on the plain upperjaw. Incoming nut height2.9-3.2mm;full engagement and tip projection checked."
+    "notes": "Two release-stop nuts and two plain upper-jaw nuts remain. All eight old spring-anchor nuts removed;new cross-pins useF45 all-metal locknuts."
   },
   {
     "id": "F32",
@@ -231,7 +231,7 @@
     "pack_price_usd": "",
     "url": "https://www.mcmaster.com/washers/for-screw-size~m4/",
     "link_type": "Size selector",
-    "notes": "Eight spring-eye retainer washers; former four fixed-ear joint washers eliminated. 9 mm OD, 0.8 mm nominal; CAD uses 1 mm envelope."
+    "notes": "Two9ODx4.3IDx0.8mm DIN125A washers per spring eye. Model thickness corrected from1.0to0.8;accept actual0.7-0.9mm and measure free eye stack."
   },
   {
     "id": "F35",
@@ -611,58 +611,6 @@
     "notes": "Finish8H7pivotbores asanassembledcommon-axisfunctionalset;shopoperationpreferredtohandreaming. Commonbearingbore19.010-19.021isaseparateoperation."
   },
   {
-    "id": "V02",
-    "group": "Spacers",
-    "item": "4mm ID /6mm OD /11mm spacer",
-    "quantity": 2,
-    "sku": "1502-0006-0110",
-    "pack_size": 4,
-    "packs": 1,
-    "pack_price_usd": 2.34,
-    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-11mm-length-4-pack/",
-    "link_type": "Exact product",
-    "notes": "Two 11 mm fixed-eye spacers: front and rear. Both springs sit on the wheel side of their mounting ears."
-  },
-  {
-    "id": "V03",
-    "group": "Spacers",
-    "item": "4mm ID /6mm OD /5mm spacer",
-    "quantity": 2,
-    "sku": "1502-0006-0050",
-    "pack_size": 4,
-    "packs": 1,
-    "pack_price_usd": 1.94,
-    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
-    "link_type": "Exact product",
-    "notes": "Two existing5mm spring-anchor spacers. The former full-wrap keeper spacers are removed;one4pack covers this quantity."
-  },
-  {
-    "id": "B20",
-    "group": "Fasteners",
-    "item": "M4x20 button-head screw",
-    "quantity": 2,
-    "sku": "ISO7380-1 M4x20",
-    "pack_size": "",
-    "packs": "Check seller",
-    "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
-    "link_type": "Size and property-class selector",
-    "notes": "Two M4x20 moving spring-eye pins, one at each station. Retain supplier property-class/head-envelope requirements."
-  },
-  {
-    "id": "B30",
-    "group": "Fasteners",
-    "item": "M4x30 button-head screw",
-    "quantity": 2,
-    "sku": "ISO7380-1 M4x30",
-    "pack_size": "",
-    "packs": "Check seller",
-    "pack_price_usd": "",
-    "url": "https://www.mcmaster.com/button-head-screws/thread-size~m4/",
-    "link_type": "Size and property-class selector",
-    "notes": "Two M4x30 fixed spring-eye pins, one at each station. Replaces the old rear M4x20 fixed pin and M4x25 moving pin arrangement."
-  },
-  {
     "id": "F40",
     "group": "Fasteners",
     "item": "A2stainlessM4x10ISO10642countersunk screw",
@@ -673,7 +621,20 @@
     "pack_price_usd": "",
     "url": "https://www.accu.co.uk/countersunk-socket-head-screws/5447-SSK-M4-10-A2",
     "link_type": "Exact catalog candidate",
-    "notes": "Head7.53-8.96mm,90-92degrees. Q10covercountersink9.10+/-0.05,usablebodytap>=9.5mm,drill11mm. Maximum calculated insertion8.16mm includes small-head settlement;1.34mm thread reserve. A2stainless replaces unqualified black-oxide steel finish."
+    "notes": "Head7.53-8.96mm,90-92degrees. Q11covercountersink9.10+/-0.05,usablebodytap>=9.5mm,drill11mm. Maximum calculated insertion8.16mm includes small-head settlement;1.34mm thread reserve. A2stainless replaces unqualified black-oxide steel finish."
+  },
+  {
+    "id": "F45",
+    "group": "Fasteners",
+    "item": "M4 all-metal prevailing-torque locknut",
+    "quantity": 4,
+    "sku": "Accu HLN-M4-A2",
+    "pack_size": 1,
+    "packs": 4,
+    "pack_price_usd": "",
+    "url": "https://www.accu.co.uk/metal-locking-nuts/7974-HLN-M4-A2",
+    "link_type": "Exact SKU / purchase or manufacturer routing",
+    "notes": "7mmAF,3.2mm maximum published envelope. Retains four spring cross-pins with0.15-0.30mm freedom;do not preload clevis ears. Primary source has ambiguous templated stock flags;availability and equivalent envelope require confirmation before purchase."
   },
   {
     "id": "F44",
@@ -777,7 +738,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q01_body.step. Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md. ReadMANUFACTURING.md and Q10_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q01_body.step. Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md. ReadMANUFACTURING.md and Q11_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
   },
   {
     "id": "Q02_cover",
@@ -790,7 +751,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q02_cover.step. Verify cover flatness and fit. ReadMANUFACTURING.md and Q10_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q02_cover.step. Verify cover flatness and fit. ReadMANUFACTURING.md and Q11_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
   },
   {
     "id": "Q03_front_drop",
@@ -803,7 +764,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q03_front_drop.step. M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table. ReadMANUFACTURING.md and Q10_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q03_front_drop.step. M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table. ReadMANUFACTURING.md and Q11_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
   },
   {
     "id": "Q06_rear_drop",
@@ -816,7 +777,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q06_rear_drop.step. M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table. ReadMANUFACTURING.md and Q10_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q06_rear_drop.step. M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table. ReadMANUFACTURING.md and Q11_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
   },
   {
     "id": "Q05_keeper",
@@ -829,7 +790,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/laser-cutting/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q05_keeper.step. Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap. ReadMANUFACTURING.md and Q10_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "6061-T6;machining/Q05_keeper.step. Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap. ReadMANUFACTURING.md and Q11_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
   },
   {
     "id": "Q04_axle",
@@ -842,6 +803,6 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "17-4PH H1025 wrought;certified;machining/Q04_axle.step. Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ10_INTERFACE_CONTROL.md. ReadMANUFACTURING.md and Q10_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
+    "notes": "17-4PH H1025 wrought;certified;machining/Q04_axle.step. Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ11_INTERFACE_CONTROL.md. ReadMANUFACTURING.md and Q11_INTERFACE_CONTROL.md;machiningquote/supplieracceptance required."
   }
 ]

@@ -1,4 +1,4 @@
-"""Q10 simple-jaw and independent-mount geometry, fitting allowance and conditional hot clearance."""
+"""Q11 simple-jaw and independent-mount geometry, fitting allowance and conditional hot clearance."""
 from pathlib import Path
 import sys,json,math,hashlib
 sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
@@ -22,7 +22,7 @@ front=q['Machined_front_drop'];rear=q['Machined_rear_drop']
 assert 'Machined_fixed_bridge' not in q and len(front.Solids)==len(rear.Solids)==1
 gap=front.distToShape(rear)[0];assert gap>70
 unchanged={}
-for name in ('Machined_body','Machined_cover','Stock_6mm_D_shaft'):
+for name in ('Stock_6mm_D_shaft',):
  error=q[name].cut(old[name]).Volume+old[name].cut(q[name]).Volume
  assert error<.002,(name,error)
  unchanged[name]=error
@@ -40,15 +40,12 @@ for dx in (-1,0,1):
  assert shifted.common(tool).Volume<.002
  assert all(q[n].common(tool).Volume<.002 for n in ('Machined_body','Machined_cover'))
  contacts.append(dict(lateral_adjustment_mm=dx,minimum_hex_head_contact_mm2=head_area,shim_to_drop_contact_mm2=shim_area,local_socket_clear=True))
-# Q10:the moving assembly and spring/pivot datums remain exactly Q9.
+# Q11:the moving assembly and spring/pivot datums remain exactly Q9.
 q9=read(R/'reference/q9.FCStd');q10_unchanged={}
-for name in ('Machined_body','Machined_cover','Stock_6mm_D_shaft','Internal_pivot_pin_-166','Internal_pivot_pin_-54'):
+for name in ('Stock_6mm_D_shaft','Internal_pivot_pin_-166','Internal_pivot_pin_-54'):
  error=q[name].cut(q9[name]).Volume+q9[name].cut(q[name]).Volume
  assert error<.002,(name,error)
  q10_unchanged[name]=error
-for name in q9:
- if name.startswith('Extension_anchor_'):
-  assert q[name].cut(q9[name]).Volume+q9[name].cut(q[name]).Volume<.002,name
 # The front has a continuous37x6 stem under the old strip, not upper bypass posts.
 stem=Part.makeBox(30,5,6,V(-8,-35.5,-48))
 assert abs(front.common(stem).Volume-stem.Volume)<.002
@@ -56,7 +53,7 @@ assert front.BoundBox.YMax<-29.999
 # Both plain webs retain full9mm washer seats at the spring and stop holes.
 web_seats=[]
 for name,z in [('Machined_front_drop',-54),('Machined_rear_drop',-151.5)]:
- for x,y,kind in [(-26,-47,'spring'),(22,-71,'stop')]:
+ for x,y,kind in [(22,-71,'stop')]:
   probe=Part.makeCylinder(4.5,3.175,V(x,y,z)).cut(Part.makeCylinder(2.26,3.175,V(x,y,z)))
   v=q[name].common(probe).Volume
   assert abs(v-probe.Volume)<.002,(name,kind,v,probe.Volume)
@@ -69,8 +66,8 @@ assert neck>30,neck
 # A long axial socket approach would hit the collar;hold nuts from the side.
 nut_tools=[]
 for x in (-22,22):
- tool=Part.makeCylinder(7.5,5,V(x,-22,-31),V(0,1,0)).cut(Part.makeCylinder(4.1,5,V(x,-22,-31),V(0,1,0)))
- tool=tool.fuse(Part.makeBox(22,5,6,V(x+6 if x>0 else x-28,-22,-34)))
+ tool=Part.makeCylinder(7.5,5,V(x,-22,-36),V(0,1,0)).cut(Part.makeCylinder(4.1,5,V(x,-22,-36),V(0,1,0)))
+ tool=tool.fuse(Part.makeBox(22,5,6,V(x+6 if x>0 else x-28,-22,-39)))
  for name in ['Existing_worm_head_casting','Existing_cover_flange_-1','Existing_yoke_front_return','Machined_front_drop','Front_capture_keeper']:
   assert q[name].common(tool).Volume<.002,(x,name)
  nut_tools.append(dict(x_mm=x,local_spanner_head_width_mm=15,local_spanner_thickness_mm=5,side_approach_clear=True,axial_socket_approach=False))

@@ -50,17 +50,17 @@ assert len(frontdrop.Solids)==len(reardrop.Solids)==1
 assert frontdrop.BoundBox.ZMin>-66 and reardrop.BoundBox.ZMax<-137
 assert frontdrop.distToShape(reardrop)[0]>60
 # Lower-leg capture:upper finger and lowerpressureplate touch opposing faces of one leg.
-front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_front_drop'];keeper=q['Front_capture_keeper'];w=P['existing_yoke_strip_width_mm'];bx=P['keeper_bolt_x_mm']
+front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_front_drop'];keeper=q['Front_capture_keeper'];w=P['existing_yoke_strip_width_mm'];bx=P['keeper_bolt_x_mm'];jz=P['jaw_bolt_z_mm']
 for y,part in [(-26,keeper),(-30,bridge)]:
  land=Part.Face(Part.makePolygon([V(-w/2,y,cz-11),V(w/2,y,cz-11),V(w/2,y,cz+11),V(-w/2,y,cz+11),V(-w/2,y,cz-11)]))
  oldarea=area_at(q['Existing_cover_flange_-1'],land,y);newarea=area_at(part,land,y)
  assert abs(oldarea-w*22)<.002 and abs(newarea-w*22)<.002,(y,oldarea,newarea)
  front.append(dict(y_mm=y,opposed_contact_area_mm2=newarea,existing_contact_area_mm2=oldarea,single_lower_leg_only=True))
 for x in (-bx,bx):
- bolt=q['Front_capture_M4_'+str(int(x))];headseat=annulus(x,-36,cz,2.4,3.5)
+ bolt=q['Front_capture_M4_'+str(int(x))];headseat=annulus(x,-36,jz,2.4,3.5)
  assert area_at(bridge,headseat,-36)>20 and area_at(bolt,headseat,-36)>20
  nut=q['Front_capture_nut_'+str(int(x))];insertion=bolt.BoundBox.YMax-nut.BoundBox.YMax;assert abs(insertion-2.8)<.002
- assert area_at(keeper,annulus(x,-22,cz,2.4,3.5),-22)>20 and area_at(nut,annulus(x,-22,cz,2.4,3.5),-22)>20
+ assert area_at(keeper,annulus(x,-22,jz,2.4,3.5),-22)>20 and area_at(nut,annulus(x,-22,jz,2.4,3.5),-22)>20
  front.append(dict(x_mm=x,nominal_M4_tip_beyond_nut_mm=insertion,bolt_head_seated=True,full_yoke_wrap=False))
 assert not any(n.startswith('Front_capture_spacer_') for n in q)
 collar=q['Existing_worm_head_casting']
@@ -91,8 +91,7 @@ for z in (-151.5,-54):
 wall_paths=[]
 for z in (-145.5,-48):
  probes=[('pivot_to_right_wall',Part.makeBox(4,4,3.175,V(26,-64,z))),
-         ('right_wall_to_floor',Part.makeBox(3,32,3.175,V(29,F,z))),
-         ('spring_tab_to_floor',Part.makeBox(3,4,3.175,V(-32,F,z)))]
+         ('right_wall_to_floor',Part.makeBox(3,32,3.175,V(29,F,z)))]
  for label,probe in probes:
   present=body.common(probe).Volume
   assert abs(present-probe.Volume)<.002,(z,label,present,probe.Volume)
@@ -101,5 +100,11 @@ for z in (-145.5,-48):
  obstruction=body.common(opening).Volume
  assert obstruction<.002,(z,'middle web not removed',obstruction)
  wall_paths.append(dict(station_z_mm=z,central_opening_clear=True))
+for station,off in zip(P['hinge_stations_z_mm'],P['spring_eye_plane_offsets_mm']):
+ E=station+off
+ for zz in (E-4.8,E+1.8):
+  probe=Part.makeBox(8,3,2,V(-30,F-0.5,zz+.5))
+  assert abs(body.common(probe).Volume-probe.Volume)<.002
+  wall_paths.append(dict(station_z_mm=E,path='double_cheek_to_floor',continuous_material_mm3=probe.Volume))
 out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,front_capture=front,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,integral_bearing_seats=bearing_seats,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
 (R/'output/support_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))
