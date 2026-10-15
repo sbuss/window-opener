@@ -12,6 +12,92 @@ if len(sys.argv)>1:
     import hashlib,math
     rev=(root/sys.argv[2]).resolve()
     manifest=json.loads((rev/'machining/manifest.json').read_text())
+    if manifest.get('revision')=='R1':
+        native_path=rev/manifest['native_file'];d=App.openDocument(str(native_path))
+        native=[o for o in d.Objects if 'Role' in o.PropertiesList]
+        assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)
+        exchange=Part.read(str(rev/manifest['assembly_step']))
+        ns=[s for o in native if o.Role!='glazing' for s in o.Shape.Solids]
+        assert exchange.isValid() and len(exchange.Solids)==len(ns)
+        assert abs(exchange.Volume-sum(s.Volume for s in ns))/exchange.Volume<1e-5
+        compound=Part.makeCompound(ns)
+        center=lambda sh:sum((s.CenterOfMass*s.Volume for s in sh.Solids),App.Vector())/sum(s.Volume for s in sh.Solids)
+        assert (center(exchange)-center(compound)).Length<.0001
+        bounds=lambda sh:[getattr(sh.BoundBox,k) for k in ('XMin','XMax','YMin','YMax','ZMin','ZMax')]
+        assert max(abs(a-b) for a,b in zip(bounds(exchange),bounds(compound)))<.0001
+        sys.path.insert(0,str(root/'revisions/rev-f-direct/cad'))
+        from kinematics import solve
+        params=json.loads((rev/'cad/parameters.json').read_text())
+        pose=solve(params,params['nominal_crank_angle_deg']);pivot=App.Vector(*pose['A'])
+        rot=App.Rotation(App.Vector(1,0,0),pose['housing_angle_deg'])
+        nominal=App.Placement(pivot-rot.multVec(pivot),rot)
+        byname={o.Label.replace(' ','_'):o for o in native}
+        pairs=[]
+        for row in manifest['parts']:
+            q=Part.read(str(rev/'machining'/row['quote_step']))
+            f=Part.read(str(rev/'machining'/row['finished_reference']))
+            assert q.isValid() and f.isValid() and len(q.Solids)==len(f.Solids)==1
+            assert abs(q.Volume-f.Volume)<.001
+            assert abs(q.Volume-row['volume_mm3'])<.001
+            assert (center(q)-center(f)).Length<.0001
+            local=byname[row['name']].Shape.copy()
+            local.Placement=nominal.inverse().multiply(local.Placement)
+            assert abs(local.Volume-q.Volume)<.001
+            assert (center(local)-center(q)).Length<.0001
+            assert max(abs(a-b) for a,b in zip(bounds(local),bounds(q)))<.0001
+            pairs.append(row['id'])
+        assert set(pairs)=={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper','R06_axle'}
+        # Flat DXFs have no bend lines or dimensions that could be cut by mistake.
+        flat=[]
+        for row in manifest['parts']:
+            if not row.get('flat_dxf'):continue
+            lines=(rev/'machining'/row['flat_dxf']).read_text().splitlines()
+            assert len(lines)%2==0
+            p=[(int(lines[i]),lines[i+1]) for i in range(0,len(lines),2)]
+            assert (9,'$INSUNITS') in p and p[p.index((9,'$INSUNITS'))+1]==(70,'4')
+            entities=[]
+            for code,val in p:
+                if code==0:entities.append([val,[]])
+                elif entities:entities[-1][1].append((code,val))
+            profiles=[a for kind,a in entities if kind=='LWPOLYLINE'];circles=[a for kind,a in entities if kind=='CIRCLE']
+            assert len(profiles)==1 and (70,'1') in profiles[0]
+            xs=[float(v) for c,v in profiles[0] if c==10];ys=[float(v) for c,v in profiles[0] if c==20]
+            assert len(xs)==len(ys)>=4
+            assert len(circles)==row['flat_hole_count']
+            assert abs((max(xs)-min(xs))-row['flat_bounds_mm'][0])<.001
+            assert abs((max(ys)-min(ys))-row['flat_bounds_mm'][1])<.001
+            # Closed polyline bulge area,including exact tangent quarter arcs.
+            bs=[float(v) for c,v in profiles[0] if c==42];assert len(bs)==len(xs)
+            area=0.;edges=[]
+            for i,(x,y,b) in enumerate(zip(xs,ys,bs)):
+                j=(i+1)%len(xs);area+=(x*ys[j]-xs[j]*y)/2
+                va=App.Vector(x,0,y);vb=App.Vector(xs[j],0,ys[j])
+                if b:
+                    theta=4*math.atan(b);chord=math.hypot(xs[j]-x,ys[j]-y);rad=chord/(2*math.sin(theta/2));area+=rad**2*(theta-math.sin(theta))/2
+                    mid=App.Vector((x+xs[j])/2+(ys[j]-y)*b/2,0,(y+ys[j])/2-(xs[j]-x)*b/2)
+                    edges.append(Part.Arc(va,mid,vb).toShape())
+                else:edges.append(Part.makeLine(va,vb))
+            face=Part.Face(Part.Wire(edges));circle_keys=[]
+            for circle in circles:
+                values={c:float(v) for c,v in circle if c in (10,20,40)};assert values[40]>0
+                area-=math.pi*values[40]**2
+                key=tuple(values[k] for k in (10,20,40));assert key not in circle_keys;circle_keys.append(key)
+                hole=Part.Face(Part.Wire([Part.makeCircle(values[40],App.Vector(values[10],0,values[20]),App.Vector(0,1,0))]))
+                face=face.cut(hole)
+            assert area>0
+            assert face.isValid() and len(face.Faces)==1 and abs(face.Area-area)<.001
+            current=Part.read(str(rev/'machining'/row['quote_step']))
+            if row['process']=='Flat laser cutting':
+                assert abs(current.Volume-area*3.175)<.01,(row['id'],current.Volume,area)
+                solid=face.extrude(App.Vector(0,3.175,0))
+                offset={'R04_front_plate':(-38,-33.175,-65),'R05_keeper':(-28,-26,-42)}[row['id']]
+                solid.translate(App.Vector(*offset))
+                assert solid.cut(current).Volume+current.cut(solid).Volume<.01,row['id']
+            flat.append(row['id'])
+        assert len(flat)==3
+        out=dict(native_sha256=hashlib.sha256(native_path.read_bytes()).hexdigest(),checker_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),scope='Native/STEP/flat-DXF integrity only;formed rear-plate blank requires supplier bend allowance.',native_components=len(native),assembly_solids=len(ns),valid_custom_pairs=pairs,flat_dxf_checked=flat,pass_all=True)
+        (rev/'output/export_verification.json').write_text(json.dumps(out,indent=2)+'\n')
+        print(json.dumps(out,indent=2));sys.exit(0)
     d=App.openDocument(str(rev/'cad/transom_machined_rev_q.FCStd'))
     native=[o for o in d.Objects if 'Role' in o.PropertiesList]
     assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)

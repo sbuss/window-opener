@@ -1,5 +1,70 @@
 # Model milestones
 
+## Rev R1 — external stock hanger and one spring draw-bolt — 2026-10-15
+
+Branch `codex/r1-external-hanger`; tag `rev-r1-external-hanger`. New files live
+separately in `revisions/rev-r-hanger/`. Q17 and the Q18 assessment are preserved;
+no saved GUI edits were replaced. Recovery files remain local. No purchase,
+supplier upload, external message, remote repository or push.
+
+One purchased GN237-AL-50-50-A-EL hinge outside the rear wall replaces both
+internal pivot/drop assemblies. A stock N222-422 U-bolt and one bent304 sheet
+attach its fixed leaf to the tube. Its moving leaf bolts directly to the body.
+Two flat jaws capture the existing vertical C-yoke's lower leg. An M5x70
+draw-bolt, McMaster2006N318 compression spring and stock20mm stop sleeve load
+the cover beside two local rim screws. No internal pivot ears, drops, custom
+pins, shims, arc stops or contoured spring seats remain. The stock hinge
+provides lateral capture. Support the enclosure and unload the spring before
+removing the now-structural cover. One conduit and the shaded wall controller
+remain as in Q17.
+
+Six custom pieces remain;CNC/precision pieces fall from five to three:body,
+cover and unchanged certified17-4shaft. The other three are two flat jaws and
+one bent rear sheet. Ordinary hardware count increases. Body length changes
+192.5→194.5mm;width remains71mm. Custom aluminum721.020→701.909g;all custom
+metal733.918→792.140g including the steel hanger. No complete weight or
+quoted-price saving is claimed.
+
+Saved native FreeCAD, generator/parameters, matching assembly STEP, six
+individual quotation/reference STEP pairs, three closed DXFs, bend spec,
+79-row linked BOM/CSV, manufacturing review ZIP, assembly notes, primary
+source evidence and synchronized Q17/R1 interactive review. Exact candidates
+and selector links are distinguished;two inherited pack quantities require
+seller checks. Imperial U-bolt dimensions govern because the vendor's metric
+conversions disagree. The stock hinge is drawing-based with simplified cast
+details.
+
+Native SHA256 `7cd7c8db30c7bf850f20fe165874dc21691d87133b94cf2dba39f300f84a49c1`.
+Required export verification passes92 native components,462 assembly solids,
+six STEP pairs and three DXF reconstructions.1,805 changed nominal pairs,
+13 transverse-release poses and36 combined site/linkage poses have no checked
+unintended interference. The existing structure and dynamic screw/crank are
+included. Upper-washer contact with the tilting cover is separately
+approximated. Five report fingerprints,35 local HTML references, four viewer
+scripts, BOM/CSV and archive contents match. Assembled, rear-hanger, released
+cutaway and surrounding-structure views were visually inspected;images saved.
+
+1,920 correlated static cases balance all six force/moment equations. Nominal
+wheel pressure65.01–87.88N includes a15percent spring-rate reduction;the
+subjective5lbf load needs up to0.342 traction coefficient. A13-section combined
+bending/torsion screen rejected the initial56mm rear sheet;66mm gives194.49MPa
+against the stipulated200MPa K2 gross comparison. This is not a certified
+safety factor, FEA, local stress or fatigue qualification. Cover deflection
+screen0.037mm at209.1N. The20/50/70C dimensional sensitivity keeps stop-limited
+spring force below196N versus209.07N catalog maximum and more than3.3mm above
+the catalog compressed length. This is not a70C whole-system rating.
+
+**Status: checked digital prototype, not fabrication or hot-operation approval.**
+The87-degree included rear bend needs supplier development/DFM;its reference
+flat uses provisionalK=.42 and formed STEP governs. Existing site stations,
+C-yoke thickness/condition, tube wall and installed U-bolt grip, real tire
+compression/runout/alignment, spring force, conduit restoring force, purchased
+fit, wear and hot commissioning require physical acceptance. Separate-direction
+hinge force guides do not establish an installed combined-moment rating. The
+precision axle needs its specified supplier and inspection. Controls are
+carried forward, not newly fabricated or commissioned here. CAD validity
+does not prove an installed mechanism.
+
 ## Q18 suspension assessment — rear hook and one front spring — 2026-10-15
 
 Branch `codex/q18-hook-assessment`. This is an architecture/load assessment,

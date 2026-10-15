@@ -1,0 +1,23 @@
+{
+  "native_sha256": "7cd7c8db30c7bf850f20fe165874dc21691d87133b94cf2dba39f300f84a49c1",
+  "views": [
+    "assembled",
+    "rear hanger",
+    "cutaway",
+    "cutaway with surroundings at48deg crank /1.1deg release"
+  ],
+  "controls": [
+    "cover visibility",
+    "rear/overview camera",
+    "release",
+    "crank",
+    "surroundings",
+    "carriage-metal visibility"
+  ],
+  "screenshots": {
+    "r1_cutaway.png": "f69bb3e2291b7afffb9472e4968bea8538554614adffb9fecc0a2251ea870bcf",
+    "r1_assembled.png": "afb2e1cca3df09dea20d0ffe8c145da238f17df5a39c0000670c4483f02f77c9",
+    "r1_cutaway_motion.png": "79f2391da90f5b1ef159d1c4084face0ec2a9d2ea815f3b4ed81c7421ae63b34"
+  },
+  "scope": "Visual inspection of CAD-derived interactive views;not physical proof."
+}

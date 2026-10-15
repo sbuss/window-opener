@@ -1,0 +1,21 @@
+{
+  "native_sha256": "7cd7c8db30c7bf850f20fe165874dc21691d87133b94cf2dba39f300f84a49c1",
+  "checker_sha256": "80969e0a3c7b0c57e3fb2a57b958c8ad645912edd57b86a10cf62fd70a37d488",
+  "scope": "Native/STEP/flat-DXF integrity only;formed rear-plate blank requires supplier bend allowance.",
+  "native_components": 92,
+  "assembly_solids": 462,
+  "valid_custom_pairs": [
+    "R01_body",
+    "R02_cover",
+    "R03_rear_hanger",
+    "R04_front_plate",
+    "R05_keeper",
+    "R06_axle"
+  ],
+  "flat_dxf_checked": [
+    "R03_rear_hanger",
+    "R04_front_plate",
+    "R05_keeper"
+  ],
+  "pass_all": true
+}

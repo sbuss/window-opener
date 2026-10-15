@@ -1,0 +1,148 @@
+1
+www.jwwinco.com  |  1-800-877-8351
+ WARNING: Cancer and Reproductive Harm — www.P65Warnings.ca.gov
+1
+Material
+2
+Width l1
+3
+Length l2
+4
+Type
+How to order
+1
+2
+3
+4
+GN 136-NI-40-40-A
+2
+3
+l1
+l2
+d1
+d2
+d3
+d4
+m1
+m2
+m3
+s
+Square
+1.5x extended
+30 1.18
+30 1.18
+45 1.77
+3 0.12
+3.2 0.13
+4 0.16
+6.4 0.25
+18 0.71
+18 0.71
+16.5 0.65
+1.5 0.06
+40 1.57
+40 1.57
+60 2.36
+4 0.16
+4.2 0.17
+5 0.20
+8.3 0.33
+25 0.98
+25 0.98
+22.5 0.89
+2 0.08
+50 1.97
+50 1.97
+75 2.95
+6 0.24
+5.2 0.20
+5 0.20
+8.3 0.33
+30 1.18
+30 1.18
+27.5 1.08
+2 0.08
+60 2.36
+60 2.36
+90 3.54
+6 0.24
+5.2 0.20
+5 0.20
+8.3 0.33
+36 1.42
+36 1.42
+33 1.30
+2 0.08
+80 3.15
+80 3.15
+120 4.72
+8 0.32
+6.2 0.24
+6 0.24
+10 0.39
+50 1.97
+50 1.97
+45 1.77
+2.5 0.10
+Dimensions in: millimeters / inches
+Metric table
+Stainless steel sheet metal hinges GN 136 are a low-cost option for light load
+applications.
+Type A can be assembled by welding or done via custom made holes in the
+hinge.
+The stainless steel versions are particularly suited for applications in highly
+aggressive conditions.
+see also...
+Page
+GN 136 Sheet Metal Hinges (Steel / Stainless Steel, Horizontally Extended)
+QVX
+GN 1362 Sheet Metal Hinges (Stainless Steel, Weldable)
+QVX
+GN 1364 Sheet Metal Hinges (Stainless Steel, Wing and Extended Wing)
+QVX
+GN 1366 Hinges (Steel Profile, Weldable)
+QVX
+Technical Information
+List of Hinge Types
+QVX
+Load Rating Information
+QVX
+Stainless Steel Characteristics
+QVX
+Hinge leafs
+•   Steel
+
+ST
+Zinc plated, blue passivated finish
+Only type B / C
+•   Stainless steel AISI 304
+     NI
+    - Plain finish
+All types
+    - Powder coated
+Black, RAL 9005, textured finish
+    NISW
+Only type B
+•   Stainless steel AISI 316
+
+A4
+Only type B / C
+Pin
+Stainless Steel
+•   AISI 304 for ST / NI / NISW
+•   AISI 316 for A4
+•   Riveted
+RoHS
+Specification
+1
+4 Type
+A
+Without bores
+(only in stainless steel NI)
+B
+With through holes
+C With countersunk holes
+Metric
+GN 136
+Sheet Metal Hinges
+Steel / Stainless Steel, Square or Vertically Extended
