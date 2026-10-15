@@ -4,7 +4,9 @@
 
 ## Arrangement
 
-Keep electronics in the separate stock plastic box, away from the moving mechanism and direct sun. Route only motor leads to the aluminum housing. This avoids heating the logic with the motor and putting its Wi-Fi antenna inside metal. Use a low-voltage12V supply; no mains circuits on the board. Retain the purchased XIAO ESP32-C3, DRV8871 driver,5V regulator and INA219 for the first carrier-board revision. This reduces new power-stage development while consolidating wiring; it is not yet the lowest-volume-production-cost design.
+Keep electronics in the separate stock plastic box, away from the moving mechanism and direct sun. Route motor leads and a separately designed motor-temperature sensor connection to the aluminum housing. This avoids heating the logic with the motor and putting its Wi-Fi antenna inside metal. Use a low-voltage12V supply; no mains circuits on the board. Retain the purchased XIAO ESP32-C3, DRV8871 driver,5V regulator and INA219 for the first carrier-board revision. This reduces new power-stage development while consolidating wiring; it is not yet the lowest-volume-production-cost design.
+
+**Heat requirement:** the sunroom exceeds100°F ambient. [Thermal requirements](THERMAL_REQUIREMENTS.md) set provisional50°C ambient and70°C sun-heated mechanical sensitivity targets, require component derating and separate board/motor temperature protection, and identify remaining qualification work. Those targets are not approved operating ratings. Temperature sensing and latched thermal shutdown are required additions; they are **not yet implemented** in the core or assigned connectors/pins below.
 
 ```mermaid
 flowchart LR

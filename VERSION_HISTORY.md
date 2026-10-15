@@ -1,5 +1,11 @@
 # Model milestones
 
+## Rev B thermal requirements supplement — 2026-10-15
+
+Records the user's sunroom ambient above100°F. Adds `controls/rev-b/THERMAL_REQUIREMENTS.md` and links it from the board architecture. Provisional design targets are50°C ambient and a70°C solar-heated mechanical sensitivity case, not measured maxima or qualified operating ratings. Requires separate motor/board temperature sensing, local latched shutdown and cooled local rearm, component derating, hot fit checks and enclosed hot-soak validation. Corrects the architecture's motor-only cable statement to reserve a separately designed temperature-sensor connection.
+
+Documentation-only: native CAD, exports, BOM and portable control implementation unchanged. Existing source ratings and thermal sensitivity numbers checked; local document link and Git diff checked. Thermal sensor selection/wiring, trip/reset thresholds, firmware/schematic implementation, actual peak site temperature and motor/board hot-spot tests remain unresolved. Prior model tags and fabrication hold remain intact.
+
 ## Rev Q6 fit audit and controller Rev B — 2026-10-15
 
 Branch `codex/q6-fit-and-controls`; milestone tag `rev-q6-fit-audit`. Q5 remains preserved at `rev-q5-integral-bearings` and pricing commit `a1478d5`. Working tree was clean before changes; native recovery files retained. Q5 screenshots moved under reference/q5_* rather than mislabeled as Q6. Historical Q5 pricing now rebuilds against a preserved BOM and tagged native, not the changed Q6 quantities.
