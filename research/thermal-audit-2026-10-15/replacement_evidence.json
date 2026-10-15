@@ -1,0 +1,55 @@
+{
+  "checked_date": "2026-10-15",
+  "manifest_created_utc": "2026-10-15T15:49:00.446872+00:00",
+  "archives": [
+    {
+      "file": "ML6_HubbedRollers_LINEAR_NEW.png",
+      "url": "https://www.meridianlab.com/wp-content/uploads/2021/12/ML6_HubbedRollers_LINEAR_NEW.png",
+      "bytes": 1468977,
+      "sha256": "d3070c5fb701c9083029949f2be879e6c8ecc4a0ee2e9379f7679cffeb61a109",
+      "status": "archived",
+      "limitation": null
+    },
+    {
+      "file": "ServoCity638264.pdf",
+      "url": "https://www.servocity.com/content/spec_sheets/638264_16_rpm_hd_precision_planetary_gearmotor_-_specifications.pdf",
+      "bytes": 446434,
+      "sha256": "2fb09fa107249f0752eae197395328aba7702c6001def2a44c6f10ccdfbfce3b",
+      "status": "archived",
+      "limitation": null
+    },
+    {
+      "file": "ServoCity638266.pdf",
+      "url": "https://www.servocity.com/content/spec_sheets/638266_23_rpm_hd_precision_planetary_gearmotor_-_specifications.pdf",
+      "bytes": 463578,
+      "sha256": "272f3b4d5b6ce150d8525f8f3bde38b071aa157ca8523e910039f80e3cfb69b3",
+      "status": "archived",
+      "limitation": null
+    },
+    {
+      "file": "MisumiMeridian.html",
+      "url": "https://us.misumi-ec.com/vona2/maker/meridianlab/mech/M0800000000/M0802000000/M0802010000/",
+      "bytes": 24808,
+      "sha256": "b8a53a5c88839222ea5be028d26aa80c31aea8d9357a8db8617b214cdfc4036b",
+      "status": "archived",
+      "limitation": "loading shell only; no stock or price evidence"
+    }
+  ],
+  "web_read_not_archived": [
+    {
+      "url": "https://www.meridianlab.com/products/ml6-stock-sizesdrive-rollers/",
+      "archive_error": "HTTP 403; content inspected with web tool"
+    },
+    {
+      "url": "https://www.meridianlab.com/ml6-precision-polyurethane/help-support/",
+      "archive_error": "HTTP 403; content inspected with web tool"
+    },
+    {
+      "url": "https://www.meridianlab.com/ml6-precision-polyurethane/where-to-purchase-ml6/",
+      "archive_error": "HTTP 403; content inspected with web tool"
+    }
+  ],
+  "no_order_or_vendor_contact": true,
+  "part_specific_drawing_found": false,
+  "metric_expanded_SKU_verified": false
+}

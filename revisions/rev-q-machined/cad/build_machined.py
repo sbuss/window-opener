@@ -9,7 +9,7 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q6 — cable-entry fit correction and tolerance audit',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q7 — specified axle, current clamps and thermal provisions',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['spring_eye_plane_offsets_mm']=[19.675,19.675]
 P['body_rear_z_mm']=-163.5
 P['body_length_mm']=192.5
@@ -34,6 +34,18 @@ P['contact_overtravel_deg']=2
 P['gland_center_xy_mm']=[-12.5,-104.5]
 P['gland_sku']='LAPP 53111200'
 P['gland_thread_length_mm']=8
+P['shaft_material']='17-4PH H1025, certified wrought stock'
+P['shaft_journal_diameter_mm']=5.985
+P['rear_bearing_outer_float_mm']=.15
+P['clamp_centres_z_mm']=[-175.0]
+P['front_capture_z_mm']=-65.0
+P['front_capture_note']='User-selected outer cast C-yoke capture plusone rear pipeclamp. Captureatflange roots betweenboltstations;all casting dimensionsphoto-estimated,physicalfitandco-swivelverificationrequired.'
+P['clear_tube_mount_zone_estimate_z_mm']=[-195,-140]
+P['site_structure_source']='User7408.jpg,2026-10-15;full wormhead/flanges/bolts and swivelpad added. Photo-estimated no-clamp zoneZ>=-140;barecapzone-195..-140provisional;measurementpending.'
+P['clamp_sku']='Walraven CR3379028'
+P['clamp_boss_radius_mm']=25.4
+P['clamp_boss_radius_assumed_mm']=25.4
+P['integral_bearing_centres_z_mm']=[-36.85,-24.7]
 P['preload_note']='Inherited P reference only; Q conditional spring requirement is calculated in output/comparison_metrics.json.'
 CY=P['roller_center_y_mm'];F=CY-27;S=V(18,-54,0);T=3.175
 p=solve(P,P['nominal_crank_angle_deg']);a=V(*p['A']);rot=A.Rotation(V(1,0,0),p['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
@@ -54,17 +66,31 @@ for o in src.Objects:
  old[n]=sh
  if n.startswith(remove):removed.append(n);continue
  if n.startswith(('Bearing_post_','Internal_pivot_pin_','Internal_fixed_bush_','Internal_shaft_spacer_','Internal_M5_')) or n=='Shaft_collar_front':removed.append(n);continue
+ if n.startswith('Direct_pipe_liner_') or n=='Direct_pipe_clamp_-40':continue
  if n.startswith('Extension_anchor_-166_') or n=='Extension_spring_-166' or n in ('Shaft_collar_rear','Front_inner_race_spacer'):continue
  if n in ('GM37_motor_envelope','GM37_output_shaft','Motor_clamp_88','Flexible_6_to_6_coupler'):sh.translate(V(0,0,2.15))
  if n.startswith('Internal_') and '-166' in n:sh.translate(V(0,0,14.5))
  if n=='Bearing_post_24':sh.rotate(V(0,CY,24),V(0,1,0),180)
  if n=='Stock_6mm_D_shaft':
-  sh=sh.common(Part.makeBox(30,30,60,V(-15,CY-15,-55)));sh.translate(V(0,0,2.15))
+  sh=Part.makeCylinder(5.985/2,60,V(0,CY,-52.85))
+  level=5.45-5.985/2
+  cut=Part.makeBox(20,12,30,V(-10,level,-19.7))
+  cut=cut.fuse(Part.makeCylinder(2,20,V(-10,level+2,-19.7),V(1,0,0)))
+  cut.rotate(V(0,0,0),V(0,0,1),45);cut.translate(V(0,CY,0))
+  sh=sh.cut(cut)
+ if n.startswith('Direct_pipe_clamp_'):
+  z={-145:-175.0}[int(n.split('_')[-1])];center=V(0,0,z-10)
+  sh=Part.makeCylinder(17.437325106,20,center).cut(Part.makeCylinder(P['tube_od']/2+2.5,20,center))
+  sh=sh.fuse(Part.makeCylinder(9,8.1,V(0,-25.4,z),V(0,1,0)))
+  for x in (-29.21,16):sh=sh.fuse(Part.makeBox(13.21,7,20,V(x,-3.5,z-10)))
+  sh=sh.cut(Part.makeCylinder(P['tube_od']/2+2.5,20,center)).cut(Part.makeCylinder(4.7625,12,V(0,-25.4,z),V(0,1,0))).removeSplitter()
  q=meta[n];sku=q['sku'];note=q['note']
- if n=='Stock_6mm_D_shaft':sku='2101-0006-0060';note='Stock 60 mm D shaft at Z=-52.85..7.15; 11 mm coupling engagement. Cantilever bending and fatigue require physical qualification; supplier alloy/strength unspecified.'
- if n=='Motor_clamp_88':note='Q5 motor clamp at Z=-85.85; feet seat on integral 10 mm pedestals. M4x18 gives 4 mm nominal engagement.'
- if n=='Flexible_6_to_6_coupler':note='Q5 25 mm coupling; rear axial stop via 2 mm spacer. Nominal 0.15 mm free axial gap avoids bearing preload; opposing stop is wheel hub via second 2 mm spacer.'
+ if n=='Stock_6mm_D_shaft':sku='Q04_axle';note='Specified 17-4PH H1025 axle,60mm long; full-round5.985+/-0.002mm journals,forward5.45+/-0.025mm D-flat and R2 runout. See Q7_INTERFACE_CONTROL.md;150N static calculation is not a fatigue proof.'
+ if n.startswith('Direct_pipe_clamp_'):sku='Walraven CR3379028';note='Current BISMAT Flash25-28mm,3/8-16 connection;58.42mm width,43.18mm height,20mm band,h25.4mm. Catalog outer envelope and simplified boss/latch; no detailed latch/tool geometry claimed.'
+ if n=='Motor_clamp_88':note='Q5 motor clamp at Z=-85.85; feet seat on integral 10 mm pedestals. M4x20 gives 6 mm nominal engagement.'
+ if n=='Flexible_6_to_6_coupler':note='Q5 25 mm coupling; rear axial stop via 2 mm spacer. Rear spacer meets coupling; nominal0.15mm free gap is at the rear OUTER bearing flange. Opposing inner-ring stop is wheel hub via second2mm spacer.'
  if n=='Bearing_post_24':note='Q4 front bearing post rotated180 degrees about vertical axis. Protruding inner race now faces front collar directly; deletes separate front spacer.'
+ if n.startswith('Direct_pipe_clamp_'):n='Direct_pipe_clamp_'+str(z)
  add(n,sh,o.Role,o.SpringMoving,q['color'],sku,note)
 A.closeDocument(src.Name)
 for n,sh in old.items():
@@ -73,19 +99,34 @@ for n,sh in old.items():
  add(n.replace('-54','-166'),shifted,q['group'],q['spring_moving'],q['color'],q['sku'],'Q4 rear station moved14.5mm; spring/anchor uses the front assembly on the wheel side of the ear; '+q['note'])
 def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
 # The existing stock2mm spacer is reused at the rear bearing.
-for name,z in [('Rear_inner_race_spacer',-41.7),('Front_inner_race_spacer',-21.7)]:
- add(name,cyl(4,2,(0,CY,z)).cut(cyl(3.05,2,(0,CY,z))),sku='1521-0008-0020',note='Stock 2 mm spacer touches inner ring only; rear coupling leaves 0.15 mm nominal axial float.')
+for name,z in [('Rear_inner_race_spacer',-41.85),('Front_inner_race_spacer',-21.7)]:
+ add(name,cyl(4,2,(0,CY,z)).cut(cyl(3.05,2,(0,CY,z))),sku='1521-0008-0020',note='Stock 2 mm spacer touches inner ring only; Rear bearing/spacer shift0.15mm back:rear outer ring floats axially with0.15mm flange gap;locating front ring retained. See Q7_INTERFACE_CONTROL.md.')
 # Catalog boundary envelopes; races and seals are simplified, no internal balls modeled.
-for name,z,front in [('Integral_bearing_rear',-39.7,False),('Integral_bearing_front',-27.7,True)]:
+for name,z,front in [('Integral_bearing_rear',-39.85,False),('Integral_bearing_front',-27.7,True)]:
  sh=cyl(9.5,6,(0,CY,z)).cut(cyl(3,6,(0,CY,z)))
  flangez=z+4.5 if front else z
  sh=sh.fuse(cyl(11,1.5,(0,CY,flangez)).cut(cyl(3,1.5,(0,CY,flangez))))
- add(name,sh,color=(.38,.40,.41),sku='SMB F626-2RS',note='Catalog envelope 6x19x6 mm, flange 22x1.5 mm included in width. Two bearings insert from opposite ends of integral boss; shaft end stops capture assembly without preload.')
+ add(name,sh,color=(.38,.40,.41),sku='SMB F626-2RS',note='Catalog envelope 6x19x6 mm, flange 22x1.5 mm included in width. Opposed bearings;rear outer flange has0.15mm free gap,front bearing locates. Slip-bonded inner journals;outer rear seat remains unbonded for thermal movement.')
 # Reverse insertion: head on moving-ear side, shoulder seats in threaded fixed boss.
 for ident,z in [(-166,-151.5),(-54,-54)]:
  shoulder_end=z+.475;headseat=shoulder_end+10
  sh=cyl(3,10,(18,-54,shoulder_end)).fuse(cyl(5,3,(18,-54,headseat))).fuse(cyl(2.5,6,(18,-54,shoulder_end-6)))
  add('Internal_pivot_pin_'+str(ident),sh,'adapter',False,sku='90323A335',note='6x10 low-head shoulder screw, M5x6 thread, reversed insertion into fixed bridge. 0.30 mm nominal moving-bushing endplay; no spacer, fixed bushing, nut or washer.')
+# Complete existing operator casing/cover flanges are obstacles, not a bare tube.
+# These are conservative photo-derived envelopes;measured sizes remain pending.
+for z in P['clamp_centres_z_mm']:
+ add('Direct_pipe_liner_'+str(z),cyl(P['tube_od']/2+2.5,20,(0,0,z-10)).cut(cyl(P['tube_od']/2,20,(0,0,z-10))),'adapter',False,color=(.12,.12,.12),sku='CR3379028 included EPDM liner',note='20mm band on photo-estimated clear tube;no clamp may pass over cast flanges/swivelpad.')
+case=cyl(21,44,(0,0,-57)).cut(cyl(P['tube_od']/2,44,(0,0,-57)))
+add('Existing_worm_head_casting',case,'housing',False,color=(.59,.59,.53),note='Photo7408gearheadoutsideenvelope;not a new part or measured-machining datum.')
+for side in (-1,1):
+ flange=Part.makeBox(8,34,87,V(14 if side>0 else -22,-17,-100))
+ flange=flange.cut(cyl(P['tube_od']/2,90,(0,0,-101)))
+ add('Existing_cover_flange_'+str(side),flange,'housing',False,color=(.66,.65,.58),note='Pairedcast/boltedstripsvisiblein7408andoppositeviews;extentZ=-100..-13 estimated. Keepfullno-clampzone toZ=-140 includingpivotpad.')
+ for z in (-40,-85):
+  sh=cyl(6.5,5,(side*22,0,z),(side,0,0))
+  add('Existing_cover_bolt_'+str(side)+'_'+str(z),sh,'housing',False,color=(.48,.48,.43),note='Existing cover bolt-head clearance envelope;photo-based position.')
+pad=cyl(17.5,30,(0,0,-132)).cut(cyl(P['tube_od']/2,30,(0,0,-132)))
+add('Existing_swivel_pad',pad,'housing',False,color=(.63,.62,.55),note='Existing integral swivel pad joins tube to transversetrunnion;photo-based keepoutextends toZ=-140.')
 def poly(ps):return Part.Face(Part.makePolygon([V(x,y,0) for x,y in ps+[ps[0]]]))
 def rounded(x,y,w,h,r):
  # Exact tangent arcs; supported inside corners, not cosmetic mesh smoothing.
@@ -130,7 +171,7 @@ for z,h in [(-85.85,10)]:
 # One continuous precision bore keeps both seats coaxial; no loose blocks/bolts.
 saddle=cyl(13.5,15,(0,CY,-38.2)).fuse(Part.makeBox(27,CY-F+1,15,V(-13.5,F-1,-38.2)))
 body=body.fuse(saddle)
-body=body.cut(cyl(9.5,17,(0,CY,-39.2)))
+body=body.cut(cyl(9.50775,17,(0,CY,-39.2)))
 # 0.3 mm entry break, bearing corner clearance; specify precision fits separately.
 body=body.cut(Part.makeCone(9.8,9.5,.3,V(0,CY,-38.2),V(0,0,1)))
 body=body.cut(Part.makeCone(9.8,9.5,.3,V(0,CY,-23.2),V(0,0,-1)))
@@ -182,6 +223,10 @@ body=body.cut(cyl(6,20,(-12.5,-104.5,-168.5)))
 gland=cyl(8.5,22,(-12.5,-104.5,-185.5)).fuse(cyl(6,8,(-12.5,-104.5,-163.5)))
 gland=gland.cut(cyl(3.5,30.2,(-12.5,-104.5,-185.6)))
 add('Cable_gland_threaded_entry',gland,color=(.12,.12,.12),sku='LAPP 53111200',note='M12x1.5,8mm mounting thread,30mm overall;17mm diameter body envelope. Screws into tapped rear wall from outside. No internal nut at motor; no enclosure ingress certification.')
+# Separate motor-temperature sensor cable uses a second, identical threaded entry.
+body=body.cut(cyl(6,20,(12.5,-104.5,-168.5)))
+sensor_gland=gland.copy();sensor_gland.translate(V(25,0,0))
+add('Cable_gland_sensor_entry',sensor_gland,color=(.12,.12,.12),sku='LAPP 53111200',note='Dedicated three-conductor motor-temperature cable entry;M12x1.5,8mm thread,17mm body envelope.')
 # Front machining/service access; bore both bearing seats from one direction.
 # Locally 2mm panel land accepts a stock 1-inch plug. 31mm inner recess clears fingers.
 body=body.cut(cyl(12.7,12,(0,CY,20)))
@@ -193,10 +238,11 @@ body=body.cut(cyl(7,22,(18,-54,-171.5))) # rear pivot-head withdrawal notch
 # Four cover screws into substantial integral rim bosses, not captured edge nuts.
 cover_xy=[(-33,-118.5),(28,-118.5),(-27,22),(22,22)] # x,z stations
 thread_specs=[dict(part='Q01_body',x=-12.5,y=-104.5,z=-163.5,axis=[0,0,1],thread='M12x1.5',thread_depth_mm=8,modeled_depth_mm=8,notes='Through thread; nominal major diameter in STEP. Select proper tap drill, nominal 10.5mm. Keep entry/exit breaks small enough for >=6mm usable thread; external gland seated against rear face.')]
+thread_specs.append(dict(part='Q01_body',x=12.5,y=-104.5,z=-163.5,axis=[0,0,1],thread='M12x1.5',thread_depth_mm=8,modeled_depth_mm=8,notes='Second threaded entry for motor sensor cable;nominal10.5mm tap drill,at least6mm usable thread.'))
 def top(z):return -58 if z<=-38 else (-75 if z>=-18 else -58-(z+38)*17/20)
 for x,z in cover_xy:
  yy=top(z);boss=cyl(5,12,(x,yy-12,z),(0,1,0));body=body.fuse(boss)
- body=body.cut(cyl(2,10,(x,yy-10,z),(0,1,0)));thread_specs.append(dict(part='Q01_body',x=x,y=yy,z=z,axis=[0,-1,0],thread='M4x0.7',thread_depth_mm=8,modeled_depth_mm=10))
+ body=body.cut(cyl(2,11,(x,yy-11,z),(0,1,0)));thread_specs.append(dict(part='Q01_body',x=x,y=yy,z=z,axis=[0,-1,0],thread='M4x0.7',thread_depth_mm=9.5,modeled_depth_mm=11))
 body=body.removeSplitter()
 # A single stepped service cover; machined as a thin open plate, not six wall panels.
 # Its underside follows the rim; extra straight material at the ramp is removed below.
@@ -220,19 +266,21 @@ cutouts=[(-28,-17,56,34,6),(-33,-152.5,64,29,3),(-33,-60,64,32,3),(12,-165.5,12,
 for x,z,w,l,rad in cutouts:cover=cover.cut(xzface(rounded(x,z,w,l,rad),-135).extrude(V(0,120,0)))
 for x,z in cover_xy:
  yy=top(z);cover=cover.cut(cyl(2.4,12,(x,yy-2,z),(0,1,0)))
- # Flat-head90deg seat: diameter8.4, clearance4.8, depth1.8.
- cover=cover.cut(Part.makeCone(2.4,4.2,1.8,V(x,yy+1.2,z),V(0,1,0)))
+ # ISO10642 stainless head maximum8.96mm;9.1mm90degree countersink.
+ cover=cover.cut(Part.makeCone(2.4,4.55,2.15,V(x,yy+.85,z),V(0,1,0)))
 for z in (-151.5,-54):cover=cover.cut(cyl(7,12,(18,-54,z-8)))
 cover=cover.removeSplitter()
 # One fixed machined bridge replaces the flat backbone and its two bolted ears.
-yoke=xzface(rounded(-31,-163.5,65,133.5,5),-43).extrude(V(0,8,0))
-bridge_edges=[e for e in yoke.Edges if e.BoundBox.YLength<1e-6 and (abs(e.BoundBox.YMin+43)<1e-6 or abs(e.BoundBox.YMin+35)<1e-6)]
+yoke=xzface(rounded(-31,-192,65,162,5),-33.4).extrude(V(0,8,0))
+bridge_edges=[e for e in yoke.Edges if e.BoundBox.YLength<1e-6 and (abs(e.BoundBox.YMin+33.4)<1e-6 or abs(e.BoundBox.YMin+25.4)<1e-6)]
 yoke=yoke.makeFillet(P['bridge_outer_radius_mm'],bridge_edges)
-for z in (-145,-40):
- yoke=yoke.cut(cyl(5,12,(0,-45,z),(0,1,0)))
- yoke=yoke.cut(cyl(11,4.825,(0,-43,z),(0,1,0)))
+for x in (-22,18):
+ yoke=yoke.fuse(Part.makeBox(4,10.6,157,V(x,-44,-190)))
+for z in P['clamp_centres_z_mm']:
+ yoke=yoke.cut(cyl(5,12,(0,-35.4,z),(0,1,0)))
+ yoke=yoke.cut(cyl(11,1.95,(0,-33.4,z),(0,1,0)))
 for z in (-151.5,-54):
- ear=poly([(-31,-43),(30,-43),(30,-88.175),(11,-88.175),(11,-63.175),(-23,-63.175),(-31,-50.175)]).extrude(V(0,0,T));ear=ear.makeFillet(2,[e for e in ear.Edges if e.BoundBox.ZLength>T-.001]);ear.translate(V(0,0,z))
+ ear=poly([(-31,-33.4),(30,-33.4),(30,-88.175),(11,-88.175),(11,-63.175),(-23,-63.175),(-31,-50.175)]).extrude(V(0,0,T));ear=ear.makeFillet(2,[e for e in ear.Edges if e.BoundBox.ZLength>T-.001]);ear.translate(V(0,0,z))
  for x,y,rad in [(18,-54,4),(-26,-47,2.25),(22,-71,2.25),(3,CY-1,14)]:ear=ear.cut(cyl(rad,10,(x,y,z-2)))
  yoke=yoke.fuse(ear)
 # Local underside pockets retain the original pivot/spring clearance datums.
@@ -242,19 +290,30 @@ for z in (-139.5,-40):
  relief=xzface(rounded(-32,z,13,20,3),-45).extrude(V(0,4,0));yoke=yoke.cut(relief)
 # Rear clamp stays clear of the old housing swivel. Its socket recess opens
 # through the relocated ear's top centre, preserving its two side load paths.
-yoke=yoke.cut(cyl(11,10.825,(0,-49,-145),(0,1,0)))
+# No second tube clamp at the front:the existing cast yoke is captured below.
 for z in (-151.5,-54):
  # Stationary boss grows rearward; moving pivot remains in existing sidewall ear.
  stop=z+.475
  yoke=yoke.fuse(cyl(6.5,10.7,(18,-54,z-7.525)))
- yoke=yoke.cut(cyl(3.05,3.175-.475+.1,(18,-54,stop)))
+ yoke=yoke.cut(cyl(3,3.175-.475+.1,(18,-54,stop)))
  yoke=yoke.cut(cyl(2.5,7,(18,-54,stop-7)))
  thread_specs.append(dict(part='Q03_bridge',x=18,y=-54,z=stop,axis=[0,0,-1],thread='M5x0.8',thread_depth_mm=7,modeled_depth_mm=7,note='6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout.'))
 # Motor rear casing sweeps past this ear; open its central area, keep wall/pivot paths.
 yoke=yoke.cut(cyl(22,5,(0,CY+7,-152)))
 yoke=yoke.removeSplitter()
+# Front captured shoe on outer cast flange roots;never touches the dark collar.
+cz=P['front_capture_z_mm']
+for x0 in (-22,14):
+ yoke=yoke.fuse(Part.makeBox(8,8.6,16,V(x0,-25.6,cz-8)))
+for x in (-28,28):
+ yoke=yoke.fuse(cyl(5,38.4,(x,-26.4,cz),(0,1,0)))
+ yoke=yoke.cut(cyl(2,21,(x,-9,cz),(0,1,0)))
+ thread_specs.append(dict(part='Q03_bridge',x=x,y=12,z=cz,axis=[0,-1,0],thread='M4x0.7',thread_depth_mm=18,modeled_depth_mm=21,note='FrontkeeperM4x20:4mmkeeper+5mmhardstop spacer;11mmnominal insertion. Casting dimensionsprovisional.'))
+yoke=yoke.removeSplitter()
+keeper=xzface(rounded(-34,cz-8,68,16,2),17).extrude(V(0,4,0))
+for x in (-28,28):keeper=keeper.cut(cyl(2.4,6,(x,16,cz),(0,1,0)))
 # Store finished pivot bores in assembly. Quote solids have7.8mm finishing pilots.
-custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cover,'follower',True,'Q02_cover'),('Machined_fixed_bridge',yoke,'adapter',False,'Q03_bridge')]
+custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cover,'follower',True,'Q02_cover'),('Machined_fixed_bridge',yoke,'adapter',False,'Q03_bridge'),('Front_capture_keeper',keeper,'adapter',False,'Q05_keeper')]
 manifest=[]
 for n,sh,role,moving,sku in custom:
  assert len(sh.Solids)==1,(n,len(sh.Solids))
@@ -268,19 +327,27 @@ for n,sh,role,moving,sku in custom:
  assert quote.isValid() and len(quote.Solids)==1,(sku,'pilot union')
  quote.exportStep(str(R/'machining'/f'{sku}.step'));sh.exportStep(str(R/'machining'/f'{sku}_finished_reference.step'))
  b=quote.BoundBox
- manifest.append(dict(id=sku,quantity=1,material='6061-T6',quote_step=sku+'.step',finished_reference=sku+'_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=quote.Volume,mass_g=quote.Volume*.0027,secondary_operation='Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md' if stations else ('M5x0.8 pivot taps with stepped 6.1 mm shoulder registers; see tapping table' if sku=='Q03_bridge' else 'Verify cover flatness and fit'),status='STUDY / supplier review required'))
+ manifest.append(dict(id=sku,quantity=1,material='6061-T6',quote_step=sku+'.step',finished_reference=sku+'_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=quote.Volume,mass_g=quote.Volume*.0027,secondary_operation='Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md' if stations else ('M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table' if sku=='Q03_bridge' else ('Flatcut4mmplate;inspect broad casting contacts and spacer stack before machining' if sku=='Q05_keeper' else 'Verify cover flatness and fit')),status='STUDY / supplier review required'))
+axle=next(q['base'] for q in items if q['name']=='Stock_6mm_D_shaft')
+axle.exportStep(str(R/'machining/Q04_axle.step'));axle.exportStep(str(R/'machining/Q04_axle_finished_reference.step'))
+b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ7_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
+for x in (-28,28):
+ spacer=cyl(3,5,(x,12,cz),(0,1,0)).cut(cyl(2.1,5,(x,12,cz),(0,1,0)))
+ add('Front_capture_spacer_'+str(x),spacer,'adapter',False,sku='1502-0006-0050',note='Stock5mmhardstop;newkeeperboltsloadshoe-to-keeperwithoutpointloadingoldcasting. Finalstopstackrequirescastingmeasurement.')
+ bolt=cyl(2,20,(x,1,cz),(0,1,0)).fuse(cyl(3.5,4,(x,21,cz),(0,1,0)))
+ add('Front_capture_M4_'+str(x),bolt,'adapter',False,sku='2800-0004-0020',note='StockM4x20keeperbolt,4mmplate+5mmspacer,11mmnominalthread;accessiblefromabove.')
 # Every changed fastener has a modeled head and a recorded grip stack.
-for z,h,L in [(-85.85,10,18)]:
+for z,h,L in [(-85.85,10,20)]:
  for x in (-16,16):
   floor_grip=4 if z==-85.85 else 5
   sh=cyl(2,L,(x,F-floor_grip,z),(0,1,0)).fuse(cyl(3.5,4,(x,F-floor_grip-4,z),(0,1,0)))
   add(f'Q_drive_M4_{z}_{x}',sh,sku=f'M4x{L} ISO4762',note=f'Counterbored floor grip{floor_grip}mm plus{h}mm integrated pedestal; nominal{L-floor_grip-h}mm engagement. Stock ServoCity M4 screw.')
 for x,z in cover_xy:
- yy=top(z);head=Part.makeCone(2,4,2,V(x,yy+1,z),V(0,1,0));sh=cyl(2,10,(x,yy-7,z),(0,1,0)).fuse(head)
- add(f'Q_cover_M4_{x}_{z}',sh,sku='M4x10 DIN7991 (K.L. Jack .4C10KFC/10)',note='Overall10mm flat-head screw,3mm cover,nominal7mm thread engagement; M4 taps8mm deep. DIN7991 catalog item; head-envelope tolerance and corrosion finish need final procurement confirmation.')
-for z in (-145,-40):
- sh=cyl(4.7625,15.875,(0,-38.175,z),(0,1,0)).fuse(cyl(8.5,7,(0,-45.175,z),(0,1,0)))
- add('Q_clamp_bolt_'+str(z),sh,'adapter',False,sku='3/8-16 x5/8 bolt envelope',note='Counterbored bridge retains original3.175mm bolt grip and12.7mm nominal insertion. Conservative17mm-dia x7mm circular head envelope encloses ordinary3/8 hex head;22mm recess. Still conditional on selected stock-clamp thread/depth and socket access.')
+ yy=top(z);head=Part.makeCone(2,4.48,2.48,V(x,yy+.52,z),V(0,1,0));sh=cyl(2,10,(x,yy-7,z),(0,1,0)).fuse(head)
+ add(f'Q_cover_M4_{x}_{z}',sh,sku='Accu SSK-M4-10-A2 ISO10642',note='ISO10642 stainless10mm overall,headup to8.96mm,9.1mm countersink;9.5mm minimum usable M4 thread. Includes countersink-seating depth in worst-case engagement check.')
+for z in P['clamp_centres_z_mm']:
+ sh=cyl(4.7625,12.7,(0,-31.45,z),(0,1,0)).fuse(cyl(8.5,7,(0,-38.45,z),(0,1,0)))
+ add('Q_clamp_bolt_'+str(z),sh,'adapter',False,sku='3/8-16 x1/2 hex bolt',note='6.05mm bridge grip gives6.65mm nominal insertion;shorterbolt avoids old12.7mm insertion reaching pipe. Conservative17x7mm head,22mm recess. Verify selected clamp usable thread before torque.')
 # Save posed native assembly and a mesh in mechanism coordinates for real linkage motion.
 for q in items:
  sh=q['base'].copy()

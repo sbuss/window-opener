@@ -31,14 +31,37 @@ for z in (-85.85,):
   assert footarea>9 and basearea>9,(z,x,footarea,basearea)
   bolt=q[f'Q_drive_M4_{z}_{x}'];bb=bolt.BoundBox
   engagement=bb.YMax-y
-  assert abs(engagement-4)<.002 and abs(bb.YMin-(F-grip-4))<.002
+  assert abs(engagement-6)<.002 and abs(bb.YMin-(F-grip-4))<.002
   checks.append(dict(z_mm=z,x_mm=x,seat_y_mm=y,foot_contact_area_mm2=footarea,pedestal_contact_area_mm2=basearea,nominal_thread_engagement_mm=engagement))
 clamps=[]
-for z in (-145,-40):
- seat=annulus(0,-35,z,5,7)
- ca=area_at(q['Direct_pipe_clamp_'+str(z)],seat,-35);ba=area_at(q['Machined_fixed_bridge'],seat,-35)
+for z in P['clamp_centres_z_mm']:
+ seat=annulus(0,-25.4,z,5,7)
+ ca=area_at(q['Direct_pipe_clamp_'+str(z)],seat,-25.4);ba=area_at(q['Machined_fixed_bridge'],seat,-25.4)
  assert ca>75 and ba>75,(z,ca,ba)
  clamps.append(dict(z_mm=z,schematic_clamp_contact_area_mm2=ca,bridge_contact_area_mm2=ba))
+# Front capture: two broad upper/lower lands, spacer hard stops, and new bolt seating.
+front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_fixed_bridge'];keeper=q['Front_capture_keeper']
+for side in (-1,1):
+ x=14 if side>0 else -22
+ for face_y,newpart in [(-17,bridge),(17,keeper)]:
+  # Plane API orientation differs across OCCT builds: use an explicit XZ wire.
+  land=Part.Face(Part.makePolygon([V(x,face_y,cz-8),V(x+8,face_y,cz-8),V(x+8,face_y,cz+8),V(x,face_y,cz+8),V(x,face_y,cz-8)]))
+  oldarea=area_at(q['Existing_cover_flange_'+str(side)],land,face_y)
+  newarea=area_at(newpart,land,face_y)
+  assert abs(oldarea-128)<.002 and abs(newarea-128)<.002,(side,face_y,oldarea,newarea)
+  front.append(dict(side=side,y_mm=face_y,casting_land_area_mm2=oldarea,new_land_area_mm2=newarea))
+for x in (-28,28):
+ spacer=q['Front_capture_spacer_'+str(x)]
+ for y,part in [(12,bridge),(17,keeper)]:
+  seat=annulus(x,y,cz,2.4,3)
+  aa=area_at(spacer,seat,y);bb=area_at(part,seat,y)
+  assert abs(aa-10.1787602)<.002 and abs(bb-10.1787602)<.002,(x,y,aa,bb)
+ bolt=q['Front_capture_M4_'+str(x)]
+ insertion=12-bolt.BoundBox.YMin
+ assert abs(insertion-11)<.002
+ headseat=annulus(x,21,cz,2.4,3.5)
+ assert area_at(keeper,headseat,21)>20 and area_at(bolt,headseat,21)>20
+ front.append(dict(x_mm=x,hardstop_stack_mm=9,nominal_M4_insertion_mm=insertion,stock_spacer_seated=True,bolt_head_seated=True))
 pivot_seats=[]
 for name,stations in [('Machined_body',(-145.5,-48))]:
  for z in stations:
@@ -73,5 +96,5 @@ for z in (-145.5,-48):
  obstruction=body.common(opening).Volume
  assert obstruction<.002,(z,'middle web not removed',obstruction)
  wall_paths.append(dict(station_z_mm=z,central_opening_clear=True))
-out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,integral_bearing_seats=bearing_seats,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),pass_all=True,front_capture=front,sidewall_paths=wall_paths,pivot_seats=pivot_seats,feet=checks,integral_bearing_seats=bearing_seats,clamp_faces=clamps,scope='Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength.')
 (R/'output/support_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2))

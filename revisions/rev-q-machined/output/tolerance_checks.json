@@ -1,0 +1,79 @@
+{
+  "revision": "Q7",
+  "native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
+  "scope": "Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.",
+  "calculated_budgets_pass": true,
+  "physical_validation": false,
+  "pivot": {
+    "diametral_clearance_mm": [
+      0.019999999999999574,
+      0.09299999999999997
+    ],
+    "total_sweep_deg": 10,
+    "combined_axis_error_requirement_mm": 0.04,
+    "short_bush_mismatch_bound_mm": 0.007792972240325474,
+    "minimum_radial_clearance_mm": 0.009999999999999787,
+    "axial_freedom_mm": [
+      0.15000000000000036,
+      0.5
+    ],
+    "minimum_uniform70C_axial_freedom_mm": 0.14850000000000035
+  },
+  "axle": {
+    "diametral_journal_clearance_mm": [
+      0.004999999999999893,
+      0.017000000000000348
+    ],
+    "outer_ring_clearance_mm": [
+      0.010000000000001563,
+      0.028999999999999915
+    ],
+    "rear_flange_min_gap_at70C_mm": 0.0913,
+    "intended_retention": "641 on both inner journals/front outer only;rear outer unbonded axial slide"
+  },
+  "motor_screws": {
+    "sku": "2800-0004-0020",
+    "insertion_mm": [
+      5.599999999999998,
+      6.400000000000002
+    ],
+    "purchased_usable_thread_acceptance_mm": 6.8
+  },
+  "cover_screws": {
+    "sku": "SSK-M4-10-A2",
+    "insertion_mm": [
+      6.6499999999999995,
+      8.16
+    ],
+    "usable_thread_mm": 9.5,
+    "thread_reserve_mm": 1.3399999999999999,
+    "countersink_settlement_bound_mm": 0.81,
+    "minimum_counterbore_web_mm": 0.75
+  },
+  "front_capture": {
+    "keeper_thickness_mm": [
+      3.9,
+      4.1
+    ],
+    "stock_spacer_acceptance_mm": [
+      4.9,
+      5.1
+    ],
+    "M4_insertion_mm": [
+      10.5,
+      11.500000000000002
+    ],
+    "usable_Q03_thread_mm": 18,
+    "casting_throat_is_measurement_gate": true
+  },
+  "clamp": {
+    "sku": "CR3379028",
+    "insertion_mm": [
+      5.838000000000001,
+      7.208
+    ],
+    "pipe_clearance_min_mm": 4.504674894096999,
+    "unpublished_thread_depth_is_inspection_gate": true
+  },
+  "status": "Drawing budgets closed;actual hardware,load,thermal and installation acceptance remain required"
+}

@@ -1,0 +1,43 @@
+{
+  "retrieved_utc": "2026-10-15T15:27:19.898211+00:00",
+  "results": [
+    {
+      "key": "s5_canduit",
+      "url": "https://www.s-5.com/products/secure-condensate-lines-on-metal-roof/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "s5_resources",
+      "url": "https://www.s-5.com/resources/",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "key": "s5_canduit_cut_sheet",
+      "url": "https://3482954.fs1.hubspotusercontent-na1.net/hubfs/3482954/Resources/Product%20Documents/Utility/CanDuit%20Pipe%20Clamp/WEB-Hybrid-Sales-Tech-CanDuit-Pipe-Clamp-Cut-Sheet.pdf",
+      "final_url": "https://3482954.fs1.hubspotusercontent-na1.net/hubfs/3482954/Resources/Product%20Documents/Utility/CanDuit%20Pipe%20Clamp/WEB-Hybrid-Sales-Tech-CanDuit-Pipe-Clamp-Cut-Sheet.pdf",
+      "bytes": 1490779,
+      "file": "s5_canduit_cut_sheet.pdf"
+    },
+    {
+      "key": "nvent_454005",
+      "url": "https://www.nvent.com/en-us/caddy/products/efs454005",
+      "final_url": "https://www.nvent.com/en-us/caddy/products/efs454005",
+      "bytes": 270146,
+      "file": "nvent_454005.html"
+    },
+    {
+      "key": "voomi_454005",
+      "url": "https://voomisupply.com/products/nvent-caddy-454005-superfix-454-standard-duty-1-each.js",
+      "final_url": "https://voomisupply.com/products/nvent-caddy-454005-superfix-454-standard-duty-1-each.js",
+      "bytes": 3935,
+      "file": "voomi_454005.json"
+    },
+    {
+      "key": "walraven_dims",
+      "url": "https://library.walraven.com/repository/rnd/documents/EN-US/Bifix%C2%AE%205000%20G2%20%28BUP1000%29%20-%20A%2025%20200%20%28EN-US%29.pdf",
+      "final_url": "https://files.walraven.com/repository/rnd/documents/EN-US/Bifix%C2%AE%205000%20G2%20%28BUP1000%29%20-%20A%2025%20200%20%28EN-US%29.pdf",
+      "bytes": 552865,
+      "file": "walraven_dims.pdf"
+    }
+  ]
+}

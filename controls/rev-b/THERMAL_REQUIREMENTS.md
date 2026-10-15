@@ -1,6 +1,6 @@
 # Sunroom thermal requirements — 2026-10-15
 
-**Status: design requirements, not a qualified operating rating.** User reports ambient above 100°F (37.8°C). The actual maximum, solar heating, motor temperature rise and duty cycle have not been measured. The existing portable control core does not yet implement temperature protection.
+**Status: design requirements, not a qualified operating rating.** User reports ambient above 100°F (37.8°C). The actual maximum, solar heating, motor temperature rise and duty cycle have not been measured. The portable core now implements two-sensor temperature protection and passes host tests; embedded adapters and electrical validation remain. [Completed calculations and selections](THERMAL_AUDIT.md) provide the heat budget.
 
 ## Design envelope
 
@@ -14,14 +14,14 @@
 |---|---|
 | Motor and gearbox | Manufacturer ambient/duty limits, winding/gearbox temperature limits and lubricant specification; hot start, full-travel and repeated-operation measurements. Motor-case temperature is a proxy with lag, not a winding measurement. |
 | Tire, bushings, bearing seals/grease, clamp liner and plug | Exact purchased material temperature/UV ratings; hot creep, grip, tire deformation and bearing rotation/endplay checks. |
-| Bearing seats and pivots | Check hot and cold tolerance extremes, including temperature gradients and purchased tolerances. Q6's existing 20→70°C calculation gives 0.01102 mm extra diametral clearance at a 19 mm aluminum/steel seat and 0.0087 mm differential growth over 15 mm; this is sensitivity analysis only. |
+| Bearing seats and pivots | Check hot and cold tolerance extremes, including temperature gradients and purchased tolerances. The existing 20→70°C calculation gives 0.01102 mm extra diametral clearance at a 19 mm aluminum/steel seat and 0.0087 mm differential growth over 15 mm; this is sensitivity analysis only. |
 | Driver and regulator | Use the actual breakout/carrier copper, enclosure and duty cycle to establish temperature rise and current derating. Chip ambient/junction ratings and thermal shutdown are not whole-board ratings or normal control setpoints. |
 | Logic, sensors and connectors | Select documented operating ratings with headroom above measured local temperatures. Seeed lists the XIAO ESP32-C3 working range as −40…85°C; that does not qualify the rest of this assembly. |
 | Supply, cable and capacitors | Verify the exact supply's ambient derating and cable insulation limits. Prefer 105°C-rated electrolytics, with ripple/life checked at actual temperature; this alone does not qualify a module containing other parts. |
 
 ## Required local thermal protection
 
-The room-temperature sensor used for 75°F-open / 70°F-close automation is separate from equipment protection. Provide temperature measurement near the driver/regulator hot spot **and at the remote motor case**. A sensor in the shaded control box cannot protect a sun-heated motor. Sensor parts, interfaces, mounting and cable routing remain to be selected; do not assume the existing motor cable/gland has spare capacity.
+The room-temperature sensor used for 75°F-open / 70°F-close automation is separate from equipment protection. Provide temperature measurement near the driver/regulator hot spot **and at the remote motor case**. A sensor in the shaded control box cannot protect a sun-heated motor. Two genuine DS18B20+ sensors and a3.3V DS2482S-100+ bridge are selected. Separate105°C Alpha5102C/5103C cables and two modeled motor glands provide independent motor/sensor entries. Board schematic, cable noise checks and physical sensor mounting/correlation remain.
 
 Before commissioning, establish separate board and motor trip limits from the weakest applicable component rating, measured sensor-to-hot-spot offset, sensor error and transient lag, with margin. Do not use 50°C or 70°C automatically as shutdown settings. The controller must:
 
@@ -36,7 +36,7 @@ The schematic must also review an independent motor thermal cutoff if the motor 
 
 Test the closed electronics box at the design ambient with Wi-Fi active and maximum allowed motor duty. Log motor case, enclosure, board hot spots and supply temperatures through steady operation and cooldown. Check starts at hot soak, repeated full travel, sensor failures, threshold boundaries, shutdown latency and reset behavior. Correlate case/board sensors to protected hot spots. Inspect hot mechanical grip, bearing freedom and tire contact. Revise the envelope if site measurements exceed it.
 
-No fan, new enclosure geometry, sensor SKU or protective cutoff is released by this document. Thermal logic, sensor wiring, schematic integration and physical validation remain outstanding.
+The updated BOM selects Hammond1554V2GY, MeanWellGST60A12-P1J, Alpha5102C/5103C, DS18B20+ and DS2482S-100+. The portable logic enforces fresh readings and latched thermal faults; commissioned trip/reset thresholds remain unset. No fan or independent motor cutoff is selected. Sensor adapters/wiring, schematic integration and physical hot-soak validation remain outstanding.
 
 ## Primary sources
 

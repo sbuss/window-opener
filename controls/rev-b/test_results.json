@@ -1,11 +1,11 @@
 {
   "scope": "Host-only control core and Boolean hardware model; no embedded build, electrical validation or firmware flash",
-  "result": "19 control scenarios and 48 hardware-gate truth cases passed",
+  "result": "27 control scenarios and 48 hardware-gate truth cases passed",
   "passed": true,
   "hardware_validated": false,
   "firmware_delivered": false,
   "files": {
-    "controller.hpp": "dc2f369825e67a28070aa45ca20a8a2bfb5c04e8ce39452915f67585a02a4919",
-    "test_controller.cpp": "73c2b0bd3a4da958aad463961034bcc46d845a1bff75344ba5785709a9152098"
+    "controller.hpp": "e20a9a618edcf4e6e86adf38438eeb3d1cb62bfe40074bcb8369356512188cd2",
+    "test_controller.cpp": "b01eb502de68f35436d9db669a8320c701e2487d94c912e7c5c78d469f59cb54"
   }
 }

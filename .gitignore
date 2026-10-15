@@ -11,3 +11,6 @@ __pycache__/
 # Temporary document previews and downloadable copies of tracked deliverables.
 output/qa/
 transom-drive-*.zip
+
+# Local research raster previews; source diagrams and final reviews are versioned.
+research/clamp-audit-2026-10-15/*_preview.png

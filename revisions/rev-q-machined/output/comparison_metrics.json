@@ -1,10 +1,10 @@
 {
-  "native_sha256": "6b6e63432d1646e6b53cd41eeb55667085d8a39a0ea3d3372f3c597a3eb82239",
+  "native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
-  "new_custom_pieces": 3,
+  "new_custom_pieces": 5,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 823.551068646982,
+  "new_custom_mass_g": 953.3677412480332,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
@@ -12,26 +12,24 @@
   },
   "new_custom_bounds": {
     "x_mm": 73.81262840643267,
-    "y_mm": 86.41620252129869,
-    "z_mm": 195.3013348099414
+    "y_mm": 142.4162025212987,
+    "z_mm": 222.81262840643268
   },
-  "removed_screws_net": 14,
-  "removed_nuts": 18,
-  "removed_washers": 8,
-  "removed_spacers": 5,
   "baseline_moving_mass_assumed_kg": 1.2,
-  "estimated_moving_mass_change_g": 190.82193271711435,
-  "estimated_new_moving_mass_kg": 1.3908219327171143,
-  "gravity_moment_change_Nmm": 54.86377614451898,
-  "conditional_spring_torque_Nmm": 1768.463776144519,
-  "conditional_spring_force_each_N": 20.096179274369533,
+  "estimated_moving_mass_change_g": 226.55628735303458,
+  "estimated_new_moving_mass_kg": 1.4265562873530344,
+  "gravity_moment_change_Nmm": 56.92028380846049,
+  "conditional_spring_torque_Nmm": 1770.5202838084604,
+  "conditional_spring_force_each_N": 20.119548679641596,
   "physical_validation": false,
   "delivered_price_usd": null,
-  "q4_to_q5": {
+  "axle_mass_g": 12.898174548680332,
+  "custom_mass_scope": "new_custom_mass_g covers four6061pieces;axle_mass_g separately records fifth17-4part",
+  "q4_to_q7": {
     "prior_native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
     "prior_body_mass_g": 609.2276043927727,
-    "new_body_mass_g": 575.3478053452374,
-    "body_mass_removed_g": 33.87979904753537,
+    "new_body_mass_g": 572.7503369492304,
+    "body_mass_removed_g": 36.47726744354237,
     "nominal_housing_length_before_mm": 215.5,
     "nominal_housing_length_after_mm": 192.5,
     "nominal_width_mm": 71,
@@ -40,8 +38,8 @@
     "pivot_shoulder_before_mm": 20,
     "pivot_shoulder_after_mm": 10,
     "component_groups_before": 105,
-    "component_groups_after": 93,
-    "custom_mass_removed_g": 44.58692191425045,
+    "component_groups_after": 104,
+    "custom_mass_removed_g": -85.2297506868008,
     "scope": "Geometric comparison; cantilever axle loads are higher and require physical qualification."
   },
   "bench_cover_lift": {

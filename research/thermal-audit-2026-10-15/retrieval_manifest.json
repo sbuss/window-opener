@@ -1,0 +1,91 @@
+[
+  {
+    "file": "motor_drawing.pdf",
+    "url": "https://cdn.robotshop.com/rbm/a00a7635-653b-4220-aac9-b0c23c5c5e2c/0/0c61ab0d-4d78-4637-b7e9-8c2fee779b8a/927ed203_37SG-3530-EN.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.431850+00:00",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "file": "drv8871.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.432319+00:00",
+    "status": "archived",
+    "final_url": "https://www.ti.com/lit/ds/symlink/drv8871.pdf",
+    "bytes": 1582709,
+    "sha256": "09de551aa0c6d090fd14b000634cfd894d782a050eed13110fe2eb10f1b548bf"
+  },
+  {
+    "file": "mpm3610.pdf",
+    "url": "https://www.monolithicpower.com/en/documentview/productdocument/index/version/2/document_type/Datasheet/lang/en/sku/MPM3610GQV-Z/document_id/2090/",
+    "retrieved_utc": "2026-10-15T15:29:23.432485+00:00",
+    "status": "failed",
+    "error": "response is not a PDF; not archived as PDF"
+  },
+  {
+    "file": "DS18B20.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS18B20.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.432598+00:00",
+    "status": "failed",
+    "error": "[Errno 60] Operation timed out"
+  },
+  {
+    "file": "DS2482-100.pdf",
+    "url": "https://www.analog.com/media/en/technical-documentation/data-sheets/DS2482-100.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.432685+00:00",
+    "status": "failed",
+    "error": "[Errno 60] Operation timed out"
+  },
+  {
+    "file": "Alpha5102C.pdf",
+    "url": "https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=5102C",
+    "retrieved_utc": "2026-10-15T15:29:23.432768+00:00",
+    "status": "archived",
+    "final_url": "https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=5102C",
+    "bytes": 661725,
+    "sha256": "7b1c1904eed92673d5d324904c589e0dcca0c7315fbf2079293e4dd41a0537f0"
+  },
+  {
+    "file": "Alpha5103C.pdf",
+    "url": "https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=5103C",
+    "retrieved_utc": "2026-10-15T15:29:23.432882+00:00",
+    "status": "archived",
+    "final_url": "https://www.alphawire.com/disteAPI/SpecPDF/DownloadProductSpecPdf?productPartNumber=5103C",
+    "bytes": 661165,
+    "sha256": "d815b34a3f8283e72401fe7b6fb0ddaeca2c0ef17217e131c672dc9b0c20242e"
+  },
+  {
+    "file": "SMB-F626-2RS.pdf",
+    "url": "https://www.smbbearings.com/firebrick/ckeditor/plugins/upload/Uploads/Documents/bearingpdfs/F626-2RS-flanged-miniature-bearing-6x19x6mm.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.432968+00:00",
+    "status": "archived",
+    "final_url": "https://www.smbbearings.com/firebrick/ckeditor/plugins/upload/Uploads/Documents/bearingpdfs/F626-2RS-flanged-miniature-bearing-6x19x6mm.pdf",
+    "bytes": 116628,
+    "sha256": "91a9bf2abcd4641de0725ed6934dc512ae5ccd1badd256f352fd4474864bcdf4"
+  },
+  {
+    "file": "Panasonic-FR.pdf",
+    "url": "https://industrial.panasonic.com/cdbs/www-data/pdf/RDF0000/ABA0000C1259.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.544167+00:00",
+    "status": "failed",
+    "error": "The read operation timed out"
+  },
+  {
+    "file": "GST60A-SPEC.pdf",
+    "url": "https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC.PDF",
+    "retrieved_utc": "2026-10-15T15:29:23.614432+00:00",
+    "status": "archived",
+    "final_url": "https://www.meanwell.com/Upload/PDF/GST60A/GST60A-SPEC.PDF",
+    "bytes": 1060041,
+    "sha256": "7feee0cf68d1bebf76d391f94abea327496ba0fa186541e239139dcfd4ffcbb0"
+  },
+  {
+    "file": "ina219.pdf",
+    "url": "https://www.ti.com/lit/ds/symlink/ina219.pdf",
+    "retrieved_utc": "2026-10-15T15:29:23.824466+00:00",
+    "status": "archived",
+    "final_url": "https://www.ti.com/lit/ds/symlink/ina219.pdf",
+    "bytes": 892731,
+    "sha256": "58004eda854d07478e6fc6f4398c114f60a3bcf18d4877471c7c1a306d1fa1cb"
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "audit_date": "2026-10-15",
+  "selected_manufacturer": "Walraven",
+  "selected_product": "BISMAT Flash",
+  "manufacturer_article": "CR3379028",
+  "quantity": 1,
+  "retailer_article": "WALCR3379028",
+  "buy_url": "https://www.thegranitegroup.com/product/WALCR3379028",
+  "retailer_observation": "Ships Direct; quantity entry and Add to Cart; no public firm price, inventory count or delivery date verified",
+  "manufacturer_product_url": "https://www.walraven.com/us/products/bismat-flash/",
+  "catalog_edition": "EN-USA 03/2025",
+  "dimensions_mm": {
+    "clamping_range": [
+      25,
+      28
+    ],
+    "B_total_width_nominal": 58.42,
+    "H_nut_face_to_opposite_ring_nominal": 43.18,
+    "h_pipe_axis_to_nut_mount_face_nominal": 25.4,
+    "band_width": 20,
+    "band_thickness": 1.25
+  },
+  "mount_thread": {
+    "designation": "3/8-16 UNC female",
+    "printed_us_catalog_designation": "3/8 inch",
+    "printed_manufacturer_epd_index_designation": "UNC 3/8 inch",
+    "pitch_basis": "16 TPI follows from standard 3/8 UNC designation; not separately printed in US sheet",
+    "usable_depth_mm": null,
+    "blind_or_through": null,
+    "boss_external_dimensions_mm": null
+  },
+  "closing_screw": "M6",
+  "catalog_hanger_load_lbf": 180,
+  "catalog_load_does_not_qualify_opener_torque_or_grip": true,
+  "known_unpublished_dimensions": [
+    "pipe-axis offset within B",
+    "boss outside dimensions",
+    "boss axial length",
+    "usable full mounting thread depth",
+    "blind or open thread termination",
+    "dimensional tolerances"
+  ],
+  "mounting_remedy": "Current Q7: open flatseat,3/8-16x1/2hexbolt through6.05+/-0.05grip;5.838-7.208insertion requires actual full-thread depth/tip-clearance inspection. Adjustable stockstud/externalnut is fallback if bolt cannot meet acceptance. No stock clamp drilling.",
+  "preassembly_requirements": [
+    "Confirm actual housing diameter and ovality within clamp range",
+    "Confirm 3/8-16 stud fit and sufficient full thread engagement",
+    "Inspect internal termination and keep stud tip at least 1 mm clear of band/liner/housing",
+    "Verify boss footprint, closure envelope and access at the rear station",
+    "Verify anti-slip grip under expected mechanism torque/load"
+  ]
+}

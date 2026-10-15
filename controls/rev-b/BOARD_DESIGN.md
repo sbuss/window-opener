@@ -1,12 +1,12 @@
 # Controller Rev B — architecture and tested control core
 
-**Design stage: hardware architecture and host-tested logic. No routed PCB, Gerbers, flashed firmware or electrical bench validation yet.** The mechanical Q6 audit is in `revisions/rev-q-machined/audit/FIT_AUDIT.md`. Mechanical fabrication remains held for the unresolved purchased fits and shaft/clamp qualification. This board design supersedes Rev A's manual wiring as the intended end-state; do not wire both circuits together.
+**Design stage: hardware architecture and host-tested logic. No routed PCB, Gerbers, flashed firmware or electrical bench validation yet.** The mechanical Q7 audit is in `revisions/rev-q-machined/audit/FIT_AUDIT.md`. Mechanical fabrication remains held for the unresolved purchased fits and shaft/clamp qualification. This board design supersedes Rev A's manual wiring as the intended end-state; do not wire both circuits together.
 
 ## Arrangement
 
-Keep electronics in the separate stock plastic box, away from the moving mechanism and direct sun. Route motor leads and a separately designed motor-temperature sensor connection to the aluminum housing. This avoids heating the logic with the motor and putting its Wi-Fi antenna inside metal. Use a low-voltage12V supply; no mains circuits on the board. Retain the purchased XIAO ESP32-C3, DRV8871 driver,5V regulator and INA219 for the first carrier-board revision. This reduces new power-stage development while consolidating wiring; it is not yet the lowest-volume-production-cost design.
+Keep electronics in the separate stock plastic box, away from the moving mechanism and direct sun. Route motor leads and a separate motor-temperature sensor cable to the aluminum housing. This avoids heating the logic with the motor and putting its Wi-Fi antenna inside metal. Use a low-voltage12V supply; no mains circuits on the board. Retain the purchased XIAO ESP32-C3, DRV8871 driver,5V regulator and INA219 for the first carrier-board revision. This reduces new power-stage development while consolidating wiring; it is not yet the lowest-volume-production-cost design.
 
-**Heat requirement:** the sunroom exceeds100°F ambient. [Thermal requirements](THERMAL_REQUIREMENTS.md) set provisional50°C ambient and70°C sun-heated mechanical sensitivity targets, require component derating and separate board/motor temperature protection, and identify remaining qualification work. Those targets are not approved operating ratings. Temperature sensing and latched thermal shutdown are required additions; they are **not yet implemented** in the core or assigned connectors/pins below.
+**Heat requirement:** the sunroom exceeds100°F ambient. [Thermal requirements](THERMAL_REQUIREMENTS.md) set provisional50°C ambient and70°C sun-heated mechanical sensitivity targets, require component derating and separate board/motor temperature protection, and identify remaining qualification work. Those targets are not approved operating ratings. The portable core now implements two fresh protection readings, separate trip/reset thresholds and latched thermal shutdown. Sensors and the bus are selected below; GPIO/I2C adapters, schematic and PCB are not yet built. See [completed thermal calculations](THERMAL_AUDIT.md).
 
 ```mermaid
 flowchart LR
@@ -38,7 +38,7 @@ This protects against the stated normal endpoint, stale sensor, jam/timeout and 
 
 ## Pin and connector plan
 
-The original C3 stays; one MCP23008 input expander at0x20 provides diagnostic contacts/buttons. INA219 remains0x40; optional SHT41 is0x44. GPIO2/8/9 boot-strapping pins remain unused. Disable UART logging on GPIO20/21.
+The original C3 stays; a DS2482S-100+ at0x18 serves both protection sensors; one MCP23008 input expander at0x20 provides diagnostic contacts/buttons. INA219 remains0x40; optional SHT41 is0x44. GPIO2/8/9 boot-strapping pins remain unused. Disable UART logging on GPIO20/21.
 
 | XIAO marking | ESP32-C3 GPIO | Function |
 |---|---:|---|
@@ -63,7 +63,11 @@ The original C3 stays; one MCP23008 input expander at0x20 provides diagnostic co
 
 Expander pins default to inputs; initialize all explicitly. Use hardware input pull resistors. Poll/validate all inputs within the50ms loop. I2C transaction timeouts are bounded; no sample may be considered fresh merely because a cached value exists. Expander failure inhibits commands and stops movement. Addresses/footprints/board revisions must be checked before layout.
 
-Connectors: J1=12V/GND after fuse/disconnect; J2=MOTOR A/B; J3=OPEN COM5V/NC/NO; J4=CLOSE COM5V/NC/NO; J5=OPEN/CLOSE/ARM/GND; J6=3V3/GND/SDA/SCL for optional room sensor. Keep motor and sensor connectors distinct/keyed. Do not route motor current through signal-terminal traces. The16AWG fuse-holder leads still need a connector sized for them or proper insulated junctions to the22AWG board cable.
+Connectors: J7=3V3/GND/1-Wire for the remote motor DS18B20+, keyed separately from motor power; J1=12V/GND after fuse/disconnect; J2=MOTOR A/B; J3=OPEN COM5V/NC/NO; J4=CLOSE COM5V/NC/NO; J5=OPEN/CLOSE/ARM/GND; J6=3V3/GND/SDA/SCL for optional room sensor. Keep motor and sensor connectors distinct/keyed. Do not route motor current through signal-terminal traces. The16AWG fuse-holder leads still need a connector sized for them or proper insulated junctions to the22AWG board cable.
+
+Use two genuine, externally powered DS18B20+ sensors: one bonded thermally to the motor case with electrical insulation where needed, one at a board location correlated to the hottest driver/regulator/logic point. Bind fixed ROM identities to their roles; missing or swapped identity is a sensor fault. DS2482S-100+ operates at3.3V, both address pins low for0x18, standard1-Wire mode. Allow100nF local bypass. Use11-bit conversions (maximum375ms), scheduled every500ms; publish timestamp only on a completed, CRC-checked conversion. Check device/reset/presence/CRC status and use bounded I2C timeouts. Do not mark cached values fresh. Treat power-on85°C placeholder as invalid until a completed conversion; account for the datasheet's error in commissioning.
+
+Separate Alpha5103C sensor cable passes through the second motor gland; Alpha5102C carries motor current through the other. Both have105°C insulation and sunlight resistance. Provisional sensor bus length≤3m, within a calculated1nF budget; validate actual capacitance, waveforms and motor-noise immunity. Keep signal/power routing apart and specify ESD/filtering on the schematic. The larger Hammond1554V2GY control box belongs in shade; the MeanWellGST60A12-P1J preferably stays outside the hot room. Sensor location and attachments require hot-spot/lag measurements, not just CAD fit.
 
 Retain local470µF/25V and100nF driver bypass,100nF at motor terminals, and100nF per logic IC. Review bulk capacitance/regeneration, current limit, TVS/reverse-polarity protection and supply/buck margins during the actual schematic. The DRV8871's nominal~2A stock limit exceeds the selected motor's1.6A stall and is **not** the motor-protection setting. The INA219 shunt belongs only in the motor-supply branch, with logic/buck upstream. Full-speed DC only initially; PWM would change the current-measurement interpretation.
 
@@ -77,6 +81,7 @@ The portable C++17 core is compiled/tested on the host, with no dependency on a 
 - Fresh OPEN/CLOSE requests get500ms all-off delay. Reversal stops first; repeated commands do not renew the running timeout. STOP cancels queued movement and disables Auto.
 - NC opens remove hardware drive immediately. Software settles the NC/NO pair for30ms. `NC=0, NO=1` is a plausible endpoint; equal NC/NO states or both endpoints active are faults. Implausibly early full-travel endpoint is a fault. Starting mid-travel requires a manual command, not inferred elapsed-time position.
 - Current samples must be finite, within the configured sensor range and≤150ms old. A provisional0.7A threshold may be explored only on a supervised bench; it is **not** encoded as a commissioned default. Startup blanking is bounded to300ms and overload persistence to250ms. Current/watchdog settings must be validated against the motor's heating and real load.
+- Both board and motor protection readings must be finite, plausible and≤1000ms old. Trips latch even while armed/idle; STOP cannot hide an overtemperature. Cooling must reach separately configured reset thresholds and a fresh local acknowledgement is required. Defaults set thermal_qualified=false, so no temperature limits are silently commissioned. Test fixture65/70°C thresholds are examples only.
 - Independent directional maximum run times stop low-current slipping as well as ordinary travel. Derive from measured travel; do not substitute a120s placeholder. No automatic jam retry.
 - Faults latch, request persistent storage, clear position and disable Auto. Reset does not restart. A local acknowledgement and successful storage operation are explicit inputs to rearming. `persist_fault_requested` is a request to a future flash adapter, not evidence that flash was written.
 - An endpoint signal indicates switch state, not independent proof that the sash actually moved. Actual flags, travel consistency and wiring faults must be tested.
@@ -85,7 +90,7 @@ The existing Home Assistant template implements>75°F open /<70°F close with pe
 
 ## Validation and next board work
 
-`test_controller.cpp` covers boot inhibition, missing calibration, local acknowledgement, start/reversal delay, STOP cancellation, duplicate commands, startup/overload, stale current, scheduler gap, open limit wire, correct endpoint, early endpoint, invalid contacts, fault reset, permit loss, unknown-position Auto rejection and non-finite current. It also checks48 hardware-gate truth cases. These are host behavior tests, **not a hardware-in-loop or electrical validation**.
+`test_controller.cpp` covers boot inhibition, missing calibration, local acknowledgement, start/reversal delay, STOP cancellation, duplicate commands, startup/overload, stale current, scheduler gap, open limit wire, correct endpoint, early endpoint, invalid contacts, fault reset, permit loss, unknown-position Auto rejection and non-finite current. It also covers missing thermal calibration, disconnected/stale/non-finite sensors, idle and running trips, threshold equality, STOP priority and cooled local rearm:27 scenarios plus48 hardware-gate truth cases. These are host behavior tests, **not a hardware-in-loop or electrical validation**.
 
 Run:
 

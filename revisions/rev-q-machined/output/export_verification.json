@@ -1,0 +1,16 @@
+{
+  "scope": "File/solid and DXF/STEP integrity only; not physical fit or manufacturing acceptance.",
+  "native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
+  "native_components": 104,
+  "assembly_solids": 754,
+  "valid_custom_pairs": [
+    "Q01_body",
+    "Q02_cover",
+    "Q03_bridge",
+    "Q05_keeper",
+    "Q04_axle"
+  ],
+  "keeper_dxf_area_mm2": 1048.375223245005,
+  "keeper_dxf_matches_step": true,
+  "pass_all": true
+}

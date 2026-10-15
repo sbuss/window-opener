@@ -1,4 +1,4 @@
-"""Q6 nominal and bounded sensitivity audit. Unknown procurement tolerances are not passes."""
+"""Q7 nominal and bounded sensitivity audit. Unknown procurement tolerances are not passes."""
 from pathlib import Path
 import sys,json,math,hashlib
 sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
@@ -51,7 +51,7 @@ for t in (-2,-1,0,8):
 thermal=dict(reference_C=20,hot_C=70,aluminum_CTE_per_K=23.6e-6,steel_CTE_per_K=12e-6,
  bearing_seat_additional_diametral_clearance_mm=19*(23.6e-6-12e-6)*50,
  axial_seat_differential_growth_mm=15*(23.6e-6-12e-6)*50)
-report=dict(revision='Q6',native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),
+report=dict(revision='Q7',native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),
  nominal_checks_pass=True,manufacturing_release=False,all_fits_qualified=False,
  gland=dict(sku='53111200',thread='M12x1.5',thread_mm=8,wall_mm=8,internal_nut=False,
  proposed_usable_thread_min_mm=usable_thread_min,thread_note='Wall tolerance +/-0.1 and <=0.5 end allowances each; shop to verify usable thread and gland seating. No strength or sealing certification.',
@@ -59,10 +59,11 @@ report=dict(revision='Q6',native_sha256=hashlib.sha256(native.read_bytes()).hexd
  external_tool_od_mm=24,tool_body_overlap_mm3=tool_overlap,assembly_order='Gland installed and tightened from exterior'),
  pulley_contact=contact,thermal_sensitivity=thermal,
  wheel_each_side_nominal_overlap_mm=(25.4-22.225)/2,
- open_fit_gates=['6mm stock shaft actual diameter/roundness/straightness and alloy; bearing bore and flange tolerances',
+ open_fit_gates=['Specified Q04 axle material certificate and dimensional inspection; selected bearing class/actual acceptance' ,
  '8H7 pivot housings, installed E10 bushes, shoulder diameter and length tolerances, paired-axis alignment',
- 'Purchased motor mount thread depth and hardware tolerance stacks; cover screw head/runout',
- 'Dimensioned replacement for obsolete C01 pipe clamps and bridge mounting interface',
+ 'Incoming purchased fastener checks against Q7_INTERFACE_CONTROL.md acceptance bands',
+ 'Front captured casting throat/contour and co-swivel behavior;one rear bare annular clamp band must be measured',
+ 'Walraven CR3379028 catalog interface selected;clamp thread depth and installed grip acceptance',
  'Measured site travel, operating load, actual tire contact/preload and shaft fatigue',
  'Cable OD/bend radius and connector access; supplier machining capability and inspection'])
 (R/'output/fit_audit.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

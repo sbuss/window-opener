@@ -1,0 +1,33 @@
+{
+  "retrieved_utc": "2026-10-15T15:32:00.732195+00:00",
+  "results": [
+    {
+      "key": "walraven_flash_dimensions",
+      "url": "https://files.walraven.com/repository/rnd/documents/BISMAT-Flash-Clamp-Spec-Sheet-USA.pdf",
+      "final_url": "https://files.walraven.com/repository/rnd/documents/BISMAT-Flash-Clamp-Spec-Sheet-USA.pdf",
+      "bytes": 485799,
+      "file": "walraven_flash_dimensions.pdf"
+    },
+    {
+      "key": "walraven_flash_catalog_2025",
+      "url": "https://files.walraven.com/repository/rnd/documents/EN-US/BISMAT%C2%AE%20Flash%20%28USA%29%20-%20A%2005%20200%20%28EN-US%29.pdf",
+      "final_url": "https://files.walraven.com/repository/rnd/documents/EN-US/BISMAT%C2%AE%20Flash%20%28USA%29%20-%20A%2005%20200%20%28EN-US%29.pdf",
+      "bytes": 448186,
+      "file": "walraven_flash_catalog_2025.pdf"
+    },
+    {
+      "key": "granite_flash_install",
+      "url": "https://s3.amazonaws.com/thegranitegroup/thegranitegroup/content/155237_InstallSheet_WALCR3379028.pdf",
+      "final_url": "https://s3.amazonaws.com/thegranitegroup/thegranitegroup/content/155237_InstallSheet_WALCR3379028.pdf",
+      "bytes": 448215,
+      "file": "granite_flash_install.pdf"
+    },
+    {
+      "key": "granite_flash_photo",
+      "url": "https://s3.amazonaws.com/thegranitegroup/product/155237_MD-WALCR3379028_1.jpg",
+      "final_url": "https://s3.amazonaws.com/thegranitegroup/product/155237_MD-WALCR3379028_1.jpg",
+      "bytes": 19484,
+      "file": "granite_flash_photo.jpg"
+    }
+  ]
+}

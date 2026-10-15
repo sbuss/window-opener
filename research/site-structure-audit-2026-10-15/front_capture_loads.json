@@ -1,0 +1,41 @@
+{
+  "scope": "Ideal transverse supports at wheel-plane force application; gross static bounds. Omits body weight, assembly preload, casting strength, stress concentrations, fatigue and verified grip. Not an assembly load rating.",
+  "front_z_mm": -65.0,
+  "rear_z_mm": -175.0,
+  "support_span_mm": 110.0,
+  "front_reaction_per_N": 1.5909090909090908,
+  "rear_opposing_reaction_per_N": 0.5909090909090908,
+  "cases": [
+    {
+      "label": "5lb pull with assumed mu0.4",
+      "radial_N": 59.88601623858251,
+      "tangential_N": 22.241108075,
+      "normal_N": 55.6027701875,
+      "torque_Nm": 0.564924145105,
+      "front_resultant_N": 95.27320765229035,
+      "rear_opposing_N": 35.387191413707846,
+      "roll_moment_upper_bound_Nm": 2.5536395690372906,
+      "conditional_pad_compression_upper_N": 118.57103629940326,
+      "conditional_keeper_pullaway_upper_N": 23.297828647112908,
+      "nominal_land_area_each_mm2": 128,
+      "gross_contact_pressure_upper_MPa": 0.926336221089088,
+      "keeper_gross_bending_MPa": 32.8852294657807
+    },
+    {
+      "label": "axle static sensitivity only",
+      "radial_N": 150.0,
+      "tangential_N": 53.14960629921261,
+      "normal_N": 140.26802682806476,
+      "torque_Nm": 1.35,
+      "front_resultant_N": 238.63636363636363,
+      "rear_opposing_N": 88.63636363636363,
+      "roll_moment_upper_bound_Nm": 6.102435960777685,
+      "conditional_pad_compression_upper_N": 288.8302918397842,
+      "conditional_keeper_pullaway_upper_N": 50.19392820342057,
+      "nominal_land_area_each_mm2": 128,
+      "gross_contact_pressure_upper_MPa": 2.256486654998314,
+      "keeper_gross_bending_MPa": 82.36955352339969
+    }
+  ],
+  "qualified": false
+}

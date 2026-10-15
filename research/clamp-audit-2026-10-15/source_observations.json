@@ -1,0 +1,38 @@
+{
+  "retrieved_date": "2026-10-15",
+  "sources": [
+    {
+      "url": "https://www.walraven.com/us/products/bismat-flash/",
+      "primary": true,
+      "retrieval": "web research tool, direct page open",
+      "observation": "Live US product table CR3379028: D25-28 mm, G3/8 inch, B2.3 inch, H1.7 inch, h1.00 inch, bxs20x1.25 mm, csM6, Fa,z180 lbf, pack50",
+      "local_source_files": ["walraven_flash_catalog_2025.pdf", "walraven_flash_dimensions.pdf"]
+    },
+    {
+      "url": "https://www.walraven.com/es/sostenibilidad/environmental-product-declarations/",
+      "primary": true,
+      "retrieval": "web research tool search returned full row; direct Python HTML download returned403",
+      "article": "CR3379028",
+      "exact_description": "Walraven BISMAT Flash Abrazadera zn EPDM 25-28mm UNC 3/8\" IPS 3/4\" CTS",
+      "epd_number": "1.1.00931.2025",
+      "local_epd_pdf": "walraven_epd_00931_2025.pdf",
+      "caveat": "Other regional EPD indices also contain a conflicting duplicate M8 row for this US article; physical thread fit remains acceptance check"
+    },
+    {
+      "url": "https://www.thegranitegroup.com/product/WALCR3379028",
+      "primary_for_retailer_ordering_status": true,
+      "retrieval": "Live public HTML HTTP200",
+      "local_html": "granite_flash28.html",
+      "observation": "Exact supplier part CR3379028, retailer part WALCR3379028, Ships Direct and Add to Cart",
+      "not_established": ["firm public price", "inventory count", "delivery date", "minimum order", "completed checkout"]
+    },
+    {
+      "url": "https://bim.walraven.com/538_US/en_GB/library/categories",
+      "primary": true,
+      "retrieval": "Live manufacturer BIM library UI, linked by US product page",
+      "resolved_url": "https://bim.walraven.com/Walraven/US/en_GB/library/categories",
+      "observation": "No product cards exposed by exact CR3379028 or Flash searches. Pipe Fixing And Accessories category opened HD1501 product information. No exact Flash CAD asset obtained.",
+      "scope_limit": "Focused lookup only; does not prove absence of a model in all manufacturer systems"
+    }
+  ]
+}

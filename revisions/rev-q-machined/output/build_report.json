@@ -89,9 +89,10 @@
   "custom_parts": [
     "Machined_body",
     "Machined_cover",
-    "Machined_fixed_bridge"
+    "Machined_fixed_bridge",
+    "Front_capture_keeper"
   ],
-  "part_count": 93,
-  "custom_mass_g": 823.5936207075621,
+  "part_count": 104,
+  "custom_mass_g": 966.3084678299838,
   "manufacturing_release": false
 }

@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
+custom=lambda q:q['name'].startswith(('Front_capture_','Direct_pipe_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -32,6 +32,7 @@ for i,a in enumerate(rigid):
  for b in rigid[i+1:]:
   if not(custom(a) or custom(b)):continue
   pair=a['name']+' '+b['name']
+  if a['role']==b['role']=='housing':continue
   # Existing coaxial grip/thread engagements retained at the moved station.
   if a['name'].startswith('Internal_') and b['name'].startswith('Internal_'):continue
   if 'Motor_clamp' in pair and 'GM37_motor_envelope' in pair:continue
@@ -42,6 +43,7 @@ for i,a in enumerate(rigid):
   # M4 threaded bodies modeled at major diameter; intended contact, not interference.
   if 'Internal_pivot_pin_' in pair and 'Machined_fixed_bridge' in pair:continue # modeled major-diameter M5 threaded engagement
   if 'Q_cover_M4_' in pair and 'Machined_body' in pair:continue
+  if 'Front_capture_M4_' in pair and 'Machined_fixed_bridge' in pair:continue
   count+=1;v=ov(a['shape'],b['shape'])
   if v>.05:coll.append(dict(a=a['name'],b=b['name'],volume_mm3=round(v,5)))
 report.update(changed_pair_checks=count,nominal_collisions=coll)

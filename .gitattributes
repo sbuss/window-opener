@@ -15,3 +15,7 @@ revisions/**/output/*.html -diff
 revisions/rev-g-catalog/cad/vendor/* -text -diff
 revisions/rev-h-clamp/cad/vendor/* -text -diff
 revisions/rev-i-load-path/cad/vendor/* -text -diff
+
+# Archive downloaded source evidence byte-for-byte; do not normalize its whitespace.
+research/*-audit-2026-10-15/*.html -text -diff
+research/*-audit-2026-10-15/*.txt -text -diff

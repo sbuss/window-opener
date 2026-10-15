@@ -1,0 +1,27 @@
+{
+  "checked": "2026-10-15",
+  "scope": "Primary product pages match the keeper hardware;availability and manufacturing tolerances are separate acceptance items",
+  "spacer": {
+    "sku": "1502-0006-0050",
+    "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
+    "length_mm": 5,
+    "OD_mm": 6,
+    "nominal_ID_mm": 4,
+    "pack": 4
+  },
+  "screw": {
+    "sku": "2800-0004-0020",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
+    "thread": "M4x0.7",
+    "length_mm": 20,
+    "pack": 25
+  },
+  "clamp_bolt": {
+    "sku": "16121",
+    "url": "https://boltdepot.com/Product-Details?product=16121",
+    "thread": "3/8-16",
+    "length_in": 0.5,
+    "observed_web_listing_usd": 0.51,
+    "price_not_a_firm_checkout_quote": true
+  }
+}

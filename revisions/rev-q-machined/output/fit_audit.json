@@ -1,6 +1,6 @@
 {
-  "revision": "Q6",
-  "native_sha256": "6b6e63432d1646e6b53cd41eeb55667085d8a39a0ea3d3372f3c597a3eb82239",
+  "revision": "Q7",
+  "native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
   "nominal_checks_pass": true,
   "manufacturing_release": false,
   "all_fits_qualified": false,
@@ -43,10 +43,11 @@
   },
   "wheel_each_side_nominal_overlap_mm": 1.5874999999999986,
   "open_fit_gates": [
-    "6mm stock shaft actual diameter/roundness/straightness and alloy; bearing bore and flange tolerances",
+    "Specified Q04 axle material certificate and dimensional inspection; selected bearing class/actual acceptance",
     "8H7 pivot housings, installed E10 bushes, shoulder diameter and length tolerances, paired-axis alignment",
-    "Purchased motor mount thread depth and hardware tolerance stacks; cover screw head/runout",
-    "Dimensioned replacement for obsolete C01 pipe clamps and bridge mounting interface",
+    "Incoming purchased fastener checks against Q7_INTERFACE_CONTROL.md acceptance bands",
+    "Front captured casting throat/contour and co-swivel behavior;one rear bare annular clamp band must be measured",
+    "Walraven CR3379028 catalog interface selected;clamp thread depth and installed grip acceptance",
     "Measured site travel, operating load, actual tire contact/preload and shaft fatigue",
     "Cable OD/bend radius and connector access; supplier machining capability and inspection"
   ]

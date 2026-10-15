@@ -1,0 +1,1044 @@
+{
+  "status": "analytical screening only; no physical thermal qualification",
+  "motor": {
+    "rated_torque_Nm": 1.3533177,
+    "rated_speed_rpm": 14,
+    "no_load_speed_rpm": 18.5,
+    "rated_current_A": 0.48,
+    "rated_input_W": 5.76,
+    "rated_output_W": 1.9840673740034167,
+    "rated_motor_plus_gearbox_heat_W": 3.775932625996583,
+    "stall_input_upper_W": 19.200000000000003,
+    "effective_terminal_R20_ohm_assumed": 7.5,
+    "stall_heat_pulse_J": {
+      "0.3": 5.760000000000001,
+      "0.65": 12.480000000000002,
+      "1.0": 19.200000000000003,
+      "60.0": 1152.0000000000002
+    },
+    "rated_heat_rise_C_by_assumed_total_thermal_resistance_K_W": {
+      "5": 18.879663129982916,
+      "10": 37.75932625996583,
+      "20": 75.51865251993166,
+      "40": 151.03730503986333
+    },
+    "hot_stall_current_A_resistance_only": {
+      "50": 1.4312550317559707,
+      "70": 1.3372335979941496
+    },
+    "retained_temperature_limit_C": null,
+    "reason": "manufacturer has not supplied thermal resistance, duty or winding/gearbox limits"
+  },
+  "enclosure_assumptions": {
+    "box_models": [
+      {
+        "name": "Hammond1591XXEGY",
+        "dimensions_m": [
+          0.19341,
+          0.11341,
+          0.061
+        ],
+        "five_face_area_m2": 0.0593666681,
+        "wall_thickness_m_assumed": 0.003,
+        "wall_k_W_per_mK_assumed": 0.2,
+        "thermal_cases": [
+          {
+            "h_inside_W_m2K": 2,
+            "h_outside_W_m2K": 3,
+            "R_box_K_W": 14.289724528659093
+          },
+          {
+            "h_inside_W_m2K": 4,
+            "h_outside_W_m2K": 6,
+            "R_box_K_W": 7.271195781773487
+          }
+        ]
+      },
+      {
+        "name": "candidateHammond1554V2GY",
+        "dimensions_m": [
+          0.24,
+          0.16,
+          0.091
+        ],
+        "five_face_area_m2": 0.1112,
+        "wall_thickness_m_assumed": 0.003,
+        "wall_k_W_per_mK_assumed": 0.2,
+        "thermal_cases": [
+          {
+            "h_inside_W_m2K": 2,
+            "h_outside_W_m2K": 3,
+            "R_box_K_W": 7.628896882494005
+          },
+          {
+            "h_inside_W_m2K": 4,
+            "h_outside_W_m2K": 6,
+            "R_box_K_W": 3.88189448441247
+          }
+        ]
+      }
+    ],
+    "logic_5V_total_budget_A": 0.25,
+    "buck_efficiency_assumed": 0.85,
+    "buck_loss_W": 0.2205882352941177,
+    "hot_driver_path_resistance_ohm_assumed": 1.1,
+    "driver_operating_supply_current_A": 0.01,
+    "other_heat_reserve_W": 0.1,
+    "direct_solar_heat_W": 0,
+    "battery_charging": false,
+    "notes": "uniform interior air and heat flow through five faces; no cable/mount heat sinking; no radiation; no board-to-wall heat strap"
+  },
+  "enclosure_cases": [
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 78.10886321142851,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 93.45724721142851,
+        "80.0": 107.98406321142852,
+        "120.0": 122.92166321142851
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 88.25592203495793,
+        "100.0": 100.16768674084028,
+        "160.0": 113.40298085848735
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 82.5603981965964,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 109.6452981965964,
+        "80.0": 135.2803981965964,
+        "120.0": 161.64039819659638
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 92.70745702012582,
+        "100.0": 104.61922172600816,
+        "160.0": 117.85451584365524
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 118.0560739257856,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 238.72567392578566,
+        "80.0": 352.93607392578565,
+        "120.0": 470.3760739257857
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 128.20313274931502,
+        "100.0": 140.11489745519737,
+        "160.0": 153.35019157284444
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 73.00983222841803,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 88.35821622841803,
+        "80.0": 102.88503222841803,
+        "120.0": 117.82263222841803
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 83.15689105194745,
+        "100.0": 95.0686557578298,
+        "160.0": 108.30394987547686
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 98.10886321142851,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 113.45724721142851,
+        "80.0": 127.98406321142852,
+        "120.0": 142.9216632114285
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 108.25592203495793,
+        "100.0": 120.16768674084028,
+        "160.0": 133.40298085848735
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 102.5603981965964,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 129.6452981965964,
+        "80.0": 155.2803981965964,
+        "120.0": 181.64039819659638
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 112.70745702012582,
+        "100.0": 124.61922172600816,
+        "160.0": 137.85451584365524
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 138.0560739257856,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 258.72567392578566,
+        "80.0": 372.93607392578565,
+        "120.0": 490.3760739257857
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 148.20313274931502,
+        "100.0": 160.11489745519737,
+        "160.0": 173.35019157284444
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 14.289724528659093,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 93.00983222841803,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 108.35821622841803,
+        "80.0": 122.88503222841803,
+        "120.0": 137.82263222841803
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 103.15689105194745,
+        "100.0": 115.0686557578298,
+        "160.0": 128.30394987547686
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 64.3029382549312,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 79.6513222549312,
+        "80.0": 94.17813825493121,
+        "120.0": 109.1157382549312
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 74.44999707846063,
+        "100.0": 86.36176178434297,
+        "160.0": 99.59705590199005
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 66.56806116486928,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 93.65296116486928,
+        "80.0": 119.28806116486928,
+        "120.0": 145.64806116486926
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 76.7151199883987,
+        "100.0": 88.62688469428105,
+        "160.0": 101.86217881192812
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 84.62971148679463,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 205.2993114867947,
+        "80.0": 319.5097114867947,
+        "120.0": 436.94971148679474
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 94.77677031032405,
+        "100.0": 106.6885350162064,
+        "160.0": 119.92382913385347
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 61.70834292172941,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 77.0567269217294,
+        "80.0": 91.58354292172942,
+        "120.0": 106.5211429217294
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 71.85540174525883,
+        "100.0": 83.76716645114118,
+        "160.0": 97.00246056878825
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 84.3029382549312,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 99.6513222549312,
+        "80.0": 114.17813825493121,
+        "120.0": 129.11573825493122
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 94.44999707846063,
+        "100.0": 106.36176178434297,
+        "160.0": 119.59705590199005
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 86.56806116486928,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 113.65296116486928,
+        "80.0": 139.28806116486928,
+        "120.0": 165.64806116486926
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 96.7151199883987,
+        "100.0": 108.62688469428105,
+        "160.0": 121.86217881192812
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 104.62971148679463,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 225.2993114867947,
+        "80.0": 339.5097114867947,
+        "120.0": 456.94971148679474
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 114.77677031032405,
+        "100.0": 126.6885350162064,
+        "160.0": 139.92382913385347
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "Hammond1591XXEGY",
+      "R_box_K_W": 7.271195781773487,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 81.70834292172941,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 97.0567269217294,
+        "80.0": 111.58354292172942,
+        "120.0": 126.5211429217294
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 91.85540174525883,
+        "100.0": 103.76716645114118,
+        "160.0": 117.00246056878825
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 65.00656072788829,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 80.35494472788828,
+        "80.0": 94.88176072788829,
+        "120.0": 109.81936072788828
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 75.1536195514177,
+        "100.0": 87.06538425730005,
+        "160.0": 100.30067837494713
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 67.38311468472281,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 94.46801468472282,
+        "80.0": 120.10311468472281,
+        "120.0": 146.4631146847228
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 77.53017350825223,
+        "100.0": 89.44193821413458,
+        "160.0": 102.67723233178165
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 86.33329454083793,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 207.00289454083799,
+        "80.0": 321.213294540838,
+        "120.0": 438.65329454083803
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 96.48035336436735,
+        "100.0": 108.3921180702497,
+        "160.0": 121.62741218789677
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 62.284326195514176,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 77.63271019551418,
+        "80.0": 92.15952619551418,
+        "120.0": 107.09712619551416
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 72.43138501904359,
+        "100.0": 84.34314972492595,
+        "160.0": 97.57844384257301
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 85.00656072788829,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 100.35494472788828,
+        "80.0": 114.88176072788829,
+        "120.0": 129.8193607278883
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 95.1536195514177,
+        "100.0": 107.06538425730005,
+        "160.0": 120.30067837494713
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 87.38311468472281,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 114.46801468472282,
+        "80.0": 140.1031146847228,
+        "120.0": 166.4631146847228
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 97.53017350825223,
+        "100.0": 109.44193821413458,
+        "160.0": 122.67723233178165
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 106.33329454083793,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 227.00289454083799,
+        "80.0": 341.213294540838,
+        "120.0": 458.65329454083803
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 116.48035336436735,
+        "100.0": 128.3921180702497,
+        "160.0": 141.62741218789677
+      },
+      "buck125C_screen_pass_at160K_W": false
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 7.628896882494005,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 82.28432619551418,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 97.63271019551418,
+        "80.0": 112.15952619551419,
+        "120.0": 127.09712619551418
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 92.4313850190436,
+        "100.0": 104.34314972492595,
+        "160.0": 117.57844384257302
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 57.63595133305121,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 72.9843353330512,
+        "80.0": 87.5111513330512,
+        "120.0": 102.4487513330512
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 67.78301015658063,
+        "100.0": 79.69477486246298,
+        "160.0": 92.93006898011004
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 58.84523910283538,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 85.93013910283537,
+        "80.0": 111.56523910283536,
+        "120.0": 137.92523910283535
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 68.9922979263648,
+        "100.0": 80.90406263224715,
+        "160.0": 94.1393567498942
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 68.48786500211597,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 189.157465002116,
+        "80.0": 303.367865002116,
+        "120.0": 420.80786500211605
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 78.63492382564539,
+        "100.0": 90.54668853152774,
+        "160.0": 103.78198264917481
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 50.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 56.25076716038934,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 71.59915116038934,
+        "80.0": 86.12596716038934,
+        "120.0": 101.06356716038934
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 66.39782598391875,
+        "100.0": 78.3095906898011,
+        "160.0": 91.54488480744817
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.9670682352941178,
+      "internal_air_C": 77.63595133305121,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 92.9843353330512,
+        "80.0": 107.5111513330512,
+        "120.0": 122.4487513330512
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 87.78301015658063,
+        "100.0": 99.69477486246298,
+        "160.0": 112.93006898011004
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.7,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 0.6589999999999999,
+      "average_box_heat_W": 2.2785882352941176,
+      "internal_air_C": 78.84523910283538,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 105.93013910283537,
+        "80.0": 131.56523910283536,
+        "120.0": 157.92523910283535
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 88.9922979263648,
+        "100.0": 100.90406263224715,
+        "160.0": 114.1393567498942
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 1.6,
+      "motor_run_duty_fraction": 1.0,
+      "motor_on_driver_loss_W": 2.936000000000001,
+      "average_box_heat_W": 4.762588235294119,
+      "internal_air_C": 88.48786500211597,
+      "XIAO85C_air_screen_pass": false,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 209.157465002116,
+        "80.0": 323.367865002116,
+        "120.0": 440.80786500211605
+      },
+      "driver125C_design_screen_pass_at80K_W": false,
+      "driver150C_absolute_screen_pass_at80K_W": false,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 98.63492382564539,
+        "100.0": 110.54668853152774,
+        "160.0": 123.78198264917481
+      },
+      "buck125C_screen_pass_at160K_W": true
+    },
+    {
+      "box": "candidateHammond1554V2GY",
+      "R_box_K_W": 3.88189448441247,
+      "external_ambient_C": 70.0,
+      "motor_current_A": 0.48,
+      "motor_run_duty_fraction": 0.1,
+      "motor_on_driver_loss_W": 0.37344,
+      "average_box_heat_W": 1.6102362352941177,
+      "internal_air_C": 76.25076716038933,
+      "XIAO85C_air_screen_pass": true,
+      "driver_on_steady_upper_Tj_C_by_assumed_Rja": {
+        "41.1": 91.59915116038933,
+        "80.0": 106.12596716038934,
+        "120.0": 121.06356716038933
+      },
+      "driver125C_design_screen_pass_at80K_W": true,
+      "driver150C_absolute_screen_pass_at80K_W": true,
+      "buck_Tj_C_by_assumed_Rja": {
+        "46.0": 86.39782598391875,
+        "100.0": 98.3095906898011,
+        "160.0": 111.54488480744817
+      },
+      "buck125C_screen_pass_at160K_W": true
+    }
+  ],
+  "cable_cases": [
+    {
+      "cable": "Alpha1172C",
+      "ambient_C": 50.0,
+      "current_A": 0.48,
+      "pair_loss_W_per_m": 0.027547872755905513,
+      "loop_drop_V_per_m": 0.05739140157480315,
+      "jacket_rise_C_h3": 0.7016804495181032,
+      "jacket_rise_C_h8": 0.26313016856928867,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "Alpha1172C",
+      "ambient_C": 50.0,
+      "current_A": 0.7,
+      "pair_loss_W_per_m": 0.05858705577427821,
+      "loop_drop_V_per_m": 0.08369579396325459,
+      "jacket_rise_C_h3": 1.4922891504508269,
+      "jacket_rise_C_h8": 0.55960843141906,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "Alpha1172C",
+      "ambient_C": 50.0,
+      "current_A": 1.6,
+      "pair_loss_W_per_m": 0.30608747506561684,
+      "loop_drop_V_per_m": 0.19130467191601053,
+      "jacket_rise_C_h3": 7.796449439090035,
+      "jacket_rise_C_h8": 2.9236685396587636,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "Alpha1172C",
+      "ambient_C": 70.0,
+      "current_A": 0.48,
+      "pair_loss_W_per_m": 0.029484774803149604,
+      "loop_drop_V_per_m": 0.06142661417322834,
+      "jacket_rise_C_h3": 0.7510158850061815,
+      "jacket_rise_C_h8": 0.2816309568773181,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "Alpha1172C",
+      "ambient_C": 70.0,
+      "current_A": 0.7,
+      "pair_loss_W_per_m": 0.06270633530183727,
+      "loop_drop_V_per_m": 0.08958047900262467,
+      "jacket_rise_C_h3": 1.5972126026607159,
+      "jacket_rise_C_h8": 0.5989547259977684,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "Alpha1172C",
+      "ambient_C": 70.0,
+      "current_A": 1.6,
+      "pair_loss_W_per_m": 0.32760860892388455,
+      "loop_drop_V_per_m": 0.20475538057742781,
+      "jacket_rise_C_h3": 8.34462094451313,
+      "jacket_rise_C_h8": 3.1292328541924235,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "candidateAlpha5102C",
+      "ambient_C": 50.0,
+      "current_A": 0.48,
+      "pair_loss_W_per_m": 0.027547872755905513,
+      "loop_drop_V_per_m": 0.05739140157480315,
+      "jacket_rise_C_h3": 0.5871203761273924,
+      "jacket_rise_C_h8": 0.2201701410477722,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "candidateAlpha5102C",
+      "ambient_C": 50.0,
+      "current_A": 0.7,
+      "pair_loss_W_per_m": 0.05858705577427821,
+      "loop_drop_V_per_m": 0.08369579396325459,
+      "jacket_rise_C_h3": 1.2486501054792634,
+      "jacket_rise_C_h8": 0.4682437895547238,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "candidateAlpha5102C",
+      "ambient_C": 50.0,
+      "current_A": 1.6,
+      "pair_loss_W_per_m": 0.30608747506561684,
+      "loop_drop_V_per_m": 0.19130467191601053,
+      "jacket_rise_C_h3": 6.523559734748806,
+      "jacket_rise_C_h8": 2.4463349005308026,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "candidateAlpha5102C",
+      "ambient_C": 70.0,
+      "current_A": 0.48,
+      "pair_loss_W_per_m": 0.029484774803149604,
+      "loop_drop_V_per_m": 0.06142661417322834,
+      "jacket_rise_C_h3": 0.6284010466378254,
+      "jacket_rise_C_h8": 0.23565039248918454,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "candidateAlpha5102C",
+      "ambient_C": 70.0,
+      "current_A": 0.7,
+      "pair_loss_W_per_m": 0.06270633530183727,
+      "loop_drop_V_per_m": 0.08958047900262467,
+      "jacket_rise_C_h3": 1.3364431981446807,
+      "jacket_rise_C_h8": 0.5011661993042553,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    },
+    {
+      "cable": "candidateAlpha5102C",
+      "ambient_C": 70.0,
+      "current_A": 1.6,
+      "pair_loss_W_per_m": 0.32760860892388455,
+      "loop_drop_V_per_m": 0.20475538057742781,
+      "jacket_rise_C_h3": 6.982233851531395,
+      "jacket_rise_C_h8": 2.618337694324273,
+      "note": "isolated cable in air; h is assumed; internal conductor gradient, bundling, sun and hot contact omitted"
+    }
+  ],
+  "mechanical_expansion": {
+    "assumed_CTE_per_K": {
+      "aluminum": 2.36e-05,
+      "steel": 1.2e-05,
+      "stainless_upper": 1.73e-05,
+      "iglideQ_at23C": 5e-05
+    },
+    "20_to70C_19mm_aluminum_steel_diametral_clearance_increase_mm": 0.01102,
+    "20_to70C_15mm_aluminum_steel_endplay_change_magnitude_mm": 0.0087,
+    "20_to70C_6mm_stainless_steel_clearance_change_mm": -0.00159,
+    "20_to70C_3mm_Q_vs10mm_steel_axial_endplay_consumed_mm": 0.0015000000000000005,
+    "nominal_bushing_endplay_mm": 0.3,
+    "remaining_nominal_bushing_endplay_mm": 0.2985,
+    "uniform_temperature_assumed": true,
+    "actual_supplier_tolerances_qualified": false
+  },
+  "capacitor": {
+    "part": "EEUFR1E471",
+    "max_operating_C": 105,
+    "endurance_h_at105C": 6000,
+    "ripple_A_rms_100kHz_105C": 1.29,
+    "impedance_ohm_100kHz_20C_max": 0.043,
+    "assumed_ESR_heat_W_by_ripple_A": {
+      "0.25": 0.0026875,
+      "0.48": 0.0099072,
+      "1.6": 0.11008000000000001
+    },
+    "heat_note": "20C 100kHz impedance used only as sensitivity ESR; actual spectrum/hot ESR not measured"
+  },
+  "supply_candidate": {
+    "part": "GST60A12-P1J",
+    "rated_A_at50C": 5.0,
+    "derated_A_at70C": 2.5,
+    "input_A_stall_plus_logic_budget_plus_reserve": 1.7308823529411765,
+    "horizontal_in_free_air_required": true
+  },
+  "sensors": {
+    "part": "DS18B20+",
+    "bridge": "DS2482S-100+",
+    "resolution_bits": 11,
+    "max_conversion_ms": 375,
+    "schedule_ms": 500,
+    "stale_ms": 1000,
+    "bus_speed": "standard only",
+    "DS2482_cap_limit_pF": 1000,
+    "Alpha5103C_ground_cap_pF_per_m": 206.69291338582676,
+    "assumed_other_bus_cap_pF": 100,
+    "capacitance_only_max_length_m": 4.354285714285715,
+    "provisional_max_length_m": 3.0,
+    "qualified_cable_length_m": null
+  },
+  "screened_motor_replacement_rejected": {
+    "part": "ServoCity638222",
+    "primary_temperature_spec_found": false,
+    "reseller_temperature_limit_C": 60,
+    "stall_torque_Nm": 1.96133,
+    "fraction_of_stall_at_ES_rated_torque": 0.6900000000000001,
+    "linear_estimated_current_A_at_ES_rated_torque": 0.9218,
+    "linear_estimated_speed_rpm_at_ES_rated_torque": 6.199999999999999,
+    "selection": "not selected; rating, duty and geometry not qualified"
+  }
+}

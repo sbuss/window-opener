@@ -11,8 +11,8 @@
         81.00000000000004,
         195.3013348099414
       ],
-      "volume_mm3": 213107.53977993244,
-      "mass_g": 575.3903574058177,
+      "volume_mm3": 212145.51443796308,
+      "mass_g": 572.7928889825004,
       "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md",
       "status": "STUDY / supplier review required"
     },
@@ -24,11 +24,11 @@
       "finished_reference": "Q02_cover_finished_reference.step",
       "dimensions_mm": [
         73.8013348099414,
-        20.000000000000014,
+        20.000000000000085,
         195.3013348099414
       ],
-      "volume_mm3": 20099.45904570463,
-      "mass_g": 54.2685394234025,
+      "volume_mm3": 20040.56400916821,
+      "mass_g": 54.10952282475417,
       "secondary_operation": "Verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
@@ -39,14 +39,50 @@
       "quote_step": "Q03_bridge.step",
       "finished_reference": "Q03_bridge_finished_reference.step",
       "dimensions_mm": [
-        65.82392200292394,
-        53.175000000000004,
-        134.32392200292395
+        67.41196100146198,
+        100.17500000000001,
+        162.82392200292395
       ],
-      "volume_mm3": 71827.67551049702,
-      "mass_g": 193.93472387834197,
-      "secondary_operation": "M5x0.8 pivot taps with stepped 6.1 mm shoulder registers; see tapping table",
+      "volume_mm3": 116735.34409740844,
+      "mass_g": 315.1854290630028,
+      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q05_keeper",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q05_keeper.step",
+      "finished_reference": "Q05_keeper_finished_reference.step",
+      "dimensions_mm": [
+        68.0,
+        4.000000000000007,
+        16.0
+      ],
+      "volume_mm3": 4193.500892980019,
+      "mass_g": 11.32245241104605,
+      "secondary_operation": "Flatcut4mmplate;inspect broad casting contacts and spacer stack before machining",
+      "status": "STUDY / supplier review required",
+      "flat_cut_dxf": "Q05_keeper_4mm_6061.dxf",
+      "flat_material_thickness_mm": 4,
+      "flat_units": "mm",
+      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;castingfitprovisional"
+    },
+    {
+      "id": "Q04_axle",
+      "quantity": 1,
+      "material": "17-4PH H1025 wrought;certified",
+      "quote_step": "Q04_axle.step",
+      "finished_reference": "Q04_axle_finished_reference.step",
+      "dimensions_mm": [
+        6.3159537882461905,
+        6.3159537882461905,
+        60.0
+      ],
+      "volume_mm3": 1653.6121216256834,
+      "mass_g": 12.898174548680329,
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ7_INTERFACE_CONTROL.md",
+      "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
   "tapping": [
@@ -67,6 +103,21 @@
     },
     {
       "part": "Q01_body",
+      "x": 12.5,
+      "y": -104.5,
+      "z": -163.5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "thread": "M12x1.5",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 8,
+      "notes": "Second threaded entry for motor sensor cable;nominal10.5mm tap drill,at least6mm usable thread."
+    },
+    {
+      "part": "Q01_body",
       "x": -33,
       "y": -58,
       "z": -118.5,
@@ -76,8 +127,8 @@
         0
       ],
       "thread": "M4x0.7",
-      "thread_depth_mm": 8,
-      "modeled_depth_mm": 10
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
     },
     {
       "part": "Q01_body",
@@ -90,8 +141,8 @@
         0
       ],
       "thread": "M4x0.7",
-      "thread_depth_mm": 8,
-      "modeled_depth_mm": 10
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
     },
     {
       "part": "Q01_body",
@@ -104,8 +155,8 @@
         0
       ],
       "thread": "M4x0.7",
-      "thread_depth_mm": 8,
-      "modeled_depth_mm": 10
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
     },
     {
       "part": "Q01_body",
@@ -118,8 +169,8 @@
         0
       ],
       "thread": "M4x0.7",
-      "thread_depth_mm": 8,
-      "modeled_depth_mm": 10
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
     },
     {
       "part": "Q03_bridge",
@@ -150,6 +201,36 @@
       "thread_depth_mm": 7,
       "modeled_depth_mm": 7,
       "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
+    },
+    {
+      "part": "Q03_bridge",
+      "x": -28,
+      "y": 12,
+      "z": -65.0,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 18,
+      "modeled_depth_mm": 21,
+      "note": "FrontkeeperM4x20:4mmkeeper+5mmhardstop spacer;11mmnominal insertion. Casting dimensionsprovisional."
+    },
+    {
+      "part": "Q03_bridge",
+      "x": 28,
+      "y": 12,
+      "z": -65.0,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 18,
+      "modeled_depth_mm": 21,
+      "note": "FrontkeeperM4x20:4mmkeeper+5mmhardstop spacer;11mmnominal insertion. Casting dimensionsprovisional."
     }
   ],
   "units": "mm",

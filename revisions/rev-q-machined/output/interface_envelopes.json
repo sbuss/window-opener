@@ -1,0 +1,28 @@
+{
+  "native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
+  "physical_validation": false,
+  "glands": [
+    {
+      "name": "Cable_gland_threaded_entry",
+      "motor_gap_mm": 6.593036636714809,
+      "other_gland_tool_gap_mm": 4.500000000000001
+    },
+    {
+      "name": "Cable_gland_sensor_entry",
+      "motor_gap_mm": 6.593036636714782,
+      "other_gland_tool_gap_mm": 4.500000000000001
+    }
+  ],
+  "clamp_half_width_bound_mm": 44.732674894097,
+  "clamp_envelope_scope": "Broad B-r bound avoids assuming lateral centering. Not exact clamp geometry. Zmountingzone is photo-estimated and must be measured.",
+  "clamp_band_z_mm": [
+    [
+      -185.0,
+      -165.0
+    ]
+  ],
+  "broad_site_pair_checks": 117,
+  "collisions": [],
+  "nominal_envelope_checks_pass": true,
+  "measured_site_fit": false
+}
