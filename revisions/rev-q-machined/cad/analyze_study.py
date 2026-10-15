@@ -17,7 +17,7 @@ def read(path):
  A.closeDocument(d.Name);return out
 old=read(PR/'revisions/rev-p-value/cad/transom_value_rev_p.FCStd');new=read(R/'cad/transom_machined_rev_q.FCStd')
 oldcustom=[n for n in old if n.startswith('Custom_') or n in ('Enclosure_side_-32','Enclosure_side_33.6002','Enclosure_rear','Enclosure_front','Enclosure_nose')]
-newcustom=['Machined_body','Machined_cover','Machined_fixed_bridge','Front_capture_keeper']
+newcustom=['Machined_body','Machined_cover','Machined_front_drop','Machined_rear_drop','Front_capture_keeper']
 def bounds(shapes):
  b=Part.makeCompound(shapes).BoundBox;return dict(x_mm=b.XLength,y_mm=b.YLength,z_mm=b.ZLength)
 removed=json.loads((R/'output/build_report.json').read_text())['removed_parts']
@@ -28,12 +28,21 @@ rm=[n for n in old if old[n]['moving']];add=[n for n in new if new[n]['moving']]
 dm=sum(new[n]['shape'].Volume*density(n) for n in add)-sum(old[n]['shape'].Volume*density(n) for n in rm)
 dmoment=(sum(new[n]['shape'].Volume*density(n)*(18-cx(new[n]['shape'])) for n in add)-sum(old[n]['shape'].Volume*density(n)*(18-cx(old[n]['shape'])) for n in rm))/1000*9.80665
 newtarget=P['target_preload_total_Nmm']+dmoment
-out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),scope='Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.',old_custom_pieces=len(oldcustom),new_custom_pieces=5,old_custom_mass_g=sum(old[n]['shape'].Volume*.0027 for n in oldcustom),new_custom_mass_g=sum(new[n]['shape'].Volume*.0027 for n in newcustom),old_custom_bounds=bounds([old[n]['shape'] for n in oldcustom]),new_custom_bounds=bounds([new[n]['shape'] for n in newcustom]),baseline_moving_mass_assumed_kg=1.2,estimated_moving_mass_change_g=dm,estimated_new_moving_mass_kg=1.2+dm/1000,gravity_moment_change_Nmm=dmoment,conditional_spring_torque_Nmm=newtarget,conditional_spring_force_each_N=newtarget/88,physical_validation=False,delivered_price_usd=None,axle_mass_g=new['Stock_6mm_D_shaft']['shape'].Volume*.0078,custom_mass_scope='new_custom_mass_g covers four6061pieces;axle_mass_g separately records fifth17-4part')
+out=dict(native_sha256=hashlib.sha256((R/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest(),scope='Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.',old_custom_pieces=len(oldcustom),new_custom_pieces=6,old_custom_mass_g=sum(old[n]['shape'].Volume*.0027 for n in oldcustom),new_custom_mass_g=sum(new[n]['shape'].Volume*.0027 for n in newcustom),old_custom_bounds=bounds([old[n]['shape'] for n in oldcustom]),new_custom_bounds=bounds([new[n]['shape'] for n in newcustom]),baseline_moving_mass_assumed_kg=1.2,estimated_moving_mass_change_g=dm,estimated_new_moving_mass_kg=1.2+dm/1000,gravity_moment_change_Nmm=dmoment,conditional_spring_torque_Nmm=newtarget,conditional_spring_force_each_N=newtarget/88,physical_validation=False,delivered_price_usd=None,axle_mass_g=new['Stock_6mm_D_shaft']['shape'].Volume*.0078,custom_mass_scope='new_custom_mass_g covers five6061pieces;axle_mass_g separately records sixth17-4part')
 prior=read(R/'reference/q4.FCStd')
 prior_body=prior['Machined_body']['shape'];current_body=new['Machined_body']['shape']
 out['q4_to_q8']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q4.FCStd').read_bytes()).hexdigest(),prior_body_mass_g=prior_body.Volume*.0027,new_body_mass_g=current_body.Volume*.0027,body_mass_removed_g=(prior_body.Volume-current_body.Volume)*.0027,nominal_housing_length_before_mm=215.5,nominal_housing_length_after_mm=192.5,nominal_width_mm=71,shaft_length_before_mm=80,shaft_length_after_mm=60,pivot_shoulder_before_mm=20,pivot_shoulder_after_mm=10,component_groups_before=len(prior),component_groups_after=len(new),custom_mass_removed_g=sum(prior[n]['shape'].Volume*.0027 for n in newcustom if n in prior)-sum(new[n]['shape'].Volume*.0027 for n in newcustom),scope='Geometric comparison; cantilever axle loads are higher and require physical qualification.')
-prior7=read(R/'reference/q7.FCStd')
-out['q7_to_q8']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q7.FCStd').read_bytes()).hexdigest(),aluminum_mass_before_g=sum(prior7[n]['shape'].Volume*.0027 for n in newcustom),aluminum_mass_after_g=out['new_custom_mass_g'],component_groups_before=len(prior7),component_groups_after=len(new),keeper_spacers_removed=2,wrap_removed=True,strip_width_user_confirmed_mm=30)
+prior8=read(R/'reference/q8.FCStd')
+out['q8_to_q9']=dict(prior_native_sha256=hashlib.sha256((R/'reference/q8.FCStd').read_bytes()).hexdigest(),
+ aluminum_mass_before_g=sum(prior8[n]['shape'].Volume*.0027 for n in ('Machined_body','Machined_cover','Machined_fixed_bridge','Front_capture_keeper')),
+ aluminum_mass_after_g=out['new_custom_mass_g'],component_groups_before=len(prior8),component_groups_after=len(new),
+ fixed_mount_mass_before_g=prior8['Machined_fixed_bridge']['shape'].Volume*.0027,
+ fixed_mount_mass_after_g=sum(new[n]['shape'].Volume*.0027 for n in ('Machined_front_drop','Machined_rear_drop')),
+ rear_clamp_before_z_mm=-175,rear_clamp_after_z_mm=-155,
+ continuous_bridge_removed=True,custom_piece_count_before=5,custom_piece_count_after=6,
+ front_drop_bounds=bounds([new['Machined_front_drop']['shape']]),rear_drop_bounds=bounds([new['Machined_rear_drop']['shape']]),
+ body_unchanged_volume_error_mm3=abs(prior8['Machined_body']['shape'].Volume-new['Machined_body']['shape'].Volume),
+ cover_unchanged_volume_error_mm3=abs(prior8['Machined_cover']['shape'].Volume-new['Machined_cover']['shape'].Volume))
 # Once the body is supported on a bench and disconnected from fixed bridge/springs,
 # verify a straight upward lift after removing the four lid screws.
 coll=[];cover=new['Machined_cover']['shape']
@@ -52,7 +61,7 @@ for z in (-166,-54):
  pin=new['Internal_pivot_pin_'+str(z)]['shape']
  for distance in (0,2,5,10,16,17):
   sh=pin.copy();sh.translate(V(0,0,distance))
-  for n in ('Machined_body','Machined_cover','Machined_fixed_bridge'):
+  for n in ('Machined_body','Machined_cover','Machined_front_drop','Machined_rear_drop'):
    if not sh.BoundBox.intersect(new[n]['shape'].BoundBox):continue
    v=sh.common(new[n]['shape']).Volume
    if v>.05:pincoll.append(dict(pin=z,withdraw_mm=distance,part=n,volume_mm3=v))

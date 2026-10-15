@@ -1,6 +1,6 @@
 {
-  "revision": "Q8",
-  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
+  "revision": "Q9",
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
   "scope": "Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.",
   "calculated_budgets_pass": true,
   "physical_validation": false,
@@ -10,14 +10,15 @@
       0.09299999999999997
     ],
     "total_sweep_deg": 10,
-    "combined_axis_error_requirement_mm": 0.04,
-    "short_bush_mismatch_bound_mm": 0.007792972240325474,
+    "combined_axis_error_requirement_mm": 0.02,
+    "short_bush_mismatch_bound_mm": 0.003896486120162737,
     "minimum_radial_clearance_mm": 0.009999999999999787,
     "axial_freedom_mm": [
-      0.15000000000000036,
+      0.1999999999999993,
       0.5
     ],
-    "minimum_uniform70C_axial_freedom_mm": 0.14850000000000035
+    "minimum_uniform70C_axial_freedom_mm": 0.1984999999999993,
+    "minimum_axial_freedom_with_independent_span_growth_mm": 0.053449999999999276
   },
   "axle": {
     "diametral_journal_clearance_mm": [
@@ -72,10 +73,10 @@
   "clamp": {
     "sku": "CR3379028",
     "insertion_mm": [
-      5.838000000000001,
-      7.208
+      6.238,
+      8.708
     ],
-    "pipe_clearance_min_mm": 4.504674894096999,
+    "pipe_clearance_min_mm": 3.0046748940969987,
     "unpublished_thread_depth_is_inspection_gate": true
   },
   "status": "Drawing budgets closed;actual hardware,load,thermal and installation acceptance remain required"

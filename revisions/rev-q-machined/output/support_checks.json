@@ -1,5 +1,5 @@
 {
-  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
   "pass_all": true,
   "front_capture": [
     {
@@ -89,14 +89,14 @@
       "clear_bore": true
     },
     {
-      "part": "Machined_fixed_bridge",
+      "part": "Machined_rear_drop",
       "z_mm": -151.5,
       "nominal_M5_engagement_mm": 6,
       "thread_backing_continuous": true,
       "nominal_bushing_endplay_mm": 0.3
     },
     {
-      "part": "Machined_fixed_bridge",
+      "part": "Machined_front_drop",
       "z_mm": -54,
       "nominal_M5_engagement_mm": 6,
       "thread_backing_continuous": true,
@@ -135,9 +135,17 @@
   ],
   "clamp_faces": [
     {
-      "z_mm": -175.0,
-      "schematic_clamp_contact_area_mm2": 75.39822368615502,
-      "bridge_contact_area_mm2": 75.39822368615502
+      "z_mm": -155.0,
+      "nominal_shim_mm": 0.5,
+      "four_contact_areas_mm2": [
+        38.947894922879414,
+        38.947894922879414,
+        38.947894922879414,
+        38.94789492287944
+      ],
+      "minimum_hex_head_seat_area_mm2": 43.37754056444108,
+      "bolt_clearance_diameter_mm": 12,
+      "alignment_adjustment_lateral_mm": 1.0
     }
   ],
   "scope": "Nominal CAD seating continuity. Does not validate actual clamp geometry, bolt preload, stiffness or strength."

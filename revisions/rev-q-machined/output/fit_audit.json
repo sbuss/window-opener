@@ -1,6 +1,6 @@
 {
-  "revision": "Q8",
-  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
+  "revision": "Q9",
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
   "nominal_checks_pass": true,
   "manufacturing_release": false,
   "all_fits_qualified": false,
@@ -44,8 +44,8 @@
   "wheel_each_side_nominal_overlap_mm": 1.5874999999999986,
   "open_fit_gates": [
     "Specified Q04 axle material certificate and dimensional inspection; selected bearing class/actual acceptance",
-    "8H7 pivot housings, installed E10 bushes, shoulder diameter and length tolerances, paired-axis alignment",
-    "Incoming purchased fastener checks against Q8_INTERFACE_CONTROL.md acceptance bands",
+    "8H7 pivot housings, installed E10 bushes, shoulder tolerance and paired-axis alignment after independently clocking/shimming the rear drop",
+    "Incoming purchased fastener checks against Q9_INTERFACE_CONTROL.md acceptance bands",
     "Local lower-leg gap and strip thickness;30mm transverse width confirmed;rear absolute clamp station remains provisional",
     "Walraven CR3379028 catalog interface selected;clamp thread depth and installed grip acceptance",
     "Measured site travel, operating load, actual tire contact/preload and shaft fatigue",

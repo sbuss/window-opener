@@ -1,0 +1,238 @@
+{
+  "parts": [
+    {
+      "id": "Q01_body",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q01_body.step",
+      "finished_reference": "Q01_body_finished_reference.step",
+      "dimensions_mm": [
+        73.8013348099414,
+        81.00000000000004,
+        195.3013348099414
+      ],
+      "volume_mm3": 212145.51443796308,
+      "mass_g": 572.7928889825004,
+      "secondary_operation": "Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md",
+      "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q02_cover",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q02_cover.step",
+      "finished_reference": "Q02_cover_finished_reference.step",
+      "dimensions_mm": [
+        73.8013348099414,
+        20.000000000000085,
+        195.3013348099414
+      ],
+      "volume_mm3": 20040.56400916821,
+      "mass_g": 54.10952282475417,
+      "secondary_operation": "Verify cover flatness and fit",
+      "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q03_bridge",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q03_bridge.step",
+      "finished_reference": "Q03_bridge_finished_reference.step",
+      "dimensions_mm": [
+        65.82392200292394,
+        70.17500000000001,
+        172.41196100146198
+      ],
+      "volume_mm3": 107004.75986106545,
+      "mass_g": 288.91285162487674,
+      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
+      "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q05_keeper",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q05_keeper.step",
+      "finished_reference": "Q05_keeper_finished_reference.step",
+      "dimensions_mm": [
+        56.0,
+        4.0000000000000036,
+        22.0
+      ],
+      "volume_mm3": 4769.50089298002,
+      "mass_g": 12.877652411046054,
+      "secondary_operation": "Flatcut56x22x4mm pressureplate,R2corners,two4.8holes44apart;inspectlowerlegthickness/gap before machining",
+      "status": "STUDY / supplier review required",
+      "flat_cut_dxf": "Q05_keeper_4mm_6061.dxf",
+      "flat_material_thickness_mm": 4,
+      "flat_units": "mm",
+      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;lowergapfitprovisional"
+    },
+    {
+      "id": "Q04_axle",
+      "quantity": 1,
+      "material": "17-4PH H1025 wrought;certified",
+      "quote_step": "Q04_axle.step",
+      "finished_reference": "Q04_axle_finished_reference.step",
+      "dimensions_mm": [
+        6.3159537882461905,
+        6.3159537882461905,
+        60.0
+      ],
+      "volume_mm3": 1653.6121216256834,
+      "mass_g": 12.898174548680329,
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ8_INTERFACE_CONTROL.md",
+      "status": "Dimensioned prototype;material certificate and inspection required"
+    }
+  ],
+  "tapping": [
+    {
+      "part": "Q01_body",
+      "x": -12.5,
+      "y": -104.5,
+      "z": -163.5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "thread": "M12x1.5",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 8,
+      "notes": "Through thread; nominal major diameter in STEP. Select proper tap drill, nominal 10.5mm. Keep entry/exit breaks small enough for >=6mm usable thread; external gland seated against rear face."
+    },
+    {
+      "part": "Q01_body",
+      "x": 12.5,
+      "y": -104.5,
+      "z": -163.5,
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "thread": "M12x1.5",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 8,
+      "notes": "Second threaded entry for motor sensor cable;nominal10.5mm tap drill,at least6mm usable thread."
+    },
+    {
+      "part": "Q01_body",
+      "x": -33,
+      "y": -58,
+      "z": -118.5,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
+    },
+    {
+      "part": "Q01_body",
+      "x": 28,
+      "y": -58,
+      "z": -118.5,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
+    },
+    {
+      "part": "Q01_body",
+      "x": -27,
+      "y": -75,
+      "z": 22,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
+    },
+    {
+      "part": "Q01_body",
+      "x": 22,
+      "y": -75,
+      "z": 22,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "thread_depth_mm": 9.5,
+      "modeled_depth_mm": 11
+    },
+    {
+      "part": "Q03_bridge",
+      "x": 18,
+      "y": -54,
+      "z": -151.025,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "thread": "M5x0.8",
+      "thread_depth_mm": 7,
+      "modeled_depth_mm": 7,
+      "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
+    },
+    {
+      "part": "Q03_bridge",
+      "x": 18,
+      "y": -54,
+      "z": -53.525,
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "thread": "M5x0.8",
+      "thread_depth_mm": 7,
+      "modeled_depth_mm": 7,
+      "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
+    },
+    {
+      "part": "Q03_bridge",
+      "x": -22.0,
+      "y": -26,
+      "z": -31.0,
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "thread": "M4x0.7 through",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10,
+      "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
+    },
+    {
+      "part": "Q03_bridge",
+      "x": 22.0,
+      "y": -26,
+      "z": -31.0,
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "thread": "M4x0.7 through",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10,
+      "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
+    }
+  ],
+  "units": "mm",
+  "manufacturing_release": false
+}

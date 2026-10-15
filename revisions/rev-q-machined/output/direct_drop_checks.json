@@ -1,0 +1,70 @@
+{
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
+  "pass_all": true,
+  "physical_validation": false,
+  "scope": "Nominal solid contacts and conditional adjustment/heat arithmetic; not supplier inspection, preload/slip, strength or installed thermal proof.",
+  "independent_solids": true,
+  "no_longitudinal_bridge": true,
+  "drop_separation_mm": 72.49999999999999,
+  "unchanged_geometry_symmetric_difference_mm3": {
+    "Machined_body": 0.0,
+    "Machined_cover": 0.0,
+    "Stock_6mm_D_shaft": 0.0
+  },
+  "rear_clamp_band_z_mm": [
+    -165,
+    -145
+  ],
+  "nominal_margin_to_photo_swivel_zone_mm": 5,
+  "seat_adjustment": [
+    {
+      "lateral_adjustment_mm": -1,
+      "minimum_hex_head_contact_mm2": 45.27035013822895,
+      "shim_to_drop_contact_mm2": 87.96459430051418,
+      "local_socket_clear": true
+    },
+    {
+      "lateral_adjustment_mm": 0,
+      "minimum_hex_head_contact_mm2": 45.27035013822895,
+      "shim_to_drop_contact_mm2": 87.96459430051418,
+      "local_socket_clear": true
+    },
+    {
+      "lateral_adjustment_mm": 1,
+      "minimum_hex_head_contact_mm2": 45.27035013822895,
+      "shim_to_drop_contact_mm2": 87.96459430051418,
+      "local_socket_clear": true
+    }
+  ],
+  "fitting_sensitivity": {
+    "initial_mount_height_error_mm": [
+      -0.5,
+      0.5
+    ],
+    "two_stock_shim_thickness_bands_mm": [
+      0.45,
+      0.55
+    ],
+    "maximum_residual_after_shim_selection_mm": 0.275,
+    "maximum_required_lateral_mm": 0.843866286368602,
+    "maximum_required_clock_deg": 0.893086017654111,
+    "actual_hardware_must_be_inspected": true
+  },
+  "hot_pivots": {
+    "cold_axis_requirement_mm": 0.02,
+    "additional_radial_shift_allowance_mm": 0.025,
+    "differential_drop_temperature_screen_K": 30,
+    "computed_radial_shift_screen_mm": 0.024925372252903404,
+    "combined_release_mismatch_mm": 0.008767093770366156,
+    "minimum_radial_clearance_mm": 0.01,
+    "minimum_cold_axial_freedom_mm": 0.2,
+    "body70C_tube20C_span_growth_mm": 0.11505,
+    "remaining_axial_margin_mm": 0.05345000000000001,
+    "actual_temperature_distribution_unverified": true
+  },
+  "ideal_support_reactions": {
+    "span_mm": 124,
+    "front_per_N": 1.25,
+    "rear_opposing_per_N": 0.25
+  }
+}

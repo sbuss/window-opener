@@ -25,7 +25,7 @@ if len(sys.argv)>1:
             shape=Part.read(str(rev/'machining'/item[field]))
             assert shape.isValid() and len(shape.Solids)==1 and shape.Volume>0,item[field]
         parts.append(item['id'])
-    assert set(parts)=={'Q01_body','Q02_cover','Q03_bridge','Q04_axle','Q05_keeper'}
+    assert set(parts)=={'Q01_body','Q02_cover','Q03_front_drop','Q06_rear_drop','Q04_axle','Q05_keeper'}
     # Independently parse the flat DXF instead of trusting its generator parameters.
     lines=(rev/'machining/Q05_keeper_4mm_6061.dxf').read_text().splitlines()
     pairs=[(int(lines[i]),lines[i+1]) for i in range(0,len(lines),2)]

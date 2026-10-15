@@ -17,7 +17,7 @@ for o in d.Objects:
  sh=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
  Q.append(dict(name=o.Label.replace(' ','_'),role=o.Role,moving=o.SpringMoving,shape=sh,posed=o.Shape))
-custom=lambda q:q['name'].startswith(('Front_capture_','Direct_pipe_','Existing_yoke_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
+custom=lambda q:q['name'].startswith(('Rear_drop_','Front_capture_','Direct_pipe_','Existing_yoke_','Existing_worm_','Existing_cover_','Existing_swivel_','Machined_','Q_','Extension_anchor_-166_','Internal_','GM37','Motor_clamp','Flexible_','Stock_6mm','Bearing_post_24','Rear_inner','Front_inner','Integral_bearing','Access_hole','Cable_gland'))
 def at(q,t=0):
  s=q['shape'].copy()
  if q['moving']:s.rotate(S,V(0,0,1),t)
@@ -41,9 +41,9 @@ for i,a in enumerate(rigid):
   if 'Q_clamp_bolt_' in pair and 'Direct_pipe_clamp_' in pair:continue
   if 'Q_drive_M4_' in pair and ('Motor_clamp_' in pair or 'Bearing_post_' in pair):continue
   # M4 threaded bodies modeled at major diameter; intended contact, not interference.
-  if 'Internal_pivot_pin_' in pair and 'Machined_fixed_bridge' in pair:continue # modeled major-diameter M5 threaded engagement
+  if 'Internal_pivot_pin_' in pair and any(n in pair for n in ('Machined_front_drop','Machined_rear_drop')):continue # modeled major-diameter M5 threaded engagement
   if 'Q_cover_M4_' in pair and 'Machined_body' in pair:continue
-  if 'Front_capture_M4_' in pair and 'Machined_fixed_bridge' in pair:continue
+  if 'Front_capture_M4_' in pair and any(n in pair for n in ('Machined_front_drop','Machined_rear_drop')):continue
   count+=1;v=ov(a['shape'],b['shape'])
   if v>.05:coll.append(dict(a=a['name'],b=b['name'],volume_mm3=round(v,5)))
 report.update(changed_pair_checks=count,nominal_collisions=coll)

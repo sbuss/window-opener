@@ -1,10 +1,10 @@
 {
-  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
   "scope": "Nominal CAD comparison and conditional gravity screen, not measured mass, FEA, supplier quote or physical service proof.",
   "old_custom_pieces": 11,
-  "new_custom_pieces": 5,
+  "new_custom_pieces": 6,
   "old_custom_mass_g": 514.2586508341357,
-  "new_custom_mass_g": 928.6503638099074,
+  "new_custom_mass_g": 748.2618742806176,
   "old_custom_bounds": {
     "x_mm": 67.60020000000003,
     "y_mm": 92.00000000000016,
@@ -13,7 +13,7 @@
   "new_custom_bounds": {
     "x_mm": 73.81262840643267,
     "y_mm": 103.41620252129869,
-    "z_mm": 222.81262840643268
+    "z_mm": 196.9006674049707
   },
   "baseline_moving_mass_assumed_kg": 1.2,
   "estimated_moving_mass_change_g": 226.55628735303458,
@@ -24,7 +24,7 @@
   "physical_validation": false,
   "delivered_price_usd": null,
   "axle_mass_g": 12.898174548680332,
-  "custom_mass_scope": "new_custom_mass_g covers four6061pieces;axle_mass_g separately records fifth17-4part",
+  "custom_mass_scope": "new_custom_mass_g covers five6061pieces;axle_mass_g separately records sixth17-4part",
   "q4_to_q8": {
     "prior_native_sha256": "73dc5547af520a4f023b3f56154b7c57c2b5973f4e1a00ceeb6e9591b88242fb",
     "prior_body_mass_g": 609.2276043927727,
@@ -38,19 +38,35 @@
     "pivot_shoulder_before_mm": 20,
     "pivot_shoulder_after_mm": 10,
     "component_groups_before": 105,
-    "component_groups_after": 103,
-    "custom_mass_removed_g": -60.512373248674976,
+    "component_groups_after": 105,
+    "custom_mass_removed_g": -70.82352710298039,
     "scope": "Geometric comparison; cantilever axle loads are higher and require physical qualification."
   },
-  "q7_to_q8": {
-    "prior_native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
-    "aluminum_mass_before_g": 953.3677412480332,
-    "aluminum_mass_after_g": 928.6503638099074,
-    "component_groups_before": 104,
-    "component_groups_after": 103,
-    "keeper_spacers_removed": 2,
-    "wrap_removed": true,
-    "strip_width_user_confirmed_mm": 30
+  "q8_to_q9": {
+    "prior_native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
+    "aluminum_mass_before_g": 928.6503638099074,
+    "aluminum_mass_after_g": 748.2618742806176,
+    "component_groups_before": 103,
+    "component_groups_after": 105,
+    "fixed_mount_mass_before_g": 288.9128516248769,
+    "fixed_mount_mass_after_g": 108.52436209558711,
+    "rear_clamp_before_z_mm": -175,
+    "rear_clamp_after_z_mm": -155,
+    "continuous_bridge_removed": true,
+    "custom_piece_count_before": 5,
+    "custom_piece_count_after": 6,
+    "front_drop_bounds": {
+      "x_mm": 65.82392200292394,
+      "y_mm": 70.17500000000001,
+      "z_mm": 45.0
+    },
+    "rear_drop_bounds": {
+      "x_mm": 61.0,
+      "y_mm": 62.275,
+      "z_mm": 29.0
+    },
+    "body_unchanged_volume_error_mm3": 0.0,
+    "cover_unchanged_volume_error_mm3": 0.0
   },
   "bench_cover_lift": {
     "samples_mm": [

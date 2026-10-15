@@ -35,12 +35,22 @@ for z in (-85.85,):
   checks.append(dict(z_mm=z,x_mm=x,seat_y_mm=y,foot_contact_area_mm2=footarea,pedestal_contact_area_mm2=basearea,nominal_thread_engagement_mm=engagement))
 clamps=[]
 for z in P['clamp_centres_z_mm']:
- seat=annulus(0,-25.4,z,5,7)
- ca=area_at(q['Direct_pipe_clamp_'+str(z)],seat,-25.4);ba=area_at(q['Machined_fixed_bridge'],seat,-25.4)
- assert ca>75 and ba>75,(z,ca,ba)
- clamps.append(dict(z_mm=z,schematic_clamp_contact_area_mm2=ca,bridge_contact_area_mm2=ba))
+ seat=annulus(0,-25.4,z,6.05,7)
+ clamp=q['Direct_pipe_clamp_'+str(z)];drop=q['Machined_rear_drop'];shim=q['Rear_drop_alignment_shim']
+ areas=[area_at(clamp,seat,-25.4),area_at(shim,seat,-25.4),area_at(shim,annulus(0,-25.9,z,6.05,7),-25.9),area_at(drop,annulus(0,-25.9,z,6.05,7),-25.9)]
+ expected=math.pi*(7**2-6.05**2)
+ assert all(abs(a-expected)<.002 for a in areas),areas
+ bolt=q['Q_clamp_bolt_'+str(z)];headseat=annulus(0,-30.45,z,6.05,7.10)
+ assert area_at(drop,headseat,-30.45)>40 and area_at(bolt,headseat,-30.45)>40
+ clamps.append(dict(z_mm=z,nominal_shim_mm=.5,four_contact_areas_mm2=areas,minimum_hex_head_seat_area_mm2=area_at(drop,headseat,-30.45),bolt_clearance_diameter_mm=12,alignment_adjustment_lateral_mm=1.0))
+# No longitudinal bridge is present;each drop reaches exactly one fixed pivot.
+assert 'Machined_fixed_bridge' not in q
+frontdrop=q['Machined_front_drop'];reardrop=q['Machined_rear_drop']
+assert len(frontdrop.Solids)==len(reardrop.Solids)==1
+assert frontdrop.BoundBox.ZMin>-66 and reardrop.BoundBox.ZMax<-137
+assert frontdrop.distToShape(reardrop)[0]>60
 # Lower-leg capture:upper finger and lowerpressureplate touch opposing faces of one leg.
-front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_fixed_bridge'];keeper=q['Front_capture_keeper'];w=P['existing_yoke_strip_width_mm'];bx=P['keeper_bolt_x_mm']
+front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_front_drop'];keeper=q['Front_capture_keeper'];w=P['existing_yoke_strip_width_mm'];bx=P['keeper_bolt_x_mm']
 for y,part in [(-26,bridge),(-30,keeper)]:
  land=Part.Face(Part.makePolygon([V(-w/2,y,cz-11),V(w/2,y,cz-11),V(w/2,y,cz+11),V(-w/2,y,cz+11),V(-w/2,y,cz-11)]))
  oldarea=area_at(q['Existing_cover_flange_-1'],land,y);newarea=area_at(part,land,y)
@@ -72,10 +82,10 @@ for z in (-37.8,-27.3):
  bearing_seats.append(dict(z_mm=z,radial_backing_mm=4,continuous_support=True))
 root=Part.makeBox(16,10,12,V(-8,F-1,-36.7));assert abs(body.common(root).Volume-root.Volume)<.002
 for z in (-151.5,-54):
- bridge=q['Machined_fixed_bridge'];stop=z+.475
+ name='Machined_rear_drop' if z<-100 else 'Machined_front_drop';bridge=q[name];stop=z+.475
  ring=Part.makeCylinder(5.5,6,V(18,-54,stop-6)).cut(Part.makeCylinder(2.51,6,V(18,-54,stop-6)))
  assert abs(bridge.common(ring).Volume-ring.Volume)<.002
- pivot_seats.append(dict(part='Machined_fixed_bridge',z_mm=z,nominal_M5_engagement_mm=6,thread_backing_continuous=True,nominal_bushing_endplay_mm=.3))
+ pivot_seats.append(dict(part=name,z_mm=z,nominal_M5_engagement_mm=6,thread_backing_continuous=True,nominal_bushing_endplay_mm=.3))
 # Q2 wall load paths and the removed full-width web, checked in saved CAD.
 wall_paths=[]
 for z in (-145.5,-48):

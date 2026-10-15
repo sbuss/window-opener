@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "Q8 \u2014 vertical gear-tube yoke and lower-leg gap clamp",
+  "revision": "Q9 \u2014 independent direct pivot drops",
   "nominal_release_deg": 0,
   "hinge_x": 18.0,
   "roller_center_y_mm": -89.41620252129866,
@@ -46,7 +46,7 @@
   "roller_base_center_y_mm": -89.41620252129866,
   "tire_nominal_compression_mm": 0.35,
   "clamp_centres_z_mm": [
-    -175.0
+    -155.0
   ],
   "hinge_support_spacing_mm": 97.5,
   "motor_clamp_count": 1,
@@ -110,6 +110,12 @@
   "shaft_material": "17-4PH H1025, certified wrought stock",
   "shaft_journal_diameter_mm": 5.985,
   "rear_bearing_outer_float_mm": 0.15,
+  "rear_drop_shim_nominal_mm": 0.5,
+  "rear_drop_adjustment_xy_mm": [
+    1.0,
+    0.5
+  ],
+  "longitudinal_fixed_bridge_removed": true,
   "front_capture_z_mm": -31.0,
   "existing_yoke_plane": "YZ, vertical above/below tube; user-corrected",
   "existing_yoke_strip_width_mm": 30.0,

@@ -33,18 +33,34 @@
       "status": "STUDY / supplier review required"
     },
     {
-      "id": "Q03_bridge",
+      "id": "Q03_front_drop",
       "quantity": 1,
       "material": "6061-T6",
-      "quote_step": "Q03_bridge.step",
-      "finished_reference": "Q03_bridge_finished_reference.step",
+      "quote_step": "Q03_front_drop.step",
+      "finished_reference": "Q03_front_drop_finished_reference.step",
       "dimensions_mm": [
         65.82392200292394,
         70.17500000000001,
-        172.41196100146198
+        45.0
       ],
-      "volume_mm3": 107004.75986106545,
-      "mass_g": 288.91285162487674,
+      "volume_mm3": 25565.352505902432,
+      "mass_g": 69.02645176593657,
+      "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
+      "status": "STUDY / supplier review required"
+    },
+    {
+      "id": "Q06_rear_drop",
+      "quantity": 1,
+      "material": "6061-T6",
+      "quote_step": "Q06_rear_drop.step",
+      "finished_reference": "Q06_rear_drop_finished_reference.step",
+      "dimensions_mm": [
+        61.0,
+        62.275,
+        29.0
+      ],
+      "volume_mm3": 14628.855677648327,
+      "mass_g": 39.49791032965049,
       "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     },
@@ -81,7 +97,7 @@
       ],
       "volume_mm3": 1653.6121216256834,
       "mass_g": 12.898174548680329,
-      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ8_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ9_INTERFACE_CONTROL.md",
       "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
@@ -173,7 +189,7 @@
       "modeled_depth_mm": 11
     },
     {
-      "part": "Q03_bridge",
+      "part": "Q06_rear_drop",
       "x": 18,
       "y": -54,
       "z": -151.025,
@@ -188,7 +204,7 @@
       "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
     },
     {
-      "part": "Q03_bridge",
+      "part": "Q03_front_drop",
       "x": 18,
       "y": -54,
       "z": -53.525,
@@ -203,7 +219,7 @@
       "note": "6 mm screw engagement; shoulder seats at start of M5 thread. External accessible bore; verify runout."
     },
     {
-      "part": "Q03_bridge",
+      "part": "Q03_front_drop",
       "x": -22.0,
       "y": -26,
       "z": -31.0,
@@ -218,7 +234,7 @@
       "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
     },
     {
-      "part": "Q03_bridge",
+      "part": "Q03_front_drop",
       "x": 22.0,
       "y": -26,
       "z": -31.0,

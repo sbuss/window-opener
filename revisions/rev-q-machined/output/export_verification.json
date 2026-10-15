@@ -1,12 +1,13 @@
 {
   "scope": "File/solid and DXF/STEP integrity only; not physical fit or manufacturing acceptance.",
-  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
-  "native_components": 103,
-  "assembly_solids": 753,
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
+  "native_components": 105,
+  "assembly_solids": 755,
   "valid_custom_pairs": [
     "Q01_body",
     "Q02_cover",
-    "Q03_bridge",
+    "Q03_front_drop",
+    "Q06_rear_drop",
     "Q05_keeper",
     "Q04_axle"
   ],

@@ -1,5 +1,5 @@
 {
-  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
+  "native_sha256": "f34d9da1affe6613071f5caccfeedd08ca517b73f29d2d0d0c059c9fc618b510",
   "physical_validation": false,
   "glands": [
     {
@@ -17,8 +17,8 @@
   "clamp_envelope_scope": "Broad B-r bound avoids assuming lateral centering. Not exact clamp geometry. Zmountingzone is photo-estimated and must be measured.",
   "clamp_band_z_mm": [
     [
-      -185.0,
-      -165.0
+      -165.0,
+      -145.0
     ]
   ],
   "broad_site_pair_checks": 117,
