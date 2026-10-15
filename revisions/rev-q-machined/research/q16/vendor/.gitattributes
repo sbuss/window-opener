@@ -1,0 +1,2 @@
+# Preserve downloaded manufacturer CAD bytes so SHA256 provenance survives checkout.
+*.step -text -diff
