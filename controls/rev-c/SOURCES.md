@@ -1,0 +1,14 @@
+# Primary references checked 2026-10-15
+
+- [Home Assistant Google Assistant integration](https://www.home-assistant.io/integrations/google_assistant/): cover controls, Cloud versus manual HTTPS setup and supported device classes. Use window, not a garage/gate fiction.
+- [ESPHome cover API](https://esphome.io/components/cover/): local cover commands/state. [External components](https://esphome.io/components/external_components/): supported extension mechanism; this repository does not yet supply the embedded adapter.
+- [Seeed XIAO ESP32-C3](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/): operating range and power/USB/antenna guidance. The PCB assembly still requires hot testing.
+- [Sensirion thermal sensor design guide](https://sensirion.com/resource/user_guide/sht/design_in): avoid radiative/conducted/self heating when measuring room air. [Adafruit5776](https://www.adafruit.com/product/5776): SHT41 breakout,25.5x17.6x4.8mm,room sensing.
+- [HG13-S-M16 fitting166-21001](https://www.hellermanntyton.com/products/non-metallic-conduit-systems/hg13-s-m16/166-21001): 37mm overall,11mm thread,24mm max OD,11mm bore,-50..135C; fitting does not provide wire strain relief. [Manufacturer CAD selector](https://hellermanntyton-embedded.partcommunity.com/3d-cad-models/?info=hellermann_tyton%2F19%2F1439%2F1451%2Fhg_s_gerade_verschraubung_ip66.prj) identifies M16x1.5. Geometry uses conservative envelopes,not a downloaded detailed fitting STEP.
+- [HG-HI13 conduit166-11501](https://www.hellermanntyton.com/products/non-metallic-conduit-systems/hg-hi13/166-11501): 13OD/9.8ID,25mm bend,PA12,-50..110C moving. Supplier's nominal flex suitability is not a measured service-loop spring load.
+- [ALSS-M16 nut166-50126](https://www.hellermanntyton.com/products/conduit-system-accessories/alss-m16/166-50126): 20AF,23corner,3.5thick,SS316.
+- [AWS-M16 seal166-50501](https://www.hellermanntyton.com/products/conduit-system-accessories/aws-m16/166-50501): 15.5ID,24OD,1.5thick,chloroprene,-40..135C. Installed compression remains physical acceptance.
+- [Alpha3051 stranded wire](https://www.alphawire.com/en/products/wire/hook-up-wire/premium/3051): 22AWG,0.062+/-0.002inch OD,105C,10xOD bend,16.2ohm/1000ft at20C. Use its105C AWM rating;do not confuse the80C style marking. Ten individually insulated wires replace two oversized jacketed head cables.
+- [Hammond1554V2GY](https://www.hammfg.com/part/1554V2GY): existing240x160x90 polycarbonate control box. Thermal calculation uses explicitly assumed convection/wall data rather than an invented box thermal resistance.
+
+Motor/driver/current/logic-device evidence remains in ../rev-b/BOARD_DESIGN.md and ../../research/thermal-audit-2026-10-15/SOURCES.md. No updated supplier motor ambient/duty limit or stock cartridge load/grease rating was found; do not transfer the superseded SMB rating to the replacement.

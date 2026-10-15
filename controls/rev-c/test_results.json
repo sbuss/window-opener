@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "scope": "15policytests plus5YAML/Jinjafixuretests,including672temperature/position/directioncombinations;notliveHomeAssistant,ESPHomefirmwareorelectricalbenchvalidation",
+  "firmware_delivered": false,
+  "pcb_fabricated": false,
+  "physical_heat_validated": false,
+  "sources": {
+    "policy.py": "4cdb8b5a1aaf5099ffb909aa5b0b52f9fa89895e3b285fae1bb56c254c5d1491",
+    "test_policy.py": "562e90c5d6540e915306bff909204b780a55e17613d9a040e504184d3465c714",
+    "test_templates.py": "231edf940d8e7cffac6078b232982e7f80f9effcb70b20c273d4225de7cbd4c9",
+    "home_assistant_package.yaml": "e41207e6a959aaab41d4927fe06a23a3533e718b41049546a4d7c914b81856f0",
+    "sizing.py": "5323dc7cc327c853c4c7dc740d1c71b2540f6c0845f8505d460297bbb5b292e1"
+  },
+  "existing_motor_core": "../rev-b/test_results.json"
+}

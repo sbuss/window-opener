@@ -1,0 +1,98 @@
+{
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
+  "all_commands_passed": true,
+  "commands": [
+    {
+      "name": "envelopes",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/envelopes.log"
+    },
+    {
+      "name": "fit",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/fit.log"
+    },
+    {
+      "name": "supports",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/supports.log"
+    },
+    {
+      "name": "springs",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/springs.log"
+    },
+    {
+      "name": "drive",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/drive.log"
+    },
+    {
+      "name": "roots",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/roots.log"
+    },
+    {
+      "name": "load",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/load.log"
+    },
+    {
+      "name": "site0",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/site0.log"
+    },
+    {
+      "name": "site1",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/site1.log"
+    },
+    {
+      "name": "site2",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/site2.log"
+    },
+    {
+      "name": "cover",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/cover.log"
+    },
+    {
+      "name": "unified",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/unified.log"
+    },
+    {
+      "name": "stock",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/stock.log"
+    },
+    {
+      "name": "direct",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/direct.log"
+    },
+    {
+      "name": "hooks",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/hooks.log"
+    },
+    {
+      "name": "motion",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/motion.log"
+    },
+    {
+      "name": "tolerances",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/tolerances.log"
+    },
+    {
+      "name": "seat",
+      "exit_code": 0,
+      "log": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h/seat.log"
+    }
+  ],
+  "logs": "/var/folders/36/sf9k268s0c34cwx__rdbvhtm0000gn/T/transom-q17-checks-d6aydg3h",
+  "physical_validation": false
+}

@@ -1,5 +1,5 @@
 {
-  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
   "pass_all": true,
   "closed_central_length_mm": 49,
   "probe_volume_mm3": 1475.7119999999982,
@@ -268,16 +268,6 @@
       "mesh_identical": true
     },
     "Existing_swivel_pad": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Cable_gland_threaded_entry": {
-      "volume_error_mm3": 0.0,
-      "centroid_error_mm": 0.0,
-      "mesh_identical": true
-    },
-    "Cable_gland_sensor_entry": {
       "volume_error_mm3": 0.0,
       "centroid_error_mm": 0.0,
       "mesh_identical": true

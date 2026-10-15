@@ -263,14 +263,14 @@
     "id": "E04",
     "group": "Controls",
     "item": "16mm momentary NO panel button",
-    "quantity": 2,
+    "quantity": 4,
     "sku": "Adafruit 1505",
     "pack_size": 1,
-    "packs": 2,
+    "packs": 4,
     "pack_price_usd": 0.95,
     "url": "https://www.adafruit.com/product/1505",
     "link_type": "Exact product",
-    "notes": "Hold-to-run OPEN/CLOSE. Drill stock controller box after dry layout."
+    "notes": "WallOPEN/STOP/CLOSE and guardedinternalARM requests;notmotorpower. ExistingNC/NOhardwaregatesremain."
   },
   {
     "id": "E05",
@@ -387,33 +387,33 @@
     "pack_price_usd": "",
     "url": "https://www.hammfg.com/part/1554V2GY",
     "link_type": "Manufacturer / distributor locator",
-    "notes": "240x160x91mm,documented-40..110C materialservice. Replaces1591XXEGY;mountinshade. Board/layout/drilledentriesremainseparateboarddeliverable. Conservative50Cambientmodel65Cinternalairat0.48A fullrun;not a measured wholeboxrating."
+    "notes": "Shadedwallcontrolstation240x160x90mm;controllerdoesnotoccupythemetalactuator. Do not shrink withoutthermalreview."
   },
   {
     "id": "E14",
     "group": "Controls",
-    "item": "Half-size solder prototyping board",
+    "item": "Full-size solder prototype carrier",
     "quantity": 1,
-    "sku": "Adafruit1609",
+    "sku": "Adafruit1606",
     "pack_size": 1,
     "packs": 1,
     "pack_price_usd": "",
-    "url": "https://www.adafruit.com/product/1609",
+    "url": "https://www.adafruit.com/product/1606",
     "link_type": "Exact product",
-    "notes": "Permanent soldered wiring and isolated mounting; no solderless breadboard. Listed out of stock in2026-10-14 audit; source same board elsewhere or document a replacement before ordering."
+    "notes": "157x51x1.6mm stockcarrierinside160x90allocation. NotaroutedPCB;smallICsneedadaptersandreviewedschematic."
   },
   {
     "id": "E15",
     "group": "Controls",
     "item": "M12x1.5cable gland,8mm mounting thread",
-    "quantity": 4,
+    "quantity": 2,
     "sku": "LAPP53111200",
     "pack_size": 1,
-    "packs": 4,
+    "packs": 2,
     "pack_price_usd": "",
     "url": "https://www.digikey.com/en/products?keywords=53111200",
     "link_type": "Exact SKU search",
-    "notes": "Fourstockglands:two threaded into8mm motor rearwall atX=+/-12.5,Y=-104.5;two throughplasticcontrolboxwithnuts. OD3.5-7mm,catalog8mm mountingthread/30mmoverall. Separatemotorandsensorcables. Bothmechanicalentries/toolaccesschecked."
+    "notes": "ReusetwoLAPPglandsONLYatthefixedpassivelimitjunction,oneforeachAlpha5103C3-corebranch. NoLAPPglandsonmotorhousing."
   },
   {
     "id": "E22",
@@ -426,20 +426,20 @@
     "pack_price_usd": "",
     "url": "https://www.digikey.com/en/products?keywords=53119100",
     "link_type": "Exact SKU search",
-    "notes": "TwocontrolboxM12glandnuts;nomotor-side nuts. Separate motor and sensor entries."
+    "notes": "TwoM12nutsatthefixedjunctiononly;notamotorhousingfeature."
   },
   {
     "id": "E16",
     "group": "Wiring",
-    "item": "105C sunlight-resistant motor cable,2x22AWG",
-    "quantity": 1,
-    "sku": "Alpha5102C",
+    "item": "105C stranded22AWG individuallyinsulated harness wire",
+    "quantity": 10,
+    "sku": "Alpha3051",
     "pack_size": 1,
-    "packs": 1,
+    "packs": 10,
     "pack_price_usd": "",
-    "url": "https://www.digikey.com/en/products?keywords=Alpha%205102C",
+    "url": "https://www.digikey.com/en/products?keywords=Alpha%203051",
     "link_type": "Manufacturer / distributor locator",
-    "notes": "Buycutlengthifavailable;comparewhole-rollcostbeforeordering. MaxOD5.232mm fitsgland;minimumexternalbendradius52.3mm. Shieldtermination,fieldlengthandservice loop inboard/installationdesign. Replaces80C1172C."
+    "notes": "Tencutlengthsmarkedbywiring.csv;maintoheadroute<=3m. Motorpairanddedicatedsensorreturnseparateelectrically. Nominal0.062+/-0.002inchOD;27.52percentareafillinside9.8IDconduit. Buycutlengthassortment,nottenfullreels."
   },
   {
     "id": "E17",
@@ -614,14 +614,14 @@
     "id": "E23",
     "group": "Thermal/retention",
     "item": "105C sunlight-resistant sensor cable,3x22AWG",
-    "quantity": 1,
+    "quantity": 2,
     "sku": "Alpha5103C",
     "pack_size": 1,
-    "packs": 1,
+    "packs": 2,
     "pack_price_usd": "",
     "url": "https://www.digikey.com/en/products?keywords=Alpha%205103C",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "Separatemotor-sensorrun;maxOD5.436fitsgland,bendradius54.4mm. Provisional<=3m1-Wirebuslength,standardmode;verifyactualcablecapacitance/noise. Buycutlengthifavailable."
+    "notes": "Twofixed3-corelimitswitchbranchcables,max5.436ODfitsreusedLAPPglands. Nolongerseparatemotor-temperaturecable;headsensorusesindividualwiresinoneconduit."
   },
   {
     "id": "S10",
@@ -660,7 +660,7 @@
     "pack_price_usd": "",
     "url": "https://next.henkel-adhesives.com/us/en/products/industrial-adhesives/central-pdp.html/loctite-641/BP000000153498.html",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "Q16:front axle journal/inner ring ONLY,after fit inspection. Rear inner journal remains unbonded for axial slip. No outer-ring or cartridge/clamp bonds. Maskgrease/seals,activate stainless,clean/cure/witness per manufacturer. Grip/creep acceptance remains physical."
+    "notes": "Q17:front axle journal/inner ring ONLY,after fit inspection. Rear inner journal remains unbonded for axial slip. No outer-ring or cartridge/clamp bonds. Maskgrease/seals,activate stainless,clean/cure/witness per manufacturer. Grip/creep acceptance remains physical."
   },
   {
     "id": "F42",
@@ -686,7 +686,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q01_body.step. Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+    "notes": "6061-T6;machining/Q01_body.step. Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md. Q17_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q02_cover",
@@ -699,7 +699,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q02_cover.step. Verify cover flatness and fit. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+    "notes": "6061-T6;machining/Q02_cover.step. Verify cover flatness and fit. Q17_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q03_front_drop",
@@ -712,7 +712,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q03_front_drop.step. M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+    "notes": "6061-T6;machining/Q03_front_drop.step. M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md. Q17_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q06_rear_drop",
@@ -725,7 +725,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q06_rear_drop.step. M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+    "notes": "6061-T6;machining/Q06_rear_drop.step. M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md. Q17_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q05_keeper",
@@ -738,7 +738,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/laser-cutting/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "6061-T6;machining/Q05_keeper.step. Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+    "notes": "6061-T6;machining/Q05_keeper.step. Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap. Q17_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "Q04_axle",
@@ -751,7 +751,7 @@
     "pack_price_usd": "",
     "url": "https://sendcutsend.com/services/cnc-machining/",
     "link_type": "Exact SKU / purchase or manufacturer routing",
-    "notes": "17-4PH H1025 wrought;certified;machining/Q04_axle.step. Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ16_INTERFACE_CONTROL.md. Q16_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
+    "notes": "17-4PH H1025 wrought;certified;machining/Q04_axle.step. Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ17_INTERFACE_CONTROL.md. Q17_INTERFACE_CONTROL.md governs;remaining spring/process constraints mean NOT RELEASED."
   },
   {
     "id": "D10",
@@ -817,5 +817,187 @@
     "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-12mm-length-25-pack/",
     "link_type": "Exact product",
     "notes": "Two bearing-clamp screws through4mm counterbored floor grip+3mm pad. Nominal5mm insertion;ordinary-toleranceband4.446-5.554. Require6.1mm usable purchased thread;inspect seating/clearance."
+  },
+  {
+    "id": "E31",
+    "group": "Controls and harness",
+    "item": "Stock13mmconduitM16fitting",
+    "quantity": 4,
+    "sku": "166-21001",
+    "pack_size": 1,
+    "packs": 4,
+    "pack_price_usd": "",
+    "url": "https://www.hellermanntyton.com/products/non-metallic-conduit-systems/hg13-s-m16/166-21001",
+    "link_type": "Exact product",
+    "notes": "HG13-S-M16:37overall/11thread/24OD/11bore. Fourtotal:wall,junctionin,junctionout,head. Oneheadentryonly. BuyexactSKUviaTME/distributorlinkincontrols/rev-c/PARTS.md."
+  },
+  {
+    "id": "E32",
+    "group": "Controls and harness",
+    "item": "StockPA12flexibleconduit,cutlength",
+    "quantity": 1,
+    "sku": "166-11501",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.rapidonline.com/hellermanntyton-166-11501-hg-hi13-helaguard-pa12-conduit-13mm-49-7420",
+    "link_type": "Exact product",
+    "notes": "13OD/9.8ID;moving-50..110C;25minbend,design75mmradiusservice-loop. Atmost3mroute;start400mmfreeflexatoldswivel. Do notbuy50mreelifcutlengthavailable."
+  },
+  {
+    "id": "E33",
+    "group": "Controls and harness",
+    "item": "Defined3.5mmM16locknut",
+    "quantity": 4,
+    "sku": "166-50126",
+    "pack_size": 1,
+    "packs": 4,
+    "pack_price_usd": "",
+    "url": "https://www.hellermanntyton.com/products/conduit-system-accessories/alss-m16/166-50126",
+    "link_type": "Exact product",
+    "notes": "ALSS-M16SS316:20AF/23corners. Replaceunspecifiedincludednuts. Head3mmpanelland/30pocket/16.5clearhole;inspectthreadprojection."
+  },
+  {
+    "id": "E34",
+    "group": "Controls and harness",
+    "item": "M16chloropreneseal",
+    "quantity": 4,
+    "sku": "166-50501",
+    "pack_size": 1,
+    "packs": 4,
+    "pack_price_usd": "",
+    "url": "https://www.tme.eu/us/en/details/aws-m16/seals/hellermanntyton/166-50501/",
+    "link_type": "Exact product",
+    "notes": "AWS-M16:24OD/15.5ID/1.5nominal. Noassemblyingressratingclaimed."
+  },
+  {
+    "id": "E35",
+    "group": "Controls and harness",
+    "item": "Stockfixedpassivebranchjunction",
+    "quantity": 1,
+    "sku": "1554B2GY",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.hammfg.com/part/1554B2GY",
+    "link_type": "Exact product",
+    "notes": "65x65x40polycarbonatebox:twoconduitportsandtwo3-corelimitcablebranches. Fixedframe,notmoving;fielddrillandinspectentry/terminalclearance."
+  },
+  {
+    "id": "E36",
+    "group": "Controls and harness",
+    "item": "Three-waylimitcommonterminal",
+    "quantity": 1,
+    "sku": "221-413",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-413",
+    "link_type": "Exact product",
+    "notes": "Splits5Vcommonatthefixedjunction;motor/sensorwirescontinuethroughwithoutjoints."
+  },
+  {
+    "id": "E37",
+    "group": "Controls and harness",
+    "item": "Two-waylimitreturnterminals",
+    "quantity": 4,
+    "sku": "221-412",
+    "pack_size": 1,
+    "packs": 4,
+    "pack_price_usd": "",
+    "url": "https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-412",
+    "link_type": "Exact product",
+    "notes": "FourNC/NOjoins;85Cambientrating;keepfixedjunctionshadedandaccessible."
+  },
+  {
+    "id": "S20",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 2,
+    "sku": "SN74LVC2G17DCKR",
+    "pack_size": 1,
+    "packs": 2,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=SN74LVC2G17DCKR",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
+  },
+  {
+    "id": "S21",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 1,
+    "sku": "SN74LV21APWR",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=SN74LV21APWR",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
+  },
+  {
+    "id": "S22",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 1,
+    "sku": "SN74LVC2G04DCKR",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=SN74LVC2G04DCKR",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
+  },
+  {
+    "id": "S23",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 1,
+    "sku": "TPS3431SDRBR",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=TPS3431SDRBR",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
+  },
+  {
+    "id": "S24",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 1,
+    "sku": "SN74LVC1G74DCUR",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=SN74LVC1G74DCUR",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
+  },
+  {
+    "id": "S25",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 1,
+    "sku": "TPS3808G33DBVR",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=TPS3808G33DBVR",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
+  },
+  {
+    "id": "S26",
+    "group": "Controls design",
+    "item": "Hardwarelimit/interlock/watchdogcircuitIC",
+    "quantity": 1,
+    "sku": "MCP23008-E/SO",
+    "pack_size": 1,
+    "packs": 1,
+    "pack_price_usd": "",
+    "url": "https://www.digikey.com/en/products?keywords=MCP23008-E/SO",
+    "link_type": "Exact product",
+    "notes": "RevBprotectioncircuitrequiredinRevC;orderablepackageselection,notacompletePCBassemblyBOM. Passives/layout/ERC/electricaltestsremainbeforefabrication."
   }
 ]

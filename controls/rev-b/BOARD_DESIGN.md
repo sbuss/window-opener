@@ -1,5 +1,6 @@
 # Controller Rev B — architecture and tested control core
 
+Packaging/harness update: [Rev C system design](../rev-c/SYSTEM_DESIGN.md) supersedes the two head glands and documents the wall controls. The Rev B protection core and original thermal evidence remain retained.
 **Design stage: hardware architecture and host-tested logic. No routed PCB, Gerbers, flashed firmware or electrical bench validation yet.** The mechanical Q7 audit is in `revisions/rev-q-machined/audit/FIT_AUDIT.md`. Mechanical fabrication remains held for the unresolved purchased fits and shaft/clamp qualification. This board design supersedes Rev A's manual wiring as the intended end-state; do not wire both circuits together.
 
 ## Arrangement

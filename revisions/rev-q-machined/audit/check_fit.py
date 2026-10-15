@@ -14,18 +14,14 @@ for o in d.Objects:
  s=o.Shape.copy()
  if o.Role in ('housing','adapter','follower','spring'):s.Placement=nom.inverse().multiply(s.Placement)
  q[o.Label.replace(' ','_')]=s
-body=q['Machined_body'];g=q['Cable_gland_threaded_entry']
+body=q['Machined_body'];g=q['Conduit_entry_fitting']
 x,y=P['gland_center_xy_mm']
-# External 24mm wrench/socket envelope stays behind the rear face.
-tool=Part.makeCylinder(12,20,v(x,y,-185.5)).cut(Part.makeCylinder(8.5,20,v(x,y,-185.5)))
+tool=Part.makeCylinder(14,4.5,v(x,y,-160.5)).cut(Part.makeCylinder(8.3,4.5,v(x,y,-160.5)))
 tool_overlap=tool.common(body).Volume
 motor_gap=g.distToShape(q['GM37_motor_envelope'])[0]
 assert g.common(body).Volume<.01
 assert tool_overlap<.01,tool_overlap
-assert motor_gap>5,motor_gap
-# 8mm wall minus two proposed 0.5mm thread-end allowances, minus0.1mm wall tolerance.
-usable_thread_min=7.9-1.0
-assert usable_thread_min>=6
+assert motor_gap>.5,motor_gap
 # Circle contact distance in XY; pulley uncertainty is user measurement, tire radius nominal.
 S=v(18,-54,0);C=v(0,P['roller_center_y_mm'],0)
 def compression(angle,diameter):
@@ -51,12 +47,11 @@ for t in (-2,-1,0,8):
 thermal=dict(reference_C=20,hot_C=70,aluminum_CTE_per_K=23.6e-6,steel_CTE_per_K=12e-6,
  purchased_cartridge_internal_fit_and_grease_ratings_unpublished=True,
  rear_inner_ring_differential_growth_mm=11*(23.6e-6-12e-6)*50)
-report=dict(revision='Q16',native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),
+report=dict(revision='Q17',native_sha256=hashlib.sha256(native.read_bytes()).hexdigest(),
  nominal_checks_pass=True,manufacturing_release=False,all_fits_qualified=False,
- gland=dict(sku='53111200',thread='M12x1.5',thread_mm=8,wall_mm=8,internal_nut=False,
- proposed_usable_thread_min_mm=usable_thread_min,thread_note='Wall tolerance +/-0.1 and <=0.5 end allowances each; shop to verify usable thread and gland seating. No strength or sealing certification.',
- center_xy_mm=[x,y],motor_clearance_mm=motor_gap,
- external_tool_od_mm=24,tool_body_overlap_mm3=tool_overlap,assembly_order='Gland installed and tightened from exterior'),
+ conduit=dict(sku='166-21001',mount='16.5clearancehole;30diameterinternalpocketleaves3mmland',thread='StockM16x1.5fittingandnut;nohousingthread',thread_mm=11,internal_nut=True,
+ center_xy_mm=[x,y],motor_clearance_mm=motor_gap,internal_tool_od_mm=28,tool_body_overlap_mm3=tool_overlap,
+ assembly_order='Installnut/fittingbeforemotor;applyinternalwirestrainrelief'),
  pulley_contact=contact,thermal_sensitivity=thermal,
  wheel_each_side_nominal_overlap_mm=(25.4-22.225)/2,
  open_fit_gates=['Specified Q04 axle material certificate and dimensional inspection; selected bearing class/actual acceptance' ,

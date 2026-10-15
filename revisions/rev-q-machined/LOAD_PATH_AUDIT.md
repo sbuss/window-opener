@@ -1,4 +1,4 @@
-# Q16 load paths
+# Q17 load paths
 
 The current model passes the gross-section comparison in 1,488 correlated static cases. The calculation includes wheel, spring, gravity and stop loads with asymmetric support sharing. Force residuals are below 1e-8 N and moment residuals below 1e-7 N mm. The 200 MPa comparison threshold is an engineering screening value, not a certified hot allowable or safety factor.
 

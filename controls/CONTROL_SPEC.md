@@ -1,5 +1,7 @@
 # Controller and wiring contract - Rev A (historical)
 
+**Current system architecture:** [Rev C unified wall controls and one-conduit design](rev-c/SYSTEM_DESIGN.md).
+
 **Superseded design direction:** [Rev B board architecture and tested control core](rev-b/BOARD_DESIGN.md). Rev A below is retained for history, not a protected build instruction. Rev B is not yet a fabricated or flashed controller.
 
 This is a circuit and implementation specification. Device firmware has not been implemented, compiled or flashed. The Home Assistant YAML is an automation template and cannot directly operate a bare motor.

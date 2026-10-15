@@ -1,6 +1,6 @@
 {
-  "revision": "Q16",
-  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "revision": "Q17",
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
   "nominal_geometry_pass": true,
   "physical_validation": false,
   "manufacturing_release": false,
@@ -134,8 +134,7 @@
   "remaining_process_constraints": [
     "Q04 certified17-4shaft andjournalfit remain separateprecisionpart",
     "2mm contoured spring seats andtwo-faceaccess",
-    "M12x1.5 glands absentfrom SCSmenu",
-    "Tall5mm walls andthin steppedcover processacceptance"
+    "Tall5mmwalls,local2mmblind-pocket skin andthinsteppedcoverprocessacceptance"
   ],
   "scope": "Stock-part nominal interfaces and conservative pivot clearance arithmetic,not lifetime,thermal qualification or as-finished SCS acceptance."
 }

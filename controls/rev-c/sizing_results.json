@@ -1,0 +1,545 @@
+{
+  "scope": "Calculated packing,voltage drop and steady heat sensitivity only;not physical qualification",
+  "physical_validated": false,
+  "assumptions": {
+    "no_sun_on_controller": true,
+    "wall_k_W_mK": 0.2,
+    "wall_m": 0.003,
+    "buck_efficiency": 0.85,
+    "assumed_driver_hot_ohms": 1.1,
+    "logic_power_includes_all_downstream_heat": true,
+    "whole_board_thermal_rating_known": false
+  },
+  "harness": {
+    "wires": 10,
+    "wire": "Alpha3051 stranded22AWG",
+    "wire_max_diameter_mm": 1.6256,
+    "conduit": "HG-HI13",
+    "conduit_id_mm": 9.8,
+    "area_fill_percent": 27.515361932528105,
+    "maximum_route_m": 3,
+    "nominal_loop_drop_V_at_048A_70C": 0.18314929133858268,
+    "nominal_loop_drop_V_at_16A_70C": 0.6104976377952757,
+    "catalog_conduit_min_bend_mm": 25,
+    "wire_min_bend_mm": 16.256,
+    "design_loop_radius_mm": 75,
+    "initial_free_flex_length_mm": 400,
+    "assumed_copper_CTE_resistance_per_K": 0.00393,
+    "dynamic_flex_life_qualified": false,
+    "stiffness_load_measured": false
+  },
+  "heat_cases": [
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 7.684178743961353,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 53.11530392156863,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        68.46368792156863,
+        82.99050392156863,
+        97.92810392156863
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 88.40942156862747
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 7.684178743961353,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 65.11530392156862,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        80.46368792156862,
+        94.99050392156863,
+        109.92810392156862
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 100.40942156862747
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 7.684178743961353,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 57.63540906507531,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        72.9837930650753,
+        87.5106090650753,
+        102.4482090650753
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 107.04717377095767
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 7.684178743961353,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 69.63540906507531,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        84.9837930650753,
+        99.5106090650753,
+        114.4482090650753
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 119.04717377095767
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 3.910024154589372,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 45.69128431372549,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        61.03966831372549,
+        75.56648431372548,
+        90.50408431372549
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 80.98540196078432
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 3.910024154589372,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 57.69128431372549,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        73.03966831372549,
+        87.56648431372548,
+        102.50408431372549
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 92.98540196078432
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 3.910024154589372,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 47.991298522307474,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        63.33968252230748,
+        77.86649852230747,
+        92.80409852230747
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 97.40306322818984
+    },
+    {
+      "box": "selected1554V2GY",
+      "exterior_mm": [
+        240.0,
+        160.0,
+        90.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.1104,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 3.910024154589372,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 59.991298522307474,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        75.33968252230747,
+        89.86649852230747,
+        104.80409852230747
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 109.40306322818984
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 23.564814814814817,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 84.35359869281046,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        99.70198269281046,
+        114.22879869281047,
+        129.16639869281045
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 119.6477163398693
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 23.564814814814817,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 96.35359869281046,
+      "logic_85C_air_screen_pass": false,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        111.70198269281046,
+        126.22879869281047,
+        141.16639869281045
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 131.6477163398693
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 23.564814814814817,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 98.21525446623095,
+      "logic_85C_air_screen_pass": false,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        113.56363846623094,
+        128.09045446623094,
+        143.02805446623094
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 147.6270191721133
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        2,
+        3
+      ],
+      "assumed_box_R_K_W": 23.564814814814817,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 110.21525446623095,
+      "logic_85C_air_screen_pass": false,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        125.56363846623094,
+        140.09045446623094,
+        155.02805446623094
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 159.6270191721133
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 11.99074074074074,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 61.586605228758174,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        76.93498922875817,
+        91.46180522875818,
+        106.39940522875817
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 96.88072287581701
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.25,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 11.99074074074074,
+      "total_heat_W": 1.9670682352941178,
+      "predicted_internal_air_C": 73.58660522875817,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        88.93498922875817,
+        103.46180522875818,
+        118.39940522875817
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 108.88072287581701
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 38,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 11.99074074074074,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 68.63998213507625,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        83.98836613507625,
+        98.51518213507626,
+        113.45278213507625
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 118.05174684095861
+    },
+    {
+      "box": "small120x90x60_sensitivity",
+      "exterior_mm": [
+        120.0,
+        90.0,
+        60.0
+      ],
+      "external_ambient_C": 50,
+      "logic_5V_budget_A": 0.35,
+      "motor_current_A": 0.48,
+      "motor_duty": 1.0,
+      "five_face_area_m2": 0.036,
+      "convection_inside_outside_W_m2K": [
+        4,
+        6
+      ],
+      "assumed_box_R_K_W": 11.99074074074074,
+      "total_heat_W": 2.555303529411765,
+      "predicted_internal_air_C": 80.63998213507625,
+      "logic_85C_air_screen_pass": true,
+      "assumed_driver_Rja_K_W": [
+        41.1,
+        80,
+        120
+      ],
+      "driver_Tj_C": [
+        95.98836613507625,
+        110.51518213507626,
+        125.45278213507625
+      ],
+      "buck_Tj_C_at_assumed_160K_W": 130.05174684095863
+    }
+  ]
+}

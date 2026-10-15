@@ -1,4 +1,4 @@
-"""Q16 machining study. Read preserved P3;stock wheel-bearing cartridge and clearance pivots.
+"""Q17 unified system study. Read preserved P3;stock wheel-bearing cartridge and clearance pivots.
 Units mm. Q16 uses stock wheel bearing posts and deliberately loose plain pivots.
 """
 import sys,json,math,hashlib,ast
@@ -9,7 +9,7 @@ R=Path(__file__).resolve().parents[1];PR=R.parents[1];OLD=PR/'revisions/rev-p-va
 sys.path.insert(0,str(PR/'revisions/rev-f-direct/cad'))
 from kinematics import solve,body_point
 D=json.loads((OLD/'output/model_data.json').read_text());P=D['parameters'].copy()
-P.update(revision='Q16 — stock bearing posts and clearance pivots',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
+P.update(revision='Q17 — closed walls and one flexible conduit',status='Comparative machining study; NOT a fabrication release',body_floor_mm=5,body_wall_mm=5,cover_thickness_mm=3,body_bottom_radius_mm=2,cover_outer_radius_mm=.5,bridge_outer_radius_mm=1)
 P['spring_eye_plane_offsets_mm']=[8.0,27.5]
 P['rear_root_haunch_reach_mm']=6.0
 P['rear_root_width_mm']=21.0
@@ -70,9 +70,14 @@ P['front_end_wall_mm']=8
 P['rear_spring_forward_shift_mm']=25.175
 P['baseline_P_preload_reference_Nmm']=P['target_preload_total_Nmm']
 P['contact_overtravel_deg']=2
-P['gland_center_xy_mm']=[-12.5,-104.5]
-P['gland_sku']='LAPP 53111200'
-P['gland_thread_length_mm']=8
+P['gland_center_xy_mm']=[0,-100]
+P['conduit_sku']='HellermannTyton HG13-S-M16 166-21001'
+P['conduit_port_hole_mm']=16.5
+P['conduit_local_wall_mm']=3
+P['sidewall_relief']='Internal blind pockets only;2mm outer skin retained'
+P['controller_location']='Shaded plastic wall control station'
+P['gland_sku']='HG13-S-M16'
+P['gland_thread_length_mm']=11
 P['shaft_material']='17-4PH H1025, certified wrought stock'
 P['shaft_journal_diameter_mm']=5.985
 P['rear_bearing_inner_float_mm']=.15
@@ -150,7 +155,7 @@ A.closeDocument(src.Name)
 def cyl(r,h,p,u=(0,0,1)):return Part.makeCylinder(r,h,V(*p),V(*u))
 # The existing stock2mm spacer is reused at the rear bearing.
 for name,z,length in [('Rear_inner_race_spacer',-41.85,4),('Front_inner_race_spacer',-21.7,2)]:
- add(name,cyl(4,length,(0,CY,z)).cut(cyl(3.05,length,(0,CY,z))),sku='1521-0008-0040' if length==4 else '1521-0008-0020',note='Stock inner-ring spacer;rear4mm/front2mm. Rear spacer ends0.15mm before rear inner ring;front touches Nub and front inner ring. Rear journal remains unbonded to float axially. See Q16_INTERFACE_CONTROL.md.')
+ add(name,cyl(4,length,(0,CY,z)).cut(cyl(3.05,length,(0,CY,z))),sku='1521-0008-0040' if length==4 else '1521-0008-0020',note='Stock inner-ring spacer;rear4mm/front2mm. Rear spacer ends0.15mm before rear inner ring;front touches Nub and front inner ring. Rear journal remains unbonded to float axially. See Q17_INTERFACE_CONTROL.md.')
 # One purchased body carries both bearings coaxially;stock clamp bolts to floor.
 vendor=R/'research/q16/vendor'
 sh=Part.read(str(vendor/'1614-0016-0006.step'))
@@ -204,7 +209,7 @@ def xzface(face,y):
  s=face.copy();s.Placement=A.Placement(V(0,y,0),A.Rotation(V(1,0,0),90));return s
 # Top-open tub: one pocket,R12 inside plan corners,5mm side walls/floor and8mm end walls.
 # x=-38..33; z=-163.5..52. Front roof drops away from the existing pulley.
-outer=rounded(-38,-163.5,71,192.5,17);inner=rounded(-33,-155.5,61,176.5,12)
+outer=rounded(-38,-163.5,71,192.5,12);inner=rounded(-33,-155.5,61,176.5,12)
 blank=xzface(outer,F-5).extrude(V(0,-58-(F-5),0))
 # Round only the exposed underside perimeter; floor and cover seating remain flat.
 bottom_edges=[e for e in blank.Edges if e.BoundBox.YLength<1e-6 and abs(e.BoundBox.YMin-(F-5))<1e-6]
@@ -217,10 +222,13 @@ cap=poly([(-38,-58),(-18,-75),(60,-75),(60,10),(-38,10)]).extrude(V(0,0,100))
 # local axes (z,y,extrusion) -> world (x,y,z)
 side_rot=A.Rotation(V(0,0,1),V(0,1,0),V(-1,0,0),'ZXY')
 cap.Placement=A.Placement(V(50,0,0),side_rot);body=body.cut(cap)
-# Fixed-ear sweep openings, open from the top and radiused at their roots.
+# Q17: local INTERNAL bracket sweep pockets. The cut stops2mm short of the
+# outer right face;the opposite wall is untouched. Neither wall has an open slot.
 slots=[]
 for z in (-151.5,-54):
- slot=rounded(z-6,-96,10,80,4).extrude(V(0,0,100));slot.Placement=A.Placement(V(50,0,0),side_rot)
+ slot=rounded(z-6,-82,10,70,4).extrude(V(0,0,16.5));slot.Placement=A.Placement(V(31,0,0),side_rot)
+ # Intersect with the2mm inset silhouette,including the rounded rear corner.
+ slot=slot.common(xzface(rounded(-36,-161.5,67,188.5,10),F-6).extrude(V(0,100,0)))
  body=body.cut(slot);slots.append(slot)
 # Integrated motor and bearing pedestals. Their top datums match the stock mounts.
 for z,h in [(-85.85,10)]:
@@ -289,17 +297,22 @@ headclear=rounded(-5,-48,17,30,2).extrude(V(0,0,20));headclear.translate(V(0,0,-
 # Clear the relocated motor while preserving the outer wall load path.
 body=body.cut(cyl(20,83,(0,CY+7,-151)))
 for z in (-151.5,-54):body=body.cut(cyl(8,12,(18,-54,z-8)))
-# Rear gland and outside-access drive mounting screws; bearing insertion is shortened.
-# Q6: threaded cable entry removes the inaccessible internal nut.
-# Cylinder is the nominal M12 major diameter, NOT the tap-drill size.
-body=body.cut(cyl(6,20,(-12.5,-104.5,-168.5)))
-gland=cyl(8.5,22,(-12.5,-104.5,-185.5)).fuse(cyl(6,8,(-12.5,-104.5,-163.5)))
-gland=gland.cut(cyl(3.5,30.2,(-12.5,-104.5,-185.6)))
-add('Cable_gland_threaded_entry',gland,color=(.12,.12,.12),sku='LAPP 53111200',note='M12x1.5,8mm mounting thread,30mm overall;17mm diameter body envelope. Screws into tapped rear wall from outside. No internal nut at motor; no enclosure ingress certification.')
-# Separate motor-temperature sensor cable uses a second, identical threaded entry.
-body=body.cut(cyl(6,20,(12.5,-104.5,-168.5)))
-sensor_gland=gland.copy();sensor_gland.translate(V(25,0,0))
-add('Cable_gland_sensor_entry',sensor_gland,color=(.12,.12,.12),sku='LAPP 53111200',note='Dedicated three-conductor motor-temperature cable entry;M12x1.5,8mm thread,17mm body envelope.')
+# Q17: one smooth16.5mm through hole. Internal30mm counterbore leaves a3mm
+# panel land for the stock M16nut;there are no gland threads in the enclosure.
+entry=(0,-100);rear=-163.5
+body=body.cut(cyl(8.25,20,(*entry,rear-1)))
+body=body.cut(cyl(15,5.1,(*entry,rear+3)))
+# Purchased fitting37mm overall,26mm exterior body,11mm thread.
+# Seal is shown at its uncompressed1.5mm thickness. Real latches/hex details
+# are simplified;these are supplier envelope dimensions,not custom parts.
+fitting=cyl(12,26,(*entry,rear-27.5)).fuse(cyl(8,11,(*entry,rear-1.5)))
+fitting=fitting.cut(cyl(5.5,37.2,(*entry,rear-27.6)))
+add('Conduit_entry_fitting',fitting,color=(.12,.12,.12),sku='166-21001',note='StockHG13-S-M16:24ODx37overall,11thread,11bore;M16x1.5. No inherent wire strain relief;anchor bundle to motor clamp with heat-rated ties.')
+seal=cyl(12,1.5,(*entry,rear-1.5)).cut(cyl(7.75,1.7,(*entry,rear-1.6)))
+add('Conduit_entry_seal',seal,color=(.16,.16,.16),sku='166-50501',note='StockAWS-M16,24ODx15.5IDx1.5nominal. No whole-enclosure ingress rating claimed.')
+points=[(entry[0]+(20/math.sqrt(3))*math.cos(math.radians(60*i)),entry[1]+(20/math.sqrt(3))*math.sin(math.radians(60*i))) for i in range(6)]
+nut=poly(points).extrude(V(0,0,3.5));nut.translate(V(0,0,rear+3));nut=nut.cut(cyl(8,3.7,(*entry,rear+2.9)))
+add('Conduit_entry_locknut',nut,color=(.55,.57,.58),sku='166-50126',note='StockALSS-M16:20AF,23corner envelope,3.5thick.30mm pocket accepts socket;3mm nominal thread projects past nut before allowance for thread breaks. Replace unspecified included nut with this defined SKU.')
 # Front machining/service access; bore both bearing seats from one direction.
 # Locally 2mm panel land accepts a stock 1-inch plug. 31mm inner recess clears fingers.
 body=body.cut(cyl(12.7,12,(0,CY,20)))
@@ -310,8 +323,7 @@ body=body.cut(cyl(8,22,(18,-54,-171.5))) # rear pivot-head withdrawal notch
 # Rear anchor now points forward; no rear-wall spring-pin clearance hole is needed.
 # Four cover screws into substantial integral rim bosses, not captured edge nuts.
 cover_xy=[(-33,-118.5),(28,-118.5),(-27,22),(22,22)] # x,z stations
-thread_specs=[dict(part='Q01_body',x=-12.5,y=-104.5,z=-163.5,axis=[0,0,1],thread='M12x1.5',thread_depth_mm=8,modeled_depth_mm=8,notes='Through thread; nominal major diameter in STEP. Select proper tap drill, nominal 10.5mm. Keep entry/exit breaks small enough for >=6mm usable thread; external gland seated against rear face.')]
-thread_specs.append(dict(part='Q01_body',x=12.5,y=-104.5,z=-163.5,axis=[0,0,1],thread='M12x1.5',thread_depth_mm=8,modeled_depth_mm=8,notes='Second threaded entry for motor sensor cable;nominal10.5mm tap drill,at least6mm usable thread.'))
+thread_specs=[] # Q17 cable entry is a clearance hole and stock nut,not a housing tap.
 def top(z):return -58 if z<=-38 else (-75 if z>=-18 else -58-(z+38)*17/20)
 for x,z in cover_xy:
  yy=top(z);boss=cyl(5,12,(x,yy-12,z),(0,1,0));body=body.fuse(boss)
@@ -409,7 +421,7 @@ custom=[('Machined_body',body,'follower',True,'Q01_body'),('Machined_cover',cove
 manifest=[]
 for n,sh,role,moving,sku in custom:
  assert len(sh.Solids)==1,(n,len(sh.Solids))
- add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'Q16 stock bearing floor mounts and9.2mm clearance pivots;R6/R3roots and spring seats retained. See Q16_INTERFACE_CONTROL.md.')
+ add(n,sh,role,moving,(.72,.75,.76) if n!='Machined_cover' else (.80,.81,.79),sku,'Q17 internal clearance pockets,oneconduit,stockbearingfloor mounts and9.2mm pivots;R6/R3roots and spring seats retained. See Q17_INTERFACE_CONTROL.md.')
  quote=sh.copy()
  stations=() # Q16 clearance holes are supplied at final nominal9.2mm;no reaming
  assert quote.isValid() and len(quote.Solids)==1,(sku,'pilot union')
@@ -417,10 +429,10 @@ for n,sh,role,moving,sku in custom:
  b=quote.BoundBox
  manifest.append(dict(id=sku,quantity=1,material='6061-T6',quote_step=sku+'.step',finished_reference=sku+'_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=quote.Volume,mass_g=quote.Volume*.0027,secondary_operation='Finish two pivot pilots to 8H7 and coaxial bearing seats to 19H7; seat separation and alignment per MANUFACTURING.md' if stations else ('M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers' if sku in ('Q03_front_drop','Q06_rear_drop') else ('Flatcut56x22x4mm upper jaw,R2corners,two4.8holes44apart;M4 nuts outside old strip;inspect local gap' if sku=='Q05_keeper' else ('Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming' if sku=='Q01_body' else 'Verify cover flatness and fit'))),status='STUDY / supplier review required'))
  for_profile=sku in ('Q01_body','Q03_front_drop','Q06_rear_drop')
- if for_profile:manifest[-1]['secondary_operation']+=';spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md'
+ if for_profile:manifest[-1]['secondary_operation']+=';spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md'
 axle=next(q['base'] for q in items if q['name']=='Stock_6mm_D_shaft')
 axle.exportStep(str(R/'machining/Q04_axle.step'));axle.exportStep(str(R/'machining/Q04_axle_finished_reference.step'))
-b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ16_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
+b=axle.BoundBox;manifest.append(dict(id='Q04_axle',quantity=1,material='17-4PH H1025 wrought;certified',quote_step='Q04_axle.step',finished_reference='Q04_axle_finished_reference.step',dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=axle.Volume,mass_g=axle.Volume*.0078,secondary_operation='Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ17_INTERFACE_CONTROL.md',status='Dimensioned prototype;material certificate and inspection required'))
 for x in (-bx,bx):
  bolt=cyl(2,20,(x,-36,jz),(0,1,0)).fuse(cyl(3.5,4,(x,-40,jz),(0,1,0)))
  add('Front_capture_M4_'+str(int(x)),bolt,'adapter',False,sku='2800-0004-0020',note='Same stock M4x20 SKU as motor;6mm lowerjaw+4mm oldstrip+4mm upperjaw+3.2mm nut leaves2.8mm nominal tip projection. No tapped aluminum clip threads.')

@@ -1,25 +1,23 @@
 {
-  "revision": "Q16",
-  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "revision": "Q17",
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
   "nominal_checks_pass": true,
   "manufacturing_release": false,
   "all_fits_qualified": false,
-  "gland": {
-    "sku": "53111200",
-    "thread": "M12x1.5",
-    "thread_mm": 8,
-    "wall_mm": 8,
-    "internal_nut": false,
-    "proposed_usable_thread_min_mm": 6.9,
-    "thread_note": "Wall tolerance +/-0.1 and <=0.5 end allowances each; shop to verify usable thread and gland seating. No strength or sealing certification.",
+  "conduit": {
+    "sku": "166-21001",
+    "mount": "16.5clearancehole;30diameterinternalpocketleaves3mmland",
+    "thread": "StockM16x1.5fittingandnut;nohousingthread",
+    "thread_mm": 11,
+    "internal_nut": true,
     "center_xy_mm": [
-      -12.5,
-      -104.5
+      0,
+      -100
     ],
-    "motor_clearance_mm": 6.593036636714809,
-    "external_tool_od_mm": 24,
+    "motor_clearance_mm": 4.650000000000006,
+    "internal_tool_od_mm": 28,
     "tool_body_overlap_mm3": 0.0,
-    "assembly_order": "Gland installed and tightened from exterior"
+    "assembly_order": "Installnut/fittingbeforemotor;applyinternalwirestrainrelief"
   },
   "pulley_contact": [
     {

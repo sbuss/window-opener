@@ -1,5 +1,6 @@
 # Thermal engineering audit — 2026-10-15
 
+Packaging/harness update: [Rev C system design](../rev-c/SYSTEM_DESIGN.md) supersedes the two head glands and documents the wall controls. The Rev B protection core and original thermal evidence remain retained.
 **Result: calculations and primary-data checks completed; hot-operation release remains held.** No physical heat test was performed. The 50°C room / 70°C sun-heated mechanical cases are design assumptions, not site measurements. The present motor and black 60A tire do not have the manufacturer thermal/duty data needed to approve either case. Temperature-fault logic cannot create a missing component rating.
 
 The useful design changes from this audit are specific: use 105°C motor/sensor cable, a documented-temperature external supply, a documented-temperature stock control box, and separate board/motor protection sensing. The Q7 BOM now incorporates the cable, supply, stock control-box and sensor selections below. Both motor-housing gland entries are modeled and checked. These are documented design substitutions, not purchased/bench-qualified parts; schematic and thermal validation remain.

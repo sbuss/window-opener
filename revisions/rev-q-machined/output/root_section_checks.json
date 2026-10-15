@@ -1,5 +1,5 @@
 {
-  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
   "prior_sha256": "759f44f302fdd9a48a450e36ccaf8edfb843033ac74a2d48a0fb7f22487ff3fb",
   "pass_all": true,
   "physical_validation": false,
@@ -10,8 +10,8 @@
   "acceptance_screen_MPa": 200,
   "screen_limit_note": "Engineering comparison threshold,not certified hot yield or a safety-factor claim.",
   "excluded_old_spring_tab_area_mm2": 36.0,
-  "cover_local_relief_removed_mm3": 760.8838909734361,
-  "cover_channel_added_mm3": 1628.6303412002796,
+  "cover_local_relief_removed_mm3": 760.8838938539426,
+  "cover_channel_added_mm3": 1987.0987365662118,
   "root_sections": {
     "Machined_rear_drop": {
       "Q13": {

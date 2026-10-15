@@ -1,0 +1,190 @@
+# Integration template: requires the device contract in DEVICE_INTERFACE.md.
+# Include as a Home Assistant package; this is not ESPHome firmware.
+# Create schedule.transom_hours in HA's Schedule helper UI before using Schedule.
+# sensor.outdoor_temperature must be an actual shaded local Fahrenheit sensor.
+input_select:
+  transom_mode:
+    name: Transom automatic mode
+    options: [Manual, Indoor temperature, Free cooling, Schedule]
+    initial: Manual
+
+input_boolean:
+  transom_automatic_pending:
+    name: Transom awaiting motion acknowledgement
+    initial: false
+
+input_number:
+  transom_last_automatic_epoch:
+    name: Transom last automatic request
+    min: 0
+    max: 9999999999
+    step: 1
+    mode: box
+    initial: 0
+
+template:
+  - binary_sensor:
+      - name: Transom auto open demand
+        unique_id: transom_auto_open_demand
+        delay_on: "00:02:00"
+        state: >-
+          {% set mode = states('input_select.transom_mode') %}
+          {% set enabled = is_state('switch.transom_automatic','on')
+             and is_state('binary_sensor.transom_ready','on')
+             and is_state('binary_sensor.transom_fault','off')
+             and is_state('input_boolean.transom_automatic_pending','off')
+             and is_state('cover.sunroom_transom','closed') %}
+          {% set room_ok = is_number(states('sensor.sunroom_temperature'))
+             and state_attr('sensor.sunroom_temperature','unit_of_measurement') in ['F','°F']
+             and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported,0) < 180 %}
+          {% set outside_ok = is_number(states('sensor.outdoor_temperature'))
+             and state_attr('sensor.outdoor_temperature','unit_of_measurement') in ['F','°F']
+             and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.outdoor_temperature.last_reported,0) < 180 %}
+          {% set room = states('sensor.sunroom_temperature') | float(0) %}
+          {% set outside = states('sensor.outdoor_temperature') | float(0) %}
+          {{ enabled and (
+             (mode == 'Indoor temperature' and room_ok and -40 <= room <= 185 and room > 75)
+             or (mode == 'Free cooling' and room_ok and outside_ok
+                 and -40 <= room <= 185 and room > 75 and 55 <= outside <= 85 and outside <= room - 3)
+             or (mode == 'Schedule' and is_state('schedule.transom_hours','on'))) }}
+      - name: Transom auto close demand
+        unique_id: transom_auto_close_demand
+        delay_on: "00:02:00"
+        state: >-
+          {% set mode = states('input_select.transom_mode') %}
+          {% set enabled = is_state('switch.transom_automatic','on')
+             and is_state('binary_sensor.transom_ready','on')
+             and is_state('binary_sensor.transom_fault','off')
+             and is_state('input_boolean.transom_automatic_pending','off')
+             and is_state('cover.sunroom_transom','open') %}
+          {% set room_ok = is_number(states('sensor.sunroom_temperature'))
+             and state_attr('sensor.sunroom_temperature','unit_of_measurement') in ['F','°F']
+             and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported,0) < 180 %}
+          {% set outside_ok = is_number(states('sensor.outdoor_temperature'))
+             and state_attr('sensor.outdoor_temperature','unit_of_measurement') in ['F','°F']
+             and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.outdoor_temperature.last_reported,0) < 180 %}
+          {% set room = states('sensor.sunroom_temperature') | float(0) %}
+          {% set outside = states('sensor.outdoor_temperature') | float(0) %}
+          {{ enabled and (
+             (mode == 'Indoor temperature' and room_ok and -40 <= room <= 185 and room < 70)
+             or (mode == 'Free cooling' and room_ok and outside_ok
+                 and -40 <= room <= 185 and -40 <= outside <= 185
+                 and (room < 70 or outside < 55 or outside > 85 or outside >= room - 1))
+             or (mode == 'Schedule' and is_state('schedule.transom_hours','off'))) }}
+
+automation:
+  - id: transom_rev_c_boot
+    alias: Transom start with automation disabled
+    triggers:
+      - trigger: homeassistant
+        event: start
+    actions:
+      - action: switch.turn_off
+        target: {entity_id: switch.transom_automatic}
+      - action: input_boolean.turn_off
+        target: {entity_id: input_boolean.transom_automatic_pending}
+      - action: input_select.select_option
+        target: {entity_id: input_select.transom_mode}
+        data: {option: Manual}
+
+  - id: transom_rev_c_acknowledgement
+    alias: Transom clear pending request on actual motion or Auto off
+    triggers:
+      - trigger: state
+        entity_id: cover.sunroom_transom
+        to: opening
+      - trigger: state
+        entity_id: cover.sunroom_transom
+        to: closing
+      - trigger: state
+        entity_id: switch.transom_automatic
+        to: "off"
+    actions:
+      - action: input_boolean.turn_off
+        target: {entity_id: input_boolean.transom_automatic_pending}
+
+  - id: transom_rev_c_manual_mode
+    alias: Transom mode changes disable Auto until re-enabled
+    triggers:
+      - trigger: state
+        entity_id: input_select.transom_mode
+    actions:
+      - action: switch.turn_off
+        target: {entity_id: switch.transom_automatic}
+
+  - id: transom_rev_c_dispatch
+    alias: Transom dispatch protected automatic requests
+    mode: single
+    triggers:
+      - trigger: time_pattern
+        seconds: "/15"
+    conditions:
+      - condition: state
+        entity_id: switch.transom_automatic
+        state: "on"
+      - condition: state
+        entity_id: binary_sensor.transom_ready
+        state: "on"
+      - condition: state
+        entity_id: binary_sensor.transom_fault
+        state: "off"
+      - condition: state
+        entity_id: input_boolean.transom_automatic_pending
+        state: "off"
+      - condition: template
+        value_template: >-
+          {{ as_timestamp(now()) - states('input_number.transom_last_automatic_epoch')|float(0) >= 600 }}
+    actions:
+      - choose:
+          - conditions:
+              - condition: state
+                entity_id: binary_sensor.transom_auto_open_demand
+                state: "on"
+              - condition: template
+                value_template: >-
+                  {% set mode = states('input_select.transom_mode') %}
+                  {% set room = states('sensor.sunroom_temperature')|float(0) %}
+                  {% set outside = states('sensor.outdoor_temperature')|float(0) %}
+                  {% set room_ok = is_number(states('sensor.sunroom_temperature'))
+                     and state_attr('sensor.sunroom_temperature','unit_of_measurement') in ['F','°F']
+                     and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported,0) < 180
+                     and -40 <= room <= 185 %}
+                  {% set outside_ok = is_number(states('sensor.outdoor_temperature'))
+                     and state_attr('sensor.outdoor_temperature','unit_of_measurement') in ['F','°F']
+                     and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.outdoor_temperature.last_reported,0) < 180
+                     and -40 <= outside <= 185 %}
+                  {{ (mode == 'Schedule' and is_state('schedule.transom_hours','on')) or (mode == 'Indoor temperature' and room_ok and room > 75) or (mode == 'Free cooling' and room_ok and outside_ok and room > 75 and 55 <= outside <= 85 and outside <= room - 3) }}
+            sequence:
+              - action: input_boolean.turn_on
+                target: {entity_id: input_boolean.transom_automatic_pending}
+              - action: input_number.set_value
+                target: {entity_id: input_number.transom_last_automatic_epoch}
+                data: {value: "{{ as_timestamp(now())|int }}"}
+              - action: button.press
+                target: {entity_id: button.transom_auto_open}
+          - conditions:
+              - condition: state
+                entity_id: binary_sensor.transom_auto_close_demand
+                state: "on"
+              - condition: template
+                value_template: >-
+                  {% set mode = states('input_select.transom_mode') %}
+                  {% set room = states('sensor.sunroom_temperature')|float(0) %}
+                  {% set outside = states('sensor.outdoor_temperature')|float(0) %}
+                  {% set room_ok = is_number(states('sensor.sunroom_temperature'))
+                     and state_attr('sensor.sunroom_temperature','unit_of_measurement') in ['F','°F']
+                     and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.sunroom_temperature.last_reported,0) < 180
+                     and -40 <= room <= 185 %}
+                  {% set outside_ok = is_number(states('sensor.outdoor_temperature'))
+                     and state_attr('sensor.outdoor_temperature','unit_of_measurement') in ['F','°F']
+                     and 0 <= as_timestamp(now()) - as_timestamp(states.sensor.outdoor_temperature.last_reported,0) < 180
+                     and -40 <= outside <= 185 %}
+                  {{ (mode == 'Schedule' and is_state('schedule.transom_hours','off')) or (mode == 'Indoor temperature' and room_ok and room < 70) or (mode == 'Free cooling' and room_ok and outside_ok and (room < 70 or outside < 55 or outside > 85 or outside >= room - 1)) }}
+            sequence:
+              - action: input_boolean.turn_on
+                target: {entity_id: input_boolean.transom_automatic_pending}
+              - action: input_number.set_value
+                target: {entity_id: input_number.transom_last_automatic_epoch}
+                data: {value: "{{ as_timestamp(now())|int }}"}
+              - action: button.press
+                target: {entity_id: button.transom_auto_close}

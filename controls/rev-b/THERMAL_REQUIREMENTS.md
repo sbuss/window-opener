@@ -1,5 +1,6 @@
 # Sunroom thermal requirements — 2026-10-15
 
+Packaging/harness update: [Rev C system design](../rev-c/SYSTEM_DESIGN.md) supersedes the two head glands and documents the wall controls. The Rev B protection core and original thermal evidence remain retained.
 **Status: design requirements, not a qualified operating rating.** User reports ambient above 100°F (37.8°C). The actual maximum, solar heating, motor temperature rise and duty cycle have not been measured. The portable core now implements two-sensor temperature protection and passes host tests; embedded adapters and electrical validation remain. [Completed calculations and selections](THERMAL_AUDIT.md) provide the heat budget.
 
 ## Design envelope

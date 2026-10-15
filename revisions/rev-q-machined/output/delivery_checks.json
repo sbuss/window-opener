@@ -1,16 +1,17 @@
 {
-  "revision": "Q16",
-  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "revision": "Q17",
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
   "pass_all": true,
-  "current_report_fingerprints": 20,
-  "bom_rows": 63,
-  "local_links_checked": 38,
+  "current_report_fingerprints": 22,
+  "bom_rows": 77,
+  "local_links_checked": 44,
   "browser_scripts_parsed": 6,
   "review_archive_matches_parts_and_specification": true,
   "q15_preserved": true,
+  "q16_preserved": true,
   "physical_validation": false,
   "historical_artifacts": [
-    "pricing_summary.json is historical Q5 costing,not Q16 total",
+    "pricing_summary.json is historical Q5 costing,not Q17 total",
     "q13/q14/q15 root detail data and root comparison pages are preserved historical views"
   ],
   "scope": "Delivery integrity and declared current report results. Not supplier quote/approval,physical fit,wear/fatigue or hot-service qualification."

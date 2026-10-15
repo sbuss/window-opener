@@ -13,14 +13,10 @@ for o in d.Objects:
  if o.Role in ('housing','adapter','follower','spring'):s.Placement=nom.inverse().multiply(s.Placement)
  q[o.Label.replace(' ','_')]=s
 out={'native_sha256':hashlib.sha256(native.read_bytes()).hexdigest(),'physical_validation':False}
-glands=[]
-for name,x in [('Cable_gland_threaded_entry',-12.5),('Cable_gland_sensor_entry',12.5)]:
- g=q[name];body=q['Machined_body'];tool=Part.makeCylinder(12,20,V(x,-104.5,-185.5)).cut(Part.makeCylinder(8.5,20,V(x,-104.5,-185.5)))
- other=q['Cable_gland_sensor_entry' if x<0 else 'Cable_gland_threaded_entry']
- assert body.common(g).Volume<.01 and body.common(tool).Volume<.01 and other.common(tool).Volume<.01
- gap=g.distToShape(q['GM37_motor_envelope'])[0];assert gap>5
- glands.append(dict(name=name,motor_gap_mm=gap,other_gland_tool_gap_mm=tool.distToShape(other)[0]))
-out['glands']=glands
+g=q['Conduit_entry_fitting'];body=q['Machined_body']
+tool=Part.makeCylinder(14,4.5,V(0,-100,-160.5)).cut(Part.makeCylinder(8.3,4.5,V(0,-100,-160.5)))
+assert body.common(g).Volume<.01 and body.common(tool).Volume<.01
+out['conduit']=dict(single_entry=True,tool_od_mm=28,tool_overlap_mm3=body.common(tool).Volume,motor_gap_mm=g.distToShape(q['GM37_motor_envelope'])[0])
 # No lateral axis offset is published. The fitted pipe radius is a guaranteed
 # lower extent on both sides, giving a deliberately broad max extent B-r.
 half=58.42-P['tube_od']/2

@@ -1,6 +1,6 @@
 {
-  "revision": "Q16",
-  "native_sha256": "c83157de8fbde97cfe90ddedd483d99f65f93e4b0825fcb681f817719bf71656",
+  "revision": "Q17",
+  "native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
   "manufacturing_release": false,
   "custom_parts": [
     {
@@ -10,13 +10,13 @@
       "quote_step": "Q01_body.step",
       "finished_reference": "Q01_body_finished_reference.step",
       "dimensions_mm": [
-        73.8013348099414,
+        72.97741280701746,
         81.00000000000004,
-        195.3013348099414
+        194.47741280701746
       ],
-      "volume_mm3": 199296.70285588817,
-      "mass_g": 538.1010977108981,
-      "secondary_operation": "Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md",
+      "volume_mm3": 214306.4274965453,
+      "mass_g": 578.6273542406724,
+      "secondary_operation": "Final9.2mm plain pivots and5.0mm bearing-floor mounting holes;no precision bearing seats or reaming;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -26,12 +26,12 @@
       "quote_step": "Q02_cover.step",
       "finished_reference": "Q02_cover_finished_reference.step",
       "dimensions_mm": [
-        73.8013348099414,
+        72.97741280701746,
         20.000000000000085,
-        195.3013348099414
+        194.47741280701746
       ],
-      "volume_mm3": 20513.45816197707,
-      "mass_g": 55.38633703733809,
+      "volume_mm3": 20871.926499740664,
+      "mass_g": 56.354201549299795,
       "secondary_operation": "Verify cover flatness and fit",
       "status": "STUDY / supplier review required"
     },
@@ -48,7 +48,7 @@
       ],
       "volume_mm3": 16668.133630949065,
       "mass_g": 45.00396080356248,
-      "secondary_operation": "M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md",
+      "secondary_operation": "M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -64,7 +64,7 @@
       ],
       "volume_mm3": 10428.457180397589,
       "mass_g": 28.15683438707349,
-      "secondary_operation": "M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q16_INTERFACE_CONTROL.md",
+      "secondary_operation": "M6x1 through pivot taps and9.2mm clearance reliefs;no matched registers;spring lips2.00+/-0.05,minimum bore4.50+/-0.05,R3.4+/-0.1 axial profile,R0.2+/-0.05 rims;two-face access per Q17_INTERFACE_CONTROL.md",
       "status": "STUDY / supplier review required"
     },
     {
@@ -96,7 +96,7 @@
       ],
       "volume_mm3": 1653.6121216256834,
       "mass_g": 12.898174548680329,
-      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ16_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ17_INTERFACE_CONTROL.md",
       "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
@@ -108,8 +108,7 @@
   "remaining": [
     "Q04 certified17-4shaft andjournalfit remain separateprecisionpart",
     "2mm contoured spring seats andtwo-faceaccess",
-    "M12x1.5 glands absentfrom SCSmenu",
-    "Tall5mm walls andthin steppedcover processacceptance"
+    "Tall5mmwalls,local2mmblind-pocket skin andthinsteppedcoverprocessacceptance"
   ],
   "supplier_acceptance": false
 }
