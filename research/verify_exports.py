@@ -38,7 +38,7 @@ if len(sys.argv)>1:
     profiles=[a for kind,a in entities if kind=='LWPOLYLINE'];circles=[a for kind,a in entities if kind=='CIRCLE']
     assert len(profiles)==1 and len(circles)==2 and (70,'1') in profiles[0]
     xs=[float(v) for c,v in profiles[0] if c==10];ys=[float(v) for c,v in profiles[0] if c==20];bulges=[float(v) for c,v in profiles[0] if c==42]
-    assert len(xs)==len(ys)==len(bulges)==8 and max(xs)-min(xs)==68 and max(ys)-min(ys)==16
+    assert len(xs)==len(ys)==len(bulges)==8 and max(xs)-min(xs)==56 and max(ys)-min(ys)==22
     area=0
     for i,(x,y,b) in enumerate(zip(xs,ys,bulges)):
         j=(i+1)%8;area+=(x*ys[j]-xs[j]*y)/2
@@ -50,7 +50,7 @@ if len(sys.argv)>1:
     for circle in circles:
         vals={c:float(v) for c,v in circle if c in (10,20,30,40)};assert vals[40]==2.4
         centers.append([vals[10],vals[20]]);area-=math.pi*vals[40]**2
-    assert sorted(centers)==[[-28,0],[28,0]]
+    assert sorted(centers)==[[-22,0],[22,0]]
     keeper=Part.read(str(rev/'machining/Q05_keeper.step'))
     assert abs(keeper.Volume-area*4)<.002
     sha=hashlib.sha256((rev/'cad/transom_machined_rev_q.FCStd').read_bytes()).hexdigest()

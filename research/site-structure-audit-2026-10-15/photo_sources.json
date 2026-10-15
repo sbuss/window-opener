@@ -50,6 +50,25 @@
       "path": "/Users/sbuss/Downloads/transom window opener/PXL_20260912_182253099.jpg",
       "sha256": "d17f0544b323fd82ac3a91dd7f029246ad69c3234c6ae7e544b2e5f41c064a8c",
       "bytes": 3876901
+    },
+    {
+      "path": "/tmp/codex-remote-attachments/01a096de-cb83-7612-b97e-3791e3604c6e/0e76048d-ae53-4265-ba07-05c9ae0a370d/1-7410.jpg",
+      "sha256": "2ab95179e744108c311cbec2255fc1cdc327607a391fe35de86df515246012ed",
+      "bytes": 134402,
+      "archived_path": "research/site-structure-audit-2026-10-15/photos/7410.jpg"
+    },
+    {
+      "path": "/tmp/codex-remote-attachments/01a096de-cb83-7612-b97e-3791e3604c6e/0e76048d-ae53-4265-ba07-05c9ae0a370d/2-7411.jpg",
+      "sha256": "4ec97707d3ffe06f7eb8b286d0e4da8ce54003ea82252c108114a012902b9a0e",
+      "bytes": 127023,
+      "archived_path": "research/site-structure-audit-2026-10-15/photos/7411.jpg"
+    },
+    {
+      "path": "/tmp/codex-remote-attachments/01a096de-cb83-7612-b97e-3791e3604c6e/0e76048d-ae53-4265-ba07-05c9ae0a370d/3-7412.jpg",
+      "sha256": "83aaafff1adf169a52f2d330f5a7fff169d3e2e8442c1451aaaa1795128ebd6d",
+      "bytes": 97888,
+      "archived_path": "research/site-structure-audit-2026-10-15/photos/7412.jpg"
     }
-  ]
+  ],
+  "new_photo_interpretation": "User corrected gear-tube C-yoke to vertical YZ plane and selected lower-leg gap capture. Strip width explicitly confirmed30mm. Photo readings~60/20/80mm are approximate and use different local datums."
 }

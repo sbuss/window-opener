@@ -39,12 +39,12 @@
       "quote_step": "Q03_bridge.step",
       "finished_reference": "Q03_bridge_finished_reference.step",
       "dimensions_mm": [
-        67.41196100146198,
-        100.17500000000001,
-        162.82392200292395
+        65.82392200292394,
+        70.17500000000001,
+        172.41196100146198
       ],
-      "volume_mm3": 116735.34409740844,
-      "mass_g": 315.1854290630028,
+      "volume_mm3": 107004.75986106545,
+      "mass_g": 288.91285162487674,
       "secondary_operation": "M5x0.8 pivot taps with stepped matched shoulder registers; see tapping table",
       "status": "STUDY / supplier review required"
     },
@@ -55,18 +55,18 @@
       "quote_step": "Q05_keeper.step",
       "finished_reference": "Q05_keeper_finished_reference.step",
       "dimensions_mm": [
-        68.0,
-        4.000000000000007,
-        16.0
+        56.0,
+        4.0000000000000036,
+        22.0
       ],
-      "volume_mm3": 4193.500892980019,
-      "mass_g": 11.32245241104605,
-      "secondary_operation": "Flatcut4mmplate;inspect broad casting contacts and spacer stack before machining",
+      "volume_mm3": 4769.50089298002,
+      "mass_g": 12.877652411046054,
+      "secondary_operation": "Flatcut56x22x4mm pressureplate,R2corners,two4.8holes44apart;inspectlowerlegthickness/gap before machining",
       "status": "STUDY / supplier review required",
       "flat_cut_dxf": "Q05_keeper_4mm_6061.dxf",
       "flat_material_thickness_mm": 4,
       "flat_units": "mm",
-      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;castingfitprovisional"
+      "flat_note": "One closed rounded outline plus two circles;alternative to STEP machining,quantityone;lowergapfitprovisional"
     },
     {
       "id": "Q04_axle",
@@ -81,7 +81,7 @@
       ],
       "volume_mm3": 1653.6121216256834,
       "mass_g": 12.898174548680329,
-      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ7_INTERFACE_CONTROL.md",
+      "secondary_operation": "Finish diameter5.985+/-0.002mm,flat5.45+/-0.025mm,R2runout;seeQ8_INTERFACE_CONTROL.md",
       "status": "Dimensioned prototype;material certificate and inspection required"
     }
   ],
@@ -204,33 +204,33 @@
     },
     {
       "part": "Q03_bridge",
-      "x": -28,
-      "y": 12,
-      "z": -65.0,
+      "x": -22.0,
+      "y": -26,
+      "z": -31.0,
       "axis": [
         0,
-        -1,
+        1,
         0
       ],
-      "thread": "M4x0.7",
-      "thread_depth_mm": 18,
-      "modeled_depth_mm": 21,
-      "note": "FrontkeeperM4x20:4mmkeeper+5mmhardstop spacer;11mmnominal insertion. Casting dimensionsprovisional."
+      "thread": "M4x0.7 through",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10,
+      "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
     },
     {
       "part": "Q03_bridge",
-      "x": 28,
-      "y": 12,
-      "z": -65.0,
+      "x": 22.0,
+      "y": -26,
+      "z": -31.0,
       "axis": [
         0,
-        -1,
+        1,
         0
       ],
-      "thread": "M4x0.7",
-      "thread_depth_mm": 18,
-      "modeled_depth_mm": 21,
-      "note": "FrontkeeperM4x20:4mmkeeper+5mmhardstop spacer;11mmnominal insertion. Casting dimensionsprovisional."
+      "thread": "M4x0.7 through",
+      "thread_depth_mm": 8,
+      "modeled_depth_mm": 10,
+      "note": "LowerclipM4x16 entersfromroomside;minimum6mm effective engagement after entrybreak. Throughtipprotrusion mustclearcollar. No full-yoke keeper/spacers."
     }
   ],
   "units": "mm",

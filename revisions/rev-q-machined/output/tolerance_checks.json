@@ -1,6 +1,6 @@
 {
-  "revision": "Q7",
-  "native_sha256": "80385afbe100753590eb04c6001d8a3da9ae9a00296deb15f3b485c5f5a5e0da",
+  "revision": "Q8",
+  "native_sha256": "3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53",
   "scope": "Worst-case arithmetic for controlled drawing/incoming bands. Not evidence that manufactured parts have been inspected.",
   "calculated_budgets_pass": true,
   "physical_validation": false,
@@ -55,16 +55,19 @@
       3.9,
       4.1
     ],
-    "stock_spacer_acceptance_mm": [
-      4.9,
-      5.1
+    "old_strip_acceptance_assumed_mm": [
+      3.0,
+      5.0
     ],
     "M4_insertion_mm": [
-      10.5,
-      11.500000000000002
+      6.6,
+      9.4
     ],
-    "usable_Q03_thread_mm": 18,
-    "casting_throat_is_measurement_gate": true
+    "through_wing_thickness_mm": 8,
+    "minimum_effective_full_thread_required_mm": 6.0,
+    "entry_break_max_mm": 0.4,
+    "maximum_through_tip_projection_mm": 1.4000000000000004,
+    "lower_gap_is_measurement_gate": true
   },
   "clamp": {
     "sku": "CR3379028",

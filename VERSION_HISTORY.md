@@ -1,5 +1,19 @@
 # Model milestones
 
+## Rev Q8 — vertical C-yoke and local lower-gap clip — 2026-10-15
+
+Branch `codex/q8-lower-yoke-clip`; milestone tag `rev-q8-lower-gap-clip`. Q7 is preserved at its original tag and as `reference/q7.FCStd`, with matching mesh, BOM, interface specification and image. Git/native provenance was checked before regeneration; no user native edits were overwritten. Recovery files remain local. No supplier upload, order or remote push.
+
+Corrects Q7's horizontal interpretation of the existing gear-tube C-yoke to the vertical upper/lower arrangement identified by the user. Uses the user-confirmed approximate 30 mm strip width. Original photos 7410–7412 are archived unchanged with hashes. The roughly 60 mm mouth, 20 mm tail-to-swivel gap and 80 mm bare cap-side tube are approximate local photo readings; they do not establish absolute mounting stations or precision fits.
+
+Q03 now has a 4 mm upper finger entering the bottom gap. Q05 is a flat 56 × 22 × 4 mm pressure plate, with R2 corners and two Ø4.8 holes 44 mm apart, below the same lower leg. Two stock M4×16 screws replace the full-wrap keeper's M4×20 screws; two keeper spacers and the tall keeper pillars are removed. A real central bridge notch clears the yoke's downward step. Existing housing bolts stay untouched. One stock rear tube clamp remains. Provisional support stations -31/-175 mm give a 144 mm span. Custom aluminum mass changes from 953.4 to 928.7 g; no delivered-price reduction is claimed. Drivetrain, enclosure, precision axle, heat provisions and controller logic are unchanged from Q7.
+
+Saved sources/parameters, native FreeCAD, assembly STEP, five custom STEP/reference pairs, matching Q05 DXF, machining manifest/ZIP, 64-row linked BOM, interface/fit documents, conditional clip-load calculation, interactive Q7/Q8 comparison and lower-clip detail. Native SHA256 `3f9f9b4d502e363ea09c5cf5a5ac0340938271afb3c0841667728b3475b7bb53`; 103 modeled component groups and 753 assembly STEP solids.
+
+Digital validation passes 2,959 changed-interface pairs, 11 release poses, 36 site poses and 1,001 linkage closure samples with no checked unintended collisions. Opposing pads each contact 660 mm² of the same modeled lower leg; screw heads seat and nominal thread insertion is 8 mm. Nominal jaw-to-collar clearance is 1.5 mm and bolt-to-collar clearance is 6.41 mm. Controlled screw/plate dimensions plus an assumed 3–5 mm old-strip band give 6.6–9.4 mm insertion into 8 mm through wings; the specification requires at least 6 mm effective full engagement and tip clearance. Root export verification checks all five custom pairs and independently reconstructs the 1,192.375 mm² DXF profile against the STEP. Current native hashes agree across the CAD, support, drivetrain, tolerance, envelope, site and delivery reports. Browser comparison and detail inspected; five scripts, 33 local links, mesh identity, BOM quantities, ZIP contents and Q7 preservation checked.
+
+**Validation status: corrected dimensioned prototype; not a fabrication or hot-operation release.** The physical lower gap, strip thickness/condition, absolute support positions and full travel remain unmeasured. Old-yoke material/strength, clamp grip/preload, thread strength, purchased-part fits and functional alignment require actual inspection. The clip beam calculation uses assumed contact resultants and K=2; it is not an installation load or fatigue rating. Q7's motor/tire thermal evidence gaps and physical heat/load/commissioning requirements remain. No physical mechanism, heat or unattended-operation test is claimed.
+
 ## Rev Q7 — full casing, front capture, tolerances and heat audit — 2026-10-15
 
 Branch `codex/q7-qualified-interfaces`; milestone tag `rev-q7-front-capture`. Prior milestone tags, Q4 native snapshot and Q6 audit remain preserved. Git status and native provenance were inspected before regeneration; recovery files remain local. No remote push, supplier upload or order.

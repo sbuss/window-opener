@@ -1,9 +1,7 @@
-# Q7 changes from Q6
+# Q8 changes from Q7
 
-- Replace obsolete housing clamps with current WalravenCR3379028;move bridge seat35→25.4mm frompipeaxis. Shorten clamp bolts5/8→1/2inch and control grip6.05mm.
-- Replace unspecified stock axle with specified,certified17-4PHH1025 Q04 axle,slip-bonded round journals and a radiused forward Dflat.
-- Make rear bearing outer ring float axially;nominal0.15mm flange gap. Leave rearouterringunbonded;frontbearinglocates. Add adhesive/activator.
-- Increase motor screws18→20mm and cover countersinks8.4→9.1mm;deepen usable cover taps8→9.5mm. Select stainless cover screws.
-- Add second threaded gland for motor sensor;change hotcables,supply and separatecontrollerbox;add two equipment sensors and1-Wirebridge.
-- Capture the existing outer C-yoke with Q03 saddle lands and a removable Q05 keeper, plus one cap-side stock pipe clamp. Add two stock5mm spacers and two keeper M4x20 screws. Model the old casing flanges, bolt heads and swivel pad as photo-derived obstructions.
-- Q01–Q03 and Q05 are6061;Q04 is17-4. Five custom pieces,104modeled component groups. Q05 can be flat-cut. Earlier model milestones remain preserved in Git.
+- Correct the gear-tube C-yoke to the vertical YZ plane, with upper/lower bolted legs and a front return. User confirmed30mm strip width; the60mm mouth and stepped profile remain approximate photo readings.
+- Capture only the lower leg through its bottom gap. Q03 has a short upper jaw and two side connections; Q05 is now a small56×22×4mm pressure plate below that leg.
+- Remove the tall full-wrap keeper pillars and two keeper spacers. Move front captureZ=-65→-31;rear stock pipe clamp remains-175. Clear the old yoke step with a real machined bridge notch.
+- Replace two keeper M4×20 screws with two stock M4×16 screws. Motor screws remain M4×20. Q05 DXF,STEP and BOM match the new plate;old model remains in Git and Q7 reference files.
+- Axle,bearings,motor body,enclosure,heat provisions and controller logic remain as Q7. No new hot-operation or physical-fit qualification.

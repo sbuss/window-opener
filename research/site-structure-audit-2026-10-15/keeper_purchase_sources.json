@@ -7,14 +7,17 @@
     "length_mm": 5,
     "OD_mm": 6,
     "nominal_ID_mm": 4,
-    "pack": 4
+    "pack": 4,
+    "quantity_in_front_clip": 0
   },
   "screw": {
-    "sku": "2800-0004-0020",
-    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-20mm-length-25-pack/",
+    "sku": "2800-0004-0016",
+    "url": "https://www.servocity.com/m4-x-0-7mm-zinc-plated-socket-head-screw-16mm-length/",
     "thread": "M4x0.7",
-    "length_mm": 20,
-    "pack": 25
+    "length_mm": 16,
+    "pack": 25,
+    "observed_pack_price_usd": 3.79,
+    "quantity_in_front_clip": 2
   },
   "clamp_bolt": {
     "sku": "16121",
@@ -23,5 +26,6 @@
     "length_in": 0.5,
     "observed_web_listing_usd": 0.51,
     "price_not_a_firm_checkout_quote": true
-  }
+  },
+  "revision": "Q8"
 }

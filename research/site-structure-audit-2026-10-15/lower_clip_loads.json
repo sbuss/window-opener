@@ -1,0 +1,51 @@
+{
+  "front_z_mm": -31.0,
+  "rear_z_mm": -175.0,
+  "span_mm": 144.0,
+  "front_reaction_per_N": 1.2152777777777777,
+  "rear_opposing_per_N": 0.21527777777777768,
+  "strip_width_mm": 30.0,
+  "strip_width_user_confirmed": true,
+  "rows": [
+    {
+      "label": "5lb estimate with assumedmu0.4",
+      "radial_N": 59.88601623858251,
+      "front_support_N": 72.77814473438846,
+      "rear_opposing_N": 12.892128495805952,
+      "rolling_couple_triangle_bound_Nm": 2.5536395690372906,
+      "half_pad_forces_N": [
+        206.63171030301362,
+        -133.85356556862513
+      ],
+      "ideal_screw_reactions_N": [
+        94.42633529985991,
+        -21.64819056547145
+      ],
+      "maximum_jaw_gross_bending_MPa": 23.338327190590377,
+      "with_assumed_K2_MPa": 46.676654381180754,
+      "land_area_each_face_mm2": 660.0,
+      "physical_validation": false
+    },
+    {
+      "label": "150N axle-screen sensitivity;not mount duty",
+      "radial_N": 150.0,
+      "front_support_N": 182.29166666666666,
+      "rear_opposing_N": 32.29166666666665,
+      "rolling_couple_triangle_bound_Nm": 6.102435960777685,
+      "half_pad_forces_N": [
+        497.97489738517896,
+        -315.68323071851233
+      ],
+      "ideal_screw_reactions_N": [
+        229.83755971464433,
+        -47.545893047977685
+      ],
+      "maximum_jaw_gross_bending_MPa": 56.80644231583539,
+      "with_assumed_K2_MPa": 113.61288463167078,
+      "land_area_each_face_mm2": 660.0,
+      "physical_validation": false
+    }
+  ],
+  "scope": "Ideal beam at bolt axes with assumed half-pad contact resultants. Omits actual old-strip bending/material,preload,thread stripping,slip,fatigue and contact irregularity. K2 is an engineering assumption;no mount load rating.",
+  "qualified": false
+}

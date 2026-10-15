@@ -39,29 +39,23 @@ for z in P['clamp_centres_z_mm']:
  ca=area_at(q['Direct_pipe_clamp_'+str(z)],seat,-25.4);ba=area_at(q['Machined_fixed_bridge'],seat,-25.4)
  assert ca>75 and ba>75,(z,ca,ba)
  clamps.append(dict(z_mm=z,schematic_clamp_contact_area_mm2=ca,bridge_contact_area_mm2=ba))
-# Front capture: two broad upper/lower lands, spacer hard stops, and new bolt seating.
-front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_fixed_bridge'];keeper=q['Front_capture_keeper']
-for side in (-1,1):
- x=14 if side>0 else -22
- for face_y,newpart in [(-17,bridge),(17,keeper)]:
-  # Plane API orientation differs across OCCT builds: use an explicit XZ wire.
-  land=Part.Face(Part.makePolygon([V(x,face_y,cz-8),V(x+8,face_y,cz-8),V(x+8,face_y,cz+8),V(x,face_y,cz+8),V(x,face_y,cz-8)]))
-  oldarea=area_at(q['Existing_cover_flange_'+str(side)],land,face_y)
-  newarea=area_at(newpart,land,face_y)
-  assert abs(oldarea-128)<.002 and abs(newarea-128)<.002,(side,face_y,oldarea,newarea)
-  front.append(dict(side=side,y_mm=face_y,casting_land_area_mm2=oldarea,new_land_area_mm2=newarea))
-for x in (-28,28):
- spacer=q['Front_capture_spacer_'+str(x)]
- for y,part in [(12,bridge),(17,keeper)]:
-  seat=annulus(x,y,cz,2.4,3)
-  aa=area_at(spacer,seat,y);bb=area_at(part,seat,y)
-  assert abs(aa-10.1787602)<.002 and abs(bb-10.1787602)<.002,(x,y,aa,bb)
- bolt=q['Front_capture_M4_'+str(x)]
- insertion=12-bolt.BoundBox.YMin
- assert abs(insertion-11)<.002
- headseat=annulus(x,21,cz,2.4,3.5)
- assert area_at(keeper,headseat,21)>20 and area_at(bolt,headseat,21)>20
- front.append(dict(x_mm=x,hardstop_stack_mm=9,nominal_M4_insertion_mm=insertion,stock_spacer_seated=True,bolt_head_seated=True))
+# Lower-leg capture:upper finger and lowerpressureplate touch opposing faces of one leg.
+front=[];cz=P['front_capture_z_mm'];bridge=q['Machined_fixed_bridge'];keeper=q['Front_capture_keeper'];w=P['existing_yoke_strip_width_mm'];bx=P['keeper_bolt_x_mm']
+for y,part in [(-26,bridge),(-30,keeper)]:
+ land=Part.Face(Part.makePolygon([V(-w/2,y,cz-11),V(w/2,y,cz-11),V(w/2,y,cz+11),V(-w/2,y,cz+11),V(-w/2,y,cz-11)]))
+ oldarea=area_at(q['Existing_cover_flange_-1'],land,y);newarea=area_at(part,land,y)
+ assert abs(oldarea-w*22)<.002 and abs(newarea-w*22)<.002,(y,oldarea,newarea)
+ front.append(dict(y_mm=y,opposed_contact_area_mm2=newarea,existing_contact_area_mm2=oldarea,single_lower_leg_only=True))
+for x in (-bx,bx):
+ bolt=q['Front_capture_M4_'+str(int(x))];headseat=annulus(x,-34,cz,2.4,3.5)
+ assert area_at(keeper,headseat,-34)>20 and area_at(bolt,headseat,-34)>20
+ insertion=bolt.BoundBox.YMax-(-26);assert abs(insertion-8)<.002
+ front.append(dict(x_mm=x,nominal_M4_insertion_mm=insertion,bolt_head_seated=True,full_yoke_wrap=False))
+assert not any(n.startswith('Front_capture_spacer_') for n in q)
+collar=q['Existing_worm_head_casting']
+finger_gap=bridge.distToShape(collar)[0];bolt_gap=min(q['Front_capture_M4_'+str(int(x))].distToShape(collar)[0] for x in (-bx,bx))
+assert finger_gap>.99 and bolt_gap>4
+front.append(dict(upper_jaw_to_collar_gap_mm=finger_gap,bolt_to_collar_gap_mm=bolt_gap,lower_gap_finger_thickness_mm=4,physical_gap_is_unmeasured=True))
 pivot_seats=[]
 for name,stations in [('Machined_body',(-145.5,-48))]:
  for z in stations:

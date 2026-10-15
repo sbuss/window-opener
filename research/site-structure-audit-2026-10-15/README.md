@@ -1,6 +1,6 @@
 # Existing structure and cap-side clamp stations — photo audit, 2026-10-15
 
-**Historical two-rear-clamp investigation, superseded by the user-selected front capture plus one rear clamp.** Current model station/load results are in `front_capture_loads.json` and Q7_INTERFACE_CONTROL.md. Retained below as the rejected alternative and photo provenance.
+**Historical two-rear-clamp investigation.** The current Q8 model uses a local clip on the lower leg of the vertical gear-tube C-yoke and one rear stock clamp. See [Q8 site correction](../../revisions/rev-q-machined/audit/Q8_SITE_CORRECTION.md), [Q8 interface specification](../../revisions/rev-q-machined/Q8_INTERFACE_CONTROL.md) and `lower_clip_loads.json`. The full-wrap Q7 capture and `front_capture_loads.json` are historical. The two-rear-clamp alternative below is retained as photo provenance and a rejected load-path investigation.
 
 **The old clamp at Z=-40 is incompatible with the visible housing flanges and fasteners. Two clamps on the cap side are plausible, but their fit and the resulting cantilever loads are not established by these photographs.** A defensible provisional model uses centers **Z=-155 and -185 mm**, with a 30 mm spacing; release requires measuring the short bare section and testing the load path.
 
@@ -15,7 +15,7 @@ Reviewed the newly attached [reverse view](/tmp/codex-remote-attachments/01a096d
 - [182029985](</Users/sbuss/Downloads/transom window opener/PXL_20260912_182029985.jpg>) and [182125630](</Users/sbuss/Downloads/transom window opener/PXL_20260912_182125630.jpg>): opposite side, screw, jam nuts and output crossbar clamp.
 - [182236640](</Users/sbuss/Downloads/transom window opener/PXL_20260912_182236640.jpg>) and [182253099](</Users/sbuss/Downloads/transom window opener/PXL_20260912_182253099.jpg>): carrier, its fasteners and surrounding frame/operating-link geometry.
 
-The oblique views, separate depths of the ruler and housing, uncertain pulley center plane, paint and hidden surfaces prevent a calibrated dimensional reconstruction. Axial feature limits below are rough estimates with uncertainty on the order of **10–15 mm or more**, not statistical confidence intervals. Photograph-based allowances cannot prove clearance of only 5 mm. No source photo was modified or copied; file paths and SHA256 values are recorded in `photo_sources.json`.
+The oblique views, separate depths of the ruler and housing, uncertain pulley center plane, paint and hidden surfaces prevent a calibrated dimensional reconstruction. Axial feature limits below are rough estimates with uncertainty on the order of **10–15 mm or more**, not statistical confidence intervals. Photograph-based allowances cannot prove clearance of only 5 mm. No source photo was modified; the new 7410–7412 originals are archived unchanged in `photos/`. file paths and SHA256 values are recorded in `photo_sources.json`.
 
 ## Visible geometry that must be retained
 
