@@ -1,0 +1,20 @@
+{
+  "checked": "2026-10-15",
+  "hinge": "https://www.jwwinco.com/en-us/products/3.3-Hinging-latching-locking-of-doors-and-covers/Hinges/GN-237-Zinc-Die-Cast-or-Aluminum-Hinges-Countersunk-Thru-Holes-or-Threaded-Stud-Type",
+  "hinge_drawing": "https://live-catalog.jwwinco.com/pdf/winco/us/237.pdf?dispositiontype=attachment",
+  "hinge_load_table": "https://www.jwwinco.com/fileadmin/user_upload_jwwinco/downloads/technical_section/scharniere_metall.pdf",
+  "u_bolt": "https://www.national-hardware.com/p/2193-u-bolts?model=N222-422",
+  "u_bolt_drawing": "https://nationalhardwarestorage.blob.core.windows.net/documents/nh_td_2193.pdf",
+  "spring_catalog_table": "https://www.mcmaster.com/products/springs/length~33-mm/",
+  "spring_buy": "https://www.mcmaster.com/2006N318/",
+  "spring_table_capture": "Primary catalog row:33free,14.5OD,10.5ID,2wire,16.4compressed,47lbf,2.9lbf/mm,302SS,closed/ground,DIN2095,pack5. Direct part URL inaccessible to extractor;no price/inventory assertion.",
+  "stop": "https://www.mwcomponents.com/shop/m0609-5-ss",
+  "bolt": "https://www.aspenfasteners.com/content/2D_PDF/product76/ME501-508X70.PDF",
+  "supplier_acceptance": false,
+  "stock_shaft": "https://www.gobilda.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+  "stock_shaft_cad": "https://www.gobilda.com/content/step_files/2101-0006-0060.zip",
+  "stock_bearing_compatibility": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
+  "stock_shaft_price_usd": 3.39,
+  "stock_shaft_price_checked": "2026-10-15",
+  "user_stock_shaft_choice": "Accepted2026-10-15;certifiedhighstrengthnotrequired"
+}

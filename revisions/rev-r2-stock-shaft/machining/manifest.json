@@ -1,0 +1,197 @@
+{
+  "revision": "R2",
+  "native_file": "cad/transom_hanger_rev_r2.FCStd",
+  "assembly_step": "cad/transom_hanger_rev_r2.step",
+  "parts": [
+    {
+      "id": "R01_body",
+      "name": "Machined_body",
+      "quantity": 1,
+      "material": "6061-T6",
+      "process": "CNC milling",
+      "quote_step": "R01_body.step",
+      "finished_reference": "R01_body_finished_reference.step",
+      "volume_mm3": 212294.61021608202,
+      "mass_g": 573.1954475834215,
+      "dimensions_mm": [
+        72.97741280701746,
+        63.4162025212987,
+        196.47741280701746
+      ]
+    },
+    {
+      "id": "R02_cover",
+      "name": "Machined_cover",
+      "quantity": 1,
+      "material": "6061-T6",
+      "process": "CNC milling",
+      "quote_step": "R02_cover.step",
+      "finished_reference": "R02_cover_finished_reference.step",
+      "volume_mm3": 34670.85901635171,
+      "mass_g": 93.61131934414962,
+      "dimensions_mm": [
+        71.00000000000004,
+        20.0,
+        194.50000000000006
+      ]
+    },
+    {
+      "id": "R03_rear_hanger",
+      "name": "Rear_bent_hanger",
+      "quantity": 1,
+      "material": "304 stainless",
+      "process": "Laser cutting + one bend",
+      "quote_step": "R03_rear_hanger.step",
+      "finished_reference": "R03_rear_hanger_finished_reference.step",
+      "volume_mm3": 9788.962602030235,
+      "mass_g": 77.33280455603887,
+      "dimensions_mm": [
+        66.0,
+        27.895758224632672,
+        29.983637359566956
+      ],
+      "flat_dxf": "R03_hanger_REFERENCE_blank_0p125_304.dxf",
+      "flat_hole_count": 4,
+      "flat_bounds_mm": [
+        66,
+        52.194174168157346
+      ],
+      "bend": {
+        "stock_thickness_mm": 3.175,
+        "inside_radius_mm": 3.175,
+        "bend_rotation_from_flat_deg": 93,
+        "included_finished_angle_deg": 87,
+        "provisional_K": 0.42,
+        "reference_bend_center_from_front_mm": 27.292637233233602,
+        "reference_flat_length_mm": 52.194174168157346,
+        "supplier_development_required": true
+      }
+    },
+    {
+      "id": "R04_front_plate",
+      "name": "Front_capture_plate",
+      "quantity": 1,
+      "material": "6061-T6",
+      "process": "Flat laser cutting",
+      "quote_step": "R04_front_plate.step",
+      "finished_reference": "R04_front_plate_finished_reference.step",
+      "volume_mm3": 9214.881532322825,
+      "mass_g": 24.880180137271626,
+      "dimensions_mm": [
+        66.0,
+        3.1750000000000114,
+        45.0
+      ],
+      "flat_dxf": "R04_front_plate_0p125_6061.dxf",
+      "flat_hole_count": 3,
+      "flat_bounds_mm": [
+        66,
+        45
+      ]
+    },
+    {
+      "id": "R05_keeper",
+      "name": "Front_capture_keeper",
+      "quantity": 1,
+      "material": "6061-T6",
+      "process": "Flat laser cutting",
+      "quote_step": "R05_keeper.step",
+      "finished_reference": "R05_keeper_finished_reference.step",
+      "volume_mm3": 3785.7913338028893,
+      "mass_g": 10.221636601267802,
+      "dimensions_mm": [
+        56.0,
+        3.175000000000008,
+        22.0
+      ],
+      "flat_dxf": "R05_keeper_0p125_6061.dxf",
+      "flat_hole_count": 2,
+      "flat_bounds_mm": [
+        56,
+        22
+      ]
+    }
+  ],
+  "tapping": [
+    {
+      "part": "R01_body",
+      "x": -33,
+      "y": -58,
+      "z": -118.5,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "usable_depth_mm": 9.5
+    },
+    {
+      "part": "R01_body",
+      "x": 28,
+      "y": -58,
+      "z": -118.5,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "usable_depth_mm": 9.5
+    },
+    {
+      "part": "R01_body",
+      "x": -27,
+      "y": -75,
+      "z": 22,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "usable_depth_mm": 9.5
+    },
+    {
+      "part": "R01_body",
+      "x": 22,
+      "y": -75,
+      "z": 22,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "usable_depth_mm": 9.5
+    },
+    {
+      "part": "R01_body",
+      "x": -33,
+      "y": -58,
+      "z": -70,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "usable_depth_mm": 9.5
+    },
+    {
+      "part": "R01_body",
+      "x": -33,
+      "y": -58,
+      "z": -43,
+      "axis": [
+        0,
+        -1,
+        0
+      ],
+      "thread": "M4x0.7",
+      "usable_depth_mm": 9.5
+    }
+  ],
+  "units": "mm",
+  "manufacturing_release": false
+}

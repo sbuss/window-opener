@@ -1,5 +1,49 @@
 # Model milestones
 
+## Rev R2 — finished stock axle — 2026-10-15
+
+Branch `codex/r2-stock-shaft`;tag `rev-r2-stock-shaft`. The user selected an
+ordinary stock axle and explicitly said a certified high-strength part was
+unnecessary for this build. New files live in `revisions/rev-r2-stock-shaft/`.
+R1 remains unchanged in its folder and at `rev-r1-external-hanger`;no native
+GUI edits were overwritten. No purchase, supplier upload or push.
+
+Replaces custom R06 with purchased goBILDA2101-0006-0060,6mm stainless
+D-shaft,60mm long,listed$3.39 before shipping/tax on2026-10-15. Uses the
+unchanged official supplier STEP,archived with hashes. Its full-length flat
+fits the existing D-bore Nub;the manufacturer explicitly supports this shaft
+family in the retained1614-0016-0006 cartridge. No cutting,turning,grinding,
+custom flat,heat treatment or bearing adhesive. Removes641 and its activator
+from the BOM. Front Nub/2mm spacer and rear coupling/4mm spacer capture the
+assembly with0.15mm nominal cold axial freedom. Coupling engagement11mm,
+Nub engagement10mm and motor-shaft gap1.5mm are retained.
+
+Only the body and cover now require CNC machining. Five custom pieces remain:
+two machined parts,two flat jaws and one bent hanger. R06 is absent from the
+five-part fabrication manifest and ZIP;the stock shaft is a linked purchased
+BOM item. Native assembly,source/parameters,STEP,three DXFs,77-row BOM/CSV,
+manufacturing package,stock-shaft note and interactive review are synchronized.
+The housing and suspension geometry are unchanged from R1.
+
+Native SHA256 `4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3`.
+Required export verification checks92 native components,462 assembly solids,
+five custom STEP pairs and three independently reconstructed DXFs. Nominal
+stock bore witnesses include both bearing centre planes,Nub,coupling and
+spacers. These avoid OCC's empty-intersection failure for nominal coaxial
+contacts;intentional set-screw contact is separate.1,836 other nominal solid
+pairs,13 release poses and36 site/linkage poses have no checked unintended
+interference. Delivery checks cover six matching report fingerprints,BOM,
+archive,source/viewer syntax and local references. Prior R1 native is preserved.
+
+**Status: stock-parts digital prototype.** Factory compatibility and nominal
+CAD fit are established;manufactured fit,grip,free hot/cold rotation and system
+commissioning remain ordinary assembly checks. Catalog alloy,yield,fatigue and
+numerical shaft tolerance are unpublished. The prior17-4/900MPa capacity and
+custom5.985±.002mm journal claims are withdrawn for R2. Demand calculations are
+retained as reference,not assigned as a stock-shaft rating. Certified material
+data are not a procurement requirement for this user-selected stock option.
+Other R1 site,bend-development and physical commissioning limits remain.
+
 ## Rev R1 — external stock hanger and one spring draw-bolt — 2026-10-15
 
 Branch `codex/r1-external-hanger`; tag `rev-r1-external-hanger`. New files live

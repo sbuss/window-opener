@@ -12,7 +12,7 @@ if len(sys.argv)>1:
     import hashlib,math
     rev=(root/sys.argv[2]).resolve()
     manifest=json.loads((rev/'machining/manifest.json').read_text())
-    if manifest.get('revision')=='R1':
+    if manifest.get('revision') in ('R1','R2'):
         native_path=rev/manifest['native_file'];d=App.openDocument(str(native_path))
         native=[o for o in d.Objects if 'Role' in o.PropertiesList]
         assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)
@@ -46,7 +46,9 @@ if len(sys.argv)>1:
             assert (center(local)-center(q)).Length<.0001
             assert max(abs(a-b) for a,b in zip(bounds(local),bounds(q)))<.0001
             pairs.append(row['id'])
-        assert set(pairs)=={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper','R06_axle'}
+        expected={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper'}
+        if manifest['revision']=='R1':expected.add('R06_axle')
+        assert set(pairs)==expected
         # Flat DXFs have no bend lines or dimensions that could be cut by mistake.
         flat=[]
         for row in manifest['parts']:

@@ -1,0 +1,239 @@
+1330 |
+www.jwwinco.com  |  phone: 1-800-877-8351
+WARNING: Cancer and Reproductive Harm — www.P65Warnings.ca.gov
+1
+Material
+2
+Width l1
+3
+Length l2
+4
+Type
+5
+Finish
+How to order
+1
+2
+3
+4
+5
+GN 237-ZD-60-60-A-SR
+4 Type
+A
+2x2 bores for countersunk screws
+C 2x2 threaded studs
+Metric
+2
+3
+l1
+l2
+Material
+d1
+d2
+d3
+h1
+h2
+h3
+h4 +0.5
+l3
+l4
+m1
+m2
+Type A
+Type C
+ZD
+NI, A4, AL
+ZD
+NI
+30
+  1.18
+30
+  1.18
+ZD
+NI
+A4
+AL
+-
+-
+-
+4.3
+0.17
+3
+0.12
+  7.5
+  0.30
+4
+0.16
+4.3
+0.17
+  8.6
+  0.34
+10.7
+  0.42
+10.7
+  0.42
+-
+-
+18
+  0.71
+18
+  0.71
+40
+  1.57
+40
+  1.57
+ZD
+NI
+A4
+AL
+ZD
+NI
+M 5
+5.3
+0.21
+4
+0.16
+  9
+  0.35
+5
+0.20
+5.5
+0.22
+11
+  0.43
+14
+  0.55
+16
+  0.63
+12
+  0.47
+11
+  0.43
+25
+  0.98
+25
+  0.98
+50
+  1.97
+50
+  1.97
+ZD NI
+A4
+AL
+ZD
+NI
+M 6
+6.4
+0.25
+6
+0.24
+11.5
+  0.45
+6
+0.24
+6.5
+0.26
+13
+  0.51
+18.5
+  0.73
+21
+  0.83
+12
+  0.47
+13
+  0.51
+30
+  1.18
+30
+  1.18
+60
+  2.36
+60
+  2.36
+ZD NI
+A4
+AL
+ZD
+NI
+M 8
+8.3
+0.33
+8
+0.31
+15
+  0.59
+8
+0.31
+8.5
+0.33
+17
+  0.67
+21.5
+  0.85
+26
+  1.02
+14
+  0.55
+17
+  0.67
+36
+  1.42
+36
+  1.42
+Dimensions in: millimeters - inches
+Metric table
+GN 237 hinges are characterized by their compact and stable design. The various material and surface
+choices in combination with two mounting types enable very specific applications.
+see also...
+•    List of Hinge Types → page 1324
+•    Lift-Off Hinges GN 337 → page 1407
+•    Hinges GN 235 (Adjustable) → page 1405
+•    Hinges GN 238 (Technopolymer Plastic, Adjustable) → page 1402
+•    Hinges EN 237.1 (Technopolymer Plastic) → page 1334
+•    Spacer Plates GN 2370 (Stainless Steel) → page 1380
+•    Spacer Plates with Tapped Holes GN 2372 (Stainless Steel) → page 1381
+•    Limit Stops GN 2374 → page 1336
+Information
+•    Body
+Zinc die-cast
+ZD
+    - Powder coated
+Black, RAL 9005, textured finish
+    SW
+Silver, RAL 9006, textured finish
+    SR
+    - Chrome plated finish
+    CR
+•    Body
+Stainless steel
+    - AISI CF-8
+NI
+    - AISI 316
+A4
+    - Matte shot-blasted finish
+
+GS
+•    Body
+Aluminum
+AL
+Anodized finish, natural color
+
+    EL
+•    Pin
+    - Stainless steel AISI 303 (for ZD)
+    - Stainless steel AISI 316L (for AL, NI, A4)
+•    Threaded studs (Type C)
+    - Stainless steel AISI 316
+(for ZD)
+    - Stainless steel AISI CF-8
+(for NI casted in ‘‘one piece’’)
+•    Load Rating Information → page 2088
+•    Stainless Steel Characteristics → page 2143
+•    RoHS compliant
+Specification
+5
+1
+Hinges
+Zinc Die-Cast / Stainless Steel / Aluminum
+GN 237

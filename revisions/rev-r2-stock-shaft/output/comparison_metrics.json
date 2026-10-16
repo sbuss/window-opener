@@ -1,0 +1,20 @@
+{
+  "native_sha256": "4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3",
+  "baseline_native_sha256": "489b6992067eeeb82872c6e004d7a3962fc7863dad5090d45edee0a495b0513d",
+  "old_custom_parts": 6,
+  "new_custom_parts": 5,
+  "old_CNC_parts": 5,
+  "new_CNC_parts": 2,
+  "new_sheet_parts": 3,
+  "old_aluminum_g": 721.0200033916542,
+  "new_aluminum_g": 701.9085836661105,
+  "new_bent_steel_g": 77.33280455603887,
+  "old_total_custom_g": 733.9181779403345,
+  "new_total_custom_g": 779.2413882221493,
+  "old_body_length_mm": 192.5,
+  "new_body_length_mm": 194.5,
+  "body_width_mm": 71,
+  "machining_price_quoted": false,
+  "total_cost_usd": null,
+  "physical_validation": false
+}

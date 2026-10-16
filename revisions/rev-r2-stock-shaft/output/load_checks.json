@@ -1,0 +1,241 @@
+{
+  "native_sha256": "4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3",
+  "case_count": 1920,
+  "physical_validation": false,
+  "manufacturer_hinge_moment_capacity_confirmed": false,
+  "installed_clamp_grip_confirmed": false,
+  "assumptions": {
+    "moving_mass_kg": [
+      1.2,
+      1.6
+    ],
+    "CG_not_measured": true,
+    "contact_normal_solved": true,
+    "sun_temperature_sensitivity_C": [
+      20,
+      50,
+      70
+    ],
+    "hot_spring_rate_sensitivity": 0.85,
+    "receipt_free_length_mm": [
+      32.5,
+      33.5
+    ],
+    "receipt_rate_multiplier": [
+      0.9,
+      1.1
+    ],
+    "receipt_stop_length_mm": [
+      19.9,
+      20.1
+    ],
+    "comparison_allowable_MPa": 200,
+    "conduit_force_not_included": true
+  },
+  "nominal_spring_N": 135.44834818588498,
+  "nominal_spring_length_mm": 22.5,
+  "spring_at_stop_N": 167.69795489681,
+  "operating_normal_range_N": [
+    65.01155296471444,
+    87.88217669229948
+  ],
+  "five_lbf_max_required_mu": 0.34211008791116787,
+  "max_rear_knuckle_reaction_N": 273.918704195874,
+  "max_rear_moment_Nmm": 10199.67348899756,
+  "gross_screens": {
+    "pin_bending_K2_MPa": 129.17189860177788,
+    "hinge_leaf_K2_MPa": 59.750032790601644,
+    "front_plate_K2_MPa": 129.43483166966334,
+    "cover_K2_MPa": 125.46,
+    "cover_linear_deflection_mm": 0.03681978260869565,
+    "rear_wall_gross_MPa": 13.028618340155324,
+    "rear_hanger_bend_K2_MPa": 194.48534257645142
+  },
+  "rear_hanger_bend_screen": {
+    "section_count": 13,
+    "width_mm": 66,
+    "thickness_mm": 3.175,
+    "method": "Uniform rectangular gross sections;combined bending,axial,shear,torsion;K2 comparison. No local bend/bolt-hole or fatigue qualification.",
+    "worst": {
+      "K2_MPa": 194.48534257645142,
+      "section_mm": [
+        0,
+        -17.25483607330472,
+        -164.49875844867532
+      ],
+      "gross_sigma_MPa": 2.9660359840828816,
+      "gross_tau_MPa": 56.11696044813024,
+      "case": {
+        "pitch_deg": 1.1,
+        "crank_deg": -10,
+        "mass_kg": 1.6,
+        "cg_xz_mm": [
+          10,
+          -60
+        ],
+        "tangent_N": -53.1496063,
+        "axial_N": -10,
+        "hot_rate_multiplier": 1.0,
+        "spring_length_mm": 20.405342023515075,
+        "spring_N": 162.4691065601013,
+        "contact_or_manual_hold_N": 96.9549168194888,
+        "rear_force_N": [
+          53.1496063,
+          -49.90531822140826,
+          8.400214543579404
+        ],
+        "rear_moment_Nmm": [
+          6.821210263296962e-13,
+          8768.234999555054,
+          5210.699979344177
+        ],
+        "knuckle_max_N": 273.3308447767222,
+        "force_residual_N": 8.498827956506644e-15,
+        "moment_residual_Nmm": 7.608532622571761e-13
+      }
+    }
+  },
+  "cover_load_path": "Spring ->15mm washer ->3mm cover ->two M4 screws27mm apart ->integral sidewall bosses ->body/drivetrain. Cover removal requires unloading draw-bolt first.",
+  "thermal_sensitivity": [
+    {
+      "ambient_sensitivity_C": 20,
+      "stop_min_mm": 19.9,
+      "spring_force_at_stop_upper_acceptance_N": 195.8196119487366,
+      "below_catalog_load": true,
+      "spring_clearance_above_catalog_min_mm": 3.3000000000000007,
+      "maximum_required_tire_mu_in_nominal_five_lbf_hot_cases": 0.34211008791116787
+    },
+    {
+      "ambient_sensitivity_C": 50,
+      "stop_min_mm": 19.910328099999997,
+      "spring_force_at_stop_upper_acceptance_N": 195.91976942330032,
+      "below_catalog_load": true,
+      "spring_clearance_above_catalog_min_mm": 3.3103280999999996,
+      "maximum_required_tire_mu_in_nominal_five_lbf_hot_cases": 0.34211008791116787
+    },
+    {
+      "ambient_sensitivity_C": 70,
+      "stop_min_mm": 19.917213499999995,
+      "spring_force_at_stop_upper_acceptance_N": 195.98654107300942,
+      "below_catalog_load": true,
+      "spring_clearance_above_catalog_min_mm": 3.3172134999999976,
+      "maximum_required_tire_mu_in_nominal_five_lbf_hot_cases": 0.34211008791116787
+    }
+  ],
+  "tolerance_budget": {
+    "custom_size_location_mm": 0.127,
+    "supplier_position_acceptance_mm": 0.25,
+    "stock_hinge_pin_endplay_acceptance_max_mm": 0.3,
+    "hinge_M6_body_radial_clearance_min_mm": 0.9365000000000001,
+    "hinge_pattern_mismatch_allowance_mm": 0.6092102448427661,
+    "hinge_upper_M6_projection_min_mm": 2.9480000000000017,
+    "hinge_lower_M6_projection_min_mm": 5.273000000000001,
+    "front_M4_projection_min_mm": 4.846000000000002,
+    "front_old_yoke_thickness_acceptance_mm": [
+      3,
+      5
+    ],
+    "spring_stop_ID_clearance_min_mm": 0.2999999999999998,
+    "spring_stop_to_coil_radial_clearance_mm": 1.25,
+    "drawbolt_cover_radial_clearance_min_mm": 1.6864999999999997,
+    "tire_full_width_alignment_each_side_mm": 1.5874999999999986
+  },
+  "checks": {
+    "all_static_equilibria": true,
+    "positive_operating_normal": true,
+    "spring_sample_lengths_above_stop": true,
+    "spring_stop_below_catalog_load": true,
+    "thermal_stop_screens": true,
+    "rear_mount_pattern_clearance": true,
+    "front_bolt_projection": true,
+    "gross_sections_below_200MPa": true
+  },
+  "pass_all": true,
+  "scope": "Calculated static demands and gross sections/thermal dimensions. No hinge catalog moment rating,hot yield,FEM,fatigue,friction,coil buckling/end-contact,clamp grip or physical operation proof.",
+  "worst_cases": {
+    "spring_N": {
+      "pitch_deg": 1.1,
+      "crank_deg": -68,
+      "mass_kg": 1.2,
+      "cg_xz_mm": [
+        -10,
+        -125
+      ],
+      "tangent_N": -53.1496063,
+      "axial_N": -10,
+      "hot_rate_multiplier": 1.0,
+      "spring_length_mm": 20.405342023515075,
+      "spring_N": 162.4691065601013,
+      "contact_or_manual_hold_N": 103.51274439248712,
+      "rear_force_N": [
+        53.1496063,
+        -47.194228186196575,
+        10.370887427100785
+      ],
+      "rear_moment_Nmm": [
+        5.115907697472721e-13,
+        8755.946019261855,
+        4936.98992433796
+      ],
+      "knuckle_max_N": 269.3238374130835,
+      "force_residual_N": 1.3528330643921842e-14,
+      "moment_residual_Nmm": 1.0248147310614552e-12
+    },
+    "rear_moment_Nmm": {
+      "pitch_deg": 1.1,
+      "crank_deg": -10,
+      "mass_kg": 1.6,
+      "cg_xz_mm": [
+        10,
+        -125
+      ],
+      "tangent_N": -53.1496063,
+      "axial_N": -10,
+      "hot_rate_multiplier": 1.0,
+      "spring_length_mm": 20.405342023515075,
+      "spring_N": 162.4691065601013,
+      "contact_or_manual_hold_N": 103.10286621564391,
+      "rear_force_N": [
+        53.1496063,
+        -43.757368825253145,
+        8.400214543579404
+      ],
+      "rear_moment_Nmm": [
+        1.1368683772161603e-12,
+        8768.234999555054,
+        5210.699979344177
+      ],
+      "knuckle_max_N": 271.59697042953195,
+      "force_residual_N": 8.498827956506644e-15,
+      "moment_residual_Nmm": 1.1857817249563323e-12
+    },
+    "knuckle_max_N": {
+      "pitch_deg": 1.1,
+      "crank_deg": -68,
+      "mass_kg": 1.6,
+      "cg_xz_mm": [
+        10,
+        -60
+      ],
+      "tangent_N": -53.1496063,
+      "axial_N": -10,
+      "hot_rate_multiplier": 1.0,
+      "spring_length_mm": 20.405342023515075,
+      "spring_N": 162.4691065601013,
+      "contact_or_manual_hold_N": 96.3547776530429,
+      "rear_force_N": [
+        53.1496063,
+        -50.4314835985016,
+        10.494516569467713
+      ],
+      "rear_moment_Nmm": [
+        -1.5916157281026244e-12,
+        8747.291979296171,
+        5211.439717237703
+      ],
+      "knuckle_max_N": 273.918704195874,
+      "force_residual_N": 2.3832327871173822e-14,
+      "moment_residual_Nmm": 2.163086287725203e-12
+    }
+  }
+}

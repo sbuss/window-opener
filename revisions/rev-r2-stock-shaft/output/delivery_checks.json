@@ -1,0 +1,28 @@
+{
+  "native_sha256": "4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3",
+  "baseline_preserved": true,
+  "matching_reports": 6,
+  "bom_rows": 77,
+  "unresolved_pack_rows": [
+    "F30",
+    "E20"
+  ],
+  "local_html_links": 34,
+  "viewer_scripts": 4,
+  "source_syntax": true,
+  "archive_matches": true,
+  "physical_validation": false,
+  "manufacturing_release": false,
+  "source_sha256": {
+    "serve_review.py": "14a1154285e27bb628a713b99a3f8f345cd40e662a7e2f487f8f8b53a87d383e",
+    "build_delivery.py": "5764708e2482c7ae449cd91c9c115ae02034233fa7bbc4bf202c175962bce8b9",
+    "check_stock_shaft.py": "fc3567eda290098dbfc95feaf19f2dd32a84f8c4f0c2626398b5d5a4ec3e919a",
+    "check_loads.py": "6b5a7423086c742045a753af50cb5fbbf997ac6fb70f92d5e7536e2c214b3909",
+    "verify_delivery.py": "abd3998cd77d7c19fe3836bed86482f63c30d7d9f635317d6600edce90ad5d7b",
+    "build_review.py": "1c2e61d2faeac84d39168b8745ef6f727aa846f8e25e81f5872541c415bfef5d",
+    "cad/build_hanger.py": "c5b1216bbff8602f5eebe9214cf7f032fccdddb2f00842ac7b7e5ce03122e8e8",
+    "cad/geometry.py": "53c7e19c31ee32900a7f4cafbaa7f3b735cf07c9cb5591452984d7fffc1f02ad",
+    "cad/verify_hanger.py": "02f4fe05ff6f2718ba9bbdb253baccc21e9acfdf3eb3f58029f3a4f5c26e7166"
+  },
+  "pass_all": true
+}
