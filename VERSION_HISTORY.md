@@ -1,5 +1,45 @@
 # Model milestones
 
+## Rev S2 procurement reconciliation — 2026-10-16
+
+Branch: `codex/final-procurement-s2`. Documentation/purchasing milestone;
+no new geometry release. Files: `procurement/2026-10-16/`.
+
+Reconciles all82 released S2 BOM IDs into an85-row priced ledger, adding the
+previously omitted IEC-C13 AC cord, one shared white ASA spool and an explicitly
+unpriced controller-completion row. Includes vendor-grouped Markdown/HTML buying
+lists, CSV/JSON, public exact-variant/configurator price evidence, sourcing notes,
+reproducible generators and a targeted verifier. Delivery ZIP94131. Selected
+stock mechanical purchases total$154.98 before delivery/tax; all currently priced
+lines total$603.06, including deferred controls, cable-length budgets, unavailable
+items and a whole ASA spool. The latter is NOT a complete project quotation.
+
+Consolidates exact goBILDA drivetrain/spacer SKUs into one cart; AndyMark wheel/Nub
+into one; McMaster spring/screws/threadlocker into one; metric hardware into one
+small-quantity BelMetric basket. Records exact standard-fastener purchasing
+alternatives and receipt checks. Corrects misleading spacer title interpretation,
+configured hinge price, resistor manufacturer, pack quantities and wire cut-length
+versus reel accounting. No stock/price checkout guarantees or globally cheapest
+delivered-total claim. No purchases, supplier messages/uploads or remote push.
+
+Verified: all82 original IDs present exactly once;85 ledger rows agree across
+CSV/JSON/Markdown/HTML;32 stock mechanical rows priced; decimal line/pack arithmetic,
+key SKUs/quantity breaks, explicit unavailable/unquoted items and local file links
+pass. Native S2 SHA256 remains
+`11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41`.
+Native/source/exports and existing milestone tags remain unchanged. This is a
+document check, not a rerun or extension of CAD/thermal/structural qualification.
+
+Unresolved purchasing/engineering scope is now explicit: S2 sheet-metal quotes
+and supplier bend/preflight approval; print labor/capability and physical hot-life;
+actual endpoint bracket/flag positions and cable lengths; discontinued conduit
+cut-length listing and unverified small-quantity US tube/nut/seal sources; nonstocked
+glands, heat-shrink and watchdog availability; completed control schematic,
+support passives/adapters/PCB/terminations/layout and embedded commissioning;
+actual shipping, tax and tariffs. Existing physical tube/yoke/grip/runout/traction,
+load, service-loop and hot-operation acceptance checks still apply. A reconciled
+priced BOM is not a fabrication-approved or physically proven complete mechanism.
+
 ## Rev S2 rear conduit entry correction — 2026-10-15
 
 Branch: `codex/rear-entry-rev-s2`; milestone: `rev-s2-rear-entry`.

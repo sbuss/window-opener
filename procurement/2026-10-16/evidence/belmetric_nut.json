@@ -1,0 +1,60 @@
+[
+  {
+    "sku": "NR4SS",
+    "fields": {
+      "Drive Size": "7mm Wrench",
+      "SKU Name": "Hex Nut Stainless M4 Coarse 7mm Wrench DIN 934",
+      "Overall Height": "3.2mm",
+      "SKU Description": "Hex Nut Stainless M4 Coarse 7mm Wrench DIN 934<br/> Type: Hex Nut<br/> Diameter: M4X0.7<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 934",
+      "Single Active Price": "0.1"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  },
+  {
+    "sku": "NR3SS",
+    "fields": {
+      "Drive Size": "5.5mm Wrench",
+      "SKU Name": "Hex Nut Stainless M3 Coarse 5.5mm Wrench DIN 934",
+      "Overall Height": "2.4mm",
+      "SKU Description": "Hex Nut Stainless M3 Coarse 5.5mm Wrench DIN 934<br/> Type: Hex Nut<br/> Diameter: M3X0.5<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 934",
+      "Single Active Price": "0.07"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

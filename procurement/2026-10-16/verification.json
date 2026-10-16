@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "base_ids_reconciled": 82,
+  "ledger_rows": 85,
+  "priced_stock_mechanical_rows": 32,
+  "mechanical_subtotal_usd": 154.98,
+  "all_priced_lines_subtotal_usd": 603.06,
+  "unpriced_ids": [
+    "E20",
+    "E32",
+    "E33",
+    "E34",
+    "S01_base",
+    "S02_rear_hanger",
+    "S03_front_plate",
+    "S04_keeper",
+    "S05_shell",
+    "S06_lid",
+    "A03"
+  ],
+  "checks": [
+    "unique IDs and complete original-BOM coverage",
+    "decimal line/pack totals and vendor grouping",
+    "exact key SKUs and quantity-break purchases",
+    "unavailable selections and unknown costs explicit",
+    "CSV/JSON/Markdown/HTML agreement",
+    "relative artifact links exist",
+    "preserved native CAD SHA256 matches"
+  ],
+  "limitation": "Public price and document validation only; no supplier checkout quotation, physical fit, electrical completion or manufacturing approval."
+}

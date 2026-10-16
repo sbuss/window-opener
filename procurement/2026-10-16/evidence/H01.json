@@ -1,0 +1,24 @@
+{
+  "id": "H01",
+  "url": "https://www.jwwinco.com/en-us/products/3.3-Hinging-latching-locking-of-doors-and-covers/Hinges/GN-237-Zinc-Die-Cast-or-Aluminum-Hinges-Countersunk-Thru-Holes-or-Threaded-Stud-Type",
+  "fetch_url": "https://www.jwwinco.com/en-us/products/3.3-Hinging-latching-locking-of-doors-and-covers/Hinges/GN-237-Zinc-Die-Cast-or-Aluminum-Hinges-Countersunk-Thru-Holes-or-Threaded-Stud-Type",
+  "checked": "2026-10-16T14:43:47.408447+00:00",
+  "resolved_url": "https://www.jwwinco.com/en-us/products/3.3-Hinging-latching-locking-of-doors-and-covers/Hinges/GN-237-Zinc-Die-Cast-or-Aluminum-Hinges-Countersunk-Thru-Holes-or-Threaded-Stud-Type",
+  "http_status": 200,
+  "jsonld": [
+    "{\"@context\":\"https://schema.org\",\"@type\":\"OnlineStore\",\"@id\":\"https://www.jwwinco.com/en-us/home\",\"url\":\"https://www.jwwinco.com/en-us/products/3.3-Hinging-latching-locking-of-doors-and-covers/Hinges/GN-237-Zinc-Die-Cast-or-Aluminum-Hinges-Countersunk-Thru-Holes-or-Threaded-Stud-Type\",\"name\":\"JW Winco\",\"legalName\":\"J.W. Winco, Inc.\",\"foundingDate\":\"1978\",\"telephone\":\"+1-800-877-8351\",\"email\":\"sales@jwwinco.com\",\"address\":{\"@type\":\"PostalAddress\",\"addressCountry\":\"US\",\"postalCode\":\"53151\",\"addressLocality\":\"New Berlin\",\"streetAddress\":\"2815 South Calhoun Road\"},\"contactPoint\":{\"@type\":\"ContactPoint\",\"contactType\":\"customer service\",\"areaServed\":\"US\",\"availableLanguage\":[\"en\"],\"email\":\"sales@jwwinco.com\",\"telephone\":\"+1-800-877-8351\"},\"location\":{\"@type\":\"Place\",\"geo\":{\"@type\":\"GeoCoordinates\",\"longitude\":-88.12884207276689,\"latitude\":42.99334812270331}},\"sameAs\":[\"https://www.youtube.com/user/jwwinco\",\"https://www.instagram.com/jwwinco/\",\"https://www.linkedin.com/company/jwwinco\",\"https://www.facebook.com/JWWinco/\"]}",
+    "{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Home\",\"item\":\"https://www.jwwinco.com/en-us/home\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Hinges GN 237 | JW Winco\",\"item\":\"https://www.jwwinco.com/en-us/products\"}]}"
+  ],
+  "price_context": [
+    "e__topline\">\n\t\tTotal (net)\n\t</div>\n\t<div class=\"product-purchase__net-price\" id=\"net-price-id\">\n\t\tUS$9.88\n\t</div>\t<div class=\"product-purchase__additional-pricings\">\n\t\tIn Stock: 272\n\t</div>\n</div>\n<span id=\"lagerbestand\" class=\"product-purchase__info is-green\">In Stock</span>\n\t</div>\n\t<div class=\"product",
+    "align: right;\">Price</th>\n\t\t\t\t</tr>\n\t\t\t</thead>\n\t\t\t<tbody>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>1</td><td>99</td><td>US$9.88</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>100</td><td>249</td><td>US$9.06</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>250</td><td>499</td><td>US$8.24</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>\u2265 500</td><td></td><td>US$7.41</td>\n",
+    "r>\n\t\t\t\t\t<td>1</td><td>99</td><td>US$9.88</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>100</td><td>249</td><td>US$9.06</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>250</td><td>499</td><td>US$8.24</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>\u2265 500</td><td></td><td>US$7.41</td>\n\t\t\t\t</tr>\t\t\t</tbody>\n\t\t</table>\n\t</div>\n</div><div>\n\t<div>\n\t\tProp",
+    "\t\t\t\t\t<td>100</td><td>249</td><td>US$9.06</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>250</td><td>499</td><td>US$8.24</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>\u2265 500</td><td></td><td>US$7.41</td>\n\t\t\t\t</tr>\t\t\t</tbody>\n\t\t</table>\n\t</div>\n</div><div>\n\t<div>\n\t\tProp 65: Not compliant\n\t</div><div>\n\t\t<span class=\"icon-warning-color",
+    "\n\t\t\t\t\t<td>250</td><td>499</td><td>US$8.24</td>\n\t\t\t\t</tr>\n\t\t\t\t<tr>\n\t\t\t\t\t<td>\u2265 500</td><td></td><td>US$7.41</td>\n\t\t\t\t</tr>\t\t\t</tbody>\n\t\t</table>\n\t</div>\n</div><div>\n\t<div>\n\t\tProp 65: Not compliant\n\t</div><div>\n\t\t<span class=\"icon-warning-color\"></span><strong>WARNING:</strong><br/>Cancer and Reproductive H",
+    "v>\n</div>\n</div>\t\t\t\t\t\t\t\t<div itemprop=\"offers\" itemscope itemtype=\"http://schema.org/Offer\">\n\t<meta itemprop=\"price\" content=\"9.88\" /><meta itemprop=\"priceCurrency\" content=\"USD\" /><meta itemprop=\"eligibleRegion\" content=\"US\" />\n</div>\n\t\t\t\t\t\t\t</div>\t\t\t\t\t\t\t<div class=\"product-action__right\">\t\t\t\t\t\t\t\t<div class=\"prod",
+    "ffers\" itemscope itemtype=\"http://schema.org/Offer\">\n\t<meta itemprop=\"price\" content=\"9.88\" /><meta itemprop=\"priceCurrency\" content=\"USD\" /><meta itemprop=\"eligibleRegion\" content=\"US\" />\n</div>\n\t\t\t\t\t\t\t</div>\t\t\t\t\t\t\t<div class=\"product-action__right\">\t\t\t\t\t\t\t\t<div class=\"product-cad\">\n\t\t\t\t\t\t\t\t\t<h3 class=\"heading he"
+  ],
+  "title": [
+    "Hinges GN 237 | JW Winco"
+  ]
+}

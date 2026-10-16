@@ -1,0 +1,89 @@
+[
+  {
+    "sku": "NJAM6SS",
+    "fields": {
+      "Drive Size": "10mm Wrench",
+      "SKU Name": "M6X1.0 Jam Nut - A2 Stainless DIN 439",
+      "Overall Height": "3.2mm",
+      "SKU Description": "M6X1.0 Jam Nut - A2 Stainless DIN 439<br/> Type: Jam Nut<br/> Diameter: M6X1.0<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 439",
+      "Single Active Price": "0.12"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/jam-nut-a2-stainless-din-439/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  },
+  {
+    "sku": "NJAM5SS",
+    "fields": {
+      "Drive Size": "8mm Wrench",
+      "SKU Name": "M5X0.8 Jam Nut - A2 Stainless DIN 439",
+      "Overall Height": "2.7mm",
+      "SKU Description": "M5X0.8 Jam Nut - A2 Stainless DIN 439<br/> Type: Jam Nut<br/> Diameter: M5X0.8<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 439",
+      "Single Active Price": "0.09"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/jam-nut-a2-stainless-din-439/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  },
+  {
+    "sku": "NJAM4SS",
+    "fields": {
+      "Drive Size": "7mm Wrench",
+      "SKU Name": "M4X0.7 Jam Nut - A2 Stainless DIN 439",
+      "Overall Height": "2.2mm",
+      "SKU Description": "M4X0.7 Jam Nut - A2 Stainless DIN 439<br/> Type: Jam Nut<br/> Diameter: M4X0.7<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 439",
+      "Single Active Price": "0.08"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/jam-nut-a2-stainless-din-439/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

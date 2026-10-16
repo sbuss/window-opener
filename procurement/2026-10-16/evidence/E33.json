@@ -1,0 +1,16 @@
+{
+  "id": "E33",
+  "url": "https://www.hellermanntyton.com/products/conduit-system-accessories/alss-m16/166-50126",
+  "fetch_url": "https://www.hellermanntyton.com/products/conduit-system-accessories/alss-m16/166-50126",
+  "checked": "2026-10-16T14:46:05.609670+00:00",
+  "resolved_url": "https://www.hellermanntyton.com/products/conduit-system-accessories/alss-m16/166-50126",
+  "http_status": 200,
+  "jsonld": [
+    "{\n\t\t   \"@context\": \"http://schema.org\",\n\t\t   \"@type\": \"WebSite\",\n\t\t   \"url\": \"https://www.hellermanntyton.com/\",\n\t\t   \"potentialAction\": {\n\t\t\t \"@type\": \"SearchAction\",\n\t\t\t \"target\": \"https://www.hellermanntyton.com/products/search?query={search_term_string}\",\n\t\t\t \"query-input\": \"required name=search_term_string\"\n\t\t   },\n\t\t   \"provider\": {\n      \t\t  \"@type\": \"Organization\",\n      \t\t  \"url\": \"https://www.hellermanntyton.com/\",\n      \t\t  \"logo\": \"https://www.hellermanntyton.com/images/ht_logo.png\"\n\t\t\t}\n\t\t}"
+  ],
+  "price_context": [],
+  "title": [
+    "Please note:",
+    "Please note:"
+  ]
+}

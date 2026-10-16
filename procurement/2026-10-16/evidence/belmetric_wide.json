@@ -1,0 +1,30 @@
+[
+  {
+    "sku": "WFE5X15SS",
+    "fields": {
+      "SKU Name": "M5X15 Oversize Washer - A2 Stainless DIN 9021",
+      "Thickness": "1.2mm",
+      "SKU Description": "M5X15 Oversize Washer - A2 Stainless DIN 9021<br/> Type: Fender Washer<br/> For Screw / Bolt Size: M5<br/>Outer Diameter: 15 Millimeter<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Specification: DIN 9021",
+      "Single Active Price": "0.12"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/fender-washer-a2-stainless-din-9021/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

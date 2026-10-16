@@ -1,0 +1,31 @@
+[
+  {
+    "sku": "AML5SS",
+    "fields": {
+      "Drive Size": "8mm Wrench",
+      "SKU Name": "3-Punch Lock Nut Stainless M5 Coarse DIN 980",
+      "Overall Height": "4mm",
+      "SKU Description": "3-Punch Lock Nut Stainless M5 Coarse DIN 980<br/> Type: 3-Punch Lock Nut<br/> Diameter: M5X0.8<br/> Material: A2-70 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 980",
+      "Single Active Price": "0.32"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/hex-lock-nut-3-punch-all-metal-a2-stainless-din-980/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

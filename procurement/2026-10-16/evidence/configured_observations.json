@@ -1,0 +1,10 @@
+{
+  "checked": "2026-10-16",
+  "method": "Read-only configured supplier pages through browser; no carts or orders",
+  "observations": [
+    {"id":"H01","vendor":"JW Winco","sku":"237-AL-50-50-A-EL","price_usd":21.65,"quantity":1,"stock_indication":72,"configuration":"Aluminum, 50mm x50mm, A countersunk holes, EL anodized","url":"https://www.jwwinco.com/en-us/products/3.3-Hinging-latching-locking-of-doors-and-covers/Hinges/GN-237-Zinc-Die-Cast-or-Aluminum-Hinges-Countersunk-Thru-Holes-or-Threaded-Stud-Type"},
+    {"id":"H08","vendor":"McMaster-Carr","sku":"2006N318","price_usd":21.86,"pack_size":5,"free_length_mm":33,"outside_diameter_mm":14.5,"wire_mm":2,"spring_rate_lbf_per_mm":2.9,"url":"https://www.mcmaster.com/2006N318/"},
+    {"id":"F35","vendor":"McMaster-Carr","sku":"1810A27","price_usd":18.47,"pack_size":1,"description":"Loctite222,0.34fluid ounce bottle","url":"https://www.mcmaster.com/1810A27/"},
+    {"id":"F01","vendor":"McMaster-Carr","sku":"92185A155","price_usd":3.68,"pack_size":10,"description":"316 stainless,6-32x1.25inch socket head,partially threaded","head_diameter_in":0.226,"head_height_in":0.138,"minimum_thread_length_in":0.75,"url":"https://www.mcmaster.com/92185A155/"}
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "url": "https://shop.polymaker.com/products/asa.js",
+  "checked": "2026-10-16",
+  "variants": [
+    {
+      "id": 39574343221305,
+      "title": "White / 1kg",
+      "option1": "White",
+      "option2": "1kg",
+      "option3": null,
+      "sku": "PF01002",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 34896735109177,
+        "product_id": 6616971018297,
+        "position": 81,
+        "created_at": "2024-11-13T11:05:21-06:00",
+        "updated_at": "2024-11-13T11:05:24-06:00",
+        "alt": "Polymaker ASA 1.75mm 3D printer filament - White",
+        "width": 2636,
+        "height": 2636,
+        "src": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/white_549bf1aa-8be2-4211-b5c4-76f38d4fd667.png?v=1731517524",
+        "variant_ids": [
+          39574343221305
+        ]
+      },
+      "available": true,
+      "name": "Polymaker\u2122 ASA - White / 1kg",
+      "public_title": "White / 1kg",
+      "options": [
+        "White",
+        "1kg"
+      ],
+      "price": 2599,
+      "weight": 1350,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": "6938936709954",
+      "featured_media": {
+        "alt": "Polymaker ASA 1.75mm 3D printer filament - White",
+        "id": 27119407005753,
+        "position": 81,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 2636,
+          "width": 2636,
+          "src": "https://cdn.shopify.com/s/files/1/0548/7299/7945/files/white_549bf1aa-8be2-4211-b5c4-76f38d4fd667.png?v=1731517524"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 39574343352377,
+      "title": "White / 3kg",
+      "option1": "White",
+      "option2": "3kg",
+      "option3": null,
+      "sku": "PF01021",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 31539791888441,
+        "product_id": 6616971018297,
+        "position": 52,
+        "created_at": "2023-04-09T20:51:47-05:00",
+        "updated_at": "2023-10-10T01:30:57-05:00",
+        "alt": "Polymaker ASA 1.75mm 3D printer filament - White",
+        "width": 2068,
+        "height": 2069,
+        "src": "https://cdn.shopify.com/s/files/1/0548/7299/7945/products/PolyLite_ASA_White_175_Spool_Picture_Isometric_Top_b1ed6b18-b474-4d8a-88a4-a5d8c94898dc.png?v=1696919457",
+        "variant_ids": [
+          39574343352377
+        ]
+      },
+      "available": false,
+      "name": "Polymaker\u2122 ASA - White / 3kg",
+      "public_title": "White / 3kg",
+      "options": [
+        "White",
+        "3kg"
+      ],
+      "price": 7499,
+      "weight": 4260,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": "6938936712626",
+      "featured_media": {
+        "alt": "Polymaker ASA 1.75mm 3D printer filament - White",
+        "id": 23825998970937,
+        "position": 52,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 2069,
+          "width": 2068,
+          "src": "https://cdn.shopify.com/s/files/1/0548/7299/7945/products/PolyLite_ASA_White_175_Spool_Picture_Isometric_Top_b1ed6b18-b474-4d8a-88a4-a5d8c94898dc.png?v=1696919457"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    },
+    {
+      "id": 41214084153401,
+      "title": "White / 5kg",
+      "option1": "White",
+      "option2": "5kg",
+      "option3": null,
+      "sku": "PF01038",
+      "requires_shipping": true,
+      "taxable": true,
+      "featured_image": {
+        "id": 31539791822905,
+        "product_id": 6616971018297,
+        "position": 57,
+        "created_at": "2023-04-09T20:51:47-05:00",
+        "updated_at": "2023-10-10T01:30:57-05:00",
+        "alt": "Polymaker ASA 1.75mm 3D printer filament - White",
+        "width": 2048,
+        "height": 2048,
+        "src": "https://cdn.shopify.com/s/files/1/0548/7299/7945/products/PolyLite_ASA_White_175_Spool_Picture_Isometric_Top.png?v=1696919457",
+        "variant_ids": [
+          41214084153401
+        ]
+      },
+      "available": true,
+      "name": "Polymaker\u2122 ASA - White / 5kg",
+      "public_title": "White / 5kg",
+      "options": [
+        "White",
+        "5kg"
+      ],
+      "price": 10999,
+      "weight": 6490,
+      "compare_at_price": null,
+      "inventory_management": "shopify",
+      "barcode": "6938936709213",
+      "featured_media": {
+        "alt": "Polymaker ASA 1.75mm 3D printer filament - White",
+        "id": 23825998839865,
+        "position": 57,
+        "preview_image": {
+          "aspect_ratio": 1.0,
+          "height": 2048,
+          "width": 2048,
+          "src": "https://cdn.shopify.com/s/files/1/0548/7299/7945/products/PolyLite_ASA_White_175_Spool_Picture_Isometric_Top.png?v=1696919457"
+        }
+      },
+      "quantity_rule": {
+        "min": 1,
+        "max": null,
+        "increment": 1
+      },
+      "quantity_price_breaks": [],
+      "requires_selling_plan": false,
+      "selling_plan_allocations": []
+    }
+  ]
+}

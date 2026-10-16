@@ -1,0 +1,58 @@
+[
+  {
+    "sku": "BSH4X14SS",
+    "fields": {
+      "Thread Amount": "Full Thread",
+      "SKU Description": "Bolt Socket Head Stainless Full M4X14 Coarse DIN 912<br/> Diameter: M4X0.7<br/> Length: 14 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/>Drive Size: 3mm Allen Hex Socket<br/> Specification: DIN 912<br/> Thread Amount: Full Thread",
+      "SKU Name": "Bolt Socket Head Stainless Full M4X14 Coarse DIN 912",
+      "Single Active Price": "0.17"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/m4x0-7-a2-stainless-din-912-allen-socket-head-cap-screw/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  },
+  {
+    "sku": "BSH4X20SS",
+    "fields": {
+      "Thread Amount": "Full Thread",
+      "SKU Description": "Bolt Socket Head Stainless Full M4X20 Coarse DIN 912<br/> Diameter: M4X0.7<br/> Length: 20 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/>Drive Size: 3mm Allen Hex Socket<br/> Specification: DIN 912<br/> Thread Amount: Full Thread",
+      "SKU Name": "Bolt Socket Head Stainless Full M4X20 Coarse DIN 912",
+      "Single Active Price": "0.18"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/m4x0-7-a2-stainless-din-912-allen-socket-head-cap-screw/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

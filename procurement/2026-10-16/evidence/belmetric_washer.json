@@ -1,0 +1,58 @@
+[
+  {
+    "sku": "WF4SS",
+    "fields": {
+      "SKU Name": "M4 Flat Washer - A2 Stainless DIN 125A",
+      "Thickness": "0.8mm",
+      "SKU Description": "M4 Flat Washer - A2 Stainless DIN 125A<br/> Type: Flat Washer<br/> For Screw / Bolt Size: M4<br/>Outer Diameter: 9 Millimeter<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Specification: DIN 125A",
+      "Single Active Price": "0.07"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/flat-washer-a2-stainless-din-125a/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  },
+  {
+    "sku": "WF5SS",
+    "fields": {
+      "SKU Name": "M5 Flat Washer - A2 Stainless DIN 125A",
+      "Thickness": "1mm",
+      "SKU Description": "M5 Flat Washer - A2 Stainless DIN 125A<br/> Type: Flat Washer<br/> For Screw / Bolt Size: M5<br/>Outer Diameter: 10 Millimeter<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Specification: DIN 125A",
+      "Single Active Price": "0.07"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/flat-washer-a2-stainless-din-125a/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

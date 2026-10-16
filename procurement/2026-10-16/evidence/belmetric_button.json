@@ -1,0 +1,30 @@
+[
+  {
+    "sku": "SB3X10SS",
+    "fields": {
+      "Thread Amount": "Full Thread",
+      "SKU Description": "M3X10 Button Head Cap Screw - A2 Stainless ISO 7380-1<br/> Diameter: M3X0.5<br/> Length: 10 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/>Drive Size: 2mm Allen Hex Socket<br/> Specification: ISO 7380-1<br/> Thread Amount: Full Thread",
+      "SKU Name": "M3X10 Button Head Cap Screw - A2 Stainless ISO 7380-1",
+      "Single Active Price": "0.1"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/m3x0-5-button-head-cap-screw-a2-stainless-iso-7380-1/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]
