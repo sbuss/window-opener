@@ -1,0 +1,238 @@
+{
+  "native_sha256": "ce977b6e3023adc5a27a7de9fa0727e3467c3ae0a5fd59e579bea64ced73ea71",
+  "printed": [
+    {
+      "id": "S05_shell",
+      "oriented_bounds_mm": [
+        86.0,
+        204.5,
+        67.41600036621092
+      ],
+      "volume_mm3": 105234.10810876844,
+      "estimated_ASA_mass_g": 112.60049567638224,
+      "closed_mesh": true,
+      "fits_220x220x250": true,
+      "nominal_shell_wall_mm": 3
+    },
+    {
+      "id": "S06_lid",
+      "oriented_bounds_mm": [
+        20.0,
+        204.5,
+        85.99999999999999
+      ],
+      "volume_mm3": 44255.708324905754,
+      "estimated_ASA_mass_g": 47.353607907649156,
+      "closed_mesh": true,
+      "fits_220x220x250": true,
+      "nominal_shell_wall_mm": 3
+    }
+  ],
+  "base_hole_bend_clearances": [
+    {
+      "hole_index": 0,
+      "bend": "left",
+      "edge_to_bend_center_mm": 17.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 4.594786542071036
+    },
+    {
+      "hole_index": 0,
+      "bend": "right",
+      "edge_to_bend_center_mm": 45.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 32.594786542071034
+    },
+    {
+      "hole_index": 0,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 72.74158654207105,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 60.24478654207105
+    },
+    {
+      "hole_index": 1,
+      "bend": "left",
+      "edge_to_bend_center_mm": 49.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 36.594786542071034
+    },
+    {
+      "hole_index": 1,
+      "bend": "right",
+      "edge_to_bend_center_mm": 13.09158654207103,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 0.5947865420710308
+    },
+    {
+      "hole_index": 1,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 72.74158654207105,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 60.24478654207105
+    },
+    {
+      "hole_index": 2,
+      "bend": "left",
+      "edge_to_bend_center_mm": 17.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 4.594786542071036
+    },
+    {
+      "hole_index": 2,
+      "bend": "right",
+      "edge_to_bend_center_mm": 45.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 32.594786542071034
+    },
+    {
+      "hole_index": 2,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 128.89158654207105,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 116.39478654207106
+    },
+    {
+      "hole_index": 3,
+      "bend": "left",
+      "edge_to_bend_center_mm": 49.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 36.594786542071034
+    },
+    {
+      "hole_index": 3,
+      "bend": "right",
+      "edge_to_bend_center_mm": 13.09158654207103,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 0.5947865420710308
+    },
+    {
+      "hole_index": 3,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 128.89158654207105,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 116.39478654207106
+    },
+    {
+      "hole_index": 4,
+      "bend": "left",
+      "edge_to_bend_center_mm": 33.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 20.594786542071034
+    },
+    {
+      "hole_index": 4,
+      "bend": "right",
+      "edge_to_bend_center_mm": 29.09158654207103,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 16.594786542071034
+    },
+    {
+      "hole_index": 4,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 38.59158654207105,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 26.09478654207105
+    },
+    {
+      "hole_index": 5,
+      "bend": "left",
+      "edge_to_bend_center_mm": 33.091586542071035,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 20.594786542071034
+    },
+    {
+      "hole_index": 5,
+      "bend": "right",
+      "edge_to_bend_center_mm": 29.09158654207103,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 16.594786542071034
+    },
+    {
+      "hole_index": 5,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 180.59158654207104,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 168.09478654207103
+    },
+    {
+      "hole_index": 6,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 49.1575890633697,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 36.6607890633697
+    },
+    {
+      "hole_index": 7,
+      "bend": "rear",
+      "edge_to_bend_center_mm": 49.1575890633697,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 36.6607890633697
+    },
+    {
+      "hole_index": 8,
+      "bend": "left",
+      "edge_to_bend_center_mm": 66.14056214751176,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 53.64376214751176
+    },
+    {
+      "hole_index": 8,
+      "bend": "right",
+      "edge_to_bend_center_mm": 133.12373523165382,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 120.62693523165383
+    },
+    {
+      "hole_index": 8,
+      "bend": "spring_return",
+      "edge_to_bend_center_mm": 13.241586542071033,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 0.7447865420710347
+    },
+    {
+      "hole_index": 9,
+      "bend": "left",
+      "edge_to_bend_center_mm": 66.14056214751176,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 53.64376214751176
+    },
+    {
+      "hole_index": 9,
+      "bend": "right",
+      "edge_to_bend_center_mm": 133.12373523165382,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 120.62693523165383
+    },
+    {
+      "hole_index": 9,
+      "bend": "spring_return",
+      "edge_to_bend_center_mm": 13.241586542071033,
+      "required_half_die_mm": 12.496799999999999,
+      "margin_mm": 0.7447865420710347
+    }
+  ],
+  "base_formed_flange_lengths_mm": {
+    "side": 39.16600252129865,
+    "rear": 66.16600252129865,
+    "spring_return": 35,
+    "base_width": 76
+  },
+  "minimum_formed_flange_mm": 20.2692,
+  "corner_relief_depth_mm": 12.591386542071032,
+  "required_corner_relief_depth_mm": 11.6078,
+  "custom_metal_mass_g": 498.16211384469557,
+  "estimated_print_mass_g": 159.9541035840314,
+  "all_custom_CNC_parts": 0,
+  "checks": {
+    "base_hole_die_clearance": true,
+    "minimum_flange": true,
+    "corner_relief_depth": true,
+    "closed_prints": true,
+    "example_bed_fit": true
+  },
+  "pass_all": true,
+  "physical_print_validated": false,
+  "supplier_bend_sequence_accepted": false,
+  "scope": "Closed meshes,nominal build bounds and base clearances vs published SCS90degree table. Does not establish print shrinkage,bridging,hot creep or press-brake access;actual printer and supplier preflight remain required."
+}

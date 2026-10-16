@@ -1,0 +1,10 @@
+{
+  "native_sha256": "ce977b6e3023adc5a27a7de9fa0727e3467c3ae0a5fd59e579bea64ced73ea71",
+  "pass_all": true,
+  "BOM_rows": 82,
+  "local_links": 64,
+  "JavaScript_blocks": 6,
+  "packages_match": true,
+  "R2_native_preserved": true,
+  "physical_validation": false
+}

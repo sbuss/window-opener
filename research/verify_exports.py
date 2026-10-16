@@ -12,7 +12,7 @@ if len(sys.argv)>1:
     import hashlib,math
     rev=(root/sys.argv[2]).resolve()
     manifest=json.loads((rev/'machining/manifest.json').read_text())
-    if manifest.get('revision') in ('R1','R2','S'):
+    if manifest.get('revision') in ('R1','R2','S','S1'):
         native_path=rev/manifest['native_file'];d=App.openDocument(str(native_path))
         native=[o for o in d.Objects if 'Role' in o.PropertiesList]
         assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)
@@ -47,7 +47,7 @@ if len(sys.argv)>1:
             assert max(abs(a-b) for a,b in zip(bounds(local),bounds(q)))<.0001
             pairs.append(row['id'])
         expected={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper'}
-        if manifest['revision']=='S':expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
+        if manifest['revision'] in ('S','S1'):expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
         if manifest['revision']=='R1':expected.add('R06_axle')
         assert set(pairs)==expected
         # Flat DXFs have no bend lines or dimensions that could be cut by mistake.
@@ -63,7 +63,7 @@ if len(sys.argv)>1:
                 if code==0:entities.append([val,[]])
                 elif entities:entities[-1][1].append((code,val))
             profiles=[a for kind,a in entities if kind=='LWPOLYLINE'];circles=[a for kind,a in entities if kind=='CIRCLE']
-            assert len(profiles)==1 and (70,'1') in profiles[0]
+            assert len(profiles)==1+row.get('flat_slot_count',0) and all((70,'1') in pp for pp in profiles)
             xs=[float(v) for c,v in profiles[0] if c==10];ys=[float(v) for c,v in profiles[0] if c==20]
             assert len(xs)==len(ys)>=4
             assert len(circles)==row['flat_hole_count']
@@ -81,6 +81,22 @@ if len(sys.argv)>1:
                     edges.append(Part.Arc(va,mid,vb).toShape())
                 else:edges.append(Part.makeLine(va,vb))
             face=Part.Face(Part.Wire(edges));circle_keys=[]
+            for profile in profiles[1:]:
+                sx=[float(v) for c,v in profile if c==10];sy=[float(v) for c,v in profile if c==20];sb=[float(v) for c,v in profile if c==42]
+                assert len(sx)==len(sy)==len(sb)==4
+                sedges=[];slot_area=0.
+                for i,(x,y,b) in enumerate(zip(sx,sy,sb)):
+                    j=(i+1)%len(sx);slot_area+=(x*sy[j]-sx[j]*y)/2
+                    va=App.Vector(x,0,y);vb=App.Vector(sx[j],0,sy[j])
+                    if b:
+                        theta=4*math.atan(b);rad=math.hypot(sx[j]-x,sy[j]-y)/(2*math.sin(theta/2));slot_area+=rad**2*(theta-math.sin(theta))/2
+                        mid=App.Vector((x+sx[j])/2+(sy[j]-y)*b/2,0,(y+sy[j])/2-(sx[j]-x)*b/2)
+                        sedges.append(Part.Arc(va,mid,vb).toShape())
+                    else:sedges.append(Part.makeLine(va,vb))
+                inner=Part.Face(Part.Wire(sedges));assert inner.isValid() and abs(inner.Area-abs(slot_area))<.001
+                assert abs(face.common(inner).Area-inner.Area)<.001
+                face=face.cut(inner);area-=abs(slot_area)
+
             for circle in circles:
                 values={c:float(v) for c,v in circle if c in (10,20,40)};assert values[40]>0
                 area-=math.pi*values[40]**2
@@ -106,9 +122,9 @@ if len(sys.argv)>1:
                 assert ref.isValid() and len(ref.Solids)==1
                 assert solid.cut(ref).Volume+ref.cut(solid).Volume<.01,row['id']
             flat.append(row['id'])
-        assert len(flat)==(4 if manifest['revision']=='S' else 3)
+        assert len(flat)==(4 if manifest['revision'] in ('S','S1') else 3)
         printed=[]
-        if manifest['revision']=='S':
+        if manifest['revision'] in ('S','S1'):
             for ident,name in [('S05_shell','S_printed_shell'),('S06_lid','S_printed_lid')]:
                 step=Part.read(str(rev/'print'/(ident+'.step')))
                 sh=byname[name].Shape.copy();sh.Placement=nominal.inverse().multiply(sh.Placement)

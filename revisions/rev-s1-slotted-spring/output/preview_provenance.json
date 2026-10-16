@@ -1,0 +1,10 @@
+{
+  "native_sha256": "ce977b6e3023adc5a27a7de9fa0727e3467c3ae0a5fd59e579bea64ced73ea71",
+  "image": "s1_slot_detail.png",
+  "actual_generated_meshes": true,
+  "old_revision": "rev-s-hybrid",
+  "new_revision": "rev-s1-slotted-spring",
+  "view": "Actual front jaw meshes, fasteners hidden for slot inspection; no image generation",
+  "assembly_review": "Covers off, nominal crank18degrees, release1.1degrees",
+  "physical_validation": false
+}

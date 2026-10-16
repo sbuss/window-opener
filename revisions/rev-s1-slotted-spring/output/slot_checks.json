@@ -1,0 +1,23 @@
+{
+  "native_sha256": "ce977b6e3023adc5a27a7de9fa0727e3467c3ae0a5fd59e579bea64ced73ea71",
+  "pass_all": true,
+  "slot_bolt_center_adjustment_mm": 6,
+  "settings_z_mm": [
+    -59,
+    -56,
+    -53
+  ],
+  "nominal_pairs_per_setting": [
+    3664,
+    3664,
+    3664
+  ],
+  "release_poses_per_setting": 13,
+  "site_poses_per_setting": 36,
+  "washer_OD_mm": 10,
+  "washer_rear_edge_margin_mm": 1.0,
+  "washer_slot_side_overlap_mm": 2.25,
+  "lower_nut_thread_projection_mm": 4.099999999999994,
+  "physical_validation": false,
+  "scope": "Exact solids at middle and both endpoints with sampled release/site motion;not continuous-contact wear or physical grip proof."
+}

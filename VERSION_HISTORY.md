@@ -1,5 +1,50 @@
 # Model milestones
 
+## Rev S1 slotted spring mount — 2026-10-15
+
+Branch: `codex/slotted-spring-rev-s1`; milestone: `rev-s1-slotted-spring`.
+Preserves Rev S native SHA256
+`dd35c6aa6b8cbef645ecbe080eeae3504dbdda28391f2aeeff5755238a666044`
+and all previous milestone files/tags. New files are under
+`revisions/rev-s1-slotted-spring/`; native SHA256
+`ce977b6e3023adc5a27a7de9fa0727e3467c3ae0a5fd59e579bea64ced73ea71`.
+
+Replaces the front jaw's round draw-bolt hole with a 5.5 × 11.5mm capsule
+slot: 6mm bolt-center adjustment along the tube, Z=-59 to -53mm, X=-18mm.
+Matching clearance slots are 8.5 × 14.5mm in the metal spring shelf and
+9.5 × 15.5mm in the printed lid. Two purchased M5 5.3×10×1mm washers and
+one M5 thin jam nut lock the selected position to the jaw. The existing
+lower nut still independently sets spring preload. The stock M5×70 bolt
+moves upward 1mm for the top washer, retaining about 4.1mm projection below
+the lower nut. Washers stay within the front plate at both endpoints, with
+1mm nominal rear-edge margin. Adjust only while supported/unloaded.
+
+Delivered: native FreeCAD, assembly and individual sheet/print STEP,
+matching DXF and STL exports, updated SendCutSend/ASA ZIPs, 82-row linked
+BOM, assembly notes, reproducible source/checkers and interactive S/S1
+comparison plus actual-mesh close-up of the original and slotted jaw.
+
+Verified: 113 valid native components, 483 matching assembly STEP solids,
+four sheet STEP pairs/four independently reconstructed DXFs, matching base
+flat reference, two printed STEP pairs/four closed STL meshes. At each of
+Z=-59,-56,-53: 3,664 nominal changed-part pair checks, 13 release poses and
+36 site/linkage poses pass without checked unintended overlap. 773 stock
+bore witnesses and 60 mounting core witnesses pass per setting. Bend-tool,
+print-volume and 5,760 correlated static cases pass their stated screens;
+the front plate gross K2 comparison uses a reduced 19mm net effective width
+and yields 170.3MPa against the stated 200MPa comparison. Temperature
+sensitivity remains 20/50/65.56/70°C; no new material temperature rating is
+claimed. 64 local links, six JavaScript blocks and both ZIPs pass delivery
+verification. Browser close-up and uncovered maximum-release assembly were
+visually inspected.
+
+Physical status: digital prototype, not a proven mechanism. Existing
+photo-derived site dimensions, clamp condition/grip, actual stock tolerances,
+washer/nut receipt dimensions, supplier bend sequence, print fit/hot creep,
+traction and operating/hot commissioning remain unmeasured or unperformed
+as recorded in Rev S. Slot locking friction, wear and fatigue have not been
+physically tested. No supplier upload, order, remote push or price claim.
+
 ## Rev S metal base and printed ASA enclosure — 2026-10-15
 
 Branch: `codex/asa-shell-rev-s`; milestone: `rev-s-hybrid-asa`. Preserves R2
