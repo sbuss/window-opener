@@ -1,0 +1,57 @@
+{
+  "native_sha256": "dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274",
+  "source_date": "2026-10-16",
+  "bend_angle_tolerance_deg": 1,
+  "published_bend_to_edge_tolerance_mm": 0.38099999999999995,
+  "bend_center_yz_mm": [
+    -110.06620252129866,
+    -48.799800000000005
+  ],
+  "shaft_height_above_bend_center_mm": 20.650000000000006,
+  "station_z_mm": {
+    "coupler_front": -43.85,
+    "coupler_rear": -68.85,
+    "motor_clamp_center": -87.85
+  },
+  "angle_only_scenarios": [
+    {
+      "bend_angle_error_deg": -1,
+      "shaft_line_delta_y_mm": {
+        "coupler_front": -0.08325350627499652,
+        "coupler_rear": 0.353123116930443,
+        "motor_clamp_center": 0.6847693505665771
+      }
+    },
+    {
+      "bend_angle_error_deg": 0,
+      "shaft_line_delta_y_mm": {
+        "coupler_front": 0.0,
+        "coupler_rear": 0.0,
+        "motor_clamp_center": 0.0
+      }
+    },
+    {
+      "bend_angle_error_deg": 1,
+      "shaft_line_delta_y_mm": {
+        "coupler_front": 0.0895446544883864,
+        "coupler_rear": -0.3468319687170531,
+        "motor_clamp_center": -0.6784782023531872
+      }
+    }
+  ],
+  "angular_line_height_change_across_25mm_coupler_mm": 0.43637662320543963,
+  "coupling_numeric_misalignment_rating_found": false,
+  "production_alignment_verified": false,
+  "fabrication_hold": true,
+  "limitations": [
+    "Angle-only screen; bend location, material thickness, flatness, purchased mount height and screw/countersink tolerances not combined.",
+    "Published bend-to-edge tolerance is not a supplier-specific hole-to-floor tolerance allocation.",
+    "Countersunk cartridge screws self-center. Round motor floor holes do not provide height/pitch adjustment.",
+    "Nominal collision/load/export passes do not establish production alignment.",
+    "Unknown coupling rating prevents accepting this error; this does not prove the mechanism must bind."
+  ],
+  "sources": [
+    "https://sendcutsend.com/services/cnc-bending/",
+    "https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/"
+  ]
+}

@@ -10,10 +10,12 @@
   "countersunk_screws": 6,
   "spring_adjuster_bolts": 1,
   "OEM_wheel_screws": 4,
-  "local_links": 48,
+  "local_links": 53,
   "JavaScript_blocks": 4,
   "packages_match": true,
   "S2_native_preserved": true,
   "physical_validation": false,
-  "supplier_preflight_accepted": false
+  "supplier_preflight_accepted": false,
+  "production_alignment_verified": false,
+  "fabrication_hold": true
 }

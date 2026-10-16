@@ -1,5 +1,7 @@
 # Rev T sheet-metal quote files
 
+**Fabrication hold:** the new front bearing flange is not verified across bend tolerances. [Alignment audit](../BEND_ALIGNMENT_AUDIT.md). Do not order the T base as drawn.
+
 Keep S2 unchanged. Upload these four individual parts together:
 
 |File|Qty|Material|Operations|

@@ -1,5 +1,20 @@
 # Model milestones
 
+## Rev T bend-alignment status correction — 2026-10-16
+
+Documentation/audit only; native/source geometry and manufacturing profiles
+unchanged at SHA256 `dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274`.
+New front face-mount depends on formed-flange angle relative to floor-mounted
+motor. Published ±1° bends create up to0.353mm angle-only shaft-line offset at
+the coupling rear;coupling numerical misalignment limits are unpublished.
+Countersunk bearing screws and round motor floor holes provide no controlled
+height/pitch adjustment. Previous nominal/load/export checks did not establish
+this production alignment. T base is held before fabrication;upload guide,
+packaged guide and purchasing pointer now state that hold. Recommended next
+geometry correction uses a stock floor bearing clamp on the motor's floor
+datum. That correction is not yet implemented. Added reproducible calculation,
+linked audit and numeric report;no new physical measurement or supplier approval.
+
 ## Rev T standardized hardware and direct bearing flange — 2026-10-16
 
 Branch: `codex/standard-hardware-rev-t`. Preserves S2 native/source/exports,

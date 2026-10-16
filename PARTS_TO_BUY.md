@@ -1,5 +1,7 @@
 # Transom opener purchasing list
 
+**Rev T base fabrication is on hold:** its new bent bearing mount needs an alignment correction. [Audit](revisions/rev-t-standardized/BEND_ALIGNMENT_AUDIT.md).
+
 **Current simplified mechanical revision: [Rev T buying list](revisions/rev-t-standardized/PARTS_LIST.md).**
 23 stock purchase lines instead of32;56 required pieces instead of65,excluding
 pack spares and factory internals. Ordinary assembly uses M4×20;the spring
