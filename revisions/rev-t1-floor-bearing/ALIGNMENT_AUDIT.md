@@ -1,0 +1,40 @@
+# T1 bearing alignment and base mounting
+
+The front bearing wall/bend and countersinks are removed. Stock
+[goBILDA1400-0032-0032](https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/)
+clamps the existing dual-bearing cartridge and bolts to the base through two
+stock3mm spacers. Motor and bearing are referenced to the same flat sheet.
+The T bend-correction procedure is superseded;T is preserved unchanged.
+
+The [current-native seat/axis check](output/mount_alignment_checks.json)
+independently reads the purchased CAD faces. Both motor feet touch the top of
+their10mm spacers;both bearing feet touch the top of their3mm spacers within
+0.000007mm CAD import precision. Metal floor exists directly below all four
+spacers. Shaft center heights are17+10=24+3=27mm above the floor. Native
+shaft-axis offset is0.000011mm and axes are parallel,within supplier STEP
+roundoff. This is nominal geometry,not a manufacturing tolerance claim.
+
+Two M4×14 bearing screws give5.2502mm nominal thread insertion through the
+4.7498mm base,1mm washers and3mm spacers. The receipt budget is4.7232–5.7772mm,
+leaving0.7228mm minimum reserve against a6.5mm usable-thread acceptance depth.
+Both purchased mount thread cores pass native witness checks including0.5mm
+beyond nominal screw tips.20mm screws must not replace the two bearing screws.
+
+Front floor/rails stop atZ=-18 behind the tire. Clamp bolt row isZ=-29.7;
+32mm transverse pattern.12mm OD washers remain supported. The same metal
+base carries bearing/motor/spring/hinge forces;ASA covers carry no drive load.
+Load and moment demands are in [the static screen](output/load_checks.json).
+Component clamp grip,thread strength and physical wear are not certified by
+that calculation. Manufacturer internal clamp screws remain included stock
+parts,not additional custom mount hardware.
+
+Purchased center-height/parallelism tolerances are not published in the
+checked product information. Dry-fit real parts before tightening the coupling;
+use the floor-hole clearance for position and a metal shim if height needs
+correction,then recheck screw engagement. Retain specified shaft grips/end gap
+and0.10–0.30mm cold endplay. Confirm the tire-disengaged drive operates in both
+directions without new binding,then test contact load and warm operation.
+No tighter SendCutSend bend tolerance or precision sheet-metal bearing bore is
+required by this mounting arrangement. Sheet flatness and real purchased fit
+still need normal assembly checks. Supplier bend sequence/access and the
+existing site/thermal/traction checks remain separate requirements.

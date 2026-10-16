@@ -12,7 +12,7 @@ if len(sys.argv)>1:
     import hashlib,math
     rev=(root/sys.argv[2]).resolve()
     manifest=json.loads((rev/'machining/manifest.json').read_text())
-    if manifest.get('revision') in ('R1','R2','S','S1','S2','T'):
+    if manifest.get('revision') in ('R1','R2','S','S1','S2','T','T1'):
         native_path=rev/manifest['native_file'];d=App.openDocument(str(native_path))
         native=[o for o in d.Objects if 'Role' in o.PropertiesList]
         assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)
@@ -47,7 +47,7 @@ if len(sys.argv)>1:
             assert max(abs(a-b) for a,b in zip(bounds(local),bounds(q)))<.0001
             pairs.append(row['id'])
         expected={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper'}
-        if manifest['revision'] in ('S','S1','S2','T'):expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
+        if manifest['revision'] in ('S','S1','S2','T','T1'):expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
         if manifest['revision']=='R1':expected.add('R06_axle')
         assert set(pairs)==expected
         # Flat DXFs have no bend lines or dimensions that could be cut by mistake.
@@ -122,9 +122,9 @@ if len(sys.argv)>1:
                 assert ref.isValid() and len(ref.Solids)==1
                 assert solid.cut(ref).Volume+ref.cut(solid).Volume<.01,row['id']
             flat.append(row['id'])
-        assert len(flat)==(4 if manifest['revision'] in ('S','S1','S2','T') else 3)
+        assert len(flat)==(4 if manifest['revision'] in ('S','S1','S2','T','T1') else 3)
         printed=[]
-        if manifest['revision'] in ('S','S1','S2','T'):
+        if manifest['revision'] in ('S','S1','S2','T','T1'):
             for ident,name in [('S05_shell','S_printed_shell'),('S06_lid','S_printed_lid')]:
                 step=Part.read(str(rev/'print'/(ident+'.step')))
                 sh=byname[name].Shape.copy();sh.Placement=nominal.inverse().multiply(sh.Placement)

@@ -1,0 +1,293 @@
+{
+  "revision": "T1",
+  "native_file": "cad/transom_hybrid_rev_t1.FCStd",
+  "assembly_step": "cad/transom_hybrid_rev_t1.step",
+  "parts": [
+    {
+      "id": "S01_base",
+      "name": "S_metal_base",
+      "material": "5052-H32",
+      "thickness_mm": 4.7498,
+      "quantity": 1,
+      "process": "Laser cutting + four bends",
+      "quote_step": "S01_base.step",
+      "finished_reference": "S01_base_finished_reference.step",
+      "volume_mm3": 111401.5620600158,
+      "mass_g": 300.78421756204267,
+      "dimensions_mm": [
+        76.0,
+        64.66600252129867,
+        147.5
+      ],
+      "flat_dxf": "S01_base_0p187_5052.dxf",
+      "flat_outline_mm": [
+        [
+          -28.900199999999998,
+          -221.14917560544075
+        ],
+        [
+          24.900199999999998,
+          -221.14917560544075
+        ],
+        [
+          24.900199999999998,
+          -148.4002
+        ],
+        [
+          66.14917560544072,
+          -148.4002
+        ],
+        [
+          66.14917560544072,
+          -18
+        ],
+        [
+          24.900199999999998,
+          -18
+        ],
+        [
+          -28.900199999999998,
+          -18
+        ],
+        [
+          -70.14917560544072,
+          -18
+        ],
+        [
+          -70.14917560544072,
+          -36
+        ],
+        [
+          -118.88214868958279,
+          -36
+        ],
+        [
+          -118.88214868958279,
+          -78
+        ],
+        [
+          -70.14917560544072,
+          -78
+        ],
+        [
+          -70.14917560544072,
+          -148.4002
+        ],
+        [
+          -28.900199999999998,
+          -148.4002
+        ]
+      ],
+      "flat_holes_mm": [
+        [
+          -16,
+          -85.85,
+          2.4
+        ],
+        [
+          16,
+          -85.85,
+          2.4
+        ],
+        [
+          -16,
+          -29.7,
+          2.4
+        ],
+        [
+          16,
+          -29.7,
+          2.4
+        ],
+        [
+          0,
+          -120,
+          2.4
+        ],
+        [
+          0,
+          -65,
+          2.4
+        ],
+        [
+          -9,
+          -216.14917560544075,
+          2.4
+        ],
+        [
+          9,
+          -216.14917560544075,
+          2.4
+        ],
+        [
+          -16,
+          -183.64917560544075,
+          8.25
+        ]
+      ],
+      "flat_slots": [
+        {
+          "center_mm": [
+            -105.88214868958279,
+            -56
+          ],
+          "width_mm": 8.5,
+          "travel_mm": 6
+        }
+      ],
+      "bend": {
+        "inside_radius_mm": 6.35,
+        "K_factor": 0.43,
+        "rotation_deg": 90,
+        "count": 4,
+        "neutral_allowance_mm": 13.182773084142063
+      },
+      "flat_reference": "S01_base_flat_reference.step",
+      "flat_hole_count": 9,
+      "flat_slot_count": 1,
+      "flat_bounds_mm": [
+        185.03132429502352,
+        203.14917560544075
+      ]
+    },
+    {
+      "id": "S02_rear_hanger",
+      "name": "Rear_bent_hanger",
+      "material": "304 stainless",
+      "thickness_mm": 3.175,
+      "quantity": 1,
+      "process": "Laser cutting + one bend",
+      "quote_step": "S02_rear_hanger.step",
+      "finished_reference": "S02_rear_hanger_finished_reference.step",
+      "volume_mm3": 11441.518372933067,
+      "mass_g": 90.38799514617124,
+      "dimensions_mm": [
+        66.0,
+        34.89575822463269,
+        30.158843627946112
+      ],
+      "flat_dxf": "S02_hanger_0p125_304.dxf",
+      "flat_outline_mm": [
+        [
+          0,
+          0
+        ],
+        [
+          13,
+          0
+        ],
+        [
+          13,
+          5
+        ],
+        [
+          53,
+          5
+        ],
+        [
+          53,
+          0
+        ],
+        [
+          66,
+          0
+        ],
+        [
+          66,
+          58.89939983078076
+        ],
+        [
+          0,
+          58.89939983078076
+        ]
+      ],
+      "flat_holes_mm": [
+        [
+          15.537500000000001,
+          11.5,
+          3.75
+        ],
+        [
+          50.4625,
+          11.5,
+          3.75
+        ],
+        [
+          24,
+          53.837414198945524,
+          2.4
+        ],
+        [
+          42,
+          53.837414198945524,
+          2.4
+        ]
+      ],
+      "bend": {
+        "inside_radius_mm": 3.8099999999999996,
+        "K_factor": 0.38,
+        "rotation_deg": 93,
+        "count": 1,
+        "neutral_allowance_mm": 8.142563099145486,
+        "bend_center_from_front_mm": 27.24512517751887
+      },
+      "flat_hole_count": 4,
+      "flat_slot_count": 0,
+      "flat_bounds_mm": [
+        66,
+        58.89939983078076
+      ]
+    },
+    {
+      "id": "S03_front_plate",
+      "name": "Front_capture_plate",
+      "material": "6061-T6",
+      "thickness_mm": 3.175,
+      "quantity": 1,
+      "process": "Flat laser cutting",
+      "quote_step": "S03_front_plate.step",
+      "finished_reference": "S03_front_plate_finished_reference.step",
+      "volume_mm3": 9110.106532322825,
+      "mass_g": 24.597287637271627,
+      "dimensions_mm": [
+        66.0,
+        3.1750000000000114,
+        45.0
+      ],
+      "flat_dxf": "S03_front_plate_0p125_6061.dxf",
+      "flat_hole_count": 2,
+      "flat_slot_count": 1,
+      "flat_bounds_mm": [
+        66,
+        45
+      ]
+    },
+    {
+      "id": "S04_keeper",
+      "name": "Front_capture_keeper",
+      "material": "6061-T6",
+      "thickness_mm": 3.175,
+      "quantity": 1,
+      "process": "Flat laser cutting",
+      "quote_step": "S04_keeper.step",
+      "finished_reference": "S04_keeper_finished_reference.step",
+      "volume_mm3": 3785.7913338028893,
+      "mass_g": 10.221636601267802,
+      "dimensions_mm": [
+        56.0,
+        3.1750000000000114,
+        21.999999999999996
+      ],
+      "flat_dxf": "S04_keeper_0p125_6061.dxf",
+      "flat_hole_count": 2,
+      "flat_slot_count": 0,
+      "flat_bounds_mm": [
+        56,
+        22
+      ]
+    }
+  ],
+  "units": "mm",
+  "manufacturing_release": false,
+  "supplier_bending_rules_checked": "2026-10-16"
+}

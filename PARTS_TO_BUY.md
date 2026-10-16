@@ -1,15 +1,18 @@
 # Transom opener purchasing list
 
-**Rev T bearing alignment is fitted during assembly:** keep the integral flange; a small manual bend correction is accepted if needed. [Procedure](revisions/rev-t-standardized/BEND_ALIGNMENT_AUDIT.md). Supplier preflight is still required.
+**Current mechanical revision: [Rev T1 buying list](revisions/rev-t1-floor-bearing/PARTS_LIST.md).**
+Stock bearing clamp bolts to the flat base;front bearing bend and countersinks
+removed.26 stock purchase lines,61 required pieces excluding pack spares and
+factory internals. Listed stock subtotal**$147.74 before shipping/tax/custom
+fabrication**. Same vendor baskets;no additional shipping vendor introduced.
 
-**Current simplified mechanical revision: [Rev T buying list](revisions/rev-t-standardized/PARTS_LIST.md).**
-23 stock purchase lines instead of32;56 required pieces instead of65,excluding
-pack spares and factory internals. Ordinary assembly uses M4×20;the spring
-adjuster uses M5×70. Countersunk M4×20 heads at hinge/bearing and the four OEM
-wheel screws are explicit exceptions. Listed stock subtotal$137.28 before
-delivery/tax;new sheet-metal/bend/countersink quote remains required.
-[Compare preserved S2 and T](http://127.0.0.1:8781/output/comparison.html) ·
-[Rev T manufacturing files](revisions/rev-t-standardized/sendcutsend/UPLOAD_GUIDE.md).
+Eight ordinary M4×20 screws,two M4×14 bearing screws,four countersunk M4×20
+hinge screws,one M5×70 spring adjuster and four OEM wheel screws. The14mm
+bearing screws are a necessary length exception to avoid blind-hole bottoming.
+[Compare preserved T and new T1](http://127.0.0.1:8782/output/comparison.html) ·
+[Rev T1 manufacturing files](revisions/rev-t1-floor-bearing/sendcutsend/UPLOAD_GUIDE.md) ·
+[Mount alignment check](revisions/rev-t1-floor-bearing/ALIGNMENT_AUDIT.md).
+T and S2 remain preserved. Use current T1 files together;do not mix revisions.
 
 **Start here for the user's selected manual-first build:**
 [Manual M1 electrical buying list](controls/manual-m1/PARTS.md) — **$105.18**
@@ -20,7 +23,7 @@ wall box is already owned. [Wiring and build guide](controls/manual-m1/README.md
 
 Do not buy the deferred smart-controller electronics below for M1. The manual
 list replaces that electrical basket; it does not add to it. Mechanical
-purchases remain in the S2 list. Normal endpoints stop automatically; release
+purchases use the T1 list above. Normal endpoints stop automatically; release
 the switch on a mid-travel jam. Automated protection/smart control comes later.
 
 Previous complete purchasing reconciliation: **Rev S2 rear entry**, preserved unchanged below.

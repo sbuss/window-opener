@@ -1,5 +1,56 @@
 # Model milestones
 
+## Rev T1 stock bearing on flat base — 2026-10-16
+
+Branch:`codex/floor-bearing-rev-t1`. User directs removal of T's front bearing
+bend and restoration of stock base mounting. Preserves T native SHA256
+`dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274`
+and S2 native/tags unchanged. New self-contained candidate at
+`revisions/rev-t1-floor-bearing/`,including native/source,assembly STEP,four
+sheet STEP/DXFs,two ASA parts,matching ZIPs,BOM and T/T1 interactive review.
+
+Purchased1400-0032-0032 clamp,two3mm spacers and two M4×14 floor screws replace
+the face-mounted cartridge attachment. Bearing24+3mm and motor17+10mm height
+stacks both reference the same flat floor. No front bend sets the bearing axis;
+T's bend-fitting procedure is superseded for T1. Front wall/shaft hole and both
+countersinks are removed. S01 has four bends;floor/low rails end atZ=-18 behind
+the tire. Smaller30mm stock hinge,common nuts/two washer sizes,two-screw lid
+and metal shell limiters remain. Motor/coupling return2mm forward,rear axle
+spacer6→4mm;coupling grips12.5mm motor/11mm axle with1.5mm end gap.60mm axle
+and0.15mm nominal rear inner-race clearance remain. No custom-machined parts.
+
+Hardware:8 M4×20 socket,2 M4×14 socket,4 M4×20 countersunk hinge,1 M5×70 spring,
+4 OEM6-32 wheel screws. The shorter bearing screws prevent blind-hole bottoming
+without adding under-head spacer towers.26 stock purchase rows/61 required
+pieces versus T23/56 and S232/65,excluding consumable/pack/factory internals.
+Stock subtotal$147.74 versus T$137.28;additional parts join existing vendor
+baskets. Custom metal425.99g versus T400.28g and S2495.42g. No delivered or
+fabrication-cost saving is asserted;sheet/print work remains unquoted.
+
+Current native SHA256
+`396afd18238a0f63dcff1891b5c5c7d90be2ad7cd5b32a99b5a519e5155d8dc7`:
+109 valid native features;matching assembly solids and four independently
+reconstructed DXFs/STEP profiles,two closed print pairs.3,463 nominal changed
+part pairs,13 release and36 site poses pass;both slot ends each add4 release
+and12 site poses,also passing. Stock shaft bores and both mount thread-core
+witnesses pass. Actual stock foot faces meet spacer tops within0.000007mm CAD
+roundoff;shaft axes parallel with0.000011mm offset. These are nominal CAD
+checks,not manufactured tolerance guarantees.5,760 correlated static cases,
+gross base/spring-seat screens,screw insertion budgets and heat-expansion
+screens pass within stated assumptions. UI controls/rendering,package byte
+matching,BOM quantities and local links checked. Root export verifier recognizes
+T1. Current-model SHA links all numerical reports to this native file.
+
+Unresolved physical/supplier checks remain:existing yoke/tube/pulley/site motion,
+obtainable conduit/fitting stack,bend sequence/tool access and quote acceptance,
+purchased mounting-height/flatness/thread/grip,stock clamp rocking/cartridge grip,
+hinge combined wrench/hot life,print fit/creep,traction and motor/tire hot duty.
+Mounts may need ordinary assembly adjustment/shims;no precision sheet bore or
+tighter bend-angle tolerance is requested. No physical hot/load test,supplier
+acceptance,order,upload,push or remote repository is claimed. Manual M1 controls
+remain attended hold-to-run with endpoint limits;automatic jam/thermal cutoffs
+and smart-home control are deferred.
+
 ## Rev T manual fitting accepted — 2026-10-16
 
 User accepts a small manual bend correction if needed. Retain the integral
