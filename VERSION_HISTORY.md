@@ -1,5 +1,61 @@
 # Model milestones
 
+## Rev T3 two top enclosure screws — 2026-10-16
+
+Branch:`codex/top-cover-rev-t3`;milestone tag:`rev-t3-top-cover`.
+User requests two top screws through the printed enclosure into the metal body,
+with a solid bottom and no underside cover fasteners. Complete matched revision
+under`revisions/rev-t3-top-cover/`;T2 and earlier milestones remain unchanged.
+
+Two M4×12 DIN7991 screws and WFNSH4SS washers pass through stock5mm sleeves
+into two M4×0.7 tapped5052 return ledges. No enclosure captive nuts,lower
+retaining arms or underside fixings. Both printed parts become lateral
+clamshell halves;local top half-laps cross both fixing points and a14mm-wide
+bottom half-lap preserves a solid3mm bottom with an overlapping seam. The split
+passes through the spring,wheel,hinge and conduit openings so the halves can
+separate sideways without disturbing the drivetrain or suspension. The first
+uncommitted lower-ear candidate failed removal and was replaced before release.
+
+Top screws X=-19,Z=-142/-73.5;rear return Z=-147..-117,front -79..-36. Both
+ledge undersidesY=-64. Screw/washer/5mm sleeve close in metal;4.5mm nominal
+thread engagement and1.3mm printed-tab float. SCS lists M4×0.7 sheet tapping
+with3.41mm prep holes;checkout tapping/bend sequence remains supplier preflight.
+Rear hanger obstructs a long straight driver;an18mm-short-leg/50mm-arm2.5mm
+hex L-key approach with2mm envelope radius is checked. Four floor drive
+countersinks and common motor/bearing floor datum remain unchanged.
+
+53 required stock pieces versus T2's61;27 purchase lines versus26. Listed
+stock$149.65 versus$149.39,excluding shipping/tax/custom fabrication. New5mm
+spacer pack joins existing goBILDA basket;existing12mm screw size is reused.
+Five base bends instead of four,plus two taps and four retained countersinks,
+are unquoted. Four custom sheet pieces total449.43g;two ASA parts207.36g
+nominal solid-model mass. Footprint86.5×204.5mm unchanged;solid floor adds
+1.75mm depth. No overall fabrication-cost saving is claimed.
+
+Final nativeSHA256:`732438a3610ab24b79250b49ea6c21f2f6fc63083b58b1dde10045dcacfe3bbd`.
+101 valid native features/471 matching assembly solids;four individual
+quote/finished/flatSTEP and closed DXF reconstructions,two closed print pairs
+and print orientation/build bounds pass root export verification.2,846 nominal
+pair checks,13 release/36 site poses and both spring-slot ends pass without
+unclassified collisions. Both printed halves pass sampled0–100mm lateral
+removal with top screws/washers/sleeves removed;84 bottom material witnesses,
+lap capture,metal seats,short L-key access and conservative printed float
+budget pass. Five catalog washer seat checks,four recessed floor heads,
+purchased mount/thread witnesses and nominal shaft axes pass.5,760 static
+load cases and dimensional heat/fastener screens pass. Browser covers/site/
+motion controls rendered and inspected;BOM arithmetic/quantities,49 local
+links and matching package bytes checked. Sources,exports,BOM,review,checks
+and print/fabrication instructions saved together. No purchase,upload or push.
+
+Still physical:existing tube/yoke/pulley/structure dimensions and motion,
+conduit system sourcing,actual purchased grip/thread/height/washer fit,
+calibrated print lap/shrinkage/service clearance,real mass/CG/traction and
+motor/tire/bearing hot duty. Supplier bend/tap/countersink acceptance and price
+are not established by CAD.150°F remains a design target,not a tested device
+rating. Low-load tapped cover threads require gentle seating/inspection.
+Manual M1 remains attended hold-to-run with normal endpoint limits;automatic
+jam/thermal protection and smart controls remain deferred.
+
 ## Rev T2 countersunk assembly hardware — 2026-10-16
 
 Branch:`codex/countersunk-rev-t2`. User requests countersunk screws. Preserves

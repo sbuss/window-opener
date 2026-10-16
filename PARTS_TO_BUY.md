@@ -1,22 +1,24 @@
 # Transom opener purchasing list
 
-**Current mechanical revision: [Rev T2 buying list](revisions/rev-t2-countersunk/PARTS_LIST.md).**
-All added metric screws use countersunk socket heads:12 M4×20,2 M4×12 bearing
-and1 M5×70 spring adjuster. Factory wheel and clamp/set fasteners retain their
-specified head styles. Four motor/bearing heads recess into the base;stock
-finishing washers seat the other new heads with small raised metal rims.
+**Current mechanical revision:[Rev T3 buying list](revisions/rev-t3-top-cover/PARTS_LIST.md).**
+Two top M4×12 screws replace four shell/lid screws. Printed clamshell halves
+have top half-laps and an overlapping solid bottom. Stock5mm sleeves carry
+preload into two M4×0.7 tapped metal returns;no underside enclosure fixings.
+All added metric screws remain countersunk:8M4×20,4M4×12 and1M5×70.
+Factory wheel/clamp/set fasteners retain their specified styles.
 
-26 stock purchase lines/61 required pieces,unchanged fromT1. Listed stock
-subtotal**$149.39 before shipping/tax/custom fabrication**,$1.65 aboveT1.
-Same vendor baskets;new hardware joins the existing BelMetric order. Four
-base countersinking operations are additional,unquoted fabrication work.
-The stock bearing remains bolted to the flat base. Guard width86.5mm.
+27 stock purchase lines/53 required pieces versus T2's26/61. Listed stock
+subtotal**$149.65 before shipping/tax/custom fabrication**,up$0.26. New5mm
+sleeves join goBILDA;existing BelMetric12mm screws serve the top fixings.
+Same vendor baskets. Fifth return bend and two taps are unquoted fabrication
+work. Stock motor/bearing mounts remain on the common floor. Guard86.5mm wide.
 
-[Compare preserved T1 and new T2](http://127.0.0.1:8783/output/comparison.html) ·
-[Rev T2 manufacturing files](revisions/rev-t2-countersunk/sendcutsend/UPLOAD_GUIDE.md) ·
-[Assembly/head seating](revisions/rev-t2-countersunk/MANUFACTURING.md).
-Previous T1,T and S2 remain preserved. Use current T2 files together;the base,
-screw stacks and shell nut pockets differ. Supplier preview/preflight required.
+[Compare preserved T2 and new T3](http://127.0.0.1:8784/output/comparison.html) ·
+[Current fabrication guide](revisions/rev-t3-top-cover/sendcutsend/UPLOAD_GUIDE.md) ·
+[Assembly and service](revisions/rev-t3-top-cover/MANUFACTURING.md).
+Previous milestones remain preserved. Use matched T3 cut/print files;verify
+supplier bend/tapping/countersink preview before ordering. Physical print,
+site,conduit and hot-duty qualification remain commissioning work.
 
 **Start here for the user's selected manual-first build:**
 [Manual M1 electrical buying list](controls/manual-m1/PARTS.md) — **$105.18**
@@ -27,7 +29,7 @@ wall box is already owned. [Wiring and build guide](controls/manual-m1/README.md
 
 Do not buy the deferred smart-controller electronics below for M1. The manual
 list replaces that electrical basket; it does not add to it. Mechanical
-purchases use the T2 list above. Normal endpoints stop automatically; release
+purchases use the T3 list above. Normal endpoints stop automatically; release
 the switch on a mid-travel jam. Automated protection/smart control comes later.
 
 Previous complete purchasing reconciliation: **Rev S2 rear entry**, preserved unchanged below.

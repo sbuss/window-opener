@@ -1,0 +1,156 @@
+{
+  "native_sha256": "732438a3610ab24b79250b49ea6c21f2f6fc63083b58b1dde10045dcacfe3bbd",
+  "checks": {
+    "two_top_fixings": true,
+    "solid_bottom_with_overlapping_seam": true,
+    "nominal_tool_access": true,
+    "lateral_service_clear": true,
+    "no_preload_on_ASA": true,
+    "conservative_vertical_float_budget": true
+  },
+  "pass_all": true,
+  "top_joints": [
+    {
+      "x_mm": -19,
+      "z_mm": -142,
+      "upper_sleeve_mm": 5,
+      "screw_overall_length_mm": 12,
+      "nominal_metal_thread_engagement_mm": 4.5,
+      "thread": "M4x0.7 tapped5052",
+      "prep_hole_mm": 3.41,
+      "printed_lap_material_mm": 3.7,
+      "printed_lap_float_mm": 1.3,
+      "lid_bore_mm": 8,
+      "preload_through_plastic": false
+    },
+    {
+      "x_mm": -19,
+      "z_mm": -73.5,
+      "upper_sleeve_mm": 5,
+      "screw_overall_length_mm": 12,
+      "nominal_metal_thread_engagement_mm": 4.5,
+      "thread": "M4x0.7 tapped5052",
+      "prep_hole_mm": 3.41,
+      "printed_lap_material_mm": 3.7,
+      "printed_lap_float_mm": 1.3,
+      "lid_bore_mm": 8,
+      "preload_through_plastic": false
+    }
+  ],
+  "floor_witnesses": 84,
+  "remaining_float_budget_mm": 0.23800000000000002,
+  "tool_clearance_envelope_radius_mm": 2,
+  "tool_type": "2.5mm hex L-key,18mm short leg,50mm arm directed toward enclosure middle",
+  "tool_hits": [],
+  "service_samples": [
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": 0,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -0.5,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -1,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -2,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -4,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -8,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -16,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -32,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -64,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_left_half",
+      "translation_x_mm": -100,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 0,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 0.5,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 1,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 2,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 4,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 8,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 16,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 32,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 64,
+      "collisions": []
+    },
+    {
+      "part": "S_printed_right_half",
+      "translation_x_mm": 100,
+      "collisions": []
+    }
+  ],
+  "physical_validation": false,
+  "limitations": [
+    "Nominal CAD and sampled service path;actual printed fit/service access must be checked.",
+    "Support unit,remove two screws/finish washers and lift two loose sleeves before separating halves laterally.",
+    "0.2mm local print and0.1mm sleeve allowances are acceptance budgets,not manufacturer-certified tolerances.",
+    "A long straight screwdriver is obstructed at the rear;use the checked short-leg L-key approach.",
+    "Tapped5052 threads are low-cycle cover retention;hand-tighten metal stops,avoid high torque and inspect on service.",
+    "Solid bottom has an overlapping assembly seam;wheel/spring/hinge/conduit openings mean it is not sealed."
+  ]
+}
