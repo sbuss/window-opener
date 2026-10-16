@@ -1,0 +1,19 @@
+{
+  "native_sha256": "dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274",
+  "pass_all": true,
+  "stock_SKUs": 23,
+  "baseline_stock_SKUs": 32,
+  "required_pieces": 56,
+  "baseline_required_pieces": 65,
+  "stock_subtotal_usd": 137.28,
+  "main_socket_screws": 8,
+  "countersunk_screws": 6,
+  "spring_adjuster_bolts": 1,
+  "OEM_wheel_screws": 4,
+  "local_links": 48,
+  "JavaScript_blocks": 4,
+  "packages_match": true,
+  "S2_native_preserved": true,
+  "physical_validation": false,
+  "supplier_preflight_accepted": false
+}

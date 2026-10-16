@@ -1,5 +1,60 @@
 # Model milestones
 
+## Rev T standardized hardware and direct bearing flange — 2026-10-16
+
+Branch: `codex/standard-hardware-rev-t`. Preserves S2 native/source/exports,
+previous milestone tags and manual M1 controls. New complete candidate under
+`revisions/rev-t-standardized/` includes native FreeCAD, source, assembly STEP,
+four cut/formed STEP and DXF parts, both ASA STEP/STLs, quote/print ZIPs,
+priced mechanical BOM, assembly/printing instructions and synchronized S2/T
+interactive comparison. Root export verifier extended to recognize T.
+
+Replaces the separate bearing-cartridge clamp and two3mm floor spacers with
+an integral front flange. Adds a fifth90°base bend and two ordinary countersinks
+for factory M4 face threads. Floor ends behind the wheel. Cartridge,stock60mm
+axle and motor remain;motor/coupler shift2mm rear,stock rear spacer changes
+4→6mm,axle coupling grip11→9mm and shaft-end gap1.5→3.5mm. Stock30mm GN237
+hinge replaces50mm;its3mm pin remains factory-made. Matching rear sheets change
+with the hinge axis4mm lower and0.2mm rearward. Two diagonal lid screws replace
+four. Spring bottom washer,adjusting nut and stop are fixed to the draw-bolt
+in the release-motion metadata rather than incorrectly moving with the body.
+
+Purchased assembly hardware:8 M4×20 socket screws,6 M4×20 countersunk screws
+(hinge/bearing),one M5×70 draw-bolt and four retained OEM6-32 wheel screws.
+Twelve identical M4 plain nuts include two shell metal limiters;two identical
+M5 all-metal locknuts replace separate adjuster/jam variants. Two washer sizes
+remain. This is two main metric sizes plus head/OEM exceptions,not literally
+two total screw SKUs. Stock mechanical purchase variety32→23;required pieces
+65→56 excluding threadlocker,pack spares and factory internals. Stock outlay
+$154.98→$137.28 before delivery/tax. Custom sheet mass495.42→400.28g (~19%).
+Cover envelope remains204.5×86mm. Extra bend/countersink pricing is unquoted;
+no delivered/project-cost saving is certified. Hinge marketplace fulfillment
+still ships separately. No order,upload,push or remote repository created.
+
+Verified against final native SHA256
+`dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274`:
+104 valid native features,473 assembly solids,four independent DXF/profile
+reconstructions and both closed print meshes agree with STEP/native geometry.
+3,078 nominal changed-part pair checks,13 release samples and36 site/release
+poses pass. Both spring-slot extremes add four release and12 site poses each,
+also passing. Coupling bore-wall checks exclude identified supplier screw-tip
+solids as intentional clamping contacts.5,760 correlated static equilibrium
+cases,screw-stack/thermal-dimension screens and bend-tool clearance checks
+(including countersink majors) pass within stated assumptions. Browser covers,
+camera and site/motion controls checked;rendered comparison visually inspected.
+Current BOM quantities match native metadata,packages match their source files,
+and48 local document/review links resolve. S2 native hash unchanged.
+
+Unresolved physical/supplier items remain explicit:existing yoke/tube/pulley
+measurements and actual site motion,obtainable rear conduit/fitting stack,
+five-bend sequencing/countersink configuration and quote acceptance,purchased
+thread/head dimensions and9mm coupling torque grip,hinge combined wrench/hot
+life,print shrinkage/two-screw lid behavior,traction/grip,motor/tire duty and
+hot operation. Static gross-section screens are not FEA or fatigue approval.
+M1 remains attended hold-to-run with normal endpoints;no automatic jam/thermal
+cutoff. This is a checked digital design candidate,not a physically proven
+installation or supplier-approved fabrication release.
+
 ## S2 pre-order measurement worksheet — 2026-10-16
 
 Branch: `codex/manual-first`. Documentation only; no CAD/source/export changes.

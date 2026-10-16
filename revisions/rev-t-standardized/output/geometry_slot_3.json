@@ -1,0 +1,160 @@
+{
+  "slot_offset_mm": 3.0,
+  "native_sha256": "dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274",
+  "baseline_preserved": true,
+  "nominal_pairs": 3078,
+  "nominal_collisions": [],
+  "release_poses": [
+    {
+      "pitch_deg": -0.2,
+      "spring_length_mm": 22.891583412512844,
+      "spring_reference_N": 130.39698376666053,
+      "collisions": []
+    },
+    {
+      "pitch_deg": 0,
+      "spring_length_mm": 22.5,
+      "spring_reference_N": 135.44834818588498,
+      "collisions": []
+    },
+    {
+      "pitch_deg": 0.6,
+      "spring_length_mm": 21.324370809366172,
+      "spring_reference_N": 150.6137798002146,
+      "collisions": []
+    },
+    {
+      "pitch_deg": 1.1,
+      "spring_length_mm": 20.34353024091709,
+      "spring_reference_N": 163.2664688316558,
+      "collisions": []
+    }
+  ],
+  "site_poses": [
+    {
+      "crank_deg": -68,
+      "pitch_deg": -0.2,
+      "collisions": []
+    },
+    {
+      "crank_deg": -68,
+      "pitch_deg": 0,
+      "collisions": []
+    },
+    {
+      "crank_deg": -68,
+      "pitch_deg": 0.6,
+      "collisions": []
+    },
+    {
+      "crank_deg": -68,
+      "pitch_deg": 1.1,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": -0.2,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": 0,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": 0.6,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": 1.1,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": -0.2,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": 0,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": 0.6,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": 1.1,
+      "collisions": []
+    }
+  ],
+  "all_solids_valid": true,
+  "physical_validation": false,
+  "scope": "Sampled exact-solid geometry;upper washer/cover ground-end contact separately approximated;not strength,wear or measured site proof.",
+  "pass_all": true,
+  "stock_coaxial_fit_witnesses": [
+    {
+      "part": "Flexible_6_to_6_coupler",
+      "interior_witnesses": 113,
+      "z_span_mm": [
+        -52.8,
+        -43.89999991158982
+      ]
+    },
+    {
+      "part": "HD_Nub_0",
+      "interior_witnesses": 132,
+      "z_span_mm": [
+        -19.6500035201899,
+        -9.750003520189901
+      ]
+    },
+    {
+      "part": "Front_inner_race_spacer",
+      "interior_witnesses": 132,
+      "z_span_mm": [
+        -21.650000000000006,
+        -19.750000000000007
+      ]
+    },
+    {
+      "part": "Stock_bearing_cartridge",
+      "interior_witnesses": 264,
+      "z_span_mm": [
+        -37.91165254492964,
+        -21.532485878263
+      ]
+    },
+    {
+      "part": "Rear_inner_race_spacer",
+      "interior_witnesses": 132,
+      "z_span_mm": [
+        -43.80000000000001,
+        -37.900000000000006
+      ]
+    }
+  ],
+  "stock_mount_thread_core_checks": [
+    {
+      "part": "Motor_clamp_88",
+      "x_mm": -16,
+      "insertion_mm": 4.2501999999999995,
+      "tip_reserve_mm": 0.5,
+      "witnesses": 15,
+      "core_hits": []
+    },
+    {
+      "part": "Motor_clamp_88",
+      "x_mm": 16,
+      "insertion_mm": 4.2501999999999995,
+      "tip_reserve_mm": 0.5,
+      "witnesses": 15,
+      "core_hits": []
+    }
+  ],
+  "stock_fit_method": "Nominal supplier-compatible bore interfaces:3 axial stations per bore,including both bearing centres and\u00b11.5mm;3 radii,outer radius2.999mm;coupling manufacturer screw-tip solids excluded from bore-wall check as intentional clamping contact. Set-screw contact intentional. Not a manufactured tolerance or grip proof."
+}

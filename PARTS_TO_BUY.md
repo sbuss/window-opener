@@ -1,5 +1,14 @@
 # Transom opener purchasing list
 
+**Current simplified mechanical revision: [Rev T buying list](revisions/rev-t-standardized/PARTS_LIST.md).**
+23 stock purchase lines instead of32;56 required pieces instead of65,excluding
+pack spares and factory internals. Ordinary assembly uses M4×20;the spring
+adjuster uses M5×70. Countersunk M4×20 heads at hinge/bearing and the four OEM
+wheel screws are explicit exceptions. Listed stock subtotal$137.28 before
+delivery/tax;new sheet-metal/bend/countersink quote remains required.
+[Compare preserved S2 and T](http://127.0.0.1:8781/output/comparison.html) ·
+[Rev T manufacturing files](revisions/rev-t-standardized/sendcutsend/UPLOAD_GUIDE.md).
+
 **Start here for the user's selected manual-first build:**
 [Manual M1 electrical buying list](controls/manual-m1/PARTS.md) — **$105.18**
 including supply, hold-to-run switch, power end switches, box, short bench wire
@@ -12,7 +21,7 @@ list replaces that electrical basket; it does not add to it. Mechanical
 purchases remain in the S2 list. Normal endpoints stop automatically; release
 the switch on a mid-travel jam. Automated protection/smart control comes later.
 
-Current CAD basis: **Rev S2 rear entry**, preserved unchanged.
+Previous complete purchasing reconciliation: **Rev S2 rear entry**, preserved unchanged below.
 Delivery ZIP: **94131**. Price check: **16 October 2026**.
 
 - [Vendor-grouped buying list with prices and exact purchase links](procurement/2026-10-16/BUYING_LIST.md)

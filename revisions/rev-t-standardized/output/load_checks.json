@@ -1,0 +1,116 @@
+{
+  "native_sha256": "dae725f36e6ebe69c0c5f1e7c20b15b1f1c8bd0f4a864fe33ef62ba869082274",
+  "case_count": 5760,
+  "assumptions": {
+    "mass_kg": [
+      1.2,
+      1.6
+    ],
+    "CG_not_measured": true,
+    "radial_force_includes_53N_tangent_contingency": true,
+    "conduit_force_not_included": true
+  },
+  "operating_normal_range_N": [
+    63.21658999825444,
+    90.11412337365074
+  ],
+  "nominal_spring_N": 135.44834818588498,
+  "nominal_spring_length_mm": 22.5,
+  "max_radial_demand_N": 121.6482337164796,
+  "front_flange_conservative_K2_MPa": 69.53413364932668,
+  "bearing_M4_fastener_demand_per_bolt_N": 244.81707035441516,
+  "M4_nominal_stress_area_mm2": 8.78,
+  "fastener_nominal_tensile_demand_MPa": 27.88349320665321,
+  "stock_hinge_catalog": {
+    "radial_N": 1000,
+    "axial_N": 500,
+    "source": "JWWinco GN237 load-rating table;rating is not a combined-moment or hot-life certification"
+  },
+  "screw_stacks": [
+    {
+      "interface": "motor",
+      "screw": "M4x20 DIN912",
+      "nominal_engagement_mm": 4.2501999999999995,
+      "receipt_stack_spread_mm": 0.527,
+      "minimum_nominal_tip_clearance_mm": 2.3228
+    },
+    {
+      "interface": "bearing_face",
+      "screw": "M4x20 DIN7991",
+      "nominal_engagement_mm": 15.3502,
+      "receipt_stack_spread_mm": 0.527,
+      "nominal_remaining_to_hub_mm": 2.649800000000001
+    },
+    {
+      "interface": "hinge_fixed",
+      "screw": "M4x20 DIN7991",
+      "nominal_projection_beyond_nut_mm": 9.625
+    },
+    {
+      "interface": "hinge_moving",
+      "screw": "M4x20 DIN7991",
+      "nominal_projection_beyond_nut_mm": 8.0502
+    },
+    {
+      "interface": "front_jaw_at_5mm_old_strip",
+      "screw": "M4x20 DIN912",
+      "minimum_projection_mm": 4.846000000000002
+    },
+    {
+      "interface": "lid",
+      "screw": "M4x20 DIN912",
+      "nominal_projection_mm": 1.8
+    }
+  ],
+  "thermal_dimensional_sensitivities": [
+    {
+      "sensitivity_C": 20,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.0,
+      "remaining_allowance_mm": 3.0,
+      "stop_length_min_mm": 19.9,
+      "clearance_above_spring_working_min_mm": 3.3000000000000007
+    },
+    {
+      "sensitivity_C": 50,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.18914999999999998,
+      "remaining_allowance_mm": 2.81085,
+      "stop_length_min_mm": 19.910328099999997,
+      "clearance_above_spring_working_min_mm": 3.3103280999999996
+    },
+    {
+      "sensitivity_C": 65.5555556,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.28722777805800004,
+      "remaining_allowance_mm": 2.712772221942,
+      "stop_length_min_mm": 19.91568341112641,
+      "clearance_above_spring_working_min_mm": 3.315683411126411
+    },
+    {
+      "sensitivity_C": 70,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.31525,
+      "remaining_allowance_mm": 2.68475,
+      "stop_length_min_mm": 19.917213499999995,
+      "clearance_above_spring_working_min_mm": 3.3172134999999976
+    }
+  ],
+  "checks": {
+    "force_moment_equilibrium": true,
+    "positive_nominal_contact": true,
+    "coil_above_stop": true,
+    "spring_stop_load_below_catalog": true,
+    "motor_and_bearing_screws_nonbottoming": true,
+    "front_jaw_nut_engagement": true,
+    "ASA_expansion_clearance": true
+  },
+  "pass_all": true,
+  "physical_validation": false,
+  "limitations": [
+    "Flange calculation is a gross demand screen,not FEA or a certified strength rating.",
+    "Smaller hinge has published component loads,not a combined installed wrench/hot rating.",
+    "Axle coupling grip reduced11 to9mm;stock clamp contact checked in CAD,torque grip and fatigue remain physical tests.",
+    "Motor/tire/cartridge hot-service qualifications remain open;manual M1 has no thermal/jam cutoff."
+  ]
+}

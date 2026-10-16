@@ -1,0 +1,34 @@
+{
+  "pass_all": true,
+  "frames": 2,
+  "page_errors": [],
+  "checked_views": [
+    "perspective",
+    "end"
+  ],
+  "checked_controls": [
+    "covers",
+    "structure",
+    "crank",
+    "release"
+  ],
+  "motion_scenarios": [
+    [
+      -68,
+      -0.2
+    ],
+    [
+      18,
+      0
+    ],
+    [
+      48,
+      1.1
+    ]
+  ],
+  "preview_files_local": [
+    "/tmp/transom-rev-t-comparison.png",
+    "/tmp/transom-rev-t-covered.png"
+  ],
+  "scope": "Local browser UI and rendered CAD meshes,not physical clearance proof."
+}

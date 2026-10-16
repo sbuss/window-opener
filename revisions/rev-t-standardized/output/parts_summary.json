@@ -1,0 +1,10 @@
+{
+  "mechanical_purchase_SKUs": 23,
+  "old_mechanical_purchase_SKUs": 32,
+  "required_pieces_excluding_threadlocker": 56.0,
+  "old_required_pieces_excluding_threadlocker": 65.0,
+  "stock_purchase_subtotal_usd": 137.28,
+  "old_stock_purchase_subtotal_usd": 154.98,
+  "not_delivered_quote": true,
+  "shipping_tax_excluded": true
+}
