@@ -1,0 +1,80 @@
+[
+  {
+    "sku": "SF4X12SS",
+    "fields": {
+      "Overall Length": "12mm",
+      "SKU Description": "Flat Socket Head Stainless Full M4X12 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M4X0.7<br/> Length: 12 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+      "SKU Name": "Flat Socket Head Stainless Full M4X12 Coarse DIN 7991",
+      "Specification": "DIN 7991",
+      "Single Active Price": "0.14",
+      "Thread Amount": "Full Thread",
+      "Threaded Length": "9.7mm",
+      "Unthreaded Length": "0mm"
+    },
+    "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
+    "checked": "2026-10-16",
+    "method": "Public supplier exact-variant metadata"
+  },
+  {
+    "sku": "SF4X20SS",
+    "fields": {
+      "Overall Length": "20mm",
+      "SKU Description": "Flat Socket Head Stainless Full M4X20 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M4X0.7<br/> Length: 20 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+      "SKU Name": "Flat Socket Head Stainless Full M4X20 Coarse DIN 7991",
+      "Specification": "DIN 7991",
+      "Single Active Price": "0.18",
+      "Thread Amount": "Full Thread",
+      "Threaded Length": "17.7mm",
+      "Unthreaded Length": "0mm"
+    },
+    "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
+    "checked": "2026-10-16",
+    "method": "Public supplier exact-variant metadata"
+  },
+  {
+    "sku": "WFNSH5SS",
+    "fields": {
+      "SKU Name": "M5 Solid Body Finish Washer - Stainless NFE 27-619",
+      "Inner Diameter": "5.5mm",
+      "Outer Diameter": "14mm",
+      "Cup Diameter": "10mm",
+      "Washer Height": "3mm",
+      "SKU Description": "M5 Solid Body Finish Washer - Stainless NFE 27-619<br/> Type: Finish Washer<br/> For Screw / Bolt Size: M5<br/>Outer Diameter: 14 Millimeter<br/> Material: AISI 303 Stainless Steel<br/> Finish: Plain<br/> Specification: NFE 27-619",
+      "Single Active Price": "0.42"
+    },
+    "url": "https://belmetric.com/finish-washer-stainless/",
+    "checked": "2026-10-16",
+    "method": "Public supplier exact-variant metadata"
+  },
+  {
+    "sku": "WFNSH4SS",
+    "fields": {
+      "SKU Name": "M4 Solid Body Finish Washer - Stainless NFE 27-619",
+      "Inner Diameter": "4.5mm",
+      "Outer Diameter": "11mm",
+      "Cup Diameter": "8mm",
+      "Washer Height": "2.5mm",
+      "SKU Description": "M4 Solid Body Finish Washer - Stainless NFE 27-619<br/> Type: Finish Washer<br/> For Screw / Bolt Size: M4<br/>Outer Diameter: 11 Millimeter<br/> Material: AISI 303 Stainless Steel<br/> Finish: Plain<br/> Specification: NFE 27-619",
+      "Single Active Price": "0.32"
+    },
+    "url": "https://belmetric.com/finish-washer-stainless/",
+    "checked": "2026-10-16",
+    "method": "Public supplier exact-variant metadata"
+  },
+  {
+    "sku": "SF5X70SS",
+    "fields": {
+      "Overall Length": "70mm",
+      "SKU Description": "Flat Socket Head Stainless Full M5X70 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M5X0.8<br/> Length: 70 Millimeter<br/> Material: A2-70 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+      "SKU Name": "Flat Socket Head Stainless Full M5X70 Coarse DIN 7991",
+      "Specification": "DIN 7991",
+      "Single Active Price": "0.92",
+      "Thread Amount": "Full Thread",
+      "Threaded Length": "67.2mm",
+      "Unthreaded Length": "0mm"
+    },
+    "url": "https://belmetric.com/m5x0-8-flat-head-cap-screw-a2-stainless-iso-10642/",
+    "checked": "2026-10-16",
+    "method": "Public supplier exact-variant metadata"
+  }
+]

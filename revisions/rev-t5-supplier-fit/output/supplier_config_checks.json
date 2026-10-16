@@ -1,0 +1,44 @@
+{
+  "native_sha256": "7c990f112942358cae9b75479f58d43897bef9cff9df006cb5379ef2b9580e08",
+  "uploaded_step_sha256": "58e75da4355c24dbf897ef0021347e8c29955f28b656b29ed771658e9285378f",
+  "pass_all": true,
+  "supplier": "SendCutSend",
+  "date": "2026-10-16",
+  "upload_file": "S01_base_T5.step",
+  "material": "5052-H32",
+  "thickness_in": 0.187,
+  "quantity": 1,
+  "bend_rotations_deg": [
+    90,
+    90,
+    90,
+    90,
+    90
+  ],
+  "relief_warnings": 0,
+  "deformation_waiver_accepted": false,
+  "countersink_count": 4,
+  "countersink_preset_inches": [
+    0.315,
+    0.164
+  ],
+  "countersink_angle_deg": 90,
+  "countersink_direction": "down: floor underside",
+  "taps": [
+    {
+      "thread": "M4x0.7",
+      "quantity": 2
+    }
+  ],
+  "deburring": true,
+  "protective_coating": false,
+  "base_price_usd": 69.6,
+  "cart_subtotal_usd": 99.36,
+  "shipping_display": "FREE",
+  "tax_finalized": false,
+  "saved_cart_name": "Transom opener T5 - corrected base",
+  "saved_cart_reference": "C9756329",
+  "purchase_made": false,
+  "final_manufacturing_review_accepted": false,
+  "physical_validation": false
+}

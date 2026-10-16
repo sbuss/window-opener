@@ -1,0 +1,59 @@
+{
+  "native_sha256": "7c990f112942358cae9b75479f58d43897bef9cff9df006cb5379ef2b9580e08",
+  "procurement_revision": "T5",
+  "pass_all": true,
+  "checks": {
+    "nominal_native_envelope_unchanged": true,
+    "no_Mouser_mechanical_order": true,
+    "length_above_spring_working_min": true,
+    "spring_bore_clearance": true,
+    "M5_bolt_clearance": true
+  },
+  "sku": "92871A063",
+  "native_reference_sku": "McMaster92871A063",
+  "native_radii_mm": [
+    2.65,
+    4.0
+  ],
+  "conservative_annular_area_mm2": 24.01504110238744,
+  "stop_force_screen_N": 209.0664159191,
+  "axial_stress_demand_MPa": 8.705644726059445,
+  "thermal_tolerance_screens": [
+    {
+      "C": 20,
+      "shortest_stop_mm": 19.87,
+      "clearance_to_16p4mm_spring_min_with_0p2mm_budget_mm": 3.270000000000003,
+      "largest_od_mm": 8.13,
+      "radial_clearance_to_10p2mm_spring_bore_acceptance_mm": 1.0349999999999993,
+      "bolt_diametral_clearance_mm": 0.2999999999999998
+    },
+    {
+      "C": 65.5555556,
+      "shortest_stop_mm": 19.885659767793054,
+      "clearance_to_16p4mm_spring_min_with_0p2mm_budget_mm": 3.2856597677930566,
+      "largest_od_mm": 8.136407343339584,
+      "radial_clearance_to_10p2mm_spring_bore_acceptance_mm": 1.0317963283302074,
+      "bolt_diametral_clearance_mm": 0.30023643333356365
+    },
+    {
+      "C": 70,
+      "shortest_stop_mm": 19.88718755,
+      "clearance_to_16p4mm_spring_min_with_0p2mm_budget_mm": 3.2871875500000023,
+      "largest_od_mm": 8.13703245,
+      "radial_clearance_to_10p2mm_spring_bore_acceptance_mm": 1.0314837749999999,
+      "bolt_diametral_clearance_mm": 0.30025949999999924
+    }
+  ],
+  "previous_part_usd": 2.42,
+  "replacement_part_usd": 3.84,
+  "part_price_delta_usd": 1.42,
+  "delivered_shipping_savings_unquoted": true,
+  "geometry_changed": false,
+  "physical_validation": false,
+  "limitations": [
+    "Dimensions/tolerances from live supplier page;no actual part measured.",
+    "Stress is demand,not certified hot yield or impact rating;stop is not motor end-limit protection.",
+    "Spring10.2mm minimum bore is a receipt acceptance budget;nominal catalogue bore10.5mm.",
+    "18-8 thermal expansion uses the retained17.3e-6/K engineering estimate;exact alloy not specified."
+  ]
+}

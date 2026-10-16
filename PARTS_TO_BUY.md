@@ -1,25 +1,28 @@
 # Transom opener purchasing list
 
-**Current mechanical revision:[Rev T3.1 buying list](revisions/rev-t3-top-cover/PARTS_LIST.md).**
-Two top M4×12 screws replace four shell/lid screws. Printed clamshell halves
-have top half-laps and an overlapping solid bottom. Stock5mm sleeves carry
-preload into two M4×0.7 tapped metal returns;no underside enclosure fixings.
-All added metric screws remain countersunk:8M4×20,4M4×12 and1M5×70.
-Factory wheel/clamp/set fasteners retain their specified styles.
+**Current mechanical revision:[Rev T5 buying list](revisions/rev-t5-supplier-fit/PARTS_LIST.md).**
+T5 fixes the two base corner reliefs and uses the standard M4 countersink preset.
+Stock parts,53 required pieces,27 purchase lines,and screw sizes remain unchanged.
+The three small custom metal parts retain their T3 geometry and materials.
+The common-aluminum T4 experiment is on hold,not a fabrication release.
 
-27 stock purchase lines/53 required pieces versus T2's26/61. Listed stock
-subtotal**$151.07 before shipping/tax/custom fabrication**,up$1.42 from the previousT3 list to eliminate a separate Mouser order.
-H11 is McMaster92871A063,$3.84,with the same nominal sleeve dimensions. New5mm
-sleeves join goBILDA;existing BelMetric12mm screws serve the top fixings.
-Mouser is no longer needed for mechanical purchases. Fifth return bend and two taps are unquoted fabrication
-work. Stock motor/bearing mounts remain on the common floor. Guard86.5mm wide.
+**SendCutSend cart configured and saved:C9756329,"Transom opener T5 - corrected base".**
+Corrected base$69.60,rear hanger$21.39,front plate$5.29,keeper$3.08:
+**$99.36**,free shipping currently shown,before tax/final address validation.
+Five base bends pass online relief checks;four underside M4 countersinks,two
+M4 taps,anddeburring included. No waiver accepted,no purchase made.
+[Supplier review/evidence](revisions/rev-t5-supplier-fit/SUPPLIER_REVIEW.md).
+
+Listed stock mechanical purchases remain **$151.07 before shipping/tax**,excluding
+custom metal,printing andelectronics. Same consolidated McMaster sleeve order.
 
 [View current model](http://127.0.0.1:8784/output/comparison.html) ·
-[Current fabrication guide](revisions/rev-t3-top-cover/sendcutsend/UPLOAD_GUIDE.md) ·
-[Assembly and service](revisions/rev-t3-top-cover/MANUFACTURING.md).
-Previous milestones remain preserved. Use matched T3 cut/print files;verify
-supplier bend/tapping/countersink preview before ordering. Physical print,
-site,conduit and hot-duty qualification remain commissioning work.
+[Current fabrication guide](revisions/rev-t5-supplier-fit/sendcutsend/UPLOAD_GUIDE.md) ·
+[Matching SendCutSend ZIP](revisions/rev-t5-supplier-fit/output/sendcutsend_rev_t5.zip) ·
+[Assembly/service](revisions/rev-t5-supplier-fit/MANUFACTURING.md).
+Previous milestones remain preserved. Online configuration passes;final supplier
+manufacturing review,site fit,actual print andhot-duty commissioning remain
+physical checks.
 
 **Start here for the user's selected manual-first build:**
 [Manual M1 electrical buying list](controls/manual-m1/PARTS.md) — **$105.18**
@@ -30,7 +33,7 @@ wall box is already owned. [Wiring and build guide](controls/manual-m1/README.md
 
 Do not buy the deferred smart-controller electronics below for M1. The manual
 list replaces that electrical basket; it does not add to it. Mechanical
-purchases use the T3 list above. Normal endpoints stop automatically; release
+purchases use the T5 list above. Normal endpoints stop automatically; release
 the switch on a mid-travel jam. Automated protection/smart control comes later.
 
 Previous complete purchasing reconciliation: **Rev S2 rear entry**, preserved unchanged below.

@@ -1,3 +1,5 @@
+> Superseded by the corrected [T5 cart and supplier review](../../revisions/rev-t5-supplier-fit/SUPPLIER_REVIEW.md). The historical partial cart below is preserved as the original failure record. Final T5 four-part subtotal$99.36,saved cartC9756329;no purchase.
+
 # T3 SendCutSend cart configuration — 2026-10-16
 
 The user requested configuration of their existing uploaded T3 files. No purchase was made. The common-aluminum T4 experiment is on hold, not a released fabrication package.

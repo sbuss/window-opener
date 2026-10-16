@@ -1,5 +1,48 @@
 # Model milestones
 
+## Rev T5 — supplier fit corrections —2026-10-16
+
+Branch:`codex/sendcutsend-fit-t5`;milestone tag:`rev-t5-supplier-fit`.
+Native SHA256:`7c990f112942358cae9b75479f58d43897bef9cff9df006cb5379ef2b9580e08`.
+Preserves T3 nativeSHA`732438a3610ab24b79250b49ea6c21f2f6fc63083b58b1dde10045dcacfe3bbd` and all earlier milestones.
+T4 common-aluminum experiment remains on hold and is not a released design.
+
+Fixes the two supplier relief warnings at the rear ends of the floor/side bends.
+The old check incorrectly credited along-bend setback;new rounded reliefs cross
+5.5mm into the floor and6mm past the rear tangent,with1.5mm root radii.
+Actual flat normal relief depth12.0914mm exceeds11.6078mm. Four floor seats use
+SendCutSend0.315/0.164/90degree countersinks;nominal8.001mm major,4.1656mm minor,
+1.9177mm depth. Other two4.8mm hinge holes stay plain;two cover holes remain
+M4 taps. Same stock screws,53 pieces/27 lines,materials,other three sheet part
+profiles,ASA geometry and mount hardpoints. The stock sleeve native label now
+identifies McMaster92871A063 instead of the former RAF reference.
+
+Verified:old geometry fails the targeted relief/preset regression;T5 passes.
+Matching native/STEP/DXF and closed STL checks;nominal and release/site sweeps
+at both spring slot extremes;shaft seats/axes,head seats,cover removal/tool
+access,screw stacks,print/bend clearances,load/thermal screens,BOM/package/link
+consistency and single-model browser controls. Net rear bend width44.3004mm
+is used in the gross load screen (120.36MPa comparison demand,not a certified
+hot allowable). Minimum bearing engagement3.4427mm gives4.20 full M4 pitch
+turns after0.5mm entry allowance;this explicitly replaces the former arbitrary
+3.5mm engagement screen,not a manufacturer pullout rating.
+
+Live SendCutSend configuration verified:five90degree bends with no relief
+warnings or waiver;four floor underside countersinks,two M4x0.7 taps,deburring.
+Inside-mouth preview was compared with the opposite face,then the final
+underside direction restored and checked. Saved cartC9756329,"Transom opener
+T5 - corrected base":base$69.60 andfour-part subtotal$99.36,free shipping shown,
+before tax/final address validation. Three small parts remain original cart
+items. Uploaded corrected STEP matches packaged STEP exactly. No purchase,
+supplier-support message,or remote push. Current single-model viewer remains
+atport8784;prior models are preserved in Git rather than displayed alongside.
+
+Not a physical mechanism qualification or final supplier manufacturing review.
+Actual site/yoke/tube/pulley fit,purchased mounting patterns/thread capacity,
+traction,ASA fit/creep andmotor/tire/bearing hot-duty qualification remain
+receipt/commissioning checks. Manual M1 remains attended hold-to-run without
+automatic jam/thermal cutoff. Material changes were not bundled into this fix.
+
 ## Single current-model viewer —2026-10-16
 
 Branch:`codex/single-model-view`. User requests only one model on screen.

@@ -1,0 +1,12 @@
+{
+  "procurement_revision": "T5",
+  "previous_T5_stock_subtotal_usd": 149.65,
+  "mechanical_purchase_SKUs": 27,
+  "old_mechanical_purchase_SKUs": 26,
+  "required_pieces_excluding_threadlocker": 53.0,
+  "old_required_pieces_excluding_threadlocker": 61,
+  "stock_purchase_subtotal_usd": 151.07,
+  "old_stock_purchase_subtotal_usd": 149.39,
+  "not_delivered_quote": true,
+  "shipping_tax_excluded": true
+}

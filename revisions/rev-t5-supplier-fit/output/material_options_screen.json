@@ -1,0 +1,49 @@
+{
+  "native_sha256": "7c990f112942358cae9b75479f58d43897bef9cff9df006cb5379ef2b9580e08",
+  "geometry_changed": false,
+  "material_changes_applied": false,
+  "rear_hanger": {
+    "current_material": "304 stainless",
+    "current_thickness_mm": 3.175,
+    "candidate_material": "5052-H32",
+    "candidate_thickness_mm": 4.7498,
+    "current_mass_g": 90.38799514617124,
+    "same_planform_estimated_mass_g": 46.21458101195125,
+    "mass_ratio": 0.5112911392405064,
+    "flat_strip_EI_ratio": 1.1718251776,
+    "custom_sheet_selections_before": 3,
+    "custom_sheet_selections_if_rear_only_after": 2,
+    "status": "Promising candidate,not released;redraw bend,holes,grip and rerun fit/load checks before substitution"
+  },
+  "thinner_base": {
+    "current_base_mm": 4.7498,
+    "candidate_base_mm": 3.175,
+    "representative_plate_stress_multiplier": 2.238016,
+    "rear_bend_current_MPa": 120.35804065452376,
+    "rear_bend_thin_screen_MPa": 269.3632207134747,
+    "shelf_thin_screen_MPa": 182.53630107260216,
+    "inherited_comparison_MPa": 150,
+    "countersink_max_depth_budget_mm": 2.2987,
+    "candidate_60percent_depth_mm": 1.9049999999999998,
+    "status": "Do not adopt blanket thickness reduction;simple screen exceeds inherited comparison and countersink depth budget"
+  },
+  "printed_cover": {
+    "current_wall_mm": 3,
+    "candidate_nonstructural_panel_mm": 2.4,
+    "local_panel_material_reduction_fraction": 0.20000000000000007,
+    "local_flat_panel_bending_stiffness_ratio": 0.5119999999999999,
+    "retain_3mm_joint_and_mount_regions": true,
+    "status": "Secondary candidate;20percent less material in thinned panel areas,but about49percent less flat-panel bending stiffness. Shallow ribs may be necessary;whole-part print saving unquoted."
+  },
+  "assumed_properties": {
+    "density_steel_g_cm3": 7.9,
+    "density_aluminum_g_cm3": 2.7,
+    "E_steel_GPa": 200,
+    "E_aluminum_GPa": 70
+  },
+  "limitations": [
+    "Flat-strip EI and mass estimates only;not formed bracket strength,fatigue,fastener bearing,grip,hot life or supplier quote.",
+    "Rear candidate must preserve tube/U-bolt clearances and published larger aluminum bend radius.",
+    "One-off sheet fabrication is often dominated by operations/minimums,not mass."
+  ]
+}

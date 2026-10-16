@@ -1,0 +1,35 @@
+{
+  "pass_all": true,
+  "method": "Cua interaction with existing local review tab32",
+  "frames": 1,
+  "prior_model_displayed": false,
+  "canvas_count": 1,
+  "page_errors": [],
+  "checked_views": [
+    "rear",
+    "end",
+    "perspective"
+  ],
+  "checked_controls": [
+    "covers",
+    "structure",
+    "crank",
+    "release"
+  ],
+  "motion_scenarios": [
+    [
+      -68,
+      1.1
+    ],
+    [
+      48,
+      -0.2
+    ],
+    [
+      18,
+      0
+    ]
+  ],
+  "restored_nominal": true,
+  "scope": "Observed local viewer controls and rendered meshes,not physical clearance proof."
+}
