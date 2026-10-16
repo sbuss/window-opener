@@ -1,5 +1,20 @@
 # Model milestones
 
+## S2 pre-order measurement worksheet — 2026-10-16
+
+Branch: `codex/manual-first`. Documentation only; no CAD/source/export changes.
+Adds `revisions/rev-s2-rear-entry/PREORDER_MEASUREMENTS.md` and a link from the
+upload guide. Separates six existing-opener/site checks from purchased-part
+bench checks and supplier bend acceptance. Carries forward confirmed 30 mm
+yoke width, 22.225 mm pulley width and 86 mm tube circumference; distinguishes
+the assumed strip/gap/stations and inferred pulley OD. Uses the current stock
+U-bolt, shaft and hinge rather than superseded precision pivots or clamp studs.
+Flags the unresolved obtainable rear conduit fitting stack before ordering its
+hole, and the larger manual M1 limit switches before endpoint-bracket selection.
+No new physical measurements, hot tests or fabrication approval are claimed.
+Local links, numeric values against current parameters/BOM and preserved native
+hash checked; manufacturing files remain at S2, unchanged.
+
 ## Manual M1 hold-to-run electrical release — 2026-10-16
 
 Branch: `codex/manual-first`. Electrical documentation milestone, no geometry

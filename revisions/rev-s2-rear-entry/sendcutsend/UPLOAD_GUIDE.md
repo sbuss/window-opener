@@ -1,5 +1,7 @@
 # Upload these individual parts for sheet-metal quoting
 
+Before ordering, complete the [site and purchased-part measurement checklist](../PREORDER_MEASUREMENTS.md).
+
 |File|Qty|Material|Service|
 |---|---:|---|---|
 |S01_base.step|1|5052-H32 aluminum,0.187inch|Laser cutting +4bends,90degrees,R6.35mm,K.43|
