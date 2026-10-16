@@ -1,0 +1,35 @@
+{
+  "pass_all": true,
+  "frames": 1,
+  "prior_model_displayed": false,
+  "page_errors": [],
+  "checked_views": [
+    "perspective",
+    "end"
+  ],
+  "checked_controls": [
+    "covers",
+    "structure",
+    "crank",
+    "release"
+  ],
+  "motion_scenarios": [
+    [
+      -68,
+      -0.2
+    ],
+    [
+      18,
+      0
+    ],
+    [
+      48,
+      1.1
+    ]
+  ],
+  "preview_files_local": [
+    "/tmp/transom-current-chassis.png",
+    "/tmp/transom-current-covered.png"
+  ],
+  "scope": "Local browser UI and rendered CAD meshes,not physical clearance proof."
+}
