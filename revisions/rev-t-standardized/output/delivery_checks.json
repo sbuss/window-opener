@@ -17,5 +17,6 @@
   "physical_validation": false,
   "supplier_preflight_accepted": false,
   "production_alignment_verified": false,
-  "fabrication_hold": true
+  "fabrication_hold": false,
+  "assembly_fitting_required": true
 }

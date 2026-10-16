@@ -1,8 +1,11 @@
-# Rev T front bearing mount: fabrication hold
+# Rev T front bearing mount: fit during assembly
 
-Reviewed 2026-10-16. **Do not order the Rev T base as drawn.** Its new bearing
-flange has not been justified across standard bending tolerances. Native CAD
-and geometry exports remain unchanged; this corrects their validation status.
+Reviewed 2026-10-16. User accepts a small manual bend correction if needed.
+**Retain the integral front flange; fit and align during assembly.** Standard
+bending tolerances do not guarantee alignment without fitting. Native CAD and
+geometry exports remain unchanged. The earlier alignment-only fabrication hold
+is superseded by this assembly requirement; supplier preflight and the other
+documented site/part checks remain required.
 
 The stock goBILDA 1614 cartridge contains the precision bearing seats. The
 10 mm sheet opening only clears the shaft/spacer. Sheet cutting is not being
@@ -26,7 +29,7 @@ errors would also need allocation. See [numeric results](output/bend_alignment_a
 
 The [exact goBILDA 4002 coupling page](https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/)
 does not state numerical angular/parallel misalignment limits. Its description
-as flexible does not establish acceptance of this installation. The countersunk
+as flexible does not establish acceptance of the unadjusted installation. The countersunk
 cartridge screws self-center; the round floor holes allow no controlled motor
 height or pitch adjustment. Slots in the floor alone would not solve that.
 
@@ -35,9 +38,36 @@ their documented scope. They did not include this alignment stack. A perfect
 CAD assembly is not evidence that production parts will align within a coupling's
 allowable error. This audit also does not prove the coupling must fail.
 
-Recommended correction: restore a stock bearing floor clamp, with the motor and
-bearing supported from the same flat floor, while retaining the useful hardware
-standardization elsewhere. This removes the new bend-angle dependency; verify
-stock center heights and assembly adjustment in that revision. The preserved
-S2 clamp layout is the starting point, not permission to mix S2 and T parts.
-No revised geometry or replacement manufacturing release is claimed here.
+## Assembly alignment
+
+The user accepts fitting this one-off assembly rather than restoring the
+separate floor clamp. Keep Rev T geometry and its smaller parts list. The
+4.7498 mm 5052 flange will require suitable support and leverage; this is a
+small bench correction, not a promise of easy bare-hand bending. Do not use
+the motor, bearing cartridge, shaft or coupling as the bending lever.
+
+1. Dry-fit the purchased bearing and motor mounts. Leave coupling clamps
+   loose and keep the tire disengaged. Check the uncoupled wheel shaft turns
+   freely and that both shafts enter the loose coupling without being forced
+   sideways or pulled together by its screws.
+2. If the face angle needs correction, mark the required direction, remove
+   the cartridge and other hardware exposed to bending loads, and support the
+   base in a vise with suitable jaw protection. Apply a small controlled cold
+   correction at the existing bend, preserving its radius. Avoid repeated
+   back-and-forth corrections. Refit and check; reject a cracked/distorted part.
+3. Bending corrects angle; it does not independently correct every possible
+   height/position error. Use the available mount clearance for lateral
+   alignment. A remaining height error may need metal shimming and a renewed
+   screw-engagement/clearance check. Do not force the shafts to compensate.
+4. Retain the specified shaft insertions, end gap and 0.10–0.30 mm cold axle
+   endplay. Tighten the mounting screws, recheck alignment, then clamp the
+   coupling. Motor gearbox resistance is not bearing binding; establish the
+   uncoupled baseline rather than expecting the coupled drive to freewheel.
+5. With tire disengaged, briefly power both directions and check for new
+   binding, wobble or periodic tight spots. Then check under contact load and
+   warm operation as already required by the assembly/commissioning guide.
+
+This is an accepted manual-fit approach, not newly proven production tolerance,
+coupling capability or physical validation. No geometry/BOM change is necessary
+for accepting this approach. Supplier bend sequencing/countersink acceptance,
+physical fit and the existing thermal/traction qualifications remain open.

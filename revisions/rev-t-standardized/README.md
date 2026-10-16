@@ -1,6 +1,6 @@
 # Rev T — standardized hardware
 
-**Fabrication hold:** the new front bearing flange is not verified across bend tolerances. [Alignment audit](BEND_ALIGNMENT_AUDIT.md). Do not order the T base as drawn.
+**Assembly fitting required:** retain the integral bearing flange; the user accepts a small manual bend correction if needed. [Alignment and fitting procedure](BEND_ALIGNMENT_AUDIT.md). Supplier preflight remains required.
 
 The simplified revision replaces S2 as the working CAD candidate and preserves
 S2 unchanged. [Interactive S2/T comparison](http://127.0.0.1:8781/output/comparison.html).

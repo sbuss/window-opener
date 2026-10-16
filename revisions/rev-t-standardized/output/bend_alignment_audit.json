@@ -42,13 +42,15 @@
   "angular_line_height_change_across_25mm_coupler_mm": 0.43637662320543963,
   "coupling_numeric_misalignment_rating_found": false,
   "production_alignment_verified": false,
-  "fabrication_hold": true,
+  "fabrication_hold": false,
+  "assembly_fitting_required": true,
+  "user_accepts_manual_bend_correction": true,
   "limitations": [
     "Angle-only screen; bend location, material thickness, flatness, purchased mount height and screw/countersink tolerances not combined.",
     "Published bend-to-edge tolerance is not a supplier-specific hole-to-floor tolerance allocation.",
     "Countersunk cartridge screws self-center. Round motor floor holes do not provide height/pitch adjustment.",
     "Nominal collision/load/export passes do not establish production alignment.",
-    "Unknown coupling rating prevents accepting this error; this does not prove the mechanism must bind."
+    "Unknown coupling rating prevents accepting unadjusted error; manual fitting is required."
   ],
   "sources": [
     "https://sendcutsend.com/services/cnc-bending/",

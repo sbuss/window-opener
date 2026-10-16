@@ -10,8 +10,8 @@ for name in reports:
  d=json.loads((R/'output'/f'{name}.json').read_text());assert d['native_sha256']==sha,name
  if 'pass_all' in d:assert d['pass_all'],name
 alignment=json.loads((R/'output/bend_alignment_audit.json').read_text())
-assert alignment['native_sha256']==sha and alignment['fabrication_hold'] and not alignment['production_alignment_verified']
-assert 'Fabrication hold' in (R/'sendcutsend/UPLOAD_GUIDE.md').read_text()
+assert alignment['native_sha256']==sha and not alignment['fabrication_hold'] and alignment['assembly_fitting_required'] and alignment['user_accepts_manual_bend_correction'] and not alignment['production_alignment_verified']
+assert 'Assembly fitting required' in (R/'sendcutsend/UPLOAD_GUIDE.md').read_text()
 baseline=ROOT/'revisions/rev-s2-rear-entry/cad/transom_hybrid_rev_s2.FCStd'
 assert hashlib.sha256(baseline.read_bytes()).hexdigest()=='11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41'
 M=json.loads((R/'machining/manifest.json').read_text());assert M['parts'][0]['bend']['count']==5 and len(M['parts'][0]['countersinks'])==2
@@ -53,5 +53,5 @@ for folder,name in [('sendcutsend','sendcutsend_rev_t.zip'),('print','asa_print_
   files=[f for f in (R/folder).iterdir() if f.is_file()];assert set(z.namelist())=={f.name for f in files}
   for f in files:assert z.read(f.name)==f.read_bytes()
 assert json.loads((R/'output/browser_checks.json').read_text())['pass_all']
-report=dict(native_sha256=sha,pass_all=True,stock_SKUs=23,baseline_stock_SKUs=32,required_pieces=56,baseline_required_pieces=65,stock_subtotal_usd=137.28,main_socket_screws=8,countersunk_screws=6,spring_adjuster_bolts=1,OEM_wheel_screws=4,local_links=links,JavaScript_blocks=scripts,packages_match=True,S2_native_preserved=True,physical_validation=False,supplier_preflight_accepted=False,production_alignment_verified=alignment['production_alignment_verified'],fabrication_hold=alignment['fabrication_hold'])
+report=dict(native_sha256=sha,pass_all=True,stock_SKUs=23,baseline_stock_SKUs=32,required_pieces=56,baseline_required_pieces=65,stock_subtotal_usd=137.28,main_socket_screws=8,countersunk_screws=6,spring_adjuster_bolts=1,OEM_wheel_screws=4,local_links=links,JavaScript_blocks=scripts,packages_match=True,S2_native_preserved=True,physical_validation=False,supplier_preflight_accepted=False,production_alignment_verified=alignment['production_alignment_verified'],fabrication_hold=alignment['fabrication_hold'],assembly_fitting_required=alignment['assembly_fitting_required'])
 (R/'output/delivery_checks.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

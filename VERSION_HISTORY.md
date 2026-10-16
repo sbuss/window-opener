@@ -1,5 +1,17 @@
 # Model milestones
 
+## Rev T manual fitting accepted — 2026-10-16
+
+User accepts a small manual bend correction if needed. Retain the integral
+front bearing flange and standardized BOM; no geometry/native/export changes.
+Supersedes the preceding alignment-only fabrication hold with an explicit
+assembly fitting requirement. Audit now explains supported, unloaded correction,
+separate position/height adjustment, shaft grip/endplay checks and uncoupled/
+powered baseline checks. Published bend limits and calculated errors are
+unchanged; production alignment and physical validation remain unproven.
+Supplier preflight and existing site/thermal/traction checks still apply.
+Updated guide/ZIP/purchasing pointer and reproducible audit status together.
+
 ## Rev T bend-alignment status correction — 2026-10-16
 
 Documentation/audit only; native/source geometry and manufacturing profiles

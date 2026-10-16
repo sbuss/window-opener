@@ -1,6 +1,6 @@
 # Rev T assembly and fabrication
 
-**Fabrication hold:** the new front bearing flange is not verified across bend tolerances. [Alignment audit](BEND_ALIGNMENT_AUDIT.md). Do not order the T base as drawn.
+**Assembly fitting required:** retain the integral bearing flange; the user accepts a small manual bend correction if needed. [Alignment and fitting procedure](BEND_ALIGNMENT_AUDIT.md). Supplier preflight remains required.
 
 T preserves S2. Four custom sheet parts and two light-colored ASA prints
 remain. Use the files in this revision together,not mixed S2/T parts.

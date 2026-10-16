@@ -28,12 +28,13 @@ report={'native_sha256':hashlib.sha256((R/'cad/transom_hybrid_rev_t.FCStd').read
  'station_z_mm':stations,'angle_only_scenarios':rows,
  'angular_line_height_change_across_25mm_coupler_mm':length*math.tan(math.radians(1)),
  'coupling_numeric_misalignment_rating_found':False,
- 'production_alignment_verified':False,'fabrication_hold':True,
+ 'production_alignment_verified':False,'fabrication_hold':False,
+ 'assembly_fitting_required':True,'user_accepts_manual_bend_correction':True,
  'limitations':['Angle-only screen; bend location, material thickness, flatness, purchased mount height and screw/countersink tolerances not combined.',
  'Published bend-to-edge tolerance is not a supplier-specific hole-to-floor tolerance allocation.',
  'Countersunk cartridge screws self-center. Round motor floor holes do not provide height/pitch adjustment.',
  'Nominal collision/load/export passes do not establish production alignment.',
- 'Unknown coupling rating prevents accepting this error; this does not prove the mechanism must bind.'],
+ 'Unknown coupling rating prevents accepting unadjusted error; manual fitting is required.'],
  'sources':['https://sendcutsend.com/services/cnc-bending/',
  'https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/']}
 assert abs(height-20.65)<1e-6
