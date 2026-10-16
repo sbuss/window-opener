@@ -1,0 +1,141 @@
+{
+  "native_sha256": "4fcc478033dd77dcf59e984f56eca8e378a3719ed549822dad39fcd2682cb3d4",
+  "case_count": 5760,
+  "assumptions": {
+    "mass_kg": [
+      1.2,
+      1.6
+    ],
+    "CG_not_measured": true,
+    "radial_force_includes_53N_tangent_contingency": true,
+    "conduit_force_not_included": true,
+    "comparison_MPa": 150,
+    "comparison_is_not_supplier_hot_yield": true
+  },
+  "operating_normal_range_N": [
+    63.21658999825444,
+    90.11412337365074
+  ],
+  "nominal_spring_N": 135.44834818588498,
+  "nominal_spring_length_mm": 22.5,
+  "max_radial_demand_N": 121.6482337164796,
+  "base_rear_bend_K2_MPa": 96.40788975953461,
+  "base_open_U_K2_MPa": 22.43640274051409,
+  "base_differential_twist_56mm_deg": 0.16179044642970716,
+  "metal_spring_shelf_K2_MPa": 81.56166044952411,
+  "bearing_mount_demand": {
+    "clamp_center_z_mm": -29.7,
+    "wheel_normal_max_N": 109.42308767574713,
+    "tangent_max_N": 53.1496063,
+    "rocking_X_Nmm": 3519.8657039696895,
+    "assumed_foot_edge_to_bolt_mm": 4,
+    "bolt_max_uplift_screen_N": 484.8281933118362,
+    "bolt_nominal_stress_area_mm2": 8.78,
+    "bolt_nominal_tensile_demand_MPa": 55.21961199451437,
+    "capacity_certified": false
+  },
+  "stock_hinge_catalog": {
+    "radial_N": 1000,
+    "axial_N": 500,
+    "source": "JWWinco GN237 component table;not installed combined-wrench or hot-life rating"
+  },
+  "screw_stacks": [
+    {
+      "interface": "motor",
+      "screw": "M4x20 DIN7991",
+      "nominal_engagement_mm": 5.350199999999999,
+      "receipt_stack_spread_mm": 0.808,
+      "engagement_interval_mm": [
+        4.542199999999999,
+        6.158199999999999
+      ],
+      "required_usable_thread_mm": 7.1,
+      "minimum_nominal_tip_clearance_mm": 0.9418000000000004
+    },
+    {
+      "interface": "bearing",
+      "screw": "M4x12 DIN7991",
+      "nominal_engagement_mm": 4.3502,
+      "receipt_stack_spread_mm": 0.808,
+      "engagement_interval_mm": [
+        3.5422000000000002,
+        5.1582
+      ],
+      "required_usable_thread_mm": 6.5,
+      "minimum_nominal_tip_clearance_mm": 1.3417999999999999
+    },
+    {
+      "interface": "hinge_fixed",
+      "screw": "M4x20 DIN7991",
+      "nominal_projection_beyond_nut_mm": 9.625
+    },
+    {
+      "interface": "hinge_moving",
+      "screw": "M4x20 DIN7991",
+      "nominal_projection_beyond_nut_mm": 8.0502
+    },
+    {
+      "interface": "front_jaw_at_5mm_old_strip",
+      "screw": "M4x20 DIN7991",
+      "minimum_projection_mm": 2.2460000000000018
+    },
+    {
+      "interface": "lid",
+      "screw": "M4x20 DIN7991",
+      "nominal_projection_mm": 1.8
+    }
+  ],
+  "thermal_dimensional_sensitivities": [
+    {
+      "sensitivity_C": 20,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.0,
+      "remaining_allowance_mm": 3.0,
+      "stop_length_min_mm": 19.9,
+      "clearance_above_spring_working_min_mm": 3.3000000000000007
+    },
+    {
+      "sensitivity_C": 50,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.18914999999999998,
+      "remaining_allowance_mm": 2.81085,
+      "stop_length_min_mm": 19.910328099999997,
+      "clearance_above_spring_working_min_mm": 3.3103280999999996
+    },
+    {
+      "sensitivity_C": 65.5555556,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.28722777805800004,
+      "remaining_allowance_mm": 2.712772221942,
+      "stop_length_min_mm": 19.91568341112641,
+      "clearance_above_spring_working_min_mm": 3.315683411126411
+    },
+    {
+      "sensitivity_C": 70,
+      "shell_slot_longitudinal_allowance_mm": 3,
+      "expansion_sensitivity_mm": 0.31525,
+      "remaining_allowance_mm": 2.68475,
+      "stop_length_min_mm": 19.917213499999995,
+      "clearance_above_spring_working_min_mm": 3.3172134999999976
+    }
+  ],
+  "checks": {
+    "force_moment_equilibrium": true,
+    "positive_nominal_contact": true,
+    "coil_above_stop": true,
+    "spring_stop_load_below_catalog": true,
+    "motor_and_bearing_screws_nonbottoming": true,
+    "minimum_drive_thread_engagement": true,
+    "front_jaw_nut_engagement": true,
+    "ASA_expansion_clearance": true,
+    "base_gross_screen": true
+  },
+  "pass_all": true,
+  "physical_validation": false,
+  "limitations": [
+    "Gross demand screens,not FEA,fatigue or supplier hot strength approval.",
+    "Stock clamp cartridge grip,foot contact and mounting-thread capacity remain assembly/load checks.",
+    "Bend angle no longer sets bearing axis. Purchased mounting-height tolerances remain unpublished;check alignment and shim if needed.",
+    "Motor/tire/cartridge hot-service qualification remains open;manual M1 has no automatic thermal/jam cutoff."
+  ]
+}

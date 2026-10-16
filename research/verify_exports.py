@@ -12,7 +12,7 @@ if len(sys.argv)>1:
     import hashlib,math
     rev=(root/sys.argv[2]).resolve()
     manifest=json.loads((rev/'machining/manifest.json').read_text())
-    if manifest.get('revision') in ('R1','R2','S','S1','S2','T','T1'):
+    if manifest.get('revision') in ('R1','R2','S','S1','S2','T','T1','T2'):
         native_path=rev/manifest['native_file'];d=App.openDocument(str(native_path))
         native=[o for o in d.Objects if 'Role' in o.PropertiesList]
         assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)
@@ -37,17 +37,25 @@ if len(sys.argv)>1:
             q=Part.read(str(rev/'machining'/row['quote_step']))
             f=Part.read(str(rev/'machining'/row['finished_reference']))
             assert q.isValid() and f.isValid() and len(q.Solids)==len(f.Solids)==1
-            assert abs(q.Volume-f.Volume)<.001
-            assert abs(q.Volume-row['volume_mm3'])<.001
-            assert (center(q)-center(f)).Length<.0001
+            if row.get('quote_geometry')=='minor_holes_only':
+                expected=f.copy()
+                for cs in row['countersinks']:
+                    pt=App.Vector(cs['x_mm'],cs['entry_y_mm'],cs['z_mm']);axis=App.Vector(*cs['axis'])
+                    fill=Part.makeCone(cs['outer_diameter_mm']/2,cs['minor_diameter_mm']/2,cs['depth_mm'],pt,axis).cut(Part.makeCylinder(cs['minor_diameter_mm']/2,cs['depth_mm'],pt,axis))
+                    expected=expected.fuse(fill)
+                assert q.cut(expected).Volume+expected.cut(q).Volume<.01,row['id']
+                assert q.Volume>f.Volume
+            else:assert abs(q.Volume-f.Volume)<.001
+            assert abs(f.Volume-row['volume_mm3'])<.001
+            if not row.get('quote_geometry'):assert (center(q)-center(f)).Length<.0001
             local=byname[row['name']].Shape.copy()
             local.Placement=nominal.inverse().multiply(local.Placement)
-            assert abs(local.Volume-q.Volume)<.001
-            assert (center(local)-center(q)).Length<.0001
-            assert max(abs(a-b) for a,b in zip(bounds(local),bounds(q)))<.0001
+            assert abs(local.Volume-f.Volume)<.001
+            assert (center(local)-center(f)).Length<.0001
+            assert max(abs(a-b) for a,b in zip(bounds(local),bounds(f)))<.0001
             pairs.append(row['id'])
         expected={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper'}
-        if manifest['revision'] in ('S','S1','S2','T','T1'):expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
+        if manifest['revision'] in ('S','S1','S2','T','T1','T2'):expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
         if manifest['revision']=='R1':expected.add('R06_axle')
         assert set(pairs)==expected
         # Flat DXFs have no bend lines or dimensions that could be cut by mistake.
@@ -122,9 +130,9 @@ if len(sys.argv)>1:
                 assert ref.isValid() and len(ref.Solids)==1
                 assert solid.cut(ref).Volume+ref.cut(solid).Volume<.01,row['id']
             flat.append(row['id'])
-        assert len(flat)==(4 if manifest['revision'] in ('S','S1','S2','T','T1') else 3)
+        assert len(flat)==(4 if manifest['revision'] in ('S','S1','S2','T','T1','T2') else 3)
         printed=[]
-        if manifest['revision'] in ('S','S1','S2','T','T1'):
+        if manifest['revision'] in ('S','S1','S2','T','T1','T2'):
             for ident,name in [('S05_shell','S_printed_shell'),('S06_lid','S_printed_lid')]:
                 step=Part.read(str(rev/'print'/(ident+'.step')))
                 sh=byname[name].Shape.copy();sh.Placement=nominal.inverse().multiply(sh.Placement)

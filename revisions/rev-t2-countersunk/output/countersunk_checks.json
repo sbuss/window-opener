@@ -1,0 +1,129 @@
+{
+  "native_sha256": "4fcc478033dd77dcf59e984f56eca8e378a3719ed549822dad39fcd2682cb3d4",
+  "pass_all": true,
+  "finishing_washer_seats": [
+    {
+      "washer": "Front_capture_finish_washer_-22",
+      "bearing": "Front_capture_plate",
+      "screw": "Front_capture_M4_-22",
+      "back_y_mm": -33.175,
+      "head_face_y_mm": -35.675,
+      "washer_back_gap_mm": 0.0,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    },
+    {
+      "washer": "Front_capture_finish_washer_22",
+      "bearing": "Front_capture_plate",
+      "screw": "Front_capture_M4_22",
+      "back_y_mm": -33.175,
+      "head_face_y_mm": -35.675,
+      "washer_back_gap_mm": 0.0,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    },
+    {
+      "washer": "T_shell_finish_washer_-120",
+      "bearing": "T_shell_limiter_nut_-120",
+      "screw": "T_shell_screw_-120",
+      "back_y_mm": -124.36600252129865,
+      "head_face_y_mm": -126.86600252129865,
+      "washer_back_gap_mm": 1.4210854715202004e-14,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    },
+    {
+      "washer": "T_shell_finish_washer_-65",
+      "bearing": "T_shell_limiter_nut_-65",
+      "screw": "T_shell_screw_-65",
+      "back_y_mm": -124.36600252129865,
+      "head_face_y_mm": -126.86600252129865,
+      "washer_back_gap_mm": 1.4210854715202004e-14,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    },
+    {
+      "washer": "T_lid_finish_washer_-37",
+      "bearing": "S_printed_lid",
+      "screw": "T_lid_screw_-37",
+      "back_y_mm": -53.5,
+      "head_face_y_mm": -51.0,
+      "washer_back_gap_mm": 1.4210854715202004e-14,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    },
+    {
+      "washer": "T_lid_finish_washer_33",
+      "bearing": "S_printed_lid",
+      "screw": "T_lid_screw_33",
+      "back_y_mm": -70.5,
+      "head_face_y_mm": -68.0,
+      "washer_back_gap_mm": 0.0,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    },
+    {
+      "washer": "Front_slot_top_washer",
+      "bearing": "Front_capture_plate",
+      "screw": "Front_drawbolt",
+      "back_y_mm": -30.0,
+      "head_face_y_mm": -27.0,
+      "washer_back_gap_mm": 7.105427357601002e-15,
+      "support_overlap_mm3": 0.0,
+      "head_overlap_mm3": 0.0,
+      "contact_area_certified": false
+    }
+  ],
+  "drive_countersinks": [
+    {
+      "screw": "T_motor_screw_-16",
+      "head_recess_mm": 0.09999999999999432,
+      "nominal_thread_insertion_mm": 5.350200000000001,
+      "base_overlap_mm3": 0.0,
+      "minimum_remaining_web_mm": 2.668799999999999
+    },
+    {
+      "screw": "T_motor_screw_16",
+      "head_recess_mm": 0.09999999999999432,
+      "nominal_thread_insertion_mm": 5.350200000000001,
+      "base_overlap_mm3": 0.0,
+      "minimum_remaining_web_mm": 2.668799999999999
+    },
+    {
+      "screw": "T_bearing_screw_-16",
+      "head_recess_mm": 0.09999999999999432,
+      "nominal_thread_insertion_mm": 4.350200000000001,
+      "base_overlap_mm3": 0.0,
+      "minimum_remaining_web_mm": 2.668799999999999
+    },
+    {
+      "screw": "T_bearing_screw_16",
+      "head_recess_mm": 0.09999999999999432,
+      "nominal_thread_insertion_mm": 4.350200000000001,
+      "base_overlap_mm3": 0.0,
+      "minimum_remaining_web_mm": 2.668799999999999
+    }
+  ],
+  "head_style": "All15 added metric screws DIN7991 socket flat head;factory wheel/clamp screws unchanged",
+  "nominal_spring_screw_tip_y_mm": -97.0,
+  "spring_screw_projection_below_locknut_mm": 4.1000000000000085,
+  "lid_pocket_shift_mm": 2.5,
+  "ASA_web_nominal_float_mm": 0.7,
+  "base_right_outside_x_mm": 37.5,
+  "guard_right_inside_x_mm": 38.5,
+  "nominal_base_guard_gap_mm": 1.0,
+  "guard_gap_budget_remaining_mm": 0.319,
+  "physical_validation": false,
+  "limitations": [
+    "Washer CAD imported from supplier;advertised90degree compatibility is not a certified contact-area/preload rating.",
+    "Supplier washer CAD cup angles differ from its90degree textual seat description;nominal rim seating/interference only checked. Verify actual selected DIN7991 head seating on receipt.",
+    "Supplier depth/minor-hole configuration and real fastener tolerances need preview/receipt checks.",
+    "No tapered seat in ASA or slotted spring plate;metal finish rims remain raised."
+  ]
+}

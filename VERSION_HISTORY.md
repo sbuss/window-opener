@@ -1,5 +1,66 @@
 # Model milestones
 
+## Rev T2 countersunk assembly hardware — 2026-10-16
+
+Branch:`codex/countersunk-rev-t2`. User requests countersunk screws. Preserves
+T1,T,S2 and earlier native milestones/tags. New complete candidate under
+`revisions/rev-t2-countersunk/`:native/source,assembly STEP,four sheet STEP/DXF
+parts,two ASA parts,matching ZIPs,exact priced BOM and T1/T2 interactive review.
+
+All15 added metric screws now DIN7991 socket flat heads:12 M4×20,2 M4×12
+bearing and1 M5×70 spring adjuster. Four factory-compatible wheel screws and
+purchased clamp/set screws retain their specified head styles. Four underside
+base countersinks replace motor/bearing socket heads and flat washers. Their
+8.2mm major diameters initially failed half-die clearance at the right side;
+right flange moved1.5mm outward. Guard width86→86.5mm retains3mm wall and1mm
+nominal right metal/guard gap. Both motor/bearing axes and stock floor mounting
+remain unchanged. No front bearing flange or precision bore reintroduced.
+
+Six stock WFNSH4SS solid finish washers seat jaw/shell/lid heads;one WFNSH5SS
+seats the slotted spring-adjuster head. No tapered seat cut in ASA or slot.
+Finishing rims are raised,not flush everywhere. Lid captive nuts/pockets move
+2.5mm upward to preserve20mm screw engagement. Shell metal limiter stack and
+0.7mm nominal plastic float remain. All exact screws are verified full thread.
+Part count stays61 required pieces/26 purchase lines;stock subtotal$149.39,
+$1.65 aboveT1,before shipping/tax/custom fabrication. New hardware joins existing
+BelMetric basket. Four countersink operations are unquoted additional work.
+Custom metal429.62g. No order,upload,push or remote repository created.
+
+SendCutSend's current instructions require minor holes only in uploaded files.
+S01 quote STEP/DXF retain4.8mm minor holes;configure four90°countersinks from
+below,8.2mm major/1.7mm nominal depth. Finished-reference STEP/native retain
+actual countersinks. Export verifier independently reconstructs the material
+removed for countersinks and distinguishes quote from finished geometry.
+Actual default hole resizing and job direction/dimensions need supplier preview
+acceptance;do not silently accept a different bore/head/depth.
+
+Current native SHA256
+`4fcc478033dd77dcf59e984f56eca8e378a3719ed549822dad39fcd2682cb3d4`:
+109 valid native features/479 assembly solids;four independent DXF reconstructions,
+quote/finished STEP/native consistency and two closed print pairs pass.3,472
+nominal changed-part pair checks,13 release/36 site poses plus both slot ends
+(each4 release/12 site poses) pass with no checked interference. Four stock
+mount foot seats/nominal shaft axes and thread-core witnesses pass. All seven
+catalog finishing-washer backs/head planes checked separately for placement
+and interference;four drive heads sit0.1mm recessed. Supplier washer CAD cup
+angles differ from its textual90°seat description;nominal rim seating only is
+verified,not contact area/preload. Actual selected head seating remains receipt
+verification,not an invented supplier tolerance rating.5,760 correlated static
+cases,gross load/heat screens and screw stacks (including±0.381mm countersink
+depth budget) pass. Final countersink major/tool margins,print bounds and metal/
+guard clearance screened. Browser controls/render inspected;BOM quantities,
+local links and package bytes checked against final sources. T1 native SHA
+`396afd18238a0f63dcff1891b5c5c7d90be2ad7cd5b32a99b5a519e5155d8dc7`
+and older T/S2 hashes remain unchanged.
+
+Physical/supplier checks remain explicit:existing site/yoke/tube/pulley motion,
+conduit system sourcing,bend/countersink sequence and quote acceptance,actual
+heads/threads/clamp grip,mount height/flatness,washer contact,hinge combined hot
+life,printed fit/creep,traction and motor/tire hot duty. CAD is not a physically
+proven installation or hot-service qualification. Manual M1 remains attended
+hold-to-run with normal endpoint limits;automatic jam/thermal protection and
+smart-home control remain deferred.
+
 ## Rev T1 stock bearing on flat base — 2026-10-16
 
 Branch:`codex/floor-bearing-rev-t1`. User directs removal of T's front bearing
