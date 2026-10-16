@@ -14,7 +14,7 @@ sleeves join goBILDA;existing BelMetric12mm screws serve the top fixings.
 Mouser is no longer needed for mechanical purchases. Fifth return bend and two taps are unquoted fabrication
 work. Stock motor/bearing mounts remain on the common floor. Guard86.5mm wide.
 
-[Compare preserved T2 and new T3](http://127.0.0.1:8784/output/comparison.html) ·
+[View current model](http://127.0.0.1:8784/output/comparison.html) ·
 [Current fabrication guide](revisions/rev-t3-top-cover/sendcutsend/UPLOAD_GUIDE.md) ·
 [Assembly and service](revisions/rev-t3-top-cover/MANUFACTURING.md).
 Previous milestones remain preserved. Use matched T3 cut/print files;verify

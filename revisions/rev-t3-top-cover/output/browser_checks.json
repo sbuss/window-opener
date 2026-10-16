@@ -1,6 +1,7 @@
 {
   "pass_all": true,
-  "frames": 2,
+  "frames": 1,
+  "prior_model_displayed": false,
   "page_errors": [],
   "checked_views": [
     "perspective",
@@ -27,8 +28,8 @@
     ]
   ],
   "preview_files_local": [
-    "/tmp/transom-rev-t3-comparison.png",
-    "/tmp/transom-rev-t3-covered.png"
+    "/tmp/transom-current-chassis.png",
+    "/tmp/transom-current-covered.png"
   ],
   "scope": "Local browser UI and rendered CAD meshes,not physical clearance proof."
 }

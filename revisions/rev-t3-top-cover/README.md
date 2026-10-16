@@ -1,6 +1,6 @@
 # Rev T3 — two top enclosure screws
 
-[Interactive preserved T2 / new T3](http://127.0.0.1:8784/output/comparison.html).
+[Interactive current model](http://127.0.0.1:8784/output/comparison.html).
 Two M4×12 countersunk screws from above retain both printed enclosure halves
 to tapped M4 holes in the metal body. The bottom is solid3mm ASA with an
 overlapping seam. No underside enclosure screws,retaining arms or captive nuts.

@@ -1,5 +1,15 @@
 # Model milestones
 
+## Single current-model viewer —2026-10-16
+
+Branch:`codex/single-model-view`. User requests only one model on screen.
+Current review URL retains its path but now shows one full-width T3 model,
+with covers,structure,camera and motion controls. Generator/checker updated
+so regeneration retains the single view. Previous native models,tags and
+archived review files remain in Git;no CAD,parts or fabrication changes.
+Browser validates one current-model frame,no prior-model frame,controls and
+rendering. Existing native/export/fit reports remain valid for unchanged CAD.
+
 ## T3.1 sleeve procurement and materials review —2026-10-16
 
 Branch:`codex/materials-review-t3`. Purchasing-only update;no geometry changes.
