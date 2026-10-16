@@ -1,0 +1,59 @@
+{
+  "native_sha256": "1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa",
+  "uploaded_step_sha256": "b206b54b0a2fdfdfea2af6c2f8a3b124d662b56e3a3b5efea983b3d50bedbdcd",
+  "uploaded_hanger_sha256": "0feae2d2b33bd3485bf9a9318f79aea2310d2f4f120db33f02a19f319c4f4360",
+  "pass_all": true,
+  "supplier": "SendCutSend",
+  "date": "2026-10-16",
+  "upload_file": "S01_base_T6.step",
+  "hanger_file": "S02_rear_hanger_T6.step",
+  "material": "5052-H32",
+  "thickness_in": 0.187,
+  "quantity": 1,
+  "bend_rotations_deg": [
+    90,
+    90,
+    90,
+    90,
+    90
+  ],
+  "relief_warnings": 0,
+  "deformation_waiver_accepted": false,
+  "countersink_count": 4,
+  "countersink_preset_inches": [
+    0.315,
+    0.164
+  ],
+  "countersink_angle_deg": 90,
+  "countersink_direction": "down: floor underside",
+  "taps": [
+    {
+      "thread": "M4x0.7",
+      "quantity": 2,
+      "purpose": "cover only"
+    }
+  ],
+  "hinge_taps": 0,
+  "hinge_slots": 4,
+  "hanger": {
+    "material": "304 stainless",
+    "thickness_in": 0.125,
+    "bend_deg": 93,
+    "quantity": 1,
+    "price_usd": 21.41
+  },
+  "deburring": true,
+  "protective_coating": false,
+  "base_price_usd": 69.66,
+  "cart_subtotal_usd": 99.44,
+  "cart_item_count": 4,
+  "shipping_display": "FREE",
+  "tax_finalized": false,
+  "saved_cart_name": "Transom opener T6 - adjustable hinge slots",
+  "saved_cart_reference": "CM08B333",
+  "previous_saved_cart_preserved": "C9756329",
+  "purchase_made": false,
+  "final_manufacturing_review_accepted": false,
+  "physical_validation": false,
+  "approval_review_note": "Next action initially rejected over a hovered size-restriction tooltip. Screenshot proved this was the disabled,unselected dimple-forming service. Bend-only hanger93degrees passed and continued normally;no waiver accepted."
+}

@@ -1,0 +1,27 @@
+[
+  {
+    "sku": "SF4X25SS",
+    "fields": {
+      "SKU Name": "Flat Socket Head Stainless Full M4X25 Coarse DIN 7991",
+      "Single Active Price": "0.19",
+      "Thread Amount": "Full Thread",
+      "Overall Length": "25mm",
+      "Threaded Length": "22.7mm",
+      "Tab 2 - Technical Drawing Download": "<a href=\"https://belmetric.com/content/A-PDF_Drawings/SF4X25SS.pdf\" target=\"_blank\" aria-label=\"Click for Technical Drawing PDF - SF4X25SS - Opens in a new window\">Click for Technical Drawing PDF - SF4X25SS</a></p><p><a href=\"https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pSF4X25SS_en_US_datasheet_template_1_ecommerce-en_US.pdf\" target=\"_blank\" aria-label=\"Click for Datasheet PDF - SF4X25SS - Opens in a new window\">Click for Datasheet PDF - SF4X25SS</a></p>"
+    },
+    "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
+    "checked": "2026-10-16"
+  },
+  {
+    "sku": "NFF4SS",
+    "fields": {
+      "SKU Name": "M4X0.7 Smooth Flange Nut - A2 Stainless DIN 6923",
+      "Single Active Price": "0.19",
+      "Flange Width": "9.7mm",
+      "Flange Type": "Smooth",
+      "Tab 2 - Technical Drawing Download": "<a href=\"https://belmetric.com/content/A-PDF_Drawings/NFF4SS.pdf\" target=\"_blank\" aria-label=\"Click for Technical Drawing PDF - NFF4SS - Opens in a new window\">Click for Technical Drawing PDF - NFF4SS</a></p><p><a href=\"https://bel-metric-prod.asset.akeneo.cloud/priint_generated_datasheets/pdf/pNFF4SS_en_US_datasheet_template_1_ecommerce-en_US.pdf\" target=\"_blank\" aria-label=\"Click for Datasheet PDF - NFF4SS - Opens in a new window\">Click for Datasheet PDF - NFF4SS</a></p>"
+    },
+    "url": "https://belmetric.com/flanged-nut-smooth-a2-stainless-din-6923/",
+    "checked": "2026-10-16"
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "native_sha256": "1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa",
+  "pass_all": true,
+  "stock_mount_seats": [
+    {
+      "part": "Motor_clamp_88",
+      "x_mm": -16,
+      "z_mm": -85.85,
+      "foot_y_mm": -106.4162025212986,
+      "spacer_top_y_mm": -106.41620252129866,
+      "seat_gap_mm": 5.684341886080802e-14
+    },
+    {
+      "part": "Motor_clamp_88",
+      "x_mm": 16,
+      "z_mm": -85.85,
+      "foot_y_mm": -106.4162025212986,
+      "spacer_top_y_mm": -106.41620252129866,
+      "seat_gap_mm": 5.684341886080802e-14
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": -16,
+      "z_mm": -29.7,
+      "foot_y_mm": -113.41620882580702,
+      "spacer_top_y_mm": -113.41620252129866,
+      "seat_gap_mm": -6.304508360699401e-06
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": 16,
+      "z_mm": -29.7,
+      "foot_y_mm": -113.41620882580702,
+      "spacer_top_y_mm": -113.41620252129866,
+      "seat_gap_mm": -6.304508360699401e-06
+    }
+  ],
+  "shaft_axes": [
+    {
+      "part": "GM37_output_shaft",
+      "x_mm": 0.0,
+      "y_mm": -89.41620252129866,
+      "axis": [
+        0.0,
+        -7.579708976757306e-17,
+        1.0
+      ]
+    },
+    {
+      "part": "Stock_bearing_cartridge",
+      "x_mm": -7.741631854685238e-06,
+      "y_mm": -89.41619585002225,
+      "axis": [
+        0.0,
+        -6.661338147750937e-16,
+        1.0
+      ]
+    }
+  ],
+  "nominal_axis_offset_mm": 1.0219529965007966e-05,
+  "axis_alignment_abs_dot": 1.0,
+  "nominal_shaft_height_above_floor_mm": 27.0,
+  "bearing_height_stack_mm": [
+    24,
+    3
+  ],
+  "motor_height_stack_mm": [
+    17,
+    10
+  ],
+  "bearing_axis_depends_on_sheet_bend_angle": false,
+  "manufactured_alignment_verified": false,
+  "physical_validation": false,
+  "receipt_check": "Purchased height tolerances unpublished;dry-fit loose coupling without shaft side force,adjust mount position or metal shim if required. Recheck screw engagement if shimmed.",
+  "scope": "Nominal manufacturer native geometry plus explicit metal seating witnesses. Not supplier tolerance/flatness or installed grip proof."
+}

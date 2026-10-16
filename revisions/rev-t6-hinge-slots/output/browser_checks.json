@@ -1,0 +1,11 @@
+{
+  "native_sha256": "1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa",
+  "pass_all": true,
+  "method": "Chrome browser UI via browser-client;one current-model iframe,no old-model panel,one rendered canvas,zero captured console errors",
+  "model_heading": "T6 \u00b7 Adjustable hinge mounts",
+  "single_model": true,
+  "canvas_count": 1,
+  "errors": [],
+  "cover_inspection": true,
+  "physical_validation": false
+}

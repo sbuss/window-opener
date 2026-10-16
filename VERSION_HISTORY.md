@@ -1,5 +1,21 @@
 # Model milestones
 
+## Rev T6 — adjustable hinge mounts —2026-10-16
+
+Branch:`codex/hinge-adjustment-t6`;milestone tag:`rev-t6-hinge-slots`.
+Native SHA256:`1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa`.
+T5 native remains unchanged atSHA`7c990f112942358cae9b75479f58d43897bef9cff9df006cb5379ef2b9580e08`;all older milestones preserved. Git status was clean and this SHA was verified before creating the new revision;no native GUI edits were overwritten.
+
+The user superseded hinge tapping with a request for assembly slop. Replaced four4.8mm round holes in the base and rear hanger with4.8x6.8mm rounded slots,parallel to the hinge pin. The stock hinge remains unmodified;M4x20 countersunk screws and M4 nuts remain,with four purchased9ODx4.3IDx0.8mm WF4SS washers bridging the slots. No hinge taps;two M4x0.7 cover taps remain. Materials,base reliefs/countersinks,nominal hardpoints,drive and printed geometry unchanged. Mechanical shopping is28 lines/57 pieces,$151.35 before shipping/tax;the four added washers cost$0.28 in the existing BelMetric basket.
+
+Independent slot checks verify full-diameter screw clearance over±1mm hinge travel,minimum35.92mm² nominal washer backing and7.2502mm minimum nominal projection beyond hinge nuts. Complete-hinge translation±1mm along the pin passes nominal/release/site motion. An exploratory−1mm whole-chassis shift produced spring/coupler interference;its failing report is retained inresearch/whole_chassis_offset_failure.json. This is **not** an approved chassis adjustment:keep wheel/spring at the intended station and slide both hinge leaves together for mounting-pattern fit. Slots are tightened after setup,not left loose.
+
+Native/STEP/four closed DXFs/closed print STLs,nominal and spring-slot-extreme motion,bend/print clearances,drive alignment,screw seats/engagement,load/heat screens,cover retention,sleeve fit and single-model browser checks passed with the same current native SHA. Matching sources,exports,packages and documentation are committed together. The current loopback viewer remains atport8784.
+
+SendCutSend live configuration:five90-degree base bends,no relief waiver,four underside0.315/0.164/90-degree countersinks,two M4 cover taps,deburring;rear hanger93-degree bend. Exactly four quantity-one cart entries. New saved cart **CM08B333 — Transom opener T6 - adjustable hinge slots**;subtotal**$99.44**,FREE shipping displayed,before tax/final address validation. Prior saved cartC9756329 retained. No order/payment made. An initial automatic-review block concerned the hovered,disabled dimple-forming service;read-only screenshot/DOM inspection distinguished it from the supported selected bend before normal continuation.
+
+Validation status:checked digital prototype and online supplier configuration,not physically proven. Remaining physical checks include actual yoke strip thickness/gap/contact,stock hinge pattern/head seating and clamp grip,received shaft/bearing and mounting-height fit,actual ASA print and heat/creep/duty behavior,and final conduit selection/hole fit. Manual M1 controls remain unchanged and attended hold-to-run. Supplier online configuration does not establish final manufacturing acceptance or an installed load/temperature rating.
+
 ## Rev T5 — supplier fit corrections —2026-10-16
 
 Branch:`codex/sendcutsend-fit-t5`;milestone tag:`rev-t5-supplier-fit`.
