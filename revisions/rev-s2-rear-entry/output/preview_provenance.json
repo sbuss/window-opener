@@ -1,0 +1,9 @@
+{
+  "native_sha256": "11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41",
+  "image": "s2_rear_entry.png",
+  "actual_generated_meshes": true,
+  "old_revision": "rev-s1-slotted-spring",
+  "new_revision": "rev-s2-rear-entry",
+  "view": "Actual CAD covered rear view;also inspected covers off at1.1degree release",
+  "physical_validation": false
+}

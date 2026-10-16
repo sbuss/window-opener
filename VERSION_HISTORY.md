@@ -1,5 +1,58 @@
 # Model milestones
 
+## Rev S2 rear conduit entry correction — 2026-10-15
+
+Branch: `codex/rear-entry-rev-s2`; milestone: `rev-s2-rear-entry`.
+Files: `revisions/rev-s2-rear-entry/`. Native SHA256
+`11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41`.
+S1 native remains `ce977b6e3023adc5a27a7de9fa0727e3467c3ae0a5fd59e579bea64ced73ea71`;
+S and all earlier milestones are preserved.
+
+Corrects the single conduit fitting from the wheel end to the rear hinge
+end. The existing stock HG13-S-M16 fitting seats against the 4.7498mm metal
+rear flange at X=-16,Y=-94,Z=-165.5,through a 16.5mm laser-cut hole.
+The ASA shell has a 27mm clearance opening around the 24mm fitting body;
+the former front opening is closed. A 1.5mm stock seal and defined 3.5mm
+locknut leave 1.2502mm nominal thread projection. No new purchased parts,
+custom brackets or CNC features. The 6mm spring slot and its lock remain.
+
+Wire routing is checked as a 7mm bundle with two opposite 30-degree R21mm
+arcs around the motor rear corner. Ten maximum-OD Alpha3051 wires fit a
+3/4/3 hex packing within 6.5024mm. Manufacturer specifies 10× wire diameter
+minimum bend radius (16.256mm at maximum OD); the conservative innermost
+wire's inside radius in this guide is at least 16.6872mm. This is the short
+internal wire route,not the external conduit bend. Fit the shell and entry
+and route wires before installing the motor. Shell removal requires
+supporting/withdrawing the rear fitting with service slack;do not force
+the closed shell opening past a fitted connector.
+
+Delivered: updated native/assembly STEP, four sheet-metal STEP/DXF pairs,
+base flat STEP, two printable STEP/four STL meshes, updated SendCutSend and
+ASA ZIPs,82-row BOM, revised assembly/printing instructions, source and
+verification reports,and synchronized S1/S2 interactive comparison with
+rear view and covered/exposed screenshots.
+
+Verified:113 valid native components and483 matching assembly STEP solids.
+Four DXFs independently reconstructed;the modified base flat reference
+matches. Both print STEP pairs and four closed STL meshes pass. At each
+spring slot position -59,-56,-53mm,3,664 nominal part pairs,13 release
+poses and36 site/linkage poses have no checked unintended overlap. Rear
+entry regression verifies rear-facing position,clear metal/print openings,
+closed former front port,thread projection and the conservative wire-route
+clearance through13 release poses. Bend-tool clearances pass including
+new rear hole. Existing5,760 static cases remain;the rear port net-section
+K2 comparison is122.5MPa against the stated150MPa comparison. This is a
+net ligament screen,not FEA/local hole fatigue or supplier hot allowables.
+Package,local-link and JavaScript checks pass against this exact native.
+Actual browser CAD views inspected covered and at maximum release.
+
+Physical status remains an uncommissioned digital prototype. No supplier
+acceptance,new quote,wire routing/maintenance demonstration,clamp grip,
+printed hot-life,thermal cycling or actual operating proof. Site geometry
+and stock receipt dimensions remain as recorded in Rev S/S1. External
+conduit flex/restoring force and real termination access require physical
+commissioning. No purchases,uploads or remote push.
+
 ## Rev S1 slotted spring mount — 2026-10-15
 
 Branch: `codex/slotted-spring-rev-s1`; milestone: `rev-s1-slotted-spring`.

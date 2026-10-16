@@ -1,0 +1,16 @@
+{
+  "reason": "Correct wheel-end entry back to hinge end,retaining S1 spring slots",
+  "wire_source": "https://www.alphawire.com/en/products/wire/hook-up-wire/premium/3051",
+  "checked": "2026-10-15",
+  "wire_OD_nominal_in": 0.062,
+  "wire_OD_max_in": 0.064,
+  "wire_bend_radius_minimum_diameters": 10,
+  "wire_temperature_range_C": [
+    -40,
+    105
+  ],
+  "internal_bundle_centerline_radius_mm": 21,
+  "minimum_wire_inside_radius_mm": 16.6872,
+  "external_conduit_bend_not_the_internal_wire_bend": true,
+  "physical_validation": false
+}
