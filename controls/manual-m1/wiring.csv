@@ -1,0 +1,26 @@
+connection,from,to,notes
+01,J1 center pin,FH1 input,12 V positive; verify plug center positive before connecting motor
+02,FH1 output,SW1 lug 3,PLUS after installed 2 A ATO fuse
+03,SW1 lug 3,SW1 lug 4,PLUS crossover jumper
+04,J1 sleeve,SW1 lug 1,ZERO return; NOT sleeve shunt
+05,SW1 lug 1,SW1 lug 6,ZERO crossover jumper
+06,SW1 lug 2,JX port 1,Node X wall-to-window wire
+07,JX port 2,LO black COM,OPEN limit common
+08,JX port 3,DO cathode wire pigtail,Banded end of OPEN diode
+09,LO red NC,JP port 1,OPEN limit normally closed contact
+10,DO anode wire pigtail,JP port 2,Unbanded end of OPEN diode
+11,JP port 3,Motor P,Motor lead commissioned as positive for OPEN
+12,SW1 lug 5,JY port 1,Node Y wall-to-window wire
+13,JY port 2,LC black COM,CLOSE limit common
+14,JY port 3,DC cathode wire pigtail,Banded end of CLOSE diode
+15,LC red NC,JQ port 1,CLOSE limit normally closed contact
+16,DC anode wire pigtail,JQ port 2,Unbanded end of CLOSE diode
+17,JQ port 3,Motor Q,Motor lead commissioned as negative for OPEN
+18,Motor P,C1 lead 1,100 nF X7R; short soldered joint
+19,Motor Q,C1 lead 2,Nonpolarized capacitor; short soldered joint
+20,Motor P,TVS1 end 1,Bidirectional CA type only; short soldered joint
+21,Motor Q,TVS1 end 2,Bidirectional CA type; either orientation
+22,LO blue NO,insulated unused,Insulate separately; no connection
+23,LC blue NO,insulated unused,Insulate separately; no connection
+24,J1 sleeve shunt,insulated unused,Do not confuse sleeve shunt with sleeve
+25,Motor encoder wires,insulated unused,Identify the two motor-power leads from motor drawing; encoder unused

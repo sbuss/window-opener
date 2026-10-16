@@ -1,6 +1,11 @@
 # Controller and wiring contract - Rev A (historical)
 
-**Current system architecture:** [Rev C unified wall controls and one-conduit design](rev-c/SYSTEM_DESIGN.md).
+**Current attended manual build:** [Manual M1 hold-to-run wiring and buying list](manual-m1/README.md).
+The user selected manual operation first, releasing to stop. M1 uses a DPDT
+power switch and directional power limits, with no logic board or firmware.
+It replaces the historical manual circuit below for this phase.
+
+**Future smart system architecture:** [Rev C unified wall controls and one-conduit design](rev-c/SYSTEM_DESIGN.md).
 
 **Superseded design direction:** [Rev B board architecture and tested control core](rev-b/BOARD_DESIGN.md). Rev A below is retained for history, not a protected build instruction. Rev B is not yet a fabricated or flashed controller.
 

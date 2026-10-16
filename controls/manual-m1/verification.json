@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "revision": "Manual M1",
+  "date": "2026-10-16",
+  "selector_limit_states": [
+    {
+      "command": "OPEN",
+      "open_limit_actuated": false,
+      "close_limit_actuated": false,
+      "motion": "OPEN"
+    },
+    {
+      "command": "OPEN",
+      "open_limit_actuated": false,
+      "close_limit_actuated": true,
+      "motion": "OPEN"
+    },
+    {
+      "command": "OPEN",
+      "open_limit_actuated": true,
+      "close_limit_actuated": false,
+      "motion": "STOP"
+    },
+    {
+      "command": "OPEN",
+      "open_limit_actuated": true,
+      "close_limit_actuated": true,
+      "motion": "STOP"
+    },
+    {
+      "command": "OFF",
+      "open_limit_actuated": false,
+      "close_limit_actuated": false,
+      "motion": "STOP"
+    },
+    {
+      "command": "OFF",
+      "open_limit_actuated": false,
+      "close_limit_actuated": true,
+      "motion": "STOP"
+    },
+    {
+      "command": "OFF",
+      "open_limit_actuated": true,
+      "close_limit_actuated": false,
+      "motion": "STOP"
+    },
+    {
+      "command": "OFF",
+      "open_limit_actuated": true,
+      "close_limit_actuated": true,
+      "motion": "STOP"
+    },
+    {
+      "command": "CLOSE",
+      "open_limit_actuated": false,
+      "close_limit_actuated": false,
+      "motion": "CLOSE"
+    },
+    {
+      "command": "CLOSE",
+      "open_limit_actuated": false,
+      "close_limit_actuated": true,
+      "motion": "STOP"
+    },
+    {
+      "command": "CLOSE",
+      "open_limit_actuated": true,
+      "close_limit_actuated": false,
+      "motion": "CLOSE"
+    },
+    {
+      "command": "CLOSE",
+      "open_limit_actuated": true,
+      "close_limit_actuated": true,
+      "motion": "STOP"
+    }
+  ],
+  "checks": [
+    "12 selector/limit states: polarity, stopped endpoints and retreat",
+    "no ideal direct supply short in any state",
+    "physical lug net assignments agree with selector",
+    "diode fault demonstrations and open-contact inhibition",
+    "14 priced rows, CSV/JSON/Markdown/HTML agreement",
+    "25 wire connections, local links and SVG XML validity",
+    "native S2 CAD hash preserved"
+  ],
+  "fault_findings": [
+    "DO short defeats LO stopping; circuit is not single-fault tolerant",
+    "DO reversed defeats stop and prevents retreat at LO",
+    "DC short defeats LC stopping; circuit is not single-fault tolerant",
+    "DC reversed defeats stop and prevents retreat at LC"
+  ],
+  "subtotal_usd": "105.18",
+  "native_sha256": "11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41",
+  "wire_example": {
+    "loop_metres": 6,
+    "ambient_C": 65.5556,
+    "current_A": 1.6,
+    "resistance_ohm": 0.37846970005606806,
+    "drop_V": 0.6055515200897089,
+    "loss_W": 0.9688824321435344
+  },
+  "limits": "Ideal DC connectivity and document checks only. No physical electrical build, contact/transient life, installed flag/wire routing, thermal or CAD fit qualification."
+}

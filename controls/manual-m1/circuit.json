@@ -1,0 +1,19 @@
+{
+  "selector": {
+    "OPEN": [["PLUS","X"],["ZERO","Y"]],
+    "OFF": [],
+    "CLOSE": [["ZERO","X"],["PLUS","Y"]]
+  },
+  "limits": [
+    {"id":"LO","nodes":["X","P"],"NC":true,"common_wire":"black","nc_wire":"red"},
+    {"id":"LC","nodes":["Y","Q"],"NC":true,"common_wire":"black","nc_wire":"red"}
+  ],
+  "diodes": [
+    {"id":"DO","anode":"P","cathode":"X"},
+    {"id":"DC","anode":"Q","cathode":"Y"}
+  ],
+  "motor": ["P","Q"],
+  "suppression": {"C1":["P","Q"],"TVS1_bidirectional":["P","Q"]},
+  "switch_lugs": {"1":"ZERO","2":"X","3":"PLUS","4":"PLUS","5":"Y","6":"ZERO"},
+  "switch_closed_pairs": {"OPEN":[["2","3"],["5","6"]],"OFF":[],"CLOSE":[["2","1"],["5","4"]]}
+}

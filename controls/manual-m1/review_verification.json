@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "ui_states": 12,
+  "page_errors": [],
+  "desktop_horizontal_overflow": false,
+  "mobile_horizontal_overflow": false,
+  "preview": "/tmp/transom-manual-m1-wiring.png",
+  "limitation": "Local display and ideal-state presentation, not physical hardware."
+}

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 760" role="img" aria-labelledby="title desc">
+<title id="title">Manual M1 reversing motor circuit</title>
+<desc id="desc">A center-off reversing switch feeds the motor through two normally closed directional limits. Both bypass diode cathode bands face the wall switch. A ceramic capacitor and bidirectional TVS are across motor terminals.</desc>
+<style>text{font-family:Arial,sans-serif;fill:#18323e;font-size:19px}.wire{fill:none;stroke:#314e5b;stroke-width:4;stroke-linejoin:round}.part{fill:#fff;stroke:#314e5b;stroke-width:3}.small{font-size:16px}.heading{font-size:29px;font-weight:bold}.note{fill:#8c4b18}.node{fill:#314e5b}.diode{fill:#c88136;stroke:#8c4b18;stroke-width:3}</style>
+<rect width="1400" height="760" fill="#f7f5ef"/>
+<text x="38" y="48" class="heading">M1 / Hold to move · release to stop</text>
+<text x="38" y="79">12 V DC only • electrical schematic, not physical lug orientation</text>
+<rect x="35" y="210" width="350" height="335" rx="12" class="part"/>
+<text x="57" y="242" font-weight="bold">Wall box / SW1 reversing DPDT</text>
+<text x="57" y="281">J1 center + → F1 2 A → PLUS</text>
+<text x="57" y="314">J1 sleeve → ZERO</text>
+<text x="57" y="360">Lugs 3 + 4 = PLUS</text>
+<text x="57" y="391">Lugs 1 + 6 = ZERO</text>
+<text x="57" y="431">Open: 2–3 and 5–6 closed</text>
+<text x="57" y="462">Off: both poles open</text>
+<text x="57" y="493">Close: 2–1 and 5–4 closed</text>
+<path d="M385 250H680 M800 250H1050V325 M385 510H680 M800 510H1050V435" class="wire"/>
+<text x="398" y="280">X / lug 2</text><text x="398" y="490">Y / lug 5</text>
+<path d="M680 250H710L770 250H800 M680 510H710L770 510H800" class="wire"/>
+<circle cx="710" cy="250" r="5" class="node"/><circle cx="770" cy="250" r="5" class="node"/>
+<circle cx="710" cy="510" r="5" class="node"/><circle cx="770" cy="510" r="5" class="node"/>
+<text x="610" y="285">LO / OPEN limit, NC</text><text x="604" y="490">LC / CLOSE limit, NC</text>
+<path d="M465 250V155H690 M720 155H960V250 M465 510V605H690 M720 605H960V510" class="wire"/>
+<path d="M720 139L690 155L720 171Z M720 589L690 605L720 621Z" class="diode"/>
+<path d="M686 134V176 M686 584V626" stroke="#8c4b18" stroke-width="5"/>
+<text x="570" y="122">DO / band ← X</text><text x="570" y="655">DC / band ← Y</text>
+<text x="752" y="139" class="small">anode P</text><text x="752" y="640" class="small">anode Q</text>
+<g class="node"><circle cx="465" cy="250" r="6"/><circle cx="960" cy="250" r="6"/><circle cx="465" cy="510" r="6"/><circle cx="960" cy="510" r="6"/></g>
+<circle cx="1050" cy="380" r="55" class="part"/><text x="1033" y="390" class="heading">M</text>
+<text x="998" y="231">P</text><text x="999" y="542">Q</text>
+<path d="M1050 250H1310V355 M1310 405V510H1050 M1190 250V366 M1190 391V510" class="wire"/>
+<path d="M1173 366H1207 M1173 391H1207" class="wire"/>
+<rect x="1293" y="355" width="34" height="50" class="part"/>
+<path d="M1298 368L1322 392M1322 368L1298 392" class="wire"/>
+<text x="1137" y="332" class="small">C1</text><text x="1119" y="428" class="small">100 nF</text>
+<text x="1255" y="332" class="small">TVS1</text><text x="1227" y="437" class="small">bidirectional CA</text>
+<text x="988" y="576" class="small">Suppression at motor, short leads.</text>
+<text x="38" y="632" class="note">Both diode bands face the switch.</text>
+<text x="38" y="662" class="small">Limits: black COM / red NC.</text>
+<text x="38" y="686" class="small">Blue NO leads unused and insulated.</text>
+<text x="38" y="730" class="note">Attended operation: release on stall/slip. Fuse protects wiring; it does not detect a 1.6 A motor stall.</text>
+</svg>

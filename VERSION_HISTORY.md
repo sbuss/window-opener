@@ -1,5 +1,42 @@
 # Model milestones
 
+## Manual M1 hold-to-run electrical release — 2026-10-16
+
+Branch: `codex/manual-first`. Electrical documentation milestone, no geometry
+regeneration. User chose hold Open/Close with release to stop and deferred smart
+home control. Files: `controls/manual-m1/`; current purchasing pointer updated.
+
+Replaces phase-one H-bridge/logic purchases with a spring-return DPDT motor-power
+switch, two prewired power-rated NC end switches and two directionally oriented
+bypass diodes. Includes bidirectional motor TVS, X7R capacitor, inline wiring
+fuse, matching 2.1 mm jack and cool-located 12 V wall supply. Delivers exact
+14-line vendor-consolidated BOM, CSV/JSON, 25-connection netlist, terminal-level
+SVG and interactive review, build/commissioning guide and source distinctions.
+Public electrical starter allowance $105.18 before shipping/tax, or $83.23
+without purchased wall box; 94131. Motor/mechanics remain separate. Old smart
+controller files and purchasing reconciliation remain intact; no purchase,
+supplier upload, remote repository or push.
+
+Validation: all 12 selector/end-switch states satisfy required direction,
+endpoint inhibition and reverse retreat, with no modeled direct supply short.
+Lug-net mapping agrees with manufacturer DP4 function; diode fault cases show
+why the circuit is not single-fault tolerant. BOM arithmetic and local links,
+CSV/JSON/review consistency and schematic XML checked. Local browser review
+passes all 12 UI states with no page errors or desktop/mobile page overflow;
+rendered schematic visually inspected. No physical build is claimed. Native S2 hash remains
+`11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41`;
+native model/source/exports and existing milestone tags are unchanged.
+
+Scope limits: attended operation; no automatic jam/current/time/thermal cutoff
+or power-return interlock. The 2 A fuse does not trip a 1.6 A stalled motor.
+Switch DC ratings are resistive, not a qualified DC motor-load lifetime.
+Field endpoint brackets/flags, actual route/cable protection/strain relief and
+wall fixing quantities require installation measurements. Larger selected power
+limits are not newly modeled. Prior motor/tire hot-duty qualification remains
+open; component temperature ranges and cool supply placement do not certify a
+150°F installed mechanism. M1 is a complete circuit/build document for the
+manual stage, not physical installation or unattended-operation approval.
+
 ## Rev S2 procurement reconciliation — 2026-10-16
 
 Branch: `codex/final-procurement-s2`. Documentation/purchasing milestone;
