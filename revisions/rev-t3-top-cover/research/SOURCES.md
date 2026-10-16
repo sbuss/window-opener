@@ -41,3 +41,13 @@ Final T3 uses no M4×25 screws,flange nuts or2mm lower sleeves. Earlier
 research/top_cover_hardware.json and NFF4SS.step are rejected-candidate
 reference evidence,not selected BOM parts. Listed stock is$149.65 versus
 T2$149.39 before shipping/tax/fabrication;no order placed.
+
+## T3.1 sleeve order consolidation —2026-10-16
+
+[McMaster92871A063](https://www.mcmaster.com/92871A063/):$3.84each,18-8
+stainless,ASTM A582;20mm length and8mmOD,both±0.13mm;5.3mmID,+0.3/-0.
+Verified on the live exact product page. Replaces MouserRAF M0609-5-SS
+($2.42) with identical nominal geometry. Unit premium$1.42;separate Mouser
+mechanical order eliminated. Delivered savings not quoted. Native CAD
+geometry/reference identification is frozen;currentH11 overrides purchase
+source only. Evidence saved in sleeve_purchase_override.json.

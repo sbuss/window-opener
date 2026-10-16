@@ -13,7 +13,10 @@ sleeves,and separate the printed halves sideways. No suspension disassembly.
 Nominal service paths and short hex-key access are checked in the native model.
 
 53 required stock pieces,down from T2's61;27 purchase lines versus26.
-Listed stock subtotal $149.65 versus$149.39,before shipping/tax/custom work.
+Purchasing updateT3.1:listed stock subtotal$151.07 before shipping/tax/custom work.
+H11 is now McMaster92871A063,$3.84;+$1.42 from the previous$149.65 list,
+eliminating the separate Mouser mechanical order. Same20×8×5.3mm nominal
+envelope;native CAD reference still identifies the original RAF sleeve.
 One5mm spacer pack joins the existing goBILDA basket. S01 now has five bends,
 four floor countersinks and two M4 taps;fabrication remains unquoted.
 Footprint86.5×204.5mm unchanged;solid bottom adds1.75mm to body depth.

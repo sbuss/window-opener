@@ -138,3 +138,12 @@ bearing grease,hinge grip,thermal life and real moving mass/duty remain
 physical qualifications. Use [attended manual M1 controls](../../controls/manual-m1/README.md);
 there is no automatic jam/thermal cutoff in that stage. No physical test or
 supplier manufacturing acceptance is asserted by this CAD revision.
+
+## T3.1 purchasing substitution
+
+H11 is now McMaster92871A063,18-8 stainless,20mm long×8mmOD×5.3mmID.
+Native CAD retains the original RAF reference identification;geometry is
+unchanged. Use the current H11 buying row. Published length/OD±0.13mm and
+bore+0.3/-0mm were checked against the spring stop and M5 bolt. Select one
+piece in the existing McMaster order;no separate Mouser mechanical order.
+See [substitution check](output/sleeve_substitution_checks.json).

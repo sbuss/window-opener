@@ -1,8 +1,8 @@
-# Rev T3 — simplified mechanical buying list
+# Rev T3.1 — consolidated mechanical buying list
 
 **27 stock mechanical purchase lines, versus26 inT2.** Required piece count excludes factory internals and spare pieces forced by pack sizes; see comparison below. Includes consumable threadlocker.
 
-Listed purchases **$149.65 before shipping/tax**, versus T2 $149.39. Custom metal/bends/tapping and ASA printing are unquoted. Base has five bends and four underside drive countersinks;no total-project savings guarantee.
+Listed purchases **$151.07 before shipping/tax**, versus T2 $149.39. Custom metal/bends/tapping and ASA printing are unquoted. Base has five bends and four underside drive countersinks;no total-project savings guarantee.
 
 |Vendor|Part / exact SKU|Need|Buy|USD line|
 |---|---|---:|---|---:|
@@ -21,7 +21,7 @@ Listed purchases **$149.65 before shipping/tax**, versus T2 $149.39. Custom meta
 |McMaster-Carr|[6-32 x1-1/4 inch socket screw — 92185A155](https://www.mcmaster.com/92185A155/)|4|1 pack of 10|$3.68|
 |McMaster-Carr|[Removable low-strength threadlocker — 1810A27 / Loctite 222](https://www.mcmaster.com/1810A27/)|1|1 10 mL bottle|$18.47|
 |McMaster-Carr|[Single stainless compression spring — McMaster2006N318](https://www.mcmaster.com/2006N318/)|1|1 pack of 5|$21.86|
-|Mouser|[Stock internal travel-stop sleeve — 761-M0609-5-SS](https://www.mouser.com/ProductDetail/RAF-Electronic-Hardware/M0609-5-SS?qs=mCt10qYgA4hJpy3dsHxVag%3D%3D)|1|1 each|$2.42|
+|McMaster-Carr|[20mm stainless spring-stop sleeve — 92871A063](https://www.mcmaster.com/92871A063/)|1|1 each|$3.84|
 |RobotShop / E-S Motor|[12V GM37 18.5 rpm gearmotor — 37SG-3530-270K-EN12V / RM-ESMO-04A](https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm)|1|1 each|$15.58|
 |goBILDA|[37mm motor clamp — 1400-0032-0037](https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/)|1|1 each|$8.99|
 |goBILDA|[Stock dual-bearing6mm cartridge — 1614-0016-0006](https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/)|1|1 each|$9.99|
@@ -42,7 +42,7 @@ Required mechanical pieces: **53 versus 61**, excluding threadlocker,custom shee
 
 ## Order grouping
 
-Same existing goBILDA,AndyMark,BelMetric,McMaster,Mouser and U-bolt baskets. The5mm sleeves join goBILDA;existing12mm screws are used at the top. No new vendor basket. Stock subtotal changes from T2 $149.39;fabrication is unquoted. Hinge marketplace fulfillment remains a separate Winco shipment even when bought through DigiKey. No order placed;delivery ZIP94131.
+McMaster now also supplies H11;the separate Mouser mechanical basket is eliminated. Other vendor baskets remain. The5mm sleeves join goBILDA;existing12mm screws are used at the top. No new vendor basket. Sleeve substitution adds$1.42 to the previousT3 stock subtotal$149.65;shipping savings depend on checkout. Fabrication remains unquoted. Hinge marketplace fulfillment remains a separate Winco shipment even when bought through DigiKey. No order placed;delivery ZIP94131.
 
 Manual electronics remain [M1,unchanged](../../controls/manual-m1/PARTS.md). Rear conduit/fitting/nut/seal still needs final sourcing before freezing its hole.
 
@@ -63,7 +63,7 @@ Manual electronics remain [M1,unchanged](../../controls/manual-m1/PARTS.md). Rea
 - **F01:** Wheel to HD Nub. Hub clamps include their own supplied screws.
 - **F35:** For metal anchor/stop nuts and applicable screws only; keep off polymer bushings/tire. Buy small bottle; consult stock part torque limits.
 - **H08:** Existing single302SS compression spring;22.5mm initial length,20mm stop. Lid and shell are not spring seats.
-- **H11:** 20length,8OD,5.3IDstainless. Prevents excessive spring compression;not a precision pivot bushing.
+- **H11:** T3.1 substitution:20mm length,+/-0.13;8mmOD,+/-0.13;5.3mmID,+0.3/-0. Same nominal CAD envelope as frozen RAF reference. Adds to existing McMaster order;no separate Mouser mechanical order. See sleeve_substitution_checks.json.
 - **D01:** Motor returns2mm forward to S2 drive station. No manufacturer radial-load rating found;wheel retains independent stock bearings.
 - **D04:** Existing37mm clamp on two stock10mm spacers;M4x20 countersunk with head0.1mm recessed gives5.3502mm nominal insertion. No flat washer under these four drive heads.
 - **D05:** Existing cartridge in stock32mm floor clamp. Clamp axis24mm above its foot plus3mm spacer matches motor axis27mm above common floor;no bent bearing flange.

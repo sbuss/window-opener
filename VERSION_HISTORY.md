@@ -1,5 +1,30 @@
 # Model milestones
 
+## T3.1 sleeve procurement and materials review —2026-10-16
+
+Branch:`codex/materials-review-t3`. Purchasing-only update;no geometry changes.
+Frozen T3 nativeSHA256 remains`732438a3610ab24b79250b49ea6c21f2f6fc63083b58b1dde10045dcacfe3bbd`.
+H11 is McMaster92871A063,20×8×5.3mm18-8 stainless,$3.84each,instead of
+MouserRAF M0609-5-SS,$2.42. Exact nominal geometry is unchanged;the native
+reference retains the original RAF identification and the H11 purchasing
+override is explicit. Published length/OD±0.13mm,bore+0.3/-0mm checked against
+native geometry,M5 bolt and spring through20–70°C dimensional sensitivities.
+No actual part measured or hot-life rating inferred. Current BOM/CSV/HTML,
+shopping pointer and packages updated;stock subtotal$151.07 before shipping/
+tax/fabrication,53pieces/27lines. No separate Mouser mechanical order. Part
+premium$1.42;delivered savings depend on checkout. No purchase or upload.
+
+Materials review identifies the3.175mm304 rear hanger as the best candidate
+for4.7498mm5052-H32 sharing the base stock. Same-planform estimate90→46g
+and flat-strip EI approximately1.17× using representative properties;requires
+new bend/fit/load checks and quote before adoption. Blanket base reduction
+fails the inherited plate/countersink screens.2.4mm broad ASA panels could
+reduce local panel material20percent,but halve their bending stiffness;
+retain3mm seam/fastener regions and validate ribs/hot fit before adopting.
+These material proposals are documented,not applied to released fabrication
+files. Supplier preflight,site/printed/purchased fit and hot traction/duty
+qualifications remain as recorded for T3.
+
 ## Rev T3 two top enclosure screws — 2026-10-16
 
 Branch:`codex/top-cover-rev-t3`;milestone tag:`rev-t3-top-cover`.

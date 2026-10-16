@@ -5,7 +5,7 @@ from collections import Counter
 from urllib.parse import unquote
 import csv,hashlib,json,re,subprocess,tempfile,zipfile
 R=Path(__file__).resolve().parent;ROOT=R.parents[1];native=R/'cad/transom_hybrid_rev_t3.FCStd';sha=hashlib.sha256(native.read_bytes()).hexdigest()
-reports=['build_report','geometry_checks','geometry_slot_-3','geometry_slot_3','export_verification','print_checks','load_checks','mount_alignment_checks','countersunk_checks','cover_retention_checks']
+reports=['build_report','geometry_checks','geometry_slot_-3','geometry_slot_3','export_verification','print_checks','load_checks','mount_alignment_checks','countersunk_checks','cover_retention_checks','sleeve_substitution_checks']
 for name in reports:
  d=json.loads((R/'output'/f'{name}.json').read_text());assert d['native_sha256']==sha,name
  if 'pass_all' in d:assert d['pass_all'],name
@@ -23,6 +23,8 @@ assert by['T2_M4_CS12']['quantity']==by['T2_M4_CS12']['order_quantity']==4
 assert by['T_N4']['quantity']==6 and by['T_N5']['quantity']==2
 assert by['T2_FIN4']['quantity']==4 and by['T2_FIN5']['quantity']==1 and by['T_W5']['quantity']==3
 assert by['H07']['sku']=='SF5X70SS'
+assert by['H11']['sku']=='92871A063' and by['H11']['vendor']=='McMaster-Carr' and by['H11']['line_total_usd']==3.84
+assert not any(r['vendor']=='Mouser' for r in rows)
 assert by['P03']['sku']=='1521-0008-0040' and by['H01']['sku']=='237-AL-30-30-A-EL'
 D=json.loads((R/'output/model_data.json').read_text());parts=D['parts'];skus=Counter(p['sku'] for p in parts)
 assert skus['M4x20 DIN7991 A2']==8 and skus['M4x12 DIN7991 A2']==4 and skus['M5x70 DIN7991 A2']==1

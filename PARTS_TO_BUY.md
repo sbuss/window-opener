@@ -1,6 +1,6 @@
 # Transom opener purchasing list
 
-**Current mechanical revision:[Rev T3 buying list](revisions/rev-t3-top-cover/PARTS_LIST.md).**
+**Current mechanical revision:[Rev T3.1 buying list](revisions/rev-t3-top-cover/PARTS_LIST.md).**
 Two top M4×12 screws replace four shell/lid screws. Printed clamshell halves
 have top half-laps and an overlapping solid bottom. Stock5mm sleeves carry
 preload into two M4×0.7 tapped metal returns;no underside enclosure fixings.
@@ -8,9 +8,10 @@ All added metric screws remain countersunk:8M4×20,4M4×12 and1M5×70.
 Factory wheel/clamp/set fasteners retain their specified styles.
 
 27 stock purchase lines/53 required pieces versus T2's26/61. Listed stock
-subtotal**$149.65 before shipping/tax/custom fabrication**,up$0.26. New5mm
+subtotal**$151.07 before shipping/tax/custom fabrication**,up$1.42 from the previousT3 list to eliminate a separate Mouser order.
+H11 is McMaster92871A063,$3.84,with the same nominal sleeve dimensions. New5mm
 sleeves join goBILDA;existing BelMetric12mm screws serve the top fixings.
-Same vendor baskets. Fifth return bend and two taps are unquoted fabrication
+Mouser is no longer needed for mechanical purchases. Fifth return bend and two taps are unquoted fabrication
 work. Stock motor/bearing mounts remain on the common floor. Guard86.5mm wide.
 
 [Compare preserved T2 and new T3](http://127.0.0.1:8784/output/comparison.html) ·

@@ -1,0 +1,36 @@
+{
+  "checked": "2026-10-16",
+  "source": "McMaster-Carr live product page via browser;read-only,no order/cart change",
+  "url": "https://www.mcmaster.com/92871A063/",
+  "sku": "92871A063",
+  "vendor": "McMaster-Carr",
+  "price_each_usd": 3.84,
+  "quantity": 1,
+  "material": "18-8 stainless steel",
+  "length_mm": 20,
+  "length_tolerance_mm": [
+    -0.13,
+    0.13
+  ],
+  "od_mm": 8,
+  "od_tolerance_mm": [
+    -0.13,
+    0.13
+  ],
+  "id_mm": 5.3,
+  "id_tolerance_mm": [
+    0,
+    0.3
+  ],
+  "specification": "ASTM A582",
+  "hardness": "Rockwell B60",
+  "tensile_strength_psi": 80000,
+  "replaces": {
+    "sku": "761-M0609-5-SS",
+    "vendor": "Mouser",
+    "price_each_usd": 2.42
+  },
+  "geometry_changed": false,
+  "native_reference_sku_retained": "RAF M0609-5-SS",
+  "note": "Purchasing substitution only;identical nominal20x8x5.3 envelope. CAD retains the frozen original reference identification;H11 is authoritative for current purchasing."
+}

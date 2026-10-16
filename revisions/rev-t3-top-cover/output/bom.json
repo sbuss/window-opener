@@ -227,17 +227,17 @@
   {
     "id": "H11",
     "quantity": 1,
-    "item": "Stock internal travel-stop sleeve",
-    "sku": "761-M0609-5-SS",
-    "vendor": "Mouser",
+    "item": "20mm stainless spring-stop sleeve",
+    "sku": "92871A063",
+    "vendor": "McMaster-Carr",
     "order_quantity": 1,
     "order_unit": "each",
-    "unit_price_usd": 2.42,
-    "line_total_usd": 2.42,
-    "url": "https://www.mouser.com/ProductDetail/RAF-Electronic-Hardware/M0609-5-SS?qs=mCt10qYgA4hJpy3dsHxVag%3D%3D",
-    "note": "20length,8OD,5.3IDstainless. Prevents excessive spring compression;not a precision pivot bushing.",
+    "unit_price_usd": 3.84,
+    "line_total_usd": 3.84,
+    "url": "https://www.mcmaster.com/92871A063/",
+    "note": "T3.1 substitution:20mm length,+/-0.13;8mmOD,+/-0.13;5.3mmID,+0.3/-0. Same nominal CAD envelope as frozen RAF reference. Adds to existing McMaster order;no separate Mouser mechanical order. See sleeve_substitution_checks.json.",
     "checked": "2026-10-16",
-    "evidence": "Public supplier listing / indexed supplier page"
+    "evidence": "research/sleeve_purchase_override.json"
   },
   {
     "id": "D01",
