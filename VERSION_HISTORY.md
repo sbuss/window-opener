@@ -643,3 +643,18 @@ Saved: native FreeCAD and matching assembly STEP, six DXF/flat STEP profiles, fo
 Verified: 134 valid native component shapes and 280 matching STEP solids; 5,906 changed-part nominal pair checks, nine release samples and 45 combined site/release poses without checked interference. Six DXFs independently rebuild to closed valid faces and match flat STEP volumes. Straight-screw kinematics retain 1,001 closure samples. Repository export verification passes. Browser nominal comparison, roof visibility toggle and 48° crank/8° release with surroundings were visually inspected, then restored to nominal. Source syntax, local links, selected BOM quantities and preservation of I/J/K/L pass.
 
 Unresolved: supplier approval of the roof's 45° bend development (radius/K use published 90° chart assumptions), tab-joint/plate strength, actual clamp boss/grip and discontinued-part supply, eye running fits, spring force curve, subjective 5 lbf pull, actual travel/site dimensions, motor ambient limits, bearing corrosion, sun/heat/dust performance, complete roof extraction/tool-access path, cable trim/strain relief, endpoint/current/runtime/thermal control commissioning and final delivered pricing. Roof visibility is not a demonstrated assembly sequence. CAD validity and sampled clearance are not a physically proven mechanism. No purchases, supplier uploads or remote push.
+# Enclosure cost/material review — 2026-10-15
+
+Branch: `codex/enclosure-material-review`. Documentation only; no new model
+release. R2 and older native files, sources, matching exports and tags remain
+unchanged. Records the user-reported $760 SendCutSend body quote and the
+150°F/65.56°C printed-enclosure question in
+`research/enclosure-options-2026-10-15.md`, with primary material sources and
+the exact current upload-file guide. Recommends investigating an ASA shell
+over a metal base carrying the drivetrain and spring loads; the user has
+not accepted a motor suspended from the lid. Ordinary PLA is unsuitable and
+the cited PETG formulation has inadequate thermal margin. ASA thermal test
+figures are not continuous-load or whole-device certification. Friend's
+printer/formulation, revised geometry, new quote and physical hot tests
+remain to be established. Native R2 SHA256 remains
+`4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3`.
