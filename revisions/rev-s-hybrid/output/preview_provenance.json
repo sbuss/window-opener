@@ -1,0 +1,15 @@
+{
+  "native_sha256": "dd35c6aa6b8cbef645ecbe080eeae3504dbdda28391f2aeeff5755238a666044",
+  "source_model_sha256": "806fb6b8abd1b1c4ae3f2f224c427ed1546531cb80411bc960b38c9358ca6c17",
+  "images": [
+    "s_covered_comparison.png",
+    "s_base_comparison.png"
+  ],
+  "method": "Actual local interactive CAD viewer screenshot;covered/exposed nominal comparison.",
+  "visual_checks": [
+    "covers on/off",
+    "window crank48deg and rear release1.1deg with surrounding structure",
+    "nominal restored"
+  ],
+  "physical_validation": false
+}

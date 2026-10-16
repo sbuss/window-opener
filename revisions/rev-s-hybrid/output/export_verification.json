@@ -1,0 +1,24 @@
+{
+  "native_sha256": "dd35c6aa6b8cbef645ecbe080eeae3504dbdda28391f2aeeff5755238a666044",
+  "checker_sha256": "3455eb19b5900cbbd64bf973e296d1d81357686da52e615e46ef7deb71d79515",
+  "scope": "Native/STEP/flat-DXF and optional closed print-STL integrity;formed parts still require supplier preflight.",
+  "native_components": 110,
+  "assembly_solids": 480,
+  "valid_custom_pairs": [
+    "S01_base",
+    "S02_rear_hanger",
+    "S03_front_plate",
+    "S04_keeper"
+  ],
+  "flat_dxf_checked": [
+    "S01_base",
+    "S02_rear_hanger",
+    "S03_front_plate",
+    "S04_keeper"
+  ],
+  "print_pairs_checked": [
+    "S05_shell",
+    "S06_lid"
+  ],
+  "pass_all": true
+}

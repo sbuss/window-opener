@@ -1,0 +1,9 @@
+{
+  "native_sha256": "dd35c6aa6b8cbef645ecbe080eeae3504dbdda28391f2aeeff5755238a666044",
+  "baseline_sha256": "4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3",
+  "component_count": 110,
+  "CNC_parts": 0,
+  "metal_custom_parts": 4,
+  "printed_parts": 2,
+  "physical_validation": false
+}

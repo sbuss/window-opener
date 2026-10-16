@@ -1,5 +1,67 @@
 # Model milestones
 
+## Rev S metal base and printed ASA enclosure — 2026-10-15
+
+Branch: `codex/asa-shell-rev-s`; milestone: `rev-s-hybrid-asa`. Preserves R2
+and all earlier native models and tags. Replaces the CNC enclosure body and
+lid with a 0.187-inch 5052-H32 formed base, a printed ASA shell and a printed
+ASA lid. The motor and stock bearing mount remain on the metal floor using
+purchased spacers. An integral metal return carries the compression spring;
+the stock rear hinge bolts to the metal rear flange. Covers can be removed
+without dismantling the drivetrain or releasing its spring seat. No custom
+CNC parts remain. Four sheet-metal pieces remain, including the rear hanger
+and two load-carrying front jaw plates; purchased clamps and hardware remain
+metal. One conduit entry moves to the printed front wall below the tire.
+
+Delivered under `revisions/rev-s-hybrid/`: native FreeCAD, matching assembly
+STEP, four individual formed/flat sheet STEP and DXF files, two printable
+STEP/STL parts with print orientations, separate SendCutSend and ASA ZIPs,
+80-row linked BOM, assembly/printing instructions, generators, calculations,
+verification reports and interactive R2/S comparison with covered/exposed
+previews. The base uses SCS's 0.187-inch 5052 bend radius/K factor; the rear
+hanger now uses the published 0.125-inch 304 radius/K factor instead of R2's
+provisional development. New front jaw/spring coordinates must be used
+together. Supplier bend sequence and quote have not been accepted/obtained.
+The user-reported $760 R2 machining quote is recorded; no new price is claimed.
+
+Verified: 110 valid native components / 480 matching STEP solids; four
+sheet-metal STEP pairs and four closed DXF contours; independent base flat
+STEP reconstruction; two matching printed STEP pairs and four closed STL
+meshes (assembly and print orientations). 3,394 nominal changed-part pair
+checks, 13 release poses and 36 site/linkage poses have no checked unintended
+collision. Stock shaft interfaces use 773 bore witnesses; 60 additional
+mounting-hole core witnesses include 0.5 mm screw-tip reserve. Bend-tool hole
+clearance, minimum flanges and corner relief screens pass. Shell is about
+86 × 204.5 × 67.4 mm in print orientation; lid about 20 × 204.5 × 86 mm.
+Both nominal meshes fit a 220 × 220 × 250 mm build volume; at most 7 mm brim
+along the long ends fits a nominal 220 mm bed. Actual usable bed must agree.
+
+The 1,920 correlated static cases and 20/50/65.56/70°C dimensional screens
+pass their stated comparisons. Base rear-bend K2 gross comparison is 99.0 MPa,
+base low-U section 22.6 MPa, and spring shelf 81.6 MPa; idealized differential
+twist over the 56.15 mm mount spacing is at most 0.163°. These are demand/
+gross-section screens, not FEA, fatigue or supplier hot allowables. Custom
+metal is 499.1 g and ASA solid-volume estimate 160.1 g, totaling about 659.2 g
+versus R2's 779.2 g custom metal; this is not complete assembly weight.
+Thermal shell slots and metal compression limiters keep expansion and screw
+preload out of the plastic load path. The four small lid nuts are captive
+stock hardware. Source syntax, four browser scripts, 39 local links, BOM
+counts and ZIP contents match; interactive cover toggle and full-travel
+structure view were visually inspected.
+
+Unresolved physical items: friend's printer/ASA formulation and actual print
+dimensions/quality, supplier bend preflight, received stock-part/thread and
+old-site fit, clamp grip, tire runout/traction, true travel/endpoints, conduit
+restoring force, and representative hot operation. 150°F/65.56°C is a design
+target, not a proven continuous-service rating for the print, motor, bearing
+grease or complete mechanism. The printed shell changes heat dissipation;
+motor-case sensing/cutoff and commissioning remain necessary. Controls retain
+the separate shaded wall design and are not a newly fabricated PCB. No
+supplier uploads, orders or remote pushes were made.
+
+Native SHA256: `dd35c6aa6b8cbef645ecbe080eeae3504dbdda28391f2aeeff5755238a666044`.
+R2 native remains `4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3`.
+
 ## Rev R2 — finished stock axle — 2026-10-15
 
 Branch `codex/r2-stock-shaft`;tag `rev-r2-stock-shaft`. The user selected an

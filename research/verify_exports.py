@@ -12,7 +12,7 @@ if len(sys.argv)>1:
     import hashlib,math
     rev=(root/sys.argv[2]).resolve()
     manifest=json.loads((rev/'machining/manifest.json').read_text())
-    if manifest.get('revision') in ('R1','R2'):
+    if manifest.get('revision') in ('R1','R2','S'):
         native_path=rev/manifest['native_file'];d=App.openDocument(str(native_path))
         native=[o for o in d.Objects if 'Role' in o.PropertiesList]
         assert native and all(o.Shape.isValid() and o.Shape.Volume>0 for o in native)
@@ -47,6 +47,7 @@ if len(sys.argv)>1:
             assert max(abs(a-b) for a,b in zip(bounds(local),bounds(q)))<.0001
             pairs.append(row['id'])
         expected={'R01_body','R02_cover','R03_rear_hanger','R04_front_plate','R05_keeper'}
+        if manifest['revision']=='S':expected={'S01_base','S02_rear_hanger','S03_front_plate','S04_keeper'}
         if manifest['revision']=='R1':expected.add('R06_axle')
         assert set(pairs)==expected
         # Flat DXFs have no bend lines or dimensions that could be cut by mistake.
@@ -92,12 +93,34 @@ if len(sys.argv)>1:
             if row['process']=='Flat laser cutting':
                 assert abs(current.Volume-area*3.175)<.01,(row['id'],current.Volume,area)
                 solid=face.extrude(App.Vector(0,3.175,0))
-                offset={'R04_front_plate':(-38,-33.175,-65),'R05_keeper':(-28,-26,-42)}[row['id']]
+                offset={'R04_front_plate':(-38,-33.175,-65),'R05_keeper':(-28,-26,-42),'S03_front_plate':(-38,-33.175,-65),'S04_keeper':(-28,-26,-42)}[row['id']]
                 solid.translate(App.Vector(*offset))
                 assert solid.cut(current).Volume+current.cut(solid).Volume<.01,row['id']
+            elif row.get('flat_reference'):
+                # Independently reconstructed DXF face into the XY flat-STEP frame.
+                thickness=row['thickness_mm']
+                solid=face.extrude(App.Vector(0,thickness,0))
+                solid.rotate(App.Vector(),App.Vector(1,0,0),-90)
+                solid.translate(App.Vector(0,0,thickness))
+                ref=Part.read(str(rev/'machining'/row['flat_reference']))
+                assert ref.isValid() and len(ref.Solids)==1
+                assert solid.cut(ref).Volume+ref.cut(solid).Volume<.01,row['id']
             flat.append(row['id'])
-        assert len(flat)==3
-        out=dict(native_sha256=hashlib.sha256(native_path.read_bytes()).hexdigest(),checker_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),scope='Native/STEP/flat-DXF integrity only;formed rear-plate blank requires supplier bend allowance.',native_components=len(native),assembly_solids=len(ns),valid_custom_pairs=pairs,flat_dxf_checked=flat,pass_all=True)
+        assert len(flat)==(4 if manifest['revision']=='S' else 3)
+        printed=[]
+        if manifest['revision']=='S':
+            for ident,name in [('S05_shell','S_printed_shell'),('S06_lid','S_printed_lid')]:
+                step=Part.read(str(rev/'print'/(ident+'.step')))
+                sh=byname[name].Shape.copy();sh.Placement=nominal.inverse().multiply(sh.Placement)
+                assert step.isValid() and len(step.Solids)==1
+                assert abs(step.Volume-sh.Volume)<.001
+                assert (center(step)-center(sh)).Length<.0001
+                for suffix in ('','_print_oriented'):
+                    mesh=Mesh.Mesh(str(rev/'print'/(ident+suffix+'.stl')))
+                    assert mesh.isSolid(),ident+suffix
+                    assert abs(abs(mesh.Volume)-step.Volume)/step.Volume<.005
+                printed.append(ident)
+        out=dict(native_sha256=hashlib.sha256(native_path.read_bytes()).hexdigest(),checker_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),scope='Native/STEP/flat-DXF and optional closed print-STL integrity;formed parts still require supplier preflight.',native_components=len(native),assembly_solids=len(ns),valid_custom_pairs=pairs,flat_dxf_checked=flat,print_pairs_checked=printed,pass_all=True)
         (rev/'output/export_verification.json').write_text(json.dumps(out,indent=2)+'\n')
         print(json.dumps(out,indent=2));sys.exit(0)
     d=App.openDocument(str(rev/'cad/transom_machined_rev_q.FCStd'))
