@@ -1,5 +1,9 @@
 # Model milestones
 
+## Short fixed camera history video — 2026-10-16
+
+Added `output/design_history/static/transom_design_evolution_static.mp4`: 44.396 seconds, 1,436,741 bytes, 17 stages, 1080p H.264/AAC. Camera target, angle and scale stay fixed across revisions; each chapter loops one static CAD rendering. Concise narration and hard cuts replace the long orbiting edit. Original videos preserved. New file uploaded to the same private cloud Page and linked first. SHA256: `73e834971463986de2123846abbaed82ee672400ad71a103d86e879443386eb8`. Full decode, all source hashes, 17 stationary frame comparisons and 44 unchanged native CAD hashes passed; all chapters reviewed on a contact sheet. No mechanical or control changes; physical validation status is unchanged.
+
 ## Phone delivery for design history video — 2026-10-16
 
 Added a 1280×720 mobile MP4 (142.125 seconds, 8,303,004 bytes) with H.264 video, AAC narration, fast-start metadata and all 19 chapters. Full decode passed. SHA256: `f1eb0f626d2dcc66006ddf8f12f90350f3699318f76d4dc2537ebf61c97622da`.

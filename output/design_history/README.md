@@ -1,5 +1,7 @@
 # Design-history video
 
+Current edit: [44 second fixed-camera video](static/index.html) · [MP4](static/transom_design_evolution_static.mp4). Same framing and scale across all revisions. Phone download is the first attachment on the private cloud Page below. The original edit is preserved.
+
 Phone download: [private cloud Page](https://chatgpt.com/space/page_c823b72dfae08191bbdc5046b5efbf69). Sign in with the same ChatGPT account and open the MP4 attachment. This avoids the Mac-only loopback server. The mobile copy is 720p H.264/AAC, 8,303,004 bytes, with the full narration and 19 chapters. Full decode passed; playback on the actual phone has not been observed. Rebuild with `python3 research/design_history/build_mobile.py`. Full-resolution master remains unchanged.
 
 [Watch](index.html) · [MP4](transom_design_evolution.mp4) · [Transcript](TRANSCRIPT.md) · [Source manifest](manifest.json).

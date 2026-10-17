@@ -1,0 +1,13 @@
+{
+  "pass_all": true,
+  "chapter_count": 17,
+  "duration_seconds": 44.395996,
+  "file_bytes": 1436741,
+  "video_sha256": "73e834971463986de2123846abbaed82ee672400ad71a103d86e879443386eb8",
+  "same_camera_and_scale": true,
+  "stationary_frame_pairs_checked": 17,
+  "native_CAD_unchanged": true,
+  "native_files_checked": 44,
+  "source_hashes_match": true,
+  "full_decode": true
+}
