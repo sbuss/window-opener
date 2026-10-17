@@ -1,0 +1,15 @@
+{
+  "pass_all": true,
+  "duration_seconds": 18.0,
+  "file_bytes": 881925,
+  "video_sha256": "c39f5d4725c7fe2fc687214fd36aa1dda039e8da23d5b49a50c72abc67ebc909",
+  "stages": 16,
+  "fixed_camera_and_scale": true,
+  "all_covers_hidden": true,
+  "archived_machined_section_meshes_used": true,
+  "static_frame_pairs_checked": 16,
+  "full_decode": true,
+  "native_CAD_unchanged": true,
+  "native_files_checked": 44,
+  "audio": "none"
+}

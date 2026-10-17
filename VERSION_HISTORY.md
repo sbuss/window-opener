@@ -1,5 +1,9 @@
 # Model milestones
 
+## Rapid all cutaway history video — 2026-10-16
+
+Added `output/design_history/cutaway/transom_evolution_cutaway.mp4`: 18 seconds, 16 stages, 881,925 bytes, silent 1080p H.264. One second per stage, three seconds on current T6. All covers hidden, fixed camera and scale unchanged from the preceding edit. Archived Q/R section meshes expose the machined bodies; camera-facing Rev M walls are hidden for visibility. Visualization changes only. Full decode, all source hashes, cover omission checks, 16 static frame comparisons and 44 unchanged native CAD hashes passed. New file uploaded privately to the same cloud Page and linked first; prior edits preserved. SHA256: `c39f5d4725c7fe2fc687214fd36aa1dda039e8da23d5b49a50c72abc67ebc909`. Physical validation status unchanged.
+
 ## Short fixed camera history video — 2026-10-16
 
 Added `output/design_history/static/transom_design_evolution_static.mp4`: 44.396 seconds, 1,436,741 bytes, 17 stages, 1080p H.264/AAC. Camera target, angle and scale stay fixed across revisions; each chapter loops one static CAD rendering. Concise narration and hard cuts replace the long orbiting edit. Original videos preserved. New file uploaded to the same private cloud Page and linked first. SHA256: `73e834971463986de2123846abbaed82ee672400ad71a103d86e879443386eb8`. Full decode, all source hashes, 17 stationary frame comparisons and 44 unchanged native CAD hashes passed; all chapters reviewed on a contact sheet. No mechanical or control changes; physical validation status is unchanged.
