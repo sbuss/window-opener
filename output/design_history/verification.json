@@ -1,0 +1,25 @@
+{
+  "pass_all": true,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 24,
+  "chapter_count": 19,
+  "duration_seconds": 142.104667,
+  "file_bytes": 15351072,
+  "video_sha256": "e091ed16c408e56d4ecef2c6a65069a82bd2f33fef05d5f279cdf35cbd1a4e58",
+  "mean_audio_dbfs": -17.9,
+  "peak_audio_dbfs": -2.7,
+  "complete_decode": true,
+  "source_mesh_hashes_match": true,
+  "all_native_CAD_unchanged": true,
+  "native_files_checked": 44,
+  "first_model_from_original_Git_tag": true,
+  "caption_cues": 19,
+  "visual_review": "Every chapter reviewed on a contact sheet;actual encoded sample also inspected.",
+  "voice": "Local synthetic narration,macOS Samantha",
+  "not_physical_footage": true,
+  "local_player_HTTP_checked": true,
+  "byte_range_seeking_checked": true
+}

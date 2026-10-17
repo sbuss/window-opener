@@ -1,5 +1,42 @@
 # Model milestones
 
+## Narrated design-history video —2026-10-16
+
+Branch:`codex/design-history-video`;milestone tag:`design-history-video-2026-10-16`.
+A media-only milestone;no CAD regeneration or mechanical/control changes.
+The rootREADME now points to current T6 and links the design-history artifact.
+
+Created`output/design_history/transom_design_evolution.mp4`:142.105seconds,
+1920×1080,H.264 at24fps,AAC narration,19 embedded chapters and19 English
+WebVTT caption cues. Includes the original Rev A Git-tagged mesh,early B/C
+packaging/site constraints,the D pivot correction,E offset belt,F direct
+mount,G–I catalog/load-path work,J custom plates,K–L hybrid clamps,M/N
+covered/integrated studies,O–P fabrication,Q machined housing,R2 stock hinge
+and axle,S metal/ASA hybrid,and current T6 exterior/cutaway. Chapters group
+some intermediate revisions;this is not a frame-by-frame history of every
+small edit. Quote captions explicitly limit$99.44 to four custom metal parts,
+before tax,with stock hardware,printing andelectronics additional.
+
+Images are depth-tested renders of the actual saved CAD triangles with slow
+camera orbits;no generated/morphed geometry or fabricated installation footage.
+Models are fitted independently and identified on screen. Narration is local
+synthetic speech using the installed macOS Samantha voice. Source storyboard,
+renderer,build/verification scripts,transcript,contact sheet,poster,HTML player
+and provenance manifest are versioned with the MP4. Native CAD remains
+unchanged:all44FCStd hashes checked. First mesh comes directly from the
+`rev-a-prototype` tag;all19 chapter source hashes verified.
+
+Validated all chapters visually on a contact sheet and an actual encoded
+cutaway frame;camera framing is checked across the orbit. Full video/audio
+decode passed. Mean audio−17.9dBFS,peak−2.7dBFS;duration,codecs,resolution,
+chapter starts and caption count checked. Local player HTTP and byte-range
+seeking passed at`http://127.0.0.1:8786/`. File15,351,072bytes.
+Video SHA256:`e091ed16c408e56d4ecef2c6a65069a82bd2f33fef05d5f279cdf35cbd1a4e58`.
+
+The engineering validation/remaining physical measurements of T6 are unchanged;
+this video documents design evolution,not physical qualification or construction.
+Intermediates and temporary pilot renders remain local;no remote push or upload.
+
 ## Rev T6 — adjustable hinge mounts —2026-10-16
 
 Branch:`codex/hinge-adjustment-t6`;milestone tag:`rev-t6-hinge-slots`.
