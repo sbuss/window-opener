@@ -1,5 +1,10 @@
 # Model milestones
 
+## Phone delivery for design history video — 2026-10-16
+
+Added a 1280×720 mobile MP4 (142.125 seconds, 8,303,004 bytes) with H.264 video, AAC narration, fast-start metadata and all 19 chapters. Full decode passed. SHA256: `f1eb0f626d2dcc66006ddf8f12f90350f3699318f76d4dc2537ebf61c97622da`.
+Uploaded only this video to a new private Page in the user's account, with file access confirmed and the saved attachment link read back. Cloud Page: https://chatgpt.com/space/page_c823b72dfae08191bbdc5046b5efbf69 . Actual phone playback remains unobserved. This follow-up does not upload the repository or modify CAD, engineering validation, or the full-resolution master. Reproduction script and matching mobile MP4 are versioned locally.
+
 ## Narrated design-history video —2026-10-16
 
 Branch:`codex/design-history-video`;milestone tag:`design-history-video-2026-10-16`.
