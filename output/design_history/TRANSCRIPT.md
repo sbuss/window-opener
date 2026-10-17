@@ -115,4 +115,3 @@ Source:`revisions/rev-t6-hinge-slots/output/model_data.json`
 The four custom metal parts now quote at ninety nine dollars and forty four cents before tax. Physical assembly and testing are next.
 
 Source:`revisions/rev-t6-hinge-slots/output/model_data.json`
-

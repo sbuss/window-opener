@@ -135,10 +135,10 @@ def main():
  video=OUT/'transom_design_evolution.mp4'
  run(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','concat','-safe','0','-i',concat,'-i',metadata,'-map_metadata','1','-map_chapters','1','-c','copy','-movflags','+faststart',video])
  vtt='WEBVTT\n\n'+''.join(f'{i+1}\n{stamp(q["start_seconds"]+.25)} --> {stamp(q["start_seconds"]+q["duration_seconds"]-.15)}\n{q["narration"]}\n\n' for i,q in enumerate(manifest))
- (OUT/'captions.vtt').write_text(vtt)
+ (OUT/'captions.vtt').write_text(vtt.rstrip()+'\n')
  transcript='# Transom opener design history\n\nActual saved CAD,from Rev A through T6. Narration:Samantha,macOS local speech synthesis.\n\n'
  for q in manifest:transcript+=f'## {stamp(q["start_seconds"])} — {q["revision"]}: {q["title"]}\n\n{q["narration"]}\n\nSource:`{q["source"]}`\n\n'
- (OUT/'TRANSCRIPT.md').write_text(transcript)
+ (OUT/'TRANSCRIPT.md').write_text(transcript.rstrip()+'\n')
  # Contact sheet shows every chapter,including the real first archived model.
  thumbw,thumbh=480,270;cols=4;rows=math.ceil(len(stills)/cols)
  contact=Image.new('RGB',(cols*thumbw,rows*(thumbh+42)),BG);dc=ImageDraw.Draw(contact)
