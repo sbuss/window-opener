@@ -4,6 +4,11 @@
   "front_yoke_lower_leg_thickness_mm": 4.48,
   "pulley_overall_width_mm": 23.62,
   "pulley_clear_groove_width_mm": 9.93,
+  "front_yoke_strip_width_mm": 16.51,
+  "tube_with_yoke_attachment_outside_envelope_mm": 34.7,
+  "bare_rear_tube_diameter_mm": 27.0,
+  "pulley_edge_to_yoke_center_mm": 25.0,
+  "pulley_edge_datum_assumption": "Tube-side outer pulley face; conversion to the pulley midplane is conditional on this interpretation.",
   "photos": [
     {
       "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215907065.jpg",
@@ -19,6 +24,21 @@
       "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215758489.jpg",
       "dimension": "pulley groove opening",
       "sha256": "7b5e1daab3f586f458dde5210f10d0505bb71f2aa10f26a106a34d5d755fb1ed"
+    },
+    {
+      "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215900000.jpg",
+      "dimension": "yoke strip width",
+      "sha256": "7f171602d93ee2b527b97d53c611cb0f29f3f8242e2a4acc7abdfe51afd02f9a"
+    },
+    {
+      "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215926092.jpg",
+      "dimension": "bare rear tube diameter; photo displays 27.01 mm, user reports 27 mm",
+      "sha256": "2971b8afc2b6db5977cf9df92f6e32fa59c4ac5cfa4e856c1ef931366726dcec"
+    },
+    {
+      "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215920186.jpg",
+      "dimension": "outside envelope across attached yoke hardware",
+      "sha256": "81036c9b68a0380c9e20ad0873fb5d5fd7b01d464cf3ccf3bebebb1b9cd4f1fd"
     }
   ]
 }

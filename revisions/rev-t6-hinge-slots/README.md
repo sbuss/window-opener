@@ -1,6 +1,6 @@
 # Rev T6 — adjustable hinge mounts
 
-**Site update, 23 October:** [new caliper measurements](../../research/site-measurements-2026-10-23/README.md) supersede the 4 mm yoke and 22.225 mm pulley-width assumptions in this preserved CAD. Actual values are 4.48 mm and 23.62 mm; groove opening 9.93 mm. Nominal tire overhang is now only 0.89 mm per side. Remaining site fit checks are still open; do not treat the unchanged T6 export/cart as confirmed against these new measurements.
+**Site update, 23 October:** [new caliper measurements](../../research/site-measurements-2026-10-23/README.md) supersede the 4 mm yoke and 22.225 mm pulley-width assumptions in this preserved CAD. Actual values are 4.48 mm and 23.62 mm; groove opening 9.93 mm. Yoke width is now 16.51 mm (previously estimated 30 mm), bare tube diameter 27 mm and the local attached-hardware envelope 34.7 mm. The reported 25 mm pulley-edge-to-yoke-center distance needs the documented datum conversion. Nominal tire overhang is now only 0.89 mm per side. Remaining site fit checks are still open; do not treat the unchanged T6 export/cart as confirmed against these new measurements.
 
 [Interactive current model](http://127.0.0.1:8784/output/comparison.html).
 Two M4×12 countersunk screws from above retain both printed enclosure halves

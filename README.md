@@ -1,6 +1,6 @@
 # Transom window motorization
 
-**New site measurements, 23 October:** yoke thickness 4.48 mm, pulley overall width 23.62 mm and groove opening 9.93 mm supersede the earlier values. [Measurement record and fit implications](research/site-measurements-2026-10-23/README.md). T6 native/exports remain preserved with the old context dimensions pending the remaining site measurements.
+**New site measurements, 23 October:** yoke thickness 4.48 mm and width 16.51 mm, pulley overall width 23.62 mm and groove opening 9.93 mm, bare tube diameter 27 mm and local hardware envelope 34.7 mm supersede the earlier estimates. Pulley-edge to yoke-center distance is 25 mm; its datum conversion is documented. [Measurement record and fit implications](research/site-measurements-2026-10-23/README.md). T6 native/exports remain preserved with the old context dimensions pending the remaining site measurements.
 
 [**Watch the narrated design-history video: Rev A → T6**](output/design_history/index.html) · [Download MP4](output/design_history/transom_design_evolution.mp4) · [Transcript](output/design_history/TRANSCRIPT.md). Rendered from the actual saved CAD models.
 
