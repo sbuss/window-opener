@@ -1,0 +1,105 @@
+{
+  "pass_all": true,
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "jobs": [
+    {
+      "name": "check_countersunk.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_countersunk.py.log"
+    },
+    {
+      "name": "check_mount_alignment.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_mount_alignment.py.log"
+    },
+    {
+      "name": "check_print_and_bends.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_print_and_bends.py.log"
+    },
+    {
+      "name": "check_hinge_slots.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_hinge_slots.py.log"
+    },
+    {
+      "name": "check_sleeve_substitution.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_sleeve_substitution.py.log"
+    },
+    {
+      "name": "check_cover_retention.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_cover_retention.py.log"
+    },
+    {
+      "name": "export_verification",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/export_verification.log"
+    },
+    {
+      "name": "motion_hinge_-1_slot_-3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_-1_slot_-3.log"
+    },
+    {
+      "name": "motion_hinge_-1_slot_3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_-1_slot_3.log"
+    },
+    {
+      "name": "motion_hinge_-1_slot_0",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_-1_slot_0.log"
+    },
+    {
+      "name": "motion_hinge_0_slot_-3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_0_slot_-3.log"
+    },
+    {
+      "name": "motion_hinge_0_slot_3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_0_slot_3.log"
+    },
+    {
+      "name": "motion_hinge_1_slot_-3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_1_slot_-3.log"
+    },
+    {
+      "name": "motion_hinge_0_slot_0",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_0_slot_0.log"
+    },
+    {
+      "name": "motion_hinge_1_slot_3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_1_slot_3.log"
+    },
+    {
+      "name": "motion_hinge_1_slot_0",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/motion_hinge_1_slot_0.log"
+    },
+    {
+      "name": "check_calculations.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_calculations.py.log"
+    },
+    {
+      "name": "check_measured_fit.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_measured_fit.py.log"
+    },
+    {
+      "name": "check_supplier_geometry.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t7-checks/check_supplier_geometry.py.log"
+    }
+  ],
+  "previous_native_files_preserved": true,
+  "previous_native_count": 44,
+  "combined_hinge_spring_adjustment_cases": 9,
+  "physical_validation": false
+}

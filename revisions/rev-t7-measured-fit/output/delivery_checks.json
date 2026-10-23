@@ -1,0 +1,16 @@
+{
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "pass_all": true,
+  "checks_verified": 21,
+  "combined_adjustment_cases": 9,
+  "release_pose_checks": 63,
+  "site_pose_checks": 180,
+  "local_links_checked": 55,
+  "javascript_blocks_checked": 3,
+  "packages_match": true,
+  "stock_purchase_lines": 28,
+  "stock_pieces": 57,
+  "previous_native_files_preserved": 44,
+  "supplier_online_quote_updated": false,
+  "physical_validation": false
+}

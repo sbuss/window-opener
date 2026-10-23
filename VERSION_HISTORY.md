@@ -1,5 +1,20 @@
 # Model milestones
 
+## T7 — measured mounting geometry — 2026-10-23
+
+Branch: `codex/t7-measured-fit`; milestone tag: `rev-t7-measured-fit`.
+Native SHA256: `bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc`.
+All 44 earlier native files, including T6 and R2, retain their recorded hashes. Before generation, Git status was clean and the T6 native hash matched its released milestone; no GUI edits were overwritten. T7 uses read-only T6 native solids plus a new reproducible measured-fit generator.
+
+Applied user dimensions: pulley 126 mm OD / 23.62 mm overall width / 9.93 mm groove opening; bare tube 27 mm; local yoke/tube hardware envelope 34.7 mm; lower-yoke strip 16.51 mm wide / 4.48 mm thick; leg top 26.85 mm below tube center; collar gap 5.34 mm. The 25 mm front station starts at the tube-side flared rim, giving 36.81 mm from the pulley midplane. Clear rear tube begins 90 mm behind that rim; current rear clamp center remains 46.69 mm inside it. The approximate 12 inch continuation is not treated as a precise cap location.
+
+Drive and metal floor rise 1.3662 mm; front jaws shift 5.81 mm rearward, lower jaw drops 1.33 mm and keeper drops 0.85 mm. The base spring slot and printed opening follow the new front station, and the superseded roof opening is closed. Rear hanger bend development changes for the measured tube/raised hinge. S03/S04 retain flat cutting profiles with corrected assembly origins. Regenerated native, assembly/part STEP, flat DXF, print STEP/STL, ZIP packages, BOM, assembly instructions and single-model viewer match. Four custom metal parts/two ASA halves, stock selections and M4/M5 hardware remain unchanged.
+
+Validated 3,060 nominal pair screens per setup across all nine combined hinge/spring setup cases, 63 release-pose checks and 180 window/site-pose checks without unintended intersections above the 0.05 mm³ screen. Independent measured-interface, stock bore/axis/foot seating, screw/washer/thread-core, hinge slot/washer land, cover-retention/removal/tool-access, sheet bend/relief/print, load/thermal dimensional, native/STEP/DXF/STL export and final ZIP/link/JavaScript checks pass. Native keeper/collar clearance is 2.165 mm; front M4 projection past nuts is 3.47 mm; tire overhang only 0.89 mm per side. UI endpoints were inspected with structure/covers toggled; viewer is left in nominal cutaway. One unattributed MutationObserver host-console error is recorded separately; no such code is present in the viewer source, and rendering/controls worked.
+
+This is a checked digital prototype, not a physically qualified mechanism. Surrounding carrier/roof/swivel/linkage geometry and endpoints retain photo-derived assumptions; the old swivel-pad proxy partly conflicts with the reported clear interval and is conservatively retained as an obstacle. Rear mount is beyond it. Actual wobble/centering, grip, site travel/end switches and hot-duty/ASA creep remain physical checks. The old T6 supplier cart CM08B333/$99.44 is not a T7 quote; fresh supplier preview/quote is needed. No online cart change, purchase, remote push or new custom machined stock component.
+
+
 ## Site caliper measurements — 2026-10-23
 
 Further readings: **5.34 mm** upper-jaw insertion gap and **126 mm** direct pulley OD. Nominal upper-jaw clearance is 2.165 mm, exceeding the 1 mm target by 1.165 mm. New radius would put the roller center at Y = −88.05 mm for unchanged 25.4 mm tire radius/0.35 mm compression, 1.3662 mm toward the pulley axis. User subsequently clarified the top-of-lower-leg height as **26.85 mm** below tube center and the **90 mm** distance as the start of clear rear tube, continuing about **12 inches** farther. Current rear clamp center is 46.69 mm inside that clear zone. Existing cap/swivel dimensions remain estimated; the approximate extension is not a precise cap datum. No native/export/cart changes.

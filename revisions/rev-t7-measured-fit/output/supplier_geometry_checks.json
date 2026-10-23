@@ -1,0 +1,61 @@
+{
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "checks": {
+    "relief_crosses_floor_tangent": true,
+    "normal_relief_depth": true,
+    "preset_major": true,
+    "preset_minor": true,
+    "four_floor_only": true,
+    "countersink_depth_below_60pct_at_deep_tolerance": true,
+    "M4_shank_diametral_clearance": true,
+    "nominal_screw_engagement": true,
+    "materials_unchanged": true
+  },
+  "pass_all": true,
+  "relief_witnesses": [
+    {
+      "x": -24.900199999999998,
+      "z": -153.9002,
+      "flat_void": true,
+      "formed_void": true
+    },
+    {
+      "x": -24.900199999999998,
+      "z": -152.4002,
+      "flat_void": true,
+      "formed_void": true
+    },
+    {
+      "x": -24.900199999999998,
+      "z": -150.4002,
+      "flat_void": true,
+      "formed_void": true
+    },
+    {
+      "x": 22.400199999999998,
+      "z": -153.9002,
+      "flat_void": true,
+      "formed_void": true
+    },
+    {
+      "x": 22.400199999999998,
+      "z": -152.4002,
+      "flat_void": true,
+      "formed_void": true
+    },
+    {
+      "x": 22.400199999999998,
+      "z": -150.4002,
+      "flat_void": true,
+      "formed_void": true
+    }
+  ],
+  "measured_normal_relief_depth_mm": [
+    12.091386542071032,
+    12.091386542071032
+  ],
+  "required_relief_depth_mm": 11.607799999999997,
+  "method": "Independent exact-solid void witnesses and0.01mm flat boundary scan;checkout M4 preset from observed supplier UI.",
+  "shank_clearance_basis": "4.000mm maximum screw envelope and +/-0.127mm cut diameter budget;not a guarantee of purchased mounting pattern position.",
+  "physical_validation": false
+}

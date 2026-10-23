@@ -1,17 +1,9 @@
 # Transom opener purchasing list
 
-**Current revision:[Rev T6 buying list](revisions/rev-t6-hinge-slots/PARTS_LIST.md).**
-T6 provides four4.8x6.8mm hinge setup slots in the base and rear hanger,with stock M4 screws,nuts and four backing washers. Only the two cover holes are tapped;no hinge tapping. Four washers add$0.28;57 required stock pieces,28 purchase lines. Screw sizes remain M4 and M5.
+**Current revision: [T7 measured-fit buying list](revisions/rev-t7-measured-fit/PARTS_LIST.md).** Stock selections remain 28 purchase lines / 57 required pieces with M4 and M5 added metric screws. Retained 16 October stock-price evidence totals $151.35 before shipping/tax, fabrication, printing and electronics; prices were not refreshed for this dimensional revision.
 
-**SendCutSend saved cartCM08B333 — Transom opener T6 - adjustable hinge slots.**
-Base$69.66,rear hanger$21.41,front plate$5.29,keeper$3.08: **$99.44**,free shipping currently shown,before tax/final address validation. Exactly four quantity-one entries. No purchase made. T5 saved cartC9756329 remains preserved.
+**Use the new [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip) and [upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md).** S01 base has a relocated spring slot and S02 hanger a new bend development. S03/S04 flat cutting profiles are unchanged but their assembly locations are corrected. New matching [ASA prints](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip) are included separately.
 
-Listed stock mechanical purchases **$151.35 before shipping/tax**,excluding custom metal,printing andelectronics. Manual M1 controls remain unchanged. The common-aluminum T4 experiment remains on hold.
+The saved T6 cart CM08B333 and its historical $99.44 quote do not match T7. Obtain a fresh quote; no purchase or cart update is made by this file revision. Materials and stock hardware remain unchanged.
 
-[Current model](http://127.0.0.1:8784/output/comparison.html) ·
-[SendCutSend ZIP](revisions/rev-t6-hinge-slots/output/sendcutsend_rev_t6.zip) ·
-[Upload guide](revisions/rev-t6-hinge-slots/sendcutsend/UPLOAD_GUIDE.md) ·
-[Assembly/service](revisions/rev-t6-hinge-slots/MANUFACTURING.md) ·
-[Supplier evidence](revisions/rev-t6-hinge-slots/SUPPLIER_REVIEW.md).
-
-The slots adjust the complete hinge along its pin for mounting-pattern fit;keep chassis/wheel/spring at their intended station. They are tightened after setup,not left free to slide. Native/exports,motion at both hinge-adjustment extremes,load/heat and supplier configuration are checked;physical fit and hot-duty commissioning remain assembly checks.
+[Current model](http://127.0.0.1:8787/output/comparison.html) · [Assembly](revisions/rev-t7-measured-fit/MANUFACTURING.md) · [Fit/clearance report](revisions/rev-t7-measured-fit/FIT_REPORT.md). Manual [M1 controls](controls/manual-m1/README.md) remain unchanged. Physical centering/wobble, actual site travel and hot-duty commissioning remain outstanding.

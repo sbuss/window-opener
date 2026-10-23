@@ -1,0 +1,112 @@
+{
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "pass_all": true,
+  "slot_width_mm": 4.8,
+  "slot_length_mm": 6.8,
+  "setup_offset_x_mm": [
+    -1,
+    1
+  ],
+  "normal_M4_diametral_clearance_after_0p127mm_diameter_budget_mm": 0.673,
+  "washer": "WF4SS,9OD4.3ID0.8mm",
+  "interfaces": [
+    {
+      "part": "S_metal_base",
+      "x_mm": -9,
+      "bolt_offset_x_mm": -1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755053448
+    },
+    {
+      "part": "S_metal_base",
+      "x_mm": -9,
+      "bolt_offset_x_mm": 0,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755053448
+    },
+    {
+      "part": "S_metal_base",
+      "x_mm": -9,
+      "bolt_offset_x_mm": 1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755053448
+    },
+    {
+      "part": "S_metal_base",
+      "x_mm": 9,
+      "bolt_offset_x_mm": -1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755053448
+    },
+    {
+      "part": "S_metal_base",
+      "x_mm": 9,
+      "bolt_offset_x_mm": 0,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755053448
+    },
+    {
+      "part": "S_metal_base",
+      "x_mm": 9,
+      "bolt_offset_x_mm": 1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755053448
+    },
+    {
+      "part": "Rear_bent_hanger",
+      "x_mm": -9,
+      "bolt_offset_x_mm": -1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755056927
+    },
+    {
+      "part": "Rear_bent_hanger",
+      "x_mm": -9,
+      "bolt_offset_x_mm": 0,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755056961
+    },
+    {
+      "part": "Rear_bent_hanger",
+      "x_mm": -9,
+      "bolt_offset_x_mm": 1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755056995
+    },
+    {
+      "part": "Rear_bent_hanger",
+      "x_mm": 9,
+      "bolt_offset_x_mm": -1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755056928
+    },
+    {
+      "part": "Rear_bent_hanger",
+      "x_mm": 9,
+      "bolt_offset_x_mm": 0,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755056964
+    },
+    {
+      "part": "Rear_bent_hanger",
+      "x_mm": 9,
+      "bolt_offset_x_mm": 1,
+      "shaft_overlap_mm3": 0.0,
+      "washer_backed_area_mm2": 35.92167755056999
+    }
+  ],
+  "metal_change_comparison": [],
+  "minimum_nominal_screw_projection_mm": 7.250199999999999,
+  "diagnostic_whole_chassis_shift_rejected": true,
+  "diagnostic_report": "research/whole_chassis_offset_failure.json",
+  "hinge_taps": 0,
+  "cover_taps": 2,
+  "adjustment_mode": "Translate complete hinge along its pin;drive/chassis stays at nominalX",
+  "physical_validation": false,
+  "limits": [
+    "Slots provide setup adjustment only;both leaves must be tightened before running.",
+    "Move both hinge leaves together alongX for pattern fit;keep the chassis at nominal wheel/spring alignment. Opposing leaf offsets are not an approved chassis travel range.",
+    "Washer backing area and shank clearance are nominal geometry screens,not a certified slip/preload or fastener capacity test.",
+    "Real stock hinge hole pattern and countersunk head seating remain receipt checks."
+  ]
+}

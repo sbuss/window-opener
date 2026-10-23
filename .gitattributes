@@ -20,3 +20,6 @@ revisions/rev-r2-stock-shaft/research/vendor/* -text -diff
 # Archive downloaded source evidence byte-for-byte; do not normalize its whitespace.
 research/*-audit-2026-10-15/*.html -text -diff
 research/*-audit-2026-10-15/*.txt -text -diff
+
+# Retained supplier washer CAD for the measured revision.
+revisions/rev-t7-measured-fit/research/*.step -text -diff

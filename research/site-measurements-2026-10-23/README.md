@@ -1,5 +1,7 @@
 # Site measurements received 23 October 2026
 
+Applied in [T7 measured CAD](../../revisions/rev-t7-measured-fit/README.md). The calculations below preserve the measurement-stage comparison against T6.
+
 | Dimension | New user measurement | Previous T6 geometry |
 | --- | ---: | ---: |
 | Vertical C-yoke lower-leg metal thickness | 4.48 mm | 4.00 mm assumed |
