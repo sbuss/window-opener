@@ -8,6 +8,15 @@
   "tube_with_yoke_attachment_outside_envelope_mm": 34.7,
   "bare_rear_tube_diameter_mm": 27.0,
   "pulley_edge_to_yoke_center_mm": 25.0,
+  "front_jaw_insertion_gap_mm": 5.34,
+  "pulley_outside_diameter_mm": 126.0,
+  "yoke_height_response_raw": "61.7-8mm / 2",
+  "front_lower_leg_top_below_tube_centerline_mm": 26.85,
+  "yoke_height_interpretation_status": "User clarified the requested top-of-lower-leg height as 26.85mm.",
+  "rear_tube_station_response_raw": "90mm from lip edge",
+  "clear_rear_tube_start_from_tube_side_pulley_lip_mm": 90.0,
+  "clear_rear_tube_length_approx_inches": 12.0,
+  "rear_tube_station_interpretation_status": "User confirmed 90mm starts the clear tube; it continues approximately 12 inches beyond. Not a precise cap station.",
   "pulley_edge_datum_assumption": "Tube-side outer pulley face; conversion to the pulley midplane is conditional on this interpretation.",
   "photos": [
     {
