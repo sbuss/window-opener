@@ -1,0 +1,34 @@
+{
+  "baseline": "T6; native and exports intentionally unchanged pending remaining site dimensions",
+  "native_sha256": "1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa",
+  "yoke_change_from_CAD_mm": 0.4800000000000004,
+  "yoke_within_previously_screened_3_to_5mm_range": true,
+  "front_M4_nominal_stack": {
+    "screw_overall_length_mm": 20,
+    "front_jaw_mm": 3.175,
+    "keeper_mm": 3.175,
+    "old_yoke_mm": 4.48,
+    "finish_washer_height_mm": 2.5,
+    "nut_height_mm": 3.2
+  },
+  "front_M4_nominal_projection_beyond_nut_mm": 3.47,
+  "front_keeper_and_nut_required_separation_change_mm": 0.48,
+  "pulley_width_change_from_CAD_mm": 1.395,
+  "tire_nominal_width_mm": 25.4,
+  "centered_tire_overhang_each_side_mm": 0.89,
+  "previous_centered_overhang_each_side_mm": 1.5875,
+  "nominal_total_tire_overhang_mm": 1.78,
+  "tire_can_enter_groove": false,
+  "tire_width_minus_groove_mm": 15.47,
+  "front_jaw_insertion_gap_target_mm": 4.175,
+  "measured_front_jaw_insertion_gap_mm": null,
+  "limitations": [
+    "Nominal centered tire overhang is not a certified alignment tolerance: actual tire width, wheel wobble, centering error and contact patch remain unmeasured.",
+    "Groove opening is not the separate clearance above the lower yoke leg; that installation gap remains unknown.",
+    "Nominal screw projection assumes both jaws close flat against the measured leg and all threads seat correctly; no new physical grip/strength test is asserted.",
+    "Pulley OD, runout, rear tube OD/roundness and usable clamp patch, attachment stations/heights and swept site clearances remain unresolved.",
+    "Released T6 mesh/native still use 22.225mm pulley width and 4mm yoke thickness. Do not treat their checks or saved supplier cart as approval of the newly measured site."
+  ],
+  "geometry_regenerated": false,
+  "physical_validation": false
+}

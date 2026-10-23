@@ -1,5 +1,7 @@
 # Transom window motorization
 
+**New site measurements, 23 October:** yoke thickness 4.48 mm, pulley overall width 23.62 mm and groove opening 9.93 mm supersede the earlier values. [Measurement record and fit implications](research/site-measurements-2026-10-23/README.md). T6 native/exports remain preserved with the old context dimensions pending the remaining site measurements.
+
 [**Watch the narrated design-history video: Rev A → T6**](output/design_history/index.html) · [Download MP4](output/design_history/transom_design_evolution.mp4) · [Transcript](output/design_history/TRANSCRIPT.md). Rendered from the actual saved CAD models.
 
 Current mechanical design: **[T6 — formed metal base,printed ASA cover and adjustable hinge mounts](revisions/rev-t6-hinge-slots/README.md)**. [Current buying list](PARTS_TO_BUY.md). Manual controls start with [M1 hold-to-run](controls/manual-m1/README.md).

@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-23",
+  "source": "User-reported digital caliper measurements and supplied photos; instrument accuracy and repeatability not specified.",
+  "front_yoke_lower_leg_thickness_mm": 4.48,
+  "pulley_overall_width_mm": 23.62,
+  "pulley_clear_groove_width_mm": 9.93,
+  "photos": [
+    {
+      "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215907065.jpg",
+      "dimension": "yoke thickness",
+      "sha256": "25866c4cad9d27f23c13551e2ece36ff2283b0a800eebdae018ca2067f50a1f6"
+    },
+    {
+      "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215740591.jpg",
+      "dimension": "overall pulley width",
+      "sha256": "9b314ad01f3c1a269d6bb652975a6dc78d4037b1bc9c465bcc7524424a7e5388"
+    },
+    {
+      "path": "/Users/sbuss/Downloads/Photos-1-001 (7)/PXL_20261023_215758489.jpg",
+      "dimension": "pulley groove opening",
+      "sha256": "7b5e1daab3f586f458dde5210f10d0505bb71f2aa10f26a106a34d5d755fb1ed"
+    }
+  ]
+}

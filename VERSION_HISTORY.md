@@ -1,5 +1,11 @@
 # Model milestones
 
+## Site caliper measurements — 2026-10-23
+
+Measurement-only milestone: user reports 4.48 mm front lower-yoke thickness, 23.62 mm pulley overall width and 9.93 mm clear groove opening, supported by three photo references and hashes. These supersede earlier context assumptions. `research/site-measurements-2026-10-23/` records the values and reproducible nominal fit calculation. Yoke remains inside the prior 3–5 mm acceptance range; M4×20 nominal projection beyond the nut is 3.47 mm with the finishing washer included. Keeper separation must increase 0.48 mm. Nominal 25.4 mm tire overhang falls to 0.89 mm each side; wobble/alignment and actual contact remain physical checks. The groove measurement does not resolve jaw insertion clearance above the yoke leg.
+
+No CAD regeneration, new export release or supplier cart change. T6 native SHA256 remains `1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa`; its old nominal dimensions are explicitly flagged in the READMEs. Remaining gap, contact length, rear tube/patch/stations, pulley OD/runout and swept site clearances remain unresolved. Physical validation and heat commissioning status are unchanged.
+
 ## Rapid all cutaway history video — 2026-10-16
 
 Added `output/design_history/cutaway/transom_evolution_cutaway.mp4`: 18 seconds, 16 stages, 881,925 bytes, silent 1080p H.264. One second per stage, three seconds on current T6. All covers hidden, fixed camera and scale unchanged from the preceding edit. Archived Q/R section meshes expose the machined bodies; camera-facing Rev M walls are hidden for visibility. Visualization changes only. Full decode, all source hashes, cover omission checks, 16 static frame comparisons and 44 unchanged native CAD hashes passed. New file uploaded privately to the same cloud Page and linked first; prior edits preserved. SHA256: `c39f5d4725c7fe2fc687214fd36aa1dda039e8da23d5b49a50c72abc67ebc909`. Physical validation status unchanged.
