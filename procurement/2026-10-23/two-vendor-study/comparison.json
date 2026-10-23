@@ -1,0 +1,22 @@
+{
+  "date": "2026-10-23",
+  "baseline_usd": "326.57",
+  "already_at_two_storefronts_usd": "245.14",
+  "outside_two_storefronts_usd": "81.43",
+  "candidate_motor_usd": "38.95",
+  "candidate_roller_usd": "32.93",
+  "selected_motor_usd": "15.58",
+  "selected_wheel_and_hub_usd": "9.20",
+  "illustrative_two_item_premium_usd": "47.10",
+  "complete_alternative_basket_verified": false,
+  "complete_alternative_total_usd": null,
+  "shipping_quote": false,
+  "geometry_changed": false,
+  "main_bom_changed": false,
+  "sources": [
+    "https://www.digikey.com/en/products/detail/pololu/2829/16499759",
+    "https://www.pololu.com/product/2829/specs",
+    "https://www.gobilda.com/distributors/",
+    "https://www.mcmaster.com/2481K117/"
+  ]
+}
