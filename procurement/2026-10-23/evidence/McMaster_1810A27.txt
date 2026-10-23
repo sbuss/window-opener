@@ -1,0 +1,295 @@
+Browser tab: 3, Title: "Threadlocker, Loctite® 222, 0.34 FL. oz Bottle | McMaster-Carr", URL: "https://www.mcmaster.com/1810A27/".
+1 AXWebArea Threadlocker, Loctite® 222, 0.34 FL. oz Bottle | McMaster-Carr, URL: mcmaster.com/1810A27/
+	2 container ShellLayout_Cntnr
+		3 container ShellLayout_Header_Cntnr
+			4 container BrowseCatalog_Cntnr
+				5 container BrowseCatalog_ButtonCntnr
+					6 image BrowseCatalog_ButtonImg
+					7 button BROWSE CATALOG, ID: BrowseCatalog_Button
+				8 container
+					9 link Description: McMaster-Carr Logo, Value: mcmaster.com/
+					10 button close
+					11 content list
+						12 link Description: Abrading & Polishing Abrading & Polishing, Value: mcmaster.com/products/abrading-and-polishing/, ID: catg0_Abrading-Polishing
+						13 link Description: Building & Grounds Building & Grounds, Value: mcmaster.com/products/building-and-grounds/, ID: catg1_Building-Grounds
+						14 link Description: Electrical & Lighting Electrical & Lighting, Value: mcmaster.com/products/electrical-and-lighting/, ID: catg2_Electrical-Lighting
+						15 link Description: Fabricating Fabricating, Value: mcmaster.com/products/fabricating/, ID: catg3_Fabricating
+						16 link Description: Fastening & Joining Fastening & Joining, Value: mcmaster.com/products/fastening-and-joining/, ID: catg4_Fastening-Joining
+						17 link Description: Filtering Filtering, Value: mcmaster.com/products/filtering/, ID: catg5_Filtering
+						18 link Description: Flow & Level Control Flow & Level Control, Value: mcmaster.com/products/flow-and-level-control/, ID: catg6_Flow-Level-Control
+						19 link Description: Furniture & Storage Furniture & Storage, Value: mcmaster.com/products/furniture-and-storage/, ID: catg7_Furniture-Storage
+						20 link Description: Hand Tools Hand Tools, Value: mcmaster.com/products/hand-tools/, ID: catg8_Hand-Tools
+						21 link Description: Hardware Hardware, Value: mcmaster.com/products/hardware/, ID: catg9_Hardware
+						22 link Description: Heating & Cooling Heating & Cooling, Value: mcmaster.com/products/heating-and-cooling/, ID: catg10_Heating-Cooling
+						23 link Description: Lubricating Lubricating, Value: mcmaster.com/products/lubricating/, ID: catg11_Lubricating
+						24 link Description: Material Handling Material Handling, Value: mcmaster.com/products/material-handling/, ID: catg12_Material-Handling
+						25 link Description: Measuring & Inspecting Measuring & Inspecting, Value: mcmaster.com/products/measuring-and-inspecting/, ID: catg13_Measuring-Inspecting
+						26 link Description: Office Supplies & Signs Office Supplies & Signs, Value: mcmaster.com/products/office-supplies-and-signs/, ID: catg14_Office-Supplies-Signs
+						27 link Description: Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings, Value: mcmaster.com/products/pipe-tubing-hose-and-fittings/, ID: catg15_Pipe-Tubing-Hose-Fittings
+						28 link Description: Plumbing and Janitorial Plumbing and Janitorial, Value: mcmaster.com/products/plumbing-and-janitorial/, ID: catg16_Plumbing-and-Janitorial
+						29 link Description: Power Transmission Power Transmission, Value: mcmaster.com/products/power-transmission/, ID: catg17_Power-Transmission
+						30 link Description: Pressure & Temperate Control Pressure & Temperate Control, Value: mcmaster.com/products/pressure-and-temperature-control/, ID: catg18_Pressure-Temperate-Control
+						31 link Description: Pulling & Lifting Pulling & Lifting, Value: mcmaster.com/products/pulling-and-lifting/, ID: catg19_Pulling-Lifting
+						32 link Description: Raw Materials Raw Materials, Value: mcmaster.com/products/raw-materials/, ID: catg20_Raw-Materials
+						33 link Description: Safety Supplies Safety Supplies, Value: mcmaster.com/products/safety-supplies/, ID: catg21_Safety-Supplies
+						34 link Description: Sawing & Cutting Sawing & Cutting, Value: mcmaster.com/products/sawing-and-cutting/, ID: catg22_Sawing-Cutting
+						35 link Description: Sealing Sealing, Value: mcmaster.com/products/sealing/, ID: catg23_Sealing
+						36 link Description: Shipping Shipping, Value: mcmaster.com/products/shipping/, ID: catg24_Shipping
+						37 link Description: Suspending Suspending, Value: mcmaster.com/products/suspending/, ID: catg25_Suspending
+			38 container
+				39 link Description: 5 6 2. 6 9 2. 5 9 1 1., Value: tel:+15626925911
+				80 container ShellLayout_MastheadEmailUs_Container
+					81 link Description: Email Us, Value: mcmaster.com/1810A27/, ID: EmailUsWebPartLink
+				41 link Description: Log in, Value: mcmaster.com/1810A27/, ID: LoginUsrCtrlWebPart_LoginLnk
+			42 link Description: McMaster-Carr logo, Value: mcmaster.com/, ID: LogoWebPart_Link
+			43 container SrchEntryWebPart_Cntnr
+				44 container SrchEntryWebPart_Form
+					45 text field (settable) SrchEntryWebPart_InpBox
+					46 text field (settable)
+					47 button Submit, Help: search
+					48 button Search by image
+			49 content list
+				82 container
+					83 link Description: ORDER, Value: mcmaster.com/orders, ID: ShellLayout_CurrOrd_Btn
+				51 link Description: ORDER HISTORY, Help: See status of current order, view past orders, and print invoices., Value: mcmaster.com/order-history, ID: ShellLayout_OrdHist_Btn
+		84 container ShellLayout_MainContent_Inner
+			85 container MainContent
+				86 container
+					87 container WebToolsetToolkitPanel
+						88 link Description: Forward, Value: mcmaster.com/1810A27/
+						89 container
+							90 link Description: Print, Value: mcmaster.com/1810A27/
+							91 text |
+						92 container
+							93 link Description: Is this page helpful?, Value: mcmaster.com/1810A27/
+							94 text |
+					95 link Description: Find alternative products, Value: mcmaster.com/1810A27/
+					96 text |
+					97 container Breadcrumbs
+						98 content list
+							99 container
+								100 link Description: Fastening and Joining, Value: mcmaster.com/products/product-category~~fastening-and-joining~~2q3Rr7zd/
+								101 text >
+							102 container
+								103 link Description: Adhesives, Value: mcmaster.com/products/product-line~~adhesives~~2q3Rr801/
+								104 text >
+							105 container
+								106 link Description: Threadlockers, Value: mcmaster.com/products/1810A27/
+								107 text >
+							108 text 1810A27
+				109 container Itm_1810A27
+					110 container
+						111 heading Threadlocker, Value: 1
+							112 text Threadlocker
+						113 heading Loctite® 222, 0.34 FL. oz Bottle, Value: 3
+							114 text Loctite® 222, 0.34 FL. oz Bottle
+					115 button image container
+						116 image Image of Product. Front orientation. Threadlocker, Loctite® 222, 0.34 FL. oz Bottle.
+					117 container
+						118 text 1810A27
+						119 text $18.47 each
+						120 container
+							121 text field (settable) 1
+							122 text Quantity
+						123 text Each
+					124 text Delivers Monday 7-9 am
+					125 button ADD TO ORDER
+					126 table
+						127 row
+							128 cell
+								129 text Form
+							130 cell
+								131 text Liquid
+						132 row
+							133 cell
+								134 text Locking Strength
+							135 cell
+								136 text Low
+						137 row
+							138 cell
+								139 text Manufacturer
+							140 cell
+								141 text Loctite®
+						142 row
+							143 cell
+								144 text Manufacturer Model Number
+							145 cell
+								146 text 222
+						147 row
+							148 cell
+								149 text Container
+						150 row
+							151 cell
+								152 text Size
+							153 cell
+								154 text 0.34 fl. oz.
+						155 row
+							156 cell
+								157 text Type
+							158 cell
+								159 text Bottle
+						160 row
+							161 cell
+								162 text Begins to Harden
+							163 cell
+								164 text 20 min.
+						165 row
+							166 cell
+								167 text Color
+							168 cell
+								169 text Purple
+						170 row
+							171 cell
+								172 text Breakaway Torque
+							173 cell
+								174 text 50 in·lbf
+						175 row
+							176 cell
+								177 text Temperature Range
+							178 cell
+								179 text -65° F to 300° F
+						180 row
+							181 cell
+								182 text Consistency
+							183 cell
+								184 text Thin Liquid
+						185 row
+							186 cell
+								187 text Viscosity
+							188 cell
+								189 text 1,200 cP
+						190 row
+							191 cell
+								192 text Reaches Full Strength
+							193 cell
+								194 text 24 hr.
+						195 row
+							196 cell
+								197 text Clarity
+							198 cell
+								199 text Opaque
+						200 row
+							201 cell
+								202 text Cure Type
+							203 cell
+								204 text Anaerobic
+						205 row
+							206 cell
+								207 text For Maximum Thread Diameter
+							208 cell
+								209 container
+									210 text 1/4 "
+						211 row
+							212 cell
+								213 text For Use On
+							214 cell
+								215 text Aluminum, Brass, Bronze, Cast Iron, Copper, Stainless Steel, Steel, Titanium
+						216 row
+							217 cell
+								218 text Formulation
+							219 cell
+								220 text Acrylic Plastic
+						221 row
+							222 cell
+								223 text Mixing Required
+							224 cell
+								225 text No
+						226 row
+							227 cell
+								228 text Removal Method
+							229 cell
+								230 text Hand Tool
+						231 row
+							232 cell
+								233 text Type
+							234 cell
+								235 text Threadlocker
+						236 row
+							237 cell
+								238 text Country of Origin
+							239 cell
+								240 text United States
+						241 row
+							242 cell
+								243 text DFARS Compliance
+							244 cell
+								245 text Specialty Metals COTS-Exempt
+						246 row
+							247 cell
+								248 text Export Control Classification Number (ECCN)
+							249 cell
+								250 text EAR99
+						251 row
+							252 cell
+								253 text REACH Compliance
+							254 cell
+								255 text REACH (EC 1907/2006) (02/04/2026, 253 SVHC) Compliant
+						256 row
+							257 cell
+								258 text RoHS Compliance
+							259 cell
+								260 text RoHS 3 (2015/863/EU) Compliant
+						261 row
+							262 cell
+								263 text Schedule B Number
+							264 cell
+								265 text 350610.0000
+						266 row
+							267 cell
+								268 text U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+							269 cell
+								270 text No
+						271 row
+							272 cell
+								273 text Additional Specifications
+							274 cell
+								275 text SDS
+					276 container
+						277 text The most  commonly used  threadlockers,  these liquids prevent loosening due to  vibration, bending,  or improper  torque.  You only need a few drops to evenly coat  threads.  As you twist parts  together,  exposure to air is blocked and the threadlocker begins to  harden.
+					278 container
+						279 link Description: Primer, Value: mcmaster.com/primers%20for%20threadlockers%20and%20retaining%20compounds
+						280 text (sold separately)  cleans the surface and decreases the time to reach full  strength.  It is recommended when working with  aluminum,  stainless  steel,  and  titanium;  black-oxide  finishes;  and cadmium and zinc  coatings.
+					281 container
+						282 text Low Locking Strength — Often used in setups that require frequent  disassembly,  these threadlockers are easily released with the turn of a screwdriver or L- key.  They give fasteners additional hold to keep them secure against light shock and  vibration.
+					283 container
+						284 text Thin Liquid — Seep into tight spaces better than thick  liquids,  so  they're  best for fine  threads.
+					285 container
+						286 text Compatible Products for This  Threadlocker
+					287 heading Prepare surface, Value: 6
+						288 text Prepare surface
+					289 link Description: Adhesive Primers 5 products, Value: mcmaster.com/products/adhesive-primers/1810A27~prepare-surface-adhesive-primers…
+					290 link Description: Abrasive Hand Brushes 195 products, Value: mcmaster.com/products/abrasive-hand-brushes/1810A27~prepare-surface-abrasive-ha…
+					291 link Description: Surface-Preparation Cleaners 1 product, Value: mcmaster.com/products/surface-preparation-cleaners/1810A27~prepare-surface-surf…
+					292 heading Apply, Value: 6
+						293 text Apply
+					294 link Description: Adhesive Brushes 6 products, Value: mcmaster.com/products/adhesive-brushes/1810A27~apply-adhesive-brushes~~2q3Sr3Vq…
+		52 container BottomNavWebPart_Cntnr
+			53 container BottomNavWebPart_LnksCntnr
+				54 link Description: Home, Value: mcmaster.com/, ID: BottomNavWebPart_HomeLnk
+				55 text |
+				56 link Description: Locations, Value: mcmaster.com/contact, ID: BottomNavWebPart_ContactLnk
+				57 text |
+				58 link Description: Returns, Value: mcmaster.com/returns, ID: BottomNavWebPart_ReturnsLnk
+				59 text |
+				60 link Description: International Orders, Value: mcmaster.com/international, ID: BottomNavWebPart_IntlLnk
+				61 text |
+				62 link Description: Careers, Value: mcmaster.com/careers, ID: BottomNavWebPart_CareersLnk
+				63 text |
+				64 link Description: Mobile App, Value: mcmaster.com/mobile, ID: BottomNavWebPart_MobileLnk
+				65 text |
+				66 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin, ID: BottomNavWebPart_SWAddInLnk
+				67 text |
+				68 link Description: eProcurement, Value: mcmaster.com/eprocurement, ID: BottomNavWebPart_EproLnk
+				69 text |
+				70 link Description: API, Value: mcmaster.com/help/api, ID: BottomNavWebPart_APILnk
+				71 text |
+				72 link Description: Help, Value: mcmaster.com/help, ID: BottomNavWebPart_HelpLnk
+				73 text |
+				74 link Description: Settings, Value: mcmaster.com/settings, ID: BottomNavWebPart_SiteSettingsLnk
+			75 container BottomNavWebPart_TermsCntnr
+				76 text By using this website, you agree to our
+				77 link Description: Terms and Conditions, Value: mcmaster.com/termsandconditions, ID: BottomNavWebPart_TermsandConditionsLnk
+				78 text  and
+				79 link Description: Privacy Policy, Value: mcmaster.com/privacypolicy, ID: BottomNavWebPart_PrivacyPolicyLnk
+
+The focused UI element is 121 text field (settable) 1

@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+  "checked": "2026-10-23T23:01:32.406689+00:00",
+  "items": [
+    {
+      "id": "D04",
+      "sku": "1400-0032-0037",
+      "price": 8.99,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "1400 Series 1-Side, 2-Post Clamping Mount (37mm Bore)",
+    "sku": "1400-0032-0037",
+    "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+    "description": "Fasten a 37mm diameter gear motor to your robot chassis using this mount. The clamping mount measures 24mm from base to center, providing a plethora of gear ratio options while staying on the 48mm center to center dimension. To adjust the mesh of gears on a motor which has an off-center shaft, simply loosen the pinch bolt and rotate the motor inside the clamp.",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/319/2445/1400-0032-0037-Beauty1__48691__55840.1701991595.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "8.99",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

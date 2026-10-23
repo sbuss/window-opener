@@ -83,13 +83,13 @@ for item,row in zip(bom['items'],rows):
     assert money(row['line_total'])==line
     total+=line
     assert urlparse(item['url']).hostname=='www.digikey.com'
-assert total==Decimal('105.18')
-assert total-Decimal('21.95')==Decimal('83.23')
-assert total-Decimal('21.95')-Decimal('12.92')-Decimal('3.16')-Decimal('4.49')==Decimal('62.66')
+assert total==Decimal('128.80')
+assert total-Decimal('21.95')==Decimal('106.85')
+assert total-Decimal('21.95')-Decimal('36.92')-Decimal('3.16')-Decimal('4.49')==Decimal('62.28')
 assert bom['delivery_zip']=='94131'
 md=(R/'PARTS.md').read_text();guide=(R/'README.md').read_text();page=(R/'review.html').read_text()
 for item in bom['items']:assert item['url'] in md and item['url'] in page
-assert '$105.18' in md and '$105.18' in guide and '$105.18' in page
+assert '$128.80' in md and '$128.80' in guide and '$128.80' in page
 for f in ['PARTS.md','README.md','SOURCES.md']:
     for link in re.findall(r'\]\(([^)]+)\)',(R/f).read_text()):
         if not link.startswith(('https:','http:','#')) and link!='verification.json':assert (R/unquote(link.split('#')[0])).resolve().is_file(),(f,link)
@@ -100,14 +100,15 @@ for ref in ['LO','LC','DO','DC','C1','TVS1']:assert ref in (R/'wiring.svg').read
 native=ROOT/'revisions/rev-s2-rear-entry/cad/transom_hybrid_rev_s2.FCStd'
 hash_expected='11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41'
 assert hashlib.sha256(native.read_bytes()).hexdigest()==hash_expected
-resistance=0.0535*6*(1+0.00393*(65.5555556-20))
-report=dict(status='PASS',revision='Manual M1',date='2026-10-16',selector_limit_states=states,
+loop_m=(2*20+2*4+2*4)*0.3048+1
+resistance=0.060*loop_m*(1+0.00393*(65.5555556-20))
+report=dict(status='PASS',revision='Manual M1',date='2026-10-23',selector_limit_states=states,
     checks=['12 selector/limit states: polarity, stopped endpoints and retreat',
             'no ideal direct supply short in any state','physical lug net assignments agree with selector',
             'diode fault demonstrations and open-contact inhibition','14 priced rows, CSV/JSON/Markdown/HTML agreement',
             '25 wire connections, local links and SVG XML validity','native S2 CAD hash preserved'],
     fault_findings=faults,subtotal_usd=str(total),native_sha256=hash_expected,
-    wire_example=dict(loop_metres=6,ambient_C=65.5556,current_A=1.6,resistance_ohm=resistance,drop_V=resistance*1.6,loss_W=resistance*1.6**2),
+    wire_route_assessment=dict(main_route_ft=20,assumed_each_limit_branch_ft=4,internal_wire_m=1,loop_metres=loop_m,ambient_C=65.5556,ohm_per_m_20C_allowance=0.060,resistance_ohm=resistance,load_current_A=.48,load_drop_V=resistance*.48,stall_current_A=1.6,stall_drop_V=resistance*1.6,stall_wire_loss_W=resistance*1.6**2,excludes="contact/connector/diode losses; physical voltage check required"),
     limits='Ideal DC connectivity and document checks only. No physical electrical build, contact/transient life, installed flag/wire routing, thermal or CAD fit qualification.')
 (R/'verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print(json.dumps({k:v for k,v in report.items() if k!='selector_limit_states'},indent=2))

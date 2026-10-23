@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+  "checked": "2026-10-23T23:01:32.737105+00:00",
+  "items": [
+    {
+      "id": "P02",
+      "sku": "1521-0008-0020",
+      "price": 2.29,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack",
+    "sku": "1521-0008-0020",
+    "url": "https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+    "description": "",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/1607/8425/1521-0008-0020__98118__54101.1701993461.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "2.29",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

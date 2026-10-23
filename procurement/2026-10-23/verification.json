@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "purchase_lines": 48,
+  "fulfillment_groups": 7,
+  "stock_subtotal_usd": "326.57",
+  "known_marketplace_freight_usd": "16.90",
+  "observed_core_variants": 28,
+  "purchase_interface_checks": 13,
+  "unchanged_geometry_files": 34,
+  "unchanged_package_contents": true,
+  "local_links_checked": 19,
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "manual_controls": "PASS",
+  "physical_validation": false,
+  "shipping_tax_quote": false
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/",
+  "checked": "2026-10-23T23:01:32.464248+00:00",
+  "items": [
+    {
+      "id": "D10",
+      "sku": "1400-0032-0032",
+      "price": 8.99,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore)",
+    "sku": "1400-0032-0032",
+    "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/",
+    "description": "",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/317/2432/1400-0032-0032-Beauty1__80038__79661.1701991591.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "8.99",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

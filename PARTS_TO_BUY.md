@@ -1,9 +1,13 @@
 # Transom opener purchasing list
 
-**Current revision: [T7 measured-fit buying list](revisions/rev-t7-measured-fit/PARTS_LIST.md).** Stock selections remain 28 purchase lines / 57 required pieces with M4 and M5 added metric screws. Retained 16 October stock-price evidence totals $151.35 before shipping/tax, fabrication, printing and electronics; prices were not refreshed for this dimensional revision.
+Use the [current vendor-grouped buying list](procurement/2026-10-23/BUYING_LIST.md), refreshed 23 October for ZIP 94131 and the 20 ft wall-switch route.
 
-**Use the new [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip) and [upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md).** S01 base has a relocated spring slot and S02 hanger a new bend development. S03/S04 flat cutting profiles are unchanged but their assembly locations are corrected. New matching [ASA prints](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip) are included separately.
+**$326.57 stock parts; seven fulfillment groups, down from eight.** Includes manual M1 electrical parts, 75 ft total conductor, 25 ft UV-resistant flexible conduit and matching fittings. Excludes fabrication/printing, tax and shipping; the separate Winco shipment lists $16.90 freight. Other shipping is not quoted.
 
-The saved T6 cart CM08B333 and its historical $99.44 quote do not match T7. Obtain a fresh quote; no purchase or cart update is made by this file revision. Materials and stock hardware remain unchanged.
+The front flat land is confirmed 28 mm and fits the 22 mm keeper. The user approved retaining the simple front/rear attachment plates as part of the housing assembly. All other mechanism parts are stock. The McMaster U-bolt removes the Ace order; its mounting dimensions match the checked model.
 
-[Current model](http://127.0.0.1:8787/output/comparison.html) · [Assembly](revisions/rev-t7-measured-fit/MANUFACTURING.md) · [Fit/clearance report](revisions/rev-t7-measured-fit/FIT_REPORT.md). Manual [M1 controls](controls/manual-m1/README.md) remain unchanged. Physical centering/wobble, actual site travel and hot-duty commissioning remain outstanding.
+[Current shopping page](revisions/rev-t7-measured-fit/output/parts_list.html) · [Full CSV](procurement/2026-10-23/purchase_ledger.csv) · [DigiKey upload CSV](procurement/2026-10-23/digikey_import.csv) · [Purchase-interface checks](procurement/2026-10-23/purchase_fit_checks.json).
+
+Use the existing [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip),[upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md) and[ASA print ZIP](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip). This procurement update does not change native CAD or supplier geometry. T6 cartCM08B333/$99.44 remains historical and does not match T7.
+
+[Current model](http://127.0.0.1:8787/output/comparison.html) · [Manual wiring](controls/manual-m1/README.md). Actual limit placement, wall fixings, centering/wobble, slip, full site travel and hot commissioning require installation checks. No order placed.

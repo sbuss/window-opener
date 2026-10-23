@@ -1,0 +1,301 @@
+Browser tab: 4, Title: "304 Stainless Steel U-Bolt, 1/4\"-20 Thread Size, 1-1/8\" ID, 2\" Height | McMaster-Carr", URL: "https://www.mcmaster.com/8896T104/".
+1 AXWebArea 304 Stainless Steel U-Bolt, 1/4"-20 Thread Size, 1-1/8" ID, 2" Height | McMaster-Carr, URL: mcmaster.com/8896T104/
+	2 container ShellLayout_Cntnr
+		3 container ShellLayout_Header_Cntnr
+			4 container BrowseCatalog_Cntnr
+				5 container BrowseCatalog_ButtonCntnr
+					6 image BrowseCatalog_ButtonImg
+					7 button BROWSE CATALOG, ID: BrowseCatalog_Button
+				8 container
+					9 link Description: McMaster-Carr Logo, Value: mcmaster.com/
+					10 button close
+					11 content list
+						12 link Description: Abrading & Polishing Abrading & Polishing, Value: mcmaster.com/products/abrading-and-polishing/, ID: catg0_Abrading-Polishing
+						13 link Description: Building & Grounds Building & Grounds, Value: mcmaster.com/products/building-and-grounds/, ID: catg1_Building-Grounds
+						14 link Description: Electrical & Lighting Electrical & Lighting, Value: mcmaster.com/products/electrical-and-lighting/, ID: catg2_Electrical-Lighting
+						15 link Description: Fabricating Fabricating, Value: mcmaster.com/products/fabricating/, ID: catg3_Fabricating
+						16 link Description: Fastening & Joining Fastening & Joining, Value: mcmaster.com/products/fastening-and-joining/, ID: catg4_Fastening-Joining
+						17 link Description: Filtering Filtering, Value: mcmaster.com/products/filtering/, ID: catg5_Filtering
+						18 link Description: Flow & Level Control Flow & Level Control, Value: mcmaster.com/products/flow-and-level-control/, ID: catg6_Flow-Level-Control
+						19 link Description: Furniture & Storage Furniture & Storage, Value: mcmaster.com/products/furniture-and-storage/, ID: catg7_Furniture-Storage
+						20 link Description: Hand Tools Hand Tools, Value: mcmaster.com/products/hand-tools/, ID: catg8_Hand-Tools
+						21 link Description: Hardware Hardware, Value: mcmaster.com/products/hardware/, ID: catg9_Hardware
+						22 link Description: Heating & Cooling Heating & Cooling, Value: mcmaster.com/products/heating-and-cooling/, ID: catg10_Heating-Cooling
+						23 link Description: Lubricating Lubricating, Value: mcmaster.com/products/lubricating/, ID: catg11_Lubricating
+						24 link Description: Material Handling Material Handling, Value: mcmaster.com/products/material-handling/, ID: catg12_Material-Handling
+						25 link Description: Measuring & Inspecting Measuring & Inspecting, Value: mcmaster.com/products/measuring-and-inspecting/, ID: catg13_Measuring-Inspecting
+						26 link Description: Office Supplies & Signs Office Supplies & Signs, Value: mcmaster.com/products/office-supplies-and-signs/, ID: catg14_Office-Supplies-Signs
+						27 link Description: Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings, Value: mcmaster.com/products/pipe-tubing-hose-and-fittings/, ID: catg15_Pipe-Tubing-Hose-Fittings
+						28 link Description: Plumbing and Janitorial Plumbing and Janitorial, Value: mcmaster.com/products/plumbing-and-janitorial/, ID: catg16_Plumbing-and-Janitorial
+						29 link Description: Power Transmission Power Transmission, Value: mcmaster.com/products/power-transmission/, ID: catg17_Power-Transmission
+						30 link Description: Pressure & Temperate Control Pressure & Temperate Control, Value: mcmaster.com/products/pressure-and-temperature-control/, ID: catg18_Pressure-Temperate-Control
+						31 link Description: Pulling & Lifting Pulling & Lifting, Value: mcmaster.com/products/pulling-and-lifting/, ID: catg19_Pulling-Lifting
+						32 link Description: Raw Materials Raw Materials, Value: mcmaster.com/products/raw-materials/, ID: catg20_Raw-Materials
+						33 link Description: Safety Supplies Safety Supplies, Value: mcmaster.com/products/safety-supplies/, ID: catg21_Safety-Supplies
+						34 link Description: Sawing & Cutting Sawing & Cutting, Value: mcmaster.com/products/sawing-and-cutting/, ID: catg22_Sawing-Cutting
+						35 link Description: Sealing Sealing, Value: mcmaster.com/products/sealing/, ID: catg23_Sealing
+						36 link Description: Shipping Shipping, Value: mcmaster.com/products/shipping/, ID: catg24_Shipping
+						37 link Description: Suspending Suspending, Value: mcmaster.com/products/suspending/, ID: catg25_Suspending
+			38 container
+				39 link Description: 5 6 2. 6 9 2. 5 9 1 1., Value: tel:+15626925911
+				80 container ShellLayout_MastheadEmailUs_Container
+					81 link Description: Email Us, Value: mcmaster.com/8896T104/, ID: EmailUsWebPartLink
+				82 link Description: Log in, Value: mcmaster.com/8896T104/, ID: LoginUsrCtrlWebPart_LoginLnk
+			42 link Description: McMaster-Carr logo, Value: mcmaster.com/, ID: LogoWebPart_Link
+			43 container SrchEntryWebPart_Cntnr
+				44 container SrchEntryWebPart_Form
+					45 text field (settable) SrchEntryWebPart_InpBox
+					46 text field (settable)
+					47 button Submit, Help: search
+					48 button Search by image
+			49 content list
+				83 container
+					84 link Description: ORDER, Value: mcmaster.com/orders, ID: ShellLayout_CurrOrd_Btn
+				51 link Description: ORDER HISTORY, Help: See status of current order, view past orders, and print invoices., Value: mcmaster.com/order-history, ID: ShellLayout_OrdHist_Btn
+		85 container ShellLayout_MainContent_Inner
+			86 container MainContent
+				87 container
+					88 container WebToolsetToolkitPanel
+						89 link Description: Forward, Value: mcmaster.com/8896T104/
+						90 container
+							91 link Description: Print, Value: mcmaster.com/8896T104/
+							92 text |
+						93 container
+							94 link Description: Is this page helpful?, Value: mcmaster.com/8896T104/
+							95 text |
+					96 link Description: Find alternative products, Value: mcmaster.com/8896T104/
+					97 text |
+					98 container Breadcrumbs
+						99 content list
+							100 container
+								101 link Description: Material Handling, Value: mcmaster.com/products/product-category~~material-handling~~2q3Rr81E/
+								102 text >
+							103 container
+								104 link Description: Routing and Suspending, Value: mcmaster.com/products/product-line~~routing-and-suspending~~2q3Rr81U/
+								105 text >
+							106 container
+								107 link Description: U-Bolts, Value: mcmaster.com/products/8896T104/
+								108 text >
+							109 text 8896T104
+				110 container Itm_8896T104
+					111 container
+						112 heading 304 Stainless Steel U-Bolt, Value: 1
+							113 text 304 Stainless Steel U-Bolt
+						114 heading 1/4"-20 Thread Size, 1-1/8" ID, 2" Height, Value: 3
+							115 text 1/4"-20 Thread Size, 1-1/8" ID, 2" Height
+					116 image
+					117 container
+						118 image
+						119 text 2-D PDF
+					120 image
+					121 container
+						122 button image container
+							123 image Image of Product. Front orientation. 304 Stainless Steel U-Bolt, 1/4"-20 Thread Size, 1-1/8" ID, 2" Height .
+						124 button technical drawing container
+							125 image Technical Drawing of 304 Stainless Steel U-Bolt, 1/4"-20 Thread Size, 1-1/8" ID, 2" Height .
+							126 button print technical drawing
+								127 image
+						128 button image container
+							129 image Image of Product. Side1 orientation. Contains SizingReference. 304 Stainless Steel U-Bolt, 1/4"-20 Thread Size, 1-1/8" ID, 2" Height .
+					130 container
+						131 text 8896T104
+						132 text $4.25 per pack of 1
+						133 container
+							134 text field (settable) 1
+							135 text Quantity
+						136 text Pack of 1
+					137 text Delivers Monday 7-9 am
+					138 button ADD TO ORDER
+					139 container
+						140 image
+						141 combo box (collapsed) Description: Select CAD file type, Value: 3-D Solidworks, Secondary Actions: Expand
+							142 text 3-D Solidworks
+							143 image
+					144 container
+						145 text Learn more about our
+						146 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin
+					147 table
+						148 row
+							149 cell
+								150 text Includes Mounting Plate
+							151 cell
+								152 text No
+						153 row
+							154 cell
+								155 text Material
+							156 cell
+								157 text 304 Stainless Steel
+						158 row
+							159 cell
+								160 text Thread Size
+							161 cell
+								162 container
+									163 text 1/4 "-20
+						164 row
+							165 cell
+								166 text ID
+						167 row
+							168 cell
+								169 text Inch
+							170 cell
+								171 text 1.125"
+						172 row
+							173 cell
+								174 text Metric
+							175 cell
+								176 text 29 mm
+						177 row
+							178 cell
+								179 text For Pipe Size
+							180 cell
+								181 text 3/4
+						182 row
+							183 cell
+								184 text Height
+							185 cell
+								186 text 2"
+						187 row
+							188 cell
+								189 text Thread Length
+							190 cell
+								191 text 1"
+						192 row
+							193 cell
+								194 text Weight Capacity
+							195 cell
+								196 text 425 lb.
+						197 row
+							198 cell
+								199 text Center-to-Center
+							200 cell
+								201 container
+									202 text 1  3/8 "
+						203 row
+							204 cell
+								205 text Number of Nuts Included
+							206 cell
+								207 text 2
+						208 row
+							209 cell
+								210 text For Copper Tube Size
+							211 cell
+								212 text 1
+						213 row
+							214 cell
+								215 text For IMC Conduit Trade Size
+							216 cell
+								217 text 3/4
+						218 row
+							219 cell
+								220 text For Rigid Conduit Trade Size
+							221 cell
+								222 text 3/4
+						223 row
+							224 cell
+								225 text Leg Diameter
+							226 cell
+								227 container
+									228 text 7/32 "
+						229 row
+							230 cell
+								231 text Mount Type
+							232 cell
+								233 text Threaded
+						234 row
+							235 cell
+								236 text Nut
+						237 row
+							238 cell
+								239 text Type
+							240 cell
+								241 text Hex
+						242 row
+							243 cell
+								244 text Material
+							245 cell
+								246 text 304 Stainless Steel
+						247 row
+							248 cell
+								249 text Performance
+							250 cell
+								251 text Chemical Resistant, Corrosion Resistant
+						252 row
+							253 cell
+								254 text Country of Origin
+							255 cell
+								256 text United States
+						257 row
+							258 cell
+								259 text DFARS Compliance
+							260 cell
+								261 text Specialty Metals COTS-Exempt
+						262 row
+							263 cell
+								264 text Export Control Classification Number (ECCN)
+							265 cell
+								266 text EAR99
+						267 row
+							268 cell
+								269 text REACH Compliance
+							270 cell
+								271 text REACH (EC 1907/2006) (02/04/2026, 253 SVHC) Compliant
+						272 row
+							273 cell
+								274 text RoHS Compliance
+							275 cell
+								276 text RoHS 3 (2015/863/EU) Compliant
+						277 row
+							278 cell
+								279 text Schedule B Number
+							280 cell
+								281 text 731815.2000
+						282 row
+							283 cell
+								284 text U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+							285 cell
+								286 text Yes
+						287 row
+							288 cell
+								289 text Related Product
+							290 cell
+								291 link Description: Mounting Plates, Value: mcmaster.com/8896T104/
+					292 container
+						293 text Stronger than routing clamps and  hangers,  U-bolts support heavy  pipe, tube,  and conduit from  ceilings, walls,  and  poles.
+					294 container
+						295 text 304 Stainless Steel — 304 stainless steel U-bolts have excellent corrosion resistance and good chemical  resistance.
+					296 container
+						297 text Compatible Products for This  U-Bolt
+					298 heading Mount, Value: 6
+						299 text Mount
+					300 link Description: U-Bolt Plate 3 products, Value: mcmaster.com/products/u-bolt-plates/8896T104~mount-u-bolt-plates~~2q3SPCjh~2q3SGKAd/
+					301 link Description: Bracket 1 product, Value: mcmaster.com/products/brackets/8896T104~mount-brackets~~2q3SPCjh~2q3SGIrw/
+		52 container BottomNavWebPart_Cntnr
+			53 container BottomNavWebPart_LnksCntnr
+				54 link Description: Home, Value: mcmaster.com/, ID: BottomNavWebPart_HomeLnk
+				55 text |
+				56 link Description: Locations, Value: mcmaster.com/contact, ID: BottomNavWebPart_ContactLnk
+				57 text |
+				58 link Description: Returns, Value: mcmaster.com/returns, ID: BottomNavWebPart_ReturnsLnk
+				59 text |
+				60 link Description: International Orders, Value: mcmaster.com/international, ID: BottomNavWebPart_IntlLnk
+				61 text |
+				62 link Description: Careers, Value: mcmaster.com/careers, ID: BottomNavWebPart_CareersLnk
+				63 text |
+				64 link Description: Mobile App, Value: mcmaster.com/mobile, ID: BottomNavWebPart_MobileLnk
+				65 text |
+				66 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin, ID: BottomNavWebPart_SWAddInLnk
+				67 text |
+				68 link Description: eProcurement, Value: mcmaster.com/eprocurement, ID: BottomNavWebPart_EproLnk
+				69 text |
+				70 link Description: API, Value: mcmaster.com/help/api, ID: BottomNavWebPart_APILnk
+				71 text |
+				72 link Description: Help, Value: mcmaster.com/help, ID: BottomNavWebPart_HelpLnk
+				73 text |
+				74 link Description: Settings, Value: mcmaster.com/settings, ID: BottomNavWebPart_SiteSettingsLnk
+			75 container BottomNavWebPart_TermsCntnr
+				76 text By using this website, you agree to our
+				77 link Description: Terms and Conditions, Value: mcmaster.com/termsandconditions, ID: BottomNavWebPart_TermsandConditionsLnk
+				78 text  and
+				79 link Description: Privacy Policy, Value: mcmaster.com/privacypolicy, ID: BottomNavWebPart_PrivacyPolicyLnk
+
+The focused UI element is 134 text field (settable) 1

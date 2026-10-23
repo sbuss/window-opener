@@ -1,0 +1,16 @@
+{
+  "url": "http://127.0.0.1:8787/output/parts_list.html",
+  "date": "2026-10-23",
+  "visible_subtotal_usd": "326.57",
+  "visible_front_land_mm": 28,
+  "search_sku": "6959T252",
+  "search_result_visible": true,
+  "search_reset": true,
+  "downloads_match": {
+    "current_purchase_ledger.csv": true,
+    "current_digikey_import.csv": true,
+    "sendcutsend_rev_t7.zip": true,
+    "asa_print_rev_t7.zip": true
+  },
+  "screenshot": "evidence/buying_list_preview.png"
+}

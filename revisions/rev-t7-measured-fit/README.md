@@ -23,3 +23,11 @@ Frame/carrier/swivel/linkage geometry and travel endpoints remain inherited phot
 ## Rebuild
 
 Run the installed FreeCAD Python outside the sandbox with `cad/build_measured.py`, then `python3 build_delivery.py` and `python3 build_review.py`. Run `python3 run_checks.py` for the native/check suite and `python3 verify_delivery.py` for final package/link/hash checks. The build reads immutable T6 native geometry and the versioned measurement record. No older model is overwritten. FreeCAD recovery files stay local.
+
+## Current purchasing update
+
+Use the [current buying list](../../procurement/2026-10-23/BUYING_LIST.md) for
+23 October prices, the confirmed 28 mm front flat, 20 ft switch route and matched
+conduit. The purchasing interface report checks stock substitutions against this
+unchanged model. Custom quote/print geometry remains T7; receipt inspection and
+installed commissioning remain required.

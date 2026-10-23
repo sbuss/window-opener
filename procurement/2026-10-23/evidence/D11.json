@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+  "checked": "2026-10-23T23:01:32.603309+00:00",
+  "items": [
+    {
+      "id": "D11",
+      "sku": "2101-0006-0060",
+      "price": 3.39,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "6mm D-Shaft (Stainless Steel, 60mm Length)",
+    "sku": "2101-0006-0060",
+    "url": "https://www.gobilda.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+    "description": "",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/417/2909/2101-0006-0060__78920__74209.1701991730.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "3.39",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
+  "checked": "2026-10-23T23:01:32.463566+00:00",
+  "items": [
+    {
+      "id": "D05",
+      "sku": "1614-0016-0006",
+      "price": 9.99,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "Dual-Bearing Pillow Block (6mm Bore)",
+    "sku": "1614-0016-0006",
+    "url": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
+    "description": "This pillow block is an all-in-one solution to provide support to a 6mm diameter round shaft or 6mm diameter D-shaft. Two bearings, as found in this Dual Bearing Pillow Block, are critical in providing shaft support when dealing with a cantilevered load on an otherwise unsupported shaft. That&rsquo;s why this pillow block shines when there&rsquo;s only one surface available to mount a bearing. Simply fasten it on the goBILDA&reg; 16mm pattern using its threaded or thru-holes, and put your project in motion!",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/1830/9863/1614-0016-0006_Ang1__05243__77238.1701993924.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "9.99",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

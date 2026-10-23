@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+  "checked": "2026-10-23T23:01:32.954257+00:00",
+  "items": [
+    {
+      "id": "S31",
+      "sku": "1502-0006-0100",
+      "price": 2.29,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "1502 Series 4mm ID Spacer (6mm OD, 10mm Length) - 4 Pack",
+    "sku": "1502-0006-0100",
+    "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+    "description": "This 10mm length spacer works well as a general spacer, but is also an integral part of using W-Wheels. The 10mm length matches the 10mm width of a W-Wheel, so you can fasten the spacer and wheel using an M4 screw without creating an axial load on the bearings within the W-Wheel.",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/716/16000/1502-0006-0100__13625.1771273249.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "2.29",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

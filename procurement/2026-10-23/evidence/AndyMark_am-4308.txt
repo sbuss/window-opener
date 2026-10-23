@@ -1,0 +1,373 @@
+Browser tab: 4, Title: "HD Nubs — AndyMark", URL: "https://andymark.com/products/hd-nubs?variant=44493442973868".
+0 AXWebArea HD Nubs — AndyMark, URL: andymark.com/products/hd-nubs?variant=44493442973868
+	1 container
+		2 link Description: Skip to content, Value: andymark.com/products/hd-nubs?variant=44493442973868#site-main
+		3 container
+			4 link andymark.com/
+			5 container Product
+				6 container
+					7 combo box (collapsed, settable) Description: Search, Secondary Actions: Expand
+					8 button Search
+			9 link Description: Wishlist, Value: andymark.com/apps/wishlist/
+			10 content list
+				11 link Description: LOGIN/SIGN UP, Value: andymark.com/customer_authentication/redirect?locale=en&region_country=US
+			12 link Description: View cart, Value: andymark.com/cart
+			13 container Main
+				14 content list Main menu - New as of 9/10/26
+					15 button (collapsed) SHOP ALL , Secondary Actions: Expand
+						16 text SHOP ALL
+					17 button (collapsed) MECHANICAL , Secondary Actions: Expand
+						18 text MECHANICAL
+					19 button (collapsed) ELECTRICAL , Secondary Actions: Expand
+						20 text ELECTRICAL
+					21 button (collapsed) FRC , Secondary Actions: Expand
+						22 text FRC
+					23 button (collapsed) FTC , Secondary Actions: Expand
+						24 text FTC
+					25 button (collapsed) FLL , Secondary Actions: Expand
+						26 text FLL
+					27 button (collapsed) RECF , Secondary Actions: Expand
+						28 text RECF
+		29 container Description: Main content, ID: site-main
+			30 container shopify-section-template--17759884705964__main
+				31 container Breadcrumbs
+					32 link Description: Home, Value: andymark.com/
+					33 text HD Nubs
+				34 container
+					35 container
+						36 container
+							37 button HD Nubs - am-HDNub_1 - Image-1 - migrated thumbnail
+								38 image HD Nubs - am-HDNub_1 - Image-1 - migrated
+							39 button HD Nubs - am-4308 - Bore=6 mm D, Style=Single Boss - migrated thumbnail
+								40 image HD Nubs - am-4308 - Bore=6 mm D, Style=Single Boss - migrated
+							41 button HD Nubs - am-4309 - Bore=6 mm Round, Style=Single Boss - migrated thumbnail
+								42 image HD Nubs - am-4309 - Bore=6 mm Round, Style=Single Boss - migrated
+							43 button HD Nubs - am-4310 - Bore=5 mm Hex, Style=Single Boss - migrated thumbnail
+								44 image HD Nubs - am-4310 - Bore=5 mm Hex, Style=Single Boss - migrated
+							45 button HD Nubs - am-4311 - Bore=6 mm D, Style=Double Boss - migrated thumbnail
+								46 image HD Nubs - am-4311 - Bore=6 mm D, Style=Double Boss - migrated
+							47 button HD Nubs - am-4312 - Bore=6 mm Round, Style=Double Boss - migrated thumbnail
+								48 image HD Nubs - am-4312 - Bore=6 mm Round, Style=Double Boss - migrated
+							49 button HD Nubs - am-4313 - Bore=5 mm Hex, Style=Double Boss - migrated thumbnail
+								50 image HD Nubs - am-4313 - Bore=5 mm Hex, Style=Double Boss - migrated
+							51 button HD Nubs - am-4314 - Bore=6 mm D, Style=Double Boss XL - migrated thumbnail
+								52 image HD Nubs - am-4314 - Bore=6 mm D, Style=Double Boss XL - migrated
+							53 button HD Nubs - am-4315 - Bore=5 mm Hex, Style=Double Boss XL - migrated thumbnail
+								54 image HD Nubs - am-4315 - Bore=5 mm Hex, Style=Double Boss XL - migrated
+							55 button HD Nubs - am-4316 - Bore=6 mm Bearing, Style=Single Boss - migrated thumbnail
+								56 image HD Nubs - am-4316 - Bore=6 mm Bearing, Style=Single Boss - migrated
+							57 button HD Nubs - am-4317 - Bore=24T Servo Spline, Style=Single Boss - migrated thumbnail
+								58 image HD Nubs - am-4317 - Bore=24T Servo Spline, Style=Single Boss - migrated
+						59 image HD Nubs - am-4308 - Bore=6 mm D, Style=Single Boss - migrated
+						60 pop up button Click to expand
+							61 text Click to expand
+					62 heading HD Nubs, Value: 1
+						63 text HD Nubs
+					64 container
+						65 text by
+						66 link Description: AndyMark, Value: andymark.com/collections/vendors?q=AndyMark
+					67 container
+						68 button See all reviews
+							69 text 
+							70 text 
+							71 text 
+							72 text 
+							73 text 
+						74 text 1 review
+					75 container
+						76 text Save  70 % Original price $6.70 USD Current price $2.00 USD
+					77 text The nub is a specific hub intended to connect motion components to spinning shafts, like sprockets gears, pulleys and wheels.
+					78 container product_form_8262908870828
+						79 button CLEAR SELECTION, ID: clear-button
+						80 container Bore: 6 mm D
+							81 container
+								82 text Bore:  6 mm D
+							83 container
+								84 container
+									85 radio button (settable, integer) Description: 6 mm D, Value: 1
+									86 text 6 mm D
+								87 container
+									88 radio button (settable, integer) Description: 6 mm Round, Value: 0
+									89 text 6 mm Round
+								90 container
+									91 radio button (settable, integer) Description: 5 mm Hex, Value: 0
+									92 text 5 mm Hex
+								93 container
+									94 radio button (settable, integer) Description: 6 mm Bearing, Value: 0
+									95 text 6 mm Bearing
+								96 container
+									97 radio button (settable, integer) Description: 24T Servo Spline, Value: 0
+									98 text 24T Servo Spline
+						99 container Style: Single Boss
+							100 container
+								101 text Style:  Single Boss
+							102 container
+								103 container
+									104 radio button (settable, integer) Description: Single Boss, Value: 1
+									105 text Single Boss
+								106 container
+									107 radio button (settable, integer) Description: Double Boss, Value: 0
+									108 text Double Boss
+								109 container
+									110 radio button (settable, integer) Description: Double Boss XL, Value: 0
+									111 text Double Boss XL
+						112 text Quantity
+						113 button Decrease quantity by 1
+							114 image
+						115 stepper (settable, integer) Description: Quantity, Value: 1, ID: quantity-selector__input-template--17759884705964__main
+
+						116 button Increase quantity by 1
+						117 button ADD TO CART
+						118 container
+							119 text SKU am-4308
+						120 container
+							121 image
+							122 text ADD TO WISHLIST
+					123 container Share this:
+						124 text Share this:
+						125 link Description: Share on Facebook, Value: facebook.com/sharer.php?u=https://andymark.com/products/hd-nubs
+						126 link Description: Share on LinkedIn, Value: linkedin.com/shareArticle?mini=true&url=https://andymark.com/products/hd-nubs&title=HD%20Nubs
+						127 link Description: Share on Reddit, Value: reddit.com/submit?url=https://andymark.com/products/hd-nubs&title=HD%20Nubs
+						128 link Description: Pin on Pinterest, Value: pinterest.com/pin/create/button/?url=https://andymark.com/products/hd-nubs&media=//andymark.com/cdn/shop/files/am-HDNub_1_f23f933a-1ed9-40e0-9440-1e78778bdee2_1024x.jpg?v=1772134877&description=HD%20Nubs
+						129 button Copy Product Link to Clipboard
+					130 tab group grouped-content-38f074d5-8b6d-42ea-bad3-99db69e04e44-triggers
+						131 tab (selected, settable, boolean) Description, Value: 1
+						132 tab (settable) Specifications, ID: specstab
+						133 tab (settable) Documentation, ID: docstab
+					134 content list grouped-content-38f074d5-8b6d-42ea-bad3-99db69e04e44-contents
+						135 container grouped-content-38f074d5-8b6d-42ea-bad3-99db69e04e44-0-content
+							136 text Looking to upgrade your nub game? This brand new series of Nubs feature pre-threaded attachment points for a high-strength connection.
+							137 text We carry several body profiles of the Nub too! Their use cases are:
+							138 content list
+								139 container
+									140 AXListMarker ◦
+									141 text Single Boss  for installing an individual  Nub Bore  item on a shaft
+								142 container
+									143 AXListMarker ◦
+									144 text Double Boss  for locating two  Nub Bore  items on a shaft
+								145 container
+									146 AXListMarker ◦
+									147 text Double Boss XL  for high-torque applications or connecting two shafts together
+								148 container
+									149 AXListMarker ◦
+									150 text Single Boss Bearing  for making free-spinning motion components
+								151 container
+									152 AXListMarker ◦
+									153 text Single Boss Servo  for interfacing with 24T spline-based servos
+							154 container
+								155 text Note:
+								156 text The flat sides on all of the D-bore Nubs are timed and parallel to the side with the setscrew. The flat is positioned opposite from the set screw so that the set screw can press the flat of the shaft into the flat of the nub for optimal torque transfer.
+					157 heading Not Returnable, Value: 1
+						158 text Not Returnable
+					159 text This product is not eligible for returns. All sales are final.
+			160 container judgeme_product_reviews
+				161 heading Customer Reviews, Value: 2
+					162 text Customer Reviews
+				163 container Average rating is 5.00 stars
+				164 text Based on 1 review
+				165 image Verified Checkmark
+				166 container
+					167 button 100% (1) reviews with 5 star rating
+						168 text 
+						169 text 
+						170 text 
+						171 text 
+						172 text 
+					173 text 1
+				174 container
+					175 button 0% (0) reviews with 4 star rating
+						176 text 
+						177 text 
+						178 text 
+						179 text 
+						180 text 
+					181 text 0
+				182 container
+					183 button 0% (0) reviews with 3 star rating
+						184 text 
+						185 text 
+						186 text 
+						187 text 
+						188 text 
+					189 text 0
+				190 container
+					191 button 0% (0) reviews with 2 star rating
+						192 text 
+						193 text 
+						194 text 
+						195 text 
+						196 text 
+					197 text 0
+				198 container
+					199 button 0% (0) reviews with 1 star rating
+						200 text 
+						201 text 
+						202 text 
+						203 text 
+						204 text 
+					205 text 0
+				206 container
+					207 text Sort by
+					208 pop up button (collapsed, settable) Sort by , Value: Most Recent, Secondary Actions: Expand
+						209 menu
+							210 (selected) Most Recent
+							211 Highest Rating
+							212 Lowest Rating
+							213 Only Pictures
+							214 Pictures First
+							215 Videos First
+							216 Most Helpful
+					217 text 
+				218 container
+					219 container 5 star review
+					220 text 09/20/2022
+					221 text 
+					222 text PY from WEST LAFAYETTE High Quality! This little nub (hub) is of great quality. It fits on a D shaft super smoothly and has a great surface finish. 10/10 would buy again.
+			288 container
+				289 heading You may also like, Value: 2
+					290 text You may also like
+				291 container
+					292 link andymark.com/products/wheel-conversion-plate-with-nub-bore?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8263465533612&pr_ref_pid=8262908870828&pr_seq=uniform
+					293 heading Wheel Conversion Plate with Nub Bore, Value: 2
+						294 link Description: Wheel Conversion Plate with Nub Bore, Value: andymark.com/products/wheel-conversion-plate-with-nub-bore?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8263465533612&pr_ref_pid=8262908870828&pr_seq=uniform
+					295 text $8.90 USD
+					296 image 4.8 out of 5.0 stars
+					297 text 10 Reviews
+					298 text am-2609a
+				299 container
+					300 link andymark.com/products/nubs?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8262901399724&pr_ref_pid=8262908870828&pr_seq=uniform
+					301 heading Nubs, Value: 2
+						302 link Description: Nubs, Value: andymark.com/products/nubs?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8262901399724&pr_ref_pid=8262908870828&pr_seq=uniform
+					303 container
+						304 text Original price $5.60 USD  -  Original price $13.00 USD
+					305 container
+						306 text $2.70 USD  -  $8.50 USD
+					307 image 5.0 out of 5.0 stars
+					308 text 2 Reviews
+					309 text 4 Options available!
+				310 container
+					311 link andymark.com/products/6-mm-d-shaft?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8262911525036&pr_ref_pid=8262908870828&pr_seq=uniform
+					312 heading 6 mm D Shaft, Value: 2
+						313 link Description: 6 mm D Shaft, Value: andymark.com/products/6-mm-d-shaft?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8262911525036&pr_ref_pid=8262908870828&pr_seq=uniform
+					314 container
+						315 text Original price $12.00 USD  -  Original price $22.00 USD
+					316 container
+						317 text $6.40 USD  -  $22.00 USD
+					318 image 4.44 out of 5.0 stars
+					319 text 9 Reviews
+					320 text 3 Options available!
+				321 container
+					322 link andymark.com/products/andymark-hubs?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8262901858476&pr_ref_pid=8262908870828&pr_seq=uniform
+					323 heading AndyMark Hubs, Value: 2
+						324 link Description: AndyMark Hubs, Value: andymark.com/products/andymark-hubs?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8262901858476&pr_ref_pid=8262908870828&pr_seq=uniform
+					325 container
+						326 text $9.80 USD  -  $12.00 USD
+					327 image 5.0 out of 5.0 stars
+					328 text 3 Reviews
+					329 text 5 Options available!
+				330 container
+					331 link andymark.com/products/neverest-classic-60-gearmotor?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8263452065964&pr_ref_pid=8262908870828&pr_seq=uniform
+					332 heading NeveRest Classic 60 Gearmotor, Value: 2
+						333 link Description: NeveRest Classic 60 Gearmotor, Value: andymark.com/products/neverest-classic-60-gearmotor?pr_prod_strat=similar&pr_rec_id=6dad1598e&pr_rec_pid=8263452065964&pr_ref_pid=8262908870828&pr_seq=uniform
+					334 container
+						335 text Original price $39.00 USD
+					336 container
+						337 text Current price $19.00 USD
+					338 image 4.71 out of 5.0 stars
+					339 text 35 Reviews
+					340 text am-3103
+			223 container Recently viewed products
+				224 heading You recently viewed, Value: 2
+					225 text You recently viewed
+				226 button Clear recently viewed
+				341 container
+					342 container
+						343 container
+							344 text 1 second ago
+							345 button close
+							346 link andymark.com/products/hd-nubs
+							347 heading HD Nubs, Value: 2
+								348 link Description: HD Nubs, Value: andymark.com/products/hd-nubs
+							349 container
+								350 text Original price $6.70 USD  -  Original price $9.20 USD
+							351 container
+								352 text $2.00 USD  -  $3.50 USD
+							353 image 5.0 out of 5.0 stars
+							354 text 10 Options available!
+						355 container
+							356 text October 15
+							357 button close
+							358 link andymark.com/products/stealth-and-sushi-wheels
+							359 heading Stealth and Sushi Wheels, Value: 2
+								360 link Description: Stealth and Sushi Wheels, Value: andymark.com/products/stealth-and-sushi-wheels
+							361 container
+								362 text $5.40 USD  -  $9.20 USD
+							363 image 4.81 out of 5.0 stars
+							364 text 70 Options available!
+					365 button (disabled) Previous
+						366 image
+					367 button (disabled) Next
+						368 image
+		227 button
+		228 container Footer
+			229 container
+				230 heading Follow us, Value: 2
+					231 text Follow us
+				232 link Description: Email AndyMark, Help: Email, Value: mailto:sales@andymark.com
+				233 link Description: Find us on Facebook, Help: Facebook, Value: facebook.com/AndyMarkInc
+				234 link Description: Find us on Instagram, Help: Instagram, Value: instagram.com/andymarkinc/
+				235 link Description: Find us on LinkedIn, Help: LinkedIn, Value: linkedin.com/company/andymark-inc.
+				236 link Description: Find us on TikTok, Help: TikTok, Value: tiktok.com/@andymarkinc
+				237 link Description: Find us on YouTube, Help: YouTube, Value: youtube.com/user/AndyMarkTube
+				238 heading Company Info, Value: 2
+					239 text Company Info
+				240 content list
+					241 link Description: About Us, Value: andymark.com/pages/about-us
+					242 link Description: Careers, Value: andymark.com/pages/careers
+					243 link Description: Global Distribution, Value: andymark.com/pages/global-distribution
+					244 link Description: Terms of Service, Value: andymark.com/policies/terms-of-service
+					245 link Description: Privacy Policy, Value: andymark.com/policies/privacy-policy
+					246 link Description: FAQ, Value: andymark.com/pages/faq
+				247 heading Customer Service, Value: 2
+					248 text Customer Service
+				249 content list
+					250 link Description: Contact Us, Value: andymark.com/pages/contact-us
+					251 link Description: Marketing Preferences, Value: account.andymark.com/profile#marketing_preferences
+					252 link Description: Purchasing, Value: andymark.com/pages/purchasing
+					253 link Description: Tax Exemption, Value: andymark.com/pages/tax-exempt-status
+					254 link Description: W-9, Value: andymark.com/w9
+					255 link Description: Sole Vendor Letters, Value: andymark.com/pages/sole-vendor-letters
+					256 link Description: Check Gift Card Balance, Value: andymark.com/apps/view-balance/
+					257 link Description: Shipping, Value: andymark.com/policies/shipping-policy
+					258 link Description: Warranty, Value: andymark.com/pages/warranty
+					259 link Description: Returns, Value: andymark.com/policies/refund-policy
+				260 heading Services, Value: 2
+					261 text Services
+				262 content list
+					263 link Description: 3D Printed Parts, Value: andymark.com/pages/3d-part-print-files
+					264 link Description: Gift Cards, Value: andymark.com/products/andymark-gift-card
+					265 link Description: Presentations, Value: andymark.com/pages/presentations
+					266 link Description: Custom Projects, Value: andymark.com/pages/projects
+					267 link Description: Documentation, Value: andymark.com/pages/documentation
+					268 link Description: Quick Order, Value: …
+				269 heading Be in the know, Value: 2
+					270 text Be in the know
+				271 text Sign up for the latest news and offers
+				272 container footer_newsletter_newsletter
+					273 container
+						274 text field (settable) Email address
+						275 text Email address
+					276 button SIGN UP
+				277 text Copyright © 2026 AndyMark.
+				278 link Description: Powered by Shopify, Value: …
+				279 content list
+					280 image Visa
+					281 image Mastercard
+					282 image American Express
+					283 image Discover
+					284 image Diners Club
+					285 image Elo
+					286 image JCB
+					287 image Union Pay
+
+The focused UI element is 0 AXWebArea HD Nubs — AndyMark, URL: andymark.com/products/hd-nubs?variant=44493442973868

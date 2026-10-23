@@ -1,0 +1,32 @@
+{
+  "url": "https://belmetric.com/finish-washer-stainless/",
+  "checked": "2026-10-23T23:01:31.872629+00:00",
+  "items": [
+    {
+      "id": "T2_FIN4",
+      "sku": "WFNSH4SS",
+      "price": 0.32,
+      "fields": {
+        "SKU Name": "M4 Solid Body Finish Washer - Stainless NFE 27-619",
+        "Inner Diameter": "4.5mm",
+        "Outer Diameter": "11mm",
+        "Washer Height": "2.5mm",
+        "SKU Description": "M4 Solid Body Finish Washer - Stainless NFE 27-619<br/> Type: Finish Washer<br/> For Screw / Bolt Size: M4<br/>Outer Diameter: 11 Millimeter<br/> Material: AISI 303 Stainless Steel<br/> Finish: Plain<br/> Specification: NFE 27-619",
+        "Single Active Price": "0.32"
+      }
+    },
+    {
+      "id": "T2_FIN5",
+      "sku": "WFNSH5SS",
+      "price": 0.42,
+      "fields": {
+        "SKU Name": "M5 Solid Body Finish Washer - Stainless NFE 27-619",
+        "Inner Diameter": "5.5mm",
+        "Outer Diameter": "14mm",
+        "Washer Height": "3mm",
+        "SKU Description": "M5 Solid Body Finish Washer - Stainless NFE 27-619<br/> Type: Finish Washer<br/> For Screw / Bolt Size: M5<br/>Outer Diameter: 14 Millimeter<br/> Material: AISI 303 Stainless Steel<br/> Finish: Plain<br/> Specification: NFE 27-619",
+        "Single Active Price": "0.42"
+      }
+    }
+  ]
+}

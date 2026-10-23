@@ -1,0 +1,305 @@
+{
+  "date": "2026-10-23",
+  "delivery_zip": "94131",
+  "items": [
+    {
+      "id": "D04",
+      "sku": "1400-0032-0037",
+      "price": 8.99,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/D04.json"
+    },
+    {
+      "id": "D05",
+      "sku": "1614-0016-0006",
+      "price": 9.99,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/D05.json"
+    },
+    {
+      "id": "D07",
+      "sku": "4002-0006-0006",
+      "price": 6.99,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/D07.json"
+    },
+    {
+      "id": "D10",
+      "sku": "1400-0032-0032",
+      "price": 8.99,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/D10.json"
+    },
+    {
+      "id": "D11",
+      "sku": "2101-0006-0060",
+      "price": 3.39,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/D11.json"
+    },
+    {
+      "id": "H07",
+      "sku": "SF5X70SS",
+      "price": 0.92,
+      "fields": {
+        "Overall Length": "70mm",
+        "SKU Description": "Flat Socket Head Stainless Full M5X70 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M5X0.8<br/> Length: 70 Millimeter<br/> Material: A2-70 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+        "SKU Name": "Flat Socket Head Stainless Full M5X70 Coarse DIN 7991",
+        "Single Active Price": "0.92"
+      },
+      "url": "https://belmetric.com/m5x0-8-flat-head-cap-screw-a2-stainless-iso-10642/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/H07.json"
+    },
+    {
+      "id": "P02",
+      "sku": "1521-0008-0020",
+      "price": 2.29,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/P02.json"
+    },
+    {
+      "id": "P03",
+      "sku": "1521-0008-0040",
+      "price": 2.49,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-4mm-length-4-pack/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/P03.json"
+    },
+    {
+      "id": "S31",
+      "sku": "1502-0006-0100",
+      "price": 2.29,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/S31.json"
+    },
+    {
+      "id": "S32",
+      "sku": "1502-0006-0030",
+      "price": 1.79,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/S32.json"
+    },
+    {
+      "id": "T2_FIN4",
+      "sku": "WFNSH4SS",
+      "price": 0.32,
+      "fields": {
+        "SKU Name": "M4 Solid Body Finish Washer - Stainless NFE 27-619",
+        "Inner Diameter": "4.5mm",
+        "Outer Diameter": "11mm",
+        "Washer Height": "2.5mm",
+        "SKU Description": "M4 Solid Body Finish Washer - Stainless NFE 27-619<br/> Type: Finish Washer<br/> For Screw / Bolt Size: M4<br/>Outer Diameter: 11 Millimeter<br/> Material: AISI 303 Stainless Steel<br/> Finish: Plain<br/> Specification: NFE 27-619",
+        "Single Active Price": "0.32"
+      },
+      "url": "https://belmetric.com/finish-washer-stainless/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T2_FIN4_T2_FIN5.json"
+    },
+    {
+      "id": "T2_FIN5",
+      "sku": "WFNSH5SS",
+      "price": 0.42,
+      "fields": {
+        "SKU Name": "M5 Solid Body Finish Washer - Stainless NFE 27-619",
+        "Inner Diameter": "5.5mm",
+        "Outer Diameter": "14mm",
+        "Washer Height": "3mm",
+        "SKU Description": "M5 Solid Body Finish Washer - Stainless NFE 27-619<br/> Type: Finish Washer<br/> For Screw / Bolt Size: M5<br/>Outer Diameter: 14 Millimeter<br/> Material: AISI 303 Stainless Steel<br/> Finish: Plain<br/> Specification: NFE 27-619",
+        "Single Active Price": "0.42"
+      },
+      "url": "https://belmetric.com/finish-washer-stainless/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T2_FIN4_T2_FIN5.json"
+    },
+    {
+      "id": "T2_M4_CS12",
+      "sku": "SF4X12SS",
+      "price": 0.14,
+      "fields": {
+        "Overall Length": "12mm",
+        "SKU Description": "Flat Socket Head Stainless Full M4X12 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M4X0.7<br/> Length: 12 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+        "SKU Name": "Flat Socket Head Stainless Full M4X12 Coarse DIN 7991",
+        "Single Active Price": "0.14"
+      },
+      "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T2_M4_CS12_T2_M4_CS20.json"
+    },
+    {
+      "id": "T2_M4_CS20",
+      "sku": "SF4X20SS",
+      "price": 0.18,
+      "fields": {
+        "Overall Length": "20mm",
+        "SKU Description": "Flat Socket Head Stainless Full M4X20 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M4X0.7<br/> Length: 20 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+        "SKU Name": "Flat Socket Head Stainless Full M4X20 Coarse DIN 7991",
+        "Single Active Price": "0.18"
+      },
+      "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T2_M4_CS12_T2_M4_CS20.json"
+    },
+    {
+      "id": "T7_HINGE_WASHER",
+      "sku": "WF4SS",
+      "price": 0.07,
+      "fields": {
+        "SKU Name": "M4 Flat Washer - A2 Stainless DIN 125A",
+        "Inner Diameter": "4.3mm",
+        "Outer Diameter": "9mm",
+        "SKU Description": "M4 Flat Washer - A2 Stainless DIN 125A<br/> Type: Flat Washer<br/> For Screw / Bolt Size: M4<br/>Outer Diameter: 9 Millimeter<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Specification: DIN 125A",
+        "Single Active Price": "0.07"
+      },
+      "url": "https://belmetric.com/flat-washer-a2-stainless-din-125a/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T7_HINGE_WASHER.json"
+    },
+    {
+      "id": "T7_UPPER5",
+      "sku": "1502-0006-0050",
+      "price": 1.94,
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T7_UPPER5.json"
+    },
+    {
+      "id": "T_N4",
+      "sku": "NR4SS",
+      "price": 0.1,
+      "fields": {
+        "SKU Name": "Hex Nut Stainless M4 Coarse 7mm Wrench DIN 934",
+        "Overall Height": "3.2mm",
+        "SKU Description": "Hex Nut Stainless M4 Coarse 7mm Wrench DIN 934<br/> Type: Hex Nut<br/> Diameter: M4X0.7<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 934",
+        "Single Active Price": "0.1"
+      },
+      "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T_N4.json"
+    },
+    {
+      "id": "T_N5",
+      "sku": "AML5SS",
+      "price": 0.32,
+      "fields": {
+        "SKU Name": "3-Punch Lock Nut Stainless M5 Coarse DIN 980",
+        "Overall Height": "4mm",
+        "SKU Description": "3-Punch Lock Nut Stainless M5 Coarse DIN 980<br/> Type: 3-Punch Lock Nut<br/> Diameter: M5X0.8<br/> Material: A2-70 Stainless Steel<br/> Finish: Plain<br/> Drive Type: External Hex<br/> Specification: DIN 980",
+        "Single Active Price": "0.32"
+      },
+      "url": "https://belmetric.com/hex-lock-nut-3-punch-all-metal-a2-stainless-din-980/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T_N5.json"
+    },
+    {
+      "id": "T_W5",
+      "sku": "WFE5X15SS",
+      "price": 0.12,
+      "fields": {
+        "SKU Name": "M5X15 Oversize Washer - A2 Stainless DIN 9021",
+        "Inner Diameter": "5.3mm",
+        "Outer Diameter": "15mm",
+        "SKU Description": "M5X15 Oversize Washer - A2 Stainless DIN 9021<br/> Type: Fender Washer<br/> For Screw / Bolt Size: M5<br/>Outer Diameter: 15 Millimeter<br/> Material: A2 Stainless Steel<br/> Finish: Plain<br/> Specification: DIN 9021",
+        "Single Active Price": "0.12"
+      },
+      "url": "https://belmetric.com/fender-washer-a2-stainless-din-9021/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/T_W5.json"
+    },
+    {
+      "id": "D02",
+      "sku": "am-3156_blk",
+      "price": 7.2,
+      "url": "https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/AndyMark_am-3156_blk.txt"
+    },
+    {
+      "id": "D03",
+      "sku": "am-4308",
+      "price": 2.0,
+      "url": "https://andymark.com/products/hd-nubs?variant=44493442973868",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/AndyMark_am-4308.txt"
+    },
+    {
+      "id": "F01",
+      "sku": "92185A155",
+      "price": 3.68,
+      "url": "https://www.mcmaster.com/92185A155/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/McMaster_92185A155.txt"
+    },
+    {
+      "id": "F35",
+      "sku": "1810A27 / Loctite 222",
+      "price": 18.47,
+      "url": "https://www.mcmaster.com/1810A27/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/McMaster_1810A27.txt"
+    },
+    {
+      "id": "H08",
+      "sku": "McMaster2006N318",
+      "price": 21.86,
+      "url": "https://www.mcmaster.com/2006N318/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/McMaster_2006N318.txt"
+    },
+    {
+      "id": "H11",
+      "sku": "92871A063",
+      "price": 3.84,
+      "url": "https://www.mcmaster.com/92871A063/",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/McMaster_92871A063.txt"
+    },
+    {
+      "id": "H01",
+      "sku": "237-AL-30-30-A-EL",
+      "price": 14.72,
+      "url": "https://www.digikey.com/en/products/detail/j-w-winco/237-AL-30-30-A-EL/16023593",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/limits_motor_hinge_web.json",
+      "shipping_usd": 16.9,
+      "fulfillment": "JW Winco marketplace; separate shipment"
+    },
+    {
+      "id": "D01",
+      "sku": "37SG-3530-270K-EN12V / RM-ESMO-04A",
+      "price": 15.58,
+      "url": "https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/limits_motor_hinge_web.json",
+      "fulfillment": "E-S Motor marketplace; separate shipment"
+    },
+    {
+      "id": "H02",
+      "sku": "8896T104",
+      "price": 4.25,
+      "url": "https://www.mcmaster.com/8896T104/",
+      "vendor": "McMaster-Carr",
+      "checked": "2026-10-23",
+      "evidence": "procurement/2026-10-23/evidence/McMaster_8896T104.txt",
+      "note": "Replaces National N222-422: same34.925mm centers,6.35mm thread major,50.8mm inner-crown-to-tip. Includes two nuts. T7 conservative shank envelope retained; purchase_fit_checks.json verifies interface and nut engagement. Eliminates Ace order; no change to fabricated holes."
+    }
+  ]
+}

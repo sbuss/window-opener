@@ -2,6 +2,8 @@
   "date": "2026-10-23",
   "source": "User-reported digital caliper measurements and supplied photos; instrument accuracy and repeatability not specified.",
   "front_yoke_lower_leg_thickness_mm": 4.48,
+  "front_yoke_lower_leg_usable_flat_length_mm": 28.0,
+  "front_flat_length_basis": "User confirmed 28 mm of straight usable length along the tube on the lower C-yoke leg, during the purchasing audit on 23 October.",
   "pulley_overall_width_mm": 23.62,
   "pulley_clear_groove_width_mm": 9.93,
   "front_yoke_strip_width_mm": 16.51,

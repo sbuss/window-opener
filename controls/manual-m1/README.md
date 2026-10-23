@@ -1,6 +1,6 @@
 # Manual M1 — hold Open / hold Close / release to stop
 
-Current electrical starting point, 16 October 2026. User-selected behavior:
+Current electrical purchasing update, 23 October 2026. User-selected behavior:
 **hold either direction to move; releasing returns the switch to Off.**
 
 Use a spring-return DPDT switch to reverse the existing 12 V motor. Two
@@ -8,7 +8,7 @@ normally closed power limit switches interrupt their respective directions.
 A diode across each limit lets the motor reverse away from that end. This
 needs no ESP, motor-driver board, regulator, firmware or custom PCB.
 
-- [Exact parts, prices and purchase links](PARTS.md) — **$105.18** starter allowance.
+- [Exact parts, prices and purchase links](PARTS.md) — **$128.80** starter allowance.
 - [Wiring drawing](wiring.svg) and [connection-by-connection wiring list](wiring.csv).
 - [Interactive circuit review](review.html) — test Open, Close and either limit.
 - [Supplier sources and rating distinctions](SOURCES.md).
@@ -119,26 +119,33 @@ Provide a slack service loop for the housing's real swivel and the friction
 drive's release motion; the wiring must never act as a restraint. Do not run
 rigid conduit directly between fixed structure and the moving housing.
 
-The starter kit's **25 ft is total single-conductor wire**, enough for short
-bench wiring, not a promised installed wall-to-window run. Calculate the field
-quantity before cutting/buying additional wire:
+The current kit includes **75 ft total single-conductor wire** for the user's
+20 ft wall route, including its service loop. Two conductors consume 40 ft on
+that main run. The wire allowance also covers up to 4 ft per limit branch,
+about 1 m of internal wiring and 20% cutting/slack margin. Label both ends of
+every gray conductor before pulling it through.
+
+The selected **25 ft flexible UV-resistant nylon conduit** covers the 20 ft
+main route plus 5 ft reserve. Matching M16 fittings and locknuts are in the
+current buying list. That reserve does not cover two additional 4 ft conduit
+branches: use protected factory leads/local sleeving or measure extra branch
+conduit if needed. Fixed rigid wall conduit can instead be picked up at Home
+Depot; the current continuous flexible run avoids transition fittings. Keep the
+moving loop free and support the fixed run using fixings suited to the wall.
+Wall substrate, support spacing and actual limit mounting positions require
+installation inspection; no guessed wall-anchor kit is included.
 
 `total conductor metres ≈ 1.2 × (2 × wall-to-window route + 2 × OPEN-limit route + 2 × CLOSE-limit route + 1 m internal wiring)`
 
-Measure actual routed distances including swivel/release loops, not straight
-line distance. Example: 2 m wall route and two 0.5 m limit routes need about
-8.4 conductor metres / 27.6 ft. Protect individual hookup wires inside suitable
-sleeving/conduit and provide strain relief at the shared entry; hookup wire is
-not a standalone exposed outdoor cable. Existing conduit/nut sourcing in the
-mechanical list is not resolved by this circuit. The route and wall substrate
-are unknown, so field conduit/strain relief/wall fasteners and endpoint brackets
-are excluded from the priced bench kit, explicitly rather than silently guessed.
-
-At an illustrative 3 m one-way 22 AWG wall run, a 6 m loop at 65.6°C has about
-0.378 Ω copper resistance: at 1.6 A, about 0.61 V drop and 0.97 W spread over
-the wire. This excludes limit-loop length, contacts and connectors. Increase
-wire size or relocate the supply/switch if the actual complete route gives
-unacceptable drop; do not increase supply voltage above the 12 V motor rating.
+For the 20 ft main route and assumed 4 ft branches to each limit, the electrical
+loop is about 18.07 m including 1 m internal wiring. A conservative 22 AWG
+allowance of 0.060 Ω/m at 20°C, adjusted to 65.6°C, gives about **1.28 Ω**.
+At the published 0.48 A load point that is approximately **0.61 V drop**; at
+1.6 A stall it is **2.05 V** and **3.27 W** distributed through the wire.
+These estimates exclude switch/contact and diode losses and are not measured
+performance. Check voltage at the motor under real load; shorten the wiring or
+increase conductor size if needed. Do not raise the supply above 12 V. Release
+the switch promptly if motion jams; the 2 A fuse is not a motor stall cutout.
 
 ## Heat and component ratings
 

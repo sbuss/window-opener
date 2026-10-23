@@ -1,5 +1,39 @@
 # Model milestones
 
+## T7 purchasing P1 — 2026-10-23
+
+Branch: `codex/purchase-consolidation`; milestone tag: `rev-t7-purchase-p1`.
+This purchasing/documentation milestone preserves T7 native CAD and every STEP,
+DXF and print-geometry file. Native SHA256 remains
+`bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc`.
+
+The user confirmed 28 mm usable lower-yoke flat, matching the existing model;
+the 22 mm keeper has 6 mm total spare length (modeled margins 1 mm and 5 mm).
+The user approved retaining the simple fabricated attachment plates. A stock
+McMaster 8896T104 U-bolt replaces the Ace purchase with matching mounting
+interfaces, removing one shipment. Stock McMaster M16 fittings/locknuts and
+25 ft UV-resistant flexible nylon conduit close the former conduit sourcing gap.
+The existing larger conduit display proxy remains; replacement body, nut and
+thread envelopes are independently checked against the native assembly.
+
+Current buying documents consolidate 48 purchase lines into seven fulfillment
+groups across six storefronts. Stock subtotal is $326.57 before fabrication,
+printing, shipping and tax; Winco separately lists $16.90 marketplace freight.
+Prices/stock were refreshed from supplier listings. The user's 20 ft switch
+route updates manual M1 to 75 ft of total conductor. The 25 ft conduit covers
+the main route and 5 ft reserve, not every possible limit branch. Exact DigiKey
+cut-length/cut-tape order identifiers are included in its upload CSV. No order,
+cart change, supplier upload or remote push was performed.
+
+Validation: 13 purchasing-interface checks, manual M1 connectivity/price/document
+checks, T7 delivery/export-package checks and purchasing-ledger consistency
+checks pass. Source generators reproduce matching BOMs, shopping pages and CSVs.
+No CAD regeneration was needed. Manual M1 remains attended hold-to-run. Endpoint
+locations, wall fixings, received-part inspection, actual grip/wobble, loaded
+motor voltage and hot-duty/ASA creep remain physical commissioning checks;
+a checked digital prototype is not a physically proven mechanism.
+
+
 ## T7 — measured mounting geometry — 2026-10-23
 
 Branch: `codex/t7-measured-fit`; milestone tag: `rev-t7-measured-fit`.

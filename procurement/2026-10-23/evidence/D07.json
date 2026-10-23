@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/",
+  "checked": "2026-10-23T23:01:32.463827+00:00",
+  "items": [
+    {
+      "id": "D07",
+      "sku": "4002-0006-0006",
+      "price": 6.99,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "4002 Series Flexible Clamping Shaft Coupler (6mm Round Bore to 6mm Round Bore)",
+    "sku": "4002-0006-0006",
+    "url": "https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/",
+    "description": "",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/602/3681/4002-0006-0006__02257__69899.1701991973.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "6.99",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/4002-series-flexible-clamping-shaft-coupler-6mm-round-bore-to-6mm-round-bore/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

@@ -2,11 +2,10 @@
 
 **28 stock mechanical purchase lines, versus26 inT2;four extra plain washers bridge the new hinge slots.** Required piece count excludes factory internals and spare pieces forced by pack sizes; see comparison below. Includes consumable threadlocker.
 
-Listed purchases **$151.35 before shipping/tax**, versus T2 $149.39. New T7 metal geometry needs a new supplier quote. The saved T6 cartCM08B333/$99.44 is historical and does not match T7;ASA printing is unquoted. Base has five bends and four underside drive countersinks;Four stock M4 washers bridge the hinge setup slots;no total-project savings guarantee.
+Listed purchases **$147.25 before shipping/tax**, versus T2 $149.39. New T7 metal geometry needs a new supplier quote. The saved T6 cartCM08B333/$99.44 is historical and does not match T7;ASA printing is unquoted. Base has five bends and four underside drive countersinks;Four stock M4 washers bridge the hinge setup slots;no total-project savings guarantee.
 
 |Vendor|Part / exact SKU|Need|Buy|USD line|
 |---|---|---:|---|---:|
-|Ace Hardware|[Rear stainless U-bolt with included nuts — National N222-422](https://www.acehardware.com/departments/hardware/nuts-and-bolts/u-bolts/5006080)|1|1 each|$8.99|
 |AndyMark|[2 inch Stealth wheel, BLACK 60A — am-3156_blk](https://andymark.com/products/stealth-and-sushi-wheels?variant=44493373898924)|1|1 each|$7.20|
 |AndyMark|[6mm D-bore HD Nub, single boss — am-4308](https://andymark.com/products/hd-nubs?variant=44493442973868)|1|1 each|$2.00|
 |BelMetric|[M5x70 countersunk socket spring adjuster — SF5X70SS](https://belmetric.com/m5x0-8-flat-head-cap-screw-a2-stainless-iso-10642/)|1|1 each|$0.92|
@@ -18,9 +17,10 @@ Listed purchases **$151.35 before shipping/tax**, versus T2 $149.39. New T7 meta
 |BelMetric|[Standard M4 DIN934 hex nut — NR4SS](https://belmetric.com/hex-nut-a2-stainless-din-934/)|6|6 each|$0.60|
 |BelMetric|[M5 all-metal locking nut — AML5SS](https://belmetric.com/hex-lock-nut-3-punch-all-metal-a2-stainless-din-980/)|2|2 each|$0.64|
 |BelMetric|[Wide spring-seat washers — WFE5X15SS](https://belmetric.com/fender-washer-a2-stainless-din-9021/)|3|3 each|$0.36|
-|JW Winco|[30 x30 aluminum stock hinge — 237-AL-30-30-A-EL](https://www.digikey.com/en/products/detail/j-w-winco/237-AL-30-30-A-EL/16023593)|1|1 each|$14.08|
+|JW Winco|[30 x30 aluminum stock hinge — 237-AL-30-30-A-EL](https://www.digikey.com/en/products/detail/j-w-winco/237-AL-30-30-A-EL/16023593)|1|1 each|$14.72|
 |McMaster-Carr|[6-32 x1-1/4 inch socket screw — 92185A155](https://www.mcmaster.com/92185A155/)|4|1 pack of 10|$3.68|
 |McMaster-Carr|[Removable low-strength threadlocker — 1810A27 / Loctite 222](https://www.mcmaster.com/1810A27/)|1|1 10 mL bottle|$18.47|
+|McMaster-Carr|[304 stainless U-bolt,1/4-20,1-1/8 ID,2 inch inside height;two nuts included — 8896T104](https://www.mcmaster.com/8896T104/)|1|1 each|$4.25|
 |McMaster-Carr|[Single stainless compression spring — McMaster2006N318](https://www.mcmaster.com/2006N318/)|1|1 pack of 5|$21.86|
 |McMaster-Carr|[20mm stainless spring-stop sleeve — 92871A063](https://www.mcmaster.com/92871A063/)|1|1 each|$3.84|
 |RobotShop / E-S Motor|[12V GM37 18.5 rpm gearmotor — 37SG-3530-270K-EN12V / RM-ESMO-04A](https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm)|1|1 each|$15.58|
@@ -43,14 +43,13 @@ Required mechanical pieces: **57 versus 61**, excluding threadlocker,custom shee
 
 ## Order grouping
 
-McMaster now also supplies H11;the separate Mouser mechanical basket is eliminated. Other vendor baskets remain. The5mm sleeves join goBILDA;existing12mm screws are used at the top. No new vendor basket. Sleeve substitution adds$1.42 to the previous T3 stock subtotal$149.65;shipping savings depend on checkout. The four custom T7 metal parts require a fresh quote;the old T6 cartCM08B333 is superseded for these files. Hinge marketplace fulfillment remains a separate Winco shipment even when bought through DigiKey. No order placed;delivery ZIP94131.
+Prices refreshed23 October. McMaster8896T104 replaces the Ace U-bolt with matching mounting dimensions, saving$4.74 and removing one fulfillment group. Current core has six mechanical fulfillment groups;DigiKey electronics makes seven. All goBILDA drive parts stay together rather than splitting them across special-order RobotShop listings. BelMetric retains inexpensive individual fasteners. The four custom T7 metal parts require a fresh quote;the old T6 cartCM08B333 is superseded for these files. Hinge marketplace fulfillment remains a separate Winco shipment even when bought through DigiKey. No order placed;delivery ZIP94131.
 
-Manual electronics remain [M1,unchanged](../../controls/manual-m1/PARTS.md). Rear conduit/fitting/nut/seal still needs final sourcing before freezing its hole.
+The [complete current buying list](../../procurement/2026-10-23/BUYING_LIST.md) includes manual M1 electronics and the sourced McMaster M16 conduit system for the20ft wall route. Purchase-only interface checks cover the U-bolt and conduit replacement;T7 native and fabricated files are unchanged. The28mm front flat land is confirmed and accepts the22mm keeper. User approved retaining all three simple attachment plates as part of the housing assembly.
 
 ## Receipt/assembly notes
 
-- **H02:** 1/4x1-1/8x2-1/4;two nuts included,no duplicate purchase. Imperial sizes govern study:manufacturerPDF has inconsistent metric conversions. Accept actualinsidewidth>=27.9,legdiameter<=6.5,center spacingwithin1mm of34.925 and length<=60.5mm;nut/plate fit and grip require bench acceptance.
-- **D02:** Select black 60A / 2 inch. 25.4mm wide tire bridges the 22.225mm pulley rims; it does not enter the narrow groove.
+- **D02:** Black60A,2inch,Nub-bore am-3156_blk.25.4mm tire bridges measured23.62mm pulley rims;0.89mm centered overhang each side. Do not substitute a different bore or durometer.
 - **D03:** Match single-boss 6mm D variant; do not substitute hex bore.
 - **H07:** Full overall length70mm includes head. Head atY=-28.33 atop stock WFNSH5SS washer;tipY=-98.33. Same two M5 all-metal locknuts retained.
 - **T2_FIN4:** Four stock11OD/4.5ID/2.5high washers:2 front jaw,2 top enclosure screws. Top washers seat on stock metal sleeves through loose printed cover lap clearances.
@@ -61,9 +60,10 @@ Manual electronics remain [M1,unchanged](../../controls/manual-m1/PARTS.md). Rea
 - **T_N4:** 6 identical NR4SS:2 front jaws,4 hinge.7mm AF,3.2mm high.
 - **T_N5:** Two identical AML5SS,4mm catalog height:one locks spring bolt to front jaw,one adjusts spring preload. No separate thin-jam nut SKU.
 - **T_W5:** Three identical15OD/5.3ID/1.2mm M5 flat washers:front-slot underside and two spring seats. Top-slot washer changes to WFNSH5SS.
-- **H01:** 18x18 mounting pattern;M4 countersunk screws. Public exact-SKU marketplace price;ships separately from Winco,not combined DigiKey fulfillment. Compare direct Winco cart before ordering.
+- **H01:** Exact30x30 aluminum hinge,18x18mm mounting pattern. DigiKey marketplace ships separately from Winco;listed shipping$16.90. Not combined with DigiKey electronics.
 - **F01:** Wheel to HD Nub. Hub clamps include their own supplied screws.
 - **F35:** For metal anchor/stop nuts and applicable screws only; keep off polymer bushings/tire. Buy small bottle; consult stock part torque limits.
+- **H02:** Replaces National N222-422: same34.925mm centers,6.35mm thread major,50.8mm inner-crown-to-tip. Includes two nuts. T7 conservative shank envelope retained; purchase_fit_checks.json verifies interface and nut engagement. Eliminates Ace order; no change to fabricated holes.
 - **H08:** Existing single302SS compression spring;22.5mm initial length,20mm stop. Lid and shell are not spring seats.
 - **H11:** T7 substitution:20mm length,+/-0.13;8mmOD,+/-0.13;5.3mmID,+0.3/-0. Same nominal dimensions;T7 native now identifies McMaster92871A063. Adds to existing McMaster order;no separate Mouser mechanical order. See sleeve_substitution_checks.json.
 - **D01:** Motor returns2mm forward to S2 drive station. No manufacturer radial-load rating found;wheel retains independent stock bearings.

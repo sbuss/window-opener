@@ -1,0 +1,334 @@
+Browser tab: 3, Title: "Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, 6-32 Thread Size, 1-1/4\" Long, Partially Threaded | McMaster-Carr", URL: "https://www.mcmaster.com/92185A155/".
+1 AXWebArea URL: mcmaster.com/92185A155/, Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, 6-32 Thread Size, 1-1/4" Long, Partially Threaded | McMaster-Carr
+	2 container ShellLayout_Cntnr
+		3 container ShellLayout_Header_Cntnr
+			4 container BrowseCatalog_Cntnr
+				5 container BrowseCatalog_ButtonCntnr
+					6 image BrowseCatalog_ButtonImg
+					7 button BROWSE CATALOG, ID: BrowseCatalog_Button
+				8 container
+					9 link Description: McMaster-Carr Logo, Value: mcmaster.com/
+					10 button close
+					11 content list
+						12 link Description: Abrading & Polishing Abrading & Polishing, Value: mcmaster.com/products/abrading-and-polishing/, ID: catg0_Abrading-Polishing
+						13 link Description: Building & Grounds Building & Grounds, Value: mcmaster.com/products/building-and-grounds/, ID: catg1_Building-Grounds
+						14 link Description: Electrical & Lighting Electrical & Lighting, Value: mcmaster.com/products/electrical-and-lighting/, ID: catg2_Electrical-Lighting
+						15 link Description: Fabricating Fabricating, Value: mcmaster.com/products/fabricating/, ID: catg3_Fabricating
+						16 link Description: Fastening & Joining Fastening & Joining, Value: mcmaster.com/products/fastening-and-joining/, ID: catg4_Fastening-Joining
+						17 link Description: Filtering Filtering, Value: mcmaster.com/products/filtering/, ID: catg5_Filtering
+						18 link Description: Flow & Level Control Flow & Level Control, Value: mcmaster.com/products/flow-and-level-control/, ID: catg6_Flow-Level-Control
+						19 link Description: Furniture & Storage Furniture & Storage, Value: mcmaster.com/products/furniture-and-storage/, ID: catg7_Furniture-Storage
+						20 link Description: Hand Tools Hand Tools, Value: mcmaster.com/products/hand-tools/, ID: catg8_Hand-Tools
+						21 link Description: Hardware Hardware, Value: mcmaster.com/products/hardware/, ID: catg9_Hardware
+						22 link Description: Heating & Cooling Heating & Cooling, Value: mcmaster.com/products/heating-and-cooling/, ID: catg10_Heating-Cooling
+						23 link Description: Lubricating Lubricating, Value: mcmaster.com/products/lubricating/, ID: catg11_Lubricating
+						24 link Description: Material Handling Material Handling, Value: mcmaster.com/products/material-handling/, ID: catg12_Material-Handling
+						25 link Description: Measuring & Inspecting Measuring & Inspecting, Value: mcmaster.com/products/measuring-and-inspecting/, ID: catg13_Measuring-Inspecting
+						26 link Description: Office Supplies & Signs Office Supplies & Signs, Value: mcmaster.com/products/office-supplies-and-signs/, ID: catg14_Office-Supplies-Signs
+						27 link Description: Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings, Value: mcmaster.com/products/pipe-tubing-hose-and-fittin…, ID: catg15_Pipe-Tubing-Hose-Fittings
+						28 link Description: Plumbing and Janitorial Plumbing and Janitorial, Value: mcmaster.com/products/plumbing-and-janitorial/, ID: catg16_Plumbing-and-Janitorial
+						29 link Description: Power Transmission Power Transmission, Value: mcmaster.com/products/power-transmission/, ID: catg17_Power-Transmission
+						30 link Description: Pressure & Temperate Control Pressure & Temperate Control, Value: mcmaster.com/products/pressure-and-temperature-co…, ID: catg18_Pressure-Temperate-Control
+						31 link Description: Pulling & Lifting Pulling & Lifting, Value: mcmaster.com/products/pulling-and-lifting/, ID: catg19_Pulling-Lifting
+						32 link Description: Raw Materials Raw Materials, Value: mcmaster.com/products/raw-materials/, ID: catg20_Raw-Materials
+						33 link Description: Safety Supplies Safety Supplies, Value: mcmaster.com/products/safety-supplies/, ID: catg21_Safety-Supplies
+						34 link Description: Sawing & Cutting Sawing & Cutting, Value: mcmaster.com/products/sawing-and-cutting/, ID: catg22_Sawing-Cutting
+						35 link Description: Sealing Sealing, Value: mcmaster.com/products/sealing/, ID: catg23_Sealing
+						36 link Description: Shipping Shipping, Value: mcmaster.com/products/shipping/, ID: catg24_Shipping
+						37 link Description: Suspending Suspending, Value: mcmaster.com/products/suspending/, ID: catg25_Suspending
+			38 container
+				39 link Description: 5 6 2. 6 9 2. 5 9 1 1., Value: tel:+15626925911
+				80 container ShellLayout_MastheadEmailUs_Container
+					81 link Description: Email Us, Value: mcmaster.com/92185A155/, ID: EmailUsWebPartLink
+				41 link Description: Log in, Value: mcmaster.com/92185A155/, ID: LoginUsrCtrlWebPart_LoginLnk
+			42 link Description: McMaster-Carr logo, Value: mcmaster.com/, ID: LogoWebPart_Link
+			43 container SrchEntryWebPart_Cntnr
+				44 container SrchEntryWebPart_Form
+					45 text field (settable) SrchEntryWebPart_InpBox
+					46 text field (settable)
+					47 button Submit, Help: search
+					48 button Search by image
+			49 content list
+				82 container
+					83 link Description: ORDER, Value: mcmaster.com/orders, ID: ShellLayout_CurrOrd_Btn
+				51 link Description: ORDER HISTORY, Help: See status of current order, view past orders, and print invoices., Value: mcmaster.com/order-history, ID: ShellLayout_OrdHist_Btn
+		84 container ShellLayout_MainContent_Inner
+			85 container MainContent
+				86 container
+					87 container WebToolsetToolkitPanel
+						88 link Description: Forward, Value: mcmaster.com/92185A155/
+						89 container
+							90 link Description: Print, Value: mcmaster.com/92185A155/
+							91 text |
+						92 container
+							93 link Description: Is this page helpful?, Value: mcmaster.com/92185A155/
+							94 text |
+					95 link Description: Find alternative products, Value: mcmaster.com/92185A155/
+					96 text |
+					97 container Breadcrumbs
+						98 content list
+							99 container
+								100 link ...
+									101 text ...
+								102 text >
+							103 container
+								104 link Description: Fastening, Value: mcmaster.com/products/product-line~~fastening~~2q…
+								105 text >
+							106 container
+								107 link Description: Screws and Bolts, Value: mcmaster.com/products/product-line~~screws-and-bo…
+								108 text >
+							109 container
+								110 link Description: Socket Head Screws, Value: mcmaster.com/products/product-family~~socket-head…
+								111 text >
+							112 container
+								113 link Description: Stainless Steel Socket Head Screws, Value: mcmaster.com/products/92185A155/
+								114 text >
+							115 text 92185A155
+				116 container Itm_92185A155
+					117 container
+						118 heading Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, Value: 1
+							119 text Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw
+						120 heading 6-32 Thread Size, 1-1/4" Long, Partially Threaded, Value: 3
+							121 text 6-32 Thread Size, 1-1/4" Long, Partially Threaded
+					122 image
+					123 container
+						124 image
+						125 text 2-D PDF
+					126 image
+					127 image
+					128 container
+						129 button image container
+							130 image Image of Product. Front orientation. Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, 6-32 Thread Size, 1-1/4" Long, Partially Threaded.
+						131 button technical drawing container
+							132 image Technical Drawing of Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, 6-32 Thread Size, 1-1/4" Long, Partially Threaded.
+							133 button print technical drawing
+								134 image
+						135 button image container
+							136 image Image of Product. Back orientation. Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, 6-32 Thread Size, 1-1/4" Long, Partially Threaded.
+						137 button image container
+							138 image Image of Product. Side1 orientation. Contains SizingReference. Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw, 6-32 Thread Size, 1-1/4" Long, Partially Threaded.
+					139 container
+						140 text 92185A155
+						141 text $3.68 per pack of 10
+						142 container
+							143 text field (settable) 1
+							144 text Quantity
+						145 text Pack of 10
+					146 text Delivers Monday 7-9 am
+					147 button ADD TO ORDER
+					148 container
+						149 image
+						150 combo box (collapsed) Description: Select CAD file type, Value: 3-D Solidworks, Secondary Actions: Expand
+							151 text 3-D Solidworks
+							152 image
+					153 container
+						154 text Learn more about our
+						155 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin
+					156 table
+						157 row
+							158 cell
+								159 text Thread
+						160 row
+							161 cell
+								162 text Size
+							163 cell
+								164 text 6-32
+						165 row
+							166 cell
+								167 text Spacing
+							168 cell
+								169 text Coarse
+						170 row
+							171 cell
+								172 text Type
+							173 cell
+								174 text UNC
+						175 row
+							176 cell
+								177 text Fit
+							178 cell
+								179 text Unified Standard Class 3A
+						180 row
+							181 cell
+								182 text Direction
+							183 cell
+								184 text Right Hand
+						185 row
+							186 cell
+								187 text Socket Head Profile
+							188 cell
+								189 text Standard
+						190 row
+							191 cell
+								192 text Fastener Head Type
+							193 cell
+								194 text Socket
+						195 row
+							196 cell
+								197 text Drive Style
+							198 cell
+								199 text Hex
+						200 row
+							201 cell
+								202 text Length
+							203 cell
+								204 container
+									205 text 1  1/4 "
+						206 row
+							207 cell
+								208 text Head
+						209 row
+							210 cell
+								211 text Diameter
+							212 cell
+								213 text 0.226"
+						214 row
+							215 cell
+								216 text Height
+							217 cell
+								218 text 0.138"
+						219 row
+							220 cell
+								221 text Threading
+							222 cell
+								223 text Partially Threaded
+						224 row
+							225 cell
+								226 text Tensile Strength
+							227 cell
+								228 text 70,000 psi
+						229 row
+							230 cell
+								231 text Drive Size
+							232 cell
+								233 container
+									234 text 7/64 "
+						235 row
+							236 cell
+								237 text Hardness
+							238 cell
+								239 text Rockwell B70
+						240 row
+							241 cell
+								242 text Material
+							243 cell
+								244 text 316 Stainless Steel
+						245 row
+							246 cell
+								247 text Minimum Thread Length
+							248 cell
+								249 container
+									250 text 3/4 "
+						251 row
+							252 cell
+								253 text Passivation
+							254 cell
+								255 text Passivated
+						256 row
+							257 cell
+								258 text Performance
+							259 cell
+								260 text Chemical Resistant, Highly Corrosion Resistant
+						261 row
+							262 cell
+								263 text Screw Size Decimal Equivalent
+							264 cell
+								265 text 0.138"
+						266 row
+							267 cell
+								268 text System of Measurement
+							269 cell
+								270 text Inch
+						271 row
+							272 cell
+								273 text Tip Type
+							274 cell
+								275 text Flat
+						276 row
+							277 cell
+								278 text Country of Origin
+							279 cell
+								280 text United States, China, Germany, India, Indonesia, Italy, Japan, Malaysia, Philippines, Taiwan, Thailand, United Arab Emirates
+						281 row
+							282 cell
+								283 text DFARS Compliance
+							284 cell
+								285 text Not Specialty Metals Compliant
+						286 row
+							287 cell
+								288 text Export Control Classification Number (ECCN)
+							289 cell
+								290 text EAR99
+						291 row
+							292 cell
+								293 text REACH Compliance
+							294 cell
+								295 text REACH (EC 1907/2006) (02/04/2026, 253 SVHC) Compliant
+						296 row
+							297 cell
+								298 text RoHS Compliance
+							299 cell
+								300 text RoHS 3 (2015/863/EU) Compliant
+						301 row
+							302 cell
+								303 text Schedule B Number
+							304 cell
+								305 text 731815.9000
+						306 row
+							307 cell
+								308 text U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+							309 cell
+								310 text No
+					311 container
+						312 text These screws  won't  rust or corrode when exposed to moisture and  chemicals.  Their  deep,  six-point socket keeps hex keys from slipping out and damaging the  drive.
+					313 container
+						314 text Length is measured from under the  head.
+					315 container
+						316 text Highly Corrosion - Resistant 316 Stainless Steel — Superior to  18-8  stainless steel  screws,  these screws  won't  degrade when exposed to harsh  weather,  salt  water,  and most  chemicals.
+					317 container
+						318 text Compatible Products for This  Socket Head Screw
+					319 heading Fasten, Value: 6
+						320 text Fasten
+					321 link Description: Washers 16 products, Value: mcmaster.com/products/washers/92185A155~fasten-wa…
+					322 link Description: Hex Nuts 4 products, Value: mcmaster.com/products/hex-nuts/92185A155~fasten-h…
+					323 link Description: Locknuts 2 products, Value: mcmaster.com/products/locknuts/92185A155~fasten-l…
+					324 link Description: Flange Nuts 2 products, Value: mcmaster.com/products/flange-nuts/92185A155~faste…
+					325 heading Resist loosening, Value: 6
+						326 text Resist loosening
+					327 link Description: Lock Washers 8 products, Value: mcmaster.com/products/lock-washers/92185A155~resi…
+					328 heading Install, Value: 6
+						329 text Install
+					330 link Description: L-Keys 37 products, Value: mcmaster.com/products/l-keys/92185A155~install-l-…
+					331 heading Adhere, Value: 6
+						332 text Adhere
+					333 link Description: Threadlockers 35 products, Value: mcmaster.com/products/threadlockers/92185A155~adh…
+		52 container BottomNavWebPart_Cntnr
+			53 container BottomNavWebPart_LnksCntnr
+				54 link Description: Home, Value: mcmaster.com/, ID: BottomNavWebPart_HomeLnk
+				55 text |
+				56 link Description: Locations, Value: mcmaster.com/contact, ID: BottomNavWebPart_ContactLnk
+				57 text |
+				58 link Description: Returns, Value: mcmaster.com/returns, ID: BottomNavWebPart_ReturnsLnk
+				59 text |
+				60 link Description: International Orders, Value: mcmaster.com/international, ID: BottomNavWebPart_IntlLnk
+				61 text |
+				62 link Description: Careers, Value: mcmaster.com/careers, ID: BottomNavWebPart_CareersLnk
+				63 text |
+				64 link Description: Mobile App, Value: mcmaster.com/mobile, ID: BottomNavWebPart_MobileLnk
+				65 text |
+				66 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin, ID: BottomNavWebPart_SWAddInLnk
+				67 text |
+				68 link Description: eProcurement, Value: mcmaster.com/eprocurement, ID: BottomNavWebPart_EproLnk
+				69 text |
+				70 link Description: API, Value: mcmaster.com/help/api, ID: BottomNavWebPart_APILnk
+				71 text |
+				72 link Description: Help, Value: mcmaster.com/help, ID: BottomNavWebPart_HelpLnk
+				73 text |
+				74 link Description: Settings, Value: mcmaster.com/settings, ID: BottomNavWebPart_SiteSettingsLnk
+			75 container BottomNavWebPart_TermsCntnr
+				76 text By using this website, you agree to our
+				77 link Description: Terms and Conditions, Value: mcmaster.com/termsandconditions, ID: BottomNavWebPart_TermsandConditionsLnk
+				78 text  and
+				79 link Description: Privacy Policy, Value: mcmaster.com/privacypolicy, ID: BottomNavWebPart_PrivacyPolicyLnk
+
+The focused UI element is 143 text field (settable) 1

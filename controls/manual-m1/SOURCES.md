@@ -14,7 +14,7 @@ and quantity breaks are in [the BOM](bom.json). No supplier was contacted.
 | Diodes | [Diodes Inc. SB560-T exact supplier listing](https://www.digikey.com/en/products/detail/diodes-incorporated/SB560-T/1934262) | Axial Schottky 5 A / 60 V. Headline current is conditional on thermal mounting, so use bypass briefly only. |
 | TVS | [Vishay exact 1.5KE18CA-E3/54 listing](https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1-5KE18CA-E3-54/2142788) | Bidirectional CA type compatible with reversing polarity; not an ordinary unidirectional flyback diode. |
 | Capacitor | [KEMET exact C315C104K5R5TA listing](https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330) | 100 nF, 50 V X7R, −55…125°C radial. |
-| Wire | [Alpha 3051 SL013 cut-length listing](https://www.digikey.com/en/products/detail/alpha-wire/3051-SL013/21412315) | 22 AWG stranded, 105°C. Order continuous Digi-Spool feet, not a 5,000 ft spool. Price at 25 ft is $0.51680/ft. |
+| Wire | [Alpha 3051 SL013 cut-length listing](https://www.digikey.com/en/products/detail/alpha-wire/3051-SL013/21412315) | 22 AWG stranded, 105°C. Order continuous Digi-Spool feet, not a 5,000 ft spool. 23 October price at75ft is $0.49220/ft,using the50ft price tier;buy continuous cut length. |
 | Connectors | [WAGO 221-413 listing](https://www.digikey.com/en/products/detail/wago-corporation/221-413/13549610), [WAGO manufacturer](https://www.wago.com/us/wire-splicing-connectors/compact-splicing-connector/p/221-413) | Three ports, copper wire size range covers 22 AWG; 85°C ambient. Solder pigtails on components before using wire ports. |
 | Insulation | [Alpha 1/8 shrink](https://www.digikey.com/en/products/detail/alpha-wire/F221B1-8-BK100/281671), [Alpha 1/4 shrink](https://www.digikey.com/en/products/detail/alpha-wire/F221B1-4-BK100/281675) | Nonconductive polyolefin, −55…135°C; one 4 ft piece of each. |
 | Box | [Hammond 1554E2GY exact listing](https://www.digikey.com/en/products/detail/hammond-manufacturing/1554E2GY/2359929) | Polycarbonate 90 × 90 × 60 mm. Drilled assembly/entries do not inherit unmodified-box ingress certification. |
@@ -23,8 +23,9 @@ and quantity breaks are in [the BOM](bom.json). No supplier was contacted.
 
 Circuit behavior, diode orientation, installation approach and wire-drop
 calculation are engineering deductions from these data, not quoted
-manufacturer application approval. Wire-drop example uses nominal copper
-22 AWG resistance 0.0535 Ω/m at 20°C and coefficient 0.00393/K as an
-approximation; use actual purchased-wire maximum resistance for a final
+manufacturer application approval. The route calculation uses a conservative engineering allowance of
+0.060 Ω/m at 20°C for 22 AWG copper and coefficient 0.00393/K; use actual purchased-wire maximum resistance for a final
 long-run budget. Physical switch/connector/limit and hot-operation tests
 remain the commissioning steps in the guide.
+
+23 October public DigiKey price/stock refresh is recorded in [current procurement evidence](../../procurement/2026-10-23/evidence/electronics_web.json). SW1 is now $6.25. The 20 ft wall route changes W1 to 75 ft total conductor; the circuit and electrical part numbers are unchanged.

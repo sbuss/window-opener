@@ -1,0 +1,317 @@
+Browser tab: 3, Title: "Flexible Plastic Conduit, Crush Resistant, 5/16 Trade Size | McMaster-Carr", URL: "https://www.mcmaster.com/6959T28/".
+1 AXWebArea Flexible Plastic Conduit, Crush Resistant, 5/16 Trade Size | McMaster-Carr, URL: mcmaster.com/6959T28/
+	2 container ShellLayout_Cntnr
+		3 container ShellLayout_Header_Cntnr
+			4 container BrowseCatalog_Cntnr
+				5 container BrowseCatalog_ButtonCntnr
+					6 image BrowseCatalog_ButtonImg
+					7 button BROWSE CATALOG, ID: BrowseCatalog_Button
+				8 container
+					9 link Description: McMaster-Carr Logo, Value: mcmaster.com/
+					10 button close
+					11 content list
+						12 link Description: Abrading & Polishing Abrading & Polishing, Value: mcmaster.com/products/abrading-and-polishing/, ID: catg0_Abrading-Polishing
+						13 link Description: Building & Grounds Building & Grounds, Value: mcmaster.com/products/building-and-grounds/, ID: catg1_Building-Grounds
+						14 link Description: Electrical & Lighting Electrical & Lighting, Value: mcmaster.com/products/electrical-and-lighting/, ID: catg2_Electrical-Lighting
+						15 link Description: Fabricating Fabricating, Value: mcmaster.com/products/fabricating/, ID: catg3_Fabricating
+						16 link Description: Fastening & Joining Fastening & Joining, Value: mcmaster.com/products/fastening-and-joining/, ID: catg4_Fastening-Joining
+						17 link Description: Filtering Filtering, Value: mcmaster.com/products/filtering/, ID: catg5_Filtering
+						18 link Description: Flow & Level Control Flow & Level Control, Value: mcmaster.com/products/flow-and-level-control/, ID: catg6_Flow-Level-Control
+						19 link Description: Furniture & Storage Furniture & Storage, Value: mcmaster.com/products/furniture-and-storage/, ID: catg7_Furniture-Storage
+						20 link Description: Hand Tools Hand Tools, Value: mcmaster.com/products/hand-tools/, ID: catg8_Hand-Tools
+						21 link Description: Hardware Hardware, Value: mcmaster.com/products/hardware/, ID: catg9_Hardware
+						22 link Description: Heating & Cooling Heating & Cooling, Value: mcmaster.com/products/heating-and-cooling/, ID: catg10_Heating-Cooling
+						23 link Description: Lubricating Lubricating, Value: mcmaster.com/products/lubricating/, ID: catg11_Lubricating
+						24 link Description: Material Handling Material Handling, Value: mcmaster.com/products/material-handling/, ID: catg12_Material-Handling
+						25 link Description: Measuring & Inspecting Measuring & Inspecting, Value: mcmaster.com/products/measuring-and-inspecting/, ID: catg13_Measuring-Inspecting
+						26 link Description: Office Supplies & Signs Office Supplies & Signs, Value: mcmaster.com/products/office-supplies-and-signs/, ID: catg14_Office-Supplies-Signs
+						27 link Description: Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings, Value: mcmaster.com/products/pipe-tubing-hose-and-fittings/, ID: catg15_Pipe-Tubing-Hose-Fittings
+						28 link Description: Plumbing and Janitorial Plumbing and Janitorial, Value: mcmaster.com/products/plumbing-and-janitorial/, ID: catg16_Plumbing-and-Janitorial
+						29 link Description: Power Transmission Power Transmission, Value: mcmaster.com/products/power-transmission/, ID: catg17_Power-Transmission
+						30 link Description: Pressure & Temperate Control Pressure & Temperate Control, Value: mcmaster.com/products/pressure-and-temperature-control/, ID: catg18_Pressure-Temperate-Control
+						31 link Description: Pulling & Lifting Pulling & Lifting, Value: mcmaster.com/products/pulling-and-lifting/, ID: catg19_Pulling-Lifting
+						32 link Description: Raw Materials Raw Materials, Value: mcmaster.com/products/raw-materials/, ID: catg20_Raw-Materials
+						33 link Description: Safety Supplies Safety Supplies, Value: mcmaster.com/products/safety-supplies/, ID: catg21_Safety-Supplies
+						34 link Description: Sawing & Cutting Sawing & Cutting, Value: mcmaster.com/products/sawing-and-cutting/, ID: catg22_Sawing-Cutting
+						35 link Description: Sealing Sealing, Value: mcmaster.com/products/sealing/, ID: catg23_Sealing
+						36 link Description: Shipping Shipping, Value: mcmaster.com/products/shipping/, ID: catg24_Shipping
+						37 link Description: Suspending Suspending, Value: mcmaster.com/products/suspending/, ID: catg25_Suspending
+			38 container
+				39 link Description: 5 6 2. 6 9 2. 5 9 1 1., Value: tel:+15626925911
+				80 container ShellLayout_MastheadEmailUs_Container
+					81 link Description: Email Us, Value: mcmaster.com/6959T28/, ID: EmailUsWebPartLink
+				41 link Description: Log in, Value: mcmaster.com/6959T28/, ID: LoginUsrCtrlWebPart_LoginLnk
+			42 link Description: McMaster-Carr logo, Value: mcmaster.com/, ID: LogoWebPart_Link
+			43 container SrchEntryWebPart_Cntnr
+				44 container SrchEntryWebPart_Form
+					45 text field (settable) SrchEntryWebPart_InpBox
+					46 text field (settable)
+					47 button Submit, Help: search
+					48 button Search by image
+			49 content list
+				82 container
+					83 link Description: ORDER, Value: mcmaster.com/orders, ID: ShellLayout_CurrOrd_Btn
+				51 link Description: ORDER HISTORY, Help: See status of current order, view past orders, and print invoices., Value: mcmaster.com/order-history, ID: ShellLayout_OrdHist_Btn
+		84 container ShellLayout_MainContent_Inner
+			85 container MainContent
+				86 container
+					87 container WebToolsetToolkitPanel
+						88 link Description: Forward, Value: mcmaster.com/6959T28/
+						89 container
+							90 link Description: Print, Value: mcmaster.com/6959T28/
+							91 text |
+						92 container
+							93 link Description: Is this page helpful?, Value: mcmaster.com/6959T28/
+							94 text |
+					95 link Description: Find alternative products, Value: mcmaster.com/6959T28/
+					96 text |
+					97 container Breadcrumbs
+						98 content list
+							99 container
+								100 link ...
+									101 text ...
+								102 text >
+							103 container
+								104 link Description: Routing and Protecting, Value: mcmaster.com/products/product-line~~routing-and-protecting~~2q3Rr80s/
+								105 text >
+							106 container
+								107 link Description: Conduit and Fittings, Value: mcmaster.com/products/product-family~~conduit-and-fittings~~2q3RqyrS/
+								108 text >
+							109 container
+								110 link Description: Flexible Plastic (MPT) Conduit and Fittings, Value: mcmaster.com/products/6959T28/
+								111 text >
+							112 text 6959T28
+				113 container Itm_6959T28
+					114 container
+						115 heading Flexible Plastic Conduit, Value: 1
+							116 text Flexible Plastic Conduit
+						117 heading Crush Resistant, 5/16 Trade Size, Value: 3
+							118 text Crush Resistant, 5/16 Trade Size
+					119 image
+					120 container
+						121 image
+						122 text 2-D PDF
+					123 image
+					124 container
+						125 button image container
+							126 image Image of Product. Front orientation. Flexible Plastic Conduit, Crush Resistant, 5/16 Trade Size.
+						127 button technical drawing container
+							128 image Technical Drawing of Flexible Plastic Conduit, Crush Resistant, 5/16 Trade Size.
+							129 button print technical drawing
+								130 image
+						131 button image container
+							132 image Image of Attribute. Front orientation. Contains Annotated. Flexible Plastic Conduit, Crush Resistant, 5/16 Trade Size.
+					133 text Choose a Length, ft.
+					134 container
+						135 link Description: 10, Value: mcmaster.com/6959T28-6959T281/
+						136 link Description: 25, Value: mcmaster.com/6959T28-6959T282/
+						137 link Description: 50, Value: mcmaster.com/6959T28-6959T283/
+						138 link Description: 100, Value: mcmaster.com/6959T28-6959T284/
+					139 container
+						140 text 6959T28
+						141 text 1-99 ft. $1.73 100 or more $1.38
+						142 container
+							143 text field (settable) 1
+							144 text Quantity
+						145 text Each
+					146 button ADD TO ORDER
+					147 container
+						148 image
+						149 combo box (collapsed) Description: Select CAD file type, Value: 3-D Solidworks, Secondary Actions: Expand
+							150 text 3-D Solidworks
+							151 image
+					152 container
+						153 text Learn more about our
+						154 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin
+					155 table
+						156 row
+							157 cell
+								158 text Shape
+							159 cell
+								160 text Straight
+						161 row
+							162 cell
+								163 text Material
+							164 cell
+								165 text Nylon
+						166 row
+							167 cell
+								168 text Conduit Trade Size
+							169 cell
+								170 text 5/16
+						171 row
+							172 cell
+								173 text ID
+							174 cell
+								175 text 0.39"
+						176 row
+							177 cell
+								178 text OD
+							179 cell
+								180 text 0.51"
+						181 row
+							182 cell
+								183 text Bend Radius
+							184 cell
+								185 text 1"
+						186 row
+							187 cell
+								188 text Temperature
+							189 cell
+								190 text -40° F to 245° F
+						191 row
+							192 cell
+								193 text Enclosure Rating
+							194 cell
+								195 text IP68, IP69K
+						196 row
+							197 cell
+								198 text Certification
+							199 cell
+								200 text UL Recognized Component
+						201 row
+							202 cell
+								203 text Flammability Rating
+							204 cell
+								205 text UL 94 V-0
+						206 row
+							207 cell
+								208 text Color
+							209 cell
+								210 text Black
+						211 row
+							212 cell
+								213 text Conduit Texture
+							214 cell
+								215 text Corrugated
+						216 row
+							217 cell
+								218 text Conduit Type
+							219 cell
+								220 text MPT
+						221 row
+							222 cell
+								223 text Environment
+							224 cell
+								225 container
+									226 text Outdoor
+									227 text Washdown
+									228 text High-Pressure Washdown
+									229 text Submersible
+									230 text Dusty
+									231 text Wet
+						232 row
+							233 cell
+								234 text Fitting Type
+							235 cell
+								236 text Conduit
+						237 row
+							238 cell
+								239 text Flexibility
+							240 cell
+								241 text Flexible
+						242 row
+							243 cell
+								244 text Gender
+							245 cell
+								246 text Male
+						247 row
+							248 cell
+								249 text Performance
+							250 cell
+								251 container
+									252 text Chemical Resistant
+									253 text Crush Resistant
+									254 text Flame Retardant
+									255 text Flexible
+									256 text Lightweight
+									257 text No Snag
+									258 text UV Resistant
+						259 row
+							260 cell
+								261 text System of Measurement
+							262 cell
+								263 text Inch
+						264 row
+							265 cell
+								266 text Country of Origin
+							267 cell
+								268 text Germany
+						269 row
+							270 cell
+								271 text DFARS Compliance
+							272 cell
+								273 text Specialty Metals COTS-Exempt
+						274 row
+							275 cell
+								276 text Export Control Classification Number (ECCN)
+							277 cell
+								278 text EAR99
+						279 row
+							280 cell
+								281 text REACH Compliance
+							282 cell
+								283 text Not Compliant
+						284 row
+							285 cell
+								286 text RoHS Compliance
+							287 cell
+								288 text RoHS 3 (2015/863/EU) Compliant
+						289 row
+							290 cell
+								291 text Schedule B Number
+							292 cell
+								293 text 392690.9988
+						294 row
+							295 cell
+								296 text U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+							297 cell
+								298 text No
+					299 container
+						300 text Bend, twist,  and wrap machine wiring through tight  spaces.  Corrugated like  ENT,  this conduit is more resilient against repeated  flexing.  Pair it with compatible fittings to seal out liquid and protect wiring indoors and  outdoors.  Conduit and fittings are made of nylon to resist moisture and  chemicals.
+					301 container
+						302 text Conduit — Run wiring through conduit to route and protect  it.
+					303 container
+						304 text Compatible Products for This  Conduit
+					305 heading Route, Value: 6
+						306 text Route
+					307 link Description: Conduit Straights 6 products, Value: mcmaster.com/products/conduit-and-fittings/6959T28~route-conduit-stra…
+					308 link Description: Conduit Elbows 4 products, Value: mcmaster.com/products/conduit-and-fittings/6959T28~route-conduit-elbo…
+					309 link Description: Conduit Wyes 3 products, Value: mcmaster.com/products/conduit-and-fittings/6959T28~route-conduit-wyes…
+					310 heading Secure, Value: 6
+						311 text Secure
+					312 link Description: Conduit Support Clips 7 products, Value: mcmaster.com/products/conduit-and-fittings/6959T28~secure-conduit-sup…
+					313 heading Pull wire and cable, Value: 6
+						314 text Pull wire and cable
+					315 link Description: Fish Tape 13 products, Value: mcmaster.com/products/fish-tape/6959T28~pull-wire-and-cable-fish-tape…
+					316 link Description: Conduit Threading Line 1 product, Value: mcmaster.com/products/conduit-threading-line/6959T28~pull-wire-and-ca…
+		52 container BottomNavWebPart_Cntnr
+			53 container BottomNavWebPart_LnksCntnr
+				54 link Description: Home, Value: mcmaster.com/, ID: BottomNavWebPart_HomeLnk
+				55 text |
+				56 link Description: Locations, Value: mcmaster.com/contact, ID: BottomNavWebPart_ContactLnk
+				57 text |
+				58 link Description: Returns, Value: mcmaster.com/returns, ID: BottomNavWebPart_ReturnsLnk
+				59 text |
+				60 link Description: International Orders, Value: mcmaster.com/international, ID: BottomNavWebPart_IntlLnk
+				61 text |
+				62 link Description: Careers, Value: mcmaster.com/careers, ID: BottomNavWebPart_CareersLnk
+				63 text |
+				64 link Description: Mobile App, Value: mcmaster.com/mobile, ID: BottomNavWebPart_MobileLnk
+				65 text |
+				66 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin, ID: BottomNavWebPart_SWAddInLnk
+				67 text |
+				68 link Description: eProcurement, Value: mcmaster.com/eprocurement, ID: BottomNavWebPart_EproLnk
+				69 text |
+				70 link Description: API, Value: mcmaster.com/help/api, ID: BottomNavWebPart_APILnk
+				71 text |
+				72 link Description: Help, Value: mcmaster.com/help, ID: BottomNavWebPart_HelpLnk
+				73 text |
+				74 link Description: Settings, Value: mcmaster.com/settings, ID: BottomNavWebPart_SiteSettingsLnk
+			75 container BottomNavWebPart_TermsCntnr
+				76 text By using this website, you agree to our
+				77 link Description: Terms and Conditions, Value: mcmaster.com/termsandconditions, ID: BottomNavWebPart_TermsandConditionsLnk
+				78 text  and
+				79 link Description: Privacy Policy, Value: mcmaster.com/privacypolicy, ID: BottomNavWebPart_PrivacyPolicyLnk
+
+The focused UI element is 45 text field (settable) SrchEntryWebPart_InpBox

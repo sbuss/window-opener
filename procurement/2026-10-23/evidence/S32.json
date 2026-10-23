@@ -1,0 +1,30 @@
+{
+  "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
+  "checked": "2026-10-23T23:01:32.976399+00:00",
+  "items": [
+    {
+      "id": "S32",
+      "sku": "1502-0006-0030",
+      "price": 1.79,
+      "availability": "https://schema.org/InStock"
+    }
+  ],
+  "product": {
+    "@context": "https://schema.org/",
+    "@type": "Product",
+    "name": "1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack",
+    "sku": "1502-0006-0030",
+    "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
+    "description": "",
+    "image": "https://cdn11.bigcommerce.com/s-x56mtydx1w/images/stencil/2400x2400/products/712/16017/1502-0006-0030__12829.1771274170.jpg?c=1",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "USD",
+      "price": "1.79",
+      "itemCondition": "https://schema.org/NewCondition",
+      "availability": "https://schema.org/InStock",
+      "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
+      "priceValidUntil": "2027-10-23"
+    }
+  }
+}

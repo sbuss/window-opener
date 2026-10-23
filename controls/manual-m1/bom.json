@@ -1,23 +1,149 @@
 {
-  "revision": "Manual M1",
-  "checked": "2026-10-16",
+  "revision": "Manual M1 \u2014 20 ft route purchasing update",
+  "checked": "2026-10-23",
   "delivery_zip": "94131",
   "currency": "USD",
-  "scope": "Attended hold-to-run electrical starter kit; motor and installation-specific cable protection/limit brackets excluded",
+  "scope": "Attended hold-to-run electrical kit;75ft conductor allowance for20ft wall route plus local limits. Conduit and limit fixing hardware are in the current consolidated procurement list.",
   "items": [
-    {"id":"PS1","part":"12 V / 2.08 A wall supply","sku":"GST25U12-P1J","quantity":1,"unit":"each","unit_price":"14.30","url":"https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25U12-P1J/7703675","note":"US fixed mains blades; no AC cord. Keep cool and shaded. Reuse existing suitable 12 V supply instead if already purchased."},
-    {"id":"SW1","part":"Momentary DPDT (ON)-OFF-(ON) toggle","sku":"100DP4T1B1M1QEH","quantity":1,"unit":"each","unit_price":"6.63","url":"https://www.digikey.com/en/products/detail/e-switch/100DP4T1B1M1QEH/378888","note":"EG2419-ND; solder lugs, silver contacts; 5 A at 28 VDC resistive. Both directions spring return."},
-    {"id":"LO,LC","part":"Sealed roller-lever power limit switches","sku":"D2VW-5L2-1MS","quantity":2,"unit":"each","unit_price":"10.02","url":"https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2VW-5L2-1MS/277829","note":"SW438-ND; prewired 300 mm leads; 5 A at 30 VDC resistive. Black COM / red NC / blue NO unused. Replaces old signal limits."},
-    {"id":"DO,DC","part":"5 A / 60 V Schottky bypass diodes","sku":"SB560-T","quantity":2,"unit":"each, cut tape","unit_price":"0.93","url":"https://www.digikey.com/en/products/detail/diodes-incorporated/SB560-T/1934262","note":"SB560-TDICT-ND. Both banded cathodes face switch outputs X/Y. Solder insulated wire pigtails; do not rely on component leads as connector wire."},
-    {"id":"TVS1","part":"Bidirectional motor transient suppressor","sku":"1.5KE18CA-E3/54","quantity":1,"unit":"each, cut tape","unit_price":"1.41","url":"https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1-5KE18CA-E3-54/2142788","note":"CA bidirectional type; across motor terminals, short leads. Do not substitute unidirectional A."},
-    {"id":"C1","part":"100 nF 50 V X7R radial ceramic","sku":"C315C104K5R5TA","quantity":1,"unit":"each","unit_price":"0.79","url":"https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330","note":"399-C315C104K5R5TA-ND; nonpolarized, directly across motor terminals."},
-    {"id":"FH1","part":"Inline ATO/ATC fuse holder","sku":"FHAC0001ZXJ","quantity":1,"unit":"each","unit_price":"7.37","url":"https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062","note":"16 AWG leads; positive supply path, close to jack. Solder/shrink transitions to 22 AWG."},
-    {"id":"F1+spare","part":"2 A 32 V ATO/ATC blade fuse","sku":"0287002.U","quantity":2,"unit":"each","unit_price":"0.47","url":"https://www.digikey.com/en/products/detail/littelfuse-inc/0287002-U/3996893","note":"One installed and one spare. Wiring protection; 2 A is above 1.6 A motor stall and is not motor overload protection."},
-    {"id":"J1","part":"2.1 mm panel DC input jack, long bushing","sku":"L721A","quantity":1,"unit":"each","unit_price":"6.28","url":"https://www.digikey.com/en/products/detail/switchcraft-inc/L721A/8571719","note":"SC3511-ND; 5.5/2.1 mm, 5 A family, 8 mm bushing; matches P1J nominal size. Use center pin and sleeve, insulate unused shunt. Nut/washer included."},
-    {"id":"W1","part":"22 AWG stranded 105 C hookup wire","sku":"3051 SL013, Digi-Spool cut length","quantity":25,"unit":"foot, single conductor","unit_price":"0.51680","url":"https://www.digikey.com/en/products/detail/alpha-wire/3051-SL013/21412315","note":"216-3051SL013-DS-ND; 25 ft total conductor, not 25 ft of pair. Bench allowance; size field purchase using route worksheet."},
-    {"id":"HS1","part":"Nonconductive 1/8 inch heat shrink","sku":"F221B1/8 BK100","quantity":1,"unit":"4 foot piece","unit_price":"3.16","url":"https://www.digikey.com/en/products/detail/alpha-wire/F221B1-8-BK100/281671","note":"A018B-4-ND; small wire/lead joints; -55 to 135 C. Not conductive EMI heat shrink."},
-    {"id":"HS2","part":"Nonconductive 1/4 inch heat shrink","sku":"F221B1/4 BK100","quantity":1,"unit":"4 foot piece","unit_price":"4.49","url":"https://www.digikey.com/en/products/detail/alpha-wire/F221B1-4-BK100/281675","note":"A014B-4-ND; diode bodies and larger splices. Use smaller tubing on individual leads first; inspect complete coverage."},
-    {"id":"JX,JP,JQ,JY","part":"Three-port lever wire connectors","sku":"221-413","quantity":4,"unit":"each","unit_price":"0.76","url":"https://www.digikey.com/en/products/detail/wago-corporation/221-413/13549610","note":"2946-221-413-ND; one connector per X/P/Q/Y node. One copper wire per port; use soldered pigtails on diodes."},
-    {"id":"BOX1","part":"90 x 90 x 60 mm polycarbonate wall box","sku":"1554E2GY","quantity":1,"unit":"each","unit_price":"21.95","url":"https://www.digikey.com/en/products/detail/hammond-manufacturing/1554E2GY/2359929","note":"HM1792-ND. Optional purchase if suitable insulating box already owned; included in total. Field drill switch/jack holes; mount to wall with appropriate wall fasteners."}
+    {
+      "id": "PS1",
+      "part": "12 V / 2.08 A wall supply",
+      "sku": "GST25U12-P1J",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": "14.30",
+      "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST25U12-P1J/7703675",
+      "note": "US fixed mains blades; no AC cord. Keep cool and shaded. Reuse existing suitable 12 V supply instead if already purchased."
+    },
+    {
+      "id": "SW1",
+      "part": "Momentary DPDT (ON)-OFF-(ON) toggle",
+      "sku": "100DP4T1B1M1QEH",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": "6.25",
+      "url": "https://www.digikey.com/en/products/detail/e-switch/100DP4T1B1M1QEH/378888",
+      "note": "EG2419-ND; solder lugs, silver contacts; 5 A at 28 VDC resistive. Both directions spring return."
+    },
+    {
+      "id": "LO,LC",
+      "part": "Sealed roller-lever power limit switches",
+      "sku": "D2VW-5L2-1MS",
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": "10.02",
+      "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2VW-5L2-1MS/277829",
+      "note": "SW438-ND; prewired 300 mm leads; 5 A at 30 VDC resistive. Black COM / red NC / blue NO unused. Replaces old signal limits."
+    },
+    {
+      "id": "DO,DC",
+      "part": "5 A / 60 V Schottky bypass diodes",
+      "sku": "SB560-T",
+      "quantity": 2,
+      "unit": "each, cut tape",
+      "unit_price": "0.93",
+      "url": "https://www.digikey.com/en/products/detail/diodes-incorporated/SB560-T/1934262",
+      "note": "SB560-TDICT-ND. Both banded cathodes face switch outputs X/Y. Solder insulated wire pigtails; do not rely on component leads as connector wire."
+    },
+    {
+      "id": "TVS1",
+      "part": "Bidirectional motor transient suppressor",
+      "sku": "1.5KE18CA-E3/54",
+      "quantity": 1,
+      "unit": "each, cut tape",
+      "unit_price": "1.41",
+      "url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1-5KE18CA-E3-54/2142788",
+      "note": "CA bidirectional type; across motor terminals, short leads. Do not substitute unidirectional A."
+    },
+    {
+      "id": "C1",
+      "part": "100 nF 50 V X7R radial ceramic",
+      "sku": "C315C104K5R5TA",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": "0.79",
+      "url": "https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330",
+      "note": "399-C315C104K5R5TA-ND; nonpolarized, directly across motor terminals."
+    },
+    {
+      "id": "FH1",
+      "part": "Inline ATO/ATC fuse holder",
+      "sku": "FHAC0001ZXJ",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": "7.37",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062",
+      "note": "16 AWG leads; positive supply path, close to jack. Solder/shrink transitions to 22 AWG."
+    },
+    {
+      "id": "F1+spare",
+      "part": "2 A 32 V ATO/ATC blade fuse",
+      "sku": "0287002.U",
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": "0.47",
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0287002-U/3996893",
+      "note": "One installed and one spare. Wiring protection; 2 A is above 1.6 A motor stall and is not motor overload protection."
+    },
+    {
+      "id": "J1",
+      "part": "2.1 mm panel DC input jack, long bushing",
+      "sku": "L721A",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": "6.28",
+      "url": "https://www.digikey.com/en/products/detail/switchcraft-inc/L721A/8571719",
+      "note": "SC3511-ND; 5.5/2.1 mm, 5 A family, 8 mm bushing; matches P1J nominal size. Use center pin and sleeve, insulate unused shunt. Nut/washer included."
+    },
+    {
+      "id": "W1",
+      "part": "22 AWG stranded 105 C hookup wire",
+      "sku": "3051 SL013, Digi-Spool cut length",
+      "quantity": 75,
+      "unit": "foot, single conductor",
+      "unit_price": "0.49220",
+      "url": "https://www.digikey.com/en/products/detail/alpha-wire/3051-SL013/21412315",
+      "note": "216-3051SL013-DS-ND;75ft total single conductor. Allows20ft wall route,up to4ft to each limit,internal wiring and cutting/slack margin. Run inside the selected flexible conduit;label X/Y/limit leads at both ends. Do not order a whole bulk spool."
+    },
+    {
+      "id": "HS1",
+      "part": "Nonconductive 1/8 inch heat shrink",
+      "sku": "F221B1/8 BK100",
+      "quantity": 1,
+      "unit": "4 foot piece",
+      "unit_price": "3.16",
+      "url": "https://www.digikey.com/en/products/detail/alpha-wire/F221B1-8-BK100/281671",
+      "note": "A018B-4-ND; small wire/lead joints; -55 to 135 C. Not conductive EMI heat shrink."
+    },
+    {
+      "id": "HS2",
+      "part": "Nonconductive 1/4 inch heat shrink",
+      "sku": "F221B1/4 BK100",
+      "quantity": 1,
+      "unit": "4 foot piece",
+      "unit_price": "4.49",
+      "url": "https://www.digikey.com/en/products/detail/alpha-wire/F221B1-4-BK100/281675",
+      "note": "A014B-4-ND; diode bodies and larger splices. Use smaller tubing on individual leads first; inspect complete coverage."
+    },
+    {
+      "id": "JX,JP,JQ,JY",
+      "part": "Three-port lever wire connectors",
+      "sku": "221-413",
+      "quantity": 4,
+      "unit": "each",
+      "unit_price": "0.76",
+      "url": "https://www.digikey.com/en/products/detail/wago-corporation/221-413/13549610",
+      "note": "2946-221-413-ND; one connector per X/P/Q/Y node. One copper wire per port; use soldered pigtails on diodes."
+    },
+    {
+      "id": "BOX1",
+      "part": "90 x 90 x 60 mm polycarbonate wall box",
+      "sku": "1554E2GY",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": "21.95",
+      "url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1554E2GY/2359929",
+      "note": "HM1792-ND. Optional purchase if suitable insulating box already owned; included in total. Field drill switch/jack holes; mount to wall with appropriate wall fasteners."
+    }
   ]
 }

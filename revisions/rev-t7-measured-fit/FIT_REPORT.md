@@ -35,4 +35,19 @@ The 0.89 mm tire overhang leaves little allowance for actual centering error and
 
 Existing carrier, roof, swivel and linkage/endpoints still include photo-derived estimates. The older swivel-pad proxy lies partly in the newly reported clear-tube interval; it is retained conservatively as an obstacle, and the new rear clamp is beyond it. Neither its exact station nor the approximate 12 inch tube continuation is presented as a precise site measurement. Tube display is cropped at Z = −210, cap omitted. Upper-yoke symmetry and groove-root shape remain proxies; the measured lower-leg and outer-lip interfaces control our attachment.
 
-Actual open/closed swept clearances, tire runout, front flat-contact condition and end-switch placement remain site/commissioning checks. Manual M1 remains attended hold-to-run; this revision adds no automatic thermal or jam protection.
+Actual open/closed swept clearances, tire runout, front surface condition/grip and end-switch placement remain site/commissioning checks. Manual M1 remains attended hold-to-run; this revision adds no automatic thermal or jam protection.
+
+## Purchasing update P1 — 23 October
+
+The user confirmed 28 mm usable straight length on the lower C-yoke leg, matching
+the existing model. The 22 mm keeper has 6 mm total spare length, with modeled
+end margins of 1 mm and 5 mm. Its contact area is nominally 363.22 mm². Surface
+condition and real clamp slip still require inspection. The simple attachment
+plates are retained with the user's approval.
+
+The [purchase-interface audit](../../procurement/2026-10-23/purchase_fit_checks.json)
+checks the stock McMaster 8896T104 U-bolt and 6963T93 M16 conduit fitting with
+7877N128 locknut against unchanged native geometry. The selected 6959T25 nylon
+conduit fits that fitting. The native retains the previous larger conduit display
+proxy; the replacement's body, nut and thread envelopes are checked separately.
+Native CAD and SendCutSend/print geometry are unchanged by purchasing P1.

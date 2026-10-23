@@ -1,7 +1,7 @@
 {
   "status": "PASS",
   "revision": "Manual M1",
-  "date": "2026-10-16",
+  "date": "2026-10-23",
   "selector_limit_states": [
     {
       "command": "OPEN",
@@ -91,15 +91,22 @@
     "DC short defeats LC stopping; circuit is not single-fault tolerant",
     "DC reversed defeats stop and prevents retreat at LC"
   ],
-  "subtotal_usd": "105.18",
+  "subtotal_usd": "128.80",
   "native_sha256": "11aea12f1476f9e9d15048a8c76205a3fe77f42547c0aeb5decc28df86f13f41",
-  "wire_example": {
-    "loop_metres": 6,
+  "wire_route_assessment": {
+    "main_route_ft": 20,
+    "assumed_each_limit_branch_ft": 4,
+    "internal_wire_m": 1,
+    "loop_metres": 18.0688,
     "ambient_C": 65.5556,
-    "current_A": 1.6,
-    "resistance_ohm": 0.37846970005606806,
-    "drop_V": 0.6055515200897089,
-    "loss_W": 0.9688824321435344
+    "ohm_per_m_20C_allowance": 0.06,
+    "resistance_ohm": 1.2782230497893612,
+    "load_current_A": 0.48,
+    "load_drop_V": 0.6135470638988934,
+    "stall_current_A": 1.6,
+    "stall_drop_V": 2.045156879662978,
+    "stall_wire_loss_W": 3.272251007460765,
+    "excludes": "contact/connector/diode losses; physical voltage check required"
   },
   "limits": "Ideal DC connectivity and document checks only. No physical electrical build, contact/transient life, installed flag/wire routing, thermal or CAD fit qualification."
 }

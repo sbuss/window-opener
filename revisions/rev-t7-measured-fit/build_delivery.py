@@ -33,16 +33,28 @@ rows.append(dict(id='T7_UPPER5',sku='1502-0006-0050',item='4ID6OD5mm metal space
 replacement=json.loads((R/'research/sleeve_purchase_override.json').read_text())
 r=next(r for r in rows if r['id']=='H11')
 r.update(sku=replacement['sku'],vendor=replacement['vendor'],price_per_order_unit_usd=replacement['price_each_usd'],url=replacement['url'],item='20mm stainless spring-stop sleeve',order_quantity=1,order_unit='each',note='T7 substitution:20mm length,+/-0.13;8mmOD,+/-0.13;5.3mmID,+0.3/-0. Same nominal dimensions;T7 native now identifies McMaster92871A063. Adds to existing McMaster order;no separate Mouser mechanical order. See sleeve_substitution_checks.json.',evidence='research/sleeve_purchase_override.json')
+# Current purchasing observations are an explicit overlay; geometry remains T7.
+updates_path=ROOT/"procurement/2026-10-23/price_updates.json"
+updates={q["id"]:q for q in json.loads(updates_path.read_text())["items"]} if updates_path.exists() else {}
 # Replace stale notes on retained changed components.
 for r in rows:
+ if r['id']=='D02':r['note']='Black60A,2inch,Nub-bore am-3156_blk.25.4mm tire bridges measured23.62mm pulley rims;0.89mm centered overhang each side. Do not substitute a different bore or durometer.'
  if r['id']=='D01':r['note']='Motor returns2mm forward to S2 drive station. No manufacturer radial-load rating found;wheel retains independent stock bearings.'
  if r['id']=='D04':r['note']='Existing37mm clamp on two stock10mm spacers;M4x20 countersunk with nominally flush head gives5.2507mm nominal insertion. No flat washer under these four drive heads.'
  if r['id']=='D05':r['note']='Existing cartridge in stock32mm floor clamp. Clamp axis24mm above its foot plus3mm spacer matches motor axis27mm above common floor;no bent bearing flange.'
  if r['id']=='D10':r['note']='Stock1400-0032-0032 clamp;two3mm stock spacers,M4x12 countersunk screws attach to the flat base. No custom bearing seats or front flange.'
  if r['id']=='D07':r['note']='Stock25mm coupling returns2mm forward;12.5mm motor insertion,11mm axle insertion,1.5mm end gap. Verify purchased clamp contact/grip before operation.'
  if r['id']=='H07':r.update(sku='SF5X70SS',item='M5x70 countersunk socket spring adjuster',price_per_order_unit_usd=.92,url='https://belmetric.com/m5x0-8-flat-head-cap-screw-a2-stainless-iso-10642/',note='Full overall length70mm includes head. Head atY=-28.33 atop stock WFNSH5SS washer;tipY=-98.33. Same two M5 all-metal locknuts retained.',evidence='research/countersunk_hardware.json')
+ u=updates.get(r['id'])
+ if u:
+  r.update(price_per_order_unit_usd=u['price'],sku=u['sku'],url=u['url'],checked=u['checked'],evidence=u['evidence'])
+  for k in ('vendor','note'):
+   if k in u:r[k]=u[k]
+  if r['id']=='H02':r['item']='304 stainless U-bolt,1/4-20,1-1/8 ID,2 inch inside height;two nuts included'
+  if r['id']=='H01':r['note']='Exact30x30 aluminum hinge,18x18mm mounting pattern. DigiKey marketplace ships separately from Winco;listed shipping$16.90. Not combined with DigiKey electronics.'
+ else:r['checked']='2026-10-16 (retained price evidence;not refreshed)'
  r['line_total_usd']=round(r['order_quantity']*r['price_per_order_unit_usd'],2)
- r['unit_price_usd']=r['price_per_order_unit_usd'];r['checked']='2026-10-16 (retained price evidence;not refreshed)'
+ r['unit_price_usd']=r['price_per_order_unit_usd']
 # Publish only current T7 selections;the unchanged S2 ledger retains provenance.
 rows=[{k:r[k] for k in ['id','quantity','item','sku','vendor','order_quantity','order_unit','unit_price_usd','line_total_usd','url','note','checked','evidence']} for r in rows]
 rows.sort(key=lambda r:(r['vendor'],r['id']))
@@ -53,7 +65,7 @@ with (R/'output/bom.csv').open('w',newline='') as f:
  w=csv.DictWriter(f,fieldnames=keys,extrasaction='ignore');w.writeheader();w.writerows(rows)
 md=['# Rev T7 — consolidated mechanical buying list','',f'**{len(rows)} stock mechanical purchase lines, versus26 inT2;four extra plain washers bridge the new hinge slots.** Required piece count excludes factory internals and spare pieces forced by pack sizes; see comparison below. Includes consumable threadlocker.','',f'Listed purchases **${summary["stock_purchase_subtotal_usd"]:.2f} before shipping/tax**, versus T2 $149.39. New T7 metal geometry needs a new supplier quote. The saved T6 cartCM08B333/$99.44 is historical and does not match T7;ASA printing is unquoted. Base has five bends and four underside drive countersinks;Four stock M4 washers bridge the hinge setup slots;no total-project savings guarantee.','', '|Vendor|Part / exact SKU|Need|Buy|USD line|','|---|---|---:|---|---:|']
 for r in rows:md.append(f'|{r["vendor"]}|[{r["item"]} — {r["sku"]}]({r["url"]})|{r["quantity"]}|{r["order_quantity"]} {r["order_unit"]}|${r["line_total_usd"]:.2f}|')
-md+=['','## Standard hardware','', '**Added metric screws all use countersunk socket heads:**8 × M4×20,4 × M4×12 and1 × M5×70 spring adjuster. Four OEM6-32 wheel screws and factory clamp/set screws remain their specified styles. Heads at the motor/bearing mounts recess into metal;other added joints use stock finishing washers or factory hinge seats. Finishing washers sit proud of the surface;these are countersunk heads,not a claim that every surface is flush.','',f'Required mechanical pieces: **{summary["required_pieces_excluding_threadlocker"]:g} versus {summary["old_required_pieces_excluding_threadlocker"]:g}**, excluding threadlocker,custom sheets,prints,electrical parts,factory internals and pack spares.','', '## Order grouping','', 'McMaster now also supplies H11;the separate Mouser mechanical basket is eliminated. Other vendor baskets remain. The5mm sleeves join goBILDA;existing12mm screws are used at the top. No new vendor basket. Sleeve substitution adds$1.42 to the previous T3 stock subtotal$149.65;shipping savings depend on checkout. The four custom T7 metal parts require a fresh quote;the old T6 cartCM08B333 is superseded for these files. Hinge marketplace fulfillment remains a separate Winco shipment even when bought through DigiKey. No order placed;delivery ZIP94131.','', 'Manual electronics remain [M1,unchanged](../../controls/manual-m1/PARTS.md). Rear conduit/fitting/nut/seal still needs final sourcing before freezing its hole.','', '## Receipt/assembly notes','']
+md+=['','## Standard hardware','', '**Added metric screws all use countersunk socket heads:**8 × M4×20,4 × M4×12 and1 × M5×70 spring adjuster. Four OEM6-32 wheel screws and factory clamp/set screws remain their specified styles. Heads at the motor/bearing mounts recess into metal;other added joints use stock finishing washers or factory hinge seats. Finishing washers sit proud of the surface;these are countersunk heads,not a claim that every surface is flush.','',f'Required mechanical pieces: **{summary["required_pieces_excluding_threadlocker"]:g} versus {summary["old_required_pieces_excluding_threadlocker"]:g}**, excluding threadlocker,custom sheets,prints,electrical parts,factory internals and pack spares.','', '## Order grouping','', 'Prices refreshed23 October. McMaster8896T104 replaces the Ace U-bolt with matching mounting dimensions, saving$4.74 and removing one fulfillment group. Current core has six mechanical fulfillment groups;DigiKey electronics makes seven. All goBILDA drive parts stay together rather than splitting them across special-order RobotShop listings. BelMetric retains inexpensive individual fasteners. The four custom T7 metal parts require a fresh quote;the old T6 cartCM08B333 is superseded for these files. Hinge marketplace fulfillment remains a separate Winco shipment even when bought through DigiKey. No order placed;delivery ZIP94131.','', 'The [complete current buying list](../../procurement/2026-10-23/BUYING_LIST.md) includes manual M1 electronics and the sourced McMaster M16 conduit system for the20ft wall route. Purchase-only interface checks cover the U-bolt and conduit replacement;T7 native and fabricated files are unchanged. The28mm front flat land is confirmed and accepts the22mm keeper. User approved retaining all three simple attachment plates as part of the housing assembly.','', '## Receipt/assembly notes','']
 for r in rows:md.append(f'- **{r["id"]}:** {r["note"]}')
 (R/'PARTS_LIST.md').write_text('\n'.join(md)+'\n')
 trs=''.join(f'<tr><td>{r["id"]}</td><td>{r["quantity"]}</td><td><a href="{html.escape(r["url"])}">{html.escape(r["item"])} / {r["sku"]}</a></td><td>{r["vendor"]}</td><td>${r["line_total_usd"]:.2f}</td></tr>' for r in rows)
@@ -70,3 +82,7 @@ for folder in ('sendcutsend','print'):
   for f in sorted((R/folder).iterdir()):
    if f.is_file():z.write(f,f.name)
 print(json.dumps(summary,indent=2))
+
+# Publish the whole-system vendor baskets after the core files are complete.
+import runpy
+runpy.run_path(str(ROOT/"procurement/2026-10-23/build_list.py"),run_name="__main__")
