@@ -40,8 +40,10 @@
     "full_stroke_running_force_verified": false
   },
   "independent_speed_and_power_cases": 2,
+  "candidate_screen_checked": true,
+  "archived_motor_sheets_checked": 2,
   "source_native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
-  "local_links_checked": 4,
+  "local_links_checked": 5,
   "buyer_status_banners": 4,
   "geometry_changed": false,
   "new_drivetrain_released": false

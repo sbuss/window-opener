@@ -49,7 +49,28 @@ for link in re.findall(r'\]\(([^)]+)\)',(R/'README.md').read_text()):
     assert (R/link).is_file(),link;links+=1
 digest=hashlib.sha256((ROOT/'revisions/rev-t7-measured-fit/cad/transom_hybrid_rev_t7.FCStd').read_bytes()).hexdigest()
 assert digest=='bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc'
+# Candidate screen checks: independently recover travel from speed and circumference.
+screen=json.loads((R/'candidate_screen.json').read_text())
+assert screen['new_drivetrain_released'] is False and screen['geometry_changed'] is False
+for candidate in screen['compact_638284_50p8mm']:
+    for row in candidate.values():
+        moved_m=row['estimated_motor_rpm']/60*row['steady_speed_equivalent_stroke_s']*math.pi*.0508
+        assert math.isclose(moved_m,travel,rel_tol=1e-12)
+for row in screen['saturn_5303_2402_0051_76p2mm']:
+    moved_m=row['estimated_motor_rpm']/60*row['steady_speed_equivalent_stroke_s']*math.pi*.0762
+    assert math.isclose(moved_m,travel,rel_tol=1e-12)
+assert screen['compact_638284_50p8mm'][0]['nominal']['steady_speed_equivalent_stroke_s']<15
+assert screen['compact_638284_50p8mm'][0]['lower_catalog_speed_endpoint_sensitivity']['steady_speed_equivalent_stroke_s']>15
+assert screen['compact_rated_load_torque_Nm']<run['reference_motor_running_torque_Nm']
+assert screen['compact_catalog_min_stall_torque_Nm']>opening['motor_start_torque_Nm_at_current_tire']
+for name,sha in screen['archived_source_sha256'].items():
+    f=R/'sources'/name
+    assert f.read_bytes().startswith(b'%PDF')
+    assert hashlib.sha256(f.read_bytes()).hexdigest()==sha
+for link in re.findall(r'\]\(([^)]+)\)',(R/'CANDIDATE_SCREEN.md').read_text()):
+    if not link.startswith('https:'):assert (R/link).is_file(),link
 report=dict(status='PASS',requirements_recorded=p,independent_speed_and_power_cases=2,
+    candidate_screen_checked=True,archived_motor_sheets_checked=len(screen['archived_source_sha256']),
     source_native_sha256=digest,local_links_checked=links,buyer_status_banners=4,
     geometry_changed=False,new_drivetrain_released=False)
 (R/'verification.json').write_text(json.dumps(report,indent=2)+'\n')

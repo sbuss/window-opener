@@ -1,0 +1,114 @@
+{
+  "date": "2026-10-24",
+  "status": "screening_only_not_buying_release",
+  "method": "Straight-line interpolation/extrapolation from no-load and rated-load catalog points. Not a guaranteed torque-speed curve.",
+  "assumptions": [
+    "49 turns used as conservative observed contact-position travel; powered endpoint must precede contact.",
+    "1 L is a reference below the reported just-over-1 L running load, not an exact value or upper bound.",
+    "1.2 L, 1.5 L, 2 L and 3 L running cases are sensitivities, not new user measurements.",
+    "Constant steady speed; excludes starting, stopping, tire slip, voltage sag and hot performance.",
+    "Both ends of compact motor speed tolerances paired low as a sensitivity, not a guaranteed joint statistical distribution.",
+    "Compact motor running references exceed rated-load torque; short-cycle thermal capability is not established."
+  ],
+  "compact_638284_50p8mm": [
+    {
+      "nominal": {
+        "differential_water_litres_sensitivity": 1,
+        "shaft_torque_Nm": 0.24908890999999997,
+        "estimated_motor_rpm": 532.4869565217391,
+        "steady_speed_equivalent_stroke_s": 13.694468746962185
+      },
+      "lower_catalog_speed_endpoint_sensitivity": {
+        "differential_water_litres_sensitivity": 1,
+        "shaft_torque_Nm": 0.24908890999999997,
+        "estimated_motor_rpm": 479.2173913043478,
+        "steady_speed_equivalent_stroke_s": 15.216739034457929
+      }
+    },
+    {
+      "nominal": {
+        "differential_water_litres_sensitivity": 1.2,
+        "shaft_torque_Nm": 0.298906692,
+        "estimated_motor_rpm": 516.584347826087,
+        "steady_speed_equivalent_stroke_s": 14.11604129110573
+      },
+      "lower_catalog_speed_endpoint_sensitivity": {
+        "differential_water_litres_sensitivity": 1.2,
+        "shaft_torque_Nm": 0.298906692,
+        "estimated_motor_rpm": 464.8608695652174,
+        "steady_speed_equivalent_stroke_s": 15.686684902242398
+      }
+    },
+    {
+      "nominal": {
+        "differential_water_litres_sensitivity": 1.5,
+        "shaft_torque_Nm": 0.373633365,
+        "estimated_motor_rpm": 492.73043478260865,
+        "steady_speed_equivalent_stroke_s": 14.799422705579847
+      },
+      "lower_catalog_speed_endpoint_sensitivity": {
+        "differential_water_litres_sensitivity": 1.5,
+        "shaft_torque_Nm": 0.373633365,
+        "estimated_motor_rpm": 443.32608695652175,
+        "steady_speed_equivalent_stroke_s": 16.4486733327902
+      }
+    }
+  ],
+  "compact_opening_start_torque_Nm": 0.74726673,
+  "compact_rated_load_torque_Nm": 0.22555294999999997,
+  "compact_catalog_min_stall_torque_Nm": 1.569064,
+  "compact_ambient_max_C": 60,
+  "compact_body_length_mm": 85.6,
+  "compact_gearbox_diameter_mm": 32,
+  "compact_motor_can_diameter_mm": 38,
+  "compact_shaft_diameter_mm": 6,
+  "compact_shaft_length_mm": 18,
+  "compact_catalog_price_USD": 39.99,
+  "saturn_5303_2402_0051_76p2mm": [
+    {
+      "differential_water_litres_sensitivity": 1,
+      "shaft_torque_Nm": 0.373633365,
+      "estimated_motor_rpm": 352.23667711598745,
+      "steady_speed_equivalent_stroke_s": 13.801564796257253,
+      "estimated_motor_current_A": 2.458526645768025
+    },
+    {
+      "differential_water_litres_sensitivity": 1.2,
+      "shaft_torque_Nm": 0.448360038,
+      "estimated_motor_rpm": 350.68401253918495,
+      "steady_speed_equivalent_stroke_s": 13.862671661689845,
+      "estimated_motor_current_A": 2.6902319749216304
+    },
+    {
+      "differential_water_litres_sensitivity": 1.5,
+      "shaft_torque_Nm": 0.5604500474999999,
+      "estimated_motor_rpm": 348.3550156739812,
+      "steady_speed_equivalent_stroke_s": 13.955353315148914,
+      "estimated_motor_current_A": 3.0377899686520378
+    },
+    {
+      "differential_water_litres_sensitivity": 2,
+      "shaft_torque_Nm": 0.74726673,
+      "estimated_motor_rpm": 344.4733542319749,
+      "steady_speed_equivalent_stroke_s": 14.112607733255544,
+      "estimated_motor_current_A": 3.61705329153605
+    },
+    {
+      "differential_water_litres_sensitivity": 3,
+      "shaft_torque_Nm": 1.1209000949999999,
+      "estimated_motor_rpm": 336.7100313479624,
+      "steady_speed_equivalent_stroke_s": 14.437993734171723,
+      "estimated_motor_current_A": 4.775579937304075
+    }
+  ],
+  "saturn_opening_start_torque_Nm": 1.120900095,
+  "saturn_rated_load_torque_Nm": 3.12832135,
+  "saturn_catalog_price_USD": 59.99,
+  "saturn_heat_status": "Performance characterized at 21 C; no 60 C ambient qualification found in cited sheet.",
+  "new_drivetrain_released": false,
+  "geometry_changed": false,
+  "archived_source_sha256": {
+    "638282_437rpm.pdf": "8d22c2015d49304c095f02d02b6c67eb60384eee13d351134cffea924c10ed21",
+    "638284_612rpm.pdf": "e8593b37ec7cca689d93959ea07a4ee0dcc7e9dbe3ad49830c1ec82b35839361"
+  }
+}

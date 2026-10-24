@@ -1,5 +1,9 @@
 # Faster drive requirements — updated 24 October 2026
 
+The latest [motor candidate screen](CANDIDATE_SCREEN.md) compares the compact
+612 RPM option against a larger-tire 24 V alternative using the water tests.
+It does not release a replacement motor or fabrication package.
+
 The user wants a complete stroke in **10–15 seconds** and now reports **49 full
 pulley rotations** from closed to the reported full-open/high-friction position.
 This supersedes the earlier15–20turn estimate. The user subsequently identified

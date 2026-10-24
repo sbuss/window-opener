@@ -1,5 +1,17 @@
 # Model milestones
 
+## Fast-motor catalog screen — 2026-10-24
+
+Archived the ServoCity 612 and 437 RPM HD specification sheets and screened
+speed, torque, temperature and interfaces against the water tests. The compact
+612 RPM candidate gives a nominal 13.69-second steady-speed reference, but its
+lower speed tolerance, rated torque, voltage losses and heat leave the complete
+10–15 second installation unqualified. A 24 V Saturn with a 3 in tire offers
+more torque reserve and requires geometry/electrical changes. Neither is a new
+buying release. Sources, reproducible calculations and limitations are saved in
+`research/fast-drive-2026-10-23/CANDIDATE_SCREEN.md`. Native CAD and manufacturing
+exports are unchanged. No new physical validation or measurements are claimed.
+
 ## Opening starting and running loads separated — 2026-10-24
 
 The user reports 3 L to start opening and just barely over 1 L to keep moving.
