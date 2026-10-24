@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-24",
+  "zip": "94131",
+  "status": "Quote research complete; McMaster freight intentionally unconfirmed at user request",
+  "orders_placed": false,
+  "design_changed": false,
+  "quotes": [
+    {
+      "vendor": "ServoCity",
+      "parts": 86.85,
+      "shipping": 11.99,
+      "service": "Flat Rate tracked insured3-5days",
+      "scope": "complete9linebasket",
+      "evidence": "servocity-quote.txt"
+    },
+    {
+      "vendor": "AndyMark",
+      "parts": 9.2,
+      "shipping": 9.52,
+      "service": "USPS Ground Advantage",
+      "scope": "completewheelandhub",
+      "evidence": "andymark-quote.txt"
+    },
+    {
+      "vendor": "BelMetric",
+      "parts": 8.56,
+      "shipping": 9.2,
+      "service": "USPS1stClassbyweight",
+      "scope": "complete12lines59pieces",
+      "evidence": "belmetric-quote.txt"
+    },
+    {
+      "vendor": "DigiKey direct",
+      "parts": 228.51,
+      "shipping": 42.45,
+      "service": "FedEx Ground: main shipment $8.49 plus two independent heat-shrink shipments at $16.98 each",
+      "scope": "20 direct lines, three shipments",
+      "evidence": "digikey-shipping-quote.txt"
+    },
+    {
+      "vendor": "Pololu via DigiKey",
+      "parts": 44.95,
+      "shipping": 9.95,
+      "service": "Standard",
+      "scope": "one 2991 driver",
+      "evidence": "digikey-shipping-quote.txt"
+    },
+    {
+      "vendor": "Winco via DigiKey",
+      "parts": 14.72,
+      "shipping": 16.9,
+      "service": "Standard",
+      "scope": "one hinge",
+      "evidence": "digikey-shipping-quote.txt"
+    }
+  ],
+  "unconfirmed_shipping": [
+    "McMaster-Carr",
+    "Custom metal fabrication (outside stock-parts quote scope)"
+  ],
+  "digikey_complete_merchandise": 288.18,
+  "digikey_tariff_estimate": 29.69,
+  "known_shipping_subtotal": 100.01,
+  "final_project_total": null,
+  "alternatives": [
+    {
+      "vendor": "Pololu direct",
+      "parts": 44.95,
+      "shipping": 6.45,
+      "service": "USPS Ground Advantage",
+      "savings_vs_marketplace": 3.5,
+      "evidence": "pololu-quote.txt",
+      "applied": false
+    }
+  ],
+  "known_shipping_with_direct_pololu_alternative": 96.51,
+  "current_stock_merchandise": 494.41,
+  "stock_plus_known_shipping_plus_tariff_before_tax_and_mcmaster_shipping": 624.11,
+  "digikey_checkout": {
+    "parts": 288.18,
+    "shipping": 69.3,
+    "tariff_estimate": 29.69,
+    "sales_tax_estimate": 27.42,
+    "total_estimate": 414.59,
+    "selected_main_service": "FedEx Ground $8.49",
+    "conditional_main_service": "USPS Ground Advantage $4.99 listed only for shipments under 15 oz; site warns it will change service and charges if overweight; not counted"
+  },
+  "mcmaster_quote_request_sent": false,
+  "mcmaster_user_decision": "Leave shipping unconfirmed"
+}

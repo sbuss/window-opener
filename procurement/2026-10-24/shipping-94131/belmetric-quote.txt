@@ -1,0 +1,425 @@
+- button "Consent Preferences":
+  - img "Revisit consent button"
+- paragraph:
+  - text: Free Domestic Shipping at
+  - strong: $99
+- banner:
+  - link "BelMetric":
+    - /url: https://belmetric.com/
+    - img "BelMetric"
+  - combobox:
+    - search:
+      - button "Submit":
+      - searchbox
+  - link "Order By SKU":
+    - /url: /quick-order
+  - navigation:
+    - list:
+      - link:
+        - /url: https://belmetric.com/account.php
+  - link "Cart":
+    - /url: https://belmetric.com/cart.php
+    - generic: "59"
+  - navigation:
+    - list:
+      - link:
+        - /url: /
+        - text: All Products
+      - link:
+        - /url: https://belmetric.com/bolts/
+        - text: Bolts
+      - link:
+        - /url: https://belmetric.com/nuts/
+        - text: Nuts
+      - link:
+        - /url: https://belmetric.com/washers/
+        - text: Washers
+      - link:
+        - /url: https://belmetric.com/allen-sockets/
+        - text: Allen Sockets
+      - link:
+        - /url: https://belmetric.com/torx-sockets/
+        - text: Torx Sockets
+      - link:
+        - /url: https://belmetric.com/studs-and-rods/
+        - text: Studs
+      - link:
+        - /url: https://belmetric.com/screws/
+        - text: Screws
+- img "Use code NAVYTOWEL to get a free shop towel with your order!"
+- heading [level=2]
+- main:
+  - list:
+    - link "Home":
+      - /url: https://belmetric.com/
+    - listitem: / Your Cart
+  - heading "Shopping Cart" [level=1]
+  - table:
+    - rowgroup:
+      - row "Item SKU Price Quantity Total":
+        - columnheader "Item"
+        - columnheader "SKU"
+        - columnheader "Price"
+        - columnheader "Quantity"
+        - columnheader "Total"
+    - rowgroup:
+      - 'row "M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw Thread Amount: Full Thread Length: 20mm Diameter + Thread: M3X0.5 Finish: Plain BSH3X20SS $0.11 8 $0.88"':
+        - cell "M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw":
+          - img "M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw"
+        - 'cell "M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw Thread Amount: Full Thread Length: 20mm Diameter + Thread: M3X0.5 Finish: Plain"':
+          - heading "M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw" [level=4]:
+            - link "M3X0.5 - A2 Stainless DIN 912 - Allen Socket Head Cap Screw":
+              - /url: https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/
+          - term: "Thread Amount:"
+          - definition: Full Thread
+          - term: "Length:"
+          - definition: 20mm
+          - term: "Diameter + Thread:"
+          - definition: M3X0.5
+          - term: "Finish:"
+          - definition: Plain
+        - cell "BSH3X20SS"
+        - cell "$0.11"
+        - cell "8":
+          - textbox "Quantity": <redacted>
+        - cell "$0.88":
+          - strong: $0.88
+          - link:
+            - /url: "#"
+      - 'row "Hex Nut - A2 Stainless DIN 934 Hex Nut - A2 Stainless DIN 934 Finish: Plain Diameter + Thread: M3X0.5 NR3SS $0.07 10 $0.70"':
+        - cell "Hex Nut - A2 Stainless DIN 934":
+          - img "Hex Nut - A2 Stainless DIN 934"
+        - 'cell "Hex Nut - A2 Stainless DIN 934 Finish: Plain Diameter + Thread: M3X0.5"':
+          - heading "Hex Nut - A2 Stainless DIN 934" [level=4]:
+            - link "Hex Nut - A2 Stainless DIN 934":
+              - /url: https://belmetric.com/hex-nut-a2-stainless-din-934/
+          - term: "Finish:"
+          - definition: Plain
+          - term: "Diameter + Thread:"
+          - definition: M3X0.5
+        - cell "NR3SS"
+        - cell "$0.07"
+        - cell "10":
+          - textbox "Quantity": <redacted>
+        - cell "$0.70":
+          - strong: $0.70
+          - link:
+            - /url: "#"
+      - 'row "Flat Washer - A2 Stainless DIN 125A Flat Washer - A2 Stainless DIN 125A For Screw/Bolt Size: M3 Outer Diameter: 7mm Finish: Plain WF3SS $0.07 8 $0.56"':
+        - cell "Flat Washer - A2 Stainless DIN 125A":
+          - img "Flat Washer - A2 Stainless DIN 125A"
+        - 'cell "Flat Washer - A2 Stainless DIN 125A For Screw/Bolt Size: M3 Outer Diameter: 7mm Finish: Plain"':
+          - heading "Flat Washer - A2 Stainless DIN 125A" [level=4]:
+            - link "Flat Washer - A2 Stainless DIN 125A":
+              - /url: https://belmetric.com/flat-washer-a2-stainless-din-125a/
+          - term: "For Screw/Bolt Size:"
+          - definition: M3
+          - term: "Outer Diameter:"
+          - definition: 7mm
+          - term: "Finish:"
+          - definition: Plain
+        - cell "WF3SS"
+        - cell "$0.07"
+        - cell "8":
+          - textbox "Quantity": <redacted>
+        - cell "$0.56":
+          - strong: $0.56
+          - link:
+            - /url: "#"
+      - 'row "M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642 M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642 Thread Amount: Full Thread Overall Length: 70mm Diameter + Thread: M5X0.8 Finish: Plain SF5X70SS $0.92 1 $0.92"':
+        - cell "M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642":
+          - img "M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642"
+        - 'cell "M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642 Thread Amount: Full Thread Overall Length: 70mm Diameter + Thread: M5X0.8 Finish: Plain"':
+          - heading "M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642" [level=4]:
+            - link "M5X0.8 Flat Head Cap Screw - A2 Stainless ISO 10642":
+              - /url: https://belmetric.com/m5x0-8-flat-head-cap-screw-a2-stainless-iso-10642/
+          - term: "Thread Amount:"
+          - definition: Full Thread
+          - term: "Overall Length:"
+          - definition: 70mm
+          - term: "Diameter + Thread:"
+          - definition: M5X0.8
+          - term: "Finish:"
+          - definition: Plain
+        - cell "SF5X70SS"
+        - cell "$0.92"
+        - cell "1":
+          - textbox "Quantity": <redacted>
+        - cell "$0.92":
+          - strong: $0.92
+          - link:
+            - /url: "#"
+      - 'row "Finish Washer Stainless Finish Washer Stainless For Screw/Bolt Size: M4 Outer Diameter: 11mm Finish: Plain WFNSH4SS $0.32 4 $1.28"':
+        - cell "Finish Washer Stainless":
+          - img "Finish Washer Stainless"
+        - 'cell "Finish Washer Stainless For Screw/Bolt Size: M4 Outer Diameter: 11mm Finish: Plain"':
+          - heading "Finish Washer Stainless" [level=4]:
+            - link "Finish Washer Stainless":
+              - /url: https://belmetric.com/finish-washer-stainless/
+          - term: "For Screw/Bolt Size:"
+          - definition: M4
+          - term: "Outer Diameter:"
+          - definition: 11mm
+          - term: "Finish:"
+          - definition: Plain
+        - cell "WFNSH4SS"
+        - cell "$0.32"
+        - cell "4":
+          - textbox "Quantity": <redacted>
+        - cell "$1.28":
+          - strong: $1.28
+          - link:
+            - /url: "#"
+      - 'row "Finish Washer Stainless Finish Washer Stainless For Screw/Bolt Size: M5 Outer Diameter: 14mm Finish: Plain WFNSH5SS $0.42 1 $0.42"':
+        - cell "Finish Washer Stainless":
+          - img "Finish Washer Stainless"
+        - 'cell "Finish Washer Stainless For Screw/Bolt Size: M5 Outer Diameter: 14mm Finish: Plain"':
+          - heading "Finish Washer Stainless" [level=4]:
+            - link "Finish Washer Stainless":
+              - /url: https://belmetric.com/finish-washer-stainless/
+          - term: "For Screw/Bolt Size:"
+          - definition: M5
+          - term: "Outer Diameter:"
+          - definition: 14mm
+          - term: "Finish:"
+          - definition: Plain
+        - cell "WFNSH5SS"
+        - cell "$0.42"
+        - cell "1":
+          - textbox "Quantity": <redacted>
+        - cell "$0.42":
+          - strong: $0.42
+          - link:
+            - /url: "#"
+      - 'row "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642 M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642 Thread Amount: Full Thread Overall Length: 12mm Diameter + Thread: M4X0.7 Finish: Plain SF4X12SS $0.14 6 $0.84"':
+        - cell "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642":
+          - img "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642"
+        - 'cell "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642 Thread Amount: Full Thread Overall Length: 12mm Diameter + Thread: M4X0.7 Finish: Plain"':
+          - heading "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642" [level=4]:
+            - link "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642":
+              - /url: https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/
+          - term: "Thread Amount:"
+          - definition: Full Thread
+          - term: "Overall Length:"
+          - definition: 12mm
+          - term: "Diameter + Thread:"
+          - definition: M4X0.7
+          - term: "Finish:"
+          - definition: Plain
+        - cell "SF4X12SS"
+        - cell "$0.14"
+        - cell "6":
+          - textbox "Quantity": <redacted>
+        - cell "$0.84":
+          - strong: $0.84
+          - link:
+            - /url: "#"
+      - 'row "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642 M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642 Thread Amount: Full Thread Overall Length: 20mm Diameter + Thread: M4X0.7 Finish: Plain SF4X20SS $0.18 6 $1.08"':
+        - cell "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642":
+          - img "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642"
+        - 'cell "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642 Thread Amount: Full Thread Overall Length: 20mm Diameter + Thread: M4X0.7 Finish: Plain"':
+          - heading "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642" [level=4]:
+            - link "M4X0.7 Flat Head Cap Screw - A2 Stainless ISO 10642":
+              - /url: https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/
+          - term: "Thread Amount:"
+          - definition: Full Thread
+          - term: "Overall Length:"
+          - definition: 20mm
+          - term: "Diameter + Thread:"
+          - definition: M4X0.7
+          - term: "Finish:"
+          - definition: Plain
+        - cell "SF4X20SS"
+        - cell "$0.18"
+        - cell "6":
+          - textbox "Quantity": <redacted>
+        - cell "$1.08":
+          - strong: $1.08
+          - link:
+            - /url: "#"
+      - 'row "Flat Washer - A2 Stainless DIN 125A Flat Washer - A2 Stainless DIN 125A For Screw/Bolt Size: M4 Outer Diameter: 9mm Finish: Plain WF4SS $0.07 4 $0.28"':
+        - cell "Flat Washer - A2 Stainless DIN 125A":
+          - img "Flat Washer - A2 Stainless DIN 125A"
+        - 'cell "Flat Washer - A2 Stainless DIN 125A For Screw/Bolt Size: M4 Outer Diameter: 9mm Finish: Plain"':
+          - heading "Flat Washer - A2 Stainless DIN 125A" [level=4]:
+            - link "Flat Washer - A2 Stainless DIN 125A":
+              - /url: https://belmetric.com/flat-washer-a2-stainless-din-125a/
+          - term: "For Screw/Bolt Size:"
+          - definition: M4
+          - term: "Outer Diameter:"
+          - definition: 9mm
+          - term: "Finish:"
+          - definition: Plain
+        - cell "WF4SS"
+        - cell "$0.07"
+        - cell "4":
+          - textbox "Quantity": <redacted>
+        - cell "$0.28":
+          - strong: $0.28
+          - link:
+            - /url: "#"
+      - 'row "Hex Nut - A2 Stainless DIN 934 Hex Nut - A2 Stainless DIN 934 Finish: Plain Diameter + Thread: M4X0.7 NR4SS $0.10 6 $0.60"':
+        - cell "Hex Nut - A2 Stainless DIN 934":
+          - img "Hex Nut - A2 Stainless DIN 934"
+        - 'cell "Hex Nut - A2 Stainless DIN 934 Finish: Plain Diameter + Thread: M4X0.7"':
+          - heading "Hex Nut - A2 Stainless DIN 934" [level=4]:
+            - link "Hex Nut - A2 Stainless DIN 934":
+              - /url: https://belmetric.com/hex-nut-a2-stainless-din-934/
+          - term: "Finish:"
+          - definition: Plain
+          - term: "Diameter + Thread:"
+          - definition: M4X0.7
+        - cell "NR4SS"
+        - cell "$0.10"
+        - cell "6":
+          - textbox "Quantity": <redacted>
+        - cell "$0.60":
+          - strong: $0.60
+          - link:
+            - /url: "#"
+      - 'row "Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980 Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980 Finish: Plain Diameter + Thread: M5X0.8 AML5SS $0.32 2 $0.64"':
+        - cell "Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980":
+          - img "Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980"
+        - 'cell "Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980 Finish: Plain Diameter + Thread: M5X0.8"':
+          - heading "Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980" [level=4]:
+            - link "Hex Lock Nut 3-Punch All Metal - A2 Stainless DIN 980":
+              - /url: https://belmetric.com/hex-lock-nut-3-punch-all-metal-a2-stainless-din-980/
+          - term: "Finish:"
+          - definition: Plain
+          - term: "Diameter + Thread:"
+          - definition: M5X0.8
+        - cell "AML5SS"
+        - cell "$0.32"
+        - cell "2":
+          - textbox "Quantity": <redacted>
+        - cell "$0.64":
+          - strong: $0.64
+          - link:
+            - /url: "#"
+      - 'row "Fender Washer - A2 Stainless DIN 9021 Fender Washer - A2 Stainless DIN 9021 For Screw/Bolt Size: M5 Outer Diameter: 15mm Finish: Plain WFE5X15SS $0.12 3 $0.36"':
+        - cell "Fender Washer - A2 Stainless DIN 9021":
+          - img "Fender Washer - A2 Stainless DIN 9021"
+        - 'cell "Fender Washer - A2 Stainless DIN 9021 For Screw/Bolt Size: M5 Outer Diameter: 15mm Finish: Plain"':
+          - heading "Fender Washer - A2 Stainless DIN 9021" [level=4]:
+            - link "Fender Washer - A2 Stainless DIN 9021":
+              - /url: https://belmetric.com/fender-washer-a2-stainless-din-9021/
+          - term: "For Screw/Bolt Size:"
+          - definition: M5
+          - term: "Outer Diameter:"
+          - definition: 15mm
+          - term: "Finish:"
+          - definition: Plain
+        - cell "WFE5X15SS"
+        - cell "$0.12"
+        - cell "3":
+          - textbox "Quantity": <redacted>
+        - cell "$0.36":
+          - strong: $0.36
+          - link:
+            - /url: "#"
+  - list:
+    - strong: "Total Items:"
+    - generic: "59"
+    - strong: "Subtotal:"
+    - generic: $8.56
+    - strong: "Shipping:"
+    - link "$9.20":
+      - /url: "#"
+    - term:
+      - generic: Country
+    - definition:
+      - combobox "Country":
+    - term:
+      - generic: State/province
+    - definition:
+      - combobox "State/province":
+    - term:
+      - generic: Suburb/city
+    - definition:
+      - textbox "Suburb/city": San Francisco
+    - term:
+      - generic: Zip/postcode
+    - definition:
+      - textbox "Zip/postcode": "94131"
+    - button "Estimate Shipping"
+    - strong: "Tax:"
+    - generic: $0.72
+    - strong: "Promo Code:"
+    - button "Add Code"
+    - strong: "Gift Certificate:"
+    - button "Add Code"
+    - strong: "Grand total:"
+    - generic: $18.48
+  - link "Checkout":
+    - /url: https://belmetric.com/checkout
+  - paragraph: "-- or use --"
+    - generic "Payment Button":
+      - link "PayPal"
+  - generic "Venmo"
+  - link "Sign in to Add Cart to List":
+    - /url: https://belmetric.com/login.php
+- contentinfo:
+  - article:
+    - heading "Contact Us" [level=5]
+    - list:
+      - text: P
+      - link "+1-978-649-6201":
+        - /url: tel:19786496201
+      - text: E
+      - link "sales@belmetric.com":
+        - /url: mailto:sales@belmetric.com
+  - article:
+    - heading "About Belmetric" [level=5]
+    - list:
+      - link "50th Anniversary":
+        - /url: https://belmetric.com/50th-anniversary/
+      - link "FAQ":
+        - /url: https://belmetric.com/f-a-q/
+      - link "Downloads":
+        - /url: https://belmetric.com/downloads/
+      - link "Line Card":
+        - /url: https://belmetric.com/line-card/
+      - link "Terms + Policies":
+        - /url: https://belmetric.com/terms-policies/
+      - link "Gift Certificates":
+        - /url: /giftcertificates.php
+      - link "Blog":
+        - /url: https://belmetric.com/blog/
+  - article:
+    - heading "Shop" [level=5]
+    - list:
+      - link "My Account":
+        - /url: https://belmetric.com/account.php?action=account_details
+      - link "Shopping Cart":
+        - /url: https://belmetric.com/cart.php
+      - link "Quick Order":
+        - /url: /quick-order/
+      - link "Return Portal":
+        - /url: https://belmetric.clickpost.ai/en/returns
+      - link "Track Your Order":
+        - /url: https://belmetric.clickpost.ai/en
+  - article:
+    - heading "Follow Us" [level=5]
+    - list:
+      - link "instagram [Opens in a new window]":
+        - /url: https://www.instagram.com/belmetric/
+      - link "youtube [Opens in a new window]":
+        - /url: https://www.youtube.com/channel/UCc9aZG1vaOiZiCHjtlPIu6g
+      - link "facebook [Opens in a new window]":
+        - /url: https://www.facebook.com/BelMetric
+      - link "linkedin [Opens in a new window]":
+        - /url: https://www.linkedin.com/company/belmetric/
+      - link "TikTok [Opens in a new window]":
+        - /url: https://www.tiktok.com/@belmetric.com?lang=en
+      - link "Google Play Store [Opens in a new window]":
+        - /url: https://play.google.com/store/apps/details?id=com.BelMetric.android
+      - link "Apple App Store [Opens in a new window]":
+        - /url: https://apps.apple.com/us/app/belmetric/id6747654332
+  - list:
+    - listitem: © 2026 BelMetric
+    - link "Terms & Conditions":
+      - /url: /terms-conditions/
+    - link "Privacy Policy":
+      - /url: /privacy-policy/
+- button "Get our app!"
+- generic: ×

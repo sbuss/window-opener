@@ -1,0 +1,287 @@
+Browser tab: 892381337, Title: "ServoCity® - Shopping Cart", URL: "https://www.servocity.com/cart.php?suggest=f664f4b4-c3cd-4fce-9e8f-6ed3623e102e".
+0 AXWebArea ServoCity® - Shopping Cart, URL: servocity.com/cart.php?suggest=f664f4b4-c3cd-4fce-9e8f-6ed3623e102e
+	1 container
+		2 container
+			3 button Description: Menu, ID: hamburger-small
+			4 content list
+				5 link Description: SUPPORT, Value: servocity.com/support/
+				6 link Description: FTC, Value: servocity.com/ftc/
+				7 link Description: EDUCATION, Value: servocity.com/education/
+				8 container
+					9 combo box (collapsed, settable) Description: Search through site content, ID: search_query, Secondary Actions: Expand
+					10 button Description: Search, ID: search_submit
+						11 image searchIcon
+			12 content list
+				13 link Description: SIGN IN, Value: servocity.com/login.php
+				14 link Description: CART 10, Value: servocity.com/cart.php
+			15 link Description: ServoCity, Help: ServoCity Home, Value: servocity.com/
+			16 content list
+				17 link Description: STRUCTURE, Value: servocity.com/structure/
+				18 link Description: MOTION, Value: servocity.com/motion/
+				19 link Description: ELECTRONICS, Value: servocity.com/electronics
+				20 link Description: KITS, Value: servocity.com/kits/
+				21 link Description: HARDWARE, Value: servocity.com/hardware/
+				22 link Description: MERCH, Value: servocity.com/merch/
+			23 container
+				24 content list
+					25 container
+						26 link Description: Your Cart, Value: servocity.com/cart.php
+				27 heading Your Cart (10 items), Value: 1
+					28 text Your Cart (10 items)
+				29 table
+					30 row
+						31 cell
+							32 text Item
+						33 cell
+							34 text Price
+						35 cell
+							36 text Quantity
+						37 cell
+							38 text Total
+					39 row
+						40 cell
+							41 image 437 RPM HD Premium Planetary Gear Motor
+						42 cell
+							43 heading 437 RPM HD Premium Planetary Gear Motor, Value: 4
+								44 link Description: 437 RPM HD Premium Planetary Gear Motor, Value: servocity.com/437-rpm-hd-premium-planetary-gear-motor/
+							45 text SKU: 638282
+						46 cell
+							47 text $39.99
+						48 cell
+							49 container
+								50 button Decrease Quantity of 437 RPM HD Premium Planetary Gear Motor
+								51 text field (settable) Description: 437 RPM HD Premium Planetary Gear Motor, Value: <redacted>
+								52 button Increase Quantity of 437 RPM HD Premium Planetary Gear Motor
+						53 cell
+							54 text $39.99
+							55 button Remove 437 RPM HD Premium Planetary Gear Motor from cart
+					56 row
+						57 cell
+							58 image Dual-Bearing Pillow Block (6mm Bore)
+						59 cell
+							60 heading Dual-Bearing Pillow Block (6mm Bore), Value: 4
+								61 link Description: Dual-Bearing Pillow Block (6mm Bore), Value: servocity.com/dual-bearing-pillow-block-6mm-bore-/
+							62 text SKU: 1614-0016-0006
+						63 cell
+							64 text $9.99
+						65 cell
+							66 container
+								67 button Decrease Quantity of Dual-Bearing Pillow Block (6mm Bore)
+								68 text field (settable) Description: Dual-Bearing Pillow Block (6mm Bore), Value: <redacted>
+								69 button Increase Quantity of Dual-Bearing Pillow Block (6mm Bore)
+						70 cell
+							71 text $9.99
+							72 button Remove Dual-Bearing Pillow Block (6mm Bore) from cart
+					73 row
+						74 cell
+							75 image 6mm to 6mm Flexible Clamping Shaft Coupler
+						76 cell
+							77 heading 6mm to 6mm Flexible Clamping Shaft Coupler, Value: 4
+								78 link Description: 6mm to 6mm Flexible Clamping Shaft Coupler, Value: servocity.com/6mm-to-6mm-flexible-clamping-shaft-coupler/
+							79 text SKU: 4002-0006-0006
+						80 cell
+							81 text $6.99
+						82 cell
+							83 container
+								84 button Decrease Quantity of 6mm to 6mm Flexible Clamping Shaft Coupler
+								85 text field (settable) Description: 6mm to 6mm Flexible Clamping Shaft Coupler, Value: <redacted>
+								86 button Increase Quantity of 6mm to 6mm Flexible Clamping Shaft Coupler
+						87 cell
+							88 text $6.99
+							89 button Remove 6mm to 6mm Flexible Clamping Shaft Coupler from cart
+					90 row
+						91 cell
+							92 image 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore)
+						93 cell
+							94 heading 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore), Value: 4
+								95 link Description: 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore), Value: servocity.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/
+							96 text SKU: 1400-0032-0032
+						97 cell
+							98 text $8.99
+						99 cell
+							100 container
+								101 button Decrease Quantity of 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore)
+								102 text field (settable) Description: 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore), Value: <redacted>
+								103 button Increase Quantity of 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore)
+						104 cell
+							105 text $17.98
+							106 button Remove 1400 Series 1-Side, 2-Post Clamping Mount (32mm Bore) from cart
+					107 row
+						108 cell
+							109 image 6mm D-Shaft (Stainless Steel, 60mm Length)
+						110 cell
+							111 heading 6mm D-Shaft (Stainless Steel, 60mm Length), Value: 4
+								112 link Description: 6mm D-Shaft (Stainless Steel, 60mm Length), Value: servocity.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/
+							113 text SKU: 2101-0006-0060
+						114 cell
+							115 text $3.39
+						116 cell
+							117 container
+								118 button Decrease Quantity of 6mm D-Shaft (Stainless Steel, 60mm Length)
+								119 text field (settable) Description: 6mm D-Shaft (Stainless Steel, 60mm Length), Value: <redacted>
+								120 button Increase Quantity of 6mm D-Shaft (Stainless Steel, 60mm Length)
+						121 cell
+							122 text $3.39
+							123 button Remove 6mm D-Shaft (Stainless Steel, 60mm Length) from cart
+					124 row
+						125 cell
+							126 image 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack
+						127 cell
+							128 heading 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack, Value: 4
+								129 link Description: 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack, Value: servocity.com/1521-series-6mm-id-spacer-8mm-od-2mm-length-4-pack/
+							130 text SKU: 1521-0008-0020
+						131 cell
+							132 text $2.29
+						133 cell
+							134 container
+								135 button Decrease Quantity of 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack
+								136 text field (settable) Description: 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack, Value: <redacted>
+								137 button Increase Quantity of 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack
+						138 cell
+							139 text $2.29
+							140 button Remove 1521 Series 6mm ID Spacer (8mm OD, 2mm Length) - 4 Pack from cart
+					141 row
+						142 cell
+							143 image 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack
+						144 cell
+							145 heading 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack, Value: 4
+								146 link Description: 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack, Value: servocity.com/1521-series-6mm-id-spacer-8mm-od-4mm-length-4-pack/
+							147 text SKU: 1521-0008-0040
+						148 cell
+							149 text $2.49
+						150 cell
+							151 container
+								152 button Decrease Quantity of 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack
+								153 text field (settable) Description: 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack, Value: <redacted>
+								154 button Increase Quantity of 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack
+						155 cell
+							156 text $2.49
+							157 button Remove 1521 Series 6mm ID Spacer (8mm OD, 4mm Length) - 4 Pack from cart
+					158 row
+						159 cell
+							160 image 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack
+						161 cell
+							162 heading 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack, Value: 4
+								163 link Description: 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack, Value: servocity.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/
+							164 text SKU: 1502-0006-0030
+						165 cell
+							166 text $1.79
+						167 cell
+							168 container
+								169 button Decrease Quantity of 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack
+								170 text field (settable) Description: 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack, Value: <redacted>
+								171 button Increase Quantity of 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack
+						172 cell
+							173 text $1.79
+							174 button Remove 1502 Series 4mm ID Spacer (6mm OD, 3mm Length) - 4 Pack from cart
+					175 row
+						176 cell
+							177 image 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack
+						178 cell
+							179 heading 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack, Value: 4
+								180 link Description: 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack, Value: servocity.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/
+							181 text SKU: 1502-0006-0050
+						182 cell
+							183 text $1.94
+						184 cell
+							185 container
+								186 button Decrease Quantity of 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack
+								187 text field (settable) Description: 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack, Value: <redacted>
+								188 button Increase Quantity of 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack
+						189 cell
+							190 text $1.94
+							191 button Remove 1502 Series 4mm ID Spacer (6mm OD, 5mm Length) - 4 Pack from cart
+				192 content list
+					193 container
+						194 text Subtotal:
+						195 text $86.85
+					196 container
+						197 text Shipping:
+						198 link Description: $11.99, Value: servocity.com/cart.php?suggest=f664f4b4-c3cd-4fce-9e8f-6ed3623e102e#
+					199 container
+						200 text Tax:
+						201 text $7.49
+						202 link Description: Tax Exemption Information, Value: servocity.com/tax-exemption/
+					203 container
+						204 text Coupon Code:
+						205 button (collapsed) Description: Add Coupon, Secondary Actions: Expand
+					206 container
+						207 text Gift Certificate:
+						208 button (collapsed) Description: Add Certificate, Secondary Actions: Expand
+					209 container
+						210 text Grand total:
+						211 text $106.33
+				212 link Description: Check out, Help: Click here to proceed to checkout, Value: servocity.com/checkout
+				213 button Empty Cart, ID: emptyCartBtn
+				214 text -- or use --
+				215 container zoid-paypal-buttons-uid_28347d9230_mji6mze6nda
+					216 container Description: PayPal-paypal, ID: jsx-iframe-7d3bb97495
+						217 AXWebArea …
+							218 container Description: Payment Button, ID: buttons-container
+								219 link PayPal
+			220 container
+				221 container
+					222 text INFORMATION
+					223 content list
+						224 link Description: Support, Value: servocity.com/support/
+						225 link Description: Tech Resources, Value: servocity.com/tech-support/
+						226 link Description: FTC, Value: servocity.com/ftc/
+						227 link Description: Education, Value: servocity.com/education/
+						228 link Description: About Us, Value: servocity.com/about-us
+						229 link Description: Brands, Value: servocity.com/brands
+						230 link Description: Distributors, Value: servocity.com/distributors/
+					231 text QUICK LINKS
+					232 content list
+						233 link Description: Join Our Team, Value: servocity.com/join-our-team/
+						234 link Description: Product Insights PDF, Value: servocity.com/product-insights/
+						235 link Description: Bulk Order, Value: servocity.com/bulk-order
+						236 link Description: Gift Certificates, Value: servocity.com/giftcertificates.php
+						237 link Description: Newsletter Signup, Value: servocity.com/newsletter-signup
+						238 link Description: Show Us Your Project!, Value: servocity.com/show-us-your-project
+						239 link Description: Tax Exemption Information, Value: servocity.com/tax-exemption/
+				240 container
+					241 text CATEGORIES
+					242 content list
+						243 link Description: STRUCTURE, Value: servocity.com/structure/
+						244 link Description: MOTION, Value: servocity.com/motion/
+						245 link Description: ELECTRONICS, Value: servocity.com/electronics
+						246 link Description: KITS, Value: servocity.com/kits/
+						247 link Description: HARDWARE, Value: servocity.com/hardware/
+						248 link Description: MERCH, Value: servocity.com/merch/
+				249 container
+					250 text CONNECT WITH US
+					251 link Description: support@servocity.com, Help: Contact Us, Value: mailto:support@servocity.com
+					252 link Description: Call us at (620) 221.0123, Value: tel:+1(620)%20221.0123
+					253 content list
+						254 link Description: YouTube, Help: Watch Us On YouTube, Value: youtube.com/user/ServoCity
+						255 link Description: Twitter, Help: Follow Us On Twitter, Value: x.com/servocity
+						256 link Description: Facebook, Help: Follow Us On Facebook, Value: facebook.com/ServoCity/
+						257 link Description: Pinterest, Help: Check Us Out On Pinterest, Value: pinterest.com/servocity/
+						258 link Description: Instagram, Help: Follow Us On Instagram, Value: instagram.com/servocity/
+						259 link Description: Blog, Help: Check out our latests Blog Posts, Value: servocity.com/blog/
+				260 container
+					261 text Subscribe to our newsletter to...
+					262 link Description: GET A $5 OFF DISCOUNT CODE, Value: servocity.com/newsletter-signup
+					263 content list
+						264 heading ACCEPTED PAYMENT METHODS:, Value: 6
+							265 text ACCEPTED PAYMENT METHODS:
+						266 image Bank Transfer Payments
+						267 image School Purchase Orders
+						268 image Check
+						269 image American Express
+						270 image Discover Card
+						271 image Mastercard
+						272 image PayPal
+						273 image Visa
+						274 image JCB
+				275 text © 2026 Base 10 Assets, LLC |
+				276 link Description: Sitemap, Value: servocity.com/sitemap.php
+				277 text  |
+				278 link Description: Privacy Policy, Value: servocity.com/privacy-policy/
+				279 text  |
+				280 link Description: Return & Refund Policy, Value: servocity.com/returns/
+		281 container
+			282 text This website uses cookies to ensure you get the best experience on our website
+			283 button Accept Cookies
+
+The focused UI element is 0 AXWebArea ServoCity® - Shopping Cart, URL: servocity.com/cart.php?suggest=f664f4b4-c3cd-4fce-9e8f-6ed3623e102e

@@ -1,0 +1,13 @@
+McMaster complete 8-line basket; supplied delivery address entered. No payment data entered, terms left unchecked, no order submitted.
+        - row "Merchandise $101.62":
+          - cell "Merchandise"
+    - generic: Applicable shipping and tax will be added.
+    - radio "Select Credit Card" [checked]
+    - generic: Please enter a name
+    - generic: Please enter a valid Visa, Mastercard, or American Express card number.
+    - generic: Please enter a valid month.
+    - generic: Please enter a valid year.
+    - checkbox "I agree to the Terms and Conditions"
+    - text: I agree to the
+    - button "REVIEW ORDER" [active]:
+      - generic: REVIEW ORDER
