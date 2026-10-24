@@ -50,6 +50,21 @@ integration audit must precede any substitution or new fabrication release.
 
 ## Approximate force test with the loose rope
 
+**Opening readings, 24 October:** the user reports 3 L to start opening,then just
+barely over 1 L to keep it moving. Continuing the same added-water interpretation
+gives approximately **6.61lbf/29.42N starting pull** and **slightly over
+2.20lbf/9.81N running pull**. Opening from closed is inferred from the preceding
+request. Starting torque at the current tire is **0.747N·m**; the running-torque
+reference is **0.249N·m**, with actual reported demand slightly above that.
+The 1 L value is not an exact measurement or a measured upper bound. No full-stroke
+running maximum has been established, and closing running load remains unknown.
+
+These readings supersede treating the 10 lbf sensitivity as ordinary continuous
+demand. A candidate needs sufficient starting torque at low/zero speed and must
+reach the target RPM at running torque; it does not have to produce the starting
+torque at full running speed unless the mechanism actually demands it there.
+The higher metal-contact release reading remains outside normal clear travel.
+
 **Clear-travel reading, 24 October:** with metal contact eliminated, the user
 reports movement starting near open at **2.7 L**. Taking this as extra water
 under the preceding 1 L-per-bucket protocol gives approximately **5.95 lbf /
@@ -75,12 +90,13 @@ clear-travel breakaway or running resistance. Preserve it as a contact-release
 or recovery observation, but do not size a motor to push farther into contact.
 The opening limit must operate before contact, accounting for stopping overrun.
 
-This is one **breakaway** reading,not a measured running force or a complete load
+This is one **breakaway** reading, not a measured running force or a complete load
 envelope. Breakaway occurs at zero speed; do not label this reading alone as
-proof of a continuous shaft-power requirement. The10lbf full-stroke calculation
-remains a conservative provisional sensitivity case. The later clear-travel
+proof of a continuous shaft-power requirement. The 10 lbf full-stroke calculation
+remains a conservative provisional sensitivity case only. The later clear-travel
 reading above supersedes the contact-release reading for the near-open operating
-load. Other positions/direction and sustained-motion force are still pending. Cord grip from the1L baseline
+load. Opening sustained-motion demand is recorded above; closing sustained load
+and other-position maxima remain pending. Cord grip from the 1 L baseline
 does not measure the rubber drive tire's friction coefficient.
 
 Attach equal known weights to the two rope legs, leaving only an inch or two

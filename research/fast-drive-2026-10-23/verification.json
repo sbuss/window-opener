@@ -26,16 +26,18 @@
       15,
       20
     ],
-    "turning_force_measurement_pending": "Opening breakaway near closed/open, closing breakaway near closed, and sustained-motion readings remain pending. Clear-travel closing near open is reported as2.7L,interpreted as extra water.",
+    "turning_force_measurement_pending": "Closing sustained-motion and other-position maxima are not measured. Exact just-over1L running volume,usable endpoint and stopping overrun remain approximate/unverified.",
     "pulley_diameter_mm": 126,
     "drive_wheel_diameter_mm": 50.8,
     "force_measurement_record": "force_measurements.json",
     "force_envelope_complete": false,
-    "force_measurement_scope": "One clear-travel closing breakaway reading near open, about5.95lbf on the stated same-procedure interpretation; separate8.82lbf contact-release reading retained. Running force and full force envelope remain pending.",
+    "force_measurement_scope": "Clear-travel opening breakaway3L(~6.61lbf),closing near-open breakaway2.7L(~5.95lbf),opening running slightly above1L(~2.20lbf reference). All use the stated continuing added-water interpretation. Separate4L contact-release test excluded from normal operation.",
     "normal_operating_force_measured": true,
-    "design_load_basis": "10lbf is retained only as a provisional sensitivity case. Do not require that force throughout the stroke based on the end-contact release reading.",
+    "design_load_basis": "Use separate measured starting/running loads. The10lbf full-stroke case is an optional conservative sensitivity only,not the inferred normal load. Do not substitute the4L end-contact release for normal starting load.",
     "open_limit_requirement": "Trigger before metal contact and stop within the remaining clearance at the final drive speed; trigger position and stopping overrun require validation. Do not use motor stall against the metal contact as the endpoint.",
-    "normal_force_basis_status": "Approximate 2.7L added-water difference inferred from continuing the preceding bucket protocol; about5.95lbf clear-travel closing breakaway."
+    "normal_force_basis_status": "Three approximate clear-travel measurements,interpreted as extra water under the established bucket protocol. Just-over1L running value is not an exact upper bound.",
+    "running_force_measured": true,
+    "full_stroke_running_force_verified": false
   },
   "independent_speed_and_power_cases": 2,
   "source_native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",

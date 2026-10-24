@@ -11,6 +11,7 @@ torque=force*p['drive_wheel_diameter_mm']/2000
 times=p['desired_stroke_seconds']
 measurements=json.loads((R/'force_measurements.json').read_text())['measurements']
 clear=[m for m in measurements if m['measurement_classification']=='clear_travel_breakaway']
+running=[m for m in measurements if m['measurement_classification']=='clear_travel_running']
 cases=[]
 for seconds in sorted(times,reverse=True):
     rpm=turns*60/seconds/ratio
@@ -26,6 +27,10 @@ out=dict(updated=p['updated'],pulley_turns=turns,endpoint_status=p['opening_endp
     clear_travel_breakaway=[dict(id=m['id'],force_N=m['accepted_net_turning_force_N'],
         force_lbf=m['accepted_net_turning_force_lbf'],motor_start_torque_Nm=m['motor_start_torque_Nm_at_current_tire'],
         running_force_measured=False,volume_basis=m['differential_volume_basis']) for m in clear],
+    clear_travel_running=[dict(id=m['id'],force_N_reference=m['reference_net_turning_force_N'],
+        force_lbf_reference=m['reference_net_turning_force_lbf'],motor_running_torque_Nm_reference=m['reference_motor_running_torque_Nm'],
+        relation=m['force_relation_to_reference'],reference_is_measured_upper_bound=False,
+        full_stroke_verified=m['full_stroke_running_force_verified'],volume_basis=m['differential_volume_basis']) for m in running],
     power_case_interpretation=p['design_load_basis'],
     temperature_estimated_peak_F=p['temperature_estimated_peak_F'],
     cases=cases,shaft_work_J_at_provisional_10lbf=torque*2*math.pi*turns/ratio,

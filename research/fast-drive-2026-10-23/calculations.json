@@ -9,7 +9,7 @@
   "force_measurement_available": true,
   "force_envelope_complete": false,
   "normal_operating_force_confirmed": true,
-  "normal_force_basis_status": "Approximate 2.7L added-water difference inferred from continuing the preceding bucket protocol; about5.95lbf clear-travel closing breakaway.",
+  "normal_force_basis_status": "Three approximate clear-travel measurements,interpreted as extra water under the established bucket protocol. Just-over1L running value is not an exact upper bound.",
   "clear_travel_breakaway": [
     {
       "id": "closing_breakaway_near_open_clear_02",
@@ -18,9 +18,29 @@
       "motor_start_torque_Nm": 0.672540057,
       "running_force_measured": false,
       "volume_basis": "Interpreted as added water, continuing the immediately preceding 1L-per-bucket protocol. Assumption stated to user; explicit added-versus-total wording not repeated in this message."
+    },
+    {
+      "id": "opening_breakaway_near_closed_clear_03",
+      "force_N": 29.41995,
+      "force_lbf": 6.613867865546328,
+      "motor_start_torque_Nm": 0.74726673,
+      "running_force_measured": false,
+      "volume_basis": "Interpreted as extra water continuing the preceding 1L-per-bucket protocol; assumption stated to user."
     }
   ],
-  "power_case_interpretation": "10lbf is retained only as a provisional sensitivity case. Do not require that force throughout the stroke based on the end-contact release reading.",
+  "clear_travel_running": [
+    {
+      "id": "opening_running_clear_04",
+      "force_N_reference": 9.80665,
+      "force_lbf_reference": 2.2046226218487757,
+      "motor_running_torque_Nm_reference": 0.24908890999999997,
+      "relation": "slightly_greater_than",
+      "reference_is_measured_upper_bound": false,
+      "full_stroke_verified": false,
+      "volume_basis": "Interpreted as extra water continuing the preceding 1L-per-bucket protocol; not total water in the heavier bucket."
+    }
+  ],
+  "power_case_interpretation": "Use separate measured starting/running loads. The10lbf full-stroke case is an optional conservative sensitivity only,not the inferred normal load. Do not substitute the4L end-contact release for normal starting load.",
   "temperature_estimated_peak_F": 140,
   "cases": [
     {

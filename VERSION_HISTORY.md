@@ -1,5 +1,19 @@
 # Model milestones
 
+## Opening starting and running loads separated — 2026-10-24
+
+The user reports 3 L to start opening and just barely over 1 L to keep moving.
+Interpreted as extra water under the preceding bucket protocol, these are about
+6.61 lbf / 29.42 N starting pull and slightly over 2.20 lbf / 9.81 N running pull.
+Opening from closed is inferred from the prior requested test. Current tire
+starting torque is 0.747 N·m; the running reference is 0.249 N·m, not an exact
+upper bound. The 2.7 L clear near-open closing and 4 L metal-contact release
+readings remain separate. Motor sizing must distinguish startup from running
+speed/torque; 10 lbf throughout the stroke remains an optional sensitivity, not
+measured demand. Measurement records, calculations and buyer notices updated and
+checked. Full travel maxima, closing running force and final stopping position
+remain unverified. No CAD, fabrication geometry, stock selection or price change.
+
 ## Clear-travel near-open breakaway — 2026-10-24
 
 With metal contact eliminated, the user reports starting movement near open at

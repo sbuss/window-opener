@@ -17,6 +17,16 @@ assert math.isclose(clear['loaded_side_water_litres']-clear['other_container_wat
 assert math.isclose(clear['accepted_net_turning_force_N'],2.7*9.80665,rel_tol=1e-12)
 assert math.isclose(c['clear_travel_breakaway'][0]['motor_start_torque_Nm'],clear['accepted_net_turning_force_N']*.0254,rel_tol=1e-12)
 assert clear['running_force_measured'] is False and 'Interpreted' in clear['differential_volume_basis']
+readings=json.loads((R/'force_measurements.json').read_text())['measurements']
+opening=next(m for m in readings if m['id']=='opening_breakaway_near_closed_clear_03')
+run=next(m for m in readings if m['id']=='opening_running_clear_04')
+assert math.isclose(opening['loaded_side_water_litres']-opening['other_container_water_litres'],3,rel_tol=1e-12)
+assert math.isclose(opening['accepted_net_turning_force_N'],3*9.80665,rel_tol=1e-12)
+assert math.isclose(opening['motor_start_torque_Nm_at_current_tire'],3*9.80665*.0254,rel_tol=1e-12)
+assert run['force_relation_to_reference']=='slightly_greater_than' and run['reference_is_exact_measurement'] is False
+assert math.isclose(run['reference_net_turning_force_lbf'],9.80665/4.4482216152605,rel_tol=1e-12)
+assert c['clear_travel_running'][0]['reference_is_measured_upper_bound'] is False
+assert len(c['clear_travel_breakaway'])==2 and len(c['clear_travel_running'])==1
 assert 'stop before' in p['opening_endpoint_status']
 diff=measurement['loaded_side_water_litres']-measurement['other_container_water_litres']
 assert diff==measurement['added_water_litres']==4
