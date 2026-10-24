@@ -1,0 +1,504 @@
+- banner:
+  - text: 
+  - searchbox
+  - button:  
+  - button:  Upload a List
+  - link:
+    - /url: https://www.digikey.com/MyDK/Login?site=US&lang=en&returnurl=https%3A%2F%2Fwww.digikey.com%2Fen%2Fproducts%2Fdetail%2Fqualtek%2FQ2-F-RK1-1-4-01-6IN-20%2F1692271
+    - generic: Login or
+    - generic: REGISTER 
+  - text: 
+  - link:
+    - /url: "#"
+  - link:
+    - /url: /ordering/shoppingcart?lang=en
+    - text:  24 item(s) 
+- generic: "ATTENTION: Due to high order volume, orders may require an additional business day to process."
+- text: 
+- list:
+  - link:
+    - /url: /en/products
+    - text: Products 
+  - text:                 
+  - link:
+    - /url: /en/supplier-centers
+    - text: Manufacturers 
+  - text:                
+  - generic: Resources 
+  - text:    
+  - link:
+    - /url: /en/mylists/
+    - text: Request a Quote
+- link:
+  - /url: /en/resources/tariff-resources
+  - text: Tariff Resource Updates
+- text:  
+- navigation:
+  - list:
+    - link:
+      - /url: /en/products
+      - text: Product Index
+    - link:
+      - /url: /en/products/category/kits/31
+      - text: Kits
+    - link:
+      - /url: /en/products/filter/heat-shrink-tubing-kits/675
+      - text: Heat Shrink Tubing Kits
+    - paragraph: Qualtek Q2-F-RK1-1/4-01-6IN-20
+- checkbox
+- generic: Dark Mode
+- button:
+  - generic: Share
+  - text: 
+- main:
+  - generic: Image shown is a representation only. Exact specifications should be obtained from the product data sheet.
+  - generic: 
+  - table:
+    - rowgroup:
+      - row:
+        - columnheader:
+          - heading [level=1]: Q2-F-RK1-1/4-01-6IN-20
+    - rowgroup:
+      - row:
+        - cell:
+          - generic: DigiKey Part Number
+        - cell:
+          - generic: Q2F7-KIT-ND
+      - row:
+        - cell:
+          - generic: Manufacturer
+        - cell:
+          - link:
+            - /url: /en/supplier-centers/qualtek
+            - text: Qualtek
+      - row:
+        - cell:
+          - generic: Manufacturer Product Number
+        - cell:
+          - generic: Q2-F-RK1-1/4-01-6IN-20
+      - row:
+        - cell:
+          - generic: Description
+        - cell:
+          - generic: HEATSHRINK KIT RFL 1/4" BLK 20PC
+      - row:
+        - cell:
+          - generic: Manufacturer Standard Lead Time
+        - cell:
+          - generic: 25 Weeks
+      - row:
+        - cell:
+          - generic: Customer Reference
+        - cell:
+          - textbox
+      - row:
+        - cell:
+          - generic: Detailed Description
+        - cell:
+          - generic: Heat Shrink Kit 2 to 1 Black
+      - row:
+        - cell:
+          - generic: Datasheet
+        - cell:
+          - link:
+            - /url: https://www.qualtekusa.com/wp-content/uploads/2020/04/HST_CABLE_TIES_CATALOG.pdf
+            - text: Datasheet
+  - generic: Product Attributes
+  - checkbox
+  - generic: Filter Similar Products
+  - table:
+    - rowgroup:
+      - row:
+        - cell:
+          - generic: Category
+          - link:
+            - /url: /en/products/category/kits/31
+            - text: Kits
+          - link:
+            - /url: /en/products/filter/heat-shrink-tubing-kits/675
+            - text: Heat Shrink Tubing Kits
+        - cell:
+          - generic: Values
+          - generic: 20 pcs - 6" (152.4mm) lengths
+      - row:
+        - cell:
+          - generic: Manufacturer
+          - generic: Qualtek
+        - cell:
+          - generic: Diameter
+          - generic: 1/4"
+      - row:
+        - cell:
+          - generic: Series
+          - link:
+            - /url: /en/products/result?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANogCsADAEwQC6hADgC5QggAvsKA
+            - text: Q2-F
+        - cell:
+          - generic: Color
+          - generic: Black
+      - row:
+        - cell:
+          - generic: Packaging
+          - generic: Refill Pack
+        - cell:
+          - generic: Shrinkage Ratio
+          - generic: 2 to 1
+      - row:
+        - cell:
+          - generic: Part Status
+          - generic: Active
+        - cell:
+          - generic: Base Product Number
+          - link:
+            - /url: /en/products/base-product/qualtek/189/Q2-F-RK1-1-4/547024
+            - text: Q2-F-RK1-1/4
+  - generic: Report Product Information Error
+  - generic: Documents & Media
+  - table:
+    - rowgroup:
+      - row:
+        - cell:
+          - generic: Datasheets
+          - link:
+            - /url: https://www.qualtekusa.com/wp-content/uploads/2020/04/HST_CABLE_TIES_CATALOG.pdf
+            - text: Heat Shrink Products Catalog
+          - link:
+            - /url: https://qualtekusa.com/wp-content/uploads/specsheets/Part%20Number%20Guide.pdf
+            - text: Part Numbering Guide
+      - row:
+        - cell:
+          - generic: Environmental Information
+          - link:
+            - /url: https://www.qualtekusa.com/wp-content/uploads/2020/04/RoHS_Declaration.pdf
+            - text: Qualtek RoHS Cert
+          - link:
+            - /url: https://www.qualtekusa.com/wp-content/uploads/2020/08/California-Prop-65-Statement.pdf
+            - text: Qualtek CA Prop 65 Statement
+          - link:
+            - /url: https://www.qualtekusa.com/wp-content/uploads/2021/04/TSCA-Statement.pdf
+            - text: Qualtek TSCA Statement
+      - row:
+        - cell:
+          - generic: Featured Product
+          - link:
+            - /url: //www.digikey.com/en/product-highlight/q/qualtek/q2-f-and-q2-f3x-thin-walled-heat-shrink-tubing
+            - text: Q2-F/Q2-F3X Thin Wall Heat Shrink Tubing
+  - generic: Associated Products
+  - generic: Heat Shrink Tubing Kits (1)
+  - link:
+    - /url: /en/products/filter/heat-shrink-tubing-kits/675?s=N4Ig7CBcoIYE5QAwBoQwC5NQBwJZQEYA2ATgCYywCBfaoA
+    - text: See All
+  - table:
+    - rowgroup:
+      - row:
+        - columnheader: Part Number
+        - columnheader: Association Type
+        - columnheader: Quantity Available
+        - columnheader: Price
+        - columnheader: Add to Cart
+        - columnheader: Description
+    - rowgroup:
+      - row:
+        - cell:
+          - link:
+            - /url: https://www.qualtekusa.com/wp-content/uploads/2020/04/HST_CABLE_TIES_CATALOG.pdf
+          - link:
+            - /url: /en/products/detail/qualtek/Q2-F-QK1-01-6IN-180/1692265
+          - link:
+            - /url: /en/products/detail/qualtek/Q2-F-QK1-01-6IN-180/1692265
+            - text: Q2-F-QK1-01-6IN-180
+          - text: Qualtek
+        - cell: Kits
+        - cell:
+          - strong: "222"
+          - generic: In Stock
+          - strong: "180"
+          - text: Factory
+          - button:
+        - cell:
+          - text: "1 :"
+          - strong: $19.43000
+          - generic: Case
+        - cell:
+          - textbox:
+            - /placeholder: "1"
+          - button: 
+        - cell: Heat Shrink Kit 2 to 1 Black
+  - generic: Environmental & Export Classifications
+  - table:
+    - rowgroup:
+      - row:
+        - cell:
+          - generic: RoHS Status
+          - generic: ROHS3 Compliant
+        - cell:
+          - generic: ECCN
+          - generic: EAR99
+      - row:
+        - cell:
+          - generic: Moisture Sensitivity Level (MSL)
+          - generic: Not Applicable
+        - cell:
+          - generic: HTSUS
+          - generic: 3926.90.9989
+      - row:
+        - cell:
+          - generic: REACH Status
+          - generic: REACH Unaffected
+        - cell:
+          - text: California Prop 65
+          - button:
+          - text: Warning Information
+  - generic: Product Questions and Answers
+  - generic: Additional Resources
+  - table:
+    - rowgroup:
+      - row:
+        - cell:
+          - generic: Part Number Alias
+          - generic: Q2FRK114016IN20
+          - generic: Q2F7-KIT
+      - row:
+        - cell:
+          - generic: Manufacturer Standard Package
+          - text: "1"
+          - button:
+  - generic: "In-Stock: 148"
+  - generic: "Factory Stock: 11"
+  - generic: Check for Additional Incoming Stock
+  - generic: Quantity
+  - textbox: "1"
+  - table:
+    - rowgroup:
+      - row:
+        - columnheader: Packaging
+        - columnheader: Quantity
+        - columnheader: Unit Price
+        - columnheader: Ext Price
+    - rowgroup:
+      - row:
+        - cell: Bag
+        - cell: "1"
+        - cell: $1.61000
+        - cell: $1.61
+  - generic: $1.61
+  - button: Add to Cart
+  - button: Add to List
+  - generic: All prices are in USD
+  - generic: Refill Pack
+  - table:
+    - rowgroup:
+      - row:
+        - columnheader: Quantity
+        - columnheader: Unit Price
+        - columnheader: Ext Price
+    - rowgroup:
+      - row:
+        - cell:
+          - generic: "1"
+        - cell: $1.61000
+        - cell: $1.61
+      - row:
+        - cell:
+          - generic: "10"
+        - cell: $1.40200
+        - cell: $14.02
+  - button:
+    - text: Manufacturers Standard Package
+  - generic: "Tariff Status: Tariff may apply if shipping to the United States. Tariff costs are calculated and will be displayed in the shopping cart."
+  - text: You May Also Be Interested In
+  - link:
+    - /url: /en/products/result?s=N4Ig7CBcoIYE5QIwA5EGYA0IYBcmZAAcBLJANgE4AmKsRAX3qA
+    - text: See All
+  - generic: 10 Items
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F-RK1-1-8-01-6IN-28/1692269
+    - paragraph: Q2-F-RK1-1/8-01-6IN-28
+    - paragraph: HEATSHRINK KIT RFL 1/8" BLK 28PC
+    - paragraph: Qualtek
+    - generic: $1.51000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F-RK1-1-8-01-6IN-28/1692269
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F-RK1-3-16-01-6IN-24/1692270
+    - paragraph: Q2-F-RK1-3/16-01-6IN-24
+    - paragraph: HEATSHRNK KIT RFL 3/16" BLK 24PC
+    - paragraph: Qualtek
+    - generic: $1.98000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F-RK1-3-16-01-6IN-24/1692270
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F-RK1-1-16-01-6IN-36/1692267
+    - paragraph: Q2-F-RK1-1/16-01-6IN-36
+    - paragraph: HEATSHRNK KIT RFL 1/16" BLK 36PC
+    - paragraph: Qualtek
+    - generic: $1.73000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F-RK1-1-16-01-6IN-36/1692267
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F-RK2-3-8-01-6IN-16/1692274
+    - paragraph: Q2-F-RK2-3/8-01-6IN-16
+    - paragraph: HEATSHRINK KIT RFL 3/8" BLK 16PC
+    - paragraph: Qualtek
+    - generic: $2.09000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F-RK2-3-8-01-6IN-16/1692274
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F-RK1-3-64-01-6IN-40/1692266
+    - paragraph: Q2-F-RK1-3/64-01-6IN-40
+    - paragraph: HEATSHRNK KIT RFL 3/64" BLK 40PC
+    - paragraph: Qualtek
+    - generic: $1.80000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F-RK1-3-64-01-6IN-40/1692266
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F-RK1-3-32-01-6IN-32/1692268
+    - paragraph: Q2-F-RK1-3/32-01-6IN-32
+    - paragraph: HEATSHRNK KIT RFL 3/32" BLK 32PC
+    - paragraph: Qualtek
+    - generic: $2.06000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F-RK1-3-32-01-6IN-32/1692268
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-Z-RK1-1-8-01-6IN-28/1210237
+    - paragraph: Q2-Z-RK1-1/8-01-6IN-28
+    - paragraph: HEATSHRK KIT RFL 1/8" BLK 28 PC
+    - paragraph: Qualtek
+    - generic: $1.52000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-Z-RK1-1-8-01-6IN-28/1210237
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-Z-RK1-1-4-01-6IN-20/1210244
+    - paragraph: Q2-Z-RK1-1/4-01-6IN-20
+    - paragraph: HEATSHRK KIT RFL 1/4" BLK 20 PC
+    - paragraph: Qualtek
+    - generic: $1.58000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-Z-RK1-1-4-01-6IN-20/1210244
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-F3X-RK1-1-8-01-6IN-24/3692525
+    - paragraph: Q2-F3X-RK1-1/8-01-6IN-24
+    - paragraph: HEATSHRINK KIT RFL 1/8" BLK 24PC
+    - paragraph: Qualtek
+    - generic: $1.66000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-F3X-RK1-1-8-01-6IN-24/3692525
+      - button: Details
+  - link:
+    - /url: /en/products/detail/qualtek/Q2-Z-RK1-3-16-01-6IN-24/1210246
+    - paragraph: Q2-Z-RK1-3/16-01-6IN-24
+    - paragraph: HEATSHRK KIT RFL 3/16" BLK 24 PC
+    - paragraph: Qualtek
+    - generic: $1.59000
+    - link:
+      - /url: /en/products/detail/qualtek/Q2-Z-RK1-3-16-01-6IN-24/1210246
+      - button: Details
+  - button:
+- text:          Email us  
+- generic:  Need Help?
+- generic:  Feedback
+- generic: Get the latest tech insights
+- textbox:
+  - /placeholder: Enter your email
+- button: Subscribe
+- text: 
+- checkbox
+- text: I agree to receive marketing emails from DigiKey. I understand that I can withdraw consent at any time. Please review our
+- link:
+  - /url: /en/help/Privacy
+  - text: Privacy Notice
+- text: .
+- text: 
+- heading [level=4]: Subscribe
+- heading [level=4]: Information
+- link:
+  - /url: /en/resources/about-digikey
+  - text: About DigiKey
+- link:
+  - /url: /en/resources/human-resources/careers
+  - text: Careers
+- link:
+  - /url: /en/newsroom
+  - text: Newsroom
+- link:
+  - /url: /en/resources/sell-on-dk
+  - text: Sell on DigiKey.com
+- link:
+  - /url: /en/help/site-map
+  - text: Site map
+- link:
+  - /url: /en/resources/tariff-resources
+  - text: Tariff information
+- heading [level=4]: Contact and support
+- link:
+  - /url: javascript:dk.modal("#helpModal").show()
+  - text: Contact us
+- link:
+  - /url: /en/help-support
+  - text: Help and support
+- link:
+  - /url: /orderhistory/guest/orderstatus
+  - text: Order status
+- link:
+  - /url: /mydigikey/returns
+  - text: Returns and order issues
+- link:
+  - /url: /en/help-support/delivery-information/delivery-time-and-cost
+  - text: Shipping rates/options
+- link:
+  - /url: /en/terms-and-conditions
+  - text: Terms & Conditions
+- link:
+  - /url: /en/help/Privacy
+  - text: Privacy Notice
+- link:
+  - /url: /en/help/trade-compliance-program
+  - text: Trade Compliance
+- link:
+  - /url: /en/help-support/fraud-and-security/accessibility-statement
+  - text: Accessibility Statement
+- text: Cookie Settings
+- link:
+  - /url: /en/help/optoutsaleshare
+  - text: Do Not Sell / Do Not Share My Personal Information
+- generic: "Local Support: 701 Brooks Avenue South, Thief River Falls, MN 56701 USA"
+- generic: Copyright © 1995-2026, DigiKey.
+- generic: All Rights Reserved.
+- link:
+  - /url: /en/help/authorized-distributor
+- link:
+  - /url: /en/help/authorized-distributor
+- alert
+- status: 1Password menu is available. Press down arrow to select.
+- dialog "Added to Cart":
+  - button "Close":
+  - heading "Added to Cart" [level=2]:
+    - generic: Added to Cart
+  - img "Q2-F-RK1-1/4-01-6IN-20"
+  - generic: Q2-F-RK1-1/4-01-6IN-20
+  - generic: HEATSHRINK KIT RFL 1/4" BLK 20PC
+  - generic: Qualtek
+  - table:
+    - rowgroup:
+      - row "Packaging Quantity Total":
+        - columnheader "Packaging"
+        - columnheader "Quantity"
+        - columnheader "Total"
+    - rowgroup:
+      - row "Refill Pack 1 $1.61":
+        - cell "Refill Pack"
+        - cell "1"
+        - cell "$1.61"
+  - separator
+  - button "Continue Shopping" [active]
+  - button "View Cart"
+  - checkbox "Always view cart after additions"
+  - text: Always view cart after additions

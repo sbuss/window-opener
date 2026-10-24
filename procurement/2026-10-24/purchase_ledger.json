@@ -1,10 +1,15 @@
 {
-  "revision": "T8 + manual M2",
+  "revision": "T8.1 + manual M2 / procurement VE1",
   "date": "2026-10-24",
   "delivery_zip": "94131",
-  "stock_subtotal_usd": 495.96,
+  "stock_subtotal_usd": 428.13,
   "shipping_tax_custom_printing_excluded": true,
-  "known_winco_shipping_usd": 16.9,
+  "known_shipping_usd": 62.55,
+  "tariff_estimate_usd": 31.09,
+  "quoted_subtotal_before_tax_and_mcmaster_shipping_usd": 521.77,
+  "previous_comparable_subtotal_usd": 624.11,
+  "comparable_reduction_usd": 102.34,
+  "final_delivered_total_usd": null,
   "fulfillment_groups": 7,
   "items": [
     {
@@ -33,9 +38,9 @@
       "unit": "each",
       "unit_price": 9.99,
       "line_total": 9.99,
-      "url": "https://www.servocity.com/1614-series-dual-pillow-block-16mm-length-6mm-bore/",
+      "url": "https://www.servocity.com/dual-bearing-pillow-block-6mm-bore-/",
       "note": "Existing cartridge in stock32mm floor clamp. Clamp axis24mm above its foot plus3mm spacer matches motor axis27mm above common floor;no bent bearing flange.",
-      "checked": "2026-10-24"
+      "checked": "2026-10-24 live cart"
     },
     {
       "id": "D07",
@@ -208,14 +213,62 @@
       "vendor": "McMaster-Carr",
       "sku": "6959T252",
       "item": "UV-resistant flexible nylon MPT conduit, 5/16 trade",
-      "need": 1,
-      "buy": 1,
-      "unit": "25 ft length",
-      "unit_price": 25.5,
+      "need": 25,
+      "buy": 25,
+      "unit": "foot",
+      "unit_price": 1.02,
       "line_total": 25.5,
       "url": "https://www.mcmaster.com/6959T25/",
-      "note": "25ft for20ft main route including free movement loop and5ft reserve. ID9.906mm. Six conductors(two16AWG+four22AWG) fit nominal24% area. Extra conduit for long separate limit branches is site-dependent. Rigid wall conduit may instead be picked up locally; retain flexible moving loop.",
-      "checked": "2026-10-23"
+      "note": "Order quantity25 FEET of6959T252, not1 foot. Same25ft nylon conduit as the baseline:20ft route/service loop plus5ft reserve,9.906mm nominal ID. Retain current M16 fittings. Supplier order units are feet even when the catalog describes a25ft length.",
+      "checked": "2026-10-24 live cart"
+    },
+    {
+      "id": "W16",
+      "category": "manual controls",
+      "vendor": "McMaster-Carr",
+      "sku": "8054T16 \u2014 Black, 50 ft",
+      "item": "16 AWG stranded tinned-copper lead wire, 50 ft black spool",
+      "need": 1,
+      "buy": 1,
+      "unit": "50 ft spool",
+      "unit_price": 16.41,
+      "line_total": 16.41,
+      "url": "https://www.mcmaster.com/8054T16/",
+      "note": "Select BLACK and 50 FT, quantity ONE spool. 26/30 stranded tinned copper; nominal OD 0.09 in / 2.286 mm; UL 1007/1569, VW-1, -40 to 220 F (104.4 C). Same 16 AWG power conductors and 50 conductor-ft allowance. Cut two 20 ft runs, leaving 10 ft for pigtails/slack; label both ends A/B. Retain the 10 A fuse and protected conduit/service loop. Catalog 24 A at 86 F is not the installed hot/bundled ampacity.",
+      "checked": "2026-10-24 live cart",
+      "required_length_ft": 50
+    },
+    {
+      "id": "W22",
+      "category": "manual controls",
+      "vendor": "McMaster-Carr",
+      "sku": "8054T13 \u2014 Black, 100 ft",
+      "item": "22 AWG stranded tinned-copper signal wire, 100 ft black spool",
+      "need": 1,
+      "buy": 1,
+      "unit": "100 ft spool",
+      "unit_price": 12.91,
+      "line_total": 12.91,
+      "url": "https://www.mcmaster.com/8054T13/",
+      "note": "Select BLACK and 100 FT, quantity ONE spool. 7/30 stranded tinned copper; nominal OD 0.06 in / 1.524 mm; UL 1007/1569, VW-1, -40 to 220 F (104.4 C). Four 20 ft signal runs use 80 ft; add W22_RESERVE for the original 125 conductor-ft total. Labels OPEN_OUT, OPEN_RETURN, CLOSE_OUT, CLOSE_RETURN at both ends. No motor current in this wire.",
+      "checked": "2026-10-24 live cart",
+      "required_length_ft": 100
+    },
+    {
+      "id": "W22_RESERVE",
+      "category": "manual controls",
+      "vendor": "McMaster-Carr",
+      "sku": "8054T13 \u2014 White, 25 ft",
+      "item": "22 AWG stranded tinned-copper signal wire, 25 ft white spool",
+      "need": 1,
+      "buy": 1,
+      "unit": "25 ft spool",
+      "unit_price": 3.91,
+      "line_total": 3.91,
+      "url": "https://www.mcmaster.com/8054T13/",
+      "note": "Select WHITE and 25 FT, quantity ONE spool. Same 22 AWG / 7-strand / 104.4 C rating as W22. Reserve for local limit branches, controller wiring and slack. Two spools together provide 125 conductor-ft. Received branch routing still determines final cut lengths.",
+      "checked": "2026-10-24 live cart",
+      "required_length_ft": 25
     },
     {
       "id": "F01",
@@ -581,31 +634,31 @@
       "id": "HS1",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "F221B1/8 BK100",
-      "item": "Nonconductive 1/8 inch heat shrink",
+      "sku": "Q2-F-RK1-1/8-01-6IN-28 / Q2F5-KIT-ND",
+      "item": "Qualtek 1/8 in heat shrink, 28 pieces x 6 in",
       "need": 1,
       "buy": 1,
-      "unit": "4 foot piece",
-      "unit_price": 3.16,
-      "line_total": 3.16,
-      "url": "https://www.digikey.com/en/products/detail/alpha-wire/F221B1-8-BK100/281671",
-      "note": "Insulate individual logic/signal joints.",
-      "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
+      "unit": "refill pack",
+      "unit_price": 1.51,
+      "line_total": 1.51,
+      "url": "https://www.digikey.com/en/products/detail/qualtek/Q2-F-RK1-1-8-01-6IN-28/1692269",
+      "note": "One 28-piece refill pack, 14 ft total. Q2-F 2:1 flexible flame-retardant polyolefin; operating -55 to 135 C, approvals at 125 C. Supplied ID >=3.2 mm, recovered ID <=1.6 mm. Choose by actual splice diameter; slide on before soldering. This short pack shares the main DigiKey shipment in the verified checkout.",
+      "checked": "2026-10-24 live cart"
     },
     {
       "id": "HS2",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "F221B1/4 BK100",
-      "item": "Nonconductive 1/4 inch heat shrink",
+      "sku": "Q2-F-RK1-1/4-01-6IN-20 / Q2F7-KIT-ND",
+      "item": "Qualtek 1/4 in heat shrink, 20 pieces x 6 in",
       "need": 1,
       "buy": 1,
-      "unit": "4 foot piece",
-      "unit_price": 4.49,
-      "line_total": 4.49,
-      "url": "https://www.digikey.com/en/products/detail/alpha-wire/F221B1-4-BK100/281675",
-      "note": "Insulate16AWG splices; label all conductors.",
-      "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
+      "unit": "refill pack",
+      "unit_price": 1.61,
+      "line_total": 1.61,
+      "url": "https://www.digikey.com/en/products/detail/qualtek/Q2-F-RK1-1-4-01-6IN-20/1692271",
+      "note": "One 20-piece refill pack, 10 ft total. Q2-F 2:1 flexible flame-retardant polyolefin; operating -55 to 135 C, approvals at 125 C. Supplied ID >=6.4 mm, recovered ID <=3.2 mm. Use for bulky joints >=3.2 mm, not a loose sleeve on a single small conductor; use HS1 where it fits. Shares the main DigiKey shipment in the verified checkout.",
+      "checked": "2026-10-24 live cart"
     },
     {
       "id": "J1",
@@ -716,7 +769,7 @@
       "id": "TVS1",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "1.5KE18CA-E3/54",
+      "sku": "1.5KE18CA-E3/54GICT-ND",
       "item": "Bidirectional motor transient suppressor",
       "need": 1,
       "buy": 1,
@@ -743,36 +796,6 @@
       "checked": "2026-10-24"
     },
     {
-      "id": "W16",
-      "category": "manual controls",
-      "vendor": "DigiKey",
-      "sku": "1007-16-1-2000-002-1-TS",
-      "item": "16AWG stranded80 C wire,Digi-Spool cut length",
-      "need": 50,
-      "buy": 50,
-      "unit": "foot,single conductor",
-      "unit_price": 0.7,
-      "line_total": 35.0,
-      "url": "https://www.digikey.com/en/products/detail/cnc-tech/1007-16-1-2000-002-1-TS/28220632",
-      "note": "Buy50 feet continuous cut length,not2000ft spool.40ft for two20ft motor conductors;10ft internal/slack. Label A/B at both ends. TS stranded;do not substitute solid TD.",
-      "checked": "2026-10-24"
-    },
-    {
-      "id": "W22",
-      "category": "manual controls",
-      "vendor": "DigiKey",
-      "sku": "3051 SL013",
-      "item": "22AWG stranded105 C wire,Digi-Spool cut length",
-      "need": 125,
-      "buy": 125,
-      "unit": "foot,single conductor",
-      "unit_price": 0.4922,
-      "line_total": 61.53,
-      "url": "https://www.digikey.com/en/products/detail/alpha-wire/3051-SL013/21412315",
-      "note": "Four20ft limit conductors=80ft;allow16ft local branching/internal/slack and cutting reserve. No motor current in22AWG.105 C wire price retained23October,not repriced for125ft tier.",
-      "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
-    },
-    {
       "id": "DRV1",
       "category": "manual controls",
       "vendor": "Pololu",
@@ -783,9 +806,9 @@
       "unit": "each",
       "unit_price": 44.95,
       "line_total": 44.95,
-      "url": "https://www.digikey.com/en/products/detail/pololu/2991/10450472",
-      "note": "DigiKey marketplace: separately fulfilled by Pololu. Included terminal blocks/headers/capacitor. Use terminal blocks for power,not6 A header pairs.18k VREF resistor required; default40 A limit is inappropriate.",
-      "checked": "2026-10-24"
+      "url": "https://www.pololu.com/product/2991",
+      "note": "Same Pololu 2991 driver, purchased DIRECT from Pololu. Verified residential 94131 shipping $6.45, versus $9.95 via DigiKey. One board only; removed from DigiKey cart. Retain the M2 18k VREF resistor, signal logic, terminal-block power connections and commissioning procedure. No circuit substitution.",
+      "checked": "2026-10-24 live cart"
     },
     {
       "id": "H01",
@@ -808,37 +831,37 @@
       "vendor": "ServoCity",
       "subtotal_usd": 86.85,
       "lines": 9,
-      "shipping_usd": null
+      "shipping_usd": 11.99
     },
     {
       "vendor": "AndyMark",
       "subtotal_usd": 9.2,
       "lines": 2,
-      "shipping_usd": null
+      "shipping_usd": 9.52
     },
     {
       "vendor": "McMaster-Carr",
-      "subtotal_usd": 101.62,
-      "lines": 8,
+      "subtotal_usd": 134.85,
+      "lines": 11,
       "shipping_usd": null
     },
     {
       "vendor": "BelMetric",
       "subtotal_usd": 8.56,
       "lines": 12,
-      "shipping_usd": null
+      "shipping_usd": 9.2
     },
     {
       "vendor": "DigiKey",
-      "subtotal_usd": 230.06,
-      "lines": 20,
-      "shipping_usd": null
+      "subtotal_usd": 129.0,
+      "lines": 18,
+      "shipping_usd": 8.49
     },
     {
       "vendor": "Pololu",
       "subtotal_usd": 44.95,
       "lines": 1,
-      "shipping_usd": null
+      "shipping_usd": 6.45
     },
     {
       "vendor": "JW Winco",
@@ -847,6 +870,8 @@
       "shipping_usd": 16.9
     }
   ],
-  "purchase_release": "Integrated prototype selection; supplier preflight and installed commissioning required",
+  "purchase_release": "Procurement substitutions checked; existing physical commissioning and supplier preflight remain",
+  "mcmaster_shipping": "Unconfirmed at user request; revised basket has 11 lines, freight may differ from old basket",
+  "orders_placed": false,
   "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8"
 }

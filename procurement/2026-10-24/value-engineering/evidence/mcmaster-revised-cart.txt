@@ -1,0 +1,420 @@
+- banner:
+  - button "BROWSE CATALOG"
+  - link "McMaster-Carr Logo":
+    - /url: /
+    - img "McMaster-Carr Logo"
+  - button "close"
+  - list:
+    - link "Abrading & Polishing Abrading & Polishing":
+      - /url: /products/abrading-and-polishing/
+      - img "Abrading & Polishing"
+      - generic: Abrading & Polishing
+    - link "Building & Grounds Building & Grounds":
+      - /url: /products/building-and-grounds/
+      - img "Building & Grounds"
+      - generic: Building & Grounds
+    - link "Electrical & Lighting Electrical & Lighting":
+      - /url: /products/electrical-and-lighting/
+      - img "Electrical & Lighting"
+      - generic: Electrical & Lighting
+    - link "Fabricating Fabricating":
+      - /url: /products/fabricating/
+      - img "Fabricating"
+      - generic: Fabricating
+    - link "Fastening & Joining Fastening & Joining":
+      - /url: /products/fastening-and-joining/
+      - img "Fastening & Joining"
+      - generic: Fastening & Joining
+    - link "Filtering Filtering":
+      - /url: /products/filtering/
+      - img "Filtering"
+      - generic: Filtering
+    - link "Flow & Level Control Flow & Level Control":
+      - /url: /products/flow-and-level-control/
+      - img "Flow & Level Control"
+      - generic: Flow & Level Control
+    - link "Furniture & Storage Furniture & Storage":
+      - /url: /products/furniture-and-storage/
+      - img "Furniture & Storage"
+      - generic: Furniture & Storage
+    - link "Hand Tools Hand Tools":
+      - /url: /products/hand-tools/
+      - img "Hand Tools"
+      - generic: Hand Tools
+    - link "Hardware Hardware":
+      - /url: /products/hardware/
+      - img "Hardware"
+      - generic: Hardware
+    - link "Heating & Cooling Heating & Cooling":
+      - /url: /products/heating-and-cooling/
+      - img "Heating & Cooling"
+      - generic: Heating & Cooling
+    - link "Lubricating Lubricating":
+      - /url: /products/lubricating/
+      - img "Lubricating"
+      - generic: Lubricating
+    - link "Material Handling Material Handling":
+      - /url: /products/material-handling/
+      - img "Material Handling"
+      - generic: Material Handling
+    - link "Measuring & Inspecting Measuring & Inspecting":
+      - /url: /products/measuring-and-inspecting/
+      - img "Measuring & Inspecting"
+      - generic: Measuring & Inspecting
+    - link "Office Supplies & Signs Office Supplies & Signs":
+      - /url: /products/office-supplies-and-signs/
+      - img "Office Supplies & Signs"
+      - generic: Office Supplies & Signs
+    - link "Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings":
+      - /url: /products/pipe-tubing-hose-and-fittings/
+      - img "Pipe, Tubing, Hose & Fittings"
+      - generic: Pipe, Tubing, Hose & Fittings
+    - link "Plumbing and Janitorial Plumbing and Janitorial":
+      - /url: /products/plumbing-and-janitorial/
+      - img "Plumbing and Janitorial"
+      - generic: Plumbing and Janitorial
+    - link "Power Transmission Power Transmission":
+      - /url: /products/power-transmission/
+      - img "Power Transmission"
+      - generic: Power Transmission
+    - link "Pressure & Temperate Control Pressure & Temperate Control":
+      - /url: /products/pressure-and-temperature-control/
+      - img "Pressure & Temperate Control"
+      - generic: Pressure & Temperate Control
+    - link "Pulling & Lifting Pulling & Lifting":
+      - /url: /products/pulling-and-lifting/
+      - img "Pulling & Lifting"
+      - generic: Pulling & Lifting
+    - link "Raw Materials Raw Materials":
+      - /url: /products/raw-materials/
+      - img "Raw Materials"
+      - generic: Raw Materials
+    - link "Safety Supplies Safety Supplies":
+      - /url: /products/safety-supplies/
+      - img "Safety Supplies"
+      - generic: Safety Supplies
+    - link "Sawing & Cutting Sawing & Cutting":
+      - /url: /products/sawing-and-cutting/
+      - img "Sawing & Cutting"
+      - generic: Sawing & Cutting
+    - link "Sealing Sealing":
+      - /url: /products/sealing/
+      - img "Sealing"
+      - generic: Sealing
+    - link "Shipping Shipping":
+      - /url: /products/shipping/
+      - img "Shipping"
+      - generic: Shipping
+    - link "Suspending Suspending":
+      - /url: /products/suspending/
+      - img "Suspending"
+      - generic: Suspending
+  - link "5 6 2. 6 9 2. 5 9 1 1.":
+    - /url: tel:+15626925911
+    - text: (562) 692-5911
+  - link "Email Us":
+    - /url: "#"
+  - link "Log in":
+    - /url: "#"
+    - text: Log in
+  - link "McMaster-Carr logo":
+    - /url: /
+    - img "McMaster-Carr logo"
+  - textbox "Search"
+  - textbox
+  - button "Submit"
+  - button "Search by image"
+  - navigation:
+    - list:
+      - link "Order":
+        - /url: /orders
+      - generic: "11"
+      - link "Order History":
+        - /url: /order-history
+- main:
+  - main:
+    - heading "Order" [level=1]
+    - heading "Toolset" [level=2]
+    - button "Hide line references"
+    - button "Save for later"
+    - button "Table View"
+    - button "Print"
+    - button "Get a quote"
+    - button "Send"
+    - button "Delete"
+    - textbox "Purchase Order (optional)"
+    - generic "Add a PO for this current order": Purchase Order (optional)
+    - heading "Order Lines" [level=2]
+    - generic: Delivers Monday 7-9 am
+    - generic: "1"
+    - link "Catalog page for Fitting for Flexible Plastic Conduit Straight Adapter, 5/16 Trade Size Female x M16 Male":
+      - /url: https://www.mcmaster.com/catalog/6963T93
+      - img "Catalog page for Fitting for Flexible Plastic Conduit Straight Adapter, 5/16 Trade Size Female x M16 Male"
+    - generic: Fitting for Flexible Plastic Conduit
+    - generic: Straight Adapter, 5/16 Trade Size Female x M16 Male
+    - generic: Part number
+    - textbox "Part number": 6963T93
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "2"
+    - generic: Each
+    - generic: $9.49
+    - generic: Each
+    - generic: $18.98
+    - button "delete line":
+      - img "delete line"
+    - generic: "2"
+    - link "Catalog page for Locknut for Plastic Conduit Fittings M16 Thread Size, Black":
+      - /url: https://www.mcmaster.com/catalog/7877N128
+      - img "Catalog page for Locknut for Plastic Conduit Fittings M16 Thread Size, Black"
+    - generic: Locknut for Plastic Conduit Fittings
+    - generic: M16 Thread Size, Black
+    - generic: Part number
+    - textbox "Part number": 7877N128
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "2"
+    - generic: Each
+    - generic: $2.52
+    - generic: Each
+    - generic: $5.04
+    - button "delete line":
+      - img "delete line"
+    - generic: "3"
+    - link:
+      - /url: https://www.mcmaster.com/catalog/6959T252
+    - generic: Flexible Plastic Conduit
+    - generic: 5/16 Trade Size, 25 Feet Length
+    - generic: Part number
+    - textbox "Part number": 6959T252
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "25"
+    - generic: Ft.
+    - generic: $1.02
+    - generic: Ft.
+    - generic: $25.50
+    - button "delete line":
+      - img "delete line"
+    - generic: "4"
+    - link "Catalog page for Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw 6-32 Thread Size, 1-1/4\" Long, Partially Threaded":
+      - /url: https://www.mcmaster.com/catalog/92185A155
+      - img "Catalog page for Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw 6-32 Thread Size, 1-1/4\" Long, Partially Threaded"
+    - generic: Highly-Corrosion-Resistant 316 Stainless Steel Socket Head Screw
+    - generic: 6-32 Thread Size, 1-1/4" Long, Partially Threaded
+    - generic: Part number
+    - textbox "Part number": 92185A155
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Pack of 10 each
+    - generic: $3.68
+    - generic: Pack
+    - generic: $3.68
+    - button "delete line":
+      - img "delete line"
+    - generic: "5"
+    - link "Catalog page for Threadlocker Loctite® 222, 0.34 FL. oz Bottle":
+      - /url: https://www.mcmaster.com/catalog/1810A27
+      - img "Catalog page for Threadlocker Loctite® 222, 0.34 FL. oz Bottle"
+    - generic: Threadlocker
+    - generic: Loctite® 222, 0.34 FL. oz Bottle
+    - generic: Part number
+    - textbox "Part number": 1810A27
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Each
+    - generic: $18.47
+    - generic: Each
+    - generic: $18.47
+    - button "delete line":
+      - img "delete line"
+    - generic: "6"
+    - link "Catalog page for 304 Stainless Steel U-Bolt 1/4\"-20 Thread Size, 1-1/8\" ID, 2\" Height":
+      - /url: https://www.mcmaster.com/catalog/8896T104
+      - img "Catalog page for 304 Stainless Steel U-Bolt 1/4\"-20 Thread Size, 1-1/8\" ID, 2\" Height"
+    - generic: 304 Stainless Steel U-Bolt
+    - generic: 1/4"-20 Thread Size, 1-1/8" ID, 2" Height
+    - generic: Part number
+    - textbox "Part number": 8896T104
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Pack of 1 each
+    - generic: $4.25
+    - generic: Pack
+    - generic: $4.25
+    - button "delete line":
+      - img "delete line"
+    - generic: "7"
+    - link "Catalog page for 302 Stainless Steel Corrosion-Resistant Compression Springs 33 mm Long, 14.5 mm OD, 10.5 mm ID":
+      - /url: https://www.mcmaster.com/catalog/2006N318
+      - img "Catalog page for 302 Stainless Steel Corrosion-Resistant Compression Springs 33 mm Long, 14.5 mm OD, 10.5 mm ID"
+    - generic: 302 Stainless Steel Corrosion-Resistant Compression Springs
+    - generic: 33 mm Long, 14.5 mm OD, 10.5 mm ID
+    - generic: Part number
+    - textbox "Part number": 2006N318
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Pack of 5 each
+    - generic: $21.86
+    - generic: Pack
+    - generic: $21.86
+    - button "delete line":
+      - img "delete line"
+    - generic: "8"
+    - link "Catalog page for 18-8 Stainless Steel Unthreaded Spacer 8 mm OD, 20 mm Long, for M5 Screw Size":
+      - /url: https://www.mcmaster.com/catalog/92871A063
+      - img "Catalog page for 18-8 Stainless Steel Unthreaded Spacer 8 mm OD, 20 mm Long, for M5 Screw Size"
+    - generic: 18-8 Stainless Steel Unthreaded Spacer
+    - generic: 8 mm OD, 20 mm Long, for M5 Screw Size
+    - generic: Part number
+    - textbox "Part number": 92871A063
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Each
+    - generic: $3.84
+    - generic: Each
+    - generic: $3.84
+    - button "delete line":
+      - img "delete line"
+    - generic: "9"
+    - link "Catalog page for Stranded Lead Wire 300V AC, 16 Wire Gauge":
+      - /url: https://www.mcmaster.com/catalog/8054T16
+      - img "Catalog page for Stranded Lead Wire 300V AC, 16 Wire Gauge"
+    - generic: Stranded Lead Wire
+    - generic: 300V AC, 16 Wire Gauge
+    - generic: Part number
+    - textbox "Part number": 8054T16
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Outer Jacket Color
+    - generic: Black
+    - generic: Length, ft.
+    - generic: "50"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Each
+    - generic: $16.41
+    - generic: Each
+    - generic: $16.41
+    - button "delete line":
+      - img "delete line"
+    - generic: "10"
+    - link "Catalog page for Stranded Lead Wire 300V AC, 22 Wire Gauge":
+      - /url: https://www.mcmaster.com/catalog/8054T13
+      - img "Catalog page for Stranded Lead Wire 300V AC, 22 Wire Gauge"
+    - generic: Stranded Lead Wire
+    - generic: 300V AC, 22 Wire Gauge
+    - generic: Part number
+    - textbox "Part number": 8054T13
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Outer Jacket Color
+    - generic: Black
+    - generic: Length, ft.
+    - generic: "100"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Each
+    - generic: $12.91
+    - generic: Each
+    - generic: $12.91
+    - button "delete line":
+      - img "delete line"
+    - generic: "11"
+    - link "Catalog page for Stranded Lead Wire 300V AC, 22 Wire Gauge":
+      - /url: https://www.mcmaster.com/catalog/8054T13
+      - img "Catalog page for Stranded Lead Wire 300V AC, 22 Wire Gauge"
+    - generic: Stranded Lead Wire
+    - generic: 300V AC, 22 Wire Gauge
+    - generic: Part number
+    - textbox "Part number": 8054T13
+    - text: "Your reference:"
+    - textbox "Your reference:"
+    - generic: Outer Jacket Color
+    - generic: White
+    - generic: Length, ft.
+    - generic: "25"
+    - generic: Quantity
+    - textbox "Quantity": "1"
+    - generic: Each
+    - generic: $3.91
+    - generic: Each
+    - generic: $3.91
+    - button "delete line":
+      - img "delete line"
+    - button "Add a line"
+    - alert
+    - heading "Order Summary" [level=2]
+    - table:
+      - rowgroup:
+        - row "Merchandise $134.85":
+          - cell "Merchandise"
+          - cell "$134.85"
+      - rowgroup
+    - generic: Applicable shipping and tax will be added.
+    - heading "Log in to place an order" [level=2]
+    - textbox [active]
+    - generic: Email
+    - textbox
+    - button "show"
+    - generic: Password
+    - checkbox [checked]
+    - generic: Stay logged in
+    - button "Reset Password"
+    - button "Log In with a One-Time Code"
+    - button "Log in"
+    - button "Create login"
+    - button "Continue as Guest"
+    - generic: Additional instructions
+- contentinfo:
+  - link "Home":
+    - /url: /
+  - text: "|"
+  - link "Locations":
+    - /url: /contact
+  - text: "|"
+  - link "Returns":
+    - /url: /returns
+  - text: "|"
+  - link "International Orders":
+    - /url: /international
+  - text: "|"
+  - link "Careers":
+    - /url: /careers
+  - text: "|"
+  - link "Mobile App":
+    - /url: /mobile
+  - text: "|"
+  - link "Solidworks Add-In":
+    - /url: /solidworksaddin
+  - text: "|"
+  - link "eProcurement":
+    - /url: /eprocurement
+  - text: "|"
+  - link "API":
+    - /url: /help/api
+  - text: "|"
+  - link "Help":
+    - /url: /help
+  - text: "|"
+  - link "Settings":
+    - /url: /settings
+  - text: By using this website, you agree to our
+  - link "Terms and Conditions":
+    - /url: /termsandconditions
+  - text: and
+  - link "Privacy Policy":
+    - /url: /privacypolicy

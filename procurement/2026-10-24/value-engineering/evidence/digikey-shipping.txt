@@ -1,0 +1,182 @@
+- link "Shopping Cart":
+  - /url: /ordering/shoppingcart
+- img "DigiKey"
+- link "Address Edit":
+  - /url: https://www.digikey.com/ordering/guest/address?display=yes
+  - text: Address
+  - generic: Edit
+- heading "Select Shipping Options" [level=1]
+- generic: 
+- generic: Your order is shipping from multiple suppliers. Select your desired shipping options for each supplier - options may vary.
+- paragraph:
+  - text: Shipping from
+  - generic: DigiKey Electronics
+  - text: Thief River Falls, MN, US
+- paragraph: View 18 Details
+- generic: Bill to Courier Account
+- text:  *
+- table:
+  - rowgroup:
+    - row "Shipping Method Estimated Transit Price":
+      - columnheader
+      - columnheader "Shipping Method"
+      - columnheader "Estimated Transit"
+      - columnheader "Price"
+  - rowgroup:
+    - row "FedEx Ground 5 Day(s) $8.49":
+      - cell:
+        - radio [checked]
+      - cell "FedEx Ground"
+      - cell "5 Day(s)"
+      - cell "$8.49"
+    - row "UPS Ground 6 Day(s) $8.49":
+      - cell:
+        - radio
+      - cell "UPS Ground"
+      - cell "6 Day(s)"
+      - cell "$8.49"
+    - row "FedEx Economy (2nd Day Air) $13.99":
+      - cell:
+        - radio
+      - cell "FedEx Economy (2nd Day Air)"
+      - cell
+      - cell "$13.99"
+    - row "UPS 2nd Day Air $13.99":
+      - cell:
+        - radio
+      - cell "UPS 2nd Day Air"
+      - cell
+      - cell "$13.99"
+    - row "Priority Mail $13.99":
+      - cell:
+        - radio
+      - cell "Priority Mail"
+      - cell
+      - cell "$13.99"
+- button "Show All"
+- text: 
+- paragraph:
+  - text: Shipping from
+  - generic: J.W. Winco
+  - text: NEW BERLIN, WI, US
+- paragraph: View 1 Details
+- generic: Bill to Courier Account
+- text: 
+- table:
+  - rowgroup:
+    - row "Shipping Method Price":
+      - columnheader
+      - columnheader "Shipping Method"
+      - columnheader "Price"
+  - rowgroup:
+    - row "Standard $16.90":
+      - cell:
+        - radio [checked]
+      - cell "Standard"
+      - cell "$16.90"
+- text: 
+- generic: Summary
+- generic: "Web ID:"
+- generic: "378366373"
+- generic: "Items in Cart:"
+- generic: "19"
+- generic: "Subtotal:"
+- generic: $143.72
+- generic: "Shipping:"
+- generic: $25.39
+- text: "Tariff:"
+- generic: 
+- generic: "* $31.09"
+- generic: "Sales Tax: "
+- generic: $15.08
+- generic: "Total:"
+- generic: "* $215.28"
+- generic: "* Estimates "
+- text: Are you tax exempt?
+- generic: Your data will be encrypted and transmitted securely.
+- paragraph
+- text: 
+- generic: Continue to Payment
+- text:       
+- text:          Email us  
+- generic:  Need Help?
+- generic:  Feedback
+- generic: Get the latest tech insights
+- textbox "Enter your email"
+- button "Subscribe"
+- text: 
+- checkbox "I agree to receive marketing emails from DigiKey. I understand that I can withdraw consent at any time. Please review our Privacy Notice."
+- text: I agree to receive marketing emails from DigiKey. I understand that I can withdraw consent at any time. Please review our
+- link "Privacy Notice":
+  - /url: /en/help/Privacy
+- text: .
+- text: 
+- heading "Subscribe" [level=4]
+- link "Facebook":
+  - /url: https://www.facebook.com/digikey.electronics
+  - img "Facebook"
+- link "X":
+  - /url: https://www.x.com/digikey
+  - img "X"
+- link "YouTube":
+  - /url: https://www.youtube.com/@digikey
+  - img "YouTube"
+- link "Instagram":
+  - /url: https://www.instagram.com/digikey/
+  - img "Instagram"
+- link "LinkedIn":
+  - /url: https://www.linkedin.com/company/digikey
+  - img "LinkedIn"
+- link "Download on the App Store":
+  - /url: https://itunes.apple.com/us/app/digikey/id352075219?mt=8
+  - img "Download on the App Store"
+- link "Get it on Google Play":
+  - /url: https://play.google.com/store/apps/details?id=com.digikey.mobile
+  - img "Get it on Google Play"
+- heading "Information" [level=4]
+- link "About DigiKey":
+  - /url: /en/resources/about-digikey
+- link "Careers":
+  - /url: /en/resources/human-resources/careers
+- link "Newsroom":
+  - /url: /en/newsroom
+- link "Sell on DigiKey.com":
+  - /url: /en/resources/sell-on-dk
+- link "Site map":
+  - /url: /en/help/site-map
+- link "Tariff information":
+  - /url: /en/resources/tariff-resources
+- heading "Contact and support" [level=4]
+- link "Contact us":
+  - /url: javascript:dk.modal("#helpModal").show()
+- link "Help and support":
+  - /url: /en/help-support
+- link "Order status":
+  - /url: /orderhistory/guest/orderstatus
+- link "Returns and order issues":
+  - /url: /mydigikey/returns
+- link "Shipping rates/options":
+  - /url: /en/help-support/delivery-information/delivery-time-and-cost
+- link "Terms & Conditions":
+  - /url: /en/terms-and-conditions
+- link "Privacy Notice":
+  - /url: /en/help/Privacy
+- link "Trade Compliance":
+  - /url: /en/help/trade-compliance-program
+- link "Accessibility Statement":
+  - /url: /en/help-support/fraud-and-security/accessibility-statement
+- text: Cookie Settings
+- link "Do Not Sell / Do Not Share My Personal Information":
+  - /url: /en/help/optoutsaleshare
+- generic: "Local Support: 701 Brooks Avenue South, Thief River Falls, MN 56701 USA"
+- generic: Copyright © 1995-2026, DigiKey.
+- generic: All Rights Reserved.
+- link:
+  - /url: /en/help/authorized-distributor
+- link:
+  - /url: /en/help/authorized-distributor
+- list:
+  - listitem: FedEx
+  - listitem: UPS
+- list:
+  - listitem: UPS

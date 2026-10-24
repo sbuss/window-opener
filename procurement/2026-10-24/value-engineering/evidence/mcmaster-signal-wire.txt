@@ -1,0 +1,437 @@
+- banner:
+  - button "BROWSE CATALOG"
+  - link "McMaster-Carr Logo":
+    - /url: /
+    - img "McMaster-Carr Logo"
+  - button "close"
+  - list:
+    - link "Abrading & Polishing Abrading & Polishing":
+      - /url: /products/abrading-and-polishing/
+      - img "Abrading & Polishing"
+      - generic: Abrading & Polishing
+    - link "Building & Grounds Building & Grounds":
+      - /url: /products/building-and-grounds/
+      - img "Building & Grounds"
+      - generic: Building & Grounds
+    - link "Electrical & Lighting Electrical & Lighting":
+      - /url: /products/electrical-and-lighting/
+      - img "Electrical & Lighting"
+      - generic: Electrical & Lighting
+    - link "Fabricating Fabricating":
+      - /url: /products/fabricating/
+      - img "Fabricating"
+      - generic: Fabricating
+    - link "Fastening & Joining Fastening & Joining":
+      - /url: /products/fastening-and-joining/
+      - img "Fastening & Joining"
+      - generic: Fastening & Joining
+    - link "Filtering Filtering":
+      - /url: /products/filtering/
+      - img "Filtering"
+      - generic: Filtering
+    - link "Flow & Level Control Flow & Level Control":
+      - /url: /products/flow-and-level-control/
+      - img "Flow & Level Control"
+      - generic: Flow & Level Control
+    - link "Furniture & Storage Furniture & Storage":
+      - /url: /products/furniture-and-storage/
+      - img "Furniture & Storage"
+      - generic: Furniture & Storage
+    - link "Hand Tools Hand Tools":
+      - /url: /products/hand-tools/
+      - img "Hand Tools"
+      - generic: Hand Tools
+    - link "Hardware Hardware":
+      - /url: /products/hardware/
+      - img "Hardware"
+      - generic: Hardware
+    - link "Heating & Cooling Heating & Cooling":
+      - /url: /products/heating-and-cooling/
+      - img "Heating & Cooling"
+      - generic: Heating & Cooling
+    - link "Lubricating Lubricating":
+      - /url: /products/lubricating/
+      - img "Lubricating"
+      - generic: Lubricating
+    - link "Material Handling Material Handling":
+      - /url: /products/material-handling/
+      - img "Material Handling"
+      - generic: Material Handling
+    - link "Measuring & Inspecting Measuring & Inspecting":
+      - /url: /products/measuring-and-inspecting/
+      - img "Measuring & Inspecting"
+      - generic: Measuring & Inspecting
+    - link "Office Supplies & Signs Office Supplies & Signs":
+      - /url: /products/office-supplies-and-signs/
+      - img "Office Supplies & Signs"
+      - generic: Office Supplies & Signs
+    - link "Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings":
+      - /url: /products/pipe-tubing-hose-and-fittings/
+      - img "Pipe, Tubing, Hose & Fittings"
+      - generic: Pipe, Tubing, Hose & Fittings
+    - link "Plumbing and Janitorial Plumbing and Janitorial":
+      - /url: /products/plumbing-and-janitorial/
+      - img "Plumbing and Janitorial"
+      - generic: Plumbing and Janitorial
+    - link "Power Transmission Power Transmission":
+      - /url: /products/power-transmission/
+      - img "Power Transmission"
+      - generic: Power Transmission
+    - link "Pressure & Temperate Control Pressure & Temperate Control":
+      - /url: /products/pressure-and-temperature-control/
+      - img "Pressure & Temperate Control"
+      - generic: Pressure & Temperate Control
+    - link "Pulling & Lifting Pulling & Lifting":
+      - /url: /products/pulling-and-lifting/
+      - img "Pulling & Lifting"
+      - generic: Pulling & Lifting
+    - link "Raw Materials Raw Materials":
+      - /url: /products/raw-materials/
+      - img "Raw Materials"
+      - generic: Raw Materials
+    - link "Safety Supplies Safety Supplies":
+      - /url: /products/safety-supplies/
+      - img "Safety Supplies"
+      - generic: Safety Supplies
+    - link "Sawing & Cutting Sawing & Cutting":
+      - /url: /products/sawing-and-cutting/
+      - img "Sawing & Cutting"
+      - generic: Sawing & Cutting
+    - link "Sealing Sealing":
+      - /url: /products/sealing/
+      - img "Sealing"
+      - generic: Sealing
+    - link "Shipping Shipping":
+      - /url: /products/shipping/
+      - img "Shipping"
+      - generic: Shipping
+    - link "Suspending Suspending":
+      - /url: /products/suspending/
+      - img "Suspending"
+      - generic: Suspending
+  - link "5 6 2. 6 9 2. 5 9 1 1.":
+    - /url: tel:+15626925911
+    - text: (562) 692-5911
+  - link "Email Us":
+    - /url: "#"
+  - link "Log in":
+    - /url: "#"
+    - text: Log in
+  - link "McMaster-Carr logo":
+    - /url: /
+    - img "McMaster-Carr logo"
+  - textbox "Search"
+  - textbox
+  - button "Submit"
+  - button "Search by image"
+  - navigation:
+    - list:
+      - link "Order":
+        - /url: /orders
+      - generic: "11"
+      - generic: 1 Each
+      - generic: View Order
+      - link "Order History":
+        - /url: /order-history
+- main:
+  - link "Forward":
+    - /url: "#"
+  - link "Print":
+    - /url: "#"
+  - text: "|"
+  - link "Is this page helpful?":
+    - /url: "#"
+  - text: "|"
+  - link "Find alternative products":
+    - /url: "#"
+    - text: Find alternative products
+  - text: "|"
+  - heading "Stranded Lead Wire" [level=1]
+  - heading "300V AC, 22 Wire Gauge" [level=3]
+  - button "image container":
+    - img "Image of Product. Side1 orientation. Stranded Lead Wire, 300V AC, 22 Wire Gauge."
+  - button "technical drawing container":
+    - img "Technical Drawing of Stranded Lead Wire, 300V AC, 22 Wire Gauge."
+    - button "print technical drawing":
+  - generic: 2-D PDF
+  - text: 1 each added to your order
+  - link "October 24":
+    - /url: /orders
+  - text: .
+  - generic: Outer Jacket Color
+  - link "White":
+    - /url: /8054T13/
+    - generic: White
+  - generic: Length, ft.
+  - link "25":
+    - /url: /8054T13/
+    - generic: "25"
+  - generic: 8054T13
+  - generic: $3.91 each
+  - textbox: "1"
+  - generic: Quantity
+  - text: Each
+  - text: 1 each added to your
+  - link "order":
+    - /url: /orders
+  - text: . Delivers Monday 7-9 am
+  - button "ADD TO ORDER" [active]
+  - combobox "Select CAD file type":
+    - text: 3-D Solidworks
+  - link:
+    - /url: /mvD/Library/CAD2/20260117/2AC53B12/8054T173_Stranded Wire.SLDPRT
+    - button: Download
+  - table:
+    - rowgroup:
+      - row "Wire Construction Stranded":
+        - cell "Wire Construction":
+          - generic: Wire Construction
+        - cell "Stranded":
+          - paragraph: Stranded
+      - row "Voltage 300V AC":
+        - cell "Voltage":
+          - generic: Voltage
+        - cell "300V AC":
+          - paragraph: 300V AC
+      - row "Length 25 ft.":
+        - cell "Length":
+          - generic: Length
+        - cell "25 ft.":
+          - paragraph: 25 ft.
+      - row "American Wire Gauge (AWG) 22":
+        - cell "American Wire Gauge (AWG)":
+          - generic: American Wire Gauge (AWG)
+        - cell "22":
+          - paragraph: "22"
+      - row "Wire Strand Count 7/30":
+        - cell "Wire Strand Count":
+          - generic: Wire Strand Count
+        - cell "7/30":
+          - paragraph: 7/30
+      - row "Current @ Temperature 10 amp @ 86° F":
+        - cell "Current @ Temperature":
+          - generic: Current @ Temperature
+        - cell "10 amp @ 86° F":
+          - paragraph: 10 amp @ 86° F
+      - row "OD 0.06\"":
+        - cell "OD":
+          - generic: OD
+        - cell "0.06\"":
+          - paragraph: 0.06"
+      - row "Temperature Range -40° F to 220° F":
+        - cell "Temperature Range":
+          - generic: Temperature Range
+        - cell "-40° F to 220° F":
+          - paragraph: "-40° F to 220° F"
+      - row "Outer Jacket Material PVC":
+        - cell "Outer Jacket Material":
+          - generic: Outer Jacket Material
+        - cell "PVC":
+          - paragraph: PVC
+      - row "Certification CSA Certified, UL Recognized Component":
+        - cell "Certification":
+          - generic: Certification
+        - cell "CSA Certified, UL Recognized Component":
+          - paragraph: CSA Certified, UL Recognized Component
+      - row "Flammability Rating UL 2556 VW-1":
+        - cell "Flammability Rating":
+          - generic: Flammability Rating
+        - cell "UL 2556 VW-1":
+          - paragraph: UL 2556 VW-1
+      - row "AWM Style 1007, 1569":
+        - cell "AWM Style":
+          - generic: AWM Style
+        - cell "1007, 1569":
+          - paragraph: 1007, 1569
+      - row "Outer Jacket Color White":
+        - cell "Outer Jacket Color":
+          - generic: Outer Jacket Color
+        - cell "White":
+          - paragraph: White
+      - row "CSA File Number 049714_0_000":
+        - cell "CSA File Number":
+          - generic: CSA File Number
+        - cell "049714_0_000":
+          - paragraph: 049714_0_000
+      - row "Flexibility Flexible":
+        - cell "Flexibility":
+          - generic: Flexibility
+        - cell "Flexible":
+          - paragraph: Flexible
+      - row "Manufacturer":
+        - cell "Manufacturer":
+          - generic: Manufacturer
+        - cell:
+          - paragraph
+      - row "Name Consolidated Electronic Wire & Cable":
+        - cell "Name":
+          - generic: Name
+        - cell "Consolidated Electronic Wire & Cable":
+          - paragraph: Consolidated Electronic Wire & Cable
+      - row "Model Number 818-9-G":
+        - cell "Model Number":
+          - generic: Model Number
+        - cell "818-9-G":
+          - paragraph: 818-9-G
+      - row "Number of Wires 1":
+        - cell "Number of Wires":
+          - generic: Number of Wires
+        - cell "1":
+          - paragraph: "1"
+      - row "Performance Flame Retardant":
+        - cell "Performance":
+          - generic: Performance
+        - cell "Flame Retardant":
+          - paragraph: Flame Retardant
+      - row "Shielding Unshielded":
+        - cell "Shielding":
+          - generic: Shielding
+        - cell "Unshielded":
+          - paragraph: Unshielded
+      - row "Signal Type Power":
+        - cell "Signal Type":
+          - generic: Signal Type
+        - cell "Power":
+          - paragraph: Power
+      - row "System of Measurement Inch":
+        - cell "System of Measurement":
+          - generic: System of Measurement
+        - cell "Inch":
+          - paragraph: Inch
+      - row "UL File Number E49701":
+        - cell "UL File Number":
+          - generic: UL File Number
+        - cell "E49701":
+          - paragraph: E49701
+      - row "Wire and Cable Use Hook-Up and Lead":
+        - cell "Wire and Cable Use":
+          - generic: Wire and Cable Use
+        - cell "Hook-Up and Lead":
+          - paragraph: Hook-Up and Lead
+      - row "Wire Material Tin-Plated Copper":
+        - cell "Wire Material":
+          - generic: Wire Material
+        - cell "Tin-Plated Copper":
+          - paragraph: Tin-Plated Copper
+      - row "Country of Origin United States":
+        - cell "Country of Origin":
+          - generic: Country of Origin
+        - cell "United States":
+          - paragraph: United States
+      - row "DFARS Compliance Specialty Metals COTS-Exempt":
+        - cell "DFARS Compliance":
+          - generic: DFARS Compliance
+        - cell "Specialty Metals COTS-Exempt":
+          - paragraph: Specialty Metals COTS-Exempt
+      - row "Export Control Classification Number (ECCN) EAR99":
+        - cell "Export Control Classification Number (ECCN)":
+          - generic: Export Control Classification Number (ECCN)
+        - cell "EAR99":
+          - paragraph: EAR99
+      - row "REACH Compliance REACH (EC 1907/2006) (02/04/2026, 253 SVHC) Compliant":
+        - cell "REACH Compliance":
+          - generic: REACH Compliance
+        - cell "REACH (EC 1907/2006) (02/04/2026, 253 SVHC) Compliant":
+          - paragraph: REACH (EC 1907/2006) (02/04/2026, 253 SVHC) Compliant
+      - row "RoHS Compliance RoHS 3 (2015/863/EU) Compliant":
+        - cell "RoHS Compliance":
+          - generic: RoHS Compliance
+        - cell "RoHS 3 (2015/863/EU) Compliant":
+          - paragraph: RoHS 3 (2015/863/EU) Compliant
+      - row "Schedule B Number 854449.3080":
+        - cell "Schedule B Number":
+          - generic: Schedule B Number
+        - cell "854449.3080":
+          - paragraph: "854449.3080"
+      - row "U.S.–Mexico–Canada Agreement (USMCA) Qualifying Yes":
+        - cell "U.S.–Mexico–Canada Agreement (USMCA) Qualifying":
+          - generic: U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+        - cell "Yes":
+          - paragraph: "Yes"
+  - paragraph: Also known as hook-up wire, this wire is primarily used for wiring electrical panels, lighting, and plant floor equipment. It meets UL 1007, UL 1015, or UL 1569 for appliance wiring.
+  - paragraph:
+    - text: Stranded
+    - generic: Wire—
+    - text: Stranded wire is flexible, so it’s pliable enough to be pulled around corners. The strand count is the number of strands followed by the size of the individual strand. The higher the number of strands, the more flexible the wire.
+  - paragraph:
+    - generic: UL 2556
+    - text: VW-
+    - generic: 1—
+    - text: Flame rated VW-1 wire meets requirements for preventing the spread of flames based on a timed test with vertically suspended material.
+  - generic: Compatible Products for This Lead Wire
+  - heading "Secure connection" [level=6]
+  - link "Terminals 220 products":
+    - /url: /products/terminals-ferrules-and-lugs/8054T173~secure-connection-terminals~~2q3T5wFm~2q3SGKE4/
+    - paragraph: Terminals
+    - paragraph: 220 products
+  - link "Ferrules 22 products":
+    - /url: /products/terminals-ferrules-and-lugs/8054T173~secure-connection-ferrules~~2q3T5wFm~2q3SHYlL/
+    - paragraph: Ferrules
+    - paragraph: 22 products
+  - link "Wire Splices 29 products":
+    - /url: /products/wire-splices-connectors-and-taps/8054T173~secure-connection-wire-splices~~2q3T5wFm~2q3SGIqB/
+    - paragraph: Wire Splices
+    - paragraph: 29 products
+  - link "Wire Connectors 34 products":
+    - /url: /products/wire-splices-connectors-and-taps/8054T173~secure-connection-wire-connectors~~2q3T5wFm~2q3SP0Q6/
+    - paragraph: Wire Connectors
+    - paragraph: 34 products
+  - heading "Protect" [level=6]
+  - link "Heat-Shrink Tubing 40 products":
+    - /url: /products/heat-shrink-tubing/8054T173~protect-heat-shrink-tubing~~2q3SVCZ7~2q3SGJ3h/
+    - paragraph: Heat-Shrink Tubing
+    - paragraph: 40 products
+  - heading "Transfer current" [level=6]
+  - link "Terminal Blocks 384 products":
+    - /url: /products/terminal-blocks/8054T173~transfer-current-terminal-blocks~~2q3T5wHR~2q3SGJ5u/
+    - paragraph: Terminal Blocks
+    - paragraph: 384 products
+  - link "Distribution Bars 22 products":
+    - /url: /products/distribution-bars/8054T173~transfer-current-distribution-bars~~2q3T5wHR~2q3SEKUR/
+    - paragraph: Distribution Bars
+    - paragraph: 22 products
+  - heading "Branch circuit" [level=6]
+  - link "Wire Taps 3 products":
+    - /url: /products/wire-splices-connectors-and-taps/8054T173~branch-circuit-wire-taps~~2q3YLRZX~2q3SOzIZ/
+    - paragraph: Wire Taps
+    - paragraph: 3 products
+- contentinfo:
+  - link "Home":
+    - /url: /
+  - text: "|"
+  - link "Locations":
+    - /url: /contact
+  - text: "|"
+  - link "Returns":
+    - /url: /returns
+  - text: "|"
+  - link "International Orders":
+    - /url: /international
+  - text: "|"
+  - link "Careers":
+    - /url: /careers
+  - text: "|"
+  - link "Mobile App":
+    - /url: /mobile
+  - text: "|"
+  - link "Solidworks Add-In":
+    - /url: /solidworksaddin
+  - text: "|"
+  - link "eProcurement":
+    - /url: /eprocurement
+  - text: "|"
+  - link "API":
+    - /url: /help/api
+  - text: "|"
+  - link "Help":
+    - /url: /help
+  - text: "|"
+  - link "Settings":
+    - /url: /settings
+  - text: By using this website, you agree to our
+  - link "Terms and Conditions":
+    - /url: /termsandconditions
+  - text: and
+  - link "Privacy Policy":
+    - /url: /privacypolicy
+- status: 1Password menu is available. Press down arrow to select.

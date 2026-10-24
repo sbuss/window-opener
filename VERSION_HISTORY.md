@@ -1,5 +1,15 @@
 # Model milestones
 
+## Procurement VE1 — wire, packaging and shipping reduction — 2026-10-24
+
+Branch: `codex/dimensional-torque-audit`. Procurement and documentation milestone; native T8.1 CAD, all geometry sources and manufacturing exports remain unchanged. Current native SHA256 remains `965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8`. Existing measured interfaces and unresolved physical commissioning/preflight requirements are retained.
+
+Replaces DigiKey cut-wire purchases with configured McMaster spools:50 conductor-ft16AWG and125 conductor-ft22AWG for$33.23 versus$94.98. Both replacements are stranded tinned copper with220F/104.4C PVC insulation; nominal six-wire area is20.1% of the existing9.906mm-ID conduit. Short Qualtek1/8in and1/4in refill packs cost$3.12 and share DigiKey's main shipment, eliminating two$16.98 independent package charges. The same Pololu2991 is now purchased directly for$6.45 freight instead of$9.95 through DigiKey. No changes to motor, driver model, supply, fuse, switch, limits, schematic or mechanical components. Corrects conduit ordering to25feet at$1.02/ft and the current ServoCity bearing purchase URL.
+
+Current stock parts$428.13; confirmed freight$62.55; DigiKey estimated tariff$31.09. Comparable subtotal$521.77 versus$624.11, a$102.34 reduction before tax, McMaster shipping, fabrication and printing. McMaster's revised11-line merchandise basket is$134.85; freight intentionally remains unconfirmed at the user's request and may change with the added spools. DigiKey destination checkout19lines shows$215.28 including its Winco shipping, tariff and estimated tax. No orders or quote emails sent.
+
+Updated current buying JSON/CSV/Markdown/HTML, DigiKey import, M2 purchasing BOM/instructions and download copies. Reproducible procurement overlay and targeted arithmetic, quantities, circuit-selection, wire, privacy, local-link and native-preservation checks live in `procurement/2026-10-24/value-engineering/`. Supplier evidence is saved without personal contact/address data. CAD validity, nominal wire area and catalog thermal ratings are not physical proof of installation, stopping, traction or hot operation.
+
 ## Rev T8.1 dimensional, torque and heat corrections — 2026-10-24
 
 Branch: `codex/dimensional-torque-audit`. Supersedes T8 sizing/heat figures below while retaining the stock 437 RPM motor, all purchased SKUs and $495.96 stock subtotal. Native SHA256: `965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8`.

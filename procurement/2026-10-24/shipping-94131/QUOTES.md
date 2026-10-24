@@ -1,5 +1,7 @@
 # Shipping quotes to 94131 — 24 October 2026
 
+Historical baseline carts. Superseded for purchasing by [procurement VE1](../value-engineering/README.md); the original observations below remain preserved for the cost comparison.
+
 Status: **destination-specific quotes obtained for every stock-parts supplier except McMaster.** No orders placed. CAD, component selections and manufacturing files unchanged. Initially inspected carts were empty. Recipient/address/contact details supplied by the user were used only for quotes and are excluded from these records.
 
 | Vendor / fulfillment route | Parts subtotal | Selected quoted shipping | Service | Evidence |

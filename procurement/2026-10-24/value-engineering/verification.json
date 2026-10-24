@@ -1,0 +1,344 @@
+{
+  "pass_all": true,
+  "check_count": 80,
+  "checks": [
+    {
+      "name": "Unique purchasing references",
+      "pass": true
+    },
+    {
+      "name": "Quantities and prices multiply",
+      "pass": true
+    },
+    {
+      "name": "Stock subtotal",
+      "pass": true
+    },
+    {
+      "name": "Basket parts reconcile",
+      "pass": true
+    },
+    {
+      "name": "Known freight reconciles",
+      "pass": true
+    },
+    {
+      "name": "No invented McMaster freight",
+      "pass": true
+    },
+    {
+      "name": "No fully delivered price",
+      "pass": true
+    },
+    {
+      "name": "Quoted subtotal arithmetic",
+      "pass": true
+    },
+    {
+      "name": "Comparison arithmetic",
+      "pass": true
+    },
+    {
+      "name": "Existing seven fulfillment groups",
+      "pass": true
+    },
+    {
+      "name": "ServoCity basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "AndyMark basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "McMaster-Carr basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "BelMetric basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "DigiKey basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "Pololu basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "JW Winco basket arithmetic",
+      "pass": true
+    },
+    {
+      "name": "Configured McMaster basket",
+      "pass": true
+    },
+    {
+      "name": "Conduit uses actual ordering units",
+      "pass": true
+    },
+    {
+      "name": "Combined DigiKey/Winco cart",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D01",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D05",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D07",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D10",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D11",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection P02",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection P03",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection S32",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T7_UPPER5",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D02",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection D03",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection F01",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection F35",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection H02",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection H08",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection H11",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection H07",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T2_FIN4",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T2_FIN5",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T2_M4_CS12",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T2_M4_CS20",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T7_HINGE_WASHER",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T_N4",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T_N5",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection T_W5",
+      "pass": true
+    },
+    {
+      "name": "Mechanical selection H01",
+      "pass": true
+    },
+    {
+      "name": "Native CAD preserved",
+      "pass": true
+    },
+    {
+      "name": "No duplicate driver",
+      "pass": true
+    },
+    {
+      "name": "Wire spool quantities",
+      "pass": true
+    },
+    {
+      "name": "Original wire lengths preserved",
+      "pass": true
+    },
+    {
+      "name": "Route plus allowances",
+      "pass": true
+    },
+    {
+      "name": "Nominal six-wire area below prior 24 percent",
+      "pass": true
+    },
+    {
+      "name": "Wire rated above existing 60 C ambient limit",
+      "pass": true
+    },
+    {
+      "name": "105 C class wire calculation consistent",
+      "pass": true
+    },
+    {
+      "name": "Power loop drop below prior 1.5 V startup allowance",
+      "pass": true
+    },
+    {
+      "name": "Both tubing packs have adequate length",
+      "pass": true
+    },
+    {
+      "name": "Import has exact live 19 lines",
+      "pass": true
+    },
+    {
+      "name": "No wire or duplicate driver in DigiKey import",
+      "pass": true
+    },
+    {
+      "name": "Short tubing SKUs in import",
+      "pass": true
+    },
+    {
+      "name": "Winco import separately fulfilled",
+      "pass": true
+    },
+    {
+      "name": "M2 BOM matches purchasing quantities",
+      "pass": true
+    },
+    {
+      "name": "Matching viewer download purchase_ledger.csv",
+      "pass": true
+    },
+    {
+      "name": "Matching viewer download digikey_import.csv",
+      "pass": true
+    },
+    {
+      "name": "Destination checkout evidence",
+      "pass": true
+    },
+    {
+      "name": "Oversized tubing shipments eliminated",
+      "pass": true
+    },
+    {
+      "name": "McMaster actual merchandise observation",
+      "pass": true
+    },
+    {
+      "name": "Actual direct Pololu observation",
+      "pass": true
+    },
+    {
+      "name": "Manufacturer wire temperature evidence",
+      "pass": true
+    },
+    {
+      "name": "No private contact data in qualtek-quarter-inch-pack.txt",
+      "pass": true
+    },
+    {
+      "name": "No private contact data in digikey-shipping.txt",
+      "pass": true
+    },
+    {
+      "name": "No private contact data in mcmaster-revised-cart.txt",
+      "pass": true
+    },
+    {
+      "name": "No private contact data in mcmaster-signal-wire.txt",
+      "pass": true
+    },
+    {
+      "name": "No private contact data in pololu-direct.txt",
+      "pass": true
+    },
+    {
+      "name": "No private contact data in mcmaster-power-wire.txt",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link comparison.html",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link current_purchase_ledger.csv",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link current_digikey_import.csv",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link manual_wiring.html",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link sendcutsend_rev_t8.zip",
+      "pass": true
+    },
+    {
+      "name": "Current price visible in shopping page",
+      "pass": true
+    }
+  ],
+  "wire_screen": {
+    "conduit_id_mm": 9.906,
+    "power_OD_mm": 2.2859999999999996,
+    "signal_OD_mm": 1.5239999999999998,
+    "nominal_area_fill_percent": 20.118343195266263,
+    "wire_max_C": 104.44444444444444,
+    "loop_40ft_16AWG_resistance_60C_ohm": 0.185892608,
+    "motor_drop_2A_V": 0.371785216,
+    "motor_drop_7_27A_V": 1.3514392601599998,
+    "physical_pull_tested": false,
+    "continuous_flex_life_qualified": false
+  },
+  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
+  "geometry_changed": false,
+  "circuit_changed": false,
+  "physical_validation": false,
+  "mcmaster_freight_unconfirmed": true,
+  "orders_placed": false
+}
