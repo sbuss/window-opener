@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-23",
+  "desired_stroke_seconds": [
+    10,
+    15
+  ],
+  "pulley_turns_estimate": [
+    15,
+    20
+  ],
+  "pulley_turns_measured": false,
+  "pull_lbf_provisional_upper_bound": 10,
+  "turning_force_measured": false,
+  "rope_grip_clarification": "Rope moves freely unless user pulls it down onto pulley. Earlier hand-force estimates combine seating tension and differential driving tension; they are not a measured net turning force.",
+  "temperature_estimated_peak_F": 140,
+  "temperature_is_hard_requirement": false,
+  "150F_mandatory": false,
+  "current_T7_buying_release": "superseded_for_new_speed_and_possible_load",
+  "native_geometry_changed": false
+}

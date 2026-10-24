@@ -1,5 +1,12 @@
 # Motor selection audit — 23 October 2026
 
+**Superseded for selection:** the user subsequently specified a10–15second
+stroke,15–20pulley turns and a possible10lbf pull. The loose rope also needs
+seating tension,so that hand-force estimate is not confirmed net turning force.
+See the [new requirements](../fast-drive-2026-10-23/README.md). The following audit
+is preserved for its earlier5lbf/slow-travel assumptions; its recommendation is
+not the current buying instruction.
+
 **Keep the selected $15.58 E-S Motor for the attended prototype.** Its catalog
 rated output torque and speed suit the estimated load, and its interfaces match
 the checked T7 assembly. A broader search found a cheaper DigiKey motor and

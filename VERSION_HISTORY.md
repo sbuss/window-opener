@@ -1,5 +1,21 @@
 # Model milestones
 
+## Faster-stroke requirements — 2026-10-23
+
+The user requires10–15seconds,estimates15–20pulley revolutions,and raised possible
+hand pull to10lbf. The rope must be pulled down to seat it,so hand pull is not a
+measurement of differential turning force. A two-weight rope test is documented;
+the user will confirm travel count and can test force without buying a scale.
+Use20turns and10lbf as conservative provisional cases,not verified measurements.
+
+New requirements/calculations are in`research/fast-drive-2026-10-23/`. The old
+motor recommendation is superseded for speed. Buying pages now flag the previous
+$326.57 basket and T7 fabrication files as awaiting a coordinated faster-drive
+revision. No replacement motor or electrical kit is released, and native CAD and
+fabrication/print geometry remain unchanged. A24V Saturn candidate has a published
+rated point in the required performance range but needs new interfaces and fault
+current control; catalog feasibility does not constitute integration approval.
+
 ## Temperature requirement clarification — 2026-10-23
 
 The user clarified that the space may top out near 140°F and that 150°F is not

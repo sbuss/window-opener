@@ -2,6 +2,8 @@
   "date": "2026-10-23",
   "revision": "T7 purchasing P1 + manual M1",
   "delivery_zip": "94131",
+  "purchasing_release_status": "superseded_for_new_speed_requirement",
+  "purchasing_release_note": "Purchasing revision required: the user now wants a 10\u201315 second stroke, estimates 15\u201320 pulley turns, and may need up to 10 lbf net rope pull. Actual turning force is unmeasured because hand pull also seats the loose rope. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.",
   "route_ft": 20,
   "conductor_ft": 75,
   "conduit_ft": 25,

@@ -5,6 +5,7 @@ import csv, hashlib, html, json
 
 R=Path(__file__).resolve().parent; ROOT=R.parents[1]
 T7=ROOT/'revisions/rev-t7-measured-fit'
+hold_note='Purchasing revision required: the user now wants a 10–15 second stroke, estimates 15–20 pulley turns, and may need up to 10 lbf net rope pull. Actual turning force is unmeasured because hand pull also seats the loose rope. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.'
 money=lambda x:Decimal(str(x)).quantize(Decimal('.01'), rounding=ROUND_HALF_UP)
 core=json.loads((T7/'output/bom.json').read_text())
 rows=[]
@@ -55,6 +56,7 @@ for vendor in order:
           'Group all these lines into one order;freight and tax require cart confirmation for 94131.'))
 total=sum((Decimal(r['line_total']) for r in rows), Decimal(0))
 report=dict(date='2026-10-23', revision='T7 purchasing P1 + manual M1', delivery_zip='94131',
+    purchasing_release_status='superseded_for_new_speed_requirement', purchasing_release_note=hold_note,
     route_ft=20, conductor_ft=75, conduit_ft=25, purchase_lines=len(rows), fulfillment_groups=len(baskets),
     prior_fulfillment_groups=8, stock_subtotal_usd=str(total), known_marketplace_shipping_usd='16.90',
     delivered_total_usd=None, tax_not_quoted=True, other_shipping_not_quoted=True,
@@ -72,7 +74,7 @@ with (R/'digikey_import.csv').open('w', newline='') as f:
     for r in electrical['items']:
         writer.writerow([dk_skus.get(r['id'], r['sku'].replace(', Digi-Spool cut length','')), r['quantity'], r['id']])
 
-notes=[
+notes=[hold_note,
  'The 28 mm usable front flat accepts the 22 mm keeper: 6 mm total spare length. Native placement has 1 mm and 5 mm end margins. Keep the approved jaw plates; no filing of the existing yoke is specified.',
  'The user approved keeping the simple attachment plates. Custom pieces are S01 metal base, S02 rear hanger, S03 front plate, S04 keeper and two printed ASA cover halves. All other mechanism components and hardware are stock.',
  'McMaster 8896T104 replaces Ace National N222-422 with matching mounting interfaces. The catalogs use different height conventions: 2 inch inside height corresponds to approximately 2.25 inch overall. This saves $4.74 and removes the Ace shipment. Use its two included nuts.',
@@ -82,13 +84,14 @@ notes=[
  'The 20 ft main route uses 40 ft of conductor. Buy 75 ft total 22 AWG, 105°C wire: this allows up to 4 ft per limit branch, about 1 m internal wiring and 20% cutting/slack margin. Label both ends of every conductor.',
  'The 25 ft flexible conduit purchase covers the 20 ft main route, including its moving loop, plus 5 ft reserve. It does not cover two additional 4 ft conduit branches. Use protected factory leads/local sleeving or measure extra branch conduit if needed. Rigid wall conduit can be a Home Depot pickup, but this matched continuous flexible run avoids transition fittings. Support the fixed run and leave the moving loop free.',
  'Manual M1 is attended hold-to-run. Endpoint limits inhibit their respective direction; releasing the switch stops motion. No ESP or smart-home parts are included. The 2 A fuse protects wiring and does not reliably trip at the published 1.6 A motor stall.',
- 'Motor sizing rechecked against six catalog motors: selected E-S rated torque 1.353 Nm at 14 RPM gives 2.40x the 0.565 Nm demand from the estimated 5 lbf pull. The cheaper DigiKey FIT0492-A has 1.56x reserve at 45 RPM and is not a checked drop-in. Keep the current selection for the attended prototype. User estimates about 140F peak; 150F is not a hard requirement or a reason alone to reject alternatives. Selected motor ambient/duty limits and actual traction remain unproven. See the motor audit in research/motor-sizing-2026-10-23.',
+ 'Historical motor audit: E-S rated torque 1.353 Nm at 14 RPM gives 2.40x the former 0.565 Nm demand from a 5 lbf estimate. This selection is superseded for the new 10–15 second stroke. User estimates about 140F peak; 150F is not a hard requirement. Selected motor ambient/duty limits and actual traction remain unproven. See research/fast-drive-2026-10-23 for the revised requirements.',
  'Wall anchors, conduit supports, tools and actual limit positions depend on the installation. The M3 allowance permits direct frame mounting if accessible; dry-fit limits against actual travel before drilling. No separate bracket is silently included.',
  'Prices were refreshed on 23 October from exact supplier variants and public pages. Shipping and tax can change at checkout. No orders or carts were changed.',
  'All 13 targeted purchase-interface checks pass. Native CAD and SendCutSend/print geometry remain unchanged: the confirmed 28 mm land already matches the model. The older larger conduit display proxy is retained; the replacement body, nut and thread envelopes were checked independently with no nominal solid interference. Actual centering, wobble, grip, travel and hot operation still need commissioning.',
 ]
 
 md=['# Current buying list — T7 / manual M1','',
+    '**'+hold_note+'**','',
     f'Updated 23 October 2026. Delivery ZIP **94131**. **${total:.2f} stock parts before fabrication, printing, tax and shipping.** Seven fulfillment groups, down from eight. Known Winco marketplace freight adds $16.90; all other freight is unquoted. This is not a delivered project quote.','',
     '**Front clamp measurement resolved:** 28 mm usable flat; 22 mm keeper; 6 mm total spare. Keep the simple attachment plates as approved.','',
     '## One order per fulfillment group','', '|Fulfillment|Lines|Parts subtotal|Shipping status|','|---|---:|---:|---|']
@@ -103,7 +106,7 @@ md+=['','[DigiKey upload CSV](digikey_import.csv) · [Full CSV](purchase_ledger.
 
 esc=html.escape
 head='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Current transom buying list</title><style>body{font:16px/1.5 system-ui;margin:0;background:#f5f4ee;color:#263c43}main{max-width:1180px;margin:auto;padding:30px 22px}h1{font-size:32px;line-height:1.1}h2{font-size:22px}h2 span{float:right}section{background:white;padding:20px;margin:22px 0;border:1px solid #d8dfda;border-radius:7px}.summary{font-size:25px}.note{background:#e8efe8;padding:16px;border-left:4px solid #52786b}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse}th, td{text-align:left;padding:10px 8px;vertical-align:top;border-bottom:1px solid #dce1dc}a{color:#166d78}small, details{font-size:13px}details p{max-width:920px}footer{font-size:14px}button, input{font:inherit;padding:10px}input{width:min(90%,500px)}@media(max-width:700px){main{padding:20px 12px}section{padding:12px}table{min-width:680px}h2 span{float:none;display:block}}@media print{input{display:none}section{break-inside:avoid}}</style><main>'''
-page=[head,'<h1>Transom opener / current buying list</h1>', f'<p class="summary">${total:.2f} parts · 7 fulfillment groups</p>',
+page=[head,'<h1>Transom opener / current buying list</h1>', '<p class="note"><strong>'+esc(hold_note)+'</strong></p>', f'<p class="summary">${total:.2f} previous parts · 7 fulfillment groups</p>',
  '<p>23 October 2026 · Delivery 94131 · Manual hold Open / Close; release to stop</p>',
  '<p class="note">Front clamp confirmed: <strong>28 mm flat land / 22 mm keeper</strong>. All hardware is off the shelf; the housing, base and approved attachment plates remain custom. Prices exclude fabrication, printing, tax and shipping. Winco separately lists $16.90 freight.</p>',
  '<p><a href="comparison.html">Current model</a> · <a href="current_purchase_ledger.csv">Full buying CSV</a> · <a href="current_digikey_import.csv">DigiKey upload CSV</a> · <a href="sendcutsend_rev_t7.zip">SendCutSend files</a></p>',
@@ -129,6 +132,8 @@ for source, dest in [('purchase_ledger.csv','current_purchase_ledger.csv'),('dig
     (T7/'output'/dest).write_bytes((R/source).read_bytes())
 (ROOT/'PARTS_TO_BUY.md').write_text(f'''# Transom opener purchasing list
 
+**{hold_note}**
+
 Use the [current vendor-grouped buying list](procurement/2026-10-23/BUYING_LIST.md), refreshed 23 October for ZIP 94131 and the 20 ft wall-switch route.
 
 **${total:.2f} stock parts; seven fulfillment groups, down from eight.** Includes manual M1 electrical parts, 75 ft total conductor, 25 ft UV-resistant flexible conduit and matching fittings. Excludes fabrication/printing, tax and shipping; the separate Winco shipment lists $16.90 freight. Other shipping is not quoted.
@@ -137,7 +142,7 @@ The front flat land is confirmed 28 mm and fits the 22 mm keeper. The user appro
 
 [Current shopping page](revisions/rev-t7-measured-fit/output/parts_list.html) · [Full CSV](procurement/2026-10-23/purchase_ledger.csv) · [DigiKey upload CSV](procurement/2026-10-23/digikey_import.csv) · [Purchase-interface checks](procurement/2026-10-23/purchase_fit_checks.json).
 
-Use the existing [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip),[upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md) and[ASA print ZIP](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip). This procurement update does not change native CAD or supplier geometry. T6 cartCM08B333/$99.44 remains historical and does not match T7.
+The preserved [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip),[upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md) and[ASA print ZIP](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip) belong to the previous slow version. They are not a fabrication release for the new speed/load requirements. Native CAD and supplier geometry remain unchanged. T6 cartCM08B333/$99.44 remains historical and does not match T7.
 
 [Current model](http://127.0.0.1:8787/output/comparison.html) · [Manual wiring](controls/manual-m1/README.md). Actual limit placement, wall fixings, centering/wobble, slip, full site travel and hot commissioning require installation checks. No order placed.
 ''')

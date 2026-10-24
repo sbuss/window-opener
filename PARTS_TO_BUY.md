@@ -1,5 +1,7 @@
 # Transom opener purchasing list
 
+**Purchasing revision required: the user now wants a 10–15 second stroke, estimates 15–20 pulley turns, and may need up to 10 lbf net rope pull. Actual turning force is unmeasured because hand pull also seats the loose rope. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.**
+
 Use the [current vendor-grouped buying list](procurement/2026-10-23/BUYING_LIST.md), refreshed 23 October for ZIP 94131 and the 20 ft wall-switch route.
 
 **$326.57 stock parts; seven fulfillment groups, down from eight.** Includes manual M1 electrical parts, 75 ft total conductor, 25 ft UV-resistant flexible conduit and matching fittings. Excludes fabrication/printing, tax and shipping; the separate Winco shipment lists $16.90 freight. Other shipping is not quoted.
@@ -8,6 +10,6 @@ The front flat land is confirmed 28 mm and fits the 22 mm keeper. The user appro
 
 [Current shopping page](revisions/rev-t7-measured-fit/output/parts_list.html) · [Full CSV](procurement/2026-10-23/purchase_ledger.csv) · [DigiKey upload CSV](procurement/2026-10-23/digikey_import.csv) · [Purchase-interface checks](procurement/2026-10-23/purchase_fit_checks.json).
 
-Use the existing [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip),[upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md) and[ASA print ZIP](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip). This procurement update does not change native CAD or supplier geometry. T6 cartCM08B333/$99.44 remains historical and does not match T7.
+The preserved [T7 SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip),[upload guide](revisions/rev-t7-measured-fit/sendcutsend/UPLOAD_GUIDE.md) and[ASA print ZIP](revisions/rev-t7-measured-fit/output/asa_print_rev_t7.zip) belong to the previous slow version. They are not a fabrication release for the new speed/load requirements. Native CAD and supplier geometry remain unchanged. T6 cartCM08B333/$99.44 remains historical and does not match T7.
 
 [Current model](http://127.0.0.1:8787/output/comparison.html) · [Manual wiring](controls/manual-m1/README.md). Actual limit placement, wall fixings, centering/wobble, slip, full site travel and hot commissioning require installation checks. No order placed.

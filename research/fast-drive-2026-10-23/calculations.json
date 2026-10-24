@@ -1,0 +1,7 @@
+{
+  "motor_rpm_for_20turn_15s": 198.42519685039372,
+  "motor_rpm_for_15turn_10s": 223.22834645669295,
+  "motor_torque_Nm_at_10lbf": 1.1298482902761668,
+  "minimum_normal_N_mu0p4_at_10lbf": 111.20554038151249,
+  "shaft_power_W_for_20turn_15s": 23.47716058471007
+}

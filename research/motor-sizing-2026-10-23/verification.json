@@ -20,7 +20,7 @@
     "audit_local_links": true
   },
   "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
-  "local_links_checked": 11,
+  "local_links_checked": 12,
   "geometry_changed": false,
   "physical_validation": false,
   "hot_service_qualified": false
