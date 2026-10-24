@@ -23,6 +23,7 @@ independent=data['pull_lbf']*(data['drive_wheel_diameter_mm']/25.4/2)*.112984829
 checks['independent_torque_units']=math.isclose(independent,calc['motor_torque_Nm'],rel_tol=1e-10)
 checks['radius_reduction']=math.isclose(calc['motor_torque_Nm']/calc['pulley_torque_Nm'],50.8/126,rel_tol=1e-12)
 checks['rated_not_stall']=math.isclose(calc['motors'][0]['rated_margin'],by['ES_selected']['rated_torque_Nm']/independent,rel_tol=1e-10)
+checks['temperature_preference_recorded']=data['ambient_target_C']==60 and data['temperature_basis']['hard_requirement'] is False and data['temperature_basis']['measured'] is False
 checks['heat_status_honest']=calc['hot_service_qualified'] is False and calc['physical_validation'] is False
 native=ROOT/'revisions/rev-t7-measured-fit/cad/transom_hybrid_rev_t7.FCStd'
 digest=hashlib.sha256(native.read_bytes()).hexdigest()
@@ -31,7 +32,7 @@ checks['native_and_interface_provenance']=digest==calc['native_sha256']==interfa
 checks['nominal_alignment']=interfaces['nominal_axis_offset_mm']<.001 and interfaces['nominal_shaft_height_above_floor_mm']==27
 ledger=json.loads((ROOT/'procurement/2026-10-23/purchase_ledger.json').read_text())
 motor=next(r for r in ledger['items'] if r['id']=='D01')
-checks['buying_selection_price_and_note']=motor['sku'].startswith('37SG-3530-270K') and motor['line_total']=='15.58' and '2.40x' in motor['note'] and '150F' in motor['note']
+checks['buying_selection_price_and_note']=motor['sku'].startswith('37SG-3530-270K') and motor['line_total']=='15.58' and '2.40x' in motor['note'] and '140F' in motor['note'] and '150F is not mandatory' in motor['note']
 checks['stock_basket_unchanged']=ledger['stock_subtotal_usd']=='326.57'
 links=0
 for link in re.findall(r'\]\(([^)]+)\)',(R/'AUDIT.md').read_text()):

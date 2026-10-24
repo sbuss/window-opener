@@ -6,7 +6,8 @@ DigiKey's $11.90 DFRobot FIT0492-A is $3.68 cheaper than the selected motor and
 exceeds the estimated running demand, although its 1.56× rated torque reserve
 misses the audit's 2× selection target. A comparable 15 RPM McMaster motor was
 also found. The historical $47.10 example is not a general consolidation premium.
-Neither alternative has been approved as a drop-in or qualified at 150°F.
+Neither alternative has been approved as a drop-in. The user subsequently clarified
+that about 140°F is an estimated peak; 150°F is not a hard requirement.
 
 The current T7 design does not have a verified complete basket from only these
 two storefronts. This is a sourcing comparison, not a replacement BOM or a new

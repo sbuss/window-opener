@@ -7,7 +7,7 @@
   "rated_torque_reserve_target": 2,
   "reference_pulley_turns": 15,
   "reference_turn_count_is_measured": false,
-  "ambient_target_C": 65.5555555556,
+  "ambient_target_C": 60,
   "motors": [
     {
       "id": "ES_selected",
@@ -72,7 +72,7 @@
       "current_CAD_fit": "32 mm motor requires another clamp/height stack; 98.9 mm body is 25.4 mm longer. Output-shaft engagement and rear clearance need new CAD checks.",
       "source_url": "https://www.servocity.com/16-rpm-hd-premium-planetary-gear-motor/",
       "drawing": "../thermal-audit-2026-10-15/ServoCity638264.pdf",
-      "verdict": "Suitable torque and low speed; not a thermal upgrade for 150 F and not a drop-in electrical/mechanical substitute. 20 A stall requires source-limited start/fault review."
+      "verdict": "Suitable torque and low speed. Published 60C ambient maximum reaches the approximate 140F review estimate, with no headroom; do not reject solely for lacking a 150F rating. Not a drop-in electrical/mechanical substitute; 20A stall requires source-limited start/fault review."
     },
     {
       "id": "ServoCity23",
@@ -93,7 +93,7 @@
       "current_CAD_fit": "32 mm mount and longer body require a revised fit check. Not drop-in approved.",
       "source_url": "https://www.servocity.com/23-rpm-hd-premium-planetary-gear-motor/",
       "drawing": "../thermal-audit-2026-10-15/ServoCity638266.pdf",
-      "verdict": "Suitable torque and speed; fails the stated 150 F ambient target and needs electrical/mechanical integration review."
+      "verdict": "Suitable torque and speed. Published 60C ambient maximum reaches the approximate 140F review estimate, with no headroom; 150F is not mandatory. Needs electrical/mechanical integration review."
     },
     {
       "id": "McMaster",
@@ -141,5 +141,12 @@
       "manufacturer_source": "https://www.nidec-components.com/j/catalog/dc-geared-motor/hg37.pdf",
       "verdict": "Speed matches but rated torque is only 4% above the conservative estimated running demand and misses 2x reserve. Reject for this uncertain load."
     }
-  ]
+  ],
+  "temperature_basis": {
+    "estimated_peak_F": 140,
+    "measured": false,
+    "hard_requirement": false,
+    "previous_150F_estimate_is_mandatory": false,
+    "note": "User clarified that the space may top out around 140F; 150F is an optional conservative stress case, not a selection veto. Local enclosure temperature remains unmeasured."
+  }
 }

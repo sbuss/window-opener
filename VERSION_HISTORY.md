@@ -1,5 +1,17 @@
 # Model milestones
 
+## Temperature requirement clarification — 2026-10-23
+
+The user clarified that the space may top out near 140°F and that 150°F is not
+a hard necessity. The motor audit now treats 140°F as an unmeasured peak estimate,
+not a guaranteed maximum, and 150°F only as an optional conservative stress case.
+ServoCity's published 60°C limit is at the review estimate with no headroom;
+those candidates are no longer rejected solely for lacking a 150°F rating.
+Selected motor, prices, CAD and fabrication geometry remain unchanged. The
+selected motor's ambient/duty rating is still unpublished. Existing conservative
+65.6°C wire-resistance calculations remain in place. Documentation, buying-list
+notes and machine-readable screening results are updated together.
+
 ## T7 motor selection audit — 2026-10-23
 
 Documentation and BOM-note supplement on `codex/purchase-consolidation`; no new

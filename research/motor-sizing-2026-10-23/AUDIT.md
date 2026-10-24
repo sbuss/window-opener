@@ -7,7 +7,10 @@ properly comparable low-speed alternatives. The earlier Pololu-only comparison
 was too narrow to support a general price conclusion.
 
 This is a catalog sizing and digital-interface audit. It does **not** establish
-150°F service capability or prove traction on the actual old pulley. No motor
+hot-service capability or prove traction on the actual old pulley. The user
+clarified that the space may top out around **140°F**; this is an estimate,
+not a measured maximum. **150°F is not a hard requirement**, and lack of a
+150°F rating is not by itself grounds to reject a candidate. No motor
 has been substituted, no native CAD or supplier geometry changed, and no order
 placed. Prices below exclude freight and tax.
 
@@ -118,13 +121,21 @@ At the estimated 5 lbf operating point the motor power balance gives about
 electrical-input-minus-shaft-output estimates, **not temperature predictions**.
 No winding thermal resistance, hot-duty curve or allowable ambient temperature
 is published in the selected motor's archived datasheet. Accordingly, this audit
-cannot qualify it at **150°F / 65.6°C**. Intermittent operation reduces average
+cannot establish its allowable hot ambient from catalog information alone.
+Intermittent operation reduces average
 heating but does not by itself prove a hot 2–3 minute stroke is acceptable.
 
 Both ServoCity sheets specify operating ambient **−10 to +60°C (140°F max)**,
-below the stated 150°F condition. They are not thermal upgrades. McMaster's
+which reaches the revised approximate peak estimate, with no temperature
+headroom. They remain candidates on temperature grounds; they are not rejected
+for failing to cover 150°F. Their published ambient limit is useful evidence
+that is absent for the selected motor, although the larger body, higher price
+and electrical integration still make the selected motor preferable for the
+attended prototype. McMaster's
 266°F figure is **Class B insulation**, not a permissible ambient temperature.
-No alternative in this comparison has been established as a 150°F solution.
+The earlier 150°F calculation may remain as a conservative stress case; it is
+not a procurement gate. The existing wire-drop calculation also retains its
+conservative 65.6°C copper resistance rather than reducing its allowance.
 Hot-service approval needs manufacturer limits plus a loaded hot-run check;
 it cannot be inferred from torque margin or a room-temperature CAD fit.
 

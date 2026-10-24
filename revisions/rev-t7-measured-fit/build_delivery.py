@@ -39,7 +39,7 @@ updates={q["id"]:q for q in json.loads(updates_path.read_text())["items"]} if up
 # Replace stale notes on retained changed components.
 for r in rows:
  if r['id']=='D02':r['note']='Black60A,2inch,Nub-bore am-3156_blk.25.4mm tire bridges measured23.62mm pulley rims;0.89mm centered overhang each side. Do not substitute a different bore or durometer.'
- if r['id']=='D01':r['note']='Exact 270:1 motor: 1.353 Nm rated at 14 RPM, versus 0.565 Nm required for the estimated 5 lbf pull (2.40x rated torque reserve). 37 mm case/6 mm D-shaft match T7; motor returns 2 mm forward to S2 station. Wheel retains independent stock bearings. Published ambient/duty qualification for 150F is not established; see research/motor-sizing-2026-10-23/AUDIT.md.'
+ if r['id']=='D01':r['note']='Exact 270:1 motor: 1.353 Nm rated at 14 RPM, versus 0.565 Nm required for the estimated 5 lbf pull (2.40x rated torque reserve). 37 mm case/6 mm D-shaft match T7; motor returns 2 mm forward to S2 station. Wheel retains independent stock bearings. User estimates about 140F peak; 150F is not mandatory. Motor ambient/duty rating remains unpublished; see research/motor-sizing-2026-10-23/AUDIT.md.'
  if r['id']=='D04':r['note']='Existing37mm clamp on two stock10mm spacers;M4x20 countersunk with nominally flush head gives5.2507mm nominal insertion. No flat washer under these four drive heads.'
  if r['id']=='D05':r['note']='Existing cartridge in stock32mm floor clamp. Clamp axis24mm above its foot plus3mm spacer matches motor axis27mm above common floor;no bent bearing flange.'
  if r['id']=='D10':r['note']='Stock1400-0032-0032 clamp;two3mm stock spacers,M4x12 countersunk screws attach to the flat base. No custom bearing seats or front flange.'

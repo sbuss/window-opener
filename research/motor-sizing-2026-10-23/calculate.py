@@ -24,7 +24,7 @@ for m in p['motors']:
       reference_15_turn_minutes_at_catalog_rated_point=p['reference_pulley_turns']/prpm,
       rated_point_input_W=12*m['rated_current_A'],rated_point_output_W=tr*2*math.pi*speed/60,
       rated_point_loss_W=heat,price_delta_vs_selected_usd=round(m['price_usd']-15.58,2),
-      ambient_target_status='unknown' if m['ambient_limit_C'] is None else ('pass_temperature_only' if m['ambient_limit_C']>=p['ambient_target_C'] else 'outside_published_range')))
+      ambient_target_status='unknown' if m['ambient_limit_C'] is None else ('at_published_limit_no_headroom' if math.isclose(m['ambient_limit_C'],p['ambient_target_C']) else 'within_published_range' if m['ambient_limit_C']>p['ambient_target_C'] else 'outside_review_estimate')))
 es=next(m for m in p['motors'] if m['id']=='ES_selected')
 # Interpolation between published no-load and rated points, not stall torque.
 fraction=torque/es['rated_torque_Nm']
@@ -32,7 +32,7 @@ current=es['no_load_current_A']+(es['rated_current_A']-es['no_load_current_A'])*
 speed=es['no_load_speed_rpm']+(es['rated_speed_rpm']-es['no_load_speed_rpm'])*fraction
 wiring=json.loads((ROOT/'controls/manual-m1/verification.json').read_text())['wire_route_assessment'];wireR=wiring['resistance_ohm']
 Nlo,Nhi=load_report['operating_normal_range_N'];mu=.4
-report=dict(date=p['date'],native_sha256=digest,load_is_user_estimate=True,rope_outer_radius_is_conservative=True,
+report=dict(date=p['date'],temperature_basis=p['temperature_basis'],native_sha256=digest,load_is_user_estimate=True,rope_outer_radius_is_conservative=True,
     worm_losses_already_in_rope_force=True,force_N=load,motor_torque_Nm=torque,pulley_torque_Nm=load*pulley_r,
     twofold_rated_torque_target_Nm=target,drive_to_pulley_speed_ratio=ratio,force_sensitivity=cases,motors=rows,
     selected_interpolation=dict(method='linear no-load to rated point at 12V; not a guaranteed curve',current_A=current,motor_rpm=speed,

@@ -265,7 +265,7 @@
     "unit_price_usd": 15.58,
     "line_total_usd": 15.58,
     "url": "https://www.robotshop.com/products/e-s-motor-gm37-geared-motor-w-encoder-12v-185rpm",
-    "note": "Exact 270:1 motor: 1.353 Nm rated at 14 RPM, versus 0.565 Nm required for the estimated 5 lbf pull (2.40x rated torque reserve). 37 mm case/6 mm D-shaft match T7; motor returns 2 mm forward to S2 station. Wheel retains independent stock bearings. Published ambient/duty qualification for 150F is not established; see research/motor-sizing-2026-10-23/AUDIT.md.",
+    "note": "Exact 270:1 motor: 1.353 Nm rated at 14 RPM, versus 0.565 Nm required for the estimated 5 lbf pull (2.40x rated torque reserve). 37 mm case/6 mm D-shaft match T7; motor returns 2 mm forward to S2 station. Wheel retains independent stock bearings. User estimates about 140F peak; 150F is not mandatory. Motor ambient/duty rating remains unpublished; see research/motor-sizing-2026-10-23/AUDIT.md.",
     "checked": "2026-10-23",
     "evidence": "procurement/2026-10-23/evidence/limits_motor_hinge_web.json"
   },

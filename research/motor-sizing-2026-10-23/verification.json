@@ -11,6 +11,7 @@
     "independent_torque_units": true,
     "radius_reduction": true,
     "rated_not_stall": true,
+    "temperature_preference_recorded": true,
     "heat_status_honest": true,
     "native_and_interface_provenance": true,
     "nominal_alignment": true,

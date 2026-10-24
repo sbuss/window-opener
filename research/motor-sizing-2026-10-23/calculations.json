@@ -1,5 +1,12 @@
 {
   "date": "2026-10-23",
+  "temperature_basis": {
+    "estimated_peak_F": 140,
+    "measured": false,
+    "hard_requirement": false,
+    "previous_150F_estimate_is_mandatory": false,
+    "note": "User clarified that the space may top out around 140F; 150F is an optional conservative stress case, not a selection veto. Local enclosure temperature remains unmeasured."
+  },
   "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
   "load_is_user_estimate": true,
   "rope_outer_radius_is_conservative": true,
@@ -76,7 +83,7 @@
       "rated_point_output_W": 3.3642881559188367,
       "rated_point_loss_W": 7.435711844081164,
       "price_delta_vs_selected_usd": 24.41,
-      "ambient_target_status": "outside_published_range"
+      "ambient_target_status": "at_published_limit_no_headroom"
     },
     {
       "id": "ServoCity23",
@@ -90,7 +97,7 @@
       "rated_point_output_W": 4.744508937834257,
       "rated_point_loss_W": 9.65549106216574,
       "price_delta_vs_selected_usd": 24.41,
-      "ambient_target_status": "outside_published_range"
+      "ambient_target_status": "at_published_limit_no_headroom"
     },
     {
       "id": "McMaster",
