@@ -1,5 +1,32 @@
 # Model milestones
 
+## T7 motor selection audit — 2026-10-23
+
+Documentation and BOM-note supplement on `codex/purchase-consolidation`; no new
+geometry release. Six 12 V geared motors were compared using rated torque and
+loaded speed, not stall advertising. Estimated 5 lbf rope pull requires 0.565 N·m
+at the 50.8 mm drive wheel. Selected E-S 270:1 motor provides 1.353 N·m at 14 RPM,
+a 2.40× rated reserve; its exact archived drawing matches the checked nominal
+T7 interfaces. A $11.90 DigiKey DFRobot alternative has enough nominal torque
+but 1.56× reserve and unvalidated substitution interfaces. ServoCity and McMaster
+have suitable higher-torque low-speed alternatives but require different mounts
+and electrical review. The earlier Pololu-only price example is superseded.
+
+Sources, calculations, dimension/electrical comparisons and physical limits are
+recorded in `research/motor-sizing-2026-10-23/AUDIT.md`. Hot-service qualification
+remains incomplete: selected motor ambient/duty limits are unpublished; the two
+ServoCity candidates specify only 60°C maximum operating ambient. Existing
+modeled traction at assumed friction0.4 has only 1.064× reserve in its lowest
+normal-force case. Neither motor reserve nor valid CAD proves actual grip or
+150°F operation. Native hash and every supplier/print geometry file remain
+unchanged; approved stock subtotal remains $326.57. No order or remote push.
+
+Validation: sixteen targeted source/unit/interface/document checks pass. The
+current delivery checks and 48-line purchasing verification pass; all 34 native
+and exchange geometry files and both fabrication/print archive contents match
+the released T7 milestone. These checks do not establish physical or thermal
+qualification.
+
 ## T7 purchasing P1 — 2026-10-23
 
 Branch: `codex/purchase-consolidation`; milestone tag: `rev-t7-purchase-p1`.

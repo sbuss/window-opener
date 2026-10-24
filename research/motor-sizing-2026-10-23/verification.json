@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "checks": {
+    "exact_selected_drawing_hash": true,
+    "selected_catalog_row": true,
+    "638264_operating_limit": true,
+    "638264_rated_load": true,
+    "638266_operating_limit": true,
+    "638266_rated_load": true,
+    "mcmaster_catalog_price_and_torque": true,
+    "independent_torque_units": true,
+    "radius_reduction": true,
+    "rated_not_stall": true,
+    "heat_status_honest": true,
+    "native_and_interface_provenance": true,
+    "nominal_alignment": true,
+    "buying_selection_price_and_note": true,
+    "stock_basket_unchanged": true,
+    "audit_local_links": true
+  },
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "local_links_checked": 11,
+  "geometry_changed": false,
+  "physical_validation": false,
+  "hot_service_qualified": false
+}

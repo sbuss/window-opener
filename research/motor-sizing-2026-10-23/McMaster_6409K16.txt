@@ -1,0 +1,412 @@
+Browser tab: 7, Title: "Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz. | McMaster-Carr", URL: "https://www.mcmaster.com/6409K16/".
+0 AXWebArea Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz. | McMaster-Carr, URL: mcmaster.com/6409K16/
+	1 container ShellLayout_Cntnr
+		2 container ShellLayout_Header_Cntnr
+			3 container BrowseCatalog_Cntnr
+				4 container BrowseCatalog_ButtonCntnr
+					5 image BrowseCatalog_ButtonImg
+					6 button BROWSE CATALOG, ID: BrowseCatalog_Button
+				7 container
+					8 link Description: McMaster-Carr Logo, Value: mcmaster.com/
+					9 button close
+					10 content list
+						11 link Description: Abrading & Polishing Abrading & Polishing, Value: mcmaster.com/products/abrading-and-polishing/, ID: catg0_Abrading-Polishing
+						12 link Description: Building & Grounds Building & Grounds, Value: mcmaster.com/products/building-and-grounds/, ID: catg1_Building-Grounds
+						13 link Description: Electrical & Lighting Electrical & Lighting, Value: mcmaster.com/products/electrical-and-lighting/, ID: catg2_Electrical-Lighting
+						14 link Description: Fabricating Fabricating, Value: mcmaster.com/products/fabricating/, ID: catg3_Fabricating
+						15 link Description: Fastening & Joining Fastening & Joining, Value: mcmaster.com/products/fastening-and-joining/, ID: catg4_Fastening-Joining
+						16 link Description: Filtering Filtering, Value: mcmaster.com/products/filtering/, ID: catg5_Filtering
+						17 link Description: Flow & Level Control Flow & Level Control, Value: mcmaster.com/products/flow-and-level-control/, ID: catg6_Flow-Level-Control
+						18 link Description: Furniture & Storage Furniture & Storage, Value: mcmaster.com/products/furniture-and-storage/, ID: catg7_Furniture-Storage
+						19 link Description: Hand Tools Hand Tools, Value: mcmaster.com/products/hand-tools/, ID: catg8_Hand-Tools
+						20 link Description: Hardware Hardware, Value: mcmaster.com/products/hardware/, ID: catg9_Hardware
+						21 link Description: Heating & Cooling Heating & Cooling, Value: mcmaster.com/products/heating-and-cooling/, ID: catg10_Heating-Cooling
+						22 link Description: Lubricating Lubricating, Value: mcmaster.com/products/lubricating/, ID: catg11_Lubricating
+						23 link Description: Material Handling Material Handling, Value: mcmaster.com/products/material-handling/, ID: catg12_Material-Handling
+						24 link Description: Measuring & Inspecting Measuring & Inspecting, Value: mcmaster.com/products/measuring-and-inspecting/, ID: catg13_Measuring-Inspecting
+						25 link Description: Office Supplies & Signs Office Supplies & Signs, Value: mcmaster.com/products/office-supplies-and-signs/, ID: catg14_Office-Supplies-Signs
+						26 link Description: Pipe, Tubing, Hose & Fittings Pipe, Tubing, Hose & Fittings, Value: mcmaster.com/products/pipe-tubing-hose-and-fittings/, ID: catg15_Pipe-Tubing-Hose-Fittings
+						27 link Description: Plumbing and Janitorial Plumbing and Janitorial, Value: mcmaster.com/products/plumbing-and-janitorial/, ID: catg16_Plumbing-and-Janitorial
+						28 link Description: Power Transmission Power Transmission, Value: mcmaster.com/products/power-transmission/, ID: catg17_Power-Transmission
+						29 link Description: Pressure & Temperate Control Pressure & Temperate Control, Value: mcmaster.com/products/pressure-and-temperature-control/, ID: catg18_Pressure-Temperate-Control
+						30 link Description: Pulling & Lifting Pulling & Lifting, Value: mcmaster.com/products/pulling-and-lifting/, ID: catg19_Pulling-Lifting
+						31 link Description: Raw Materials Raw Materials, Value: mcmaster.com/products/raw-materials/, ID: catg20_Raw-Materials
+						32 link Description: Safety Supplies Safety Supplies, Value: mcmaster.com/products/safety-supplies/, ID: catg21_Safety-Supplies
+						33 link Description: Sawing & Cutting Sawing & Cutting, Value: mcmaster.com/products/sawing-and-cutting/, ID: catg22_Sawing-Cutting
+						34 link Description: Sealing Sealing, Value: mcmaster.com/products/sealing/, ID: catg23_Sealing
+						35 link Description: Shipping Shipping, Value: mcmaster.com/products/shipping/, ID: catg24_Shipping
+						36 link Description: Suspending Suspending, Value: mcmaster.com/products/suspending/, ID: catg25_Suspending
+			37 container
+				77 link Description: 5 6 2. 6 9 2. 5 9 1 1., Value: tel:+15626925911
+				78 container ShellLayout_MastheadEmailUs_Container
+					79 link Description: Email Us, Value: mcmaster.com/6409K16/, ID: EmailUsWebPartLink
+				80 link Description: Log in, Value: mcmaster.com/6409K16/, ID: LoginUsrCtrlWebPart_LoginLnk
+			41 link Description: McMaster-Carr logo, Value: mcmaster.com/, ID: LogoWebPart_Link
+			81 container SrchEntryWebPart_Cntnr
+				82 container SrchEntryWebPart_Form
+					83 text field (settable) SrchEntryWebPart_InpBox
+					84 text field (settable)
+					85 button Submit, Help: search
+					86 button Search by image
+			46 content list
+				87 container
+					88 link Description: ORDER, Value: mcmaster.com/orders, ID: ShellLayout_CurrOrd_Btn
+				48 link Description: ORDER HISTORY, Help: See status of current order, view past orders, and print invoices., Value: mcmaster.com/order-history, ID: ShellLayout_OrdHist_Btn
+		89 container ShellLayout_MainContent_Inner
+			90 container MainContent
+				91 container
+					92 container WebToolsetToolkitPanel
+						93 link Description: Forward, Value: mcmaster.com/6409K16/
+						94 container
+							95 link Description: Print, Value: mcmaster.com/6409K16/
+							96 text |
+						97 container
+							98 link Description: Is this page helpful?, Value: mcmaster.com/6409K16/
+							99 text |
+					100 link Description: Find alternative products, Value: mcmaster.com/6409K16/
+					101 text |
+					102 container Breadcrumbs
+						103 content list
+							104 container
+								105 link Description: Power Transmission, Value: mcmaster.com/products/product-category~~power-transmission~…
+								106 text >
+							107 container
+								108 link Description: Motors, Value: mcmaster.com/products/product-line~~motors~~2q3Rr7zc/
+								109 text >
+							110 container
+								111 link Description: Electric Gearmotors, Value: mcmaster.com/products/product-family~~electric-gearmotors~~…
+								112 text >
+							113 container
+								114 link Description: Compact DC Gearmotors, Value: mcmaster.com/products/6409K16/
+								115 text >
+							116 text 6409K16
+				117 container Itm_6409K16
+					118 container
+						119 heading Compact DC Gearmotor, Value: 1
+							120 text Compact DC Gearmotor
+						121 heading Square Face, 12V DC, 15 rpm @ 400 in.-oz., Value: 3
+							122 text Square Face, 12V DC, 15 rpm @ 400 in.-oz.
+					123 image
+					124 container
+						125 image
+						126 text 2-D PDF
+					127 image
+					128 image
+					129 image
+					130 image
+					131 container
+						132 button image container
+							133 image Image of Product. Front orientation. Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz..
+						134 button technical drawing container
+							135 image Technical Drawing of Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz..
+							136 button print technical drawing
+								137 image
+						138 button image container
+							139 image Image of Product. Back orientation. Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz..
+						140 button image container
+							141 image Image of Product. Front orientation. Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz..
+						142 button image container
+							143 image Image of Specification. Front orientation. Contains Annotated. Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz..
+						144 button image container
+							145 image Image of Product. Side1 orientation. Contains SizingReference. Compact DC Gearmotor, Square Face, 12V DC, 15 rpm @ 400 in.-oz..
+					146 container
+						147 text 6409K16
+						148 text $72.64 each
+						149 container
+							150 text field (settable) 1
+							151 text Quantity
+						152 text Each
+					153 text Delivers Monday 7-9 am
+					154 button ADD TO ORDER
+					155 container
+						156 image
+						157 combo box (collapsed) Description: Select CAD file type, Value: 3-D Solidworks, Secondary Actions: Expand
+							158 text 3-D Solidworks
+							159 image
+					160 container
+						161 text Learn more about our
+						162 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin
+					163 table
+						164 row
+							165 cell
+								166 text Face Shape
+							167 cell
+								168 text Square
+						169 row
+							170 cell
+								171 text Operating Voltage
+							172 cell
+								173 text 12V DC
+						174 row
+							175 cell
+								176 text Speed @ Continuous Operating Torque
+							177 cell
+								178 text 15 rpm @ 400 in·ozf
+						179 row
+							180 cell
+								181 text Power
+							182 cell
+								183 text 0.0067 hp
+						184 row
+							185 cell
+								186 text Full Load Current
+							187 cell
+								188 text 1.4 amp
+						189 row
+							190 cell
+								191 text Overall
+						192 row
+							193 cell
+								194 text Length
+							195 cell
+								196 container
+									197 text 3  1/2 "
+						198 row
+							199 cell
+								200 text Width
+							201 cell
+								202 container
+									203 text 2  3/4 "
+						204 row
+							205 cell
+								206 text Height
+							207 cell
+								208 text 3"
+						209 row
+							210 cell
+								211 text Bearing Type
+							212 cell
+								213 text Plain
+						214 row
+							215 cell
+								216 text Shaft
+						217 row
+							218 cell
+								219 text Diameter
+							220 cell
+								221 container
+									222 text 5/16 "
+						223 row
+							224 cell
+								225 text Length
+							226 cell
+								227 text 1"
+						228 row
+							229 cell
+								230 text Center-to-Base Length
+							231 cell
+								232 text 1.43"
+						233 row
+							234 cell
+								235 text Orientation
+							236 cell
+								237 text Parallel
+						238 row
+							239 cell
+								240 text Type
+							241 cell
+								242 text D-Profile
+						243 row
+							244 cell
+								245 text Insulation
+						246 row
+							247 cell
+								248 text Class
+							249 cell
+								250 text B
+						251 row
+							252 cell
+								253 text Maximum Temperature
+							254 cell
+								255 text 266° F
+						256 row
+							257 cell
+								258 text Direction of Operation
+							259 cell
+								260 text Clockwise, Counterclockwise
+						261 row
+							262 cell
+								263 text Duty Cycle
+							264 cell
+								265 text Continuous
+						266 row
+							267 cell
+								268 text Efficiency
+							269 cell
+								270 text 80%
+						271 row
+							272 cell
+								273 text Electrical Connection Type
+							274 cell
+								275 text Hardwire
+						276 row
+							277 cell
+								278 text Enclosure Material
+							279 cell
+								280 text Cast Zinc
+						281 row
+							282 cell
+								283 text Gear
+						284 row
+							285 cell
+								286 text Type
+							287 cell
+								288 text Spur
+						289 row
+							290 cell
+								291 text Material
+							292 cell
+								293 text Acetal, Metal
+						294 row
+							295 cell
+								296 text Maximum Rotation Speed
+							297 cell
+								298 text 24 rpm
+						299 row
+							300 cell
+								301 text Motor Enclosure Type
+							302 cell
+								303 text Open
+						304 row
+							305 cell
+								306 text Motor Type
+							307 cell
+								308 text Brushed, Permanent Magnet
+						309 row
+							310 cell
+								311 text Motor Voltage
+							312 cell
+								313 text 12V DC
+						314 row
+							315 cell
+								316 text Mounting
+						317 row
+							318 cell
+								319 text Location
+							320 cell
+								321 text Face
+						322 row
+							323 cell
+								324 text Position
+							325 cell
+								326 text Any Angle, Horizontal, Vertical
+						327 row
+							328 cell
+								329 text Mounting Thread Size
+							330 cell
+								331 text 10-32
+						332 row
+							333 cell
+								334 text Plain Bearing Type
+							335 cell
+								336 text Sleeve
+						337 row
+							338 cell
+								339 text Power Source
+							340 cell
+								341 text Electric
+						342 row
+							343 cell
+								344 text Radial Load Capacity
+							345 cell
+								346 text Not Rated
+						347 row
+							348 cell
+								349 text Relative Size
+							350 cell
+								351 text Compact
+						352 row
+							353 cell
+								354 text Service Factor
+							355 cell
+								356 text 1
+						357 row
+							358 cell
+								359 text Starting Torque
+							360 cell
+								361 text 400 in·ozf
+						362 row
+							363 cell
+								364 text Voltage Type
+							365 cell
+								366 text DC
+						367 row
+							368 cell
+								369 text Wire Connection
+							370 cell
+								371 text Tab
+						372 row
+							373 cell
+								374 text Country of Origin
+							375 cell
+								376 text United States
+						377 row
+							378 cell
+								379 text DFARS Compliance
+							380 cell
+								381 text Specialty Metals COTS-Exempt
+						382 row
+							383 cell
+								384 text Export Control Classification Number (ECCN)
+							385 cell
+								386 text EAR99
+						387 row
+							388 cell
+								389 text REACH Compliance
+							390 cell
+								391 text Not Compliant
+						392 row
+							393 cell
+								394 text RoHS Compliance
+							395 cell
+								396 text RoHS 3 (2015/863/EU) Compliant
+						397 row
+							398 cell
+								399 text Schedule B Number
+							400 cell
+								401 text 850110.4040
+						402 row
+							403 cell
+								404 text U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+							405 cell
+								406 text Yes
+					407 container
+						408 text Drive low- speed,  high-torque applications in small  spaces.  Gearmotors combine a motor and speed reducer to lower speed and increase  torque.  Wire for clockwise or counterclockwise  rotation.
+					409 container
+						410 text Use a
+						411 link Description: DC motor drive, Value: mcmaster.com/motor-speed-inverters
+						412 text (not included)  to adjust the motor  speed.  To convert AC power to DC  power,  see
+						413 link Description: AC to DC transformers, Value: mcmaster.com/ac-to-dc-voltage-transformers
+						414 text .
+					415 container
+						416 text Use a  torque-speed curve to confirm which motor will work for your  application.  Click on a part number and select “Product Detail” to view the curve for a  motor.
+		49 container BottomNavWebPart_Cntnr
+			50 container BottomNavWebPart_LnksCntnr
+				51 link Description: Home, Value: mcmaster.com/, ID: BottomNavWebPart_HomeLnk
+				52 text |
+				53 link Description: Locations, Value: mcmaster.com/contact, ID: BottomNavWebPart_ContactLnk
+				54 text |
+				55 link Description: Returns, Value: mcmaster.com/returns, ID: BottomNavWebPart_ReturnsLnk
+				56 text |
+				57 link Description: International Orders, Value: mcmaster.com/international, ID: BottomNavWebPart_IntlLnk
+				58 text |
+				59 link Description: Careers, Value: mcmaster.com/careers, ID: BottomNavWebPart_CareersLnk
+				60 text |
+				61 link Description: Mobile App, Value: mcmaster.com/mobile, ID: BottomNavWebPart_MobileLnk
+				62 text |
+				63 link Description: Solidworks Add-In, Value: mcmaster.com/solidworksaddin, ID: BottomNavWebPart_SWAddInLnk
+				64 text |
+				65 link Description: eProcurement, Value: mcmaster.com/eprocurement, ID: BottomNavWebPart_EproLnk
+				66 text |
+				67 link Description: API, Value: mcmaster.com/help/api, ID: BottomNavWebPart_APILnk
+				68 text |
+				69 link Description: Help, Value: mcmaster.com/help, ID: BottomNavWebPart_HelpLnk
+				70 text |
+				71 link Description: Settings, Value: mcmaster.com/settings, ID: BottomNavWebPart_SiteSettingsLnk
+			72 container BottomNavWebPart_TermsCntnr
+				73 text By using this website, you agree to our
+				74 link Description: Terms and Conditions, Value: mcmaster.com/termsandconditions, ID: BottomNavWebPart_TermsandConditionsLnk
+				75 text  and
+				76 link Description: Privacy Policy, Value: mcmaster.com/privacypolicy, ID: BottomNavWebPart_PrivacyPolicyLnk
+
+The focused UI element is 150 text field (settable) 1

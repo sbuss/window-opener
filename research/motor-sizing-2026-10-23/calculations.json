@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-23",
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "load_is_user_estimate": true,
+  "rope_outer_radius_is_conservative": true,
+  "worm_losses_already_in_rope_force": true,
+  "force_N": 22.2411080763025,
+  "motor_torque_Nm": 0.5649241451380834,
+  "pulley_torque_Nm": 1.4011898088070573,
+  "twofold_rated_torque_target_Nm": 1.1298482902761668,
+  "drive_to_pulley_speed_ratio": 0.40317460317460313,
+  "force_sensitivity": [
+    {
+      "pull_lbf": 3,
+      "pulley_torque_Nm": 0.8407138852842344,
+      "motor_torque_Nm": 0.33895448708285003,
+      "selected_rated_margin": 3.992623645867863
+    },
+    {
+      "pull_lbf": 5,
+      "pulley_torque_Nm": 1.4011898088070573,
+      "motor_torque_Nm": 0.5649241451380834,
+      "selected_rated_margin": 2.3955741875207175
+    },
+    {
+      "pull_lbf": 7.5,
+      "pulley_torque_Nm": 2.1017847132105865,
+      "motor_torque_Nm": 0.8473862177071252,
+      "selected_rated_margin": 1.5970494583471448
+    },
+    {
+      "pull_lbf": 10,
+      "pulley_torque_Nm": 2.8023796176141147,
+      "motor_torque_Nm": 1.1298482902761668,
+      "selected_rated_margin": 1.1977870937603587
+    }
+  ],
+  "motors": [
+    {
+      "id": "ES_selected",
+      "sku": "37SG-3530-270K-EN 12V",
+      "rated_margin": 2.3955741875207175,
+      "nominal_torque_screen": true,
+      "twofold_reserve_screen": true,
+      "pulley_rpm_at_catalog_rated_point": 5.644444444444444,
+      "reference_15_turn_minutes_at_catalog_rated_point": 2.65748031496063,
+      "rated_point_input_W": 5.76,
+      "rated_point_output_W": 1.9840673740034167,
+      "rated_point_loss_W": 3.775932625996583,
+      "price_delta_vs_selected_usd": 0.0,
+      "ambient_target_status": "unknown"
+    },
+    {
+      "id": "DFRobot",
+      "sku": "FIT0492-A",
+      "rated_margin": 1.5623309918613373,
+      "nominal_torque_screen": true,
+      "twofold_reserve_screen": false,
+      "pulley_rpm_at_catalog_rated_point": 18.142857142857142,
+      "reference_15_turn_minutes_at_catalog_rated_point": 0.8267716535433071,
+      "rated_point_input_W": 8.16,
+      "rated_point_output_W": 4.159147445504057,
+      "rated_point_loss_W": 4.0008525544959435,
+      "price_delta_vs_selected_usd": -3.68,
+      "ambient_target_status": "unknown"
+    },
+    {
+      "id": "ServoCity16",
+      "sku": "638264",
+      "rated_margin": 3.6454389810097876,
+      "nominal_torque_screen": true,
+      "twofold_reserve_screen": true,
+      "pulley_rpm_at_catalog_rated_point": 6.289523809523809,
+      "reference_15_turn_minutes_at_catalog_rated_point": 2.3849182313749244,
+      "rated_point_input_W": 10.8,
+      "rated_point_output_W": 3.3642881559188367,
+      "rated_point_loss_W": 7.435711844081164,
+      "price_delta_vs_selected_usd": 24.41,
+      "ambient_target_status": "outside_published_range"
+    },
+    {
+      "id": "ServoCity23",
+      "sku": "638266",
+      "rated_margin": 3.6454389810097876,
+      "nominal_torque_screen": true,
+      "twofold_reserve_screen": true,
+      "pulley_rpm_at_catalog_rated_point": 8.869841269841269,
+      "reference_15_turn_minutes_at_catalog_rated_point": 1.6911238367931283,
+      "rated_point_input_W": 14.399999999999999,
+      "rated_point_output_W": 4.744508937834257,
+      "rated_point_loss_W": 9.65549106216574,
+      "price_delta_vs_selected_usd": 24.41,
+      "ambient_target_status": "outside_published_range"
+    },
+    {
+      "id": "McMaster",
+      "sku": "6409K16",
+      "rated_margin": 4.999999885134283,
+      "nominal_torque_screen": true,
+      "twofold_reserve_screen": true,
+      "pulley_rpm_at_catalog_rated_point": 6.047619047619047,
+      "reference_15_turn_minutes_at_catalog_rated_point": 2.4803149606299217,
+      "rated_point_input_W": 16.799999999999997,
+      "rated_point_output_W": 4.436903758573615,
+      "rated_point_loss_W": 12.363096241426383,
+      "price_delta_vs_selected_usd": 57.06,
+      "ambient_target_status": "unknown"
+    },
+    {
+      "id": "Nidec",
+      "sku": "HG37-300-AA-00",
+      "rated_margin": 1.040847705060077,
+      "nominal_torque_screen": true,
+      "twofold_reserve_screen": false,
+      "pulley_rpm_at_catalog_rated_point": 5.846031746031746,
+      "reference_15_turn_minutes_at_catalog_rated_point": 2.5658430627206084,
+      "rated_point_input_W": 2.4000000000000004,
+      "rated_point_output_W": 0.8928406321502192,
+      "rated_point_loss_W": 1.507159367849781,
+      "price_delta_vs_selected_usd": 14.94,
+      "ambient_target_status": "unknown"
+    }
+  ],
+  "selected_interpolation": {
+    "method": "linear no-load to rated point at 12V; not a guaranteed curve",
+    "current_A": 0.24114894714420287,
+    "motor_rpm": 16.621535945978263,
+    "fifteen_pulley_turn_minutes": 2.238344550730335,
+    "mechanical_output_W": 0.9833087600827248,
+    "input_W": 2.8937873657304345,
+    "estimated_loss_W": 1.9104786056477097,
+    "current_below_2p08A_supply": true,
+    "wire_resistance_ohm_at_65p6C": 1.2782230497893612,
+    "estimated_wire_drop_V": 0.30824214267215644,
+    "rated_current_wire_drop_V": 0.6135470638988934,
+    "source_limited_start_test_required": true
+  },
+  "traction": {
+    "assumed_mu": 0.4,
+    "required_normal_force_N": 55.602770190756246,
+    "modeled_normal_range_N": [
+      59.16339824704365,
+      85.36039649854834
+    ],
+    "ideal_tangent_capacity_lbf": [
+      5.32018441204206,
+      7.675912207764352
+    ],
+    "lowest_traction_reserve": 1.0640368824084119,
+    "measured_mu": false,
+    "note": "Motor torque reserve is not a whole-mechanism traction margin. Do not raise spring preload without rechecking loads."
+  },
+  "hot_service_qualified": false,
+  "physical_validation": false,
+  "geometry_changed": false
+}

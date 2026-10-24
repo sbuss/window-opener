@@ -66,7 +66,7 @@ The [complete current buying list](../../procurement/2026-10-23/BUYING_LIST.md) 
 - **H02:** Replaces National N222-422: same34.925mm centers,6.35mm thread major,50.8mm inner-crown-to-tip. Includes two nuts. T7 conservative shank envelope retained; purchase_fit_checks.json verifies interface and nut engagement. Eliminates Ace order; no change to fabricated holes.
 - **H08:** Existing single302SS compression spring;22.5mm initial length,20mm stop. Lid and shell are not spring seats.
 - **H11:** T7 substitution:20mm length,+/-0.13;8mmOD,+/-0.13;5.3mmID,+0.3/-0. Same nominal dimensions;T7 native now identifies McMaster92871A063. Adds to existing McMaster order;no separate Mouser mechanical order. See sleeve_substitution_checks.json.
-- **D01:** Motor returns2mm forward to S2 drive station. No manufacturer radial-load rating found;wheel retains independent stock bearings.
+- **D01:** Exact 270:1 motor: 1.353 Nm rated at 14 RPM, versus 0.565 Nm required for the estimated 5 lbf pull (2.40x rated torque reserve). 37 mm case/6 mm D-shaft match T7; motor returns 2 mm forward to S2 station. Wheel retains independent stock bearings. Published ambient/duty qualification for 150F is not established; see research/motor-sizing-2026-10-23/AUDIT.md.
 - **D04:** Existing37mm clamp on two stock10mm spacers;M4x20 countersunk with nominally flush head gives5.2507mm nominal insertion. No flat washer under these four drive heads.
 - **D05:** Existing cartridge in stock32mm floor clamp. Clamp axis24mm above its foot plus3mm spacer matches motor axis27mm above common floor;no bent bearing flange.
 - **D07:** Stock25mm coupling returns2mm forward;12.5mm motor insertion,11mm axle insertion,1.5mm end gap. Verify purchased clamp contact/grip before operation.

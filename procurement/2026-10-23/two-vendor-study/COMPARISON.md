@@ -1,5 +1,13 @@
 # DigiKey + McMaster purchasing feasibility — 23 October 2026
 
+**Motor comparison superseded by the [six-motor sizing audit](../../../research/motor-sizing-2026-10-23/AUDIT.md).**
+The earlier Pololu example below was not representative of available motors.
+DigiKey's $11.90 DFRobot FIT0492-A is $3.68 cheaper than the selected motor and
+exceeds the estimated running demand, although its 1.56× rated torque reserve
+misses the audit's 2× selection target. A comparable 15 RPM McMaster motor was
+also found. The historical $47.10 example is not a general consolidation premium.
+Neither alternative has been approved as a drop-in or qualified at 150°F.
+
 The current T7 design does not have a verified complete basket from only these
 two storefronts. This is a sourcing comparison, not a replacement BOM or a new
 CAD release. The approved buying list remains unchanged at $326.57 before

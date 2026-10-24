@@ -18,5 +18,14 @@
     "https://www.pololu.com/product/2829/specs",
     "https://www.gobilda.com/distributors/",
     "https://www.mcmaster.com/2481K117/"
-  ]
+  ],
+  "motor_example_superseded_by": "research/motor-sizing-2026-10-23/AUDIT.md",
+  "cheaper_digikey_motor_found": {
+    "sku": "FIT0492-A",
+    "price_usd": "11.90",
+    "nominal_torque_screen": true,
+    "twofold_rated_reserve_screen": false,
+    "drop_in_approved": false,
+    "hot_service_qualified": false
+  }
 }
