@@ -1,10 +1,15 @@
 {
   "updated": "2026-10-24",
   "pulley_turns": 49,
-  "endpoint_status": "User stopped when gear friction became too high to overcome; safe endpoint versus binding is not established. Do not power through this region.",
+  "endpoint_status": "User observed metal-on-metal contact at the reported opening end of gear travel. Normal powered opening must stop before contact, with allowance for stopping overrun; exact clear stopping position remains to be established.",
   "motor_torque_Nm_at_provisional_10lbf": 1.1298482902761668,
   "minimum_normal_N_mu0p4_at_provisional_10lbf": 111.20554038151249,
   "force_confirmed": false,
+  "force_confirmed_scope": "The provisional 10lbf load is not a measured whole-stroke force.",
+  "force_measurement_available": true,
+  "force_envelope_complete": false,
+  "normal_operating_force_confirmed": false,
+  "power_case_interpretation": "10lbf is retained only as a provisional sensitivity case. Do not require that force throughout the stroke based on the end-contact release reading.",
   "temperature_estimated_peak_F": 140,
   "cases": [
     {

@@ -17,7 +17,11 @@ for seconds in sorted(times,reverse=True):
 out=dict(updated=p['updated'],pulley_turns=turns,endpoint_status=p['opening_endpoint_status'],
     motor_torque_Nm_at_provisional_10lbf=torque,
     minimum_normal_N_mu0p4_at_provisional_10lbf=force/.4,
-    force_confirmed=False,temperature_estimated_peak_F=p['temperature_estimated_peak_F'],
+    force_confirmed=False,force_confirmed_scope='The provisional 10lbf load is not a measured whole-stroke force.',
+    force_measurement_available=p['turning_force_measured'],force_envelope_complete=p['force_envelope_complete'],
+    normal_operating_force_confirmed=p['normal_operating_force_measured'],
+    power_case_interpretation=p['design_load_basis'],
+    temperature_estimated_peak_F=p['temperature_estimated_peak_F'],
     cases=cases,shaft_work_J_at_provisional_10lbf=torque*2*math.pi*turns/ratio,
     electrical_input_power_not_yet_sized=True,new_drivetrain_released=False)
 (R/'calculations.json').write_text(json.dumps(out,indent=2)+'\n')

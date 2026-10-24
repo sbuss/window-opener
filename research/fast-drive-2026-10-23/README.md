@@ -2,9 +2,12 @@
 
 The user wants a complete stroke in **10–15 seconds** and now reports **49 full
 pulley rotations** from closed to the reported full-open/high-friction position.
-This supersedes the earlier15–20turn estimate. The user stopped when the gear
-friction became too high to overcome; a safe endpoint versus binding is not
-established. Do not select a motor to force through that stiff region. The user
+This supersedes the earlier15–20turn estimate. The user subsequently identified
+**metal-on-metal contact at approximately the end of gear travel** as the cause
+of sticking. The normal powered endpoint must be before this contact, with
+enough clearance for stopping motion at the final drive speed. The exact limit
+position and overrun remain to be established. Keep49turns as the observed
+contact-position reference, not a command to run49turns into contact. The user
 is measuring force near the beginning and end. The possible **10 lbf** hand-force estimate
 is a provisional upper-bound case, not a measured net turning force: the loose
 rope must be pulled down to obtain grip. That seating tension is separate from
@@ -21,7 +24,9 @@ For the current 126 mm pulley and 50.8 mm tire:
 - 49 turns in10seconds requires294pulleyRPM and **729.21 motor RPM under load**.
 - At a true differential rope force of 10 lbf, required shaft torque is
   **1.130 N·m**; required shaft output is **57.52 W** for15seconds or
-  **86.28 W** for10seconds. Electrical input must be higher; it is not yet sized.
+  **86.28 W** for10seconds. This is a10lbf full-stroke sensitivity case, not a
+  confirmed normal operating requirement. Electrical input would be higher and
+  is not yet sized.
 - At 5 lbf, those torque/power values halve. Force measurement can materially
   change the least expensive suitable motor and spring selection.
 - At assumed friction0.4, true10lbf needs **111.2 N** normal force before reserve.
@@ -45,13 +50,27 @@ integration audit must precede any substitution or new fabrication release.
 
 ## Approximate force test with the loose rope
 
-**Raw reading,24October:** the user reports4L of water to start closing from the
-difficult open position. That water alone weighs about8.82lbf. Whether4L is the
-difference between freely suspended containers or the total in one container is
-not yet confirmed. It is not yet accepted as net turning force. If4L is the
-difference, motor torque would be0.996N·m at the current tire and pulley torque
-2.471N·m, excluding any unequal container mass. The provisional10lbf calculation
-is retained pending confirmation. See the [measurement record](force_measurements.json).
+**Confirmed differential reading,24October:** the user started with1L in each
+bucket,then added4L to one bucket and the pulley started closing from the difficult
+open position. Thus5L minus1L gives approximately **8.82lbf /39.23N starting pull**.
+The user reports the initial1L per side supplied sufficient cord grip. This
+corresponds to **0.996N·m motor start torque** at the current tire and2.471N·m at
+the pulley outer radius. Equal empty-container masses are assumed to cancel;
+freely hanging buckets without additional hand tension are assumed per the test
+instructions. See the [measurement record](force_measurements.json).
+
+The user then identified metal-on-metal contact as the cause of sticking.
+Classify this as **breakaway to release end-of-travel contact**, not normal
+clear-travel breakaway or running resistance. Preserve it as a contact-release
+or recovery observation, but do not size a motor to push farther into contact.
+The opening limit must operate before contact, accounting for stopping overrun.
+
+This is one **breakaway** reading,not a measured running force or a complete load
+envelope. Breakaway occurs at zero speed; do not label this reading alone as
+proof of a continuous shaft-power requirement. The10lbf full-stroke calculation
+remains a conservative provisional sensitivity case. Other positions/direction
+and sustained-motion force are still pending. Cord grip from the1L baseline
+does not measure the rubber drive tire's friction coefficient.
 
 Attach equal known weights to the two rope legs, leaving only an inch or two
 of downward travel and catching/supporting the containers between trials.
@@ -67,7 +86,7 @@ Repeat in both directions and at several opening positions; record the largest
 breakaway and sustained-motion differences. The small permitted travel does not
 measure a complete stroke. Keep all weights off fragile window parts.
 
-This is a quasi-static approximation, not a force-meter reading. Until the test,
+This is a quasi-static approximation, not a force-meter reading. Until the remaining tests,
 retain10lbf as the conservative sensitivity case without treating it as confirmed.
 
 Record the differential weight needed to start and maintain movement in each

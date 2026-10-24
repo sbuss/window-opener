@@ -3,7 +3,7 @@
   "revision": "T7 purchasing P1 + manual M1",
   "delivery_zip": "94131",
   "purchasing_release_status": "superseded_for_new_speed_requirement",
-  "purchasing_release_note": "Purchasing revision required: the user now wants a 10\u201315 second stroke, reports 49 pulley turns to a high-friction opening position, and may need up to 10 lbf net rope pull. The safe endpoint and net force are still being checked. Actual turning force is unmeasured because hand pull also seats the loose rope. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.",
+  "purchasing_release_note": "Purchasing revision required: the user now wants a 10\u201315 second stroke, reports 49 pulley turns to a high-friction opening position, and may need up to 10 lbf net rope pull. The open limit must stop before the observed metal contact, allowing for stopping motion. A bucket test gives about 8.8 lbf to back away from that contact; this is not a normal operating-load reading. Clear-travel starting and running forces remain unmeasured. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.",
   "route_ft": 20,
   "conductor_ft": 75,
   "conduit_ft": 25,

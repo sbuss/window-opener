@@ -1,5 +1,31 @@
 # Model milestones
 
+## End-of-travel metal contact identified — 2026-10-24
+
+The user observed that metal-on-metal contact causes the sticking at approximately
+the end of gear travel and does not intend to pass it. Reclassified the confirmed
+4L differential/8.82lbf closing-breakaway point as release from end contact, not
+normal operating resistance. Preserve the observation without requiring that force
+throughout the stroke or sizing a motor to push into contact.49turns locates the
+observed contact position; the powered open limit must trigger earlier and leave
+clearance for stopping overrun. Clear-travel force measurements,final limit
+position and stopping motion remain pending.10lbf stays a sensitivity case only.
+Requirements,buying notices and calculation interpretations are updated; previous
+CAD and supplier geometry remain preserved and no faster-drive release is claimed.
+
+## Closing-breakaway differential confirmed — 2026-10-24
+
+The user clarified1L initially in each bucket,then4L added to one side before
+closing started from the difficult open position. Accepted approximate net water
+difference is5L minus1L =4L,or8.82lbf/39.23N. At current wheel dimensions,this is
+0.996N·m motor starting torque,assuming equal container masses cancel and no
+additional hand tension. Initial1L per side supplied sufficient cord grip; this
+does not establish the rubber drive tire's coefficient of friction. It is a
+breakaway point,not measured running force or whole-travel maximum. The10lbf
+provisional sensitivity case remains. Requirements,measurement record and buyer
+notices are updated; motor/base/control release remains pending. No CAD,
+fabrication geometry,stock selection or price change.
+
 ## First water-weight reading — 2026-10-24
 
 Recorded the user's4L closing-breakaway reading at the difficult open position

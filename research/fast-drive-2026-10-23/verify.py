@@ -4,7 +4,18 @@ import hashlib,json,math,re
 R=Path(__file__).resolve().parent;ROOT=R.parents[1]
 p=json.loads((R/'requirements.json').read_text());c=json.loads((R/'calculations.json').read_text())
 assert p['pulley_turns_measured'] and p['pulley_turns_estimate']==[49,49]
-assert p['turning_force_measured'] is False and c['force_confirmed'] is False
+assert p['turning_force_measured'] and c['force_measurement_available']
+assert p['force_envelope_complete'] is False and c['force_confirmed'] is False
+measurement=json.loads((R/'force_measurements.json').read_text())['measurements'][0]
+assert measurement['differential_volume_confirmed']
+assert measurement['measurement_classification']=='release_from_end_of_travel_contact'
+assert measurement['represents_normal_operating_force'] is False
+assert p['normal_operating_force_measured'] is False and c['normal_operating_force_confirmed'] is False
+assert 'stop before' in p['opening_endpoint_status']
+diff=measurement['loaded_side_water_litres']-measurement['other_container_water_litres']
+assert diff==measurement['added_water_litres']==4
+assert math.isclose(measurement['accepted_net_turning_force_N'],diff*9.80665,rel_tol=1e-12)
+assert math.isclose(measurement['motor_start_torque_Nm_at_current_tire'],diff*9.80665*.0254,rel_tol=1e-12)
 assert c['new_drivetrain_released'] is False
 travel=49*math.pi*.126;force=10*4.4482216152605
 for row in c['cases']:

@@ -10,7 +10,7 @@
   ],
   "pulley_turns_measured": true,
   "pull_lbf_provisional_upper_bound": 10,
-  "turning_force_measured": false,
+  "turning_force_measured": true,
   "rope_grip_clarification": "Rope moves freely unless user pulls it down onto pulley. Earlier hand-force estimates combine seating tension and differential driving tension; they are not a measured net turning force.",
   "temperature_estimated_peak_F": 140,
   "temperature_is_hard_requirement": false,
@@ -19,13 +19,18 @@
   "native_geometry_changed": false,
   "updated": "2026-10-24",
   "pulley_turns_measurement_basis": "User reports 49 full pulley rotations from closed to reported full-open/high-friction position, 24 October.",
-  "opening_endpoint_status": "User stopped when gear friction became too high to overcome; safe endpoint versus binding is not established. Do not power through this region.",
+  "opening_endpoint_status": "User observed metal-on-metal contact at the reported opening end of gear travel. Normal powered opening must stop before contact, with allowance for stopping overrun; exact clear stopping position remains to be established.",
   "pulley_turns_previous_estimate": [
     15,
     20
   ],
-  "turning_force_measurement_pending": "Raw 4 L closing breakaway reading at difficult open position recorded. Whether this is extra versus the other container and whether both hung freely remain unconfirmed. Other direction/position and sustained readings pending.",
+  "turning_force_measurement_pending": "Breakaway and sustained motion within clear usable travel are pending, in both directions near closed and near open without metal contact.",
   "pulley_diameter_mm": 126,
   "drive_wheel_diameter_mm": 50.8,
-  "force_measurement_record": "force_measurements.json"
+  "force_measurement_record": "force_measurements.json",
+  "force_envelope_complete": false,
+  "force_measurement_scope": "One approximate closing breakaway reading from end-of-travel metal contact: 4L water difference, about8.82lbf. This is a contact-release/recovery observation, not normal clear-travel load.",
+  "normal_operating_force_measured": false,
+  "design_load_basis": "10lbf is retained only as a provisional sensitivity case. Do not require that force throughout the stroke based on the end-contact release reading.",
+  "open_limit_requirement": "Trigger before metal contact and stop within the remaining clearance at the final drive speed; trigger position and stopping overrun require validation. Do not use motor stall against the metal contact as the endpoint."
 }
