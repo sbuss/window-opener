@@ -6,6 +6,7 @@ turns=49
 pulley_mm=126
 kgf=9.80665
 kgfcm_Nm=kgf/100
+requirements=json.loads((R/'requirements.json').read_text())
 
 def estimate(tire_mm, litres, free, rated, rated_torque):
     torque=litres*kgf*tire_mm/2000
@@ -26,6 +27,9 @@ for litres in (1,1.2,1.5,2,3):
     robust.append(row)
 report=dict(
     date='2026-10-24',status='screening_only_not_buying_release',
+    stroke_time_is_hard_limit=requirements['stroke_time_is_hard_limit'],
+    stroke_time_acceptance_basis=requirements['stroke_time_acceptance_basis'],
+    preferred_integration_candidate='ServoCity 638284 with existing 50.8 mm tire; timing overrun alone is not a rejection',
     method='Straight-line interpolation/extrapolation from no-load and rated-load catalog points. Not a guaranteed torque-speed curve.',
     assumptions=['49 turns used as conservative observed contact-position travel; powered endpoint must precede contact.',
                  '1 L is a reference below the reported just-over-1 L running load, not an exact value or upper bound.',

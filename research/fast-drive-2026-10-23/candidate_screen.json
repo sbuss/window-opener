@@ -1,6 +1,9 @@
 {
   "date": "2026-10-24",
   "status": "screening_only_not_buying_release",
+  "stroke_time_is_hard_limit": false,
+  "stroke_time_acceptance_basis": "Aim for 10\u201315 seconds; do not reject an otherwise suitable compact, economical drive solely because tolerances or operating conditions produce a modest overrun. No numerical maximum has been specified by the user.",
+  "preferred_integration_candidate": "ServoCity 638284 with existing 50.8 mm tire; timing overrun alone is not a rejection",
   "method": "Straight-line interpolation/extrapolation from no-load and rated-load catalog points. Not a guaranteed torque-speed curve.",
   "assumptions": [
     "49 turns used as conservative observed contact-position travel; powered endpoint must precede contact.",

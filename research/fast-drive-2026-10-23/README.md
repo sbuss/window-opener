@@ -2,9 +2,12 @@
 
 The latest [motor candidate screen](CANDIDATE_SCREEN.md) compares the compact
 612 RPM option against a larger-tire 24 V alternative using the water tests.
-It does not release a replacement motor or fabrication package.
+The compact 638284/current-tire arrangement is preferred for integration; a
+modest overrun alone is not grounds to enlarge the assembly. It does not release
+a replacement motor or fabrication package.
 
-The user wants a complete stroke in **10–15 seconds** and now reports **49 full
+The user aims for a complete stroke in **10–15 seconds**, with **15 seconds a
+goal rather than a hard limit**, and now reports **49 full
 pulley rotations** from closed to the reported full-open/high-friction position.
 This supersedes the earlier15–20turn estimate. The user subsequently identified
 **metal-on-metal contact at approximately the end of gear travel** as the cause

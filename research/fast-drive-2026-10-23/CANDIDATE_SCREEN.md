@@ -1,7 +1,10 @@
 # Motor screening after the water tests — 24 October 2026
 
-The measured load makes a compact faster drive plausible. It does not support
-releasing a complete replacement basket yet. The old T7 motor, power supply,
+The measured load makes a compact faster drive plausible. The user clarified
+that **15 seconds is a goal, not a hard limit**. Prefer the compact option for
+integration; a modest timing overrun alone does not justify a larger motor or
+tire. No new numerical upper limit is inferred. This clarification does not
+itself release a complete replacement basket. The old T7 motor, power supply,
 22 AWG motor wiring and direct power-switch circuit remain superseded for the
 10–15 second target. No fabrication files or native CAD were changed in this study.
 
@@ -14,9 +17,9 @@ before that position.
 
 | Option | Catalog motor price | Wheel | Screening outcome |
 |---|---:|---:|---|
-| ServoCity 638284, 612 RPM HD, 12 V | $39.99 | Existing 2 in | Compact prototype candidate; nominal time plausible, insufficient evidence to promise 15 seconds across tolerances and heat |
-| ServoCity 638282, 437 RPM HD, 12 V | $39.99 | Existing 2 in | Too slow even unloaded: about 16.7 seconds for 49 turns |
-| goBILDA 5202-2402-0014, 435 RPM, 12 V | $54.99 | Existing 2 in | Too slow even unloaded; a larger tire is a separate geometry change |
+| ServoCity 638284, 612 RPM HD, 12 V | $39.99 | Existing 2 in | Preferred compact integration candidate; modest timing overrun acceptable in principle, startup/thermal/electrical fit still to qualify |
+| ServoCity 638282, 437 RPM HD, 12 V | $39.99 | Existing 2 in | About 16.7 seconds even unloaded, slower under load; retain only as an alternative if extra torque is useful |
+| goBILDA 5202-2402-0014, 435 RPM, 12 V | $54.99 | Existing 2 in | About 16.8 seconds unloaded, slower under load; less attractive speed/cost than the compact candidate |
 | goBILDA Saturn 5303-2402-0051, 360 RPM, 24 V | $59.99 | 3 in replacement | More torque reserve and lower power-wire current; requires new wheel clearance, motor mount, coupling and electrical integration |
 
 Prices observed on manufacturer pages, before shipping/tax. They are motor-only
@@ -58,8 +61,9 @@ These are constant-speed equivalents, excluding startup, stopping, tire slip,
 wiring voltage loss and hot performance. The low-end calculation pairs both
 published speed endpoints low; it is a sensitivity, not a guaranteed joint
 motor curve. The 1.2 and 1.5 L figures are not user measurements. A motor can
-therefore be a useful inexpensive prototype without being a guaranteed 15-second
-finished design. Do not advertise the 612 RPM no-load number as installed speed.
+therefore be a useful inexpensive prototype. Its tolerance crossing 15 seconds
+is not a disqualifier under the clarified goal. Report an expected time range
+instead of treating 15 seconds as a pass/fail threshold. Do not advertise the 612 RPM no-load number as installed speed.
 
 The specified operating range ends at 60°C / 140°F. This matches the user's
 estimated possible peak ambient, leaving no demonstrated allowance if the air
@@ -111,12 +115,20 @@ the switch. Limits must trigger before contact with a verified stopping margin.
 
 ## Decision supported by this study
 
-Do not order the old slow motor. Keep the existing 2 in tire architecture as the
-compact first choice only if the 638284 can be tested at the actual supply,
-wire length and hot enclosure conditions. If selecting entirely from published
-rated-load points, use the Saturn/larger-tire path for torque reserve, with a
-mechanical and thermal integration audit. Neither path is a released complete
-fast-drive design yet. This is a completed catalog screen, not a physical test.
+Do not order the old slow motor. **Prefer the compact 638284 with the existing
+2 in tire for the next integration checks.** Preserve the current small tire
+and avoid a larger enclosure solely to guarantee a 15-second stroke. The paper
+estimates are roughly 14–16.5 seconds over the stated running-load and catalog
+speed sensitivities, before installed wiring, startup, stopping and hot effects;
+this is not a guaranteed installed range or a new user-specified maximum.
+
+Complete the startup/current-limiting, short-cycle thermal, stock mount/coupling
+fit and supply/wiring checks before changing the CAD and purchase package. A
+modest timing overrun is acceptable in principle; lack of torque, excessive
+heat or poor fit remain engineering concerns. Keep the Saturn/larger-tire path
+as an alternative if those checks actually require it. Neither path is a
+released complete fast-drive design yet. This is a completed catalog screen,
+not a physical test.
 
 Calculations and assumptions: [candidate_screen.json](candidate_screen.json).
 Reproduce with [screen_candidates.py](screen_candidates.py). The two compact

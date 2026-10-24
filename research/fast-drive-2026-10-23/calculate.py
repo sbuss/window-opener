@@ -18,6 +18,8 @@ for seconds in sorted(times,reverse=True):
     cases.append(dict(stroke_seconds=seconds,pulley_rpm=turns*60/seconds,
         motor_rpm_under_load=rpm,shaft_output_power_W_at_provisional_10lbf=torque*rpm*2*math.pi/60))
 out=dict(updated=p['updated'],pulley_turns=turns,endpoint_status=p['opening_endpoint_status'],
+    stroke_time_is_hard_limit=p['stroke_time_is_hard_limit'],
+    stroke_time_acceptance_basis=p['stroke_time_acceptance_basis'],
     motor_torque_Nm_at_provisional_10lbf=torque,
     minimum_normal_N_mu0p4_at_provisional_10lbf=force/.4,
     force_confirmed=False,force_confirmed_scope='The provisional 10lbf load is not a measured whole-stroke force.',

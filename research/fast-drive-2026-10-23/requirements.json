@@ -35,5 +35,9 @@
   "open_limit_requirement": "Trigger before metal contact and stop within the remaining clearance at the final drive speed; trigger position and stopping overrun require validation. Do not use motor stall against the metal contact as the endpoint.",
   "normal_force_basis_status": "Three approximate clear-travel measurements,interpreted as extra water under the established bucket protocol. Just-over1L running value is not an exact upper bound.",
   "running_force_measured": true,
-  "full_stroke_running_force_verified": false
+  "full_stroke_running_force_verified": false,
+  "stroke_time_is_hard_limit": false,
+  "stroke_time_user_clarification": "15 s is not a hard limit. It is a goal.",
+  "stroke_time_acceptance_basis": "Aim for 10\u201315 seconds; do not reject an otherwise suitable compact, economical drive solely because tolerances or operating conditions produce a modest overrun. No numerical maximum has been specified by the user.",
+  "selection_priority": "Prefer the compact motor/current tire architecture if startup, short-stroke thermal capability, fit and electrical integration are suitable; do not enlarge the mechanism solely to guarantee 15 seconds."
 }

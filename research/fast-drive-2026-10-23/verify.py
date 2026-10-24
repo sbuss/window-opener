@@ -4,6 +4,7 @@ import hashlib,json,math,re
 R=Path(__file__).resolve().parent;ROOT=R.parents[1]
 p=json.loads((R/'requirements.json').read_text());c=json.loads((R/'calculations.json').read_text())
 assert p['pulley_turns_measured'] and p['pulley_turns_estimate']==[49,49]
+assert p['stroke_time_is_hard_limit'] is False and c['stroke_time_is_hard_limit'] is False
 assert p['turning_force_measured'] and c['force_measurement_available']
 assert p['force_envelope_complete'] is False and c['force_confirmed'] is False
 measurement=json.loads((R/'force_measurements.json').read_text())['measurements'][0]
@@ -52,6 +53,8 @@ assert digest=='bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc
 # Candidate screen checks: independently recover travel from speed and circumference.
 screen=json.loads((R/'candidate_screen.json').read_text())
 assert screen['new_drivetrain_released'] is False and screen['geometry_changed'] is False
+assert screen['stroke_time_is_hard_limit'] is False
+assert '638284' in screen['preferred_integration_candidate']
 for candidate in screen['compact_638284_50p8mm']:
     for row in candidate.values():
         moved_m=row['estimated_motor_rpm']/60*row['steady_speed_equivalent_stroke_s']*math.pi*.0508

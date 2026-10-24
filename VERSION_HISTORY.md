@@ -1,5 +1,15 @@
 # Model milestones
 
+## Stroke time clarified as a goal — 2026-10-24
+
+The user clarified that 15 seconds is a goal, not a hard limit. Updated the
+requirements, candidate comparison and buyer notices accordingly. Prefer the
+compact ServoCity 638284/current-tire arrangement for integration; a modest
+overrun alone is not grounds for a larger motor, tire or enclosure. No new
+numerical maximum is assumed. Torque, short-cycle heat, mount/shaft fit and
+power/control integration still require checks. Native CAD, supplier exports
+and stocked selections are unchanged; no new purchasing release is claimed.
+
 ## Fast-motor catalog screen — 2026-10-24
 
 Archived the ServoCity 612 and 437 RPM HD specification sheets and screened
