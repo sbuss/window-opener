@@ -1,0 +1,24 @@
+{
+  "updated": "2026-10-24",
+  "measurements": [
+    {
+      "id": "closing_breakaway_near_open_01",
+      "date": "2026-10-24",
+      "source_user_statement": "4 L of water to start closing from the difficult end point",
+      "position": "Reported high-friction open position after 49 pulley turns",
+      "direction": "closing",
+      "kind": "breakaway",
+      "reported_water_litres": 4,
+      "water_weight_basis": "Approximate water density 1 kg/L; excludes container mass",
+      "water_weight_N": 39.2266,
+      "water_weight_lbf": 8.818490487395103,
+      "differential_volume_confirmed": false,
+      "other_container_water_litres": null,
+      "both_weights_freely_suspended_confirmed": false,
+      "accepted_net_turning_force_N": null,
+      "conditional_motor_torque_Nm_if_4L_is_difference": 0.9963556399999999,
+      "conditional_pulley_torque_Nm_if_4L_is_difference": 2.4712758,
+      "status": "Raw reading recorded; volume difference and absence of extra hand tension need confirmation"
+    }
+  ]
+}

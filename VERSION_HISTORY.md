@@ -1,5 +1,15 @@
 # Model milestones
 
+## First water-weight reading — 2026-10-24
+
+Recorded the user's4L closing-breakaway reading at the difficult open position
+in`research/fast-drive-2026-10-23/force_measurements.json`. Water alone is8.82lbf;
+if4L is the difference between freely suspended containers,the current tire
+would require0.996N·m. Differential volume,container mass difference and additional
+hand tension remain unconfirmed,so this is a raw reading,not accepted net force.
+The provisional10lbf sensitivity case and purchasing hold remain. No CAD,
+fabrication geometry,selected parts or prices changed.
+
 ## Observed49-turn opening travel — 2026-10-24
 
 The user counted49full pulley rotations to the reported full-open position,

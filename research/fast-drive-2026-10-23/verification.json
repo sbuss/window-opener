@@ -26,13 +26,14 @@
       15,
       20
     ],
-    "turning_force_measurement_pending": "User is measuring near beginning and end; opening and closing net differential rope force remain unknown.",
+    "turning_force_measurement_pending": "Raw 4 L closing breakaway reading at difficult open position recorded. Whether this is extra versus the other container and whether both hung freely remain unconfirmed. Other direction/position and sustained readings pending.",
     "pulley_diameter_mm": 126,
-    "drive_wheel_diameter_mm": 50.8
+    "drive_wheel_diameter_mm": 50.8,
+    "force_measurement_record": "force_measurements.json"
   },
   "independent_speed_and_power_cases": 2,
   "source_native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
-  "local_links_checked": 3,
+  "local_links_checked": 4,
   "buyer_status_banners": 4,
   "geometry_changed": false,
   "new_drivetrain_released": false

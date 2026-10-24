@@ -45,6 +45,14 @@ integration audit must precede any substitution or new fabrication release.
 
 ## Approximate force test with the loose rope
 
+**Raw reading,24October:** the user reports4L of water to start closing from the
+difficult open position. That water alone weighs about8.82lbf. Whether4L is the
+difference between freely suspended containers or the total in one container is
+not yet confirmed. It is not yet accepted as net turning force. If4L is the
+difference, motor torque would be0.996N·m at the current tire and pulley torque
+2.471N·m, excluding any unequal container mass. The provisional10lbf calculation
+is retained pending confirmation. See the [measurement record](force_measurements.json).
+
 Attach equal known weights to the two rope legs, leaving only an inch or two
 of downward travel and catching/supporting the containers between trials.
 Increase one side's weight gradually. Mark/watch the metal pulley so rope slip
