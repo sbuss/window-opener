@@ -1,10 +1,12 @@
 # Transom window motorization
 
-**Current measured revision: [T7](revisions/rev-t7-measured-fit/README.md).** The 23 October measurements are applied to new CAD and fabrication files. [SendCutSend ZIP](revisions/rev-t7-measured-fit/output/sendcutsend_rev_t7.zip) · [Fit report](revisions/rev-t7-measured-fit/FIT_REPORT.md). T6 and earlier models are preserved.
+Current integrated prototype: **[T8 compact437RPM drive](revisions/rev-t8-compact-drive/README.md)** with [manual M2 hold-to-run controls](controls/manual-m2/README.md). [Current buying list](PARTS_TO_BUY.md) · [Interactive model](http://127.0.0.1:8788/output/comparison.html) · [SendCutSend ZIP](revisions/rev-t8-compact-drive/output/sendcutsend_rev_t8.zip).
+
+Current digital checks pass. Estimated49-turn stroke19–23seconds;15seconds is a goal. Motor temperature,traction,actual limits/stopping margin and supplier preflight require installed/quote checks. All prior native models are preserved.
 
 [**Watch the narrated design-history video: Rev A → T6**](output/design_history/index.html) · [Download MP4](output/design_history/transom_design_evolution.mp4) · [Transcript](output/design_history/TRANSCRIPT.md). Rendered from the actual saved CAD models.
 
-Current mechanical design: **[T7 — measured metal base and printed enclosure](revisions/rev-t7-measured-fit/README.md)**. [Current buying list](PARTS_TO_BUY.md). Manual controls start with [M1 hold-to-run](controls/manual-m1/README.md).
+Preserved previous mechanical design: **[T7 — measured metal base and printed enclosure](revisions/rev-t7-measured-fit/README.md)**. [Current buying list](PARTS_TO_BUY.md). Manual controls start with [M1 hold-to-run](controls/manual-m1/README.md).
 
 Preserved Q17 controls/enclosure study: **[Q17 — closed walls,one conduit and wall controls](revisions/rev-q-machined/README.md)**. [Interactive Q16/Q17 model](revisions/rev-q-machined/output/comparison.html),[system diagram](revisions/rev-q-machined/output/system_review.html),[unified controls](controls/rev-c/SYSTEM_DESIGN.md),[purchase list](revisions/rev-q-machined/PARTS_LIST.md). Native and exports are versioned together. Q16 and older milestones remain preserved. This is a digital/electrical design package;the PCB/I/O adapter is not fabricated or flashed and physical hot commissioning remains.
 

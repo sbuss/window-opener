@@ -1,0 +1,81 @@
+{
+  "pass_all": true,
+  "logic_cases": [
+    {
+      "switch": "neutral",
+      "open_NC": false,
+      "close_NC": false,
+      "result": "brake"
+    },
+    {
+      "switch": "neutral",
+      "open_NC": false,
+      "close_NC": true,
+      "result": "brake"
+    },
+    {
+      "switch": "neutral",
+      "open_NC": true,
+      "close_NC": false,
+      "result": "brake"
+    },
+    {
+      "switch": "neutral",
+      "open_NC": true,
+      "close_NC": true,
+      "result": "brake"
+    },
+    {
+      "switch": "open",
+      "open_NC": false,
+      "close_NC": false,
+      "result": "brake"
+    },
+    {
+      "switch": "open",
+      "open_NC": false,
+      "close_NC": true,
+      "result": "brake"
+    },
+    {
+      "switch": "open",
+      "open_NC": true,
+      "close_NC": false,
+      "result": "open"
+    },
+    {
+      "switch": "open",
+      "open_NC": true,
+      "close_NC": true,
+      "result": "open"
+    },
+    {
+      "switch": "close",
+      "open_NC": false,
+      "close_NC": false,
+      "result": "brake"
+    },
+    {
+      "switch": "close",
+      "open_NC": false,
+      "close_NC": true,
+      "result": "close"
+    },
+    {
+      "switch": "close",
+      "open_NC": true,
+      "close_NC": false,
+      "result": "brake"
+    },
+    {
+      "switch": "close",
+      "open_NC": true,
+      "close_NC": true,
+      "result": "close"
+    }
+  ],
+  "selected_loop_open_stops": true,
+  "signal_branch_min_mA": 2.3076923076923075,
+  "not_a_short_circuit_safety_proof": true,
+  "hardware_tested": false
+}

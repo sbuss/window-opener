@@ -1,0 +1,30 @@
+{
+  "native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "pass_all": true,
+  "url": "http://127.0.0.1:8787/output/comparison.html",
+  "single_current_model": true,
+  "visually_inspected": true,
+  "checked_UI_poses": [
+    {
+      "crank_deg": -68,
+      "release_deg": 1.1,
+      "structure": true,
+      "covers": false
+    },
+    {
+      "crank_deg": 48,
+      "release_deg": -0.2,
+      "structure": true,
+      "covers": true
+    }
+  ],
+  "final_view": {
+    "crank_deg": 18,
+    "release_deg": 0,
+    "structure": false,
+    "covers": false
+  },
+  "screenshot": "review_screenshot.png",
+  "console_observation": "One unattributed MutationObserver.observe non-Node error was logged;viewer source contains no MutationObserver. Model rendering and controls functioned at both checked endpoints. No claim of a completely clean host console.",
+  "physical_validation": false
+}

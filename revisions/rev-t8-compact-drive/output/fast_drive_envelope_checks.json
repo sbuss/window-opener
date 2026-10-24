@@ -1,0 +1,22 @@
+{
+  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "pass_all": true,
+  "motor_lug_to_rear_inner_wall_mm": 11.10020000000003,
+  "can_to_floor_mm": 8.0,
+  "gearbox_axial_bounds_mm": [
+    -102.05,
+    -73.55
+  ],
+  "clamp_axial_bounds_mm": [
+    -89.85000554720008,
+    -81.85000554720006
+  ],
+  "motor_shaft_length_mm": 18.0,
+  "motor_coupler_insertion_mm": 12.5,
+  "axle_coupler_insertion_mm": 11,
+  "shaft_end_gap_mm": 1.5,
+  "rear_clamp_inside_clear_tube_by_mm": 61.69,
+  "wire_harness_modeled": false,
+  "wire_note": "Solder wires sideways at rear lugs and route into rear fitting without rubbing; actual wire bend radius/strain relief needs assembly dry-fit. The motor lug envelope is modeled; no false full-harness clearance proof.",
+  "physical_validation": false
+}

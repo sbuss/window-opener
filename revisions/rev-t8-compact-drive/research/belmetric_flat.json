@@ -1,0 +1,31 @@
+[
+  {
+    "sku": "SF4X20SS",
+    "fields": {
+      "Thread Amount": "Full Thread",
+      "Overall Length": "20mm",
+      "SKU Description": "Flat Socket Head Stainless Full M4X20 Coarse DIN 7991<br/> Type: Flat Head Bolt/Screw<br/> Diameter: M4X0.7<br/> Length: 20 Millimeter<br/> Material: A2-50 Stainless Steel<br/> Finish: Plain<br/> Drive Type: Allen Hex Socket<br/> Specification: DIN 7991",
+      "SKU Name": "Flat Socket Head Stainless Full M4X20 Coarse DIN 7991",
+      "Single Active Price": "0.18"
+    },
+    "prices": {
+      "bulkPricing": [
+        {
+          "minimumQuantity": 25,
+          "maximumQuantity": 99
+        },
+        {
+          "minimumQuantity": 100,
+          "maximumQuantity": 999
+        },
+        {
+          "minimumQuantity": 1000,
+          "maximumQuantity": null
+        }
+      ]
+    },
+    "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
+    "checked": "2026-10-16",
+    "method": "Public supplier catalog exact-variant metadata"
+  }
+]

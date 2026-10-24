@@ -1,3 +1,9 @@
+# Current manual implementation
+
+Use [Manual M2](manual-m2/README.md) with T8 and437RPM motor. Earlier motor-power DPDT wiring is superseded. M2 uses a stock current-limitedH-bridge,low-current hold-to-run toggle and two direction limits. Future automation remains unimplemented.
+
+---
+
 # Controller and wiring contract - Rev A (historical)
 
 **Current attended manual build:** [Manual M1 hold-to-run wiring and buying list](manual-m1/README.md).

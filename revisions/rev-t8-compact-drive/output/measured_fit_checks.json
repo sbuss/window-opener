@@ -1,0 +1,138 @@
+{
+  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "pass_all": true,
+  "checks": {
+    "pulley_126_OD": true,
+    "pulley_23p62_width": true,
+    "tube_27_OD": true,
+    "yoke_16p51_width": true,
+    "yoke_lower_face_position": true,
+    "yoke_inner_face_26p85": true,
+    "lower_jaw_seated": true,
+    "upper_jaw_seated": true,
+    "collar_to_keeper_clearance": true,
+    "lower_jaw_clear_of_collar": true,
+    "front_screw_full_nut_projection": true,
+    "front_jaw_44mm_bolt_pattern": true,
+    "roller_center_corrected": true,
+    "tire_contact_compression": true,
+    "rear_station_in_clear_tube": true,
+    "rear_hanger_seats_tube": true,
+    "stock_U_bolt_tube_contact": true,
+    "no_legacy_cap_obstacle": true,
+    "new_spring_slot_open": true,
+    "old_spring_slot_end_closed": true,
+    "old_roof_opening_closed": true,
+    "new_roof_slot_clear": true,
+    "rear_flat_hinge_stations_fold_to_native": true,
+    "slot_manifest_station": true
+  },
+  "minimum_keeper_to_collar_mm": 2.164999999999999,
+  "front_M4_projection_mm": [
+    3.4700000000000024,
+    3.4700000000000024
+  ],
+  "stock_U_bolt_to_tube_distance_mm": 0.0,
+  "tire_lip_overhang_each_side_mm": 0.8899999999999988,
+  "rear_clamp_center_inside_clear_patch_mm": 61.69,
+  "custom_parts": [
+    {
+      "id": "S01_base",
+      "dimensions_mm": [
+        77.5,
+        64.66600252129868,
+        162.50000000000006
+      ],
+      "previous_dimensions_mm": [
+        77.5,
+        64.66600252129867,
+        147.5
+      ],
+      "shape_volume_change_mm3": 13401.427301217991
+    },
+    {
+      "id": "S02_rear_hanger",
+      "dimensions_mm": [
+        66.0,
+        33.716880809237026,
+        30.09706128055828
+      ],
+      "previous_dimensions_mm": [
+        66.0,
+        34.89575822463269,
+        30.158843627946112
+      ],
+      "shape_volume_change_mm3": -260.3192690864653
+    },
+    {
+      "id": "S03_front_plate",
+      "dimensions_mm": [
+        66.0,
+        3.175000000000008,
+        45.0
+      ],
+      "previous_dimensions_mm": [
+        66.0,
+        3.1750000000000114,
+        45.0
+      ],
+      "shape_volume_change_mm3": -1.8189894035458565e-12
+    },
+    {
+      "id": "S04_keeper",
+      "dimensions_mm": [
+        56.0,
+        3.1750000000000114,
+        22.0
+      ],
+      "previous_dimensions_mm": [
+        56.0,
+        3.1750000000000114,
+        21.999999999999996
+      ],
+      "shape_volume_change_mm3": 0.0
+    }
+  ],
+  "rear_flat_hinge_station_checks": [
+    {
+      "flat_center_mm": [
+        24,
+        52.59513660845899
+      ],
+      "folded_center_mm": [
+        -9.0,
+        -42.078749122247416,
+        -179.38528808018992
+      ],
+      "clear": true,
+      "backing": [
+        true,
+        true
+      ]
+    },
+    {
+      "flat_center_mm": [
+        42,
+        52.59513660845899
+      ],
+      "folded_center_mm": [
+        9.0,
+        -42.078749122247416,
+        -179.38528808018992
+      ],
+      "clear": true,
+      "backing": [
+        true,
+        true
+      ]
+    }
+  ],
+  "physical_validation": false,
+  "limitations": [
+    "Pulley tire contact is a0.35mm nominal geometric compression,not measured traction or tire stiffness.",
+    "0.89mm centered tire overhang needs real wheel centering/wobble acceptance.",
+    "Roof/carrier/swivel/linkage geometry and angle endpoints remain inherited photo estimates;reported clear-tube interval conflicts with old swivel-pad proxy position,which is retained conservatively as an obstacle. Rear mount is beyond this pad. No actual swept-site clearance certification.",
+    "Tube displayed cropped atZ=-210;approximate12-inch continuation is not a precise end-cap datum.",
+    "Upper yoke and groove-root profile remain proxy shapes;only the supplied lower-leg and pulley dimensions are measured."
+  ]
+}

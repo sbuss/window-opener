@@ -1,0 +1,69 @@
+{
+  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "pass_all": true,
+  "pulley_turns_reference": 49,
+  "normal_start_force_N": 29.41995,
+  "normal_start_tire_torque_Nm": 0.74726673,
+  "running_force_reference_N": 9.80665,
+  "running_reference_is_upper_bound": false,
+  "running_tire_torque_Nm": 0.24908890999999997,
+  "rated_motor_torque_Nm": 0.3138128,
+  "running_reference_torque_reserve": 1.2598425196850396,
+  "opening_start_current_A_local_estimate": 4.04425,
+  "opening_start_current_A_cross_bound_sensitivity": 7.447272727272727,
+  "running_current_A_local_estimate": 1.6947499999999998,
+  "wire_pair_resistance_60C_ohm": 0.185892608,
+  "nominal_motor_RPM_at_reference": 388.42749555699567,
+  "nominal_stroke_s": 18.773454679863065,
+  "low_voltage_low_speed_sensitivity_s": 23.045892929560463,
+  "goal_seconds": [
+    10,
+    15
+  ],
+  "goal_is_hard_limit": false,
+  "minimum_normal_N": 73.04867386528215,
+  "minimum_friction_coefficient_no_reserve": 0.40274447766508215,
+  "traction_proven": false,
+  "published_motor_ambient_max_C": 60,
+  "room_peak_140F_is_60C": true,
+  "thermal_sensitivity": {
+    "energy_for_30s_run_plus_half_second_start_J": 160.79876132231405,
+    "whole_motor_heat_capacity_assumed_J_K": 94.95,
+    "uniform_bulk_rise_C": 1.6935098612144712,
+    "if_only_20_percent_mass_participates_rise_C": 8.467549306072355,
+    "model_is_not_hotspot_upper_bound": true,
+    "solar_cases": [
+      {
+        "room_C": 38,
+        "white_solar_only_rise_C": 12.24,
+        "estimated_white_air_C": 50.24,
+        "dark_solar_only_rise_C": 36.720000000000006
+      },
+      {
+        "room_C": 45,
+        "white_solar_only_rise_C": 12.24,
+        "estimated_white_air_C": 57.24,
+        "dark_solar_only_rise_C": 36.720000000000006
+      },
+      {
+        "room_C": 50,
+        "white_solar_only_rise_C": 12.24,
+        "estimated_white_air_C": 62.24,
+        "dark_solar_only_rise_C": 36.720000000000006
+      },
+      {
+        "room_C": 60,
+        "white_solar_only_rise_C": 12.24,
+        "estimated_white_air_C": 72.24,
+        "dark_solar_only_rise_C": 36.720000000000006
+      }
+    ],
+    "solar_assumptions": "600W/m2 transmitted irradiance,0.017m2 projected area,absorptivity0.3 white/0.9 dark,h5W/m2K on0.05m2;not measured",
+    "driver_location": "shaded wall box",
+    "supply_full_output_100VAC_max_ambient_C": 40,
+    "initial_commission_max_case_and_air_C": 55,
+    "no_140F_whole_device_qualification": true
+  },
+  "limits_need_measured_stopping_margin": true,
+  "physical_validation": false
+}

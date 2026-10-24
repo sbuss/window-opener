@@ -1,5 +1,18 @@
 # Model milestones
 
+## Rev T8 compact faster drive and manual M2 — 2026-10-24
+
+Branch: `codex/compact-manual-drive`. Replaces the prior research-only motor recommendation with an integrated437RPM ServoCity638282 drive.15seconds remains a goal. Based on49pulley turns,water-derived starting/running references and20ft wire drop,nominal travel is18.77seconds;low-speed/low-voltage sensitivity23.05seconds. Whole-stroke force and travel time remain physical measurements.
+
+Both motor and axle cartridge now use identical32mm stock clamps,3mm spacers andM4x12 floor screws. Mechanical purchase lines28→26;57required pieces retained. Metal base/rear hinge/U-bolt station and twoASA halves extend15mm to clear the longer motor and lugs. Front approved jaw profiles retain measured4.48x16.51mm yoke/28mm flatland. Tire,stock60mm axle,coupler and independent purchased bearing cartridge retained. Spring nominal21mm,20mm stop;sampled release range-.2..+.3degree. Native,source parameters/generator,STEP/DXF/STL,manifest,packages,manual-control documents and vendor baskets saved together.
+
+Validation:current native104components;21initial reports plus new motor-envelope and drive-sizing checks;19mechanical jobs with9combined adjustment cases pass. Delivery integrity verifies33release and180site-pose samples,matching supplier/print ZIP contents,70local links,3JavaScript blocks,and45preserved prior native hashes. Rear lug-to-wall nominal11.1002mm,can-to-floor8mm;motor/shaft/clamp seats/coaxiality and screw engagements pass. M2 truth-table checks12toggle/limit cases;hardware itself is untested. Viewer HTML parsed;browser visual inspection was blocked by browser security policy and is not claimed.
+
+Purchasing:stock subtotal$495.96 before unquoted fabrication,printing,tax andfreight;separateWinco freight publicly lists$16.90. Motor and all drive stock consolidate inServoCity;DigiKeyelectrical,PololuandWinco separately fulfilled,plusAndyMark/McMaster/BelMetric. Sevenfulfillment groups. Prices retain their individual evidence dates;no live carts,orders or supplier preflight performed. OldT7/M1 files/baskets remain preserved and superseded for this motor.
+
+Limits/risks:requiredmu~0.403 atminimumsampled73.05Nnormal has noreserve;realrim/tiregrip must be commissioned. Actual shaft/clamp/tube/yoke grip,runout,wire routing and fullsite motion remain installed checks. M2brakes onrelease/limit andlimits startingcurrent approximately,but has noautomaticjam/thermalshutdown. Motor ambient maximum60C/140F leaves noreserve at140F roomair.30s+start heat/solar/expansion sensitivities are documented;hotsoak/logged operation below initial55Ccase/air criterion is required. No whole-device140F rating or physicallyproven mechanism is claimed. Supplier bend/tool access and finalquote remain external preflight. No push/remote repository.
+
+
 ## Stroke time clarified as a goal — 2026-10-24
 
 The user clarified that 15 seconds is a goal, not a hard limit. Updated the

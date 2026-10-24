@@ -1,0 +1,221 @@
+{
+  "pass_all": true,
+  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "jobs": [
+    {
+      "name": "check_mount_alignment.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_mount_alignment.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_mount_alignment.py"
+      ]
+    },
+    {
+      "name": "check_countersunk.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_countersunk.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_countersunk.py"
+      ]
+    },
+    {
+      "name": "check_print_and_bends.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_print_and_bends.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_print_and_bends.py"
+      ]
+    },
+    {
+      "name": "check_hinge_slots.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_hinge_slots.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_hinge_slots.py"
+      ]
+    },
+    {
+      "name": "check_sleeve_substitution.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_sleeve_substitution.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_sleeve_substitution.py"
+      ]
+    },
+    {
+      "name": "check_supplier_geometry.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_supplier_geometry.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_supplier_geometry.py"
+      ]
+    },
+    {
+      "name": "check_measured_fit.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_measured_fit.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_measured_fit.py"
+      ]
+    },
+    {
+      "name": "check_calculations.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_calculations.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_calculations.py"
+      ]
+    },
+    {
+      "name": "check_cover_retention.py",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/check_cover_retention.py.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/check_cover_retention.py"
+      ]
+    },
+    {
+      "name": "export_verification",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/export_verification.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/research/verify_exports.py",
+        "--revision",
+        "revisions/rev-t8-compact-drive"
+      ]
+    },
+    {
+      "name": "motion_hinge_-1_slot_-3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_-1_slot_-3.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_-1_slot_0",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_-1_slot_0.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_-1_slot_3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_-1_slot_3.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_0_slot_-3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_0_slot_-3.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_0_slot_3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_0_slot_3.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_1_slot_-3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_1_slot_-3.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_0_slot_0",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_0_slot_0.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_1_slot_3",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_1_slot_3.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    },
+    {
+      "name": "motion_hinge_1_slot_0",
+      "exit_code": 0,
+      "log": "/tmp/transom-t8-checks/motion_hinge_1_slot_0.log",
+      "command": [
+        "/usr/bin/arch",
+        "-arm64",
+        "/Applications/FreeCAD.app/Contents/Resources/bin/python",
+        "/Users/sbuss/Documents/ChatGPT/window-opener/revisions/rev-t8-compact-drive/cad/verify_hanger.py"
+      ]
+    }
+  ],
+  "previous_native_files_preserved": true,
+  "previous_native_count": 45,
+  "combined_hinge_spring_adjustment_cases": 9,
+  "physical_validation": false
+}
