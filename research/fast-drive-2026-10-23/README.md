@@ -1,7 +1,11 @@
-# Faster drive requirements — 23 October 2026
+# Faster drive requirements — updated 24 October 2026
 
-The user wants a complete stroke in **10–15 seconds**, estimates **15–20 pulley
-turns**, and will confirm the count. The possible **10 lbf** hand-force estimate
+The user wants a complete stroke in **10–15 seconds** and now reports **49 full
+pulley rotations** from closed to the reported full-open/high-friction position.
+This supersedes the earlier15–20turn estimate. The user stopped when the gear
+friction became too high to overcome; a safe endpoint versus binding is not
+established. Do not select a motor to force through that stiff region. The user
+is measuring force near the beginning and end. The possible **10 lbf** hand-force estimate
 is a provisional upper-bound case, not a measured net turning force: the loose
 rope must be pulled down to obtain grip. That seating tension is separate from
 the differential rope force that produces torque.
@@ -13,11 +17,11 @@ historical pricing, not a quote for the required revision.
 
 For the current 126 mm pulley and 50.8 mm tire:
 
-- 20 turns in 15 seconds requires **198.43 motor RPM under load**.
-- To keep both 15-turn and 20-turn strokes within 10–15 seconds at constant
-  speed, the useful range is **198.43–223.23 loaded motor RPM**.
+- 49 turns in15seconds requires196pulleyRPM and **486.14 motor RPM under load**.
+- 49 turns in10seconds requires294pulleyRPM and **729.21 motor RPM under load**.
 - At a true differential rope force of 10 lbf, required shaft torque is
-  **1.130 N·m**; output power at 20 turns / 15 seconds is **23.48 W**.
+  **1.130 N·m**; required shaft output is **57.52 W** for15seconds or
+  **86.28 W** for10seconds. Electrical input must be higher; it is not yet sized.
 - At 5 lbf, those torque/power values halve. Force measurement can materially
   change the least expensive suitable motor and spring selection.
 - At assumed friction0.4, true10lbf needs **111.2 N** normal force before reserve.
@@ -25,11 +29,13 @@ For the current 126 mm pulley and 50.8 mm tire:
   on net turning force actually being10lbf; do not confuse rope seating force
   with friction-wheel preload demand.
 
-A **candidate**, not a selected replacement, is the
+A candidate considered under the earlier15–20turn assumption was the
 [ServoCity Saturn5303-2402-0071 via RobotShop](https://www.robotshop.com/products/servocity-5303-series-saturn-planetary-gear-motor-w-encoder-7121-260-rpm).
 The supplier lists $57.99,24V,4.37N·m rated torque at213RPM and11A,
-with a25% rated-load duty cycle. This shows a catalog performance point in the
-required range, not an installed stroke-time prediction or a drop-in fit.
+with a25% rated-load duty cycle. **It is too slow for the revised49turn target
+with the current wheels**: even260RPM no-load would take about28seconds.
+Its213RPM rated point would take about34seconds. These catalog numbers do not
+qualify an installed stroke time or a drop-in fit.
 Its8mmREXshaft,longer body and60A stall require a new mount/coupling and a
 current-limited electrical design. Current at our lighter load would be lower
 than the catalog rated-load current; it must be derived from performance data,
@@ -55,3 +61,11 @@ measure a complete stroke. Keep all weights off fragile window parts.
 
 This is a quasi-static approximation, not a force-meter reading. Until the test,
 retain10lbf as the conservative sensitivity case without treating it as confirmed.
+
+Record the differential weight needed to start and maintain movement in each
+direction near both closed and open. Test near the usable open position without
+adding weight to force past the sharply stiff region. An intermediate position
+is also useful because the maximum need not occur at an endpoint.
+
+[Reproducible calculation](calculate.py) · [Results](calculations.json) ·
+[Document and preserved-geometry checks](verification.json).

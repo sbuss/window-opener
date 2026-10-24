@@ -1,7 +1,26 @@
 {
-  "motor_rpm_for_20turn_15s": 198.42519685039372,
-  "motor_rpm_for_15turn_10s": 223.22834645669295,
-  "motor_torque_Nm_at_10lbf": 1.1298482902761668,
-  "minimum_normal_N_mu0p4_at_10lbf": 111.20554038151249,
-  "shaft_power_W_for_20turn_15s": 23.47716058471007
+  "updated": "2026-10-24",
+  "pulley_turns": 49,
+  "endpoint_status": "User stopped when gear friction became too high to overcome; safe endpoint versus binding is not established. Do not power through this region.",
+  "motor_torque_Nm_at_provisional_10lbf": 1.1298482902761668,
+  "minimum_normal_N_mu0p4_at_provisional_10lbf": 111.20554038151249,
+  "force_confirmed": false,
+  "temperature_estimated_peak_F": 140,
+  "cases": [
+    {
+      "stroke_seconds": 15,
+      "pulley_rpm": 196.0,
+      "motor_rpm_under_load": 486.14173228346465,
+      "shaft_output_power_W_at_provisional_10lbf": 57.519043432539675
+    },
+    {
+      "stroke_seconds": 10,
+      "pulley_rpm": 294.0,
+      "motor_rpm_under_load": 729.2125984251969,
+      "shaft_output_power_W_at_provisional_10lbf": 86.27856514880952
+    }
+  ],
+  "shaft_work_J_at_provisional_10lbf": 862.7856514880951,
+  "electrical_input_power_not_yet_sized": true,
+  "new_drivetrain_released": false
 }

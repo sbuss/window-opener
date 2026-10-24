@@ -1,0 +1,29 @@
+"""Independent speed/work units, current requirements and buying-status checks."""
+from pathlib import Path
+import hashlib,json,math,re
+R=Path(__file__).resolve().parent;ROOT=R.parents[1]
+p=json.loads((R/'requirements.json').read_text());c=json.loads((R/'calculations.json').read_text())
+assert p['pulley_turns_measured'] and p['pulley_turns_estimate']==[49,49]
+assert p['turning_force_measured'] is False and c['force_confirmed'] is False
+assert c['new_drivetrain_released'] is False
+travel=49*math.pi*.126;force=10*4.4482216152605
+for row in c['cases']:
+    independent_rpm=travel/row['stroke_seconds']/(math.pi*.0508)*60
+    assert math.isclose(independent_rpm,row['motor_rpm_under_load'],rel_tol=1e-12)
+    assert math.isclose(force*travel/row['stroke_seconds'],row['shaft_output_power_W_at_provisional_10lbf'],rel_tol=1e-12)
+assert math.isclose(c['shaft_work_J_at_provisional_10lbf'],force*travel,rel_tol=1e-12)
+ledger=json.loads((ROOT/'procurement/2026-10-23/purchase_ledger.json').read_text())
+assert ledger['purchasing_release_status']=='superseded_for_new_speed_requirement'
+for f in ['PARTS_TO_BUY.md','procurement/2026-10-23/BUYING_LIST.md','procurement/2026-10-23/buying_list.html','revisions/rev-t7-measured-fit/output/parts_list.html']:
+    text=(ROOT/f).read_text();assert 'Purchasing revision required' in text and '49 pulley turns' in text,f
+links=0
+for link in re.findall(r'\]\(([^)]+)\)',(R/'README.md').read_text()):
+    if link.startswith('https:'):continue
+    assert (R/link).is_file(),link;links+=1
+digest=hashlib.sha256((ROOT/'revisions/rev-t7-measured-fit/cad/transom_hybrid_rev_t7.FCStd').read_bytes()).hexdigest()
+assert digest=='bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc'
+report=dict(status='PASS',requirements_recorded=p,independent_speed_and_power_cases=2,
+    source_native_sha256=digest,local_links_checked=links,buyer_status_banners=4,
+    geometry_changed=False,new_drivetrain_released=False)
+(R/'verification.json').write_text(json.dumps(report,indent=2)+'\n')
+print('PASS:49-turn speed/work calculations,requirement provenance,4buying notices and preserved native hash.')

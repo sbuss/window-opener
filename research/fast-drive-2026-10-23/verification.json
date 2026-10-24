@@ -7,10 +7,10 @@
       15
     ],
     "pulley_turns_estimate": [
-      15,
-      20
+      49,
+      49
     ],
-    "pulley_turns_measured": false,
+    "pulley_turns_measured": true,
     "pull_lbf_provisional_upper_bound": 10,
     "turning_force_measured": false,
     "rope_grip_clarification": "Rope moves freely unless user pulls it down onto pulley. Earlier hand-force estimates combine seating tension and differential driving tension; they are not a measured net turning force.",
@@ -18,10 +18,21 @@
     "temperature_is_hard_requirement": false,
     "150F_mandatory": false,
     "current_T7_buying_release": "superseded_for_new_speed_and_possible_load",
-    "native_geometry_changed": false
+    "native_geometry_changed": false,
+    "updated": "2026-10-24",
+    "pulley_turns_measurement_basis": "User reports 49 full pulley rotations from closed to reported full-open/high-friction position, 24 October.",
+    "opening_endpoint_status": "User stopped when gear friction became too high to overcome; safe endpoint versus binding is not established. Do not power through this region.",
+    "pulley_turns_previous_estimate": [
+      15,
+      20
+    ],
+    "turning_force_measurement_pending": "User is measuring near beginning and end; opening and closing net differential rope force remain unknown.",
+    "pulley_diameter_mm": 126,
+    "drive_wheel_diameter_mm": 50.8
   },
-  "independent_speed_calculation_rpm": 198.42519685039366,
-  "both_stroke_counts_within_target_at_210RPM": true,
+  "independent_speed_and_power_cases": 2,
+  "source_native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
+  "local_links_checked": 3,
   "buyer_status_banners": 4,
   "geometry_changed": false,
   "new_drivetrain_released": false

@@ -1,6 +1,6 @@
 # Transom opener purchasing list
 
-**Purchasing revision required: the user now wants a 10–15 second stroke, estimates 15–20 pulley turns, and may need up to 10 lbf net rope pull. Actual turning force is unmeasured because hand pull also seats the loose rope. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.**
+**Purchasing revision required: the user now wants a 10–15 second stroke, reports 49 pulley turns to a high-friction opening position, and may need up to 10 lbf net rope pull. The safe endpoint and net force are still being checked. Actual turning force is unmeasured because hand pull also seats the loose rope. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.**
 
 Use the [current vendor-grouped buying list](procurement/2026-10-23/BUYING_LIST.md), refreshed 23 October for ZIP 94131 and the 20 ft wall-switch route.
 

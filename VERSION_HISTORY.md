@@ -1,5 +1,21 @@
 # Model milestones
 
+## Observed49-turn opening travel — 2026-10-24
+
+The user counted49full pulley rotations to the reported full-open position,
+stopping when gear friction became too high to overcome. This supersedes the
+15–20turn estimate. The usable endpoint versus a binding condition is not yet
+established; force readings near closed/open in both directions are pending.
+Do not treat the hand's rope-seating tension as measured net driving force.
+
+For the unchanged126mm pulley and50.8mm tire,10–15seconds requires729–486loaded
+motorRPM. At the provisional10lbf differential pull,shaft output would be86–58W;
+actual force is unmeasured,so these are sensitivity requirements,not an electrical
+purchase rating. The earlier260RPM Saturn candidate is also too slow for49turns
+with the current wheels. Requirements,calculations and buying-page hold notices
+are updated. T7 CAD, supplier/print geometry and all earlier milestones remain
+preserved. No replacement motor or faster-drive fabrication release yet.
+
 ## Faster-stroke requirements — 2026-10-23
 
 The user requires10–15seconds,estimates15–20pulley revolutions,and raised possible
