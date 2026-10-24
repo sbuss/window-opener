@@ -2,7 +2,7 @@
   "hinge_adjustment_mode": "Complete hinge and its fasteners translate alongX;chassis remains nominal",
   "hinge_x_offset_mm": 0.0,
   "slot_offset_mm": -3.0,
-  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
   "baseline_preserved": true,
   "nominal_pairs": 3060,
   "nominal_collisions": [],

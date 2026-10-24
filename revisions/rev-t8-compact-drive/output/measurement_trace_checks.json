@@ -1,0 +1,181 @@
+{
+  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
+  "pass_all": true,
+  "measurements": [
+    {
+      "feature": "pulley outside diameter",
+      "native_mm": 126.0,
+      "reference_mm": 126,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "pulley overall width",
+      "native_mm": 23.62000000000001,
+      "reference_mm": 23.62,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "bare tube outside diameter",
+      "native_mm": 27.0,
+      "reference_mm": 27,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "C-yoke strip width",
+      "native_mm": 16.510000000000005,
+      "reference_mm": 16.51,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "lower leg top below tube axis",
+      "native_mm": 26.850000000000005,
+      "reference_mm": 26.85,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "lower leg thickness",
+      "native_mm": 4.479999999999997,
+      "reference_mm": 4.48,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "lower leg straight land",
+      "native_mm": 27.999999999999996,
+      "reference_mm": 28,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "keeper footprint along tube",
+      "native_mm": 22.0,
+      "reference_mm": 22,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "keeper rear land margin",
+      "native_mm": 1.0,
+      "reference_mm": 1,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "keeper front land margin",
+      "native_mm": 4.9999999999999964,
+      "reference_mm": 5,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "groove mouth between outer lips",
+      "native_mm": 9.92999999999999,
+      "reference_mm": 9.93,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "yoke station from tube-side flared lip",
+      "native_mm": 25.0,
+      "reference_mm": 25,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "clear tube start from tube-side lip",
+      "native_mm": 90.0,
+      "reference_mm": 90,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "rear U-bolt center inside clear tube",
+      "native_mm": 61.69,
+      "reference_mm": 61.69,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "stock axle length",
+      "native_mm": 60.000000000000014,
+      "reference_mm": 60,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "stock tire width",
+      "native_mm": 25.400000000000006,
+      "reference_mm": 25.4,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "stock tire outside diameter",
+      "native_mm": 50.79999999999998,
+      "reference_mm": 50.8,
+      "tolerance_for_numeric_check_mm": 1e-05
+    },
+    {
+      "feature": "stock coupler length",
+      "native_mm": 25.000000000000036,
+      "reference_mm": 25,
+      "tolerance_for_numeric_check_mm": 1e-05
+    }
+  ],
+  "fabrication_comparison": [
+    {
+      "file": "machining/S01_base.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S01_base_0p187_5052.dxf",
+      "identical_bytes": true
+    },
+    {
+      "file": "machining/S01_base_finished_reference.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S02_rear_hanger.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S02_hanger_0p125_304.dxf",
+      "identical_bytes": true
+    },
+    {
+      "file": "machining/S02_rear_hanger_finished_reference.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S03_front_plate.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S03_front_plate_0p125_6061.dxf",
+      "identical_bytes": true
+    },
+    {
+      "file": "machining/S03_front_plate_finished_reference.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S04_keeper.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    },
+    {
+      "file": "machining/S04_keeper_0p125_6061.dxf",
+      "identical_bytes": true
+    },
+    {
+      "file": "machining/S04_keeper_finished_reference.step",
+      "symmetric_difference_mm3": 0.0,
+      "unchanged_geometry": true
+    }
+  ],
+  "all_custom_cut_geometry_unchanged": true,
+  "context_proxy_notes": [
+    "34.7mm attachment region is represented by35.78mm obstacle envelope,1.08mm larger;not an exact reconstruction.",
+    "Upper yoke,groove root and building/linkage/swivel geometry remain photo proxies.",
+    "12-inch clear continuation is approximate;display tube is cropped rather than locating an end cap.",
+    "27mm tube is the user value;photo27.01 differs0.01mm,not a new high-precision specification.",
+    "Numerical agreement does not establish measurement uncertainty,received-part tolerances or physical clearance."
+  ],
+  "physical_validation": false
+}

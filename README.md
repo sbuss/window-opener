@@ -2,7 +2,7 @@
 
 Current integrated prototype: **[T8 compact437RPM drive](revisions/rev-t8-compact-drive/README.md)** with [manual M2 hold-to-run controls](controls/manual-m2/README.md). [Current buying list](PARTS_TO_BUY.md) · [Interactive model](http://127.0.0.1:8788/output/comparison.html) · [SendCutSend ZIP](revisions/rev-t8-compact-drive/output/sendcutsend_rev_t8.zip).
 
-Current digital checks pass. Estimated49-turn stroke19–23seconds;15seconds is a goal. Motor temperature,traction,actual limits/stopping margin and supplier preflight require installed/quote checks. All prior native models are preserved.
+Current digital checks pass. Estimated49-turn stroke19–25seconds;15seconds is a goal. Motor temperature,traction,actual limits/stopping margin and supplier preflight require installed/quote checks. All prior native models are preserved.
 
 [**Watch the narrated design-history video: Rev A → T6**](output/design_history/index.html) · [Download MP4](output/design_history/transom_design_evolution.mp4) · [Transcript](output/design_history/TRANSCRIPT.md). Rendered from the actual saved CAD models.
 

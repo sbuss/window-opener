@@ -1,5 +1,5 @@
 {
-  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
   "pass_all": true,
   "motor_lug_to_rear_inner_wall_mm": 11.10020000000003,
   "can_to_floor_mm": 8.0,
@@ -11,7 +11,9 @@
     -89.85000554720008,
     -81.85000554720006
   ],
-  "motor_shaft_length_mm": 18.0,
+  "motor_shaft_exposed_length_mm": 16.200000000000003,
+  "motor_shaft_flat_length_mm": 12.0,
+  "motor_tip_from_gear_face_mm": 19.2,
   "motor_coupler_insertion_mm": 12.5,
   "axle_coupler_insertion_mm": 11,
   "shaft_end_gap_mm": 1.5,

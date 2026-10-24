@@ -49,8 +49,10 @@ body=cyl(16,28.5,(0,CY,front-28.5)).fuse(cyl(19,57.1,(0,CY,front-85.6))).fuse(cy
 for xx in (-10,10):body=body.fuse(Part.makeBox(3,.8,5.5,V(xx-1.5,CY-.4,front-91.1)))
 body=body.removeSplitter()
 by['HD32_motor_envelope'].update(shape=body,sku='ServoCity 638282',note='437 RPM HD motor, 32 mm gearbox, 38 mm can, 85.6 mm body + 5.5 mm terminal envelope. Dimensions from manufacturer drawing; not custom-machined.')
-shaft=cyl(3,18,(0,CY,-72.35)).cut(Part.makeBox(8,4,20,V(-4,CY+2.5,-73.35)))
-by['HD32_output_shaft'].update(shape=shaft,sku='included with 638282',note='18 mm stock 6 mm D shaft. Nominal 12.5 mm coupler insertion; independent axle bearings carry wheel load.')
+# Drawing: tip19.2mm ahead of gearbox face,3mm boss,12mm flat from tip.
+tip=front+19.2;shoulder=front+3
+shaft=cyl(3,tip-shoulder,(0,CY,shoulder)).cut(Part.makeBox(8,4,12.1,V(-4,CY+2.5,tip-12)))
+by['HD32_output_shaft'].update(shape=shaft,sku='included with 638282',note='16.2 mm exposed6 mm shaft;12 mm D-flat from free tip,5.5 mm across flat. Tip remains19.2 mm ahead of gearbox face;12.5 mm coupling insertion. Independent axle bearings carry wheel load.')
 for xx in (-16,16):
  source=by['T_bearing_spacer_'+str(xx)]['shape'].copy();source.translate(V(0,0,P['motor_mount_z_mm']-P['stock_bearing_post_centres_z_mm'][0]))
  by['T_motor_spacer_'+str(xx)].update(shape=source,sku='1502-0006-0030',note='Stock 3 mm spacer, common to all four drive mount feet.')
@@ -62,6 +64,7 @@ P['cover_fasteners_xz_mm']=[[x,z-extension if z<cutz else z] for x,z in P['cover
 for q in P['drive_mount_stacks']:
  if q['part']=='Motor_clamp_88':q.update(part='Motor_clamp_32',spacer_mm=3,screw_length_mm=12,thread_insertion_mm=12-P['base_thickness_mm']-3+P['drive_head_recess_mm'])
 P['spring_preload_change_mm']=1.5
+P.update(audit_revision='T8.1',motor_shaft_visible_mm=16.2,motor_shaft_tip_from_face_mm=19.2,motor_shaft_flat_length_mm=12.,motor_shaft_across_flat_mm=5.5,nominal_motor_coupler_insertion_mm=12.5,gearbox_face_z_mm=front,motor_boss_length_mm=3.,stock_hinge_pin_diameter_mm=3.,stock_hinge_moving_knuckle_center_span_mm=12.)
 for name in ('Spring_bottom_washer','Spring_adjust_locknut','Spring_stop_sleeve'):
  if name in by:by[name]['shape'].translate(V(0,1.5,0))
 coil,upper,L=spring_parts(P,0)

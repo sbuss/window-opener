@@ -1,0 +1,54 @@
+{
+  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "git_milestone": "e96ca87",
+  "files": {
+    "machining/S01_base.step": {
+      "sha256": "8c5be0186e9254e438d3c15784b1a210fb5bdaf97cb4b05e4e22a8e479696b8e",
+      "part": "S01_base"
+    },
+    "machining/S01_base_0p187_5052.dxf": {
+      "sha256": "a2e6fde422e82db89ee0f764a6651b9c9c16ebe0b943d68d6d09a735ba40e85a",
+      "part": "S01_base"
+    },
+    "machining/S01_base_finished_reference.step": {
+      "sha256": "506cfa7063ad6e69279106a6b3f62b61b4ed20adb0eb4a177543b16098c0e477",
+      "part": "S01_base"
+    },
+    "machining/S02_rear_hanger.step": {
+      "sha256": "d4ec537cdc496f8f3993de9326ff34e832a372934a4d8734318d9b739708f021",
+      "part": "S02_rear_hanger"
+    },
+    "machining/S02_hanger_0p125_304.dxf": {
+      "sha256": "0147e46ca9e13d8a729a92129eb6d25e0e1c25c7a26cf1cc7cece72c8b4356ec",
+      "part": "S02_rear_hanger"
+    },
+    "machining/S02_rear_hanger_finished_reference.step": {
+      "sha256": "a559ba5a0a92f5c195974541aa7ac0fc8aeed86f32b2fee2f112dc012f6809f7",
+      "part": "S02_rear_hanger"
+    },
+    "machining/S03_front_plate.step": {
+      "sha256": "3567a5e95b26edf1c3516980b9811f9e6dadbf461c7a4aeb36b5b8ce7d604368",
+      "part": "S03_front_plate"
+    },
+    "machining/S03_front_plate_0p125_6061.dxf": {
+      "sha256": "0cf45b52753e3d46de6cfcc77c06ea695303784d55698c25ddcd51e90be3258c",
+      "part": "S03_front_plate"
+    },
+    "machining/S03_front_plate_finished_reference.step": {
+      "sha256": "db677a804308a2bc6f7818ec5301a6a8c1db83c74d7027e265d7ec77b984c94d",
+      "part": "S03_front_plate"
+    },
+    "machining/S04_keeper.step": {
+      "sha256": "ee9c99323e0caae22caf23c60b2698d50e6d58302b7bd39e6b5b4a5ab295576d",
+      "part": "S04_keeper"
+    },
+    "machining/S04_keeper_0p125_6061.dxf": {
+      "sha256": "e475d5318e01685c75a584f984d9cbd4f1b5a5a6fe1bcaacddcc24b456330a92",
+      "part": "S04_keeper"
+    },
+    "machining/S04_keeper_finished_reference.step": {
+      "sha256": "7a020661f58bd6bd65cc4aab3f5ec02621ef5e2dd468931be08e47de0a322001",
+      "part": "S04_keeper"
+    }
+  }
+}

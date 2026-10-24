@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import Counter
 import csv,hashlib,json,re,subprocess,tempfile,zipfile
 R=Path(__file__).resolve().parent;ROOT=R.parents[1];native=R/'cad/transom_hybrid_rev_t8.FCStd';sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();digest=sha(native)
-required=['build_report','check_suite','geometry_checks','mount_alignment_checks','countersunk_checks','cover_retention_checks','hinge_slot_checks','print_checks','supplier_geometry_checks','sleeve_substitution_checks','measured_fit_checks','load_checks','export_verification','fast_drive_envelope_checks','drive_checks']
+required=['build_report','check_suite','geometry_checks','mount_alignment_checks','countersunk_checks','cover_retention_checks','hinge_slot_checks','print_checks','supplier_geometry_checks','sleeve_substitution_checks','measured_fit_checks','load_checks','export_verification','fast_drive_envelope_checks','drive_checks','measurement_trace_checks']
 required+=['geometry_hinge_'+str(h)+'_slot_'+str(s) for h in (-1,0,1) for s in (-3,0,3) if h or s]
 for name in required:
  d=json.loads((R/'output'/(name+'.json')).read_text());assert d['native_sha256']==digest,name

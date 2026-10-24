@@ -1,6 +1,6 @@
 {
   "pass_all": true,
-  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
   "jobs": [
     {
       "name": "check_mount_alignment.py",
@@ -217,5 +217,8 @@
   "previous_native_files_preserved": true,
   "previous_native_count": 45,
   "combined_hinge_spring_adjustment_cases": 9,
-  "physical_validation": false
+  "physical_validation": false,
+  "targeted_rerun_after_delivery_generation": [
+    "export_verification"
+  ]
 }

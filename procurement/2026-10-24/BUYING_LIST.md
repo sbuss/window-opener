@@ -102,7 +102,7 @@
 
 ## Selection and ordering notes
 
-- 437 RPM replaces the old14 RPM drive.49 pulley turns imply roughly19-23 seconds near measured running load,not a guaranteed time.15 seconds is a goal.
+- 437 RPM replaces the old14 RPM drive.49 pulley turns imply roughly19-25 seconds across explicit load/voltage sensitivities,not a guaranteed time.15 seconds is a goal.
 - 3L extra water gives29.42 N opening breakaway;just-over1L running is above9.81 N,not a whole-stroke maximum.4L to release metal contact is excluded from normal operation. Set open limit before that contact.
 - One ServoCity shipment combines motor and all stock drive/clamp/spacer parts. DigiKey supplies electrical items;Pololu and Winco remain separately fulfilled marketplace shipments. Do not assume checkout combines their freight.
 - 26 mechanical stock purchase lines replace28;two identical32mm clamps and one3mm spacer4-pack remove two SKUs. SixM4x12,sixM4x20,oneM5x70;OEMwheel/factory hardware andM3 electrical fixings remain exceptions.

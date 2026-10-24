@@ -1,5 +1,17 @@
 # Model milestones
 
+## Rev T8.1 dimensional, torque and heat corrections — 2026-10-24
+
+Branch: `codex/dimensional-torque-audit`. Supersedes T8 sizing/heat figures below while retaining the stock 437 RPM motor, all purchased SKUs and $495.96 stock subtotal. Native SHA256: `965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8`.
+
+Corrected purchased motor shaft to 16.2 mm exposed length / 12 mm flat / 19.2 mm tip projection from gearbox face. Tip, coupler and mount locations remain unchanged. Native CAD and matching STEP/viewer/packages regenerated. Four custom DXFs are byte-identical to e96ca87; quote and finished custom STEP solid differences are zero within numerical tolerance. Measured site interfaces, 28 mm yoke land / 22 mm keeper and rear clear-tube station match the current native.
+
+Independent torque/work calculations give 0.747 N·m opening breakaway, 0.673 N·m clear closing breakaway and 0.249 N·m at the 1 L running reference. Rated 0.314 N·m gives 26% reference reserve; 1.1 L plus 5% external loss leaves 8.8%. The 1.2 L / 10% loss sensitivity exceeds continuous rated torque. The rope's smaller actual groove radius makes the full-outer-radius calculation conservative; whole-stroke load remains unmeasured. Corrected voltage/speed model gives 19.1 seconds nominal and approximately 19–25 seconds across stated sensitivities; startup current sensitivity corrected to 7.27 A. No larger motor is selected solely because reserve is 26%.
+
+Corrected static screens use the actual 3 mm hinge pin / 12 mm knuckle span, extended base rear bend and 52.4 mm wheel-contact height. Rear-bend gross K2 demand is 129.1 MPa; bearing-bolt uplift screen 554 N. Hinge room-temperature force guides are not combined-moment capacity approval. Replaced winding-only heat interpretation with whole-motor input-minus-output sensitivities: 342–840 J for 30 seconds plus startup, assumed 211 g uniform bulk rise 3.6–8.8°C. Neither is a winding hotspot bound or hot-duty qualification.
+
+Validation: current-native mechanical jobs, sampled motion, independent measurement trace, corrected envelope, drive arithmetic and export/package checks recorded in `output/delivery_checks.json`. Prior 45 native milestones preserved. Physical grip, full-stroke load, received-part alignment/endplay, stopping margin and hot operation remain assembly/commissioning checks. Upper yoke/building/linkage context is still photo-derived; 34.7 mm region is conservatively represented by 35.78 mm obstacle envelope. Supplier bend/tool preflight remains external. No purchase, upload, push or whole-device 140°F qualification.
+
 ## Rev T8 compact faster drive and manual M2 — 2026-10-24
 
 Branch: `codex/compact-manual-drive`. Replaces the prior research-only motor recommendation with an integrated437RPM ServoCity638282 drive.15seconds remains a goal. Based on49pulley turns,water-derived starting/running references and20ft wire drop,nominal travel is18.77seconds;low-speed/low-voltage sensitivity23.05seconds. Whole-stroke force and travel time remain physical measurements.

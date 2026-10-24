@@ -1,5 +1,5 @@
 {
-  "native_sha256": "2b3f77937f1d80a69851e86d16d34f546bc187ff866eb531b4625fe171e7ef6d",
+  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
   "checker_sha256": "5403d47311d1deaf80c4bf75eae1e4ca05423022c5a31841b3ece582cbbec37c",
   "scope": "Native/STEP/flat-DXF and optional closed print-STL integrity;formed parts still require supplier preflight.",
   "native_components": 104,

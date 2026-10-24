@@ -272,7 +272,20 @@
     15
   ],
   "stroke_time_is_hard_limit": false,
+  "commissioning_max_motor_case_and_internal_air_C": 55,
+  "heat_screen_upper_sensitivity_C": 65.5555556,
+  "model_metadata_update": "T8 current purchase labels and thermal operating criteria;geometry unchanged",
   "spring_preload_change_mm": 1.5,
+  "audit_revision": "T8.1",
+  "motor_shaft_visible_mm": 16.2,
+  "motor_shaft_tip_from_face_mm": 19.2,
+  "motor_shaft_flat_length_mm": 12.0,
+  "motor_shaft_across_flat_mm": 5.5,
+  "nominal_motor_coupler_insertion_mm": 12.5,
+  "gearbox_face_z_mm": -73.55,
+  "motor_boss_length_mm": 3.0,
+  "stock_hinge_pin_diameter_mm": 3.0,
+  "stock_hinge_moving_knuckle_center_span_mm": 12.0,
   "new_motor_source": "research/fast-drive-2026-10-23/sources/638282_437rpm.pdf",
   "input_native_sha256": "bffbfa0f3dc17b951c01d6e1188632b32c4e22438ba3a09703bdef77f56c86fc",
   "rear_shifted_parts": [
@@ -301,8 +314,5 @@
     "T_hinge_washer_True_9",
     "T_hinge_nut_True_9",
     "Rear_bent_hanger"
-  ],
-  "commissioning_max_motor_case_and_internal_air_C": 55,
-  "heat_screen_upper_sensitivity_C": 65.5555556,
-  "model_metadata_update": "T8 current purchase labels and thermal operating criteria;geometry unchanged"
+  ]
 }
