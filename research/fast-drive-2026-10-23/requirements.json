@@ -24,13 +24,14 @@
     15,
     20
   ],
-  "turning_force_measurement_pending": "Breakaway and sustained motion within clear usable travel are pending, in both directions near closed and near open without metal contact.",
+  "turning_force_measurement_pending": "Opening breakaway near closed/open, closing breakaway near closed, and sustained-motion readings remain pending. Clear-travel closing near open is reported as2.7L,interpreted as extra water.",
   "pulley_diameter_mm": 126,
   "drive_wheel_diameter_mm": 50.8,
   "force_measurement_record": "force_measurements.json",
   "force_envelope_complete": false,
-  "force_measurement_scope": "One approximate closing breakaway reading from end-of-travel metal contact: 4L water difference, about8.82lbf. This is a contact-release/recovery observation, not normal clear-travel load.",
-  "normal_operating_force_measured": false,
+  "force_measurement_scope": "One clear-travel closing breakaway reading near open, about5.95lbf on the stated same-procedure interpretation; separate8.82lbf contact-release reading retained. Running force and full force envelope remain pending.",
+  "normal_operating_force_measured": true,
   "design_load_basis": "10lbf is retained only as a provisional sensitivity case. Do not require that force throughout the stroke based on the end-contact release reading.",
-  "open_limit_requirement": "Trigger before metal contact and stop within the remaining clearance at the final drive speed; trigger position and stopping overrun require validation. Do not use motor stall against the metal contact as the endpoint."
+  "open_limit_requirement": "Trigger before metal contact and stop within the remaining clearance at the final drive speed; trigger position and stopping overrun require validation. Do not use motor stall against the metal contact as the endpoint.",
+  "normal_force_basis_status": "Approximate 2.7L added-water difference inferred from continuing the preceding bucket protocol; about5.95lbf clear-travel closing breakaway."
 }

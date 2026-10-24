@@ -9,6 +9,8 @@ ratio=p['drive_wheel_diameter_mm']/p['pulley_diameter_mm']
 force=p['pull_lbf_provisional_upper_bound']*4.4482216152605
 torque=force*p['drive_wheel_diameter_mm']/2000
 times=p['desired_stroke_seconds']
+measurements=json.loads((R/'force_measurements.json').read_text())['measurements']
+clear=[m for m in measurements if m['measurement_classification']=='clear_travel_breakaway']
 cases=[]
 for seconds in sorted(times,reverse=True):
     rpm=turns*60/seconds/ratio
@@ -20,6 +22,10 @@ out=dict(updated=p['updated'],pulley_turns=turns,endpoint_status=p['opening_endp
     force_confirmed=False,force_confirmed_scope='The provisional 10lbf load is not a measured whole-stroke force.',
     force_measurement_available=p['turning_force_measured'],force_envelope_complete=p['force_envelope_complete'],
     normal_operating_force_confirmed=p['normal_operating_force_measured'],
+    normal_force_basis_status=p['normal_force_basis_status'],
+    clear_travel_breakaway=[dict(id=m['id'],force_N=m['accepted_net_turning_force_N'],
+        force_lbf=m['accepted_net_turning_force_lbf'],motor_start_torque_Nm=m['motor_start_torque_Nm_at_current_tire'],
+        running_force_measured=False,volume_basis=m['differential_volume_basis']) for m in clear],
     power_case_interpretation=p['design_load_basis'],
     temperature_estimated_peak_F=p['temperature_estimated_peak_F'],
     cases=cases,shaft_work_J_at_provisional_10lbf=torque*2*math.pi*turns/ratio,

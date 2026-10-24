@@ -10,7 +10,13 @@ measurement=json.loads((R/'force_measurements.json').read_text())['measurements'
 assert measurement['differential_volume_confirmed']
 assert measurement['measurement_classification']=='release_from_end_of_travel_contact'
 assert measurement['represents_normal_operating_force'] is False
-assert p['normal_operating_force_measured'] is False and c['normal_operating_force_confirmed'] is False
+assert p['normal_operating_force_measured'] and c['normal_operating_force_confirmed']
+clear=json.loads((R/'force_measurements.json').read_text())['measurements'][1]
+assert clear['measurement_classification']=='clear_travel_breakaway' and clear['represents_normal_operating_force']
+assert math.isclose(clear['loaded_side_water_litres']-clear['other_container_water_litres'],2.7,rel_tol=1e-12)
+assert math.isclose(clear['accepted_net_turning_force_N'],2.7*9.80665,rel_tol=1e-12)
+assert math.isclose(c['clear_travel_breakaway'][0]['motor_start_torque_Nm'],clear['accepted_net_turning_force_N']*.0254,rel_tol=1e-12)
+assert clear['running_force_measured'] is False and 'Interpreted' in clear['differential_volume_basis']
 assert 'stop before' in p['opening_endpoint_status']
 diff=measurement['loaded_side_water_litres']-measurement['other_container_water_litres']
 assert diff==measurement['added_water_litres']==4

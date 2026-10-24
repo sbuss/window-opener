@@ -8,7 +8,18 @@
   "force_confirmed_scope": "The provisional 10lbf load is not a measured whole-stroke force.",
   "force_measurement_available": true,
   "force_envelope_complete": false,
-  "normal_operating_force_confirmed": false,
+  "normal_operating_force_confirmed": true,
+  "normal_force_basis_status": "Approximate 2.7L added-water difference inferred from continuing the preceding bucket protocol; about5.95lbf clear-travel closing breakaway.",
+  "clear_travel_breakaway": [
+    {
+      "id": "closing_breakaway_near_open_clear_02",
+      "force_N": 26.477955,
+      "force_lbf": 5.9524810789916955,
+      "motor_start_torque_Nm": 0.672540057,
+      "running_force_measured": false,
+      "volume_basis": "Interpreted as added water, continuing the immediately preceding 1L-per-bucket protocol. Assumption stated to user; explicit added-versus-total wording not repeated in this message."
+    }
+  ],
   "power_case_interpretation": "10lbf is retained only as a provisional sensitivity case. Do not require that force throughout the stroke based on the end-contact release reading.",
   "temperature_estimated_peak_F": 140,
   "cases": [

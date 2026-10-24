@@ -5,7 +5,7 @@ import csv, hashlib, html, json
 
 R=Path(__file__).resolve().parent; ROOT=R.parents[1]
 T7=ROOT/'revisions/rev-t7-measured-fit'
-hold_note='Purchasing revision required: the user now wants a 10–15 second stroke, reports 49 pulley turns to a high-friction opening position, and may need up to 10 lbf net rope pull. The open limit must stop before the observed metal contact, allowing for stopping motion. A bucket test gives about 8.8 lbf to back away from that contact; this is not a normal operating-load reading. Clear-travel starting and running forces remain unmeasured. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.'
+hold_note='Purchasing revision required: the user now wants a 10–15 second stroke, reports 49 pulley turns to a high-friction opening position, and may need up to 10 lbf net rope pull. The open limit must stop before the observed metal contact, allowing for stopping motion. A bucket test gives about 8.8 lbf to back away from that contact; this is not a normal operating-load reading. A clear near-open closing-start test is about 6 lbf, interpreting 2.7 L as extra water under the same protocol. Running force and the full travel envelope remain pending. T7/M1 below describes the previous slow drive. Do not order the motor/control kit or fabricate these files for the faster version until its coordinated revision is checked. The $326.57 subtotal is historical, not the revised project price.'
 money=lambda x:Decimal(str(x)).quantize(Decimal('.01'), rounding=ROUND_HALF_UP)
 core=json.loads((T7/'output/bom.json').read_text())
 rows=[]

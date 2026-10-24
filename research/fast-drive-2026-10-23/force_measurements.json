@@ -30,6 +30,32 @@
       "measurement_classification": "release_from_end_of_travel_contact",
       "represents_normal_operating_force": false,
       "source_endpoint_clarification": "User observed metal-on-metal contact causing the sticking, at approximately the end of gear travel; user does not intend to go beyond it."
+    },
+    {
+      "id": "closing_breakaway_near_open_clear_02",
+      "date": "2026-10-24",
+      "source_user_statement": "When there is no metal-on-metal contact, it starts moving at the end with 2.7 L.",
+      "position": "Near open end with metal surfaces no longer contacting",
+      "direction": "closing",
+      "direction_basis": "Continues the preceding closing-from-open test; inferred from context",
+      "kind": "breakaway",
+      "measurement_classification": "clear_travel_breakaway",
+      "represents_normal_operating_force": true,
+      "running_force_measured": false,
+      "reported_water_litres": 2.7,
+      "differential_water_litres": 2.7,
+      "baseline_each_water_litres": 1,
+      "loaded_side_water_litres": 3.7,
+      "other_container_water_litres": 1,
+      "differential_volume_confirmed": false,
+      "differential_volume_basis": "Interpreted as added water, continuing the immediately preceding 1L-per-bucket protocol. Assumption stated to user; explicit added-versus-total wording not repeated in this message.",
+      "empty_container_weights_equal_assumed": true,
+      "additional_hand_tension_reported": false,
+      "accepted_net_turning_force_N": 26.477955,
+      "accepted_net_turning_force_lbf": 5.9524810789916955,
+      "motor_start_torque_Nm_at_current_tire": 0.672540057,
+      "pulley_start_torque_Nm_at_outer_radius": 1.668111165,
+      "status": "Accepted approximate clear-travel closing-breakaway reading on the stated same-procedure interpretation. Does not establish running force or maximum across travel."
     }
   ]
 }

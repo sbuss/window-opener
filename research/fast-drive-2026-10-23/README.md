@@ -50,6 +50,16 @@ integration audit must precede any substitution or new fabrication release.
 
 ## Approximate force test with the loose rope
 
+**Clear-travel reading, 24 October:** with metal contact eliminated, the user
+reports movement starting near open at **2.7 L**. Taking this as extra water
+under the preceding 1 L-per-bucket protocol gives approximately **5.95 lbf /
+26.48 N**, or **0.673 N·m motor starting torque** at the current tire. Direction
+is taken as closing from the preceding test. These interpretations were stated
+to the user; added-versus-total wording was not repeated in the latest reading.
+This is a normal clear-travel breakaway point, not a measured running force or
+a verified full-travel maximum. The earlier 8.82 lbf reading remains separately
+classified as release from metal contact.
+
 **Confirmed differential reading,24October:** the user started with1L in each
 bucket,then added4L to one bucket and the pulley started closing from the difficult
 open position. Thus5L minus1L gives approximately **8.82lbf /39.23N starting pull**.
@@ -68,8 +78,9 @@ The opening limit must operate before contact, accounting for stopping overrun.
 This is one **breakaway** reading,not a measured running force or a complete load
 envelope. Breakaway occurs at zero speed; do not label this reading alone as
 proof of a continuous shaft-power requirement. The10lbf full-stroke calculation
-remains a conservative provisional sensitivity case. Other positions/direction
-and sustained-motion force are still pending. Cord grip from the1L baseline
+remains a conservative provisional sensitivity case. The later clear-travel
+reading above supersedes the contact-release reading for the near-open operating
+load. Other positions/direction and sustained-motion force are still pending. Cord grip from the1L baseline
 does not measure the rubber drive tire's friction coefficient.
 
 Attach equal known weights to the two rope legs, leaving only an inch or two

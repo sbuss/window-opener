@@ -1,5 +1,18 @@
 # Model milestones
 
+## Clear-travel near-open breakaway — 2026-10-24
+
+With metal contact eliminated, the user reports starting movement near open at
+2.7 L. Continuing the preceding 1 L-per-bucket/add-water procedure is the stated
+interpretation: about 5.95 lbf/26.48 N differential pull, corresponding to
+0.673 N·m motor starting torque at the existing tire. Closing direction is
+inferred from the preceding test; the latest wording did not explicitly repeat
+added-versus-total volume. Both assumptions are recorded. This is a clear-travel
+breakaway point, not measured running force or a maximum over the whole stroke.
+The 8.82 lbf contact-release reading remains separate. Requirements, measurement
+records, calculation outputs and buying notices are updated; CAD, supplier
+geometry, stock selections and prices remain unchanged.
+
 ## End-of-travel metal contact identified — 2026-10-24
 
 The user observed that metal-on-metal contact causes the sticking at approximately
