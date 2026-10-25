@@ -1,3 +1,11 @@
+# Current M4 controls overlay. Older VE2/T8 implementations below are retained as history.
+from pathlib import Path as _M4Path
+import runpy as _M4Run
+_m4=_M4Path(__file__).resolve().parents[2]/'controls/manual-m4/build_release.py'
+if _m4.exists():
+    _M4Run.run_path(str(_m4),run_name='__main__')
+    raise SystemExit(0)
+
 # Current release dispatch;historical T8/VE1 implementation remains below for history.
 from pathlib import Path as _CurrentPath
 import runpy as _CurrentRun

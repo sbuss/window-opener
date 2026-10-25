@@ -1,4 +1,4 @@
-> Current release: [T9 model and validation](CURRENT_MODEL.md), [buying list](PARTS_TO_BUY.md), [M3 controls](controls/manual-m3/README.md). The earlier guide below is historical.
+> Current release: [T9 model and validation](CURRENT_MODEL.md), [buying list](PARTS_TO_BUY.md), [M4 maintained controls](controls/manual-m4/README.md). The earlier guide below is historical.
 
 # Transom window motorization
 

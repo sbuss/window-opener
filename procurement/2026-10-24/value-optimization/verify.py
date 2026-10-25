@@ -18,15 +18,19 @@ ok('Basket quantities and prices',all(round(sum(r['line_total'] for r in rows if
 ok('Shipping allowance arithmetic',round(sum(b['shipping_usd'] or 0 for b in d['baskets']),2)==d['known_shipping_usd'])
 ok('Comparison arithmetic',round(d['stock_subtotal_usd']+d['known_shipping_usd']+d['tariff_estimate_usd'],2)==d['quoted_subtotal_before_tax_and_mcmaster_shipping_usd'])
 ok('Unknown freight and no order remain explicit',d['final_delivered_total_usd'] is None and not d['orders_placed'] and next(b for b in d['baskets'] if b['vendor']=='McMaster-Carr')['shipping_usd'] is None)
-ok('Current canonical ledger matches',read(R.parent/'purchase_ledger.json')==d)
+canonical=read(R.parent/'purchase_ledger.json')
+if 'M4' in canonical['revision']:
+ ok('Archived VE2 matches the M4 frozen baseline',read(ROOT/'controls/manual-m4/research/baseline_ve2.json')==d)
+else:ok('Current canonical ledger matches',canonical==d)
 ok('Matched motor/driver/supply/jack/fuse',all(by[k]['sku']==v for k,v in {'D01':'4742','DRV1':'4035','PS1':'GST60A12-P1J','J1':'721A','F1+spare':'0287005.U'}.items()) and 'R4' not in by)
 mech=read(O/'bom.json')
 ok('Mechanical BOM exactly matches required pieces and purchased packs',len(mech)==sum(r['category']=='mechanism' for r in rows) and all(m['item']==by[m['id']]['item'] and m['quantity']==by[m['id']]['need'] and m['order_quantity']==by[m['id']]['buy'] and m['order_unit']==by[m['id']]['unit'] and m['line_total_usd']==by[m['id']]['line_total'] for m in mech))
 elec=read(C/'bom.json')['items'];baseline_ids={r['id'] for r in read(R/'baseline_m2_bom.json')['items']}-{'R4'}
 ok('Electrical BOM exact selected references/quantities/prices',set(m['id'] for m in elec)==baseline_ids and all(m['sku']==by[m['id']]['sku'] and m['quantity']==by[m['id']]['buy'] and m['unit_price']==by[m['id']]['unit_price'] for m in elec))
-with (R.parent/'digikey_import.csv').open() as f:dk=list(csv.DictReader(f))
+with ((ROOT/'controls/manual-m4/research/baseline_digikey_import.csv') if 'M4' in canonical['revision'] else R.parent/'digikey_import.csv').open() as f:dk=list(csv.DictReader(f))
 ok('DigiKey exact 18-line import, including separate Winco shipment',len(dk)==18 and len({r['Customer Reference'] for r in dk})==18 and all(int(r['Quantity'])==by[r['Customer Reference']]['buy'] for r in dk))
-for src,dst in [('purchase_ledger.csv','current_purchase_ledger.csv'),('digikey_import.csv','current_digikey_import.csv')]:ok('Download copy '+dst,(R.parent/src).read_bytes()==(O/dst).read_bytes())
+if 'M4' not in canonical['revision']:
+ for src,dst in [('purchase_ledger.csv','current_purchase_ledger.csv'),('digikey_import.csv','current_digikey_import.csv')]:ok('Download copy '+dst,(R.parent/src).read_bytes()==(O/dst).read_bytes())
 ok('All 54 baseline lines ranked',len(read(R/'ranked_parts.json'))==54)
 ok('38 candidate decisions recorded',len(read(R/'candidates.json'))==38)
 h=sha(M/'cad/transom_hybrid_rev_t9.FCStd')
@@ -62,4 +66,6 @@ with tempfile.TemporaryDirectory(prefix='t9-js-') as tmp:
  for i,s in enumerate(scripts):
   p=Path(tmp)/f'{i}.js';p.write_text(s);r=subprocess.run(['node','--check',str(p)],capture_output=True,text=True);ok('JavaScript syntax '+str(i),r.returncode==0)
 report=dict(pass_all=True,scope='Desktop release/purchasing integrity; not physical qualification',native_sha256=h,checks=len(checks),stock_lines=len(rows),ranked_baseline_lines=54,candidates=38,local_links=len(links),javascript_blocks=len(scripts),merchandise_usd=d['stock_subtotal_usd'],comparison_with_shipping_allowances_and_tariffs_usd=d['quoted_subtotal_before_tax_and_mcmaster_shipping_usd'],orders_placed=False,checks_passed=checks)
-(R/'verification.json').write_text(json.dumps(report,indent=2)+'\n');(O/'delivery_checks.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({k:v for k,v in report.items() if k!='checks_passed'},indent=2))
+(R/'verification.json').write_text(json.dumps(report,indent=2)+'\n')
+if 'M4' not in canonical['revision']:(O/'delivery_checks.json').write_text(json.dumps(report,indent=2)+'\n')
+print(json.dumps({k:v for k,v in report.items() if k!='checks_passed'},indent=2))

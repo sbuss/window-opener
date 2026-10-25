@@ -1,0 +1,128 @@
+{
+  "date": "2026-10-24",
+  "basis": "Supplier catalogue observations, not a revised checkout quote",
+  "items": [
+    {
+      "id": "MCU1",
+      "sku": "4900",
+      "dk_part": "1528-4900-ND",
+      "item": "Adafruit QT Py RP2040 controller",
+      "quantity": 1,
+      "unit_price": 9.95,
+      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/4900/16680568",
+      "stock_observed": 722
+    },
+    {
+      "id": "GATE1",
+      "sku": "SN74HCT08N",
+      "dk_part": "296-1606-5-ND",
+      "item": "5 V HCT AND gate, through-hole DIP-14",
+      "quantity": 1,
+      "unit_price": 0.93,
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/SN74HCT08N/277252",
+      "stock_observed": 3207
+    },
+    {
+      "id": "SW1",
+      "sku": "1-1825137-9",
+      "dk_part": "450-1526-ND",
+      "item": "Gold SPDT maintained OPEN\u2013OFF\u2013CLOSE toggle",
+      "quantity": 1,
+      "unit_price": 8.78,
+      "url": "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1-1825137-9/1021736",
+      "stock_observed": 500
+    },
+    {
+      "id": "U1",
+      "sku": "L7805CV",
+      "dk_part": "497-1443-5-ND",
+      "item": "5 V TO-220 regulator for controller and logic",
+      "quantity": 1,
+      "unit_price": 1.08,
+      "url": "https://www.digikey.com/en/products/detail/stmicroelectronics/L7805CV/585964",
+      "stock_observed": 86522
+    },
+    {
+      "id": "D3",
+      "sku": "1N5817",
+      "dk_part": "1801-1N5817CT-ND",
+      "item": "Schottky diode for external controller power isolation",
+      "quantity": 1,
+      "unit_price": 0.34,
+      "url": "https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/1N5817/7371277",
+      "stock_observed": 1947
+    },
+    {
+      "id": "TEMP1",
+      "sku": "NTCLE100E3103JB0",
+      "dk_part": "BC2301-ND",
+      "item": "10 k\u03a9 B3977 driver-board temperature bead",
+      "quantity": 1,
+      "unit_price": 0.6,
+      "url": "https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE100E3103JB0/769411",
+      "stock_observed": 10220
+    },
+    {
+      "id": "R_1K5",
+      "sku": "MFR-25FRF52-1K5",
+      "dk_part": "13-MFR-25FRF52-1K5CT-ND",
+      "item": "1.5 k\u03a9 1% input-divider top resistor",
+      "quantity": 5,
+      "unit_price": 0.1,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K5/14908",
+      "stock_observed": 17885
+    },
+    {
+      "id": "R_2K2",
+      "sku": "MFR-25FBF52-2K2",
+      "dk_part": "MFR-25FBF52-2K2-ND",
+      "item": "2.2 k\u03a9 1% input-divider bottom resistor",
+      "quantity": 5,
+      "unit_price": 0.1,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-2K2/9138108",
+      "stock_observed": 18208
+    },
+    {
+      "id": "R_1M",
+      "sku": "MFR-25FBF52-1M",
+      "dk_part": "1.00MXBK-ND",
+      "item": "1 M\u03a9 1% high-impedance current-sense divider resistor",
+      "quantity": 2,
+      "unit_price": 0.1,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-1M/13714",
+      "stock_observed": 34776
+    },
+    {
+      "id": "R_10K",
+      "sku": "MFR-25FBF52-10K",
+      "dk_part": "10.0KXBK-ND",
+      "item": "10 k\u03a9 1% FAULT pullup and NTC divider resistor",
+      "quantity": 2,
+      "unit_price": 0.1,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-10K/13219",
+      "stock_observed": 48789
+    },
+    {
+      "id": "C_IN",
+      "sku": "FG24X7R1H334KNT06",
+      "dk_part": "445-173379-1-ND",
+      "item": "330 nF 50 V X7R regulator input bypass",
+      "quantity": 1,
+      "unit_price": 0.35,
+      "url": "https://www.digikey.com/en/products/detail/tdk/FG24X7R1H334KNT06/5802993",
+      "stock_observed": 15903,
+      "note": "NRND but existing stock suitable for this one-off; no speculative future production availability"
+    }
+  ],
+  "technical_sources": {
+    "motor_driver": "https://www.pololu.com/product/4035",
+    "driver_datasheet": "https://www.ti.com/lit/ds/symlink/drv8874.pdf",
+    "logic_datasheet": "https://www.ti.com/lit/ds/symlink/sn74hct08.pdf",
+    "regulator_datasheet": "https://www.st.com/resource/en/datasheet/l78.pdf",
+    "board_pinout": "https://learn.adafruit.com/adafruit-qt-py-2040/pinouts",
+    "firmware_board_aliases": "https://raw.githubusercontent.com/adafruit/circuitpython/main/ports/raspberrypi/boards/adafruit_qtpy_rp2040/pins.c",
+    "circuitpython": "https://circuitpython.org/board/adafruit_qtpy_rp2040/",
+    "background_input_capture": "https://docs.circuitpython.org/en/latest/shared-bindings/keypad/index.html",
+    "watchdog": "https://docs.circuitpython.org/en/latest/shared-bindings/watchdog/index.html"
+  }
+}

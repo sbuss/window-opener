@@ -1,0 +1,54 @@
+test_adc_high_invalidates (test_adapter.Tests.test_adc_high_invalidates) ... ok
+test_cs_conversion (test_adapter.Tests.test_cs_conversion) ... ok
+test_direction_change_first_disables (test_adapter.Tests.test_direction_change_first_disables) ... ok
+test_exception_stops (test_adapter.Tests.test_exception_stops) ... ok
+test_initial_outputs_low (test_adapter.Tests.test_initial_outputs_low) ... ok
+test_limit_pulse_between_ticks_captured (test_adapter.Tests.test_limit_pulse_between_ticks_captured) ... ok
+test_ntc_open_invalidates (test_adapter.Tests.test_ntc_open_invalidates) ... ok
+test_ntc_temperature_and_rails (test_adapter.Tests.test_ntc_temperature_and_rails) ... ok
+test_overflow_invalidates (test_adapter.Tests.test_overflow_invalidates) ... ok
+test_pin_names_and_scan_rate (test_adapter.Tests.test_pin_names_and_scan_rate) ... ok
+test_real_main_arms_watchdog_and_exits_stopped (test_adapter.Tests.test_real_main_arms_watchdog_and_exits_stopped) ... ok
+test_slow_sample_cannot_enable_waiting_motor (test_adapter.Tests.test_slow_sample_cannot_enable_waiting_motor) ... ok
+test_stop_first_disables (test_adapter.Tests.test_stop_first_disables) ... ok
+test_boot_cooling_inhibits_start (test_controller.Tests.test_boot_cooling_inhibits_start) ... ok
+test_boot_cooling_selection_does_not_queue (test_controller.Tests.test_boot_cooling_selection_does_not_queue) ... ok
+test_both_commands_stop (test_controller.Tests.test_both_commands_stop) ... ok
+test_captured_short_endpoint_event_latches (test_controller.Tests.test_captured_short_endpoint_event_latches) ... ok
+test_close_select (test_controller.Tests.test_close_select) ... ok
+test_cooldown_after_long_run (test_controller.Tests.test_cooldown_after_long_run) ... ok
+test_cooldown_never_queues (test_controller.Tests.test_cooldown_never_queues) ... ok
+test_direct_reverse_stops (test_controller.Tests.test_direct_reverse_stops) ... ok
+test_driver_fault_latches (test_controller.Tests.test_driver_fault_latches) ... ok
+test_dwell_is_500ms (test_controller.Tests.test_dwell_is_500ms) ... ok
+test_endpoint_stays_stopped_after_bounce (test_controller.Tests.test_endpoint_stays_stopped_after_bounce) ... ok
+test_fault_ack_needs_one_second_off (test_controller.Tests.test_fault_ack_needs_one_second_off) ... ok
+test_full_idle_rest_resets_budget (test_controller.Tests.test_full_idle_rest_resets_budget) ... ok
+test_hard_current_during_start (test_controller.Tests.test_hard_current_during_start) ... ok
+test_hardware_truth_all_states (test_controller.Tests.test_hardware_truth_all_states) ... ok
+test_hot_board_stops (test_controller.Tests.test_hot_board_stops) ... ok
+test_jam_not_auto_retry (test_controller.Tests.test_jam_not_auto_retry) ... ok
+test_no_current_or_open_sensor (test_controller.Tests.test_no_current_or_open_sensor) ... ok
+test_no_start_before_off (test_controller.Tests.test_no_start_before_off) ... ok
+test_nonfinite_current (test_controller.Tests.test_nonfinite_current) ... ok
+test_off_stops_immediately (test_controller.Tests.test_off_stops_immediately) ... ok
+test_open_select_and_hold (test_controller.Tests.test_open_select_and_hold) ... ok
+test_opposite_direction_after_off (test_controller.Tests.test_opposite_direction_after_off) ... ok
+test_reset_cannot_bypass_cooling (test_controller.Tests.test_reset_cannot_bypass_cooling) ... ok
+test_reset_during_motion_does_not_restart (test_controller.Tests.test_reset_during_motion_does_not_restart) ... ok
+test_running_jam_latches (test_controller.Tests.test_running_jam_latches) ... ok
+test_scheduler_gap_stops (test_controller.Tests.test_scheduler_gap_stops) ... ok
+test_sensor_invalid (test_controller.Tests.test_sensor_invalid) ... ok
+test_short_return_decay_after_off_is_not_crosswire_fault (test_controller.Tests.test_short_return_decay_after_off_is_not_crosswire_fault) ... ok
+test_short_runs_accumulate (test_controller.Tests.test_short_runs_accumulate) ... ok
+test_short_starting_peak_allowed (test_controller.Tests.test_short_starting_peak_allowed) ... ok
+test_target_already_open_does_not_start (test_controller.Tests.test_target_already_open_does_not_start) ... ok
+test_thermal_fault_cannot_clear_hot (test_controller.Tests.test_thermal_fault_cannot_clear_hot) ... ok
+test_time_reversal_stops (test_controller.Tests.test_time_reversal_stops) ... ok
+test_timeout_not_renewed_by_held_switch (test_controller.Tests.test_timeout_not_renewed_by_held_switch) ... ok
+test_unselected_return_crosswire (test_controller.Tests.test_unselected_return_crosswire) ... ok
+
+----------------------------------------------------------------------
+Ran 49 tests in 0.100s
+
+OK
