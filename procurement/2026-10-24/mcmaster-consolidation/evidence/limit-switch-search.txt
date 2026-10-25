@@ -1,0 +1,188 @@
+Filter by
+Clear all
+Actuator Style
+Cable Pull
+Cross Roller Plunger
+Lever
+Plunger
+Push Button
+Rocker Switch
+Rod
+Roller Lever
+Roller Plunger
+Toggle Switch
+Wobble Stick
+Enclosure Rating
+IP67
+Select more
+Switch Designation
+SPDT
+Select more
+System of Measurement
+Inch
+Switching Voltage
+125V AC
+240V AC
+250V AC
+300V AC
+380V AC
+500V AC
+600V AC
+24V DC
+28V DC
+30V DC
+220V DC
+250V DC
+500V DC
+Environment
+Corrosive
+Dusty
+Food and Beverage
+Hazardous
+High-Pressure Washdown
+Oily
+Outdoor
+Sanitary
+Submersible
+Washdown
+Wet
+Wire Connection
+Tab
+Terminal
+Wire Leads
+Switching Current
+5 amp
+Switch Action
+Maintained
+Momentary
+Number of Terminals
+3
+4
+5
+Electrical Connection Type
+Hardwire
+Plug In
+Switch Starting Position
+1 Off
+1 Off or 1 On
+1 On
+Electrical Connection
+DIN C
+M12
+Tab
+Terminal
+Wire Leads
+Number of Circuits Controlled
+1
+Housing Material
+316 Stainless Steel
+Aluminum
+Plastic
+Zinc Alloy
+Position Designation
+On-(On)
+On-On
+Off-(On)-Off
+On-Off-On
+(On)-Off-On
+(On)-Off-(On)
+Panel Cutout Diameter
+15/32"
+1/2"
+9/16"
+0.57"
+5/8"
+3/4"
+7/8"
+12 mm
+16 mm
+19 mm
+22 mm
+Number of Wire Leads
+3
+4
+5
+Actuator Height
+0" to 2.25"
+0" to 5.5"
+0.051"
+0.08"
+0.1"
+0.11"
+0.189"
+0.2"
+0.22"
+0.232"
+0.354"
+0.362"
+0.42"
+0.45"
+0.457"
+0.5" to 4.3"
+0.5" to 8"
+0.6"
+Push-Button Style
+Flush
+Mushroom
+Projecting
+Mounting Location
+Panel
+Printed Circuit Board
+Surface
+Export Control Classification Number (ECCN)
+EAR99
+RoHS
+Compliant
+Compliant with Exemptions
+Not Compliant
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+Yes
+No
+DFARS Specialty Metals
+Exempt
+REACH
+Compliant
+Not Compliant
+Forward
+Print
+How can we improve?
+Help me decide
+196 Products
+Electrical Power, Networking, and Controlling
+Limit Switches
+Turn equipment on or off when objects touch the actuator; often used for conveyors and bin filling
+78 products
+Push-Button Switches
+Our most common switch type actuates circuits with the push of a button
+9 products
+Toggle Switches
+Flip the toggle from one position to the other, turning circuits on and off
+10 products
+Rocker Switches
+Press the wide, flat surface to easily turn circuits on and off
+15 products
+Snap-Acting Switches
+Open and close circuits quickly to minimize arcing and sticking; often used as door-open indicators
+32 products
+Emergency Stop Switches
+Cut power to equipment during emergencies
+2 products
+Enabling Switches
+Equipment only runs while you press the switch; also known as deadman switches
+5 products
+Pendant Switches
+Control machinery, such as cranes, hoists, and trolleys, from a safe distance
+1 product
+Magnetic Switches
+Actuate when a magnet comes within sensing distance; often used to detect when doors or windows open
+2 products
+Photoelectric Sensors
+Detect objects from longer distances than proximity and ultrasonic sensors
+9 products
+Fluid Handling
+Pressure Switches
+Activate controls, set off alarms, and power equipment when a set pressure is reached
+31 products
+Level Sensor Switches
+Activate equipment by detecting the liquid level in a tank
+2 products

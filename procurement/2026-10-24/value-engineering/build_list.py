@@ -128,7 +128,7 @@ md += ['','[Buying CSV](purchase_ledger.csv) · [DigiKey import](digikey_import.
 page=['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Current transom buying list — VE1</title><style>body{font:16px/1.5 system-ui;background:#f5f4ee;color:#263c43;margin:0}main{max-width:1100px;margin:auto;padding:25px}section{background:#fff;padding:18px;margin:20px 0;border:1px solid #ccd5d0;border-radius:6px}table{border-collapse:collapse;width:100%}td,th{padding:9px;text-align:left;border-bottom:1px solid #ddd}a{color:#167383}small,details{font-size:13px}.scroll{overflow:auto}.note{border-left:4px solid #627c68;padding:12px;background:#e9eee5}@media(max-width:650px){table{min-width:600px}}</style><main>',
       '<h1>Transom opener / current buying list</h1><p><strong>$428.13 parts · $521.77 with known shipping and estimated tariffs</strong><br>Additional: tax, McMaster shipping, fabrication and printing.<br>Procurement VE1 · 24 October 2026 · ZIP 94131</p>',
       '<p class="note">$102.34 lower than the previous comparable subtotal, before any change in McMaster freight. Same motor, controls and mechanical design. No orders placed.</p>',
-      '<p><a href="comparison.html">Current model</a> · <a href="current_purchase_ledger.csv">Buying CSV</a> · <a href="current_digikey_import.csv">DigiKey import</a> · <a href="manual_wiring.html">Wiring</a> · <a href="sendcutsend_rev_t8.zip">SendCutSend ZIP</a> · <a href="#savings">Savings / fit audit</a> · <a href="deal_check.html">Further deal comparison</a></p>',
+      '<p><a href="comparison.html">Current model</a> · <a href="current_purchase_ledger.csv">Buying CSV</a> · <a href="current_digikey_import.csv">DigiKey import</a> · <a href="manual_wiring.html">Wiring</a> · <a href="sendcutsend_rev_t8.zip">SendCutSend ZIP</a> · <a href="#savings">Savings / fit audit</a> · <a href="deal_check.html">Further deal comparison</a> · <a href="mcmaster_comparison.html">McMaster consolidation</a></p>',
       '<section id="savings"><h2>Where the $102.34 reduction comes from</h2><table><tr><th>Change</th><th>Reduction</th></tr><tr><td>Same gauges and lengths of wire, from McMaster</td><td>$61.75</td></tr><tr><td>Short heat-shrink refill packs and combined shipping</td><td>$38.49</td></tr><tr><td>Same driver, direct from Pololu</td><td>$3.50</td></tr><tr><td>Increase in quoted tariff</td><td>−$1.40</td></tr></table><p>Same motor, circuit and metal/printed parts. New wire nominal diameters fit the existing conduit at20.1% area fill; wire rating104.4°C. Existing hot-operation limits and physical commissioning remain. McMaster freight is unconfirmed and could change with the added spools; this reduction excludes that difference.</p></section>']
 for b in baskets:
     freight='Freight unconfirmed at your request.' if b['shipping_usd'] is None else f'Quoted freight ${b["shipping_usd"]:.2f}.'
@@ -151,4 +151,10 @@ assert subtotal==428.13
 assert report['known_shipping_usd']==62.55
 assert report['quoted_subtotal_before_tax_and_mcmaster_shipping_usd']==521.77
 assert report['comparable_reduction_usd']==102.34
+consolidation_builder=Q/'mcmaster-consolidation/build_comparison.py'
+if consolidation_builder.exists():
+    import runpy
+    runpy.run_path(str(consolidation_builder),run_name='__main__')
+    with (ROOT/'PARTS_TO_BUY.md').open('a') as f:
+        f.write('\n[McMaster consolidation comparison](procurement/2026-10-24/mcmaster-consolidation/README.md): comparison only; current orders retained.\n')
 print(json.dumps({k:v for k,v in report.items() if k not in ['items','baskets']},indent=2))

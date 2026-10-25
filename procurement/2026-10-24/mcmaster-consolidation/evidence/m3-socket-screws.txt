@@ -1,0 +1,602 @@
+Filter by
+Clear all
+Thread Size
+M3
+M4
+Material
+18-8 Stainless Steel
+316 Stainless Steel
+A286 Stainless Steel
+System of Measurement
+Metric
+Length
+3 mm
+4 mm
+5 mm
+6 mm
+8 mm
+10 mm
+12 mm
+14 mm
+15 mm
+16 mm
+18 mm
+20 mm
+22 mm
+25 mm
+30 mm
+35 mm
+40 mm
+45 mm
+50 mm
+55 mm
+60 mm
+65 mm
+70 mm
+75 mm
+80 mm
+85 mm
+90 mm
+100 mm
+Thread Pitch
+0.35 mm
+0.5 mm
+0.7 mm
+Fastener Head Type
+Socket
+Socket Head Profile
+Standard
+Threading
+Fully Threaded
+Partially Threaded
+Drive Style
+Hex
+Thread Spacing
+Coarse
+Fine
+Head Diameter
+5.5 mm
+5.7 mm
+7 mm
+7.2 mm
+Head Height
+3 mm
+4 mm
+Specifications Met
+DIN 912
+ISO Standard
+SAE Standard
+Thread Type
+Metric
+Finish
+Black Oxide
+Thread Direction
+Right Hand
+Tip Type
+Flat
+REACH
+Compliant
+Not Compliant
+RoHS
+Compliant
+Thread Length
+18 mm
+20 mm
+Tensile Strength
+60,000 psi to 99,999 psi
+100,000 psi or greater
+Performance
+Chemical Resistant
+Corrosion Resistant
+High Strength
+High Temperature
+Drive Size
+2.5 mm
+3 mm
+DFARS Specialty Metals
+Compliant
+Not Compliant
+Export Control Classification Number (ECCN)
+EAR99
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+Yes
+No
+Forward
+Print
+How can we improve?
+Help me decide
+169 Products
+Fastening and Joining
+Fastening
+Screws and Bolts
+Socket Head Screws
+PERFORMANCE
+High Strength
+Bear the burden of heavy loads and high stress without breaking
+52 products
+Chemical Resistant
+Won’t degrade when exposed to most chemicals
+94 products
+High Temperature
+Won't degrade when exposed to high heat
+38 products
+Stainless Steel Socket Head Screws
+
+
+
+Fully Threaded
+
+
+
+
+
+
+Partially Threaded
+
+These screws won't rust or corrode when exposed to moisture and chemicals. Their deep, six-point socket keeps hex keys from slipping out and damaging the drive.
+Length is measured from under the head.
+18-8 Stainless Steel—The choice for wet and outdoor environments, these screws won't rust. However, they don't hold up to the harsh chemicals that 316 stainless steel screws can.
+Black-Oxide 18-8 Stainless Steel—Typically chosen for their appearance, these screws have a dark, matte coating to create a finished look. They resist rust in wet and outdoor environments, but they don't hold up to the harsh chemicals that 316 stainless steel screws can.
+Highly Corrosion-Resistant 316 Stainless Steel—Superior to 18-8 stainless steel screws, these screws won't degrade when exposed to harsh weather, salt water, and most chemicals.
+High-Strength Highly Corrosion-Resistant 316 Stainless Steel—Cold-worked, so they're 60% stronger than other 316 stainless steel screws. These screws are superior to 18-8 stainless steel screws because they won't degrade when exposed to harsh weather, salt water, and most chemicals. For even higher strength, choose screws made from A286 stainless steel.
+High-Temperature High-Strength A286 Stainless Steel—Often used to fasten parts in engines and turbines, these are our strongest stainless steel screws. They withstand higher temperatures than 18-8 stainless steel screws and resist corrosion from chemicals, such as bleach and chlorine. However, they won't hold up to salt water as well as 316 stainless steel screws.
+Large Pack—Priced at least 30% lower per screw than small packs.
+
+
+Head,
+mm
+
+Small Pack
+
+Large Pack
+
+
+
+
+Lg.,
+mm
+
+Dia.
+
+Ht.
+
+Threading
+
+Thread
+Spacing
+
+Tensile Strength,
+psi
+
+Certificate Type
+
+Pkg.
+Qty.
+
+
+Pkg.
+
+Pkg.
+Qty.
+
+
+Pkg.
+
+
+
+18-8 Stainless Steel
+
+
+
+
+
+
+
+
+
+
+M3 × 0.5 mm
+
+
+3	5.5	3	Fully Threaded	Coarse	70,000	—	25	91292A021	$6.63	—	———	—
+
+
+
+4	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	91292A109	4.20	—	———	—
+
+5	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A110	7.11	—	———	—
+
+6	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A111	11.58	—	———	—
+
+8	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A112	6.46	—	———	—
+
+10	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A113	7.11	—	———	—
+
+12	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A114	7.11	—	———	—
+
+14	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A027	9.04	—	———	—
+
+15	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	5	91292A346	15.04	—	———	—
+
+16	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A115	8.44	—	———	—
+
+18	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A029	9.04	—	———	—
+
+
+
+20	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A123	9.69	—	———	—
+
+22	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A801	6.46	—	———	—
+
+25	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	100	91292A020	10.34	—	———	—
+
+30	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A022	6.14	—	———	—
+
+35	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A033	5.39	—	———	—
+
+40	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A024	4.68	—	———	—
+
+45	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A025	14.25	—	———	—
+
+50	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A026	5.65	—	———	—
+
+55	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A314	10.10	—	———	—
+
+60	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A267	19.01	—	———	—
+
+
+
+65	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A315	14.62	—	———	—
+
+70	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A316	15.56	—	———	—
+
+
+
+
+
+
+M3 × 0.35 mm
+
+
+6	5.5	3	Fully Threaded	Fine	70,000	—	100	90751A110	9.97	—	———	—
+
+
+
+8	5.5	3	Fully Threaded	Fine	70,000	—	100	90751A111	10.50	—	———	—
+
+10	5.5	3	Fully Threaded	Fine	70,000	—	100	90751A112	11.81	—	———	—
+
+12	5.5	3	Fully Threaded	Fine	70,000	—	100	90751A113	12.37	—	———	—
+
+16	5.5	3	Fully Threaded	Fine	70,000	Material Certificate	100	90751A114	17.70	—	———	—
+
+
+
+
+
+
+M4 × 0.7 mm
+
+
+4	7	4	Fully Threaded	Coarse	70,000	—	10	91292A023	2.98	—	———	—
+
+
+
+5	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A105	9.69	—	———	—
+
+6	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A107	9.09	—	———	—
+
+8	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A108	9.69	—	———	—
+
+10	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A116	10.34	—	———	—
+
+12	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A117	10.39	—	———	—
+
+14	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A038	13.57	—	———	—
+
+15	7	4	Fully Threaded	Coarse	70,000	Material Certificate	5	91292A354	22.30	—	———	—
+
+16	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A118	11.63	—	———	—
+
+18	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A043	14.21	—	———	—
+
+20	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A121	12.98	—	———	—
+
+
+
+22	7	4	Fully Threaded	Coarse	70,000	Material Certificate	50	91292A806	8.57	—	———	—
+
+25	7	4	Fully Threaded	Coarse	70,000	Material Certificate	100	91292A122	14.28	—	———	—
+
+30	7	4	Partially Threaded	Coarse	70,000	Material Certificate	100	91292A130	16.15	—	———	—
+
+35	7	4	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A131	10.66	—	———	—
+
+40	7	4	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A132	10.00	—	———	—
+
+45	7	4	Partially Threaded	Coarse	70,000	Material Certificate	50	91292A133	13.14	—	———	—
+
+50	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A140	8.56	—	———	—
+
+55	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A268	11.46	—	———	—
+
+60	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A048	9.85	—	———	—
+
+65	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A317	13.03	—	———	—
+
+
+
+70	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A269	14.64	—	———	—
+
+75	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A318	15.41	—	———	—
+
+80	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A271	19.14	—	———	—
+
+85	7	4	Partially Threaded	Coarse	70,000	—	25	91292A838	12.32	—	———	—
+
+90	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	91292A319	20.87	—	———	—
+
+100	7	4	Partially Threaded	Coarse	70,000	Material Certificate	1	91292A039	6.40	—	———	—
+
+
+
+
+
+
+M4 × 0.5 mm
+
+
+8	7	4	Fully Threaded	Fine	70,000	—	100	90751A115	18.34	—	———	—
+
+
+
+10	7	4	Fully Threaded	Fine	70,000	—	100	90751A116	18.71	—	———	—
+
+12	7	4	Fully Threaded	Fine	70,000	—	100	90751A117	20.10	—	———	—
+
+14	7	4	Fully Threaded	Fine	70,000	—	100	90751A118	21.00	—	———	—
+
+16	7	4	Fully Threaded	Fine	70,000	—	50	90751A119	8.98	—	———	—
+
+20	7	4	Fully Threaded	Fine	70,000	—	50	90751A120	13.72	—	———	—
+
+
+
+
+Black-Oxide 18-8 Stainless Steel
+
+
+
+
+
+
+
+
+
+
+M3 × 0.5 mm
+
+
+5	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A003	11.73	—	———	—
+
+
+
+6	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A004	10.57	—	———	—
+
+8	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A005	10.76	—	———	—
+
+10	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A006	10.95	—	———	—
+
+12	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A007	12.19	—	———	—
+
+16	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A008	14.42	—	———	—
+
+20	5.5	3	Fully Threaded	Coarse	70,000	—	100	90348A009	16.11	—	———	—
+
+
+
+
+
+
+M4 × 0.7 mm
+
+
+8	7	4	Fully Threaded	Coarse	70,000	—	100	90348A011	15.81	—	———	—
+
+
+
+10	7	4	Fully Threaded	Coarse	70,000	—	100	90348A012	16.09	—	———	—
+
+12	7	4	Fully Threaded	Coarse	70,000	—	100	90348A013	16.51	—	———	—
+
+14	7	4	Fully Threaded	Coarse	70,000	—	100	90348A014	17.54	—	———	—
+
+16	7	4	Fully Threaded	Coarse	70,000	—	100	90348A015	17.72	—	———	—
+
+20	7	4	Fully Threaded	Coarse	70,000	—	100	90348A016	21.94	—	———	—
+
+25	7	4	Fully Threaded	Coarse	70,000	—	100	90348A017	27.01	—	———	—
+
+
+
+
+Highly Corrosion-Resistant 316 Stainless Steel
+
+
+
+
+
+
+
+
+
+
+M3 × 0.5 mm
+
+
+3	5.5	3	Fully Threaded	Coarse	70,000	—	10	92290A109	5.76	—	———	—
+
+
+
+4	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	25	92290A108	7.68	—	———	—
+
+5	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A110	17.27	—	———	—
+
+6	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A111	14.03	—	———	—
+
+8	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A113	14.30	—	———	—
+
+10	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A115	14.84	—	———	—
+
+12	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A117	14.84	—	———	—
+
+14	5.5	3	Fully Threaded	Coarse	70,000	—	50	92290A118	6.18	—	———	—
+
+15	5.5	3	Fully Threaded	Coarse	70,000	—	5	92290A859	14.36	—	———	—
+
+16	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A120	15.16	—	———	—
+
+18	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A761	15.45	—	———	—
+
+
+
+20	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A122	17.00	—	———	—
+
+22	5.5	3	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A762	17.30	—	———	—
+
+25	5.5	3	Partially Threaded	Coarse	70,000	—	50	92290A124	19.97	—	———	—
+
+30	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A126	10.10	—	———	—
+
+35	5.5	3	Partially Threaded	Coarse	70,000	—	25	92290A763	10.40	—	———	—
+
+40	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A128	11.89	—	———	—
+
+45	5.5	3	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A764	12.18	—	———	—
+
+50	5.5	3	Partially Threaded	Coarse	70,000	—	25	92290A130	8.18	—	———	—
+
+60	5.5	3	Partially Threaded	Coarse	70,000	—	1	92290A131	3.46	—	———	—
+
+
+
+
+
+
+M4 × 0.7 mm
+
+
+4	7	4	Fully Threaded	Coarse	70,000	—	10	92290A138	8.00	—	———	—
+
+
+
+5	7	4	Fully Threaded	Coarse	70,000	—	10	92290A141	4.80	—	———	—
+
+6	7	4	Fully Threaded	Coarse	70,000	Material Certificate	25	92290A139	10.79	—	———	—
+
+8	7	4	Fully Threaded	Coarse	70,000	Material Certificate	25	92290A140	9.98	—	———	—
+
+10	7	4	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A144	17.81	—	———	—
+
+12	7	4	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A148	18.62	—	———	—
+
+14	7	4	Fully Threaded	Coarse	70,000	—	25	92290A150	9.36	—	———	—
+
+15	7	4	Fully Threaded	Coarse	70,000	Material Certificate	5	92290A866	12.80	—	———	—
+
+16	7	4	Fully Threaded	Coarse	70,000	Material Certificate	50	92290A154	19.02	—	———	—
+
+18	7	4	Fully Threaded	Coarse	70,000	Material Certificate	25	92290A161	9.58	—	———	—
+
+20	7	4	Fully Threaded	Coarse	70,000	Material Certificate	25	92290A168	10.40	—	———	—
+
+
+
+22	7	4	Fully Threaded	Coarse	70,000	Material Certificate	25	92290A771	10.70	—	———	—
+
+25	7	4	Fully Threaded	Coarse	70,000	—	25	92290A176	11.14	—	———	—
+
+30	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A180	11.89	—	———	—
+
+35	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A182	12.18	—	———	—
+
+40	7	4	Partially Threaded	Coarse	70,000	—	10	92290A184	5.05	—	———	—
+
+45	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A186	14.56	—	———	—
+
+50	7	4	Partially Threaded	Coarse	70,000	—	10	92290A188	7.49	—	———	—
+
+55	7	4	Partially Threaded	Coarse	70,000	Material Certificate	25	92290A855	17.17	—	———	—
+
+60	7	4	Partially Threaded	Coarse	70,000	—	10	92290A772	8.08	—	———	—
+
+65	7	4	Partially Threaded	Coarse	70,000	—	10	92290A856	11.43	—	———	—
+
+
+
+
+
+
+
+High-Strength Highly Corrosion-Resistant 316 Stainless Steel
+
+
+
+
+
+
+
+
+
+
+
+M3 × 0.5 mm
+
+
+
+
+
+
+
+
+
+
+
+M4 × 0.7 mm
+
+
+
+
+
+
+
+
+
+High-Temperature High-Strength A286 Stainless Steel
+
+
+
+
+
+
+
+
+
+
+
+M3 × 0.5 mm
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+M4 × 0.7 mm

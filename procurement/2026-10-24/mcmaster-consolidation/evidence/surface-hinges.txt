@@ -1,0 +1,410 @@
+Filter by
+Clear all
+System of Measurement
+Inch
+Overall Width
+5/8"
+3/4"
+1"
+1 3/16"
+1 1/4"
+1 3/8"
+1 1/2"
+1 9/16"
+1 5/8"
+1 3/4"
+1 15/16"
+2"
+2 3/8"
+2 1/2"
+2 5/8"
+2 15/16"
+3"
+Door Leaf Height
+Less than 1"
+1" to 1.99"
+2" to 2.99"
+3" to 4.99"
+5" or greater
+Mounting Holes
+With Holes
+Hinge Type
+Butt
+Material
+Aluminum
+Brass
+Stainless Steel
+Steel
+Zinc Alloy
+Range of Motion
+180°
+270°
+Door Type
+Cabinet
+Chest
+Enclosure
+Gate
+Hatch
+Frame Leaf Width
+Less than 1"
+1" to 1.99"
+Frame Leaf Height
+Less than 1"
+1" to 1.99"
+2" to 4.99"
+5" to 49.99"
+Number of Mounting Holes
+4
+6
+Mounting Location
+Surface
+Mounting Screw Size
+No. 2
+No. 5
+No. 8
+No. 10
+No. 12
+M6
+M8
+Door Leaf Width
+Less than 1"
+1" to 4.99"
+Pin Type
+Nonremovable
+Removable
+Pin Material
+5052 Aluminum
+Brass
+Stainless Steel
+Steel
+Leaf Thickness
+Less than 0.125"
+0.125" to 0.249"
+0.25" to 0.499"
+Mounting Hole Style
+Countersunk
+Straight
+Mount Type
+Screw On
+Finish
+Chrome Plated
+Galvanized
+Painted
+Powder Coated
+Zinc Plated
+Opening/Closing Action
+Open/Close Freely
+RoHS
+Compliant
+Not Compliant
+REACH
+Compliant
+Not Compliant
+DFARS Specialty Metals
+Exempt
+Export Control Classification Number (ECCN)
+EAR99
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+Yes
+No
+Forward
+Print
+How can we improve?
+Help me decide
+33 Products
+...
+Hinges, Hinge Bushings, and More
+Hinges
+About Hinges
+
+Choose the right hinge based on mounting style, clearance, leaf thickness, knuckle length, and other important dimensions.
+
+Surface-Mount Hinges with Holes
+Our most widely used hinges are ready to mount to doors and frames. Since they don’t need a cutout, they’re easier to install than mortise hinges.
+Removable Pin
+
+
+For doors you need to remove occasionally to make adjustments or access equipment.
+Zinc-Plated Steel—A common choice for areas exposed to occasional moisture.
+Galvanized Steel—An economical alternative to stainless steel, these hinges have a galvanized finish that resists rust in wet and outdoor environments.
+Black Painted Steel—The dark finish blends in or stands out.
+304 Stainless Steel—The choice for wet and outdoor environments, these hinges resist rust. However, they won't hold up to the harsh chemicals that 316 stainless steel hinges can.
+430 Stainless Steel—Made of an economical stainless steel alloy, these hinges resist corrosion from mild chemicals and water. However, they won't hold up to long-term outdoor exposure like 304 stainless steel can.
+Aluminum—One-third the weight of steel, these hinges are often used on enclosures, carts, and other equipment where you want to limit the load.
+
+Door
+Leaf
+
+Frame
+Leaf
+
+Mounting
+Holes
+
+
+
+
+Ht.
+
+Wd.
+
+Ht.
+
+Wd.
+
+Overall
+Wd.
+
+Leaf
+Thk.
+
+Range of
+Motion
+
+Pin Material
+
+Appearance
+
+No.
+of
+
+Fasteners
+Included
+
+
+Pair
+
+
+
+Zinc-Plated Steel
+
+
+
+
+3"	1 1/4"	3"	1 1/4"	2 1/2"	0.080"	180°	Steel	Dull	6	Yes	1798A25	$11.29
+
+
+
+
+Galvanized Steel
+
+
+
+
+3"	1 1/4"	3"	1 1/4"	2 1/2"	0.080"	180°	Steel	Dull	6	Yes	1798A22	23.42
+
+
+
+
+Black Painted Steel
+
+
+
+
+3"	1 1/4"	3"	1 1/4"	2 1/2"	0.080"	180°	Steel	—	6	Yes	1798A21	12.14
+
+
+
+
+
+
+
+Each
+
+
+304 Stainless Steel
+
+
+
+
+6"	3/4"	6"	3/4"	1 1/2"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A12	17.23
+
+
+
+6"	7/8"	6"	7/8"	1 3/4"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A13	17.39
+
+6"	1"	6"	1"	2"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A16	15.81
+
+6"	1 1/2"	6"	1 1/2"	3"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A21	17.06
+
+
+
+
+430 Stainless Steel
+
+
+
+
+3"	1 5/16"	3"	1 5/16"	2 5/8"	0.075"	180°	430 Stainless Steel	Dull	6	No	1488A11	7.46
+
+
+
+
+Aluminum
+
+
+
+
+6"	3/4"	6"	3/4"	1 1/2"	0.050"	180°	5052 Aluminum	Dull	6	No	1586A37	7.25
+
+
+
+6"	1"	6"	1"	2"	0.050"	180°	5052 Aluminum	Dull	6	No	1586A38	7.46
+
+6"	1 1/2"	6"	1 1/2"	3"	0.050"	180°	5052 Aluminum	Dull	6	No	1586A39	7.58
+
+
+
+Nonremovable Pin
+
+
+The tamper-resistant choice. Since the pin can’t be removed, the door can only be taken down by removing the hinge completely.
+Brass—With a warm, polished look, these hinges are typically chosen for their appearance. They also resist corrosion in wet environments.
+Black Powder-Coated Zinc Alloy—Adds durability and color to corrosion-resistant zinc alloy hinges.
+Chrome-Plated Zinc Alloy—The plating adds a modern look and holds up better to moisture than painted finishes. Zinc alloy hinges resist rust but aren't as strong as steel hinges.
+304 Stainless Steel—The choice for wet and outdoor environments, these hinges resist rust. However, they won't hold up to the harsh chemicals that 316 stainless steel hinges can.
+316 Stainless Steel—Our most corrosion-resistant stainless steel hinges won't degrade when exposed to harsh weather, salt water, and most chemicals.
+Aluminum—One-third the weight of steel, these hinges are often used on enclosures, carts, and other equipment where you want to limit the load.
+
+Door
+Leaf
+
+Frame
+Leaf
+
+Mounting
+Holes
+
+
+
+
+Ht.
+
+Wd.
+
+Ht.
+
+Wd.
+
+Overall
+Wd.
+
+Leaf
+Thk.
+
+Range of
+Motion
+
+Pin Material
+
+Appearance
+
+No.
+of
+
+Fasteners
+Included
+
+
+Each
+
+
+
+Brass
+
+
+
+
+3/4"	5/16"	3/4"	5/16"	5/8"	0.025"	270°	Brass	Polished	4	No	1603A2	$1.40
+
+
+
+1"	3/8"	1"	3/8"	3/4"	0.025"	270°	Brass	Polished	4	No	1603A3	1.49
+
+1"	1/2"	1"	1/2"	1"	0.025"	270°	Brass	Polished	4	No	1603A23	1.63
+
+2"	1/2"	2"	1/2"	1"	0.035"	270°	Brass	Polished	6	No	1603A7	3.40
+
+2"	19/32"	2"	19/32"	1 3/16"	0.035"	270°	Brass	Polished	6	No	1603A24	3.59
+
+2"	11/16"	2"	11/16"	1 3/8"	0.035"	270°	Brass	Polished	6	No	1603A27	3.65
+
+
+
+
+Black Powder-Coated Zinc Alloy
+
+
+
+
+1 9/16"	25/32"	1 9/16"	25/32"	1 9/16"	0.200"	180°	300 Series Stainless Steel	—	4	No	1798A32	11.59
+
+
+
+2"	1"	2"	1"	2"	0.240"	180°	300 Series Stainless Steel	—	4	No	1798A914	17.38
+
+
+
+
+Chrome-Plated Zinc Alloy
+
+
+
+
+1 9/16"	25/32"	1 9/16"	25/32"	1 9/16"	0.200"	180°	300 Series Stainless Steel	Dull	4	No	1798A31	11.59
+
+
+
+
+304 Stainless Steel
+
+
+
+
+1 1/2"	5/8"	1 1/2"	5/8"	1 1/4"	0.060"	270°	304 Stainless Steel	Polished	4	No	1586A22	12.29
+
+
+
+2"	3/4"	2"	3/4"	1 1/2"	0.060"	270°	304 Stainless Steel	Polished	4	No	1586A23	14.58
+
+2"	1"	2"	1"	2"	0.060"	270°	304 Stainless Steel	Polished	4	No	1586A24	15.78
+
+3"	1 1/2"	1 1/2"	1 1/2"	2 15/16"	0.080"	270°	304 Stainless Steel	Polished	6	No	1586A41	31.68
+
+6"	3/4"	6"	3/4"	1 1/2"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A31	17.99
+
+6"	1"	6"	1"	2"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A32	31.82
+
+6"	1 1/2"	6"	1 1/2"	3"	0.050"	180°	304 Stainless Steel	Dull	6	No	1586A33	52.12
+
+
+
+
+316 Stainless Steel
+
+
+
+
+1 1/2"	13/16"	1 1/2"	13/16"	1 5/8"	0.187"	270°	316 Stainless Steel	Polished	4	No	1488A12	17.18
+
+
+
+1 15/16"	31/32"	1 15/16"	31/32"	1 15/16"	0.187"	270°	316 Stainless Steel	Polished	4	No	1488A13	21.79
+
+2 3/8"	1 3/16"	2 3/8"	1 3/16"	2 3/8"	0.315"	180°	316 Stainless Steel	Polished	4	No	1488A1	35.88
+
+
+
+
+Aluminum
+
+
+
+
+6"	3/4"	6"	3/4"	1 1/2"	0.050"	180°	5052 Aluminum	Dull	6	No	1586A34	7.25
+
+
+
+6"	1"	6"	1"	2"	0.050"	180°	5052 Aluminum	Dull	6	No	1586A35	7.46
+
+6"	1 1/2"	6"	1 1/2"	3"	0.050"	180°	5052 Aluminum	Dull	6	No	1586A36	7.58

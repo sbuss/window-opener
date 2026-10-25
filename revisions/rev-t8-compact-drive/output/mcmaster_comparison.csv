@@ -1,0 +1,11 @@
+ref,item,need,existing_cost,mcmaster_sku,pack_size,packs,received,mcmaster_cost,url,nominal_match,evidence
+L_M3_20,M3x20 stock socket screw for factory limit holes,8,0.88,91292A123,100,1,100,9.69,https://www.mcmaster.com/91292A123/,"M3x0.5 x20 socket head, DIN912,18-8;5.5mm head x3mm high",m3-socket-screws.txt
+L_M3_NUT,M3 stock hex nut,10,0.7,94150A325,50,1,50,3.79,https://www.mcmaster.com/94150A325/,M3x0.5 DIN934;5.5mm AF x2.4mm high;316 stainless,hex-nuts.txt
+L_M3_WASHER,M3 stock flat washer,8,0.56,93475A210,100,1,100,2.89,https://www.mcmaster.com/93475A210/,M3 DIN125;3.2ID x7OD x0.4–0.6mm;18-8,din125-washers.txt
+H07,M5x70 countersunk socket spring adjuster,1,0.92,92125A219,10,1,10,6.7,https://www.mcmaster.com/92125A219/,"M5x0.8 x70 flat socket head DIN7991;10mm head x2.8mm,90deg;18-8",m5x70.txt
+T2_M4_CS12,M4x12 countersunk socket screw,6,0.84,93395A257,50,1,50,11.87,https://www.mcmaster.com/93395A257/,"M4x0.7 x12 flat socket head;8mm head x2.3mm,90deg;316",m4-flat-screw-catalog.txt
+T2_M4_CS20,M4x20 countersunk socket screw,6,1.08,93395A263,50,1,50,13.36,https://www.mcmaster.com/93395A263/,"M4x0.7 x20 flat socket head;8mm head x2.3mm,90deg;316",m4-flat-screw-catalog.txt
+T7_HINGE_WASHER,"M4 plain stainless washer,4.3x9x0.8mm",4,0.28,93475A230,100,1,100,3.93,https://www.mcmaster.com/93475A230/,M4 DIN125;4.3ID x9OD x0.7–0.9mm;18-8,din125-washers.txt
+T_N4,Standard M4 DIN934 hex nut,6,0.6,94150A335,50,1,50,5.61,https://www.mcmaster.com/94150A335/,M4x0.7 DIN934;7mm AF x3.2mm high;316,hex-nuts.txt
+T_N5,M5 all-metal locking nut,2,0.64,90045A112,25,1,25,17.27,https://www.mcmaster.com/90045A112/,M5x0.8 DIN980 top-lock all-metal;8mm AF x4mm high;18-8,m5-locknuts.txt
+T_W5,Wide spring-seat washers,3,0.36,95211A150,50,1,50,10.0,https://www.mcmaster.com/95211A150/,M5 DIN9021;5.3ID x15OD x1.0–1.4mm;316,m5-wide-washers.txt

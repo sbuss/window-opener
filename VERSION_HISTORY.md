@@ -1,5 +1,13 @@
 # Model milestones
 
+## Fixed-design McMaster consolidation comparison — 2026-10-24
+
+Procurement study only on `codex/dimensional-torque-audit`; no BOM,cart,circuit,native CAD or manufacturing change. Ten nominally interchangeable standard hardware lines cost$85.11 in McMaster minimum packs versus$6.86 individually at BelMetric. Same54 required pieces,585 purchased pieces. Two finishing washers remain unmatched to the existing seat/stack; a ten-line move removes no supplier. Alternative stock$506.38; comparable total$590.82 plus changed BelMetric and McMaster freight,or$600.02 using BelMetric's previous$9.20 rate as a sensitivity. Current route remains$521.77 plus intentionally unconfirmed McMaster freight. Tax,custom metal and printing are additional.
+
+Even optimistically removing BelMetric entirely and assigning zero cost to its two missing finishing washers yields a$589.12 lower bound plus McMaster freight:$67.35 above current before freight differences. This is not a qualified six-supplier basket. Surface/framing hinge checks did not establish the current30x30/18x18mm interface; microload switch candidate uses different mounting/terminals; nearest four-pin supply candidate is$89.97 before freight,versus current$60.13 including tariff,and its pinout is not assumed compatible. Motor,wheel/hub and2991 driver interfaces retained. No extra generic electrical purchases could eliminate the remaining DigiKey circuit-parts shipment based on the matches established.
+
+Saved live catalog/pack evidence,per-line CSV,JSON,reproducible arithmetic and linked comparison page under `procurement/2026-10-24/mcmaster-consolidation/`. No private shipping data,quote email,payment entry or order. Native hash remains `965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8`; existing physical commissioning and supplier preflight remain unchanged.
+
 ## TME live-price correction — 2026-10-24
 
 Documentation only. The retained Chrome TME tab became accessible without user verification. Live US quantity-one GST120A12-R7B price is $61.46 including duties, superseding the cached $44.71 source and its indicative $59.61 with freight. The live supply alone costs $1.33 more than the existing DigiKey supply-plus-tariff amount, so that sourcing route is rejected. No user security action remains pending; no combined TME quote or saving is claimed. Updated sourcing review and buying-page notice, saved live DOM/screenshot evidence. Existing VE1 prices, BOM, circuit, native CAD and manufacturing files remain unchanged. No purchases or private contact transmissions.

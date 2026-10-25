@@ -1,6 +1,6 @@
 {
   "pass_all": true,
-  "check_count": 81,
+  "check_count": 82,
   "checks": [
     {
       "name": "Unique purchasing references",
@@ -320,6 +320,10 @@
     },
     {
       "name": "Local viewer link deal_check.html",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link mcmaster_comparison.html",
       "pass": true
     },
     {

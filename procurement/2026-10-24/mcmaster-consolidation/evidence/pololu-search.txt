@@ -1,0 +1,352 @@
+Filter by
+System of Measurement
+Inch
+Metric
+Voltage
+0V AC to 240V AC
+0V AC to 480V AC
+24V AC
+90V AC to 240V AC
+94V AC to 135V AC
+100V AC to 120V AC
+110V AC
+110V AC to 230V AC
+110V AC to 480V AC
+115V AC
+120V AC
+120V AC to 240V AC
+200V AC
+200V AC to 240V AC
+200V AC to 480V AC
+208V AC
+220V AC
+220V AC to 460V AC
+Input Voltage
+24V AC
+100V AC to 120V AC
+110V AC
+110V AC to 230V AC
+110V AC to 480V AC
+115V AC
+120V AC
+120V AC to 240V AC
+200V AC
+200V AC to 240V AC
+200V AC to 480V AC
+208V AC
+220V AC
+220V AC to 460V AC
+230V AC
+240V AC
+380V AC to 480V AC
+440V AC to 480V AC
+Motor Frame Size
+40 mm
+60 mm
+73 mm
+80 mm
+88 mm
+116 mm
+NEMA 5
+NEMA 6
+NEMA 8
+NEMA 11
+NEMA 14
+NEMA 17
+NEMA 23
+NEMA 24
+NEMA 34
+NEMA 42
+NEMA 143T
+NEMA 143TC
+NEMA 145T
+NEMA 145TC
+NEMA 182T
+NEMA 182TC
+NEMA 184T
+NEMA 184TC
+NEMA 213T
+NEMA 213TC
+NEMA 215T
+NEMA 215TC
+Electrical Phase
+Single
+Three
+Shaft Diameter
+1/8"
+1/4"
+5/16"
+3/8"
+1/2"
+5/8"
+3/4"
+7/8"
+1"
+1 1/8"
+1 1/4"
+1 3/8"
+1 5/8"
+2"
+2 7/8"
+3 mm
+4 mm
+4.5 mm
+5 mm
+6 mm
+8 mm
+11 mm
+14 mm
+16 mm
+19 mm
+22 mm
+24 mm
+Overall Length
+1.1"
+1.2"
+1.4"
+1.6"
+1.7"
+1.8"
+1.9"
+2.1"
+2.3"
+2.4"
+2.5"
+2.6"
+2.7"
+2.8"
+2 7/8"
+2.9"
+2 15/16"
+3"
+Current per Phase
+0.07 amp to 0.71 amp
+0.08 amp to 0.85 amp
+0.1 amp to 2 amp
+0.1 amp to 2.2 amp
+0.1 amp to 6 amp
+0.1 amp to 10 amp
+0.21 amp to 2.1 amp
+0.3 amp to 2.2 amp
+0.3 amp to 3 amp
+0.33 amp
+0.35 amp
+0.4 amp
+0.4 amp to 8 amp
+0.43 amp to 4.3 amp
+0.45 amp
+0.49 amp to 4.9 amp
+0.5 amp
+0.5 amp to 5 amp
+Power
+1/100 hp to 1/30 hp
+1/50 hp to 1/15 hp
+1/50 hp to 1/4 hp
+1/50 hp to 1 hp
+1/30 hp
+0.040 hp
+1/25 hp to 1/3 hp
+1/25 hp to 1/2 hp
+1/25 hp to 2 hp
+0.045 hp
+1/20 hp to 1/8 hp
+1/15 hp
+0.067 hp
+1/12 hp to 2/3 hp
+0.092 hp
+0.093 hp
+0.100 hp
+1/10 hp to 1/4 hp
+Component
+Actuator
+Controller
+Drive
+Encoder
+Motor
+Switch
+Thermal Overload Element
+Maximum Rotation Speed
+40 rpm
+100 rpm
+150 rpm
+160 rpm
+165 rpm
+200 rpm
+225 rpm
+250 rpm
+260 rpm
+300 rpm
+360 rpm
+400 rpm
+410 rpm
+430 rpm
+525 rpm
+550 rpm
+600 rpm
+660 rpm
+Body Shape
+Round
+Square
+Horsepower @ Switching Voltage
+1/6 hp @ 115V AC
+1/4 hp @ 115V AC
+1/3 hp @ 115V AC
+1/2 hp @ 115V AC
+1 hp @ 115V AC
+1 1/2 hp @ 115V AC
+2 hp @ 115V AC
+3 hp @ 115V AC
+5 hp @ 115V AC
+1/8 hp @ 120V AC
+1/4 hp @ 120V AC
+1/2 hp @ 120V AC
+1 hp @ 120V AC
+1 1/2 hp @ 120V AC
+2 hp @ 120V AC
+1/6 hp @ 200V AC
+1/2 hp @ 200V AC
+2 hp @ 200V AC
+Material
+Aluminum
+Iron
+Plastic
+Stainless Steel
+Steel
+Shaft Type
+D-Profile
+Hollow
+Keyed
+Solid
+Overload Current
+0.193 amp to 0.212 amp
+0.213 amp to 0.235 amp
+0.25 amp to 1 amp
+0.262 amp to 0.289 amp
+0.356 amp to 0.399 amp
+0.41 amp to 0.44 amp
+0.45 amp to 0.49 amp
+0.5 amp to 0.53 amp
+0.59 amp to 0.65 amp
+0.72 amp to 0.78 amp
+0.75 amp to 3.4 amp
+0.79 amp to 0.85 amp
+0.86 amp to 0.96 amp
+1 amp to 1.6 amp
+1 amp to 5 amp
+1.05 amp to 1.16 amp
+1.1 amp to 1.6 amp
+1.17 amp to 1.25 amp
+Maximum Holding Torque
+1.9 in·ozf
+2.8 in·ozf
+4.2 in·ozf
+5.6 in·ozf
+7 in·ozf
+7.5 in·ozf
+8.5 in·ozf
+9.2 in·ozf
+10 in·ozf
+11.3 in·ozf
+14 in·ozf
+15.5 in·ozf
+16.9 in·ozf
+17 in·ozf
+17.7 in·ozf
+19.5 in·ozf
+20 in·ozf
+22.6 in·ozf
+Electrical Connection
+AMP
+D-Sub
+Metric Circular
+Micro USB-B
+Molex Mini-Fit
+RJ45
+Straight Blade
+Terminal
+Wire Leads
+Wireless
+Mounting Location
+Base
+DIN Rail
+Face
+Floor
+Panel
+Robot
+Surface
+Face Shape
+Round
+Square
+Step Resolution
+1/256
+1/128
+1/125
+1/100
+1/64
+1/50
+1/40
+1/32
+1/25
+1/20
+1/16
+1/10
+1/8
+1/5
+1/4
+1/2
+1
+1 to 1/256
+Export Control Classification Number (ECCN)
+EAR99
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+Yes
+No
+REACH
+Compliant
+Not Compliant
+DFARS Specialty Metals
+Exempt
+RoHS
+Compliant
+Compliant with Exemptions
+Not Compliant
+Forward
+Print
+How can we improve?
+Help me decide
+1,025 Products
+Electrical Power, Networking, and Controlling
+Stepper Motor Drives
+Control the speed and position of stepper motors
+6 products
+DC Motor Drives
+Control the speed and torque of DC electric motors
+18 products
+VFDs
+Control the speed and torque of AC electric motors
+37 products
+Motor Starters
+Turn motors on and off and protect them from current overloads
+369 products
+Power Transmission
+Stepper Motors
+The motor shaft turns in small, equal increments for precise positioning
+197 products
+Electric Motors
+Keep machinery and equipment moving with AC or DC power
+54 products
+Stepper Gearmotors
+Stepper motor and gearbox in one for high torque in areas large motors won’t fit
+20 products
+Servomotors
+Create rotary motion with accurate positioning and fine control over speed and torque
+97 products
+Electric Gearmotors
+A motor and speed reducer in one to slow speed and increase torque in AC- or DC- power applications
+52 products
+Electric Slides
+Move parts with precision in electronics, robotics, and other automated processes
+86 products
+Electric Actuators
+Push and pull loads with more precise positioning than air and hydraulic cylinders
+41 products

@@ -1,0 +1,10 @@
+{
+  "pass_all": true,
+  "source_prices_matched": true,
+  "arithmetic_checked": true,
+  "required_pieces": 54,
+  "purchased_pieces": 585,
+  "native_preserved": true,
+  "ledger_preserved": true,
+  "physical_validation": false
+}

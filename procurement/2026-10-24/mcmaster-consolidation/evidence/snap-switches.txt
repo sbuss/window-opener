@@ -1,0 +1,728 @@
+Filter by
+Clear all
+Actuator Style
+Lever
+Plunger
+Roller Lever
+Roller Plunger
+Switch Designation
+SPDT
+Select more
+Enclosure Rating
+IP67
+Select more
+Wire Connection
+Tab
+Terminal
+Wire Leads
+Number of Terminals
+3
+Electrical Connection
+M12
+Tab
+Terminal
+Wire Leads
+Switching Voltage
+125V AC
+250V AC
+30V DC
+250V DC
+Environment
+Dusty
+Submersible
+Number of Wire Leads
+3
+Housing Length
+0.58"
+0.78"
+0.79"
+0.83"
+2.24"
+2.76"
+Mounting Location
+Panel
+Printed Circuit Board
+Surface
+Housing Height
+0.35"
+0.36"
+0.397"
+0.42"
+0.665"
+1.3"
+1.61"
+Lever Length
+0.56"
+0.57"
+0.69"
+3/4"
+0.79"
+Housing Depth
+0.21"
+0.23"
+0.25"
+0.26"
+0.71"
+0.85"
+Actuator Height
+0.051"
+0.08"
+0.1"
+0.11"
+0.189"
+0.22"
+0.232"
+0.354"
+0.362"
+0.42"
+0.45"
+0.457"
+0.68"
+0.73"
+0.79"
+1.04"
+1.06"
+Switch Action
+Momentary
+Housing Material
+Plastic
+Zinc Alloy
+Electrical Connection Type
+Hardwire
+Plug In
+Switch Starting Position
+1 Off or 1 On
+Material
+Plastic
+Zinc Alloy
+Actuation Force
+2.12 ozf
+5.4 ozf
+5.7 ozf
+5.8 ozf
+6.36 ozf
+6.55 ozf
+8.9 ozf
+12.2 ozf
+14 ozf
+42 ozf
+DFARS Specialty Metals
+Exempt
+Export Control Classification Number (ECCN)
+EAR99
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+No
+REACH
+Compliant
+Not Compliant
+RoHS
+Compliant
+Forward
+Print
+How can we improve?
+Help me decide
+32 Products
+...
+Sensors and Switches
+Snap-Acting Switches
+Subminiature Wet-Location Snap-Acting Switches
+Built for tight spaces exposed to water, these switches have a housing that's less than 1" long and IP67 rated for protection from temporary submersion. They open and close circuits quickly to minimize arcing and prevent contacts from sticking. They’re often used as door-open indicators on appliances and enclosures or as internal components in limit, pressure, and temperature switches.
+Plunger Actuator Style—Switches with a plunger actuator require a push to actuate.
+Lever Actuator Style—Switches with a lever actuator have an arm that increases the size of the actuation surface.
+Roller Lever Actuator Style—Switches with a roller lever actuator allow parts to glide across the actuation surface with less friction than standard levers. This prevents wear and tear over time.
+
+
+
+
+
+
+
+
+
+
+
+Housing
+
+
+
+
+No. of Circuits
+Controlled
+
+Switch Starting
+Position
+
+Switch
+Action
+
+Switch
+Designation
+
+Max. Switching Current
+@ Voltage
+
+Max. Switching
+Voltage, V AC
+
+hp @ Switching
+Voltage
+
+Operating Temp.
+Range, ° F
+
+Actuator
+Ht.
+
+No. of
+Terminals
+
+Lg.
+
+Ht.
+
+Dp.
+
+Lever
+Lg.
+
+Enclosure
+Rating
+
+Certification
+
+
+Each
+
+
+
+Plunger Actuator Style
+
+
+
+
+
+
+
+
+
+
+With Three 12" Wire Leads
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.354"	—	0.78"	0.397"	0.25"	—	IP67	UL Recognized Component, C-UL Recognized Component	8085T17	$7.01
+
+
+
+
+
+
+With Quick-Disconnect Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.1 amp @ 125V AC	125	—	-40 to 185	0.051"	3	0.78"	0.42"	0.25"	—	IP67	UL Recognized Component, C-UL Recognized Component	8085T101	6.54
+
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.051"	3	0.78"	0.42"	0.25"	—	IP67	UL Recognized Component, C-UL Recognized Component	8085T105	5.74
+
+
+
+
+
+
+With Solder Pin Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.1 amp @ 125V AC	125	—	-40 to 185	0.051"	3	0.78"	0.42"	0.25"	—	IP67	UL Recognized Component, C-UL Recognized Component	8085T102	6.54
+
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.051"	3	0.78"	0.42"	0.25"	—	IP67	UL Recognized Component, C-UL Recognized Component	8085T106	5.91
+
+
+
+
+
+
+Tab
+
+
+1	1 Off or 1 On	Momentary	SPDT	10 amp @ 250V AC	250	1/4 hp @ 125V AC	-40 to 185	0.08"	3	0.79"	0.36"	0.26"	—	IP67	UL Recognized Component, C-UL Recognized Component, ENEC Marked	8085T11	6.27
+
+
+
+
+Lever Actuator Style
+
+
+
+
+
+
+
+
+
+
+With Three 12" Wire Leads
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.232"	—	0.83"	0.665"	0.25"	3/4"	IP67	UL Recognized Component, C-UL Recognized Component	8085T18	7.47
+
+
+
+
+
+
+With Quick-Disconnect Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.1 amp @ 125V AC	125	—	-40 to 185	0.189"	3	0.78"	0.42"	0.23"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T107	10.63
+
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.189"	3	0.78"	0.42"	0.25"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T111	6.30
+
+
+
+
+
+
+With Solder Pin Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.1 amp @ 125V AC	125	—	-40 to 185	0.189"	3	0.78"	0.42"	0.23"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T108	6.92
+
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.189"	3	0.78"	0.42"	0.25"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T112	6.12
+
+
+
+
+
+
+Tab
+
+
+1	1 Off or 1 On	Momentary	SPDT	10 amp @ 250V AC	250	1/4 hp @ 125V AC	-40 to 185	0.22"	3	0.79"	0.36"	0.26"	3/4"	IP67	UL Recognized Component, C-UL Recognized Component, ENEC Marked	8085T13	8.54
+
+
+
+
+Roller Lever Actuator Style
+
+
+
+
+
+
+
+
+
+
+With Three 12" Wire Leads
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.457"	—	0.83"	0.665"	0.25"	0.69"	IP67	UL Recognized Component, C-UL Recognized Component	8085T19	9.28
+
+
+
+
+
+
+With Quick-Disconnect Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.1 amp @ 125V AC	125	—	-40 to 185	0.362"	3	0.78"	0.42"	0.25"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T113	7.55
+
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.362"	3	0.78"	0.42"	0.25"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T117	7.18
+
+
+
+
+
+
+With Solder Pin Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.1 amp @ 125V AC	125	—	-40 to 185	0.362"	3	0.78"	0.42"	0.25"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T114	7.35
+
+
+
+1	1 Off or 1 On	Momentary	SPDT	3 amp @ 125V AC
+2 amp @ 250V AC	250	—	-40 to 185	0.362"	3	0.78"	0.42"	0.25"	0.57"	IP67	UL Recognized Component, C-UL Recognized Component	8085T118	6.98
+
+
+
+
+
+
+Tab
+
+
+1	1 Off or 1 On	Momentary	SPDT	10 amp @ 250V AC	250	1/4 hp @ 125V AC	-40 to 185	0.42"	3	0.79"	0.36"	0.26"	0.69"	IP67	UL Recognized Component, C-UL Recognized Component, ENEC Marked	8085T12	8.12
+
+
+
+Ultra-Miniature Snap-Acting Switches
+
+
+
+
+Plunger
+
+
+
+Lever
+
+Trigger actions in devices as small as phones and drones. The smallest snap-acting switches we offer, these switches fit into the tiniest of spaces and help keep weight to a minimum. Because snap-acting switches open and close circuits faster than other switches—reducing the time that contacts are near one another—they prevent contacts from sticking. They also minimize the chance of arcing, so electricity won’t jump across contacts.
+Plunger Actuator Style—Plunger actuator switches send a signal when the actuator is pushed directly downward. They have a small footprint, reducing the risk of accidental switching.
+Lever Actuator Style—Lever actuator switches have a larger surface area than plunger actuator switches and can be pushed down by front-to-back movement, so they require less precision to activate.
+
+
+
+
+
+
+
+
+
+
+Housing
+
+
+
+
+No. of Circuits
+Controlled
+
+Switch Starting
+Position
+
+Switch
+Action
+
+Switch
+Designation
+
+Max. Switching Current
+@ Voltage
+
+Max. Switching
+Voltage, V DC
+
+Operating Temp.
+Range, ° F
+
+Actuator
+Ht.
+
+No. of
+Terminals
+
+Lg.
+
+Ht.
+
+Dp.
+
+Lever
+Lg.
+
+Enclosure
+Rating
+
+Pkg.
+Qty.
+
+
+Pkg.
+
+
+
+Plunger Actuator Style
+
+
+
+
+
+
+
+
+
+
+With Solder Pin Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.3 amp @ 30V DC	30	-40 to 185	0.1"	3	0.58"	0.35"	0.21"	—	IP67	5	7792N11	$17.55
+
+
+
+
+Lever Actuator Style
+
+
+
+
+
+
+
+
+
+
+With Solder Pin Terminals
+
+
+1	1 Off or 1 On	Momentary	SPDT	0.3 amp @ 30V DC	30	-40 to 185	0.11"	3	0.58"	0.35"	0.21"	0.56"	IP67	5	7792N12	27.09
+
+
+
+Enclosed Wet-Location Snap-Acting Switches
+
+
+
+
+
+
+Plunger Actuator Style
+
+
+
+Plunger Actuator Style
+
+For 9/16" Panel Cutout
+
+Dia.
+
+
+
+Roller Plunger Actuator
+
+Style For 9/16" Panel
+
+Cutout Dia.
+
+
+
+Roller Lever Actuator
+
+Style
+
+
+
+
+4-Pole
+
+M12
+
+Plug
+
+Rated IP67, these switches have an enclosure that shields their interior during temporary submersion. They open and close circuits in a snap—their quick actuation limits arcing and keeps contacts from sticking. These switches are often used to indicate an open appliance or enclosure door. You can also use them inside limit, pressure, and temperature switches.
+Plunger Actuator Style—Switches with a plunger actuator require a push to actuate, similar to a button.
+Roller Lever Actuator Style—Switches with a roller lever actuator combine the larger actuation area of a standard lever with a smooth gliding roller actuator. They minimize friction to limit wear and tear on your switch.
+Roller Plunger Actuator—Switches with a roller plunger actuator have a roller that moves parallel to the body length when an object pushes the actuator. This reduces friction to limit wear and tear on your switch.
+With 4-Pole Micro M12 Plug—Switches with a 4-pole micro M12 plug quickly connect and disconnect from your switch.
+
+
+
+
+
+
+
+
+
+Housing
+
+
+
+
+No. of Circuits
+Controlled
+
+Switch Starting
+Position
+
+Switch
+Action
+
+Switch
+Designation
+
+Max. Switching Current @ Voltage
+
+Max. Switching
+Voltage
+
+Operating
+Temp. Range, ° F
+
+Actuator
+Ht.
+
+Lg.
+
+Ht.
+
+Dp.
+
+Lever
+Lg.
+
+Enclosure
+Rating
+
+Certification
+
+Specs. Met
+
+
+Each
+
+
+
+Plunger Actuator Style
+
+
+
+
+
+
+
+
+
+
+With Three 39" Wire Leads Hardwire
+
+
+1	1 Off or 1 On	Momentary	SPDT	10 amp @ 250V AC
+0.5 amp @ 125V DC	250V AC
+250V DC	15 to 175	0.45"	2.76"	1.61"	0.85"	—	IP67	UL Recognized Component, CE Marked	—	5647N11	$210.57
+
+
+
+
+Plunger Actuator Style For 9/16" Panel Cutout Dia.
+
+
+
+
+
+
+
+
+
+
+
+With Three 39" Wire Leads Hardwire
+
+
+
+
+
+
+
+
+With 4-Pole Micro M12 Plug
+
+
+
+
+
+
+
+
+
+Roller Plunger Actuator Style For 9/16" Panel Cutout Dia.
+
+
+
+
+
+
+
+
+
+
+
+With Three 39" Wire Leads Hardwire
+
+
+
+
+
+
+
+
+With Three 108" Wire Leads Hardwire
+
+
+
+
+
+
+
+
+With 4-Pole Micro M12 Plug
+
+
+
+
+
+
+
+
+
+Roller Lever Actuator Style
+
+
+
+
+
+
+
+
+
+
+
+With Three 78" Wire Leads Hardwire
+
+
+
+
+
+
+
+
+With 4-Pole Micro M12 Plug
+
+
+
+
+
+Cables with 4-Pole Micro M12 Socket
+
+
+
+
+
+
+
+4-Pole
+
+Micro
+
+M12
+
+Socket
+
+Use cables to wire your switch connection to your setup.

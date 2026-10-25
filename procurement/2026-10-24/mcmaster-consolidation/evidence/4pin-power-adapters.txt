@@ -1,0 +1,330 @@
+Filter by
+Clear all
+Output Voltage
+12V DC
+Input Voltage
+120V AC
+240V AC
+System of Measurement
+Inch
+Metric
+Output Current
+5 amp
+8.8 amp
+12.5 amp
+13.3 amp
+16 amp
+Voltage
+120V AC
+240V AC
+12V DC
+Current
+5 amp
+8.8 amp
+12.5 amp
+13.3 amp
+16 amp
+Electrical Connection
+Hide
+4-Pin Circular DIN
+AMP
+ATX
+Barrel
+JST Automotive
+Molex
+Standard Banana
+Straight Blade
+Terminal
+Terminal Block
+USB
+Vehicle
+Weather Pack
+Wire Inlet
+Wire Leads
+Wireless
+IEC Connector Type
+C8
+C14
+End Shape
+Straight
+Number of Blades
+2
+3
+Frequency
+50 Hz
+60 Hz
+Polarity
+Positive
+Connection Port
+Input
+Output
+Gender
+Male
+Connection End Type
+Plug
+Number of Poles
+4
+Length
+3.28 ft.
+3.4 ft.
+3.44 ft.
+5 ft.
+Certification
+C-UL Listed
+CE Marked
+UL Listed
+DFARS Specialty Metals
+Exempt
+Electrical Protection Type
+Over Temperature
+Overcurrent
+Overload
+Overvoltage
+Short Circuit
+Export Control Classification Number (ECCN)
+EAR99
+Input Current
+1.3 amp
+2 amp
+2.2 amp
+2.5 amp
+2.8 amp
+Maximum Temperature
+100° F to 149° F
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+No
+REACH
+Compliant
+Not Compliant
+RoHS
+Compliant with Exemptions
+Forward
+Print
+How can we improve?
+Help me decide
+6 Products
+...
+Power Transforming and Conditioning
+Voltage Adapters
+Detachable-Cord AC to DC Adapters
+
+
+
+IEC C14 Input and 4-Pin Output
+
+
+
+
+
+IEC
+
+C14
+
+Input
+
+
+
+4-Pole 4-Pin
+
+Circular DIN
+
+Output
+
+Couple these adapters with a cord that matches your outlet and length requirements to run DC-powered electronics. Instead of plugging directly into an outlet, the body of these adapters sits on the floor or other surface, so it remains out of the way and won’t block multiple outlets. These adapters use switching regulation—they produce the stated voltage even when your outlet’s power or the power drawn by your device fluctuates. Most have an LPS low-voltage output, so if something fails inside these adapters, they’ll limit the risk of electrical shocks. They meet U.S., Canadian, and European safety standards. Many also meet U.S. and European standards for energy efficiency.
+When choosing an adapter, match the output voltage and polarity of your device. Look for the polarity illustration on your device or the adapter you're replacing. The current you choose should, at a minimum, match your device. You can choose a higher current, but it will not improve performance.
+IEC C14—Adapters with an IEC C14 input require power cords with a C13 socket. They have Class I shock protection and prevent electrical shocks with a combination of insulation and a protective ground.
+
+Output Connection
+
+Input Connection
+
+
+
+
+Voltage,
+V DC
+
+Max. Current,
+amp
+
+End
+Shape
+
+Electrical
+Connection
+
+Voltage, V AC
+
+Current,
+amp
+
+End
+Shape
+
+Lg.,
+ft.
+
+Shock Protection
+Class
+
+Electrical Protection Type
+
+Color
+
+
+Each
+
+
+
+IEC C14 Input × 4-Pin Circular DIN Output
+
+
+
+
+12	12.5	Straight	Straight Blade	120, 240	2.2	Straight	5	I	Overcurrent, Overvoltage, Short Circuit	Black	3824N142	$89.97
+
+
+
+12	16	Straight	Straight Blade	120, 240	2.8	Straight	5	I	Overcurrent, Overvoltage, Short Circuit	Black	3824N145	122.69
+
+
+
+Medical-Grade AC to DC Adapters
+
+
+
+
+IEC C8 Input and 4-Pole
+
+4-Pin Circular DIN Output
+
+
+
+IEC C14 Input and 4-Pole
+
+4-Pin Circular DIN Output
+
+
+
+
+
+IEC C8
+
+Input
+
+
+
+IEC
+
+C14
+
+Input
+
+
+
+
+
+
+
+4-Pole 4-Pin
+
+Circular DIN
+
+Output
+
+
+
+Positive
+
+To run DC-powered lab and medical equipment from your outlet, add a power cord with the plug style and length you need. These adapters meet strict IEC, UL, or ANSI/AAMI standards for use with medical devices. They also have a Means of Protection rating of 2xMOPP, which is the highest level of shock protection available for medical-grade power supplies, so in addition to using them with lab and medical equipment, you can use them with devices that come into contact with patients.
+Unlike adapters with bodies that plug directly into an outlet, the body of these adapters rests on a desk or the floor, so it won’t block multiple outlets.
+When selecting an adapter, make sure the DC voltage and amps for the pin output connection can handle the requirements of your device. Choosing a DC voltage and amps that are much higher than you need will not improve performance.
+These adapters use switching regulation, which means they produce the stated voltage despite fluctuations in your outlet’s power and the power being drawn by your device. It also means they won’t get too hot.
+If you exceed the maximum voltage or load, these adapters shut down to protect both the adapters and the connected equipment.
+All of these adapters meet European safety standards.
+IEC C8—Adapters with an IEC C8 input connection require power cords with a C7 socket.
+IEC C14—Adapters with an IEC C14 input connection require power cords with a C13 socket.
+I—Adapters with Class I shock protection prevent electrical shocks with a combination of insulation and a protective ground.
+II—Adapters with Class II shock protection have two levels of insulation to prevent electrical shocks.
+
+Output Connection
+
+Input Connection
+
+
+
+
+Voltage,
+V DC
+
+Max. Current,
+amp
+
+Polarity
+
+End
+Shape
+
+Electrical
+Connection
+
+Voltage, V AC
+
+Current,
+amp
+
+End
+Shape
+
+Lg.,
+ft.
+
+Shock Protection
+Class
+
+Electrical Protection Type
+
+Specs. Met
+
+Certification
+
+Color
+
+
+Each
+
+
+
+Nondetachable Cord
+
+
+
+
+
+
+
+
+
+
+IEC C8 Input × 4-Pole 4-Pin Circular DIN Output
+
+
+12	5	Positive	Straight	Straight Blade	120, 240	2	Straight	3.4	II	Overload, Overvoltage, Over Temperature, Short Circuit	CAN/CSA-C22.2 No. 60601-1, IEC 60601-1, ANSI/AAMI ES60601-1	—	Black	3791N21	$88.27
+
+
+
+12	8.8	Positive	Straight	Straight Blade	120, 240	1.3	Straight	3.28	II	Overload, Overvoltage, Over Temperature, Short Circuit	CAN/CSA-C22.2 No. 60601-1, CAN/CSA-C22.2 No. 62368-1, IEC 60601-1, IEC 60601-1-11, IEC 60950-1, IEC 62368-1, UL 62368-1, ANSI/AAMI ES60601-1	CE Marked	Black	3791N24	114.89
+
+
+
+
+
+
+IEC C14 Input × 4-Pole 4-Pin Circular DIN Output
+
+
+12	5	Positive	Straight	Straight Blade	120, 240	2	Straight	3.4	I	Overload, Overvoltage, Over Temperature, Short Circuit	CAN/CSA-C22.2 No. 60601-1, ANSI/AAMI ES60601-1	CE Marked	Black	3791N36	80.00
+
+
+
+12	13.3	Positive	Straight	Straight Blade	120, 240	2.5	Straight	3.44	I	Overvoltage, Short Circuit	IEC 60601-1, UL 60601-1	CE Marked	Black	3791N28	199.01

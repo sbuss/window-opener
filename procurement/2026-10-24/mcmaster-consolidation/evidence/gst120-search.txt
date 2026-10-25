@@ -1,0 +1,384 @@
+Filter by
+Clear all
+Output Voltage
+24V AC
+115V AC
+-15V DC
+-12V DC
+5V DC
+12V DC
+15V DC
+24V DC
+30.5V DC
+48V DC
+Output Current
+-0.4 amp
+-0.3 amp
+0.3 amp
+0.4 amp
+0.5 amp
+0.6 amp
+0.63 amp
+0.65 amp
+1 amp
+1.05 amp
+1.2 amp
+1.25 amp
+1.3 amp
+1.6 amp
+1.7 amp
+2 amp
+2.1 amp
+2.5 amp
+2.6 amp
+3 amp
+3.3 amp
+3.4 amp
+3.7 amp
+3.75 amp
+3.8 amp
+4 amp
+4.2 amp
+4.5 amp
+4.8 amp
+5 amp
+6 amp
+6.13 amp
+7.1 amp
+7.5 amp
+8 amp
+10 amp
+12 amp
+15 amp
+16 amp
+20 amp
+30 amp
+40 amp
+System of Measurement
+Inch
+Metric
+Input Voltage
+85V AC to 264V AC
+88V AC to 264V AC
+90V AC to 264V AC
+100V AC to 240V AC
+180V AC to 240V AC
+200V AC to 240V AC
+230V AC
+320V AC to 575V AC
+350V AC to 550V AC
+360V AC to 500V AC
+380V AC to 480V AC
+460V AC
+9.5V DC to 18V DC
+9.5V DC to 36V DC
+18V DC to 36V DC
+18V DC to 75V DC
+36V DC to 75V DC
+100V DC to 353V DC
+Electrical Phase
+Single
+Three
+Output Power
+10 W
+15 W
+20 VA
+23 W
+24 W
+25 W
+30 VA
+31.2 W
+40 VA
+50 VA
+54 W
+60 W
+63 VA
+86 W
+88.8 W
+90 W
+92 W
+96 W
+100 VA
+120 W
+144 W
+160 VA
+192 W
+240 W
+250 VA
+288 W
+360 VA
+400 VA
+480 VA
+500 VA
+720 W
+960 VA
+Input Frequency
+50 Hz
+60 Hz
+Mounting Location
+DIN Rail
+Panel
+Surface
+Voltage
+24V AC
+85V AC to 264V AC
+88V AC to 264V AC
+90V AC to 264V AC
+100V AC to 240V AC
+115V AC
+120V AC
+125V AC
+180V AC to 240V AC
+200V AC to 240V AC
+230V AC
+250V AC
+320V AC to 575V AC
+350V AC to 550V AC
+360V AC to 500V AC
+380V AC to 480V AC
+460V AC
+-15V DC
+Number of Output Power Connections
+1
+2
+3
+Input Electrical Connection
+Screw Terminal
+Screw-Clamp Terminal
+Spring-Clamp Terminal
+Input Current @ Voltage
+1.2 amp @ 100V AC
+1.3 amp @ 100V AC
+1.65 amp @ 100V AC
+1.77 amp @ 100V AC
+2.6 amp @ 100V AC
+3.2 amp @ 100V AC
+5.1 amp @ 100V AC
+5.2 amp @ 100V AC
+6 amp @ 100V AC
+12 amp @ 100V AC
+0.3 amp @ 115V AC
+0.31 amp @ 115V AC
+0.32 amp @ 115V AC
+0.33 amp @ 115V AC
+0.4 amp @ 115V AC
+0.5 amp @ 115V AC
+0.57 amp @ 115V AC
+0.58 amp @ 115V AC
+Output Peak Current
+0.75 amp
+0.78 amp
+0.84 amp
+1.2 amp
+1.44 amp
+1.5 amp
+1.56 amp
+1.575 amp
+1.82 amp
+2.1 amp
+2.4 amp
+2.94 amp
+3 amp
+3.6 amp
+3.75 amp
+4.2 amp
+4.8 amp
+5.1 amp
+Height
+0.64"
+0.67"
+1.1"
+1.32"
+1.69"
+1.77"
+2.3"
+2.8"
+2.95"
+3 1/2"
+3.54"
+3.58"
+3.6"
+3.62"
+3.9"
+3.94"
+4"
+4.1"
+4 1/2"
+4.7"
+4.788"
+4.84"
+4.85"
+4.86"
+4.87"
+4.88"
+4.9"
+4.92"
+4.93"
+5.08"
+5.3"
+5 5/8"
+5.63"
+6 5/16"
+7.17"
+Output Electrical Connection
+Screw Terminal
+Screw-Clamp Terminal
+Spring-Clamp Terminal
+Width
+0.34"
+0.7"
+0.82"
+0.89"
+0.9"
+1"
+1.02"
+1.18"
+1.26"
+1.34"
+1.35"
+1.38"
+1.4"
+1.46"
+1 1/2"
+1.57"
+1.61"
+1.7"
+Frequency
+50 Hz
+60 Hz
+Certification
+ABS Type Approved
+AS-International Association Certified
+C-UL Listed
+C-UL Recognized Component
+CE Marked
+CSA Certified
+CSA-US Certified
+D Marked
+DNV-GL Type Approved
+LR Type Approved
+SIQ Type Approved
+TUV Rheinland Certified
+UKCA Marked
+UL Classified
+UL Listed
+UL Recognized Component
+Current
+-0.4 amp
+-0.3 amp
+0.3 amp
+0.4 amp
+0.5 amp
+0.6 amp
+0.63 amp
+0.65 amp
+1 amp
+1.05 amp
+1.2 amp
+1.25 amp
+1.3 amp
+1.6 amp
+1.7 amp
+2 amp
+2.1 amp
+2.5 amp
+2.6 amp
+3 amp
+3.3 amp
+3.4 amp
+3.7 amp
+3.75 amp
+3.8 amp
+4 amp
+4.2 amp
+4.5 amp
+4.8 amp
+5 amp
+6 amp
+6.13 amp
+7.1 amp
+7.5 amp
+8 amp
+10 amp
+12 amp
+15 amp
+16 amp
+20 amp
+30 amp
+40 amp
+REACH
+Compliant
+Not Compliant
+RoHS
+Compliant
+Compliant with Exemptions
+Not Compliant
+Electrical Connection
+DIN Valve Connection
+RJ45
+SFP
+Straight Blade
+Terminal
+DFARS Specialty Metals
+Exempt
+U.S.–Mexico–Canada Agreement (USMCA) Qualifying
+No
+Export Control Classification Number (ECCN)
+EAR99
+Specifications Met
+DIN 43650
+SEMI F47
+UL Standard
+Forward
+Print
+How can we improve?
+Help me decide
+173 Products
+Electrical Power, Networking, and Controlling
+Power Transforming and Conditioning
+Power Supplies
+Power Supplies
+AC to DC Power Supplies
+DIN-Rail-Mount Power Supplies
+Cost-effective for clean environments with a stable supply of electricity
+27 products
+Heavy Duty DIN-Rail-Mount Power Supplies
+Built to last in marine, heavy industrial, and other tough environments
+22 products
+Low-Profile DIN-Rail-Mount Power Supplies
+Under 2 1/2" deep to fit in shallow enclosures often found in automation systems
+15 products
+Heavy Duty Motor-Starting DIN-Rail-Mount Power Supplies
+Power equipment that requires high start-up current in harsh environments
+23 products
+Motor-Starting DIN-Rail-Mount Power Supplies
+Cost-effective power for equipment that requires high start-up current in clean areas
+10 products
+Compact Motor-Starting DIN-Rail-Mount Power Supplies
+Fit into cramped enclosures to power equipment that requires high start-up current
+9 products
+Multiple-Voltage DIN-Rail-Mount Power Supplies
+Power multiple devices with different voltages at the same time
+6 products
+AS-Interface-Network DIN-Rail-Mount Power Supplies
+Send electrical and data signals to equipment on AS-interface networks
+1 product
+Status-Indicating DIN-Rail-Mount Power Supplies
+Track voltage, current, and other data from your PC, PLC, or the built-in digital display
+4 products
+Other Products
+Power Converters
+Connect power supplies to equipment that requires a different input voltage
+22 products
+Transformers
+Raise or lower voltage to meet the needs of an individual circuit
+10 products
+Power Receptacles
+Install in a wall or panel to transmit power to plugs or sockets
+5 products
+Ethernet Switches
+Expand your data network by connecting computers, printers, and servers
+2 products
+Solenoid Valve Connectors
+Sockets and receptacles to connect solenoid components, such as valves and motors
+17 products
