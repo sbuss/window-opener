@@ -1,3 +1,7 @@
+## T9 starting-reserve calculation correction — 2026-10-24
+
+Documentation/calculation correction only. Include the 4.4 A driver current limit and solve zero-speed cable/driver voltage drop at capacity, rather than using voltage at the required load. Brief opening-start torque reserve is 45.6% nominal, 31.0% with 10% external loss, and 5.1% in the stacked hot/low-voltage/loss sensitivity. Running speed/current/heat are unchanged. Current-limit −10% sensitivity is explicit. This supersedes the prior load-point stall extrapolation used as reserve. Native CAD, geometry, purchased parts, prices and manufacturing files remain unchanged. Physical traction, stopping and heat qualification remain unproven pending assembly.
+
 # Model milestones
 
 ## T9 / M3 / VE2 functional value release — 2026-10-24

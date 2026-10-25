@@ -6,10 +6,16 @@ At the measured126mm pulley and50.8mm tire,49pulley revolutions require121.535mo
 
 Selected motor:Pololu4742,12V,330RPMno-load,.2A,14kgfcm/5.5A extrapolated stall. Generalcontinuous-current recommendation25%stall=1.375A. Reference current1.162A;1.1L plus5%external loss1.313A. Startup3L estimate3.085A;10%loss estimate3.405A. DefaultDRV8874currentlimit~4.4A. A 1.2L plus10%runningloss case is1.482A and exceeds the general current recommendation;it is not an accepted sustained case.
 
-Reference steadytravel28.56s;1.1L5%loss29.9s. Stacked11.64Vsupply,hotwire,80°Cwinding,5%lowspeed and1.1L5%loss sensitivity36.5s. The useraccepted30–35s as a goal. Stackedhot/low-voltage3L startupplus10%loss retains only~6%voltage/temperature-adjusted stalltorque margin. That is a limitation,not a claimed robustoverload rating. Startupmustbe brief;do notdriveasustained highforce through the geartrain.
+Reference steadytravel28.56s;1.1L5%loss29.9s. Stacked11.64Vsupply,hotwire,80°Cwinding,5%lowspeed and1.1L5%loss sensitivity36.5s. The useraccepted30–35s as a goal. Stackedhot/low-voltage3L startupplus10%loss retains only~5%voltage/temperature-adjusted stalltorque margin. That is a limitation,not a claimed robustoverload rating. Startupmustbe brief;do notdriveasustained highforce through the geartrain.
 
 Heat uses totalVm×I minusshaftwork,including no-load/brush/gearlosses,plus a0.5second startenergy allowance. Uniform185gmotor temperature rise is a bulk thermal sensitivity,not awindinghotspot bound. Driver heat uses.2/.4ohmpath sensitivities andthefactthat2.1Acarriercontinuouswas measuredinopenairatroomtemperature. Thewallboxplacementisnot a thermalcertification.
 
 Initialacceptance:actualrunningcurrent<=1.375A after<=0.5sbreakaway;caseandheadinternalair<55°C;wallboxair<40°C;driverboard<70°C;stroke<=40s;rest>=60s. Measureactualcurrentlimit,hotsoak,stoppingdistance,clampgrip andalignment. Stopandreassessfriction/ratioiftestsfail;do notincreasecurrentlimittopushabinding mechanism. No automaticlatchedjamcontrolorunattendedhomeautomationis included.
 
 Pololu doesnotpublishamotorambientrating. NeitherT8norT9hasbeenqualifiedat140°Froomtemperature. These desktopchecksfinishthenumericalscreeningbutcannotperformphysicaltestsontheunbuiltassembly.
+
+## Brief opening-start reserve correction — 24 October 2026
+
+The capacity calculation now includes the nominal 4.4 A driver limit and solves cable/driver drop at the available zero-speed torque. Reusing the voltage at the required load overstated capacity. Nominal available torque is 1.088 N·m, versus 0.747 N·m measured opening-start demand: **45.6% brief torque reserve**. Allowing 10% external loss gives 0.830 N·m demand and **31.0%** reserve. In the stacked 11.64 V, 80°C winding, hot wire, higher driver resistance and 10% external-loss case, availability falls to 0.872 N·m: **5.1%** reserve. A nominal current-limit sensitivity of −10% reduces the normal case to about 30.3% reserve (17.3% with 10% external loss). These are model sensitivities, not manufacturer tolerance guarantees or measured grip reserve.
+
+Running speed/current and the heat calculation are unchanged. Brief starting capability is separate from continuous motor/driver ratings. No geometry, parts, purchasing price or current-limit setting changes in this correction.
