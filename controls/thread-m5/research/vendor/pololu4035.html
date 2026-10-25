@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'>
+<meta content='width=device-width, initial-scale=1' name='viewport'>
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_32x32-f40058cd34e1fec5906522ec0c9eb39b303192067c0e353a30796e859ce41106.png" sizes="32x32" />
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_192x192-52532413e1c353491bfa0a2dd977aacf020e8ca4104064094121739bad21c4bf.png" sizes="192x192" />
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_96x96-fcf7f6d6568f76d479e5ae1822ded335e0bbd75ab7efd0de7e010bb41fd83e41.png" sizes="96x96" />
+<link rel="icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_16x16-13632635dc6dd0e11ba9a38071e8218d26d62e71f8ebafacd9929c3136117372.png" sizes="16x16" />
+<link rel="apple-touch-icon" type="image/png" href="https://a.pololu-files.com/assets/favicon_96x96-fcf7f6d6568f76d479e5ae1822ded335e0bbd75ab7efd0de7e010bb41fd83e41.png" />
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/maxcdn.bootstrapcdn.com/font-awesome/4.6.3/css/font-awesome.min.css' integrity='sha256-AIodEDkC8V/bHBkfyxzolUMw57jeQ9CauwhVW6YJ9CA=' media='all' rel='stylesheet'>
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/cdn.jsdelivr.net/jquery.slick/1.6.0/slick.css' integrity='sha256-2RdmDD1veq0y68SwASxtC7hKE+IBoBLjNLzKS59Ghsk=' media='all' rel='stylesheet'>
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/cdn.jsdelivr.net/jquery.slick/1.6.0/slick-theme.css' integrity='sha256-etrwgFLGpqD4oNAFW08ZH9Bzif5ByXK2lXNHKy7LQGo=' media='all' rel='stylesheet'>
+<link rel="stylesheet" crossorigin="anonymous" href="https://a.pololu-files.com/assets/application-6c47e7bbf8b1d7a9273536f8219c3ef577a02e79df7e2ff8ba23d96132a74463.css" media="all" integrity="sha256-BhRmp00yDGd0h0qY3chly5KMMh6pKFhr4dCg9F/+SnM=" />
+<script crossorigin='anonymous' integrity='sha256-ZosEbRLbNQzLpnKIkEdrPv7lOy9C27hHQ+Xp8a4MxAQ=' src='https://a.pololu-files.com/mirror/code.jquery.com/jquery-1.12.4.min.js'></script>
+<script crossorigin='anonymous' integrity='sha256-4Cr335oZDYg4Di3OwgUOyqSTri0jUm2+7Gf2kH3zp1I=' src='https://a.pololu-files.com/mirror/cdn.jsdelivr.net/jquery.slick/1.6.0/slick.min.js'></script>
+<script crossorigin='anonymous' integrity='sha256-VazP97ZCwtekAsvgPBSUwPFKdrwD3unUfSGVYrahUqU=' src='https://a.pololu-files.com/mirror/code.jquery.com/ui/1.12.1/jquery-ui.min.js'></script>
+<link crossorigin='anonymous' href='https://a.pololu-files.com/mirror/code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css' integrity='sha256-RPilbUJ5F7X6DdeTO6VFZ5vl5rO5MJnmSk4pwhWfV8A' media='all' rel='stylesheet'>
+<script class='braintree-gateway' src='https://js.braintreegateway.com/web/3.88.4/js/client.min.js'></script>
+<script class='braintree-gateway' src='https://js.braintreegateway.com/web/3.88.4/js/hosted-fields.min.js'></script>
+<script src="https://a.pololu-files.com/assets/application-e7b04321302c7b1cd29ca6232c9f00526fecf7e6f46a7ac51612c2f93c60ac63.js" crossorigin="anonymous" integrity="sha256-BU4VCJxbUORyOkyc5zk/oZBh8QNcA9rlggAmD7jCqkE="></script>
+<script type="importmap" data-turbo-track="reload">{
+  "integrity":
+{"https://a.pololu-files.com/assets/application_module-765f0f526c59caa9c9857c01889e68833710c17121ab6f9093f3a0a809af7bd4.js":"sha256-s+WZHcA06TsuXtPz2xeDSGgG6j+QSXvT2ghPYhJLLow=","https://a.pololu-files.com/assets/price_notification-e46ad505e4a01eb1a311cfc2e3e1bcc1fb6b1df47904cd3266d1c604e186aeef.js":"sha256-dMqQKgrJg+aoe44ZPYCTOrmXPQmzk+4dG1qmmdt6iSA=","https://a.pololu-files.com/assets/stock_notification-f27d00b99405c410cf3c23f1f151c5701276c2577449e2123ab34938e82d92d6.js":"sha256-TXG5Dvr05BAeQMNdQcyJS5Z5IQtw4aqM0HM1/m/QxoE=","https://a.pololu-files.com/assets/email_verification_send_handler-c06bf3ee7010809c6f7e62c9ae106d071a9373dce8c9e6c324c07aeacd069db2.js":"sha256-Rjuw+y6QuyfBGxpXeTICO2/PJRg4iMfzzleu7n7XUz8=","https://a.pololu-files.com/assets/payment_handler-49a20512068cb88565bc275464d6002af52baec06430fbdc9480f530a2c5b9a7.js":"sha256-PmVdEt5BorGjsZxOo7BfGw8aes3BCxnDQvw55paraHo="},
+  "imports": {
+    "application": "https://a.pololu-files.com/assets/application_module-765f0f526c59caa9c9857c01889e68833710c17121ab6f9093f3a0a809af7bd4.js",
+    "price_notification": "https://a.pololu-files.com/assets/price_notification-e46ad505e4a01eb1a311cfc2e3e1bcc1fb6b1df47904cd3266d1c604e186aeef.js",
+    "stock_notification": "https://a.pololu-files.com/assets/stock_notification-f27d00b99405c410cf3c23f1f151c5701276c2577449e2123ab34938e82d92d6.js",
+    "email_verification_send_handler": "https://a.pololu-files.com/assets/email_verification_send_handler-c06bf3ee7010809c6f7e62c9ae106d071a9373dce8c9e6c324c07aeacd069db2.js",
+    "payment_handler": "https://a.pololu-files.com/assets/payment_handler-49a20512068cb88565bc275464d6002af52baec06430fbdc9480f530a2c5b9a7.js",
+    "braintree": "https://js.braintreegateway.com/web/dropin/1.46.1/js/dropin.js"
+  }
+}</script>
+
+<script type="module">import "application"</script>
+<script>
+  if(document.domain.indexOf("pololu-files.com") == -1) {
+    $.ajax({
+    url: "https://www.googletagmanager.com/gtag/js?id=G-G4ENPJ5RV1",
+    dataType: "script"
+    });
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', "G-G4ENPJ5RV1");
+  }
+</script>
+
+<link rel="stylesheet" href="https://a.pololu-files.com/assets/print-ac5d562ac93a31ac3e5c942e261bf17032bf5da61b940dea46300fe83f1e72dc.css" media="print" />
+
+<title>Pololu - DRV8874 Single Brushed DC Motor Driver Carrier</title>
+
+<meta name="description" content="This compact breakout board for TI’s DRV8874 motor driver offers a wide operating voltage range of 4.5 V to 37 V and can deliver a continuous 2.1 A to a single bidirectional brushed DC motor.  The DRV8874 also features integrated current sensing and regulation that limits the peak motor current to about 4.4 A by default, as well as built-in protection against under-voltage, over-current, and over-temperature.  The carrier board adds protection against reverse voltage." />
+<meta name="keywords" content="Pololu,robotics,robot electronics,robot kits,robot parts,ir beacon,servo controller,motor controller,robot sensors,robot chassis,robot gearboxes,robot tires, ball casters, tamiya parts,elenco kits" />
+<meta property="og:url" content="https://www.pololu.com/product/4035" />
+<meta property="og:title" content="Pololu - DRV8874 Single Brushed DC Motor Driver Carrier" />
+<meta property="og:description" content="This compact breakout board for TI’s DRV8874 motor driver offers a wide operating voltage range of 4.5 V to 37 V and can deliver a continuous 2.1 A to a single bidirectional brushed DC motor.  The DRV8874 also features integrated current sensing and regulation that limits the peak motor current to about 4.4 A by default, as well as built-in protection against under-voltage, over-current, and over-temperature.  The carrier board adds protection against reverse voltage." />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="627" />
+<meta property="og:image" content="https://a.pololu-files.com/picture/0J13656.1200x627.jpg?84e1043f45bbf203e5f697a2d35e8356" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:site" content="@Pololu" />
+<meta name="twitter:title" content="Pololu - DRV8874 Single Brushed DC Motor Driver Carrier" />
+<meta name="twitter:description" content="This compact breakout board for TI’s DRV8874 motor driver offers a wide operating voltage range of 4.5 V to 37 V and can deliver a continuous 2.1 A to a single bidirectional brushed DC motor.  The DRV8874 also features integrated current sensing and regulation that limits the peak motor current to about 4.4 A by default, as well as built-in protection against under-voltage, over-current, and over-temperature.  The carrier board adds protection against reverse voltage." />
+<meta name="twitter:image" content="https://a.pololu-files.com/picture/0J13656.1200x627.jpg?84e1043f45bbf203e5f697a2d35e8356" />
+<script class='structured_data' type='application/ld+json'>
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Electronics","item":"https://www.pololu.com/category/6/electronics"},{"@type":"ListItem","position":2,"name":"Motion Control Modules","item":"https://www.pololu.com/category/9/motion-control-modules"},{"@type":"ListItem","position":3,"name":"Brushed DC Motor Drivers","item":"https://www.pololu.com/category/11/brushed-dc-motor-drivers"}]}
+</script>
+<script class='structured_data' type='application/ld+json'>
+{"@context":"https://schema.org","@type":"Product","image":"https://a.pololu-files.com/picture/0J13656.600x480.jpg?84e1043f45bbf203e5f697a2d35e8356","name":"DRV8874 Single Brushed DC Motor Driver Carrier","description":"This compact breakout board for TI’s DRV8874 motor driver offers a wide operating voltage range of 4.5 V to 37 V and can deliver a continuous 2.1 A to a single bidirectional brushed DC motor.  The DRV8874 also features integrated current sensing and regulation that limits the peak motor current to about 4.4 A by default, as well as built-in protection against under-voltage, over-current, and over-temperature.  The carrier board adds protection against reverse voltage.","sku":4035,"brand":"Pololu","offers":{"@type":"Offer","price":"11.94","priceCurrency":"USD","URL":"https://www.pololu.com/product/4035","availability":"InStock"}}
+</script>
+
+<script src="https://a.pololu-files.com/assets/syntaxhighlight-91017fb9868118fd42306075e0164112dd3d3e16331dc462f55ad4497e7fca3d.js" defer="defer"></script>
+</head>
+
+<body class='math_ignore' onload='externalLinksNewWindow(); if(document.onLoadHandler){document.onLoadHandler();}  productInit(&#39;/product/4035&#39;);'>
+
+<div id='main'>
+<h2 id="breadcrumbs"><a href="/category/6/electronics">Electronics</a> &raquo; <a href="/category/9/motion-control-modules">Motion Control Modules</a> &raquo; <a href="/category/11/brushed-dc-motor-drivers">Brushed DC Motor Drivers</a> &raquo;</h2>
+<h1 id="page_title">DRV8874 Single Brushed DC Motor Driver Carrier</h1>
+<div data-url='/product/4035' id='contents'>
+<!-- CONTENTS_BEGIN /product/4035 -->
+<div data-javascript-not-loaded-message='&lt;!-- javascript_not_loaded_message --&gt;&lt;strong&gt;Warning:&lt;/strong&gt; Your browser failed to load our JavaScript files, which are required for checkout.  Please check that you are not blocking or disabling our scripts and &lt;a href=&quot;/contact&quot;&gt;contact us&lt;/a&gt; if you are still unable to proceed.' id='javascript_not_loaded_message' style='display:none;'></div>
+<div data-braintree-not-loaded-message='&lt;!-- braintree_not_loaded_message --&gt;&lt;p&gt;&lt;strong&gt;Warning:&lt;/strong&gt; Your browser failed to connect to our secure payment processor, Braintree Payments.  You will be unable to enter your credit card information at  the payment step of checkout unless this is fixed.&lt;/p&gt;
+&lt;p&gt;Some things to try:&lt;/p&gt;
+&lt;ul&gt;
+	&lt;li&gt;Check for network problems or things like script blockers that could be blocking &lt;a href=&quot;https://js.braintreegateway.com/web/3.58.0/js/client.min.js&quot;&gt;this file&lt;/a&gt;.&lt;/li&gt;
+	&lt;li&gt;Try completing checkout on a device on a different network, such as a phone with Wi-Fi disabled.&lt;/li&gt;
+	&lt;li&gt;Select the option to pay with PayPal and enter your credit card on their site. (You don&amp;#8217;t need a PayPal account.)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;Please &lt;a href=&quot;/contact&quot;&gt;contact us&lt;/a&gt; if you continue to have trouble with checkout!&lt;/p&gt;' id='braintree_not_loaded_message' style='display:none;'></div>
+
+<div class='product_top'><span class='product_top_pictures'>
+<div>
+<a class="noscript-fallback" href="https://a.pololu-files.com/picture/0J13656.1200.jpg?84e1043f45bbf203e5f697a2d35e8356"><img alt="" title="Click to zoom" id="main_picture_img" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J13656&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J13656.98x98.jpg?84e1043f45bbf203e5f697a2d35e8356&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J13656.600x480.jpg?84e1043f45bbf203e5f697a2d35e8356&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J13656.1200.jpg?84e1043f45bbf203e5f697a2d35e8356&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J13657&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, top view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J13657.98x98.jpg?e5126a80887ecad9605056ecfed538aa&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J13657.600x480.jpg?e5126a80887ecad9605056ecfed538aa&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J13657.1200.jpg?e5126a80887ecad9605056ecfed538aa&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J13660&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, bottom view with dimensions.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J13660.98x98.jpg?bcf4192ec33f8127b933e4c5739cd8d6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J13660.600x480.jpg?bcf4192ec33f8127b933e4c5739cd8d6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J13660.1200.jpg?bcf4192ec33f8127b933e4c5739cd8d6&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J11401&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874/DRV8876 Single Brushed DC Motor Driver Carrier with included headers.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11401.98x98.jpg?7c05006fedc55b8501bb1040449b5325&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11401.600x480.jpg?7c05006fedc55b8501bb1040449b5325&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11401.1200.jpg?7c05006fedc55b8501bb1040449b5325&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J13658&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, bottom view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J13658.98x98.jpg?6420de2f4fc3b30f50ec96e3f5175dd0&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J13658.600x480.jpg?6420de2f4fc3b30f50ec96e3f5175dd0&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J13658.1200.jpg?6420de2f4fc3b30f50ec96e3f5175dd0&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J13659&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, bottom view.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J13659.98x98.jpg?be98ac2487b21bc461678f184a3131f6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J13659.600x480.jpg?be98ac2487b21bc461678f184a3131f6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J13659.1200.jpg?be98ac2487b21bc461678f184a3131f6&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J11402&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874/DRV8876 Single Brushed DC Motor Driver Carrier plugged into a breadboard.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11402.98x98.jpg?ae59ed6771d3c313a0bebe679329e74d&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11402.600x480.jpg?ae59ed6771d3c313a0bebe679329e74d&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11402.1200.jpg?ae59ed6771d3c313a0bebe679329e74d&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J11426&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11426.98x98.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11426.600x480.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;longest_side&quot;:899},{&quot;id&quot;:&quot;0J11428&quot;,&quot;caption&quot;:&quot;\u003cp\u003eMinimal wiring diagram for connecting a microcontroller to a DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier in PHASE/ENABLE control mode.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11428.98x98.jpg?e8af6f7a86263f8b530d82ef6ede5fdb&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11428.600x480.jpg?e8af6f7a86263f8b530d82ef6ede5fdb&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11428.1200.jpg?e8af6f7a86263f8b530d82ef6ede5fdb&quot;,&quot;longest_side&quot;:1199},{&quot;id&quot;:&quot;0J11429&quot;,&quot;caption&quot;:&quot;\u003cp\u003eMinimal wiring diagram for connecting a microcontroller to a DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier in PWM (IN/IN) control mode.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11429.98x98.jpg?bb130d3626f41215700ac2f1cf071ee8&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11429.600x480.jpg?bb130d3626f41215700ac2f1cf071ee8&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11429.1200.jpg?bb130d3626f41215700ac2f1cf071ee8&quot;,&quot;longest_side&quot;:1199},{&quot;id&quot;:&quot;0J11582&quot;,&quot;caption&quot;:&quot;\u003cp\u003eSchematic diagram for the DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11582.98x98.jpg?1b552cd0ef642ed024e32767a701186c&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11582.600x480.jpg?1b552cd0ef642ed024e32767a701186c&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11582.1200.png?1b552cd0ef642ed024e32767a701186c&quot;,&quot;longest_side&quot;:1200},{&quot;id&quot;:&quot;0J11403&quot;,&quot;caption&quot;:&quot;\u003cp\u003eStandard packaging for the DRV8874 Single Brushed DC Motor Driver Carrier.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11403.98x98.jpg?f8f4c3b86f6151f9cab0f96ce232e6d6&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11403.600x480.jpg?f8f4c3b86f6151f9cab0f96ce232e6d6&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11403.1200.jpg?f8f4c3b86f6151f9cab0f96ce232e6d6&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J13656" data-picture-longest-side="1200" data-gallery-id="main-pictures" src="https://a.pololu-files.com/picture/0J13656.600x480.jpg?84e1043f45bbf203e5f697a2d35e8356" /></a>
+<div id='related_pictures_gallery'></div>
+</div>
+
+</span><span class='order_form_section'>
+<div class='order_form_with_price_notification'>
+<form action='/cart/add' data-product-id='4035' data-product-ui='short_order_form' enctype='multipart/form-data' method='post'>
+<fieldset class='hidden'>
+<input type="hidden" name="session_id" value="5914d1d4241999144c88a89c5b43284c" />
+<input name='product[id]' type='hidden' value='4035'>
+</fieldset>
+<div>
+<div>
+<span data-product-ui='short_order_form_on_sale' style='display: none'></span>
+<span class='message_positive' data-product-ui='short_order_form_new' style='display: none'>
+<!-- product_recently_added_to_website -->New!
+</span>
+</div>
+<table class='part_number_and_stock text_left'>
+<tr>
+<td class='part_number' style='white-space: nowrap'>
+<span class='label'>Pololu item #:</span>
+<span class='value'>4035</span>
+</td>
+<td class="td_right" data-product-ui="order_form_stock"><span></span></td>
+</tr>
+<tr>
+<td style='white-space: nowrap'>
+<span class='label'>Brand:</span>
+<span class='value'><a href="/brands/pololu">Pololu</a></span>
+</td>
+<td class='td_right'>
+<a data-lightbox-link="true" data-lightbox-height="25rem" data-lightbox-width="34rem" href="/product/4035/supply-outlook">supply outlook</a>
+</td>
+</tr>
+<tr>
+<td colspan='2'>
+<div class='stock-notification-display-div'>
+<div class='stock-notification-label-and-button-div' data-available-stock='435' data-product-id='0J4035'>
+<span class='label'>
+</span>
+<button class='enable-stock-notification-button btn-small btn-link' data-logged-in='false' type='button'>
+Get stock notification
+</button>
+<a class="fa fa-question-circle" data-lightbox-link="true" data-lightbox-height="21rem" data-lightbox-width="27rem" href="/ordering/stock-notifications"></a>
+</div>
+</div>
+
+<tr>
+<td colspan='2'>
+<div class='stock-notification-form-div' style='display: none;'>
+<hr>
+<div class='spaced-row'>
+<div>
+<label>Notify me when stock is at least</label>
+<input class='stock_quantity' name='wishlist_product[notify_stock_quantity]' size='2' type='text'>
+</div>
+<button class='disable-stock-notification-button btn-small btn-link' style='display: none; margin-left: 8px;' type='button'>Cancel</button>
+</div>
+<div>
+<label>Optional: desired quantity</label>
+<input class='desired_quantity' name='wishlist_product[quantity_desired]' size='2' type='text'>
+</div>
+<div class='spaced-row'>
+<div>
+<button class='remove-stock-notification-button btn-small btn-red' type='button'>Remove</button>
+</div>
+<button class='save-stock-notification-button btn-small btn-green' type='button'>Save</button>
+</div>
+<hr>
+</div>
+
+</td>
+</tr>
+
+</td>
+</tr>
+<tr>
+<td colspan='2'>
+<span class='label'>Status:</span>
+<span class='value'>Active and Preferred&nbsp;<a class="fa fa-question-circle" data-lightbox-link="true" data-lightbox-height="21rem" data-lightbox-width="27rem" href="/product-status-overview"></a></span>
+</td>
+</tr>
+<tr>
+<td>
+<a title="RoHS 3 compliant" data-lightbox-link="true" data-lightbox-height="17rem" data-lightbox-width="25rem" href="/compliance/rohs3-compliant"><img style="width: 76px; height: 16px; min-width: 76px;" alt="RoHS 3 compliant" src="https://a.pololu-files.com/assets/rohs3_compliant_yes-cde9d1a22538fcb174660dfa52f6fb93f93fcdfcf99e282ad9cf792ffa8f3124.png" /></a>
+</td>
+<td class='td_right'></td>
+</tr>
+<tr class='free_shipping_info' style='display: none'>
+<td colspan='2'>
+<a class="shipping_info_popup_link " title="Free add-on shipping in USA" data-lightbox-link="true" data-lightbox-height="17rem" data-lightbox-width="25rem" href="/ordering/free-add-on-shipping-usa"><img style="width: 16px; height: 16px; min-width: 16px;" alt="" src="https://a.pololu-files.com/assets/free_add_on_shipping_usa-6090726d172668d9cb8985f6e646312e37d8bde4dafc6dddbdc77aff8069a03a.png" /></a>&nbsp;Free add-on shipping in USA&nbsp;<a class="shipping_info_popup_link " title="Free add-on shipping in USA" data-lightbox-link="true" data-lightbox-height="17rem" data-lightbox-width="25rem" href="/ordering/free-add-on-shipping-usa"><span class="fa fa-question-circle" /></a>
+</td>
+</tr>
+
+<tr class='free_shipping_info' style='display: none'>
+<td colspan='2'>
+<a class="shipping_info_popup_link " title="This item could qualify for free shipping" data-lightbox-link="true" data-lightbox-height="17rem" data-lightbox-width="25rem" href="/ordering/potential-free-shipping-usa"><img style="width: 16px; height: 11px; min-width: 16px;" alt="This item could qualify for free shipping" src="https://a.pololu-files.com/assets/free_shipping_usa_gray-7c9ae1b4621ead73c8493cff1b11345529bb7604d4584577749f53b7c7a0628f.png" /></a>&nbsp;Free shipping in USA over $75&nbsp;<a class="shipping_info_popup_link " title="This item could qualify for free shipping" data-lightbox-link="true" data-lightbox-height="17rem" data-lightbox-width="25rem" href="/ordering/potential-free-shipping-usa"><span class="fa fa-question-circle" /></a>
+</td>
+</tr>
+
+</table>
+
+
+</div>
+<hr>
+<table class='pricing'>
+<tr>
+<th>
+Price break
+</th>
+<th>
+Unit price (US$)
+</th>
+</tr>
+<tr>
+<td>
+1
+</td>
+<td class=''>
+11.94
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td class=''>
+10.98
+</td>
+</tr>
+<tr>
+<td>
+25
+</td>
+<td class=''>
+10.11
+</td>
+</tr>
+<tr>
+<td>
+100
+</td>
+<td class=''>
+9.30
+</td>
+</tr>
+</table>
+<hr>
+
+<table class='add_to_cart'>
+<tr>
+<td class='add_to_cart'>
+<label for='product_quantity'>Quantity:</label>
+<input id='product_quantity' name='product[quantity]' size='2' type='text' value='1'>
+<br>
+<span class='allow_backorders'><!-- allow_backorders --><a href="/ordering#backorders">backorders</a> allowed</span>
+</td>
+<td class='td_right'>
+<div>
+<button alt="Add to cart" name="submit" value="add_to_cart" title="Adds DRV8874 Single Brushed DC Motor Driver Carrier to your cart." data-add-to-cart="true" data-freeze-cart="false" class="btn-medium btn-green">Add to cart</button><br/>
+<button alt="Add to list" name="submit" value="add_to_list" title="Adds DRV8874 Single Brushed DC Motor Driver Carrier to your list." class="btn-small btn-link">Add to list</button>
+</div>
+</td>
+
+</tr>
+</table>
+</form>
+<div>
+<div class='price-notification-container'>
+<div class='price-notification-display-div' style='display: flex; align-items: center;
+margin-top: 0.3em; margin-bottom: 0.3em;'>
+<span class='label price-notification-label'>
+</span>
+<span class='right-span'>
+<button class='enable-price-notification-button btn-small btn-link' data-logged-in='false' type='button'>
+Get price notification
+</button>
+<a class="fa fa-question-circle" data-lightbox-link="true" data-lightbox-height="21rem" data-lightbox-width="27rem" href="/ordering/price-change-notifications"></a>
+</span>
+</div>
+<div class='price-notification-form-div' style='display: none;'>
+<form action='https://www.pololu.com/wishlist_product/set_price_notification' enctype='multipart/form-data' method='post' style='width: 100%'>
+<input type="hidden" name="wishlist_product[id]" id="wishlist_product_id" autocomplete="off" />
+<input type="hidden" name="product_id" id="product_id" value="0J4035" autocomplete="off" />
+<input type="hidden" name="session_id" value="5914d1d4241999144c88a89c5b43284c" />
+<hr>
+<div class='spaced-row'>
+<label>Notify me</label>
+<button class='disable-price-notification-button btn-small btn-link' type='button'>Cancel</button>
+</div>
+<div class='align-center indent-radio'>
+<input checked class='notify-any-price-change' id='notify-any-price-change' name='wishlist_product[price_notification]' type='radio' value='notify-any-price-change'>
+<label for='notify-any-price-change'>&nbspon any price change</label>
+</div>
+<div class='align-center indent-radio'>
+<input class='notify-any-price-drop' id='notify-any-price-drop' name='wishlist_product[price_notification]' type='radio' value='notify-any-price-drop'>
+<label for='notify-any-price-drop'>&nbspon any price drop</label>
+</div>
+<div class='align-center indent-radio'>
+<input class='notify-at-target-price' id='notify-at-target-price' name='wishlist_product[price_notification]' type='radio' value='notify-at-target-price'>
+<label for='notify-at-target-price'>&nbspat or below $</label>
+<input class='target-price' name='wishlist_product[target_price]' placeholder='price' size='3' type='text' value=''>
+<label for='notify-at-target-price'>&nbspat qty&nbsp</label>
+<input class='quantity' name='wishlist_product[target_quantity]' placeholder='qty' size='2' type='text' value=''>
+</div>
+<div class='spaced-row'>
+<div>
+</div>
+<button class='save-price-notification-button btn-small btn-green' type='submit'>Save</button>
+</div>
+</form>
+</div>
+
+</div>
+</div>
+</div>
+<script type='module'>
+import {PriceNotification} from 'price_notification'
+new PriceNotification();
+import {StockNotification} from 'stock_notification'
+new StockNotification();
+</script>
+
+</span>
+<div id='short_description'>
+<p>This compact breakout board for TI&#8217;s DRV8874 motor driver offers a wide operating voltage range of 4.5&nbsp;V to 37&nbsp;V and can deliver a continuous 2.1&nbsp;A to a single bidirectional brushed DC motor.  The DRV8874 also features integrated current sensing and regulation that limits the peak motor current to about 4.4&nbsp;A by default, as well as built-in protection against under-voltage, over-current, and over-temperature.  The carrier board adds protection against reverse voltage.</p>
+
+</div>
+<p class='compare_link'>
+<span class="compare"><a href="/search/compare/11"><img alt="" src="https://a.pololu-files.com/assets/compare-cd658e4a1effbb8bf041401c86b9bef3949f6946b740d13b04703d381ec5594b.png" /></a><a title="Compare all products in Brushed DC Motor Drivers" href="/search/compare/11">Compare all products in Brushed DC Motor Drivers</a></span>.
+</p></div>
+
+<a name="tabs"></a><table class="tabs"><tr><td>&nbsp;</td><th class="selected "><span id="name">Description</span></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/4035/specs&#39;);" href="/product/4035/specs"><span id="name">Specs</span> <span id="count">(16)</span></a></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/4035/pictures&#39;);" href="/product/4035/pictures"><span id="name">Pictures</span> <span id="count">(12)</span></a></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/4035/resources&#39;);" href="/product/4035/resources"><span id="name">Resources</span> <span id="count">(9)</span></a></th><td>&nbsp;</td><th class="empty"><span id="name">FAQs</span> <span id="count">(0)</span></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/4035/blog&#39;);" href="/product/4035/blog"><span id="name">On the blog</span> <span id="count">(1)</span></a></th><td>&nbsp;</td><th class=""><a onclick="saveScrollPosition(&#39;/product/4035/distributors&#39;);" href="/product/4035/distributors"><span id="name">Distributors</span> <span id="count">(84)</span></a></th><td class="last">&nbsp;</td></tr></table><div class="tab_page"><h2>Overview</h2>
+<p>This product is a carrier board for Texas Instruments&#8217; DRV887x family of motor drivers; we therefore recommend careful reading of the corresponding driver&#8217;s datasheet before using this product.  Three pin-compatible versions are available based on these TI motor drivers that differ in the amount of current they can deliver while supporting the same 4.5&nbsp;V to 37&nbsp;V operating voltage ranges and control interfaces.  We also have pin-compatible versions of these drivers based on the Toshiba&#8217;s TB67H453FNG/FTG, which is an alternative to the DRV8876 that offers the same functionality with slightly lower on resistance and a higher maximum operating voltage.  The following table compares these five pin-compatible versions along with the similar DRV8256 motor drivers:</p>
+<style type="text/css">
+table.active_controller_comparison td.spacer {border: none; background: white;}
+table.active_controller_comparison td.white {background: white};
+</style>
+<div style="text-align: center;">
+<div style="display: inline-block; max-width: 100%; overflow: auto; margin-bottom: 1em;">
+<table style="min-width: 600px;" class="active_controller_comparison">
+	<tr>
+		<th style="text-align:center;background: #E6D3FF;" colspan="7">Comparison of the Toshiba TB67H453FNG/FTG and TI DRV8874, DRV8876, and DRV8256 motor driver carriers</th>
+	</tr>
+	<tr>
+		<td class="spacer" colspan="7"></td>
+	</tr>
+	<tr>
+		<td> </td>
+		<th style="vertical-align:bottom;text-align:center;vertical-align:top;"><a href="/product/4037"><img src="https://a.pololu-files.com/picture/0J11404.80.jpg?cf4b661c53f549fefc441e259638d95c" alt="" /></a><br/><a href="/product/4037">DRV8876<br>&lpar;QFN&rpar;</a></th>
+		<th style="vertical-align:bottom;text-align:center;vertical-align:top;"><a href="/product/4972"><img src="https://a.pololu-files.com/picture/0J13102.80.jpg?7eeb6de7628360732ebdb335825144ca" alt="" /></a><br/><a href="/product/4972">TB67H453FTG<br>&lpar;QFN&rpar;</a></th>
+		<th style="vertical-align:bottom;text-align:center;vertical-align:top;"><a href="/product/4036"><img src="https://a.pololu-files.com/picture/0J11569.80.jpg?ed0d5b254ff9e9f2974f12822e839aca" alt="" /></a><br/><a href="/product/4036">DRV8876</a></th>
+		<th style="vertical-align:bottom;text-align:center;vertical-align:top;"><a href="/product/4971"><img src="https://a.pololu-files.com/picture/0J13146.80.jpg?cfd6508fc5c6ad3ebd61fd1f609ab1de" alt="" /></a><br/><a href="/product/4971">TB67H453FNG</a></th>
+		<th style="vertical-align:bottom;text-align:center;vertical-align:top;"><a href="/product/4035"><img src="https://a.pololu-files.com/picture/0J11398.80.jpg?1ff098da0f9070dac385b731f441278e" alt="" /></a><br/><a href="/product/4035">DRV8874</a></th>
+		<th style="vertical-align:bottom;text-align:center;vertical-align:top;"><a href="/product/4038"><img src="https://a.pololu-files.com/picture/0J11303.80.jpg?260342e93c318aca14f3c1a6258bbe4d" alt="" /></a><br/><a href="/product/4038">DRV8256E</a><br/><a href="/product/4039">DRV8256P</a></th>
+	</tr>
+	<tr>
+		<th>Motor channels:</th>
+		<td colspan="6">one</td>
+	</tr>
+	<tr>
+		<th>Min. operating voltage:</th>
+		<td colspan="6">4.5&nbsp;V</td>
+	</tr>
+	<tr>
+		<th>Max. operating voltage:</th>
+		<td>37&nbsp;V</td>
+		<td>44&nbsp;V</td>
+		<td>37&nbsp;V</td>
+		<td>44&nbsp;V</td>
+		<td>37&nbsp;V</td>
+		<td>48&nbsp;V</td>
+	</tr>
+	<tr>
+		<th>Max. continuous current<sup><strong>(1)</strong></sup>:</th>
+		<td colspan="2">1.1&nbsp;A</td>
+		<td colspan="2">1.3&nbsp;A</td>
+		<td>2.1&nbsp;A</td>
+		<td>1.9&nbsp;A</td>
+	</tr>
+	<tr>
+		<th>Peak current:</th>
+		<td colspan="4">2&nbsp;A<sup><strong>(2)</strong></sup></td>
+		<td>4.4&nbsp;A<sup><strong>(2)</strong></sup></td>
+		<td>6.4&nbsp;A</td>
+	</tr>
+	<tr>
+		<th>Current sense feedback?</th>
+		<td colspan="4">2.5&nbsp;V/A</td>
+		<td>1.1&nbsp;V/A</td>
+		<td>none</td>
+	</tr>
+	<tr>
+		<th>Active current limiting:</th>
+		<td colspan="6">adjustable</td>
+	</tr>
+	<tr>
+		<th>Size:</th>
+		<td colspan="5">0.6″&nbsp;× 0.7″</td>
+		<td>0.6″&nbsp;× 0.6″</td>
+	</tr>
+	<tr class="price">
+		<th>1-piece price:</th>
+		<td><span class="price">$7.14</span></td>
+		<td><span class="price">$4.49</span></td>
+		<td><span class="price">$8.15</span></td>
+		<td><span class="price">$4.95</span></td>
+		<td><span class="price">$11.94</span></td>
+		<td><span class="price">$14.31</span>&nbsp;(E)<br/><span class="price">$14.31</span>&nbsp;(P)</td>
+	</tr>
+	<tr>
+		<td class="spacer" colspan="7"></td>
+	</tr>
+	<tr>
+		<td style="text-align: left;" class="spacer" colspan="7"><strong>Note 1:</strong> On Pololu carrier board, at room temperature and without additional cooling.</td>
+	</tr>
+	<tr>
+		<td style="text-align: left;" class="spacer" colspan="7"><strong>Note 2:</strong> Default current limit; see product descriptions for details.</td>
+	</tr>
+</table>
+</div>
+</div>
+<h2>
+Details for item #4035
+</h2>
+<p>This carrier for TI&#8217;s DRV8874PWP motor driver can supply continuous currents up to approximately 2.1&nbsp;A and has a current limit set to 4.4&nbsp;A by default (with 5&nbsp;V on <span class="overline">SLEEP</span>).  Since this board is a carrier for the DRV8874, we recommend careful reading of the <a href="https://www.ti.com/lit/ds/symlink/drv8874.pdf">DRV8874 datasheet</a>. The board ships populated with all of its SMD components, including the DRV8874.</p>
+<table class="picture_with_caption center"><tr><td style="max-width: 500px"><a href="https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11426&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11426.98x98.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11426.600x480.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;longest_side&quot;:899}]" data-picture-id="0J11426" data-picture-longest_side="899" src="https://a.pololu-files.com/picture/0J11426.500.jpg?f264d6316d86a9c4301e4c001f4cec81" /></a></td><p></tr><tr><th style="max-width: 500px"><p>DRV8874 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.</p></th></tr></table></p>
+<table class="picture_with_caption right"><tr><td style="max-width: 250px"><a href="https://a.pololu-files.com/picture/0J11400.1200.jpg?fd73e56200c1db60d8b08ab4d93f6872" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11400&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874/DRV8876 Single Brushed DC Motor Driver Carrier (md41a), bottom view with dimensions.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11400.98x98.jpg?fd73e56200c1db60d8b08ab4d93f6872&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11400.600x480.jpg?fd73e56200c1db60d8b08ab4d93f6872&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11400.1200.jpg?fd73e56200c1db60d8b08ab4d93f6872&quot;,&quot;longest_side&quot;:1199}]" data-picture-id="0J11400" data-picture-longest_side="1199" src="https://a.pololu-files.com/picture/0J11400.250.jpg?fd73e56200c1db60d8b08ab4d93f6872" /></a></td><p></tr><tr><th style="max-width: 250px"><p>DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier (md41a), bottom view with dimensions.</p></th></tr></table></p>
+<h3>Features</h3>
+<ul>
+	<li>Drives a single bidirectional brushed DC motor or two unidirectional brushed DC motors</li>
+	<li>Motor supply voltage: 4.5&nbsp;V to 37&nbsp;V</li>
+	<li>Output current:
+	<ul>
+		<li><a href="/product/4037">DRV8876 &lpar;QFN&rpar;</a>: 1.1&nbsp;A continuous (2&nbsp;A default current limit)</li>
+		<li><a href="/product/4036">DRV8876</a>: 1.3&nbsp;A continuous (2&nbsp;A default current limit)</li>
+		<li><a href="/product/4035">DRV8874</a>: 2.1&nbsp;A continuous (3.5&nbsp;A default current limit)</li>
+	</ul></li>
+	<li>Supports 1.8&nbsp;V to 5&nbsp;V logic voltage (5.5&nbsp;V max)</li>
+	<li>Integrated current sensing and adjustable active current regulation</li>
+	<li>Two current regulation mode options: cycle-by-cycle or fixed off time</li>
+	<li>Three input control modes:
+	<ul>
+		<li>Phase/enable (PH/EH)</li>
+		<li>PWM (IN/IN)</li>
+		<li>Independent half-bridge control</li>
+	</ul></li>
+	<li>Under-voltage lockout and protection against over-current and over-temperature</li>
+	<li>Carrier board adds reverse-voltage protection</li>
+	<li>Compact size (0.6″×0.7″)</li>
+</ul>
+<h2>Using the motor driver</h2>
+<table class="picture_with_caption center wide"><tr><td style="max-width: 600px"><a href="https://a.pololu-files.com/picture/0J11428.1200.jpg?e8af6f7a86263f8b530d82ef6ede5fdb" class="noscript-fallback"><img alt="" class="wide zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11428&quot;,&quot;caption&quot;:&quot;\u003cp\u003eMinimal wiring diagram for connecting a microcontroller to a DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier in PHASE/ENABLE control mode.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11428.98x98.jpg?e8af6f7a86263f8b530d82ef6ede5fdb&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11428.600x480.jpg?e8af6f7a86263f8b530d82ef6ede5fdb&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11428.1200.jpg?e8af6f7a86263f8b530d82ef6ede5fdb&quot;,&quot;longest_side&quot;:1199}]" data-picture-id="0J11428" data-picture-longest_side="1199" src="https://a.pololu-files.com/picture/0J11428.600.jpg?e8af6f7a86263f8b530d82ef6ede5fdb" /></a></td><p></tr><tr><th style="max-width: 600px"><p>Minimal wiring diagram for connecting a microcontroller to a DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier in PHASE/ENABLE control mode.</p></th></tr></table></p>
+<p>Motor and motor power connections are made on one side of the board and logic power and control connections are made on the other.  The driver requires a motor voltage between 4.5&nbsp;V and 37&nbsp;V to be supplied to the VIN or VM pin.  The driver is in sleep mode by default, and a logic voltage between 1.8&nbsp;V and 5.5&nbsp;V must be supplied to the <span class="overline">SLEEP</span> pin; to take it out of sleep mode.  This logic voltage can typically be shared with the controlling device, or it can be supplied by an output from the controlling device, which allows for dynamic control of the sleep mode.  The VIN pin is the reverse-protected motor supply input and is the recommended point for connecting motor power.  VM is an access point for motor supply power after the reverse voltage protection circuit.</p>
+<p>The DRV8874/DRV8876 features three possible control modes: phase/enable (PH/EN), PWM (IN/IN), and independent half-bridge.  The PMODE pin determines the control interface, and the state is latched when the driver is enabled through the <span class="overline">SLEEP</span> pin.</p>
+<h3>Phase/enable (PH/EN) mode</h3>
+<p>Setting the PMODE pin low prior to enabling the driver, as shown in the diagram above, sets the driver to phase/enable control mode, where the PH pin determines the motor direction and the EN pin can be supplied with a PWM signal to control the motor speed (this is typically referred to as sign-magnitude operation).  This mode is generally easier to use as it only requires one PWM signal, but it only allows for drive/brake operation.  (Drive/brake operation usually provides a more linear relationship between PWM duty cycle and motor speed than drive/coast operation, and we generally recommend using drive/brake operation when possible.)</p>
+<table class="reference center">
+	<tr>
+		<th style="text-align:center;" colspan="5">Simplified drive/brake operation with PMODE=0 (PHASE/ENABLE)</th>
+	</tr>
+	<tr>
+		<th>EN</th>
+		<th>PH</th>
+		<th>OUT1</th>
+		<th>OUT2</th>
+		<th>operating mode</th>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>X</td>
+		<td>L</td>
+		<td>L</td>
+		<td>brake low (outputs shorted to ground)</td>
+	</tr>
+	<tr>
+		<td>PWM</td>
+		<td>1</td>
+		<td>PWM (H/L)</td>
+		<td>L</td>
+		<td>forward/brake at speed <em>PWM %</em></td>
+	</tr>
+	<tr>
+		<td>PWM</td>
+		<td>0</td>
+		<td>L</td>
+		<td>PWM (H/L)</td>
+		<td>reverse/brake at speed <em>PWM %</em></td>
+	</tr>
+</table>
+<p>This mode can also be used for locked-antiphase operation, where a sufficiently high-frequency (up to 100&nbsp;kHz) PWM is applied to the phase (PH) pin and the enable (EN) pin is tied high.  In locked-antiphase operation, the PWM duty cycle controls speed and direction, going from full-speed in one direction at 0% duty cycle to full speed in the other direction at 100% duty cycle.  A duty cycle of 50% will stop the motor.  The appropriate PWM frequency will generally depend on the inductance of the motor.</p>
+<h3>Advanced usage with PWM (IN/IN) mode</h3>
+<table class="picture_with_caption center wide"><tr><td style="max-width: 600px"><a href="https://a.pololu-files.com/picture/0J11429.1200.jpg?bb130d3626f41215700ac2f1cf071ee8" class="noscript-fallback"><img alt="" class="wide zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11429&quot;,&quot;caption&quot;:&quot;\u003cp\u003eMinimal wiring diagram for connecting a microcontroller to a DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier in PWM (IN/IN) control mode.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11429.98x98.jpg?bb130d3626f41215700ac2f1cf071ee8&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11429.600x480.jpg?bb130d3626f41215700ac2f1cf071ee8&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11429.1200.jpg?bb130d3626f41215700ac2f1cf071ee8&quot;,&quot;longest_side&quot;:1199}]" data-picture-id="0J11429" data-picture-longest_side="1199" src="https://a.pololu-files.com/picture/0J11429.600.jpg?bb130d3626f41215700ac2f1cf071ee8" /></a></td><p></tr><tr><th style="max-width: 600px"><p>Minimal wiring diagram for connecting a microcontroller to a DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier in PWM (IN/IN) control mode.</p></th></tr></table></p>
+<p>When the PMODE pin is set high prior to enabling the driver, the driver is set to PWM (IN/IN) control mode, which allows for more advanced control options, including allowing the H-bridge to enter a high-impedance (coast) state without sleep.  The following truth table shows how to achieve drive/coast (slow decay) and drive/brake (fast decay) operation using the IN/IN control interface:</p>
+<table class="reference center">
+	<tr>
+		<th style="text-align:center;" colspan="5">PWM control mode with PMODE=1 (IN/IN)</th>
+	</tr>
+	<tr>
+		<th>IN1</th>
+		<th>IN2</th>
+		<th>OUT1</th>
+		<th>OUT2</th>
+		<th>operating mode</th>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>0</td>
+		<td>Z</td>
+		<td>Z</td>
+		<td>coast (outputs off)</td>
+	</tr>
+	<tr>
+		<td>PWM</td>
+		<td>0</td>
+		<td>PWM (H/Z)</td>
+		<td>PWM (L/Z)</td>
+		<td>forward/coast at speed <em>PWM %</em></td>
+	</tr>
+	<tr>
+		<td>0</td>
+		<td>PWM</td>
+		<td>PWM (L/Z)</td>
+		<td>PWM (H/Z)</td>
+		<td>reverse/coast at speed <em>PWM %</em></td>
+	</tr>
+	<tr>
+		<td>PWM</td>
+		<td>1</td>
+		<td>L</td>
+		<td>inverted<br>PWM (L/H)</td>
+		<td>reverse/brake at speed <em>100%</em> − <em>PWM %</em></td>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>PWM</td>
+		<td>inverted<br>PWM (L/H)</td>
+		<td>L</td>
+		<td>forward/brake at speed <em>100%</em> − <em>PWM %</em></td>
+	</tr>
+	<tr>
+		<td>1</td>
+		<td>1</td>
+		<td>L</td>
+		<td>L</td>
+		<td>brake low (outputs shorted to ground)</td>
+	</tr>
+</table>
+<h3>Advanced usage with independent half-bridge mode</h3>
+<p>When the PMODE pin is left high-impedance (i.e. floating or disconnected) when the driver is enabled, the driver is set to independent half-bridge control mode.  See the DRV8874/DRV8876 datasheet for more information about this control mode.</p>
+<h3>Pinout</h3>
+<table class="side_by_side_pics">
+	<tr>
+		<td><table class="picture_with_caption center"><tr><td style="max-width: 200px"><a href="https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11426&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11426.98x98.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11426.600x480.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11426.1200.jpg?f264d6316d86a9c4301e4c001f4cec81&quot;,&quot;longest_side&quot;:899}]" data-picture-id="0J11426" data-picture-longest_side="899" src="https://a.pololu-files.com/picture/0J11426.200.jpg?f264d6316d86a9c4301e4c001f4cec81" /></a></td></tr><tr><th style="max-width: 200px"><p>DRV8874 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.</p></th></tr></table></td>
+		<td><table class="picture_with_caption center"><tr><td style="max-width: 200px"><a href="https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11574&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8876 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11574.98x98.jpg?4590eb11b6cf255a83c6087d53c0aaf7&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11574.600x480.jpg?4590eb11b6cf255a83c6087d53c0aaf7&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11574.1200.jpg?4590eb11b6cf255a83c6087d53c0aaf7&quot;,&quot;longest_side&quot;:899}]" data-picture-id="0J11574" data-picture-longest_side="899" src="https://a.pololu-files.com/picture/0J11574.200.jpg?4590eb11b6cf255a83c6087d53c0aaf7" /></a></td></tr><tr><th style="max-width: 200px"><p>DRV8876 Single Brushed DC Motor Driver Carrier, top view with labeled pinout.</p></th></tr></table></td>
+		<td><table class="picture_with_caption center"><tr><td style="max-width: 200px"><a href="https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11427&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8876 (QFN) Single Brushed DC Motor Driver Carrier, top view with labeled pinout.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11427.98x98.jpg?0c712d4ae68e17cdfc7ca559f20c49cb&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11427.600x480.jpg?0c712d4ae68e17cdfc7ca559f20c49cb&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11427.1200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb&quot;,&quot;longest_side&quot;:900}]" data-picture-id="0J11427" data-picture-longest_side="900" src="https://a.pololu-files.com/picture/0J11427.200.jpg?0c712d4ae68e17cdfc7ca559f20c49cb" /></a></td></tr><tr><th style="max-width: 200px"><p>DRV8876 (QFN) Single Brushed DC Motor Driver Carrier, top view with labeled pinout.</p></th></tr></table></td>
+	</tr>
+</table>
+<table class="specifications center">
+	<tr>
+		<th style="vertical-align:top;text-align:center;">PIN</th>
+		<th style="vertical-align:top;">Default&nbsp;State</th>
+		<th>Description</th>
+	</tr>
+	<tr>
+		<td>VIN</td>
+		<td> </td>
+		<td style="text-align:left;">4.5&nbsp;V to 37&nbsp;V board power supply input.</td>
+	</tr>
+	<tr>
+		<td>GND</td>
+		<td></td>
+		<td style="text-align:left;">Ground connection points for the motor and logic supplies.</td>
+	</tr>
+	<tr>
+		<td>VM</td>
+		<td></td>
+		<td style="text-align:left;">This pin gives access to the motor power supply after the reverse-voltage protection MOSFET (see the board schematic below).  It can be used to supply reverse-protected power to other components in the system.</td>
+	</tr>
+	<tr>
+		<td>OUT1</td>
+		<td></td>
+		<td style="text-align:left;">Motor output 1.</td>
+	</tr>
+	<tr>
+		<td>OUT2</td>
+		<td></td>
+		<td style="text-align:left;">Motor output 2.</td>
+	</tr>
+	<tr>
+		<td>EN/IN1</td>
+		<td>LOW</td>
+		<td style="text-align:left;">Motor control input 1 (functions as an enable pin in PHASE/ENABLE mode).</td>
+	</tr>
+	<tr>
+		<td>PH/IN2</td>
+		<td>LOW</td>
+		<td style="text-align:left;">Motor control input 2 (functions as a direction pin in PHASE/ENABLE mode).</td>
+	</tr>
+	<tr>
+		<td>PMODE</td>
+		<td>FLOATING</td>
+		<td style="text-align:left;">Control interface select pin.  The state of this pin is latched when the driver is enabled through the <span class="overline">SLEEP</span> pin.  Setting this pin low prior to enabling sets the driver to phase/enable (PH/EN) control mode.  Setting this pin high prior to enabling sets the driver to PWM (IN/IN) control mode.  Leaving this pin floating or disconnected on enable sets the driver to independent half-bridge control mode.</td>
+	</tr>
+	<tr>
+		<td><span class="overline">SLEEP</span></td>
+		<td>LOW</td>
+		<td style="text-align:left;">Sleep input that puts the driver into a low-power sleep mode when low.  The driver outputs are high-impedance (coast) in sleep mode.</td>
+	</tr>
+	<tr>
+		<td>VREF</td>
+		<td></td>
+		<td style="text-align:left;">Current limiting threshold reference voltage (see below). </td>
+	</tr>
+	<tr>
+		<td>IMODE</td>
+		<td>PULLED LOW</td>
+		<td style="text-align:left;">Four-state input for current regulation and overcurrent protection mode (see below).  This carrier pulls down IMODE to GND through a 20&nbsp;kΩ resistor setting the current chopping mode to cycle-by-cycle, the over-current response to automatic retry, and <span class="overline">FAULT</span> response to current chopping and over-current.</td>
+	</tr>
+	<tr>
+		<td><span class="overline">FAULT</span></td>
+		<td>FLOATING</td>
+		<td style="text-align:left;">Open-drain, active-low fault output.  This pin goes low during an over-current, over-temperature, or under-voltage condition.  An external pull-up resistor is required to use this pin.</td>
+	</tr>
+	<tr>
+		<td>CS</td>
+		<td></td>
+		<td style="text-align:left;">Current sense output.  This pin provides an analog current-sense feedback voltage of approximately 1.1&nbsp;V/A (DRV8874) or 2.5&nbsp;V/A (DRV8876) by default (see below).</td>
+	</tr>
+</table>
+<h3>Current limiting</h3>
+<p>The DRV8874/DRV8876 can be configured to actively limit the current through the motors by using a fixed off-time PWM current regulation (current chopping) or a cycle-by-cycle PWM current chopping scheme.  The current chopping scheme and over-current  response is selectable through the IMODE quad-level input.  This carrier pulls down IMODE to GND through a 20&nbsp;kΩ resistor, setting the current chopping mode to cycle-by-cycle.  The current limit is determined by the voltage on the VREF pin, which this carrier board pulls up to <span class="overline">SLEEP</span> through a 10&nbsp;kΩ resistor, and the resistor on the CS pin, which this carrier board pulls down to GND through a 2.49&nbsp;kΩ resistor.  When <span class="overline">SLEEP</span> is connected to 5&nbsp;V, the current limit is set to approximately 4.4&nbsp;A on the DRV8874 carrier or 2&nbsp;A on the DRV8876 carriers; a lower logic voltage on <span class="overline">SLEEP</span> decreases the current limit proportionally.  The current limit can be lowered by connecting an additional resistor between VREF and GND or by connecting an external reference voltage directly to VREF; the current limit can be increased by connecting an additional resistor between CS and GND.  Current limiting can be disabled by connecting CS directly to GND, although the driver&#8217;s overcurrent protection will still limit the current to about 6&nbsp;A on the DRV8874 or 3.5&nbsp;A on the DRV8876.  Refer to the DRV8874/DRV8876 datasheet for more information about the driver&#8217;s current regulation.</p>
+<h3>Real-world power dissipation considerations</h3>
+<p>The DRV8874 is rated for a peak current of 6&nbsp;A and the DRV8876 is rated for a peak current of 3.5&nbsp;A by their respective datasheets. However, the chips by themselves will overheat at lower currents. In our tests, we found that the chips on our carrier boards were able to deliver their rated peak currents for less than a second before their thermal protections kicked in and disabled the motor outputs.  They were able to operate at their default current limits of 4.4&nbsp;A (DRV8874) and 2&nbsp;A (DRV8876) for a few seconds before thermal shutdown.  The continuous current specifications we provide for these products of 2.1&nbsp;A (<a href="/product/4035">DRV8874 carrier</a>), 1.3&nbsp;A (<a href="/product/4036">DRV8876 carrier</a>), and 1.1&nbsp;A (<a href="/product/4037">DRV8876 &lpar;QFN&rpar; carrier</a>) are currents we found to be sustainable for many minutes without triggering thermal shutdown.  These tests were conducted at room temperature in open space with no additional cooling (e.g. no forced airflow or heat sinks).</p>
+<p>The actual current you can deliver will depend on how well you can keep the motor driver cool. The carrier&#8217;s printed circuit board is designed to help with this by drawing heat out of the motor driver chip. PWMing the motor will introduce additional heating proportional to the frequency.</p>
+<p class="note_warning">This product can get <strong><span style="color:red;">hot</span></strong> enough to burn you long before the chip overheats. Take care when handling this product and other components connected to it.</p>
+<h3>Included hardware</h3>
+<table class="side_by_side_pics">
+	<tr>
+		<td><table class="picture_with_caption center"><tr><td><a href="https://a.pololu-files.com/picture/0J11401.1200.jpg?7c05006fedc55b8501bb1040449b5325" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11401&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874/DRV8876 Single Brushed DC Motor Driver Carrier with included headers.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11401.98x98.jpg?7c05006fedc55b8501bb1040449b5325&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11401.600x480.jpg?7c05006fedc55b8501bb1040449b5325&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11401.1200.jpg?7c05006fedc55b8501bb1040449b5325&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J11401" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J11401.275.jpg?7c05006fedc55b8501bb1040449b5325" /></a></td></tr></table></td>
+		<td><table class="picture_with_caption center"><tr><td><a href="https://a.pololu-files.com/picture/0J11402.1200.jpg?ae59ed6771d3c313a0bebe679329e74d" class="noscript-fallback"><img alt="" class="zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11402&quot;,&quot;caption&quot;:&quot;\u003cp\u003eDRV8874/DRV8876 Single Brushed DC Motor Driver Carrier plugged into a breadboard.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11402.98x98.jpg?ae59ed6771d3c313a0bebe679329e74d&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11402.600x480.jpg?ae59ed6771d3c313a0bebe679329e74d&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11402.1200.jpg?ae59ed6771d3c313a0bebe679329e74d&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J11402" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J11402.275.jpg?ae59ed6771d3c313a0bebe679329e74d" /></a></td></tr></table></td>
+	</tr>
+</table>
+<p>Breakaway <a href="/product/965">0.1″ male headers</a> are included with the DRV8874/DRV8876 motor driver carriers, which can be soldered in to use the driver with perfboards, <a href="/category/28/solderless-breadboards">breadboards</a>, or <a href="/category/50/0.1-2.54-mm-female-headers">0.1″ female connectors</a>. (The headers might ship as a single larger strip that can be broken into smaller pieces.) When used with these header pins, the board can be oriented with the parts visible, as shown in the right picture above, or with the silkscreen visible, by soldering the headers in from the opposite side. You can also solder your motor leads and other connections directly to the board.</p>
+<h3>Schematic</h3>
+<table class="picture_with_caption center wide"><tr><td style="max-width: 800px"><a href="https://a.pololu-files.com/picture/0J11582.1200.png?1b552cd0ef642ed024e32767a701186c" class="noscript-fallback"><img alt="" class="wide zoomable" data-gallery-pictures="[{&quot;id&quot;:&quot;0J11582&quot;,&quot;caption&quot;:&quot;\u003cp\u003eSchematic diagram for the DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier.\u003c/p\u003e&quot;,&quot;url_tiny&quot;:&quot;https://a.pololu-files.com/picture/0J11582.98x98.jpg?1b552cd0ef642ed024e32767a701186c&quot;,&quot;url_medium&quot;:&quot;https://a.pololu-files.com/picture/0J11582.600x480.jpg?1b552cd0ef642ed024e32767a701186c&quot;,&quot;url_full&quot;:&quot;https://a.pololu-files.com/picture/0J11582.1200.png?1b552cd0ef642ed024e32767a701186c&quot;,&quot;longest_side&quot;:1200}]" data-picture-id="0J11582" data-picture-longest_side="1200" src="https://a.pololu-files.com/picture/0J11582.800.jpg?1b552cd0ef642ed024e32767a701186c" /></a></td><p></tr><tr><th style="max-width: 800px"><p>Schematic diagram for the DRV8874/DRV8876 Single Brushed DC Motor Driver Carrier.</p></th></tr></table></p>
+<p>This diagram is also available as a downloadable pdf: <a href="/file/0J1862/drv887x-single-brushed-dc-motor-driver-carrier-schematic.pdf">DRV887x Single Brushed DC Motor Driver Carrier schematic</a> (110k pdf).</p>
+
+</div>
+
+
+<div id="small_related_items"><div><h2>Related products</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/product/4036"><img alt="" src="https://a.pololu-files.com/picture/0J11569.50x40.jpg?ed0d5b254ff9e9f2974f12822e839aca" /></a>
+</td>
+<td><a href="/product/4036">DRV8876 Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4037"><img alt="" src="https://a.pololu-files.com/picture/0J11404.50x40.jpg?cf4b661c53f549fefc441e259638d95c" /></a>
+</td>
+<td><a href="/product/4037">DRV8876 (QFN) Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/5285"><img alt="" src="https://a.pololu-files.com/picture/0J14064.50x40.jpg?40e86a07017c078af0227c9ea816b30a" /></a>
+</td>
+<td><a href="/product/5285">MPQ6612A Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/5286"><img alt="" src="https://a.pololu-files.com/picture/0J14071.50x40.jpg?08f643a30f3c60336b09c812f8ab5b18" /></a>
+</td>
+<td><a href="/product/5286">MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors)</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/5238"><img alt="" src="https://a.pololu-files.com/picture/0J13948.50x40.jpg?4641167227cad6ef1b7132cad408a333" /></a>
+</td>
+<td><a href="/product/5238">DRV8263H Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4971"><img alt="" src="https://a.pololu-files.com/picture/0J13146.50x40.jpg?cfd6508fc5c6ad3ebd61fd1f609ab1de" /></a>
+</td>
+<td><a href="/product/4971">TB67H453FNG Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4972"><img alt="" src="https://a.pololu-files.com/picture/0J13102.50x40.jpg?7eeb6de7628360732ebdb335825144ca" /></a>
+</td>
+<td><a href="/product/4972">TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4038"><img alt="" src="https://a.pololu-files.com/picture/0J11303.50x40.jpg?260342e93c318aca14f3c1a6258bbe4d" /></a>
+</td>
+<td><a href="/product/4038">DRV8256E Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4039"><img alt="" src="https://a.pololu-files.com/picture/0J11307.50x40.jpg?50e25e16c4b2f252d52ffd1a2ddba1a9" /></a>
+</td>
+<td><a href="/product/4039">DRV8256P Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4733"><img alt="" src="https://a.pololu-files.com/picture/0J11867.50x40.jpg?ef919591f71859f55cfe6c44d517ddcb" /></a>
+</td>
+<td><a href="/product/4733">MP6550 Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2519"><img alt="" src="https://a.pololu-files.com/picture/0J8590.50x40.jpg?d4b1c4782f509d8e7eef19b6cff65023" /></a>
+</td>
+<td><a href="/product/2519">Dual MAX14870 Motor Driver Shield for Arduino</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/3759"><img alt="" src="https://a.pololu-files.com/picture/0J8603.50x40.jpg?da16283eb666a9d0a753d170d99e2577" /></a>
+</td>
+<td><a href="/product/3759">Dual MAX14870 Motor Driver for Raspberry Pi (Assembled)</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2999"><img alt="" src="https://a.pololu-files.com/picture/0J8691.50x40.jpg?bc6632fd056b1cc140f35d479da2fc9a" /></a>
+</td>
+<td><a href="/product/2999">TB67H420FTG Dual/Single Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2997"><img alt="" src="https://a.pololu-files.com/picture/0J8733.50x40.jpg?6e24fd8931ba87add62991cc66c0975a" /></a>
+</td>
+<td><a href="/product/2997">TB9051FTG Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/965"><img alt="" src="https://a.pololu-files.com/picture/0J6370.50x40.jpg?a0299347159567689cbc426a68c01988" /></a>
+</td>
+<td><a href="/product/965">0.100&quot; (2.54 mm) Breakaway Male Header: 1×40-Pin, Straight, Black</a></td>
+</tr>
+</table>
+</div>
+</div><div><h2>Related categories</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/category/11/brushed-dc-motor-drivers"><img alt="" src="https://a.pololu-files.com/picture/0J7119.50x40.jpg?13fe424920c9627d9533a5c6af6338db" /></a>
+</td>
+<td><a href="/category/11/brushed-dc-motor-drivers">Brushed DC Motor Drivers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/10/brushed-dc-motor-controllers"><img alt="" src="https://a.pololu-files.com/picture/0J9512.50x40.jpg?9e4212ec901c812f44e6556709a57d19" /></a>
+</td>
+<td><a href="/category/10/brushed-dc-motor-controllers">Brushed DC Motor Controllers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/51/pololu-metal-dc-gearmotors"><img alt="" src="https://a.pololu-files.com/picture/0J9775.50x40.jpg?b3f2bb0daddf8e3143339a19b7220621" /></a>
+</td>
+<td><a href="/category/51/pololu-metal-dc-gearmotors">Pololu Metal DC Gearmotors</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/56/plastic-dc-gearmotors"><img alt="" src="https://a.pololu-files.com/picture/0J11313.50x40.jpg?b0c35c6e9236cdca992e5b3abaa9ee96" /></a>
+</td>
+<td><a href="/category/56/plastic-dc-gearmotors">Plastic DC Gearmotors</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/66/female-female-premium-jumper-wires"><img alt="" src="https://a.pololu-files.com/picture/0J1522.50x40.jpg?94e0a937ba9f8679aaecf1b20c212cdd" /></a>
+</td>
+<td><a href="/category/66/female-female-premium-jumper-wires">Female-Female Premium Jumper Wires</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/71/wires-with-pre-crimped-terminals"><img alt="" src="https://a.pololu-files.com/picture/0J11614.50x40.jpg?0c44e46f7c16b54a162ac2f0a59b3c6f" /></a>
+</td>
+<td><a href="/category/71/wires-with-pre-crimped-terminals">Wires with Pre-Crimped Terminals</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/134/0.1-2.54-mm-male-headers"><img alt="" src="https://a.pololu-files.com/picture/0J6364.50x40.jpg?b92e2c6bfb49aca0b3331cce41b7f230" /></a>
+</td>
+<td><a href="/category/134/0.1-2.54-mm-male-headers">0.1″ (2.54 mm) Male Headers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/50/0.1-2.54-mm-female-headers"><img alt="" src="https://a.pololu-files.com/picture/0J5959.50x40.jpg?d7a69a943c2a4bdc87c9962ce94849a1" /></a>
+</td>
+<td><a href="/category/50/0.1-2.54-mm-female-headers">0.1″ (2.54 mm) Female Headers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/118/current-sensors"><img alt="" src="https://a.pololu-files.com/picture/0J12516.50x40.jpg?663bf5b25ee5ae40ca001a94a0af9cb0" /></a>
+</td>
+<td><a href="/category/118/current-sensors">Current Sensors</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/28/solderless-breadboards"><img alt="" src="https://a.pololu-files.com/picture/0J10450.50x40.jpg?5982ae89594735acb521388debe5512f" /></a>
+</td>
+<td><a href="/category/28/solderless-breadboards">Solderless Breadboards</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/32/prototyping-pcbs"><img alt="" src="https://a.pololu-files.com/picture/0J5638.50x40.jpg?8b211468a02de0ece3006f4e6928f652" /></a>
+</td>
+<td><a href="/category/32/prototyping-pcbs">Prototyping PCBs</a></td>
+</tr>
+</table>
+</div>
+</div></div>
+<script>
+product_ui.update();
+</script>
+
+
+<!-- CONTENTS_END -->
+<div id='footer'>
+<p class='share'>
+<span class="image_text_link"><a href="/product/4035?print=1"><img alt="" src="https://a.pololu-files.com/assets/printer-448cebb2a5016700db2565421ada6e98f90fabe5885d8cd3cca1a3854748e146.png" /></a><a href="/product/4035?print=1">Print</a></span>
+<span class="image_text_link"><a href="mailto:?body=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035&amp;subject"><img alt="" src="https://a.pololu-files.com/assets/email-f2957b324fa09a7d81ed64679a6b9454647ad40514cd7b1ce501aefd946f5593.png" /></a><a href="mailto:?body=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035&amp;subject">Email a friend</a></span>
+<span class="image_text_link"><a href="/feeds"><img alt="" src="https://a.pololu-files.com/assets/feed-icon-12x12-ad0e7f1965647f9414a76a1f32fb46dc73c1b2d295201b0abb56f2b2cf88bfb2.png" /></a><a href="/feeds">Feeds</a></span>
+</p>
+<p class='links'>
+<a href="/">Home</a>
+|
+<a href="https://forum.pololu.com/">Forum</a>
+|
+<a href="/blog">Blog</a>
+|
+<a href="/support">Support</a>
+|
+<a href="/ordering">Ordering Information</a>
+|
+<a href="/list">Lists</a>
+|
+<a href="/distributors">Distributors</a>
+|
+<a href="/catalog/bigorderform">BIG Order Form</a>
+|
+<a href="/about">About</a>
+|
+<a href="/contact">Contact</a>
+</p>
+<p id='copyright'>&copy; 2001<a rel="nofollow" style="text-decoration: none; color: inherit;" href="/pot/0?from=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035">–</a>2026 Pololu Corporation</p>
+</div>
+</div>
+</div>
+<div id='right_col'>
+<div class='menu' data-my-quotes='1'></div>
+<script>quote.display_list()</script>
+<div class='menu' data-mini-cart='1'></div>
+<script>cart.display_mini_cart_content()</script>
+<div><h2>Related Products</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/product/4036"><img alt="" src="https://a.pololu-files.com/picture/0J11569.50x40.jpg?ed0d5b254ff9e9f2974f12822e839aca" /></a>
+</td>
+<td><a href="/product/4036">DRV8876 Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4037"><img alt="" src="https://a.pololu-files.com/picture/0J11404.50x40.jpg?cf4b661c53f549fefc441e259638d95c" /></a>
+</td>
+<td><a href="/product/4037">DRV8876 (QFN) Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/5285"><img alt="" src="https://a.pololu-files.com/picture/0J14064.50x40.jpg?40e86a07017c078af0227c9ea816b30a" /></a>
+</td>
+<td><a href="/product/5285">MPQ6612A Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/5286"><img alt="" src="https://a.pololu-files.com/picture/0J14071.50x40.jpg?08f643a30f3c60336b09c812f8ab5b18" /></a>
+</td>
+<td><a href="/product/5286">MPQ6612A Single Brushed DC Motor Driver Carrier (Soldered Connectors)</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/5238"><img alt="" src="https://a.pololu-files.com/picture/0J13948.50x40.jpg?4641167227cad6ef1b7132cad408a333" /></a>
+</td>
+<td><a href="/product/5238">DRV8263H Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4971"><img alt="" src="https://a.pololu-files.com/picture/0J13146.50x40.jpg?cfd6508fc5c6ad3ebd61fd1f609ab1de" /></a>
+</td>
+<td><a href="/product/4971">TB67H453FNG Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4972"><img alt="" src="https://a.pololu-files.com/picture/0J13102.50x40.jpg?7eeb6de7628360732ebdb335825144ca" /></a>
+</td>
+<td><a href="/product/4972">TB67H453FTG (QFN) Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4038"><img alt="" src="https://a.pololu-files.com/picture/0J11303.50x40.jpg?260342e93c318aca14f3c1a6258bbe4d" /></a>
+</td>
+<td><a href="/product/4038">DRV8256E Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4039"><img alt="" src="https://a.pololu-files.com/picture/0J11307.50x40.jpg?50e25e16c4b2f252d52ffd1a2ddba1a9" /></a>
+</td>
+<td><a href="/product/4039">DRV8256P Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/4733"><img alt="" src="https://a.pololu-files.com/picture/0J11867.50x40.jpg?ef919591f71859f55cfe6c44d517ddcb" /></a>
+</td>
+<td><a href="/product/4733">MP6550 Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2519"><img alt="" src="https://a.pololu-files.com/picture/0J8590.50x40.jpg?d4b1c4782f509d8e7eef19b6cff65023" /></a>
+</td>
+<td><a href="/product/2519">Dual MAX14870 Motor Driver Shield for Arduino</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/3759"><img alt="" src="https://a.pololu-files.com/picture/0J8603.50x40.jpg?da16283eb666a9d0a753d170d99e2577" /></a>
+</td>
+<td><a href="/product/3759">Dual MAX14870 Motor Driver for Raspberry Pi (Assembled)</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2999"><img alt="" src="https://a.pololu-files.com/picture/0J8691.50x40.jpg?bc6632fd056b1cc140f35d479da2fc9a" /></a>
+</td>
+<td><a href="/product/2999">TB67H420FTG Dual/Single Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/2997"><img alt="" src="https://a.pololu-files.com/picture/0J8733.50x40.jpg?6e24fd8931ba87add62991cc66c0975a" /></a>
+</td>
+<td><a href="/product/2997">TB9051FTG Single Brushed DC Motor Driver Carrier</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/product/965"><img alt="" src="https://a.pololu-files.com/picture/0J6370.50x40.jpg?a0299347159567689cbc426a68c01988" /></a>
+</td>
+<td><a href="/product/965">0.100&quot; (2.54 mm) Breakaway Male Header: 1×40-Pin, Straight, Black</a></td>
+</tr>
+</table>
+</div>
+</div><div><h2>Related Categories</h2>
+<div>
+<table class='linkable_item_list'>
+<tr>
+<td class='img'>
+<a href="/category/11/brushed-dc-motor-drivers"><img alt="" src="https://a.pololu-files.com/picture/0J7119.50x40.jpg?13fe424920c9627d9533a5c6af6338db" /></a>
+</td>
+<td><a href="/category/11/brushed-dc-motor-drivers">Brushed DC Motor Drivers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/10/brushed-dc-motor-controllers"><img alt="" src="https://a.pololu-files.com/picture/0J9512.50x40.jpg?9e4212ec901c812f44e6556709a57d19" /></a>
+</td>
+<td><a href="/category/10/brushed-dc-motor-controllers">Brushed DC Motor Controllers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/51/pololu-metal-dc-gearmotors"><img alt="" src="https://a.pololu-files.com/picture/0J9775.50x40.jpg?b3f2bb0daddf8e3143339a19b7220621" /></a>
+</td>
+<td><a href="/category/51/pololu-metal-dc-gearmotors">Pololu Metal DC Gearmotors</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/56/plastic-dc-gearmotors"><img alt="" src="https://a.pololu-files.com/picture/0J11313.50x40.jpg?b0c35c6e9236cdca992e5b3abaa9ee96" /></a>
+</td>
+<td><a href="/category/56/plastic-dc-gearmotors">Plastic DC Gearmotors</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/66/female-female-premium-jumper-wires"><img alt="" src="https://a.pololu-files.com/picture/0J1522.50x40.jpg?94e0a937ba9f8679aaecf1b20c212cdd" /></a>
+</td>
+<td><a href="/category/66/female-female-premium-jumper-wires">Female-Female Premium Jumper Wires</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/71/wires-with-pre-crimped-terminals"><img alt="" src="https://a.pololu-files.com/picture/0J11614.50x40.jpg?0c44e46f7c16b54a162ac2f0a59b3c6f" /></a>
+</td>
+<td><a href="/category/71/wires-with-pre-crimped-terminals">Wires with Pre-Crimped Terminals</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/134/0.1-2.54-mm-male-headers"><img alt="" src="https://a.pololu-files.com/picture/0J6364.50x40.jpg?b92e2c6bfb49aca0b3331cce41b7f230" /></a>
+</td>
+<td><a href="/category/134/0.1-2.54-mm-male-headers">0.1″ (2.54 mm) Male Headers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/50/0.1-2.54-mm-female-headers"><img alt="" src="https://a.pololu-files.com/picture/0J5959.50x40.jpg?d7a69a943c2a4bdc87c9962ce94849a1" /></a>
+</td>
+<td><a href="/category/50/0.1-2.54-mm-female-headers">0.1″ (2.54 mm) Female Headers</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/118/current-sensors"><img alt="" src="https://a.pololu-files.com/picture/0J12516.50x40.jpg?663bf5b25ee5ae40ca001a94a0af9cb0" /></a>
+</td>
+<td><a href="/category/118/current-sensors">Current Sensors</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/28/solderless-breadboards"><img alt="" src="https://a.pololu-files.com/picture/0J10450.50x40.jpg?5982ae89594735acb521388debe5512f" /></a>
+</td>
+<td><a href="/category/28/solderless-breadboards">Solderless Breadboards</a></td>
+</tr>
+<tr>
+<td class='img'>
+<a href="/category/32/prototyping-pcbs"><img alt="" src="https://a.pololu-files.com/picture/0J5638.50x40.jpg?8b211468a02de0ece3006f4e6928f652" /></a>
+</td>
+<td><a href="/category/32/prototyping-pcbs">Prototyping PCBs</a></td>
+</tr>
+</table>
+</div>
+</div>
+</div>
+
+<div id='lightbox_holder'>
+<div id='lightbox_gray_screen'></div>
+<div id='lightbox'>
+<div id='lightbox_gallery'></div>
+<div id='lightbox_content'></div>
+<div id='lightbox_right'><i class="fa fa-chevron-right" aria-hidden="true"></i></div>
+<div id='lightbox_left'><i class="fa fa-chevron-left" aria-hidden="true"></i></div>
+<div id='lightbox_close'>
+<a href='#' title='Close'><i class="fa fa-times" aria-hidden="true"></i></a>
+</div>
+<div id='lightbox_full'>
+<a href='#' title='View image'><i class="fa fa-expand" aria-hidden="true"></i></a>
+</div>
+</div>
+</div>
+
+<div id='header_small_top'>
+<!-- / this has to go first since it takes up 100% of the width and would block clicking on other parts -->
+<div id='header_center_right'>
+<span data-login-ui='login'>
+<a href="/account/login?account%5Burl%5D=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035">Log In</a>
+</span>
+<span data-login-ui='my_account'>
+<a title="My account" data-login-ui="my_account_link" href="/account"></a>
+</span>
+
+</div>
+<div id='header_small_left'>
+<a href="/"><img width="118" height="30" alt="Pololu Robotics &amp; Electronics" class="logo_pololu_only" src="https://a.pololu-files.com/assets/header_pololu_only-fff6349c8769e6b2e59624d6dceacac4422156c5ac8b8b23532f0e93678bb981.png" /></a>
+</div>
+<div id='header_small_right'>
+<a href="/cart"><img width="30" height="30" alt="Shopping cart" src="https://a.pololu-files.com/assets/cart-bf4bf66669c9b9288e6e972718067855ecdcdfc80622cfea29ac04b29478f873.png" /></a>
+</div>
+</div>
+<div id='header_small_bottom'>
+<div id='header_small_right'>
+(702) 262-6648<br/>
+<a href="/ordering">Same-day shipping, worldwide</a>
+</div>
+<div id='header_small_left'>
+<a id="menu_button" onclick="return false;" href="/catalog/menu"><img width="30" height="30" alt="Menu" src="https://a.pololu-files.com/assets/menu-2023bba099d8fd2a25d8e1803c5bdf0aa0a024d9d585000ff9aec2c8a436b29a.png" /></a>
+</div>
+</div>
+<div id='header_small_menu'>
+<div class='header_small_menu_columns'>
+<a href="/catalog/menu">Shop</a>
+<a href="/blog">Blog</a>
+<a href="https://forum.pololu.com/">Forum</a>
+<a href="/support">Support</a>
+</div>
+<!-- / specify local variable id to set an id for the form, mainly for use with testing -->
+<form action='/search' id='header_small_search'>
+<div class='search'><input autocomplete='off' class='search_input mini_search_input' data-autocomplete-search='true' id='header_small_search_input' name='query' placeholder='Search' type='text'><input alt='' class='search_button' src='https://a.pololu-files.com/assets/magglass-d28c6b7b9d1f35858a702b71e13b678bfdee962d795c7ad2426ed9b19ccac5e8.png' type='image' value='go'>
+</div>
+</form>
+
+<a title="My account" href="/account">My account</a>
+<a data-feedback="true" href="/feedback/new?account%5Burl%5D=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035">Comments or questions?</a>
+<a href="/about">About Pololu</a>
+<a href="/contact">Contact</a>
+<a href="/ordering">Ordering information</a>
+<a href="/distributors">Distributors</a>
+</div>
+<div id='gray_screen'></div>
+<script>
+menuInit();
+</script>
+
+<div id='header_holder'>
+<table id='header'>
+<tr id='header_top'>
+<td id='header_logo' rowspan='2'>
+<a href="/"><img width="219" height="69" alt="Pololu Robotics and Electronics" class="logo" style="max-width: 230px;" src="https://a.pololu-files.com/assets/header_pololu_no_padding-e37eb899d2ec2ded9153a53ad9e0e6e12861f762e2c3bafb4ca40e79a85d149e.png" /></a>
+</td>
+<td colspan='16' id='header_address'>
+<div id='header_account_links'>
+<span data-login-ui='login'>
+<a href="/account/login?account%5Burl%5D=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035">Log In</a>
+</span>
+<span data-login-ui='my_account'>
+<a title="My account" data-login-ui="my_account_link" href="/account"></a>
+|
+<a href="/account">My Account</a>
+|
+</span>
+<div data-login-ui='logout'>
+<form data-login-ui="logout" action="https://www.pololu.com/account/logout" accept-charset="UTF-8" method="post"><input type="hidden" name="utf8" value="✓" /><input type="hidden" name="session_id" value="**SESSION_ID_STUB**" /><button class="btn-link" name="log-out-button">Log Out</button></form>
+</div>
+
+|
+<a href="/cart">Shopping Cart <img width="16" height="16" alt="" src="https://a.pololu-files.com/assets/cart-bf4bf66669c9b9288e6e972718067855ecdcdfc80622cfea29ac04b29478f873.png" /></a>
+<script>dynamic_user_login.init()</script>
+</div>
+<p class='phone_number'>
+US toll free: 1-877-7-POLOLU ~
+(702) 262-6648<br/>
+<a href="/ordering">Same-day shipping, worldwide</a>
+</p>
+</td>
+</tr>
+<tr id='header_links'>
+<th class='selected'>
+<a href="/">Catalog</a>
+</th>
+<td>&nbsp;</td>
+<th>
+<a href="https://forum.pololu.com/">Forum</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/blog">Blog</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/support">Support</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/ordering">Ordering</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/distributors">Distributors</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/about">About</a>
+</th>
+<td>&nbsp;</td>
+<th class=''>
+<a href="/contact">Contact</a>
+</th>
+<td class='last'></td>
+</tr>
+</table>
+</div>
+<div id='left_col'>
+<div class='menu' id='menu_search'>
+<div>
+<!-- / specify local variable id to set an id for the form, mainly for use with testing -->
+<form action='/search' id='sidebar_search'>
+<div class='search'><input autocomplete='off' class='search_input mini_search_input' data-autocomplete-search='true' id='sidebar_search_input' name='query' placeholder='Search' type='text'><input alt='' class='search_button' src='https://a.pololu-files.com/assets/magglass-d28c6b7b9d1f35858a702b71e13b678bfdee962d795c7ad2426ed9b19ccac5e8.png' type='image' value='go'>
+</div>
+</form>
+
+</div>
+</div>
+<div class='menu'>
+<h2><a data-feedback="true" href="">Feedback</a></h2>
+<div>
+<a class="menu_visible_link" data-feedback="true" href="">Comments or questions?</a>
+</div>
+</div>
+<div class='menu'>
+<h2><a href="/category/31/services">Services</a></h2>
+<div>
+<ul>
+<li>
+<a href="/product/749">Custom Laser Cutting</a>
+</li>
+<li>
+<a href="/product/446">SMT Stencils</a>
+</li>
+</ul>
+</div>
+</div>
+<div class='menu'>
+<h2><a href="/">Products</a></h2>
+<div>
+<!-- sidebar_categories --><h3><a href="/category/42/new-products">New Products</a></h3>
+<h3><span class="specials_category"><a href="/specials">Specials!</a></span></h3>
+<hr />
+<h3><a href="/category/2/robot-kits">Robots</a></h3>
+<ul>
+	<li><a href="/category/76/3pi-robots-and-accessories">3pi</a></li>
+	<li><a href="/category/210/balboa-robot-and-accessories">Balboa</a></li>
+	<li><a href="/category/327/collaborative-robots">Cobot</a></li>
+	<li><a href="/category/202/romi-chassis-and-accessories">Romi</a></li>
+	<li><a href="/category/129/zumo-robots-and-accessories">Zumo</a></li>
+	<li><a href="/category/3/robot-kits-with-soldering">Kits, Soldering</a></li>
+	<li><a href="/category/4/robot-kits-without-soldering">Kits, No Soldering</a></li>
+</ul>
+<h3><a href="/category/6/electronics">Electronics</a></h3>
+<ul>
+	<li><a href="/category/125/arduino-compatible">Arduino</a></li>
+	<li><a href="/category/39/cables-and-wire">Cables and Wires</a></li>
+	<li><a href="/category/13/computer-interface">Computer Interface</a></li>
+	<li><a href="/category/19/connectors">Connectors</a></li>
+	<li><a href="/category/64/development-boards-programmable-controllers">Development Boards</a></li>
+	<li><a href="/category/334/isolation">Isolation</a></li>
+	<li><a href="/category/20/leds">LEDs</a></li>
+	<li><a href="/category/9/motion-control-modules">Motor Control</a></li>
+	<li><a href="/category/321/power">Power</a></li>
+	<li><a href="/category/14/electronics-prototyping">Prototyping</a></li>
+	<li><a href="/category/150/raspberry-pi">Raspberry Pi</a></li>
+	<li><a href="/category/135/relay-modules">Relays</a></li>
+	<li><a href="/category/7/sensors">Sensors</a></li>
+	<li><a href="/category/102/maestro-usb-servo-controllers">Servo Control</a></li>
+	<li><a href="/category/136/voltage-regulators">Voltage Regulators</a></li>
+</ul>
+<h3><a href="/category/21/mechanical-components">Mechanical</a></h3>
+<ul>
+	<li><a href="/category/231/ball-casters">Ball Casters</a></li>
+	<li><a href="/category/230/brackets">Brackets</a></li>
+	<li><a href="/category/26/chassis">Chassis</a></li>
+	<li><a href="/category/25/hardware">Hardware</a></li>
+	<li><a href="/category/127/linear-actuators">Linear Actuators</a></li>
+	<li><a href="/category/22/motors-and-gearboxes">Motors</a></li>
+	<li><a href="/category/179/motor-shaft-adapters">Motor Shaft Adapters</a></li>
+	<li><a href="/category/205/servos">Servos</a></li>
+	<li><a href="/category/87/stepper-motors">Stepper Motors</a></li>
+	<li><a href="/category/61/tamiya-products">Tamiya Products</a></li>
+	<li><a href="/category/5/tools">Tools</a></li>
+	<li><a href="/category/232/tracks">Tracks</a></li>
+	<li><a href="/category/234/wheels">Wheels</a></li>
+</ul>
+<h3><a href="/category/109/shirts">Shirts</a></h3>
+<ul>
+	<li><a href="/category/237/pololu-balboa-t-shirts">Balboa T-Shirts</a></li>
+	<li><a href="/category/194/pololu-zumo-t-shirts">Zumo T-Shirts</a></li>
+	<li><a href="/category/193/pololu-circuit-logo-t-shirts">Logo T-Shirts</a></li>
+</ul>
+</div>
+</div>
+
+<div class='menu'>
+<h2>Community</h2>
+<div>
+<ul>
+<li>
+<a data-lightbox-link="true" data-lightbox-height="34rem" data-lightbox-width="36rem" href="/account/communication-preferences">Mailing list</a>
+</li>
+<li>
+<a href="/blog">Pololu Blog</a>
+</li>
+<li>
+<a href="/blog/engage-your-brain">Engage Your Brain</a>
+</li>
+<li>
+<a href="/blog/community-projects">Community Projects</a>
+</li>
+<li>
+<span class="image_text_link"><a href="/feeds"><img alt="" src="https://a.pololu-files.com/assets/feed-icon-12x12-ad0e7f1965647f9414a76a1f32fb46dc73c1b2d295201b0abb56f2b2cf88bfb2.png" /></a><a href="/feeds">Feeds</a></span>
+</li>
+<li>
+<span class="image_text_link"><a href="mailto:?body=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035&amp;subject"><img alt="" src="https://a.pololu-files.com/assets/email-f2957b324fa09a7d81ed64679a6b9454647ad40514cd7b1ce501aefd946f5593.png" /></a><a href="mailto:?body=https%3A%2F%2Fwww.pololu.com%2Fproduct%2F4035&amp;subject">Email a friend</a></span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<div id='mathjax'></div>
+</body>
+</html>

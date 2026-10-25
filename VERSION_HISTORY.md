@@ -1,3 +1,11 @@
+## T9 mechanics / M5 custom controller prototype —2026-10-25
+
+Added100×55mm two-layerKiCad carrier with49factorySMTplacements/23SKUs, stockXIAO ESP32-C6/Pololu4035/RECOM, and realcompiledMatter-over-Thread firmware. TapOPEN/CLOSE plus separateNCSTOP, hardwareselectedendpointgating,latchedfault/endpointedges,current/temperature/timeinhibits and offline manual control. Optional actual-pulley quadrature interface/counter is disabled until its physical mount and extra cable are resolved; no uncalibrated GoogleHomepercentage. Electronics remain at shaded wall box. T9FreeCAD/STEP/SendCutSend/ASAfiles are byte-for-byte unchanged.
+
+Independent review corrected out-of-rangeVREF, briefSTOPhandling and an unsupported80mAno-currentthreshold. FinalnominalVREF3.468V/chop3.870A;400mAlogicbudget yields4.590Ainputscreen under stated engineering sensitivities. Actual chop/current, rail ramp, stopping distance, RF reach, Googlepairing and closed-box heat remain physical acceptance checks; current regulation above4A is not vendor-guaranteed. Firmware2699256bytes85%flash/139212bytes42%staticRAM,26hostcontrolscenarios/eightcircuittests,zeroERC/DRC/parity and59hardwareplus48releasechecks pass. Nativeelectronics,exports,BOM/CPL,binaries,sources and review kept together.
+
+User chose PCB estimate instead ofJLCaccountlogin:lot5bare/2SMTassembled$53–93 before freight;allstock$388.42. No exact94131PCBfreight,updatedDigiKeytariffs or total delivered quote;McMastershippingintentionallyunconfirmed. PCBfactorymatching/orientationapprovalnotperformed. User reports distantStreamer/goodWiFi;MatteroverWiFi recommended,choicepending,currentbinaryremainsThread. No order or push. See controls/thread-m5/README.md and PROGRESS.md. This is a desktop prototype, not a physically proven/certified mechanism.
+
 ## T9 mechanics / M4.1 buildable control assembly — 2026-10-25
 
 Continued the approved maintained manual control through pad-level integration. Replaced the incorrectly sized quarter-board envelope with stock Adafruit1609 (81.28×50.8mm), added a MCP6002 dual analog buffer,220Ω output isolators and local bypass capacitor. RP2040 ADC loading no longer directly disturbs the1M/1M current divider or the NTC node. Current gain remains nominal until physical calibration; manufacturer's typical op-amp bias is not represented as a guaranteed worst case.

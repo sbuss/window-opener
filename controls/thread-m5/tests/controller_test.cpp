@@ -1,0 +1,43 @@
+#include "../firmware/M5/controller.h"
+#include <cassert>
+#include <cmath>
+#include <iostream>
+struct Rig {
+ Controller c; Input i; uint64_t t=0;
+ void step(int ms=20,Cmd cmd=Cmd::None,bool local=false){t+=ms;i.amps=c.run?1.2f:0;c.step(t,i,cmd,local);}
+ void wait(int ms){for(int n=0;n<ms/20;n++)step();}
+ void ready(){step();wait(60100);step(20,Cmd::Open,true);wait(520);assert(c.run);}
+};
+int main(){
+ {Rig r;r.step(20,Cmd::Open,true);r.wait(61000);assert(!r.c.run);}
+ {Rig r;r.step();r.wait(60100);r.step(20,Cmd::Open);r.wait(600);assert(!r.c.run);}
+ {Rig r;r.ready();r.step(20,Cmd::Close,true);assert(!r.c.run);r.wait(1000);assert(!r.c.run);}
+ {Rig r;r.ready();r.i.open_ok=false;r.step();r.i.open_ok=true;r.wait(1000);assert(!r.c.run);}
+ {Rig r;r.ready();r.i.open_edge=true;r.step();r.i.open_edge=false;r.wait(1000);assert(!r.c.run);}
+ {Rig r;r.ready();r.i.stop_ok=false;r.step();assert(!r.c.run);r.i.stop_ok=true;r.step(20,Cmd::Open);r.wait(600);assert(!r.c.run);}
+ {Rig r;r.ready();r.step(120);assert(!r.c.run&&r.c.fault==Fault::Scheduler);}
+ {Rig r;r.ready();r.wait(41000);assert(!r.c.run&&r.c.fault==Fault::Timeout);}
+ {Rig r;r.ready();r.i.temp=65;r.step();assert(r.c.fault==Fault::Temperature&&!r.c.run);}
+ {Rig r;r.ready();r.i.sensor_ok=false;r.step();assert(r.c.fault==Fault::Sensor&&!r.c.run);}
+ {Rig r;r.ready();r.i.driver_ok=false;r.step();assert(r.c.fault==Fault::Driver&&!r.c.run);}
+ {Rig r;r.ready();r.i.bus_ok=false;r.step();assert(r.c.fault==Fault::Bus&&!r.c.run);}
+ {Rig r;r.ready();r.i.en=false;r.wait(140);assert(!r.c.run&&r.c.fault==Fault::Enable);}
+ {Rig r;r.ready();r.i.en=true;r.wait(16000);r.step(20,Cmd::Stop);r.step(20,Cmd::Open,true);r.wait(600);assert(!r.c.run);r.wait(61000);assert(!r.c.run);r.step(20,Cmd::Close,true);r.wait(520);assert(r.c.run);}
+ {Rig r;r.ready();r.step(20,Cmd::Stop);r.wait(300);assert(!r.c.run);}
+ {Controller c;Input i;c.step(0,i);c.step(60001,i,Cmd::Open,true);assert(!c.run);c.step(60081,i);assert(!c.run);c.step(60161,i);c.step(60241,i);c.step(60321,i);c.step(60401,i);c.step(60481,i);assert(!c.run);c.step(60501,i);assert(c.run);}
+ // Direct-current fault injection, preserving the 20ms scheduler cadence.
+ for(auto kind:{Fault::HardCurrent,Fault::Jam,Fault::NoCurrent}) {
+  Rig r;r.ready();r.wait(600);
+  for(int n=0;n<25;n++){r.t+=20;r.i.amps=kind==Fault::HardCurrent?4.2f:kind==Fault::Jam?2.f:0.f;r.c.step(r.t,r.i);}
+  assert(!r.c.run&&r.c.fault==kind);
+ }
+ {Rig r;r.ready();r.i.both_buttons=true;r.step();assert(r.c.fault==Fault::Commands&&!r.c.run);}
+ {EncoderPosition e;e.edge(123);assert(!e.known());e.closed();e.edge(100);e.opened();assert(e.known()&&e.span()==100);e.edge(-25);assert(e.percentClosed()==25);e.reset();assert(!e.known());}
+ {assert(!fresh(1000,499));assert(fresh(1000,750));assert(!fresh(1000,1001));}
+ // Review: an allowed 0.102A positive zero reading must still detect a disconnected motor.
+ {Rig r;r.ready();r.wait(600);for(int n=0;n<25;n++){r.t+=20;r.i.amps=.102f;r.c.step(r.t,r.i);}assert(!r.c.run&&r.c.fault==Fault::NoCurrent);}
+ // Review: transient STOP/driver edge persists even when the sampled pin recovered.
+ {Rig r;r.ready();r.i.driver_edge=true;r.step();r.i.driver_edge=false;r.wait(200);assert(!r.c.run&&r.c.fault==Fault::Driver);}
+ {Rig r;r.ready();r.i.stop_ok=false;r.i.driver_ok=false;r.i.driver_edge=true;r.step();assert(!r.c.run&&r.c.fault==Fault::None);r.i.stop_ok=true;r.i.driver_ok=true;r.i.driver_edge=false;r.step(20,Cmd::Open);r.wait(600);assert(!r.c.run);r.step(20,Cmd::Open,true);r.wait(520);assert(r.c.run);}
+ std::cout<<"26 controller/queue/encoder scenarios passed\n";
+}

@@ -1,0 +1,1809 @@
+{
+  "revision": "M5.0",
+  "board_mm": [
+    100,
+    55
+  ],
+  "gpio": {
+    "CS_ADC": 0,
+    "NTC_ADC": 1,
+    "RUN": 2,
+    "PH": 16,
+    "FAULT_N": 17,
+    "ENC_A": 18,
+    "ENC_B": 19,
+    "OPEN_OK": 20,
+    "CLOSE_OK": 21,
+    "SDA": 22,
+    "SCL": 23
+  },
+  "components": [
+    {
+      "ref": "MCU1",
+      "mpn": "113991254",
+      "value": "113991254",
+      "footprint": "M5:XIAO_C6_THT",
+      "pins": {
+        "1": {
+          "net": "CS_ADC",
+          "type": "input",
+          "name": "D0 / GPIO0"
+        },
+        "2": {
+          "net": "NTC_ADC",
+          "type": "input",
+          "name": "D1 / GPIO1"
+        },
+        "3": {
+          "net": "RUN",
+          "type": "output",
+          "name": "D2 / GPIO2"
+        },
+        "4": {
+          "net": "CLOSE_OK",
+          "type": "input",
+          "name": "D3 / GPIO21"
+        },
+        "5": {
+          "net": "SDA",
+          "type": "bidirectional",
+          "name": "D4 / GPIO22"
+        },
+        "6": {
+          "net": "SCL",
+          "type": "output",
+          "name": "D5 / GPIO23"
+        },
+        "7": {
+          "net": "PH",
+          "type": "output",
+          "name": "D6 / GPIO16"
+        },
+        "8": {
+          "net": "FAULT_N",
+          "type": "input",
+          "name": "D7 / GPIO17"
+        },
+        "9": {
+          "net": "ENC_B",
+          "type": "input",
+          "name": "D8 / GPIO19"
+        },
+        "10": {
+          "net": "OPEN_OK",
+          "type": "input",
+          "name": "D9 / GPIO20"
+        },
+        "11": {
+          "net": "ENC_A",
+          "type": "input",
+          "name": "D10 / GPIO18"
+        },
+        "12": {
+          "net": "3V3",
+          "type": "power_out",
+          "name": "3V3_OUT"
+        },
+        "13": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND"
+        },
+        "14": {
+          "net": "MCU5",
+          "type": "power_in",
+          "name": "5V / VBUS"
+        }
+      },
+      "x": 17,
+      "y": 36,
+      "rotation": 0,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": "External U.FL antenna selected in firmware; USB programming with 12V unplugged."
+    },
+    {
+      "ref": "DRV1",
+      "mpn": "4035",
+      "value": "4035",
+      "footprint": "M5:Pololu4035",
+      "pins": {
+        "2": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND logic"
+        },
+        "3": {
+          "net": "EN_HW",
+          "type": "input",
+          "name": "EN"
+        },
+        "4": {
+          "net": "PH",
+          "type": "input",
+          "name": "PH"
+        },
+        "5": {
+          "net": "GND",
+          "type": "input",
+          "name": "PMODE"
+        },
+        "6": {
+          "net": "5V",
+          "type": "input",
+          "name": "SLEEP"
+        },
+        "7": {
+          "net": "VREF",
+          "type": "input",
+          "name": "VREF"
+        },
+        "12": {
+          "net": "GND",
+          "type": "input",
+          "name": "IMODE"
+        },
+        "13": {
+          "net": "FAULT_N",
+          "type": "open_collector",
+          "name": "FAULT"
+        },
+        "14": {
+          "net": "CS",
+          "type": "output",
+          "name": "CS"
+        }
+      },
+      "x": 45,
+      "y": 11,
+      "rotation": 0,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": "Only signal and low-current supply-tap pins installed. Main power/motor wires solder directly to carrier.",
+      "offboard_pins": {
+        "1": {
+          "net": null,
+          "type": "power_out",
+          "name": "VM unused"
+        },
+        "8": {
+          "net": null,
+          "type": "passive",
+          "name": "VIN direct pigtail"
+        },
+        "9": {
+          "net": null,
+          "type": "passive",
+          "name": "GND power direct pigtail"
+        },
+        "10": {
+          "net": null,
+          "type": "passive",
+          "name": "OUT1 direct motor wire"
+        },
+        "11": {
+          "net": null,
+          "type": "passive",
+          "name": "OUT2 direct motor wire"
+        }
+      }
+    },
+    {
+      "ref": "U1",
+      "mpn": "R-78E5.0-0.5",
+      "value": "R-78E5.0-0.5",
+      "footprint": "M5:RECOM_R78E",
+      "pins": {
+        "1": {
+          "net": "12V_FUSED",
+          "type": "power_in",
+          "name": "VIN"
+        },
+        "2": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND"
+        },
+        "3": {
+          "net": "5V",
+          "type": "power_out",
+          "name": "5V"
+        }
+      },
+      "x": 17,
+      "y": 8,
+      "rotation": 0,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "U2",
+      "mpn": "74LVC1G157GV,125",
+      "value": "74LVC1G157GV,125",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "pins": {
+        "1": {
+          "net": "CLOSE_RET",
+          "type": "input",
+          "name": "CLOSE_RET"
+        },
+        "2": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND"
+        },
+        "3": {
+          "net": "OPEN_RET",
+          "type": "input",
+          "name": "OPEN_RET"
+        },
+        "4": {
+          "net": "LIMIT_SELECTED",
+          "type": "output",
+          "name": "LIMIT_SELECTED"
+        },
+        "5": {
+          "net": "3V3",
+          "type": "power_in",
+          "name": "3V3"
+        },
+        "6": {
+          "net": "PH",
+          "type": "input",
+          "name": "PH"
+        }
+      },
+      "x": 60,
+      "y": 28,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C503437",
+      "note": ""
+    },
+    {
+      "ref": "U3",
+      "mpn": "SN74LVC1G11DBVR",
+      "value": "SN74LVC1G11DBVR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+      "pins": {
+        "1": {
+          "net": "RUN",
+          "type": "input",
+          "name": "RUN"
+        },
+        "2": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND"
+        },
+        "3": {
+          "net": "STOP_OK",
+          "type": "input",
+          "name": "STOP_OK"
+        },
+        "4": {
+          "net": "EN_HW",
+          "type": "output",
+          "name": "EN_HW"
+        },
+        "5": {
+          "net": "3V3",
+          "type": "power_in",
+          "name": "3V3"
+        },
+        "6": {
+          "net": "LIMIT_SELECTED",
+          "type": "input",
+          "name": "LIMIT_SELECTED"
+        }
+      },
+      "x": 70,
+      "y": 28,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C22046",
+      "note": ""
+    },
+    {
+      "ref": "U4",
+      "mpn": "MCP6002T-I/SN",
+      "value": "MCP6002T-I/SN",
+      "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+      "pins": {
+        "1": {
+          "net": "CS_BUF",
+          "type": "output",
+          "name": "OUTA"
+        },
+        "2": {
+          "net": "CS_BUF",
+          "type": "input",
+          "name": "INA-"
+        },
+        "3": {
+          "net": "CS_FILTER",
+          "type": "input",
+          "name": "INA+"
+        },
+        "4": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "VSS"
+        },
+        "5": {
+          "net": "NTC_FILTER",
+          "type": "input",
+          "name": "INB+"
+        },
+        "6": {
+          "net": "NTC_BUF",
+          "type": "input",
+          "name": "INB-"
+        },
+        "7": {
+          "net": "NTC_BUF",
+          "type": "output",
+          "name": "OUTB"
+        },
+        "8": {
+          "net": "3V3",
+          "type": "power_in",
+          "name": "VDD"
+        }
+      },
+      "x": 48,
+      "y": 36,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C7377",
+      "note": ""
+    },
+    {
+      "ref": "U5",
+      "mpn": "PCA9534PW,118",
+      "value": "PCA9534PW,118",
+      "footprint": "Package_SO:TSSOP-16_4.4x5mm_P0.65mm",
+      "pins": {
+        "1": {
+          "net": "GND",
+          "type": "input",
+          "name": "A0"
+        },
+        "2": {
+          "net": "GND",
+          "type": "input",
+          "name": "A1"
+        },
+        "3": {
+          "net": "GND",
+          "type": "input",
+          "name": "A2"
+        },
+        "4": {
+          "net": "CMD_OPEN",
+          "type": "input",
+          "name": "P0"
+        },
+        "5": {
+          "net": "CMD_CLOSE",
+          "type": "input",
+          "name": "P1"
+        },
+        "6": {
+          "net": "STOP_OK",
+          "type": "input",
+          "name": "P2"
+        },
+        "7": {
+          "net": "EN_HW",
+          "type": "input",
+          "name": "P3"
+        },
+        "8": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "VSS"
+        },
+        "9": {
+          "net": "GND",
+          "type": "input",
+          "name": "P4"
+        },
+        "10": {
+          "net": "GND",
+          "type": "input",
+          "name": "P5"
+        },
+        "11": {
+          "net": "GND",
+          "type": "input",
+          "name": "P6"
+        },
+        "12": {
+          "net": "GND",
+          "type": "input",
+          "name": "P7"
+        },
+        "13": {
+          "net": null,
+          "type": "open_collector",
+          "name": "INT unused"
+        },
+        "14": {
+          "net": "SCL",
+          "type": "input",
+          "name": "SCL"
+        },
+        "15": {
+          "net": "SDA",
+          "type": "bidirectional",
+          "name": "SDA"
+        },
+        "16": {
+          "net": "3V3",
+          "type": "power_in",
+          "name": "VDD"
+        }
+      },
+      "x": 84,
+      "y": 36,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C161197",
+      "note": ""
+    },
+    {
+      "ref": "U6",
+      "mpn": "SN74LVC2G17DCKR",
+      "value": "SN74LVC2G17DCKR",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "pins": {
+        "1": {
+          "net": "OPEN_RET",
+          "type": "input",
+          "name": "OPEN_RET"
+        },
+        "2": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND"
+        },
+        "3": {
+          "net": "CLOSE_RET",
+          "type": "input",
+          "name": "CLOSE_RET"
+        },
+        "4": {
+          "net": "CLOSE_OK",
+          "type": "output",
+          "name": "CLOSE_OK"
+        },
+        "5": {
+          "net": "3V3",
+          "type": "power_in",
+          "name": "3V3"
+        },
+        "6": {
+          "net": "OPEN_OK",
+          "type": "output",
+          "name": "OPEN_OK"
+        }
+      },
+      "x": 59,
+      "y": 19,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C50714",
+      "note": ""
+    },
+    {
+      "ref": "U7",
+      "mpn": "SN74LVC2G17DCKR",
+      "value": "SN74LVC2G17DCKR",
+      "footprint": "Package_TO_SOT_SMD:SOT-363_SC-70-6",
+      "pins": {
+        "1": {
+          "net": "ENC_A_FILTER",
+          "type": "input",
+          "name": "ENC_A_FILTER"
+        },
+        "2": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "GND"
+        },
+        "3": {
+          "net": "ENC_B_FILTER",
+          "type": "input",
+          "name": "ENC_B_FILTER"
+        },
+        "4": {
+          "net": "ENC_B",
+          "type": "output",
+          "name": "ENC_B"
+        },
+        "5": {
+          "net": "3V3",
+          "type": "power_in",
+          "name": "3V3"
+        },
+        "6": {
+          "net": "ENC_A",
+          "type": "output",
+          "name": "ENC_A"
+        }
+      },
+      "x": 84,
+      "y": 17,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C50714",
+      "note": ""
+    },
+    {
+      "ref": "U8",
+      "mpn": "TL431BIDBZR",
+      "value": "TL431BIDBZR",
+      "footprint": "Package_TO_SOT_SMD:SOT-23",
+      "pins": {
+        "1": {
+          "net": "VREF",
+          "type": "passive",
+          "name": "CATHODE"
+        },
+        "2": {
+          "net": "VREF_FB",
+          "type": "input",
+          "name": "REF"
+        },
+        "3": {
+          "net": "GND",
+          "type": "power_in",
+          "name": "ANODE"
+        }
+      },
+      "x": 32,
+      "y": 18,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C41283",
+      "note": ""
+    },
+    {
+      "ref": "R1",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "RUN",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 40,
+      "y": 26,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R2",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "PH",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 45,
+      "y": 26,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R3",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "EN_HW",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 76,
+      "y": 28,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R4",
+      "mpn": "0805W8F1004T5E",
+      "value": "1M",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CS",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "CS_FILTER",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 40,
+      "y": 30,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17514",
+      "note": ""
+    },
+    {
+      "ref": "R5",
+      "mpn": "0805W8F1004T5E",
+      "value": "1M",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CS_FILTER",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 40,
+      "y": 34,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17514",
+      "note": ""
+    },
+    {
+      "ref": "R6",
+      "mpn": "0805W8F2200T5E",
+      "value": "220",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CS_BUF",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "CS_ADC",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 36,
+      "y": 39,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17557",
+      "note": ""
+    },
+    {
+      "ref": "R7",
+      "mpn": "0805W8F1002T5E",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "NTC_FILTER",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 45,
+      "y": 42,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17414",
+      "note": ""
+    },
+    {
+      "ref": "R8",
+      "mpn": "0805W8F2200T5E",
+      "value": "220",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "NTC_BUF",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "NTC_ADC",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 36,
+      "y": 42,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17557",
+      "note": ""
+    },
+    {
+      "ref": "R9",
+      "mpn": "0805W8F1002T5E",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "FAULT_N",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 51,
+      "y": 24,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17414",
+      "note": ""
+    },
+    {
+      "ref": "R10",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "OPEN_RET",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 65,
+      "y": 18,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R11",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CLOSE_RET",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 70,
+      "y": 18,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R12",
+      "mpn": "0805W8F2200T5E",
+      "value": "220",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "STOP_OK",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 76,
+      "y": 36,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17557",
+      "note": ""
+    },
+    {
+      "ref": "R13",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CMD_OPEN",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 68,
+      "y": 40,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R14",
+      "mpn": "0805W8F3901T5E",
+      "value": "3.9k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CMD_CLOSE",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 68,
+      "y": 43,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17614",
+      "note": ""
+    },
+    {
+      "ref": "R15",
+      "mpn": "0805W8F4701T5E",
+      "value": "4.7k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "SDA",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 91,
+      "y": 35,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17673",
+      "note": ""
+    },
+    {
+      "ref": "R16",
+      "mpn": "0805W8F4701T5E",
+      "value": "4.7k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "SCL",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 91,
+      "y": 39,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17673",
+      "note": ""
+    },
+    {
+      "ref": "R17",
+      "mpn": "0805W8F2201T5E",
+      "value": "2.2k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "5V",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "ENC_A_RAW",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 76,
+      "y": 16,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17520",
+      "note": ""
+    },
+    {
+      "ref": "R18",
+      "mpn": "0805W8F2201T5E",
+      "value": "2.2k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "5V",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "ENC_B_RAW",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 76,
+      "y": 19,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17520",
+      "note": ""
+    },
+    {
+      "ref": "R19",
+      "mpn": "0805W8F1001T5E",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "ENC_A_RAW",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "ENC_A_FILTER",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 80,
+      "y": 22,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17513",
+      "note": ""
+    },
+    {
+      "ref": "R20",
+      "mpn": "0805W8F1001T5E",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "ENC_B_RAW",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "ENC_B_FILTER",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 87,
+      "y": 22,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17513",
+      "note": ""
+    },
+    {
+      "ref": "R21",
+      "mpn": "0805W8F1001T5E",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "12V_FUSED",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "VREF",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 28,
+      "y": 13,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17513",
+      "note": ""
+    },
+    {
+      "ref": "R22",
+      "mpn": "RT0805BRD07390RL",
+      "value": "390",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "VREF",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "VREF_FB",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 28,
+      "y": 18,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C865445",
+      "note": ""
+    },
+    {
+      "ref": "R23",
+      "mpn": "RT0805BRD071KL",
+      "value": "1k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "VREF_FB",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 28,
+      "y": 22,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C110774",
+      "note": ""
+    },
+    {
+      "ref": "R24",
+      "mpn": "0805W8F1002T5E",
+      "value": "10k",
+      "footprint": "Resistor_SMD:R_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CS",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 57,
+      "y": 41,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C17414",
+      "note": ""
+    },
+    {
+      "ref": "C1",
+      "mpn": "CL32B106KBJNNNE",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_1210_3225Metric",
+      "pins": {
+        "1": {
+          "net": "12V_FUSED",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 6,
+      "y": 17,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C138687",
+      "note": ""
+    },
+    {
+      "ref": "C2",
+      "mpn": "CL31A226KAHNNNE",
+      "value": "22uF",
+      "footprint": "Capacitor_SMD:C_1206_3216Metric",
+      "pins": {
+        "1": {
+          "net": "5V",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 26,
+      "y": 7,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C12891",
+      "note": ""
+    },
+    {
+      "ref": "C3",
+      "mpn": "CL21A106KAYNNNE",
+      "value": "10uF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "MCU5",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 32,
+      "y": 29,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C15850",
+      "note": ""
+    },
+    {
+      "ref": "C4",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 60,
+      "y": 24,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C5",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 70,
+      "y": 24,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C6",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 53,
+      "y": 32,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C9",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 84,
+      "y": 31,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C10",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 59,
+      "y": 15,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C11",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 84,
+      "y": 13,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C7",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "CS_FILTER",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 36,
+      "y": 34,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C8",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "NTC_FILTER",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 50,
+      "y": 42,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C12",
+      "mpn": "CL21B102KBCNNNC",
+      "value": "1nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "ENC_A_FILTER",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 80,
+      "y": 26,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C46653",
+      "note": ""
+    },
+    {
+      "ref": "C14",
+      "mpn": "CC0805KRX7R9BB104",
+      "value": "100nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "5V",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 26,
+      "y": 10,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C49678",
+      "note": ""
+    },
+    {
+      "ref": "C13",
+      "mpn": "CL21B102KBCNNNC",
+      "value": "1nF",
+      "footprint": "Capacitor_SMD:C_0805_2012Metric",
+      "pins": {
+        "1": {
+          "net": "ENC_B_FILTER",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "2"
+        }
+      },
+      "x": 87,
+      "y": 26,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C46653",
+      "note": ""
+    },
+    {
+      "ref": "D1",
+      "mpn": "SS14",
+      "value": "SS14",
+      "footprint": "Diode_SMD:D_SMA",
+      "pins": {
+        "1": {
+          "net": "MCU5",
+          "type": "power_out",
+          "name": "K"
+        },
+        "2": {
+          "net": "5V",
+          "type": "passive",
+          "name": "A"
+        }
+      },
+      "x": 21,
+      "y": 22,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C2480",
+      "note": ""
+    },
+    {
+      "ref": "D3",
+      "mpn": "SS14",
+      "value": "SS14",
+      "footprint": "Diode_SMD:D_SMA",
+      "pins": {
+        "1": {
+          "net": "STOP_OK",
+          "type": "passive",
+          "name": "K"
+        },
+        "2": {
+          "net": "FAULT_N",
+          "type": "passive",
+          "name": "A"
+        }
+      },
+      "x": 76,
+      "y": 41,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C2480",
+      "note": "STOP falling edge also pulls existing FAULT GPIO low for latched interrupt."
+    },
+    {
+      "ref": "J1",
+      "mpn": "TB0011-350-02GR",
+      "value": "TB0011-350-02GR",
+      "footprint": "M5:Terminal_2",
+      "pins": {
+        "1": {
+          "net": "12V_IN",
+          "type": "power_out",
+          "name": "12V_IN"
+        },
+        "2": {
+          "net": "GND",
+          "type": "power_out",
+          "name": "GND"
+        }
+      },
+      "x": 5,
+      "y": 6,
+      "rotation": 0,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "J2",
+      "mpn": "TB0011-350-02GR x2 interlocked",
+      "value": "TB0011-350-02GR x2 interlocked",
+      "footprint": "M5:Terminal_4",
+      "pins": {
+        "1": {
+          "net": "5V",
+          "type": "passive",
+          "name": "5V"
+        },
+        "2": {
+          "net": "OPEN_RET",
+          "type": "passive",
+          "name": "OPEN_RET"
+        },
+        "3": {
+          "net": "5V",
+          "type": "passive",
+          "name": "5V"
+        },
+        "4": {
+          "net": "CLOSE_RET",
+          "type": "passive",
+          "name": "CLOSE_RET"
+        }
+      },
+      "x": 62,
+      "y": 5,
+      "rotation": 0,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "J3",
+      "mpn": "TB0011-350-03GR",
+      "value": "TB0011-350-03GR",
+      "footprint": "M5:Terminal_3",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "3V3"
+        },
+        "2": {
+          "net": "CMD_OPEN",
+          "type": "passive",
+          "name": "CMD_OPEN"
+        },
+        "3": {
+          "net": "CMD_CLOSE",
+          "type": "passive",
+          "name": "CMD_CLOSE"
+        }
+      },
+      "x": 62,
+      "y": 49,
+      "rotation": 180,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "J4",
+      "mpn": "TB0011-350-02GR",
+      "value": "TB0011-350-02GR",
+      "footprint": "M5:Terminal_2",
+      "pins": {
+        "1": {
+          "net": "3V3",
+          "type": "passive",
+          "name": "3V3"
+        },
+        "2": {
+          "net": "STOP_OK",
+          "type": "passive",
+          "name": "STOP_OK"
+        }
+      },
+      "x": 80,
+      "y": 49,
+      "rotation": 180,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "J5",
+      "mpn": "TB0011-350-02GR",
+      "value": "TB0011-350-02GR",
+      "footprint": "M5:Terminal_2",
+      "pins": {
+        "1": {
+          "net": "NTC_FILTER",
+          "type": "passive",
+          "name": "NTC_FILTER"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "GND"
+        }
+      },
+      "x": 41,
+      "y": 49,
+      "rotation": 180,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "J6",
+      "mpn": "TB0011-350-02GR x2 interlocked",
+      "value": "TB0011-350-02GR x2 interlocked",
+      "footprint": "M5:Terminal_4",
+      "pins": {
+        "1": {
+          "net": "5V",
+          "type": "passive",
+          "name": "5V"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "GND"
+        },
+        "3": {
+          "net": "ENC_A_RAW",
+          "type": "passive",
+          "name": "ENC_A_RAW"
+        },
+        "4": {
+          "net": "ENC_B_RAW",
+          "type": "passive",
+          "name": "ENC_B_RAW"
+        }
+      },
+      "x": 95,
+      "y": 18,
+      "rotation": 270,
+      "assembly": "hand",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "F1",
+      "mpn": "0467.500NR",
+      "value": "500mA / 32V",
+      "footprint": "Fuse:Fuse_0603_1608Metric",
+      "pins": {
+        "1": {
+          "net": "12V_IN",
+          "type": "passive",
+          "name": "1"
+        },
+        "2": {
+          "net": "12V_FUSED",
+          "type": "power_out",
+          "name": "2"
+        }
+      },
+      "x": 5,
+      "y": 12,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C206990",
+      "note": ""
+    },
+    {
+      "ref": "D2",
+      "mpn": "SMBJ15A-13-F",
+      "value": "SMBJ15A-13-F",
+      "footprint": "Diode_SMD:D_SMB",
+      "pins": {
+        "1": {
+          "net": "12V_FUSED",
+          "type": "passive",
+          "name": "K"
+        },
+        "2": {
+          "net": "GND",
+          "type": "passive",
+          "name": "A"
+        }
+      },
+      "x": 7,
+      "y": 23,
+      "rotation": 0,
+      "assembly": "factory",
+      "lcsc": "C135046",
+      "note": ""
+    },
+    {
+      "ref": "H1",
+      "mpn": "M3 mounting hole",
+      "value": "M3 mounting hole",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "pins": {},
+      "x": 32,
+      "y": 5,
+      "rotation": 0,
+      "assembly": "mechanical",
+      "lcsc": null,
+      "note": ""
+    },
+    {
+      "ref": "H2",
+      "mpn": "M3 mounting hole",
+      "value": "M3 mounting hole",
+      "footprint": "MountingHole:MountingHole_3.2mm_M3",
+      "pins": {},
+      "x": 95,
+      "y": 46,
+      "rotation": 0,
+      "assembly": "mechanical",
+      "lcsc": null,
+      "note": ""
+    }
+  ],
+  "limit_return_to_gpio": "SN74LVC2G17DCKR",
+  "digital_interfaces_5v_tolerant_ioff": true,
+  "power": {
+    "regulator_5v_a": 0.5,
+    "v5_max": 5.25,
+    "v12_min": 11.4,
+    "logic_5v_budget_a": 0.4,
+    "buck_efficiency_floor": 0.75,
+    "input_quiescent_a": 0.01,
+    "motor_chop_nominal_a": 3.8696226436858545,
+    "chop_bound_fraction": 0.12
+  },
+  "encoder": {
+    "optional": true,
+    "supply_v": 5,
+    "supply_max_ma": 25,
+    "output": "two quadrature channels, 0-5V push-pull or NPN open collector",
+    "max_ab_cycles_hz": 5000,
+    "default_enabled": false
+  },
+  "pca9534": {
+    "address": 32,
+    "input_mask": 255,
+    "bits": {
+      "CMD_OPEN": 0,
+      "CMD_CLOSE": 1,
+      "STOP_OK": 2,
+      "EN_HW": 3
+    }
+  },
+  "hardware_enable": "RUN AND STOP_OK AND (PH ? CLOSE_RET : OPEN_RET)",
+  "motor_power_route": "Direct 16 AWG soldered driver pigtails; PCB J1 is a fused low-current supply tap only."
+}

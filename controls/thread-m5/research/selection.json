@@ -1,0 +1,170 @@
+{
+  "date": "2026-10-25",
+  "delivery_zip": "94131",
+  "currency": "USD",
+  "items": [
+    {
+      "id": "M5_MCU",
+      "vendor": "DigiKey",
+      "sku": "102010574",
+      "item": "XIAO ESP32-C6 three-pack",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 15.86,
+      "line_total": 15.86,
+      "url": "https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/102010574/24814475",
+      "note": "One module used, two spare. Single 113991254 listing was out of stock; three-pack consolidates DigiKey shipping.",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_ANT",
+      "vendor": "DigiKey",
+      "sku": "103990623",
+      "item": "Seeed 2.4 GHz U.FL antenna",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 2.38,
+      "line_total": 2.38,
+      "url": "https://www.digikey.com/en/products/detail/seeed-technology-co-ltd/103990623/18724506",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_REG",
+      "vendor": "DigiKey",
+      "sku": "R-78E5.0-0.5",
+      "item": "RECOM 5 V / 500 mA switching regulator",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 3.76,
+      "line_total": 3.76,
+      "url": "https://www.digikey.com/en/products/detail/recom-power/R-78E5-0-0-5/2834904",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_J2P",
+      "vendor": "DigiKey",
+      "sku": "TB0011-350-02GR",
+      "item": "3.5 mm pitch two-position screw terminal",
+      "need": 7,
+      "buy": 7,
+      "unit_price": 0.57,
+      "line_total": 3.99,
+      "url": "https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/TB0011-350-02GR/27804500",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_J3P",
+      "vendor": "DigiKey",
+      "sku": "TB0011-350-03GR",
+      "item": "3.5 mm pitch three-position screw terminal",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 0.83,
+      "line_total": 0.83,
+      "url": "https://www.digikey.com/en/products/detail/same-sky-formerly-cui-devices/TB0011-350-03GR/27804498",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_HDR",
+      "vendor": "DigiKey",
+      "sku": "PBC07SAAN",
+      "item": "Seven-position breakaway header",
+      "need": 4,
+      "buy": 4,
+      "unit_price": 0.67,
+      "line_total": 2.68,
+      "url": "https://www.digikey.com/en/products/detail/sullins-connector-solutions/PBC07SAAN/859628",
+      "note": "Cut two seven-pin XIAO rows, one six-pin and one three-pin driver row. 28 pins bought, 23 used. Insulator floats in 6 mm gap; see assembly drawing/instructions.",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_TOGGLE",
+      "vendor": "DigiKey",
+      "sku": "3-1825137-8",
+      "item": "Gold SPDT momentary OPEN\u2013OFF\u2013CLOSE toggle",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 6.95,
+      "line_total": 6.95,
+      "url": "https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/3-1825137-8/1021797",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_STOP",
+      "vendor": "DigiKey",
+      "sku": "8125SHZBE",
+      "item": "Gold SPDT momentary pushbutton, wired NC STOP",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 11.55,
+      "line_total": 11.55,
+      "url": "https://www.digikey.com/en/products/detail/c-k/8125SHZBE/181361",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "M5_CAP",
+      "vendor": "DigiKey",
+      "sku": "752703000",
+      "item": "Red STOP pushbutton cap",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 0.92,
+      "line_total": 0.92,
+      "url": "https://www.digikey.com/en/products/detail/c-k/752703000/241399",
+      "note": "",
+      "checked": "2026-10-25 public USD product listing; not checkout"
+    }
+  ],
+  "stock_additions_usd": 48.92,
+  "assembly_quote_status": "User chose estimate rather than JLCPCB account sign-in. No BOM/CPL matching or factory placement approval performed.",
+  "assembly_estimate": {
+    "quantity_bare": 5,
+    "quantity_smt_assembled": 2,
+    "factory_placements_per_board": 49,
+    "unique_factory_skus": 23,
+    "bare_board_observed_usd": 4.0,
+    "bare_board_observed_scope": "Uploaded current Gerber accepted as two layers, 55 by 100 mm. Screenshot jlc-terms-step.png.",
+    "setup_usd": 8.18,
+    "stencil_usd": 1.53,
+    "placement_confirmation_usd": 0.45,
+    "components_and_attrition_estimate_usd": [
+      12,
+      24
+    ],
+    "extended_feeders_estimate_usd": [
+      24.56,
+      49.12
+    ],
+    "placement_and_process_allowance_usd": [
+      2,
+      5
+    ],
+    "lot_estimate_before_shipping_usd": [
+      53,
+      93
+    ],
+    "country_level_shipping_display_usd": 31.49,
+    "shipping_scope": "JLC country-level DHL DDP display, not address/ZIP-specific checkout quote; may change with assembled shipment.",
+    "lot_planning_with_shipping_usd": [
+      85,
+      125
+    ],
+    "tax_tariff_scope": "No final taxes, duty or exact delivered total verified; do not add stale M4 tariffs as if current."
+  },
+  "encoder": {
+    "required_for_open_close_stop": false,
+    "factory_interface": "J6, 5 V/GND/A/B quadrature, max25mA",
+    "mechanical_selection": "Not released: actual-pulley mounting unresolved, default firmware disabled.",
+    "price_allowance_usd": [
+      30,
+      60
+    ],
+    "not_included_in_current_buy": true
+  }
+}

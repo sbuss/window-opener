@@ -1,0 +1,7 @@
+__pycache__/
+firmware/build/
+*.kicad_prl
+*.lck
+*.kicad_pcb~
+*.kicad_sch~
+firmware/M5/build/

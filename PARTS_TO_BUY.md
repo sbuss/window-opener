@@ -1,5 +1,7 @@
-# Current transom buying list — M4
+# Current parts —T9 / M5 prototype
 
-[Buying list](procurement/2026-10-24/BUYING_LIST.md): **$372.72 stock parts**, $19.92 more than M3. Existing supplier groups retained. [M4.1 maintained controls and installation](controls/manual-m4/README.md) · [Firmware ZIP](controls/manual-m4/firmware.zip) · [Current model](revisions/rev-t9-value-drive/output/comparison.html).
+[Full buying list with links](procurement/2026-10-25/BUYING_LIST.md) · [CSV](procurement/2026-10-25/buying_list.csv) · [PCB prices/files](controls/thread-m5/PRICING.md) · [Visual review](controls/thread-m5/review.html)
 
-Planning figure $455.83 includes previous freight and tariff allowances; M4 DigiKey rates/tariffs are unconfirmed. Tax, McMaster freight, fabrication and printing additional. No orders. Mechanical geometry and fabrication/print files unchanged.
+**$388.42 stock merchandise**, plus **estimated$53–93** for5bareboards/2SMT-assembledcarriers. Shipping,tax,metalwork/printing and optionalpulleyencoder are additional. One set of stockmodules is included;sparecarrier is not asecondcompletecontroller. JLCestimatewas explicitly chosen instead oflogin;no exact delivered total,order or factoryplacementapproval.
+
+All new stockelectronics group intoDigiKey. Existingmechanicalsources remain. Threadfirmware currentlybuilt;MatteroverWiFirecommendedbased on reportedcoverage,pendingchoice. SameC6fits both. Before assemblyuse [instructions](controls/thread-m5/ASSEMBLY.md) and [physical acceptance](controls/thread-m5/COMMISSIONING.md). OldM4list remains archived inprocurement/2026-10-24/.

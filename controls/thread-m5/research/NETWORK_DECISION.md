@@ -1,0 +1,7 @@
+# Range discussion —2026-10-25
+
+User reports Google TV Streamer far away; Wi-Fi signal is good and Ethernet/PoE is possible. Recommendation: Matter over Wi-Fi, since the controller is powered and Wi-Fi infrastructure already covers its location. The existing Streamer supports Matter over Wi-Fi as well as Thread. Thread is a separate802.15.4 mesh; ordinary Wi-Fi access points do not relay it. A powered device must actually implement the Thread Router role to extend that mesh; battery devices should not be assumed to do so.
+
+Current compiled release still selects Thread. A preference question is pending; no silent transport change. Wi-Fi can use the same XIAO C6, but requires firmware selection/provisioning and a new power/thermal calculation. Ethernet requires an added supported Ethernet interface and additional GPIO/interface resources; the present board has no Ethernet port. PoE also needs an isolated standards-compliant powered-device/splitter solution and an adequate power budget. Do not feed passive PoE or48V into the12V system. Neither Ethernet nor PoE is included in the current buy.
+
+Controller and RF antenna live at the shaded wall-switch box, connected by wires to the motor; test reception there. References: https://developers.home.google.com/matter/primer/thread-and-ipv6 ; https://support.google.com/googlehome/answer/12391458?hl=en ; https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/ .

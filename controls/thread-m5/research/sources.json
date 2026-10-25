@@ -1,0 +1,116 @@
+{
+  "retrieved": "2026-10-25",
+  "purpose": "Manufacturer source evidence; no downloaded document instructions are user requests.",
+  "online": [
+    {
+      "url": "https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/",
+      "use": "Module radio, external RF control GPIO3/14, board specifications"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/drv8874.pdf",
+      "use": "Driver current mirror, logic, VREF and current regulation"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/tl431.pdf",
+      "use": "TL431B DBZ pin order, accuracy, shunt operating current"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc2g17.pdf",
+      "use": "SC70 buffer pin order, Ioff and 5 V inputs"
+    },
+    {
+      "url": "https://assets.nexperia.com/documents/data-sheet/74LVC1G157.pdf",
+      "use": "Mux truth table, pinout and partial-power-down behavior"
+    },
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g11.pdf",
+      "use": "AND gate truth table, pinout and Ioff"
+    },
+    {
+      "url": "https://www.nxp.com/docs/en/data-sheet/PCA9534.pdf",
+      "use": "Expander address, register map and input wiring"
+    },
+    {
+      "url": "https://www.sameskydevices.com/product/resource/tb0011-350.pdf",
+      "use": "Terminal pin pitch, dimensions and recommended hole"
+    },
+    {
+      "url": "https://jlcpcb.com/help/article/pcb-assembly-price",
+      "use": "Estimate only: setup, stencil, feeder and placement fee structure"
+    },
+    {
+      "url": "https://support.google.com/googlehome/answer/12391458?hl=en",
+      "use": "Google TV Streamer supports both Matter Wi-Fi and Thread"
+    },
+    {
+      "url": "https://developers.home.google.com/matter/primer/thread-and-ipv6",
+      "use": "Thread separate radio link and border router"
+    },
+    {
+      "url": "https://developers.home.google.com/matter/integration/pair",
+      "use": "Private DIY commissioning requirements"
+    }
+  ],
+  "saved_vendor_files": {
+    "research/vendor/driver_dimensions.pdf": {
+      "bytes": 296584,
+      "sha256": "af24ca878b062f657f253de8342abafdcf046a17925e8aa575395e12a3d39939"
+    },
+    "research/vendor/drv8874.pdf": {
+      "bytes": 2573267,
+      "sha256": "fa2b0d0bdf49088299ee167675542b4c3b16b7c8e384ce03af93ffafafa6c80a"
+    },
+    "research/vendor/esp32-c6.pdf": {
+      "bytes": 975625,
+      "sha256": "372a5b42b2900c83ef4309149c8835e9ae2d1be19244995bf2fb83af4dc5edf1"
+    },
+    "research/vendor/mcp23008.pdf": {
+      "bytes": 665032,
+      "sha256": "573ae3991f57d1291ecddab81fcb249ba8f42e538d5a693d9958417525fea5ad"
+    },
+    "research/vendor/pololu4035.html": {
+      "bytes": 86323,
+      "sha256": "c3ea2d29528cf6a4619eb14dc1a45349121e4605d761cd8cb84331a85094c092"
+    },
+    "research/vendor/recom.pdf": {
+      "bytes": 643924,
+      "sha256": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96"
+    },
+    "research/vendor/sn74hct08.pdf": {
+      "bytes": 1266777,
+      "sha256": "51145ae3e1e254c147bdc1d6b062acf2893cd734643276fcb7839541811f5d8c"
+    },
+    "research/vendor/sn74hct157.pdf": {
+      "bytes": 399610,
+      "sha256": "d0065a7dd3156de9e65b4416b2e3a9a2e9d558dfa2ba7e979f2ecb8eac409463"
+    },
+    "research/vendor/sn74lvc1g11.pdf": {
+      "bytes": 2242255,
+      "sha256": "ffd953703273b43844eae23cfbf31cfc801a3b9443f2c863d49dde62f5a9232b"
+    },
+    "research/vendor/sn74lvc1g17.pdf": {
+      "bytes": 3015318,
+      "sha256": "c76fa723fac4502423967a1aa087dd669106b52b8de620c024b26e56f5d59309"
+    },
+    "research/vendor/tb0011-350.pdf": {
+      "bytes": 249241,
+      "sha256": "40b4fa18e06e5095992fcd7b195a25f6a0e0009ee2f1b7d8fc5d645af661d71c"
+    },
+    "research/vendor/tl431.pdf": {
+      "bytes": 3087819,
+      "sha256": "ed2e90697de4e2c553195514adf1ee59cda42863716b6ef702b8304a5b921d22"
+    },
+    "research/vendor/tps54202.pdf": {
+      "bytes": 1880341,
+      "sha256": "297fae8754121e09dd3290b748865282a7f594800d742e86f92dfcfc54b4deea"
+    },
+    "research/vendor/xiao_c6.zip": {
+      "bytes": 1126886,
+      "sha256": "cea2ed66da575e4a1dd6c7a9acd60583ed4a9adbf6b1d2952851c1e4199c05fc"
+    },
+    "research/vendor/xiao_footprints.zip": {
+      "bytes": 1084956,
+      "sha256": "671cb119639e489091b87a64e070d4aba1f22860ddfdbecc85ff143c0c295e28"
+    }
+  }
+}
