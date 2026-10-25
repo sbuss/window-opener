@@ -1,0 +1,172 @@
+{
+  "hinge_adjustment_mode": "Complete hinge and its fasteners translate alongX;chassis remains nominal",
+  "hinge_x_offset_mm": -1.0,
+  "slot_offset_mm": 3.0,
+  "native_sha256": "c24d8b186bb3c2a4c9807e7ec981096445e89d859aafa106c7bad8215a1668b2",
+  "baseline_preserved": true,
+  "nominal_pairs": 3060,
+  "nominal_collisions": [],
+  "release_poses": [
+    {
+      "pitch_deg": -0.2,
+      "spring_length_mm": 21.423662694456716,
+      "spring_reference_N": 149.33293010271203,
+      "collisions": []
+    },
+    {
+      "pitch_deg": 0,
+      "spring_length_mm": 21.0,
+      "spring_reference_N": 154.79811221243997,
+      "collisions": []
+    },
+    {
+      "pitch_deg": 0.3,
+      "spring_length_mm": 20.36423999650856,
+      "spring_reference_N": 162.9993162424941,
+      "collisions": []
+    }
+  ],
+  "site_poses": [
+    {
+      "crank_deg": -68,
+      "pitch_deg": -0.2,
+      "collisions": []
+    },
+    {
+      "crank_deg": -68,
+      "pitch_deg": 0,
+      "collisions": []
+    },
+    {
+      "crank_deg": -68,
+      "pitch_deg": 0.6,
+      "collisions": []
+    },
+    {
+      "crank_deg": -68,
+      "pitch_deg": 1.1,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": -0.2,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": 0,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": 0.6,
+      "collisions": []
+    },
+    {
+      "crank_deg": 18,
+      "pitch_deg": 1.1,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": -0.2,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": 0,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": 0.6,
+      "collisions": []
+    },
+    {
+      "crank_deg": 48,
+      "pitch_deg": 1.1,
+      "collisions": []
+    }
+  ],
+  "all_solids_valid": true,
+  "physical_validation": false,
+  "scope": "Sampled exact-solid geometry;upper washer/cover ground-end contact separately approximated;not strength,wear or measured site proof.",
+  "pass_all": true,
+  "stock_coaxial_fit_witnesses": [
+    {
+      "part": "Flexible_6_to_6_coupler",
+      "interior_witnesses": 113,
+      "z_span_mm": [
+        -52.79999999999998,
+        -41.89999991158984
+      ]
+    },
+    {
+      "part": "HD_Nub_0",
+      "interior_witnesses": 132,
+      "z_span_mm": [
+        -19.65000352018989,
+        -9.75000352018989
+      ]
+    },
+    {
+      "part": "Front_inner_race_spacer",
+      "interior_witnesses": 132,
+      "z_span_mm": [
+        -21.650000000000006,
+        -19.750000000000007
+      ]
+    },
+    {
+      "part": "Stock_bearing_cartridge",
+      "interior_witnesses": 264,
+      "z_span_mm": [
+        -37.91165254492962,
+        -21.532485878262985
+      ]
+    },
+    {
+      "part": "Rear_inner_race_spacer",
+      "interior_witnesses": 132,
+      "z_span_mm": [
+        -41.80000000000001,
+        -37.900000000000006
+      ]
+    }
+  ],
+  "stock_mount_thread_core_checks": [
+    {
+      "part": "Motor_clamp_37",
+      "x_mm": -16,
+      "insertion_mm": 5.250699999999999,
+      "tip_reserve_mm": 0.5,
+      "witnesses": 15,
+      "core_hits": []
+    },
+    {
+      "part": "Motor_clamp_37",
+      "x_mm": 16,
+      "insertion_mm": 5.250699999999999,
+      "tip_reserve_mm": 0.5,
+      "witnesses": 15,
+      "core_hits": []
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": -16,
+      "insertion_mm": 4.2507,
+      "tip_reserve_mm": 0.5,
+      "witnesses": 15,
+      "core_hits": []
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x_mm": 16,
+      "insertion_mm": 4.2507,
+      "tip_reserve_mm": 0.5,
+      "witnesses": 15,
+      "core_hits": []
+    }
+  ],
+  "stock_fit_method": "Nominal supplier-compatible bore interfaces:3 axial stations per bore,including both bearing centres and\u00b11.5mm;3 radii,outer radius2.999mm;coupling manufacturer screw-tip solids excluded from bore-wall check as intentional clamping contact. Set-screw contact intentional. Not a manufactured tolerance or grip proof."
+}

@@ -1,5 +1,15 @@
 # Model milestones
 
+## T9 / M3 / VE2 functional value release — 2026-10-24
+
+Branch `codex/dimensional-torque-audit`. Ranked all54originalVE1purchase lines and recorded38functional candidate comparisons. User acceptedabout30–35secondtravelinstead oftheprevious19–25secondcandidate. SelectedPololu4742motor/4035current-limiteddriver,MeanWellGST60A12-P1Jsupply,Switchcraft721A5Ajack,5Afuse,Hammond1591DBKFRABSbox andtwoLoctite222MScapsules. Stockmotor37mmclamp/10mmrisers/M4x20screwsaccountfor7mmeccentricoutput;axlebearings/tire/shaft/coupling/spring/hinge/interfacesretained. MechanicalM4/M5standardization preserved.
+
+Native T9,assemblySTEP,sourceparameters/reviewmesh andupdatedS01SendCutSendbase haveanR8free-cornerround raisingmotorclearancefrom0.683to1.265mm. No hole,bend,springseat orcoverfixing moves;othermetal andASAgeometry retainedbyte-for-byte. All18geometric/exportchecks passincludingninecombinedhinge/slotcases;changedinterfaceaudit,numericalspeed/current/heatcalculations and12PH/ENmanualfaultlogiccasesalso pass. These are digitalchecks,notphysicalvalidation. Pololumotorhasnopublishedambientrating;do notinheritoldmotor60°C. ExplicitM3commissioninglimitsincluderunning<=1.375A,briefbreakaway,case/head-air<55°C,wall-boxair<40°C,driverboard<70°C,>=60srest andendpoint/traction/hotsoaktests. Stackedhot/low-voltagestartcasehaslimitedtorquemargin andisdisclosedinthecomparison. No140°Froomorunattendedqualification.
+
+PricesandshippingstatusareintheversionedVE2ledger;McMasterfreight remainsunconfirmedatuserrequest. Tax,custommetal/printing,tools andwall-specificfixingsareoutsidecomparison. Quote-onlycartchanges;noorder,payment,quoteemail,pushorremotecreated. T8.1 native SHA256 remains965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8. Previousnativefiles/tagsremainpreserved. T9generatorguardsagainstoverwritingnativeGUIedits.
+
+Current VE2 pricing: **$352.80 stock merchandise; $435.91 including stated shipping allowances and estimated tariffs**, $85.86 below VE1 before changed or unknown freight differences. ServoCity and Pololu were requoted for 94131. Tax, intentionally unconfirmed McMaster freight, fabrication and printing are additional.
+
 ## Fixed-design McMaster consolidation comparison — 2026-10-24
 
 Procurement study only on `codex/dimensional-torque-audit`; no BOM,cart,circuit,native CAD or manufacturing change. Ten nominally interchangeable standard hardware lines cost$85.11 in McMaster minimum packs versus$6.86 individually at BelMetric. Same54 required pieces,585 purchased pieces. Two finishing washers remain unmatched to the existing seat/stack; a ten-line move removes no supplier. Alternative stock$506.38; comparable total$590.82 plus changed BelMetric and McMaster freight,or$600.02 using BelMetric's previous$9.20 rate as a sensitivity. Current route remains$521.77 plus intentionally unconfirmed McMaster freight. Tax,custom metal and printing are additional.

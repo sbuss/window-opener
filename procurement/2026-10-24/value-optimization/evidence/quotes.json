@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-24",
+  "zip": "94131",
+  "orders_placed": false,
+  "Pololu": {
+    "items": {
+      "4742": 38.95,
+      "4035": 11.94
+    },
+    "stock_motor": 45,
+    "subtotal": 50.89,
+    "shipping": 7.45,
+    "shipping_method": "USPS Ground Advantage",
+    "quote_basis": "Live two-line cart estimate,USA residence94131"
+  },
+  "DigiKey": {
+    "direct_and_Winco_lines": 18,
+    "subtotal": 112.08,
+    "estimated_tariff": 22.64,
+    "cart_direct_shipping": 8.49,
+    "estimated_tax": 11.62,
+    "Winco_shipping_previous_checkout": 16.9,
+    "new_checkout_attempt": "Submitted previously authorized destination to shipping step;subsequent browser command timed out.No payment or order.No new all-in checkout total claimed."
+  },
+  "McMaster": {
+    "91458A130_each": 3.41,
+    "quantity": 2,
+    "shipping": null,
+    "reason": "User explicitly asked to leave McMaster freight unconfirmed"
+  },
+  "ServoCity": {
+    "1502-0006-0100": 2.29,
+    "1400-0032-0037": 8.99,
+    "prior_shipping": 11.99,
+    "current_shipping_requote": 8.91,
+    "shipping_method": "USPS Ground Advantage (5-10 days)",
+    "subtotal": 49.15,
+    "quote_basis": "Live revised ten-line cart to San Francisco CA 94131",
+    "cart_tax": 4.23,
+    "cart_grand_total": 62.29,
+    "evidence": "servocity-final-quote.png"
+  },
+  "BelMetric": {
+    "prior_shipping": 9.2,
+    "current_shipping_requote": null
+  },
+  "AndyMark": {
+    "unchanged_basket": 9.2,
+    "prior_confirmed_shipping": 9.52
+  }
+}

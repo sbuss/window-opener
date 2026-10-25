@@ -1,0 +1,55 @@
+id,item,baseline_cost,vendor,family,priority,cheaper_likelihood,rationale
+DRV1,G2High-Power Motor Driver18v17,44.95,Pololu,motor_bundle,1,High,"Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+PS1,12 V8.5 A102 W external desktop supply,44.7,DigiKey,motor_bundle,1,High,"Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+D01,"437 RPM HD Premium planetary gearmotor, 12 V",39.99,ServoCity,motor_bundle,1,High,"Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+J1,Panel4-pin power-DIN socket,2.7,DigiKey,motor_bundle,1,High,"Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+R4,18kOhm1%1/4 W current-limit resistor,0.1,DigiKey,motor_bundle,1,High,"Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+C_TUBE,"UV-resistant flexible nylon MPT conduit, 5/16 trade",25.5,McMaster-Carr,wiring,2,High,"Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+C_FIT,M16 straight fitting for 5/16 trade MPT conduit,18.98,McMaster-Carr,wiring,2,High,"Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+W16,"16 AWG stranded tinned-copper lead wire, 50 ft black spool",16.41,McMaster-Carr,wiring,2,High,"Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+W22,"22 AWG stranded tinned-copper signal wire, 100 ft black spool",12.91,McMaster-Carr,wiring,2,High,"Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+C_NUT,M16 conduit fitting locknut,5.04,McMaster-Carr,wiring,2,High,"Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+W22_RESERVE,"22 AWG stranded tinned-copper signal wire, 25 ft white spool",3.91,McMaster-Carr,wiring,2,High,"Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+H01,30 x30 aluminum stock hinge,14.72,JW Winco,hinge,3,High,Single-item marketplace freight exceeds part price;stock alternatives need real geometry and load-path equivalence.
+BOX1,90 x 90 x 60 mm polycarbonate wall box,21.95,DigiKey,wall_box,4,High,Indoor shaded control box can use stock FRABS instead of sealed polycarbonate;check actual component keepouts.
+F35,Removable low-strength threadlocker,18.47,McMaster-Carr,threadlocker,5,High,Tiny consumed volume versus whole10mL bottle;small low-strength packages preserve fastening method.
+H08,Single stainless compression spring,21.86,McMaster-Carr,spring,6,Medium,"Five-pack is wasteful,but rate,working length,bore and stop must all match."
+"LO,LC",Sealed gold-contact roller-lever limits,24.62,DigiKey,limits,7,Medium,Sealed microload contacts needed;cheaper power-contact switches are not equivalent at2mA.
+D10,Stock32mm bearing-cartridge clamp,17.98,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+D05,Stock dual-bearing6mm cartridge,9.99,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+D02,"2 inch Stealth wheel, BLACK 60A",7.2,AndyMark,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+D07,6mm to 6mm flexible clamp coupling,6.99,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+D11,"Stock stainless6mmD shaft,60mm long",3.39,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+P03,Rear6IDx8ODx4mm inner-ring spacer,2.49,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+P02,6mm ID / 8mm OD / 2mm spacer,2.29,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+D03,"6mm D-bore HD Nub, single boss",2.0,AndyMark,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+T7_UPPER5,4ID6OD5mm metal spacer,1.94,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+S32,"3mm spacer,4mm ID /6mm OD",1.79,ServoCity,drivetrain,8,Medium,Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining.
+FH1,Inline ATO/ATC fuse holder,7.37,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+AC1,"Grounded NEMA5-15P to C13 cord,7.5 ft",6.98,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+SW1,Gold SPDT momentary(Open)-OFF-(Close) toggle,6.95,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+PCB1,Quarter Perma-Proto board55x44 mm,3.95,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+C1,100 nF 50 V X7R radial ceramic,2.37,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+HS2,"Qualtek 1/4 in heat shrink, 20 pieces x 6 in",1.61,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+HS1,"Qualtek 1/8 in heat shrink, 28 pieces x 6 in",1.51,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+TVS1,Bidirectional motor transient suppressor,1.41,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+CB1,470uF35 V105 C low-ESR bulk capacitor,1.07,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+F1+spare,10 A32 V ATO fuse,0.94,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+"R1,R2,R3",3.9kOhm1%1/4 W pulldown,0.3,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+U1,5 V100 mA TO-92 regulator,0.27,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+"D1,D2",Small-signal OR diodes,0.2,DigiKey,control_parts,9,Low,Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions.
+H02,"304 stainless U-bolt,1/4-20,1-1/8 ID,2 inch inside height;two nuts included",4.25,McMaster-Carr,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+H11,20mm stainless spring-stop sleeve,3.84,McMaster-Carr,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+F01,6-32 x1-1/4 inch socket screw,3.68,McMaster-Carr,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T2_FIN4,M4 solid stainless countersunk finishing washer,1.28,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T2_M4_CS20,M4x20 countersunk socket screw,1.08,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+H07,M5x70 countersunk socket spring adjuster,0.92,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+L_M3_20,M3x20 stock socket screw for factory limit holes,0.88,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T2_M4_CS12,M4x12 countersunk socket screw,0.84,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+L_M3_NUT,M3 stock hex nut,0.7,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T_N5,M5 all-metal locking nut,0.64,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T_N4,Standard M4 DIN934 hex nut,0.6,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+L_M3_WASHER,M3 stock flat washer,0.56,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T2_FIN5,M5 solid stainless countersunk finishing washer,0.42,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T_W5,Wide spring-seat washers,0.36,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.
+T7_HINGE_WASHER,"M4 plain stainless washer,4.3x9x0.8mm",0.28,BelMetric,hardware,10,Low,BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes.

@@ -1,11 +1,13 @@
-# Current working model
+# Current working model — T9 / M3 / VE2
 
-**Rev F — direct motor on a housing-mounted spring hinge**, tag `rev-f-direct-spring`.
+[Interactive cutaway](revisions/rev-t9-value-drive/output/comparison.html) · [FreeCAD](revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd) · [Assembly STEP](revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.step) · [Current buying list](procurement/2026-10-24/BUYING_LIST.md) · [Ranked comparison](procurement/2026-10-24/value-optimization/README.md) · [M3 wiring](controls/manual-m3/README.md).
 
-[Interactive review](revisions/rev-f-direct/output/motion_review.html) · [Before / after](revisions/rev-f-direct/output/direct_comparison.png) · [FreeCAD](revisions/rev-f-direct/cad/transom_direct_rev_f.FCStd) · [Design notes](revisions/rev-f-direct/README.md) · [Parts changes](revisions/rev-f-direct/PARTS_CHANGES.md)
+The accepted opening goal is approximately 30–35 seconds in exchange for lower cost. T9 uses a stock Pololu 4742 motor, stock 37 mm clamp on 10 mm metal risers, independent axle cartridge, existing friction wheel and metal load base with ASA guards. M3 uses the smaller current-limited 4035 driver, 12 V / 5 A external supply, 5 A jack/fuse and hold-to-run wall switch. No smart-home board is required for the manual build.
 
-One broad split collar on the non-spinning housing supports a compact braced hinge. A tension spring moves the entire motor, coupling and supported friction roller toward the pulley. That spring hinge S is separate from the existing housing swivel A; both motions are represented.
+Only the base's front-return free corner changes to R8 for motor clearance. Use the [T9 SendCutSend ZIP](revisions/rev-t9-value-drive/output/sendcutsend_rev_t9.zip); replace S01 base in an old cart. Other metal/ASA geometry and measured mounting interfaces remain. No custom axle or CNC housing.
 
-Rev F removes Rev E's belt, additional shaft/bearings and lower mounting rail. The drive's lowest point is about 36 mm higher in housing coordinates. This is the preferred simpler layout, with fewer transmission parts. The custom collar/carriage, actual spring and installation still need measured dimensions, force tests and fabrication detail. It is not an installation release or a fully priced cart.
+Current merchandise is $352.80; the comparison with stated shipping allowances and estimated tariffs is $435.91. Tax, intentionally unconfirmed McMaster freight, fabrication and printing are additional. No final delivered total is claimed.
 
-Earlier native files, sources and milestone tags remain preserved. Rev E is the offset-belt alternative; Rev D established the corrected housing swivel. Rev C's fixed-carrier mount remains superseded.
+Validation includes exact-solid/export checks, all nine combined hinge/slot cases, a changed-interface audit, load/current/speed/heat calculations and 12 manual logic cases. Physical traction, stopping distance, received fit and hot soak require assembly. M3 states explicit operating/current/temperature criteria; no 140°F room qualification or unattended operation is claimed.
+
+T8.1/M2 remains the preserved faster alternative. All previous native files and milestone tags remain. Local Git history is not an off-device backup. No orders or remote push.

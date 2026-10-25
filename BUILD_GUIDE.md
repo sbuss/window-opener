@@ -1,3 +1,5 @@
+> Current release: [T9 model and validation](CURRENT_MODEL.md), [buying list](PARTS_TO_BUY.md), [M3 controls](controls/manual-m3/README.md). The earlier guide below is historical.
+
 # Motorized transom window - Rev A prototype
 
 Prepared September 12, 2026, from your nine photos and follow-up notes.

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "DRV1",
+    "item": "G2High-Power Motor Driver18v17",
+    "baseline_cost": 44.95,
+    "vendor": "Pololu",
+    "family": "motor_bundle",
+    "priority": 1,
+    "cheaper_likelihood": "High",
+    "rationale": "Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+  },
+  {
+    "id": "PS1",
+    "item": "12 V8.5 A102 W external desktop supply",
+    "baseline_cost": 44.7,
+    "vendor": "DigiKey",
+    "family": "motor_bundle",
+    "priority": 1,
+    "cheaper_likelihood": "High",
+    "rationale": "Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+  },
+  {
+    "id": "D01",
+    "item": "437 RPM HD Premium planetary gearmotor, 12 V",
+    "baseline_cost": 39.99,
+    "vendor": "ServoCity",
+    "family": "motor_bundle",
+    "priority": 1,
+    "cheaper_likelihood": "High",
+    "rationale": "Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+  },
+  {
+    "id": "J1",
+    "item": "Panel4-pin power-DIN socket",
+    "baseline_cost": 2.7,
+    "vendor": "DigiKey",
+    "family": "motor_bundle",
+    "priority": 1,
+    "cheaper_likelihood": "High",
+    "rationale": "Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+  },
+  {
+    "id": "R4",
+    "item": "18kOhm1%1/4 W current-limit resistor",
+    "baseline_cost": 0.1,
+    "vendor": "DigiKey",
+    "family": "motor_bundle",
+    "priority": 1,
+    "cheaper_likelihood": "High",
+    "rationale": "Motor speed/current tradeoff enables smaller driver and supply together;compare complete bundle,not isolated motor sticker price."
+  },
+  {
+    "id": "C_TUBE",
+    "item": "UV-resistant flexible nylon MPT conduit, 5/16 trade",
+    "baseline_cost": 25.5,
+    "vendor": "McMaster-Carr",
+    "family": "wiring",
+    "priority": 2,
+    "cheaper_likelihood": "High",
+    "rationale": "Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+  },
+  {
+    "id": "C_FIT",
+    "item": "M16 straight fitting for 5/16 trade MPT conduit",
+    "baseline_cost": 18.98,
+    "vendor": "McMaster-Carr",
+    "family": "wiring",
+    "priority": 2,
+    "cheaper_likelihood": "High",
+    "rationale": "Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+  },
+  {
+    "id": "W16",
+    "item": "16 AWG stranded tinned-copper lead wire, 50 ft black spool",
+    "baseline_cost": 16.41,
+    "vendor": "McMaster-Carr",
+    "family": "wiring",
+    "priority": 2,
+    "cheaper_likelihood": "High",
+    "rationale": "Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+  },
+  {
+    "id": "W22",
+    "item": "22 AWG stranded tinned-copper signal wire, 100 ft black spool",
+    "baseline_cost": 12.91,
+    "vendor": "McMaster-Carr",
+    "family": "wiring",
+    "priority": 2,
+    "cheaper_likelihood": "High",
+    "rationale": "Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+  },
+  {
+    "id": "C_NUT",
+    "item": "M16 conduit fitting locknut",
+    "baseline_cost": 5.04,
+    "vendor": "McMaster-Carr",
+    "family": "wiring",
+    "priority": 2,
+    "cheaper_likelihood": "High",
+    "rationale": "Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+  },
+  {
+    "id": "W22_RESERVE",
+    "item": "22 AWG stranded tinned-copper signal wire, 25 ft white spool",
+    "baseline_cost": 3.91,
+    "vendor": "McMaster-Carr",
+    "family": "wiring",
+    "priority": 2,
+    "cheaper_likelihood": "High",
+    "rationale": "Large combined cost;compare jacketed cable/glands,rigid conduit and flexible conduit including adapters/heat/route."
+  },
+  {
+    "id": "H01",
+    "item": "30 x30 aluminum stock hinge",
+    "baseline_cost": 14.72,
+    "vendor": "JW Winco",
+    "family": "hinge",
+    "priority": 3,
+    "cheaper_likelihood": "High",
+    "rationale": "Single-item marketplace freight exceeds part price;stock alternatives need real geometry and load-path equivalence."
+  },
+  {
+    "id": "BOX1",
+    "item": "90 x 90 x 60 mm polycarbonate wall box",
+    "baseline_cost": 21.95,
+    "vendor": "DigiKey",
+    "family": "wall_box",
+    "priority": 4,
+    "cheaper_likelihood": "High",
+    "rationale": "Indoor shaded control box can use stock FRABS instead of sealed polycarbonate;check actual component keepouts."
+  },
+  {
+    "id": "F35",
+    "item": "Removable low-strength threadlocker",
+    "baseline_cost": 18.47,
+    "vendor": "McMaster-Carr",
+    "family": "threadlocker",
+    "priority": 5,
+    "cheaper_likelihood": "High",
+    "rationale": "Tiny consumed volume versus whole10mL bottle;small low-strength packages preserve fastening method."
+  },
+  {
+    "id": "H08",
+    "item": "Single stainless compression spring",
+    "baseline_cost": 21.86,
+    "vendor": "McMaster-Carr",
+    "family": "spring",
+    "priority": 6,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Five-pack is wasteful,but rate,working length,bore and stop must all match."
+  },
+  {
+    "id": "LO,LC",
+    "item": "Sealed gold-contact roller-lever limits",
+    "baseline_cost": 24.62,
+    "vendor": "DigiKey",
+    "family": "limits",
+    "priority": 7,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Sealed microload contacts needed;cheaper power-contact switches are not equivalent at2mA."
+  },
+  {
+    "id": "D10",
+    "item": "Stock32mm bearing-cartridge clamp",
+    "baseline_cost": 17.98,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "D05",
+    "item": "Stock dual-bearing6mm cartridge",
+    "baseline_cost": 9.99,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "D02",
+    "item": "2 inch Stealth wheel, BLACK 60A",
+    "baseline_cost": 7.2,
+    "vendor": "AndyMark",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "D07",
+    "item": "6mm to 6mm flexible clamp coupling",
+    "baseline_cost": 6.99,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "D11",
+    "item": "Stock stainless6mmD shaft,60mm long",
+    "baseline_cost": 3.39,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "P03",
+    "item": "Rear6IDx8ODx4mm inner-ring spacer",
+    "baseline_cost": 2.49,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "P02",
+    "item": "6mm ID / 8mm OD / 2mm spacer",
+    "baseline_cost": 2.29,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "D03",
+    "item": "6mm D-bore HD Nub, single boss",
+    "baseline_cost": 2.0,
+    "vendor": "AndyMark",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "T7_UPPER5",
+    "item": "4ID6OD5mm metal spacer",
+    "baseline_cost": 1.94,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "S32",
+    "item": "3mm spacer,4mm ID /6mm OD",
+    "baseline_cost": 1.79,
+    "vendor": "ServoCity",
+    "family": "drivetrain",
+    "priority": 8,
+    "cheaper_likelihood": "Medium",
+    "rationale": "Small mechanical costs already low;standard axes/stock shaft/precision cartridge avoid custom machining."
+  },
+  {
+    "id": "FH1",
+    "item": "Inline ATO/ATC fuse holder",
+    "baseline_cost": 7.37,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "AC1",
+    "item": "Grounded NEMA5-15P to C13 cord,7.5 ft",
+    "baseline_cost": 6.98,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "SW1",
+    "item": "Gold SPDT momentary(Open)-OFF-(Close) toggle",
+    "baseline_cost": 6.95,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "PCB1",
+    "item": "Quarter Perma-Proto board55x44 mm",
+    "baseline_cost": 3.95,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "C1",
+    "item": "100 nF 50 V X7R radial ceramic",
+    "baseline_cost": 2.37,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "HS2",
+    "item": "Qualtek 1/4 in heat shrink, 20 pieces x 6 in",
+    "baseline_cost": 1.61,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "HS1",
+    "item": "Qualtek 1/8 in heat shrink, 28 pieces x 6 in",
+    "baseline_cost": 1.51,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "TVS1",
+    "item": "Bidirectional motor transient suppressor",
+    "baseline_cost": 1.41,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "CB1",
+    "item": "470uF35 V105 C low-ESR bulk capacitor",
+    "baseline_cost": 1.07,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "F1+spare",
+    "item": "10 A32 V ATO fuse",
+    "baseline_cost": 0.94,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "R1,R2,R3",
+    "item": "3.9kOhm1%1/4 W pulldown",
+    "baseline_cost": 0.3,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "U1",
+    "item": "5 V100 mA TO-92 regulator",
+    "baseline_cost": 0.27,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "D1,D2",
+    "item": "Small-signal OR diodes",
+    "baseline_cost": 0.2,
+    "vendor": "DigiKey",
+    "family": "control_parts",
+    "priority": 9,
+    "cheaper_likelihood": "Low",
+    "rationale": "Several are pennies;retaining gold switch/fuse/EMI parts is better value than fragile substitutions."
+  },
+  {
+    "id": "H02",
+    "item": "304 stainless U-bolt,1/4-20,1-1/8 ID,2 inch inside height;two nuts included",
+    "baseline_cost": 4.25,
+    "vendor": "McMaster-Carr",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "H11",
+    "item": "20mm stainless spring-stop sleeve",
+    "baseline_cost": 3.84,
+    "vendor": "McMaster-Carr",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "F01",
+    "item": "6-32 x1-1/4 inch socket screw",
+    "baseline_cost": 3.68,
+    "vendor": "McMaster-Carr",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T2_FIN4",
+    "item": "M4 solid stainless countersunk finishing washer",
+    "baseline_cost": 1.28,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T2_M4_CS20",
+    "item": "M4x20 countersunk socket screw",
+    "baseline_cost": 1.08,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "H07",
+    "item": "M5x70 countersunk socket spring adjuster",
+    "baseline_cost": 0.92,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "L_M3_20",
+    "item": "M3x20 stock socket screw for factory limit holes",
+    "baseline_cost": 0.88,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T2_M4_CS12",
+    "item": "M4x12 countersunk socket screw",
+    "baseline_cost": 0.84,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "L_M3_NUT",
+    "item": "M3 stock hex nut",
+    "baseline_cost": 0.7,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T_N5",
+    "item": "M5 all-metal locking nut",
+    "baseline_cost": 0.64,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T_N4",
+    "item": "Standard M4 DIN934 hex nut",
+    "baseline_cost": 0.6,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "L_M3_WASHER",
+    "item": "M3 stock flat washer",
+    "baseline_cost": 0.56,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T2_FIN5",
+    "item": "M5 solid stainless countersunk finishing washer",
+    "baseline_cost": 0.42,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T_W5",
+    "item": "Wide spring-seat washers",
+    "baseline_cost": 0.36,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  },
+  {
+    "id": "T7_HINGE_WASHER",
+    "item": "M4 plain stainless washer,4.3x9x0.8mm",
+    "baseline_cost": 0.28,
+    "vendor": "BelMetric",
+    "family": "hardware",
+    "priority": 10,
+    "cheaper_likelihood": "Low",
+    "rationale": "BelMetric complete hardware basket is8.56 before shipping;few-piece quantities beat bulk packs. RetainM4/M5 mechanical sizes."
+  }
+]

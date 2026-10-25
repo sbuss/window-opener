@@ -1,0 +1,190 @@
+{
+  "pass_all": true,
+  "logic_cases": [
+    {
+      "switch": "neutral",
+      "openNC": false,
+      "closeNC": false,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "neutral",
+      "openNC": false,
+      "closeNC": true,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "neutral",
+      "openNC": true,
+      "closeNC": false,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "neutral",
+      "openNC": true,
+      "closeNC": true,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "open",
+      "openNC": false,
+      "closeNC": false,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "open",
+      "openNC": false,
+      "closeNC": true,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "open",
+      "openNC": true,
+      "closeNC": false,
+      "EN": true,
+      "PH": true,
+      "out1": true,
+      "out2": false,
+      "result": "open"
+    },
+    {
+      "switch": "open",
+      "openNC": true,
+      "closeNC": true,
+      "EN": true,
+      "PH": true,
+      "out1": true,
+      "out2": false,
+      "result": "open"
+    },
+    {
+      "switch": "close",
+      "openNC": false,
+      "closeNC": false,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "close",
+      "openNC": false,
+      "closeNC": true,
+      "EN": true,
+      "PH": false,
+      "out1": false,
+      "out2": true,
+      "result": "close"
+    },
+    {
+      "switch": "close",
+      "openNC": true,
+      "closeNC": false,
+      "EN": false,
+      "PH": false,
+      "out1": false,
+      "out2": false,
+      "result": "brake"
+    },
+    {
+      "switch": "close",
+      "openNC": true,
+      "closeNC": true,
+      "EN": true,
+      "PH": false,
+      "out1": false,
+      "out2": true,
+      "result": "close"
+    }
+  ],
+  "driver_mode": "PH/EN;PMODEhardground",
+  "selected_wire_open_stops": true,
+  "power_off_coasts": true,
+  "nominal_limit_A": 4.4,
+  "ten_percent_high_current_limit_sensitivity_A": 4.84,
+  "source_and_jack_A": 5,
+  "wall_box_conservative_working_envelope_mm": [
+    130,
+    60,
+    40
+  ],
+  "placement_keepouts": [
+    {
+      "name": "PCB with carrier and components",
+      "x": 30,
+      "y": 8,
+      "z": 5,
+      "w": 55,
+      "h": 44,
+      "d": 28
+    },
+    {
+      "name": "fuse holder pocket",
+      "x": 90,
+      "y": 0,
+      "z": 3,
+      "w": 40,
+      "h": 26,
+      "d": 28
+    },
+    {
+      "name": "toggle rear/pigtail keepout",
+      "x": 90,
+      "y": 32,
+      "z": 20,
+      "w": 22,
+      "h": 22,
+      "d": 20
+    },
+    {
+      "name": "jack rear/pigtail pocket",
+      "x": 0,
+      "y": 22,
+      "z": 12,
+      "w": 25,
+      "h": 16,
+      "d": 18
+    },
+    {
+      "name": "conduit rear pocket",
+      "x": 113,
+      "y": 32,
+      "z": 8,
+      "w": 17,
+      "h": 22,
+      "d": 24
+    }
+  ],
+  "manufacturer_box_dimensions_mm": [
+    150,
+    80,
+    50
+  ],
+  "not_a_production_PCB_or_measured_box": true,
+  "hardware_tested": false
+}

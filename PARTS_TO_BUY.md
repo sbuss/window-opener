@@ -1,9 +1,7 @@
 # Current transom buying list
 
-[Current VE1 list](procurement/2026-10-24/BUYING_LIST.md): **$428.13 stock parts; $521.77 including quoted shipping and estimated tariffs**, before tax, McMaster shipping, custom metal and printing. $102.34 lower than the prior comparable subtotal, before unknown McMaster freight differences.
+[T9 / M3 / VE2 buying list](procurement/2026-10-24/BUYING_LIST.md): **$352.80 stock parts; $435.91 with shipping allowances and estimated tariffs.** Tax, McMaster freight, changed freight differences, custom metal and printing are additional.
 
-[Shopping page](revisions/rev-t8-compact-drive/output/parts_list.html) · [Savings and substitution audit](procurement/2026-10-24/value-engineering/README.md) · [Manual wiring](controls/manual-m2/README.md).
+[Full ranked comparison](procurement/2026-10-24/value-optimization/README.md) · [Current model](revisions/rev-t9-value-drive/output/comparison.html) · [M3 wiring](controls/manual-m3/README.md) · [SendCutSend files](revisions/rev-t9-value-drive/sendcutsend/UPLOAD_GUIDE.md).
 
-Same T8.1 native CAD and manufacturing files. Wire gauges/total lengths, motor, driver and circuit remain unchanged. Supplier preflight and physical commissioning remain required. No orders placed.
-
-[McMaster consolidation comparison](procurement/2026-10-24/mcmaster-consolidation/README.md): comparison only; current orders retained.
+User approved30–35second goal. New motor,driver,supply,jack and5Afuse must be bought as a matched package. Replace the base file with T9 R8clearance corner;other custom geometry retained. Digital fit/logic/calculation checks do not prove installed traction or hot operation. No orders placed.

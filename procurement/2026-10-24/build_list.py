@@ -1,3 +1,11 @@
+# Current release dispatch;historical T8/VE1 implementation remains below for history.
+from pathlib import Path as _CurrentPath
+import runpy as _CurrentRun
+_current_builder=_CurrentPath(__file__).resolve().parent/'value-optimization/build_list.py'
+if _current_builder.exists():
+    _CurrentRun.run_path(str(_current_builder),run_name='__main__')
+    raise SystemExit(0)
+
 from pathlib import Path
 import json,csv,copy,hashlib,html,zipfile,shutil,math
 ROOT=Path(__file__).resolve().parents[2];R=ROOT/'revisions/rev-t8-compact-drive';C=ROOT/'controls/manual-m2';Q=ROOT/'procurement/2026-10-24';C.mkdir(exist_ok=True);Q.mkdir(exist_ok=True)

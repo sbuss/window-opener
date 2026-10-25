@@ -1,3 +1,5 @@
+> Current release: [T9 model and validation](CURRENT_MODEL.md), [buying list](PARTS_TO_BUY.md), [M3 controls](controls/manual-m3/README.md). The earlier guide below is historical.
+
 # Transom window motorization
 
 Current integrated prototype: **[T8 compact437RPM drive](revisions/rev-t8-compact-drive/README.md)** with [manual M2 hold-to-run controls](controls/manual-m2/README.md). [Current buying list](PARTS_TO_BUY.md) · [Interactive model](http://127.0.0.1:8788/output/comparison.html) · [SendCutSend ZIP](revisions/rev-t8-compact-drive/output/sendcutsend_rev_t8.zip).

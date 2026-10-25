@@ -1,32 +1,17 @@
 {
-  "revision": "T8.1 + manual M2 / procurement VE1",
+  "revision": "T9 + manualM3 / procurementVE2",
   "date": "2026-10-24",
   "delivery_zip": "94131",
-  "stock_subtotal_usd": 428.13,
-  "shipping_tax_custom_printing_excluded": true,
-  "known_shipping_usd": 62.55,
-  "tariff_estimate_usd": 31.09,
-  "quoted_subtotal_before_tax_and_mcmaster_shipping_usd": 521.77,
-  "previous_comparable_subtotal_usd": 624.11,
-  "comparable_reduction_usd": 102.34,
+  "stock_subtotal_usd": 352.8,
+  "known_shipping_usd": 60.47,
+  "shipping_allowances_include_unrequoted_baskets": true,
+  "tariff_estimate_usd": 22.64,
+  "quoted_subtotal_before_tax_and_mcmaster_shipping_usd": 435.91,
+  "previous_comparable_subtotal_usd": 521.77,
+  "comparable_reduction_usd": 85.86,
   "final_delivered_total_usd": null,
   "fulfillment_groups": 7,
   "items": [
-    {
-      "id": "D01",
-      "category": "mechanism",
-      "vendor": "ServoCity",
-      "sku": "638282",
-      "item": "437 RPM HD Premium planetary gearmotor, 12 V",
-      "need": 1,
-      "buy": 1,
-      "unit": "each",
-      "unit_price": 39.99,
-      "line_total": 39.99,
-      "url": "https://www.servocity.com/437-rpm-hd-premium-planetary-gear-motor/",
-      "note": "32 mm gearbox,38 mm can,85.6 mm body plus rear solder lugs. Rated0.314 Nm at389 RPM/2 A; measured starting load0.747 Nm is brief,not a continuous duty point. Published ambient -10 to60 C. See T8 drive audit;old14RPM motor is superseded.",
-      "checked": "2026-10-24"
-    },
     {
       "id": "D05",
       "category": "mechanism",
@@ -63,14 +48,29 @@
       "vendor": "ServoCity",
       "sku": "1400-0032-0032",
       "item": "Stock32mm bearing-cartridge clamp",
-      "need": 2,
-      "buy": 2,
+      "need": 1,
+      "buy": 1,
       "unit": "each",
       "unit_price": 8.99,
-      "line_total": 17.98,
+      "line_total": 8.99,
       "url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-32mm-bore/",
-      "note": "Identical32 mm stock clamps for motor gearbox and bearing cartridge. Four common3 mm spacers and four M4x12 floor screws. No37 mm clamp or10 mm spacer.",
-      "checked": "2026-10-24"
+      "note": "One retained32mm clamp carries independent axle cartridge on two3mm spacers andM4x12 screws. The motor uses a separate37mm clamp;do not ordertwo32mm clamps.",
+      "checked": "2026-10-24 supplier page/cart"
+    },
+    {
+      "id": "D10_MOTOR",
+      "category": "mechanism",
+      "vendor": "ServoCity",
+      "sku": "1400-0032-0037",
+      "item": "Stock37mm motor clamp",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 8.99,
+      "line_total": 8.99,
+      "url": "https://www.servocity.com/1400-series-1-side-2-post-clamping-mount-37mm-bore/",
+      "note": "One37mm clamp for36.8mm nominal Pololu gearbox.24mm foot-to-body-axis plus10mm risers minus7mm eccentricity gives27mm output height.32mm foot pitch;clamp screws supplied.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "D11",
@@ -123,13 +123,28 @@
       "vendor": "ServoCity",
       "sku": "1502-0006-0030",
       "item": "3mm spacer,4mm ID /6mm OD",
-      "need": 4,
+      "need": 2,
       "buy": 1,
       "unit": "pack of 4",
       "unit_price": 1.79,
       "line_total": 1.79,
       "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-3mm-length-4-pack/",
-      "note": "One4-pack: all four drive feet use identical3 mm spacers; no spares from this pack.",
+      "note": "One4-pack supplies two3mm axle-cartridge risers,two spares. Motor risers are10mm,listed separately.",
+      "checked": "2026-10-24 supplier page/cart"
+    },
+    {
+      "id": "S37",
+      "category": "mechanism",
+      "vendor": "ServoCity",
+      "sku": "1502-0006-0100",
+      "item": "Motor10mm metal spacers,4mmID/6mmOD",
+      "need": 2,
+      "buy": 1,
+      "unit": "pack of 4",
+      "unit_price": 2.29,
+      "line_total": 2.29,
+      "url": "https://www.servocity.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/",
+      "note": "One4-pack supplies two10mm motor risers,two spares. Do not substitute plastic spacers. Same32mm baseholepair;M4x20 screws with5.2507mm nominal threaded engagement.",
       "checked": "2026-10-24"
     },
     {
@@ -234,8 +249,8 @@
       "unit_price": 16.41,
       "line_total": 16.41,
       "url": "https://www.mcmaster.com/8054T16/",
-      "note": "Select BLACK and 50 FT, quantity ONE spool. 26/30 stranded tinned copper; nominal OD 0.09 in / 2.286 mm; UL 1007/1569, VW-1, -40 to 220 F (104.4 C). Same 16 AWG power conductors and 50 conductor-ft allowance. Cut two 20 ft runs, leaving 10 ft for pigtails/slack; label both ends A/B. Retain the 10 A fuse and protected conduit/service loop. Catalog 24 A at 86 F is not the installed hot/bundled ampacity.",
-      "checked": "2026-10-24 live cart",
+      "note": "Select BLACK and 50 FT, quantity ONE spool. 26/30 stranded tinned copper; nominal OD 0.09 in / 2.286 mm; UL 1007/1569, VW-1, -40 to 220 F (104.4 C). Same 16 AWG power conductors and 50 conductor-ft allowance. Cut two 20 ft runs, leaving 10 ft for pigtails/slack; label both ends A/B. Use the M3 5 A fuse and protected conduit/service loop. Catalog 24 A at 86 F is not the installed hot/bundled ampacity.",
+      "checked": "2026-10-24 supplier page/cart",
       "required_length_ft": 50
     },
     {
@@ -289,16 +304,16 @@
       "id": "F35",
       "category": "mechanism",
       "vendor": "McMaster-Carr",
-      "sku": "1810A27 / Loctite 222",
-      "item": "Removable low-strength threadlocker",
-      "need": 1,
-      "buy": 1,
-      "unit": "10 mL bottle",
-      "unit_price": 18.47,
-      "line_total": 18.47,
-      "url": "https://www.mcmaster.com/1810A27/",
-      "note": "For metal anchor/stop nuts and applicable screws only; keep off polymer bushings/tire. Buy small bottle; consult stock part torque limits.",
-      "checked": "2026-10-23"
+      "sku": "91458A130 / Loctite222MS",
+      "item": "Removable low-strength threadlocker,small single-usecapsules",
+      "need": 2,
+      "buy": 2,
+      "unit": "0.02fl.oz capsule",
+      "unit_price": 3.41,
+      "line_total": 6.82,
+      "url": "https://www.mcmaster.com/91458A130/",
+      "note": "Two~0.59mL capsules:assembly plusrework reserve. Lowstrengthsmallmetalfasteners;not medium/highstrength substitute. Clean/degrease,applysmallamount andallowfullcure. Stainless/aluminum cure can be slower;followHenkel instructions and verify curedjoint. Keep off plastic/tire;do not use bearing adhesive.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "H02",
@@ -351,14 +366,14 @@
       "vendor": "BelMetric",
       "sku": "BSH3X20SS",
       "item": "M3x20 stock socket screw for factory limit holes",
-      "need": 8,
-      "buy": 8,
+      "need": 6,
+      "buy": 6,
       "unit": "each",
       "unit_price": 0.11,
-      "line_total": 0.88,
+      "line_total": 0.66,
       "url": "https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/",
-      "checked": "2026-10-23",
-      "note": "M3 stock allowance for two limits(4),controller board(2) and power-DIN jack(2). Two extra nuts stand board off wall-box floor; four washers per board pair. Check field panel stacks before trimming/installing. Plastic limit bodies retain ordinary heads."
+      "checked": "2026-10-24 supplier page/cart",
+      "note": "M3 electrical hardware:four limit-switch screws,two PCB screws;two extra nuts provideboard standoff. Jacknowusesitsownpanelnut. Keep ordinaryheads forplasticlimits;fieldcheckstacksbeforetrimming."
     },
     {
       "id": "L_M3_NUT",
@@ -366,14 +381,14 @@
       "vendor": "BelMetric",
       "sku": "NR3SS",
       "item": "M3 stock hex nut",
-      "need": 10,
-      "buy": 10,
+      "need": 8,
+      "buy": 8,
       "unit": "each",
       "unit_price": 0.07,
-      "line_total": 0.7,
+      "line_total": 0.56,
       "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
-      "checked": "2026-10-23",
-      "note": "M3 stock allowance for two limits(4),controller board(2) and power-DIN jack(2). Two extra nuts stand board off wall-box floor; four washers per board pair. Check field panel stacks before trimming/installing. Plastic limit bodies retain ordinary heads."
+      "checked": "2026-10-24 supplier page/cart",
+      "note": "M3 electrical hardware:four limit-switch screws,two PCB screws;two extra nuts provideboard standoff. Jacknowusesitsownpanelnut. Keep ordinaryheads forplasticlimits;fieldcheckstacksbeforetrimming."
     },
     {
       "id": "L_M3_WASHER",
@@ -387,8 +402,8 @@
       "unit_price": 0.07,
       "line_total": 0.56,
       "url": "https://belmetric.com/flat-washer-a2-stainless-din-125a/",
-      "checked": "2026-10-23",
-      "note": "M3 stock allowance for two limits(4),controller board(2) and power-DIN jack(2). Two extra nuts stand board off wall-box floor; four washers per board pair. Check field panel stacks before trimming/installing. Plastic limit bodies retain ordinary heads."
+      "checked": "2026-10-24 supplier page/cart",
+      "note": "EightM3flatwashers:fourforlimits,fourforPCBmountingpair. Jackhasitsownsuppliedwasher. Keep copperclearofPCBmounts."
     },
     {
       "id": "H07",
@@ -441,14 +456,14 @@
       "vendor": "BelMetric",
       "sku": "SF4X12SS",
       "item": "M4x12 countersunk socket screw",
-      "need": 6,
-      "buy": 6,
+      "need": 4,
+      "buy": 4,
       "unit": "each",
       "unit_price": 0.14,
-      "line_total": 0.84,
+      "line_total": 0.56,
       "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
-      "note": "Four motor/bearing floor screws plus two top cover screws. Nominal4.2507 mm engagement in stock clamps;4.5 mm in cover returns.",
-      "checked": "2026-10-23"
+      "note": "Two axle-floor screws andtwo top-cover screws. Nominal4.2507mm engagement in axle clamp and4.5mm in cover returns.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "T2_M4_CS20",
@@ -456,14 +471,14 @@
       "vendor": "BelMetric",
       "sku": "SF4X20SS",
       "item": "M4x20 countersunk socket screw",
-      "need": 6,
-      "buy": 6,
+      "need": 8,
+      "buy": 8,
       "unit": "each",
       "unit_price": 0.18,
-      "line_total": 1.08,
+      "line_total": 1.44,
       "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
-      "note": "Two front jaw screws and four stock hinge screws. Hinge slots use plain washers under nuts; do not tap slots.",
-      "checked": "2026-10-23"
+      "note": "Two motor-floor screws,two front-jaw screws andfour stock-hinge screws. Motor nominal5.2507mm thread engagement plus.5mm checked tip reserve;M4 sizes remain standardized.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "T7_HINGE_WASHER",
@@ -544,16 +559,16 @@
       "id": "BOX1",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "1554E2GY",
-      "item": "90 x 90 x 60 mm polycarbonate wall box",
+      "sku": "1591DBK",
+      "item": "150x80x50mm flame-retardantABS wall controlbox",
       "need": 1,
       "buy": 1,
       "unit": "each",
-      "unit_price": 21.95,
-      "line_total": 21.95,
-      "url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1554E2GY/2359929",
-      "note": "90x90x60 mm insulating wall box. Single55x44 mm quarter-proto board carries driver and small signal circuit. Locate toggle away from driver/capacitor stack. Field drill only after dry fit; keep supply outside.",
-      "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
+      "unit_price": 13.35,
+      "line_total": 13.35,
+      "url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1591DBK/130910",
+      "note": "StockHammondUL94V0box,suppliedlidscrews/brassinserts. Shadedindoorwallonly;fielddrill8mmjack,6.35mmtoggle,16.5mmconduit andboard/wallfixingsafterdry-fit. Layoutreserves130x60x40mmcentralvolume;noIPclaimafterdrilling.3.52morethanCboxbutbetterwiring/serviceclearance.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "C1",
@@ -582,8 +597,8 @@
       "unit_price": 1.07,
       "line_total": 1.07,
       "url": "https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FM1V471/613776",
-      "note": "Across driver VM/GND within2 cm; stripe negative toGND. Additional to supplied150uF. Selected stocked FM variant replaces unavailable FR.",
-      "checked": "2026-10-24"
+      "note": "470uF35V105ClowESR acrossVIN/GND at4035within20mm;stripeground. No inherited2991onboard150uF claim.35Vadequatefor12Vbus andselectedTVS.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "D1,D2",
@@ -604,16 +619,16 @@
       "id": "F1+spare",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "0287010.U",
-      "item": "10 A32 V ATO fuse",
+      "sku": "0287005.U",
+      "item": "5A32V ATO/ATC fuse,one plus spare",
       "need": 2,
       "buy": 2,
       "unit": "each",
       "unit_price": 0.47,
       "line_total": 0.94,
-      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0287010-U/3996901",
-      "note": "One fitted,one spare. Protects16AWG wiring;does not reliably protect stalled motor or trip before supply current limiting.",
-      "checked": "2026-10-24"
+      "url": "https://www.digikey.com/en/products/detail/littelfuse-inc/0287005-U/3996899",
+      "note": "Two5Afuses,onefittedonespare. Replaces10AinM2 for5Asupply/connector. Wireprotection,not reliablejamshutdown;sourcecanhiccupwithfuseintact. Retain16AWGroute.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "FH1",
@@ -627,8 +642,8 @@
       "unit_price": 7.37,
       "line_total": 7.37,
       "url": "https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062",
-      "note": "16AWG inline holder near positive wall-box power entry.10 A fuse below; retain16AWG throughout motor power path.",
-      "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
+      "note": "Existingcovered16AWGinlineATOholder;fit5A0287005.Ufuse nearpositiveinput. Its20Aholderratingdoesnotchangeproject5Asource/connectorlimit.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "HS1",
@@ -664,16 +679,16 @@
       "id": "J1",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "KPJX-PM-4S-S",
-      "item": "Panel4-pin power-DIN socket",
+      "sku": "721A",
+      "item": "5A2.1mm panel-mount DC jack",
       "need": 1,
       "buy": 1,
       "unit": "each",
-      "unit_price": 2.7,
-      "line_total": 2.7,
-      "url": "https://www.digikey.com/en/products/detail/kycon-inc/KPJX-PM-4S-S/9990082",
-      "note": "7.5 A/contact. R7B pins1+4 positive;2+3 negative. Parallel both contacts of each polarity.13 mm main hole plus two3.2 mm holes19 mm apart. Buy two M3 mounting screws in installation basket.",
-      "checked": "2026-10-24"
+      "unit_price": 5.06,
+      "line_total": 5.06,
+      "url": "https://www.digikey.com/en/products/detail/switchcraft-inc/721A/8571716",
+      "note": "Switchcraft721A,5A24Vmanufacturer rating,8mm panel hole,nut/washerincluded. Center+12V,sleeve0V,switchedsleeveunused. Identify terminals bydiagram/continuity. OrdinaryP1J plug isfrictionretained;noold4pinDINpinout. NoM3jackmountsneeded.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "LO,LC",
@@ -709,16 +724,16 @@
       "id": "PS1",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "GST120A12-R7B",
-      "item": "12 V8.5 A102 W external desktop supply",
+      "sku": "GST60A12-P1J",
+      "item": "12V5A60W grounded external desktop supply",
       "need": 1,
       "buy": 1,
       "unit": "each",
-      "unit_price": 44.7,
-      "line_total": 44.7,
-      "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST120A12-R7B/7703591",
-      "note": "Power DIN4-pin locking output. Keep supply shaded outside opener; full rated power at100VAC only to40 C,derating thereafter. Do not substitute P1M for12 V.",
-      "checked": "2026-10-24"
+      "unit_price": 19.4,
+      "line_total": 19.4,
+      "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST60A12-P1J/7703712",
+      "note": "LiveDigiKey19.40plus7.48estimatedtariff. Center-positive5.5x2.1mmP1J plug;groundedC14inletusesretainedC13cord. Onlyfornewlower-currentmotor/4035bundle. Keepventilatedatshadedwall,below40Cforfulloutputstartupallowance;not insidehothead.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "R1,R2,R3",
@@ -733,21 +748,6 @@
       "line_total": 0.3,
       "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-3K9/9138150",
       "note": "One from each OPEN,CLOSE,PWM node to GND. Approx2 mA through selected limit at5 V; no motor current.",
-      "checked": "2026-10-24"
-    },
-    {
-      "id": "R4",
-      "category": "manual controls",
-      "vendor": "DigiKey",
-      "sku": "MFR-25FBF52-18K",
-      "item": "18kOhm1%1/4 W current-limit resistor",
-      "need": 1,
-      "buy": 1,
-      "unit": "each",
-      "unit_price": 0.1,
-      "line_total": 0.1,
-      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-18K/9138059",
-      "note": "VREF to adjacent GND. Graph indicates roughly8 A; dashed low-setting curve is imprecise. Measure actual startup/chopping limit during bench commissioning; this is not a precision jam detector.",
       "checked": "2026-10-24"
     },
     {
@@ -799,16 +799,31 @@
       "id": "DRV1",
       "category": "manual controls",
       "vendor": "Pololu",
-      "sku": "2991",
-      "item": "G2High-Power Motor Driver18v17",
+      "sku": "4035",
+      "item": "DRV8874 current-limited brushed motor-driver carrier",
       "need": 1,
       "buy": 1,
       "unit": "each",
-      "unit_price": 44.95,
-      "line_total": 44.95,
-      "url": "https://www.pololu.com/product/2991",
-      "note": "Same Pololu 2991 driver, purchased DIRECT from Pololu. Verified residential 94131 shipping $6.45, versus $9.95 via DigiKey. One board only; removed from DigiKey cart. Retain the M2 18k VREF resistor, signal logic, terminal-block power connections and commissioning procedure. No circuit substitution.",
-      "checked": "2026-10-24 live cart"
+      "unit_price": 11.94,
+      "line_total": 11.94,
+      "url": "https://www.pololu.com/product/4035",
+      "note": "Orderwith4742motor fromPololu. Hard-groundPMODE,SLEEP5V,VREF/CS factorynetwork (~4.4Alimit),noM2 external18k. RetainPH/EN diodeOR so releasebrakes.2.1Aroom/open-aircontinuous;brief3.1Astart only. Solderpowerdirectlytopads,strain-relief;no powerthroughproto buses. SeeM3.",
+      "checked": "2026-10-24 supplier page/cart"
+    },
+    {
+      "id": "D01",
+      "category": "mechanism",
+      "vendor": "Pololu",
+      "sku": "4742",
+      "item": "30:1 helical-pinion37D12V gearmotor,330RPM no-load",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 38.95,
+      "line_total": 38.95,
+      "url": "https://www.pololu.com/product/4742",
+      "note": "User accepted30\u201335s goal.16mm exposed6mm D shaft,7mm eccentric output;stock37mm clamp and10mm risers,M4x20 floor screws. Estimated.747Nm breakaway at3.09A,1L running reference1.16A. No published ambient rating;M3 current/hot-soak commissioning applies. Not interchangeable with old14RPM or437RPM motor without these mount/control changes.",
+      "checked": "2026-10-24 supplier page/cart"
     },
     {
       "id": "H01",
@@ -829,49 +844,57 @@
   "baskets": [
     {
       "vendor": "ServoCity",
-      "subtotal_usd": 86.85,
-      "lines": 9,
-      "shipping_usd": 11.99
+      "subtotal_usd": 49.15,
+      "lines": 10,
+      "shipping_usd": 8.91,
+      "shipping_status": "Live 94131 residential USPS Ground Advantage quote"
     },
     {
       "vendor": "AndyMark",
       "subtotal_usd": 9.2,
       "lines": 2,
-      "shipping_usd": 9.52
+      "shipping_usd": 9.52,
+      "shipping_status": "Prior confirmed94131rate;unchangedbasket"
     },
     {
       "vendor": "McMaster-Carr",
-      "subtotal_usd": 134.85,
+      "subtotal_usd": 123.2,
       "lines": 11,
-      "shipping_usd": null
+      "shipping_usd": null,
+      "shipping_status": "Unconfirmed at user request"
     },
     {
       "vendor": "BelMetric",
-      "subtotal_usd": 8.56,
+      "subtotal_usd": 8.28,
       "lines": 12,
-      "shipping_usd": 9.2
+      "shipping_usd": 9.2,
+      "shipping_status": "Previous94131rate retained as comparison allowance;revisedbasketneedsrateconfirmation"
     },
     {
       "vendor": "DigiKey",
-      "subtotal_usd": 129.0,
-      "lines": 18,
-      "shipping_usd": 8.49
+      "subtotal_usd": 97.36,
+      "lines": 17,
+      "shipping_usd": 8.49,
+      "shipping_status": "Current cart rate;18-lineall-incheckoutnotreverified"
     },
     {
       "vendor": "Pololu",
-      "subtotal_usd": 44.95,
-      "lines": 1,
-      "shipping_usd": 6.45
+      "subtotal_usd": 50.89,
+      "lines": 2,
+      "shipping_usd": 7.45,
+      "shipping_status": "Live 94131 residential USPS Ground Advantage quote"
     },
     {
       "vendor": "JW Winco",
       "subtotal_usd": 14.72,
       "lines": 1,
-      "shipping_usd": 16.9
+      "shipping_usd": 16.9,
+      "shipping_status": "Prior confirmed94131rate;unchangedbasket"
     }
   ],
-  "purchase_release": "Procurement substitutions checked; existing physical commissioning and supplier preflight remain",
-  "mcmaster_shipping": "Unconfirmed at user request; revised basket has 11 lines, freight may differ from old basket",
   "orders_placed": false,
-  "native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8"
+  "native_sha256": "c24d8b186bb3c2a4c9807e7ec981096445e89d859aafa106c7bad8215a1668b2",
+  "purchase_release": "Digital fit/calculation/logic checks;physicalhot-duty/traction/endpointcommissioningandsupplierpreflightremain",
+  "mcmaster_shipping": "Intentionally unconfirmed;do not inventdeliveredtotal",
+  "shipping_note": "Pololu and ServoCity requoted; DigiKey cart current rate; BelMetric prior rate retained as an allowance. Tax/custommetal/printingnotincluded."
 }

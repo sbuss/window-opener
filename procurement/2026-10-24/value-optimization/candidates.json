@@ -1,0 +1,306 @@
+[
+  {
+    "family": "motor_bundle",
+    "candidate": "Pololu4742 +4035 +GST60A12-P1J +721A",
+    "merchandise_price_usd": 75.35,
+    "url": "https://www.pololu.com/product/4742",
+    "decision": "SELECTED",
+    "reason": "38.95motor+11.94driver+19.40supply+5.06jack;motor6mmD and37mmstockclamp/10mmrisers modeled. Approved30\u201335s target;28.6nominal,36.5hot/low-voltage sensitivity. Current-limited4.4A,releasebrakes. Motor hot duty remains commissioning-dependent,as baseline did."
+  },
+  {
+    "family": "motor_bundle",
+    "candidate": "ServoCity638282 +Pololu2991 +GST120A12-R7B",
+    "merchandise_price_usd": 129.64,
+    "url": "https://www.servocity.com/437-rpm-hd-premium-planetary-gear-motor/",
+    "decision": "BASELINE",
+    "reason": "Fast19\u201325s;39.99+44.95+44.70 before15.43supplytariff. Requires~7.27A startup cross-bound;smallerdriver alone not qualified. Preserved T8.1."
+  },
+  {
+    "family": "motor_bundle",
+    "candidate": "Pololu4741 19:1 12V37D",
+    "merchandise_price_usd": 38.95,
+    "url": "https://www.pololu.com/product/4741",
+    "decision": "REJECTED",
+    "reason": "530RPM but.834Nm extrapolatedstall is too close to.747Nm normalstart before wire/driver/heat losses. Running current also exceeds general25percentstall recommendation."
+  },
+  {
+    "family": "motor_bundle",
+    "candidate": "Pololu4743 50:1 12V37D",
+    "merchandise_price_usd": 38.95,
+    "url": "https://www.pololu.com/product/4743",
+    "decision": "NOT SELECTED",
+    "reason": "More torque/current margin but~44\u201350second reference travel. Same motor cost;slower than user-approved30\u201335s target."
+  },
+  {
+    "family": "motor_bundle",
+    "candidate": "Pololu4682 30:1 24V37D",
+    "merchandise_price_usd": 38.95,
+    "url": "https://www.pololu.com/product/4682",
+    "decision": "NOT SELECTED",
+    "reason": "Approximatelyhalfcurrent and slightlyhigherstalltorque;similarprice/speed. Needs24Vsupply,current-limit retuning and revised surge/5Vregulator coordination. No compelling price advantage over12V and no publishedhotambientrating;not adopted merely for a voltage change."
+  },
+  {
+    "family": "motor_bundle",
+    "candidate": "DFRobotFIT0493 12V350RPM",
+    "merchandise_price_usd": 29.0,
+    "url": "https://www.dfrobot.com/product-1462.html",
+    "decision": "UNQUALIFIED",
+    "reason": "A genuine cheaper motor candidate,not an exactSKU search. Requiredrunningtorque exceeds publishedmaximum-efficiency torque,but that point is not a continuous rating. No complete temperature/duty/shaft fit guarantee established;do not count unverified9.95saving."
+  },
+  {
+    "family": "motor_bundle",
+    "candidate": "Generic JGB37 / marketplace motor listings",
+    "merchandise_price_usd": null,
+    "url": "https://www.pololu.com/category/116/37d-metal-gearmotors",
+    "decision": "REJECTED",
+    "reason": "HeadlineRPM and stall torque alone do not establish correlated current curve,thermal duty,dimensions or consistent delivered SKU. No fictitious equivalent price counted."
+  },
+  {
+    "family": "driver",
+    "candidate": "Pololu4035 DRV8874",
+    "merchandise_price_usd": 11.94,
+    "url": "https://www.pololu.com/product/4035",
+    "decision": "SELECTED WITH LOWER-CURRENT MOTOR",
+    "reason": "2.1A continuous atroom/openair,~4.4Adefault5VSLEEPcurrentlimit,brief3.1Astart. PH/EN modekeepsreleasebrake;not suitablefor oldmotor7.27Across-bound."
+  },
+  {
+    "family": "driver",
+    "candidate": "Pololu4036 DRV8876",
+    "merchandise_price_usd": 8.15,
+    "url": "https://www.pololu.com/product/4036",
+    "decision": "REJECTED",
+    "reason": "Default2Acurrentlimit cannot supply selected12Vmotor~3.1Astart. 1.3Aroom continuous also too close to upperrunning sensitivity."
+  },
+  {
+    "family": "driver",
+    "candidate": "PololuTB9051FTG2997",
+    "merchandise_price_usd": 12.95,
+    "url": "https://www.pololu.com/product/2997",
+    "decision": "NOT SELECTED",
+    "reason": "2.6Aroom continuous,5Abrief,6.5Achop. Morethan4035andneed5A source/protection coordination;no saving in selected lower-current bundle."
+  },
+  {
+    "family": "driver",
+    "candidate": "CytronMD10C",
+    "merchandise_price_usd": 15.3,
+    "url": "https://www.cytron.io/c-industry/p-10amp-5v-30v-dc-motor-driver",
+    "decision": "REJECTED",
+    "reason": "13Acontinuous/30Apeak,braking,butmanufacturerexplicitlynoovercurrentprotection. Not a qualified replacement for activelycurrent-limitedbaseline;also dearerthan4035."
+  },
+  {
+    "family": "driver",
+    "candidate": "BTS7960/L298/relay-only reversing boards",
+    "merchandise_price_usd": null,
+    "url": "https://www.pololu.com/category/11/brushed-dc-motor-drivers",
+    "decision": "REJECTED",
+    "reason": "No verifiedassembled8Achop/brake/endpointfault equivalent at headlineboardprice. Relays require separate current-limit protection and coils/logic;L298 wastes voltage."
+  },
+  {
+    "family": "supply",
+    "candidate": "MeanWellGST60A12-P1J",
+    "merchandise_price_usd": 19.4,
+    "url": "https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST60A12-P1J/7703712",
+    "decision": "SELECTED",
+    "reason": "LiveDK19.40+7.48tariff,5A12VgroundedC14,2.1mmcenterpositive. Default4.4Adriver limit plus10percentscreen4.84A below5A supply/jack;5Afuse. Keep supply shaded atwall,not hotopener."
+  },
+  {
+    "family": "supply",
+    "candidate": "Pololu1468 generic12V5A",
+    "merchandise_price_usd": 40.33,
+    "url": "https://www.pololu.com/product/1468",
+    "decision": "REJECTED",
+    "reason": "Combines shipping but40.33 exceedsMeanWell26.88includingtariff by13.45 before anyshipping saving;existingDigiKey order still required."
+  },
+  {
+    "family": "supply",
+    "candidate": "EdgelightAD-EL-1201200-Z12V10A",
+    "merchandise_price_usd": 35.33,
+    "url": "https://www.digikey.com/en/products/detail/edgelight-llc/AD-EL-1201200-Z/18625578",
+    "decision": "REJECTED",
+    "reason": "Liveprice35.33,not stale31.12searchprice;additionalmarketplacefreight,2.5mmconnectorand50Ccase(notambient)limit. Morecost/powerthanselected5Apackage. Testcartlineremoved."
+  },
+  {
+    "family": "supply",
+    "candidate": "JamecoYingjiaoYS10012V8.33A",
+    "merchandise_price_usd": 17.55,
+    "url": "https://www.jameco.com",
+    "decision": "REJECTED",
+    "reason": "Advertised17.55requiresMOQ300/longleadtime;not a one-off available alternative. Do not compare bulk quote toquantityone."
+  },
+  {
+    "family": "supply",
+    "candidate": "Exact GST120 Newark/TME/Jameco/Mouser/TRC deals",
+    "merchandise_price_usd": null,
+    "url": "https://www.newark.com",
+    "decision": "NOT SELECTED",
+    "reason": "Prior exactpartcheck:Newark49.78duties+9.99ship=59.77 vsDK60.13 supply+tariff savesonly.36whileaddingvendor. TMElive61.46+14.90ship worse. Entire5Abundle beats all exact102Wdeals."
+  },
+  {
+    "family": "wall_box",
+    "candidate": "Hammond1591DBK FRABS150x80x50",
+    "merchandise_price_usd": 13.35,
+    "url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1591DBK/130910",
+    "decision": "SELECTED",
+    "reason": "UL94V0stockbox,IP54unmodified. Larger than9.83Cbox but reserveswire/fuse/service space;layoutkeepouts checked. Drilling does not retainunverifiedIPclaim. Shaded indoorwallonly."
+  },
+  {
+    "family": "wall_box",
+    "candidate": "Hammond1591CBK FRABS120x65x40",
+    "merchandise_price_usd": 9.83,
+    "url": "https://www.digikey.com/en/products/detail/hammond-manufacturing/1591CBK/130907",
+    "decision": "NOT SELECTED",
+    "reason": "Possibleboardfit,butshortfuseholderlead andplug/conduit/togglewiringservice space cramped.3.52more forDavoids forced fit andwire stress."
+  },
+  {
+    "family": "wall_box",
+    "candidate": "PrintedASA or economicalHBABS box",
+    "merchandise_price_usd": null,
+    "url": "https://www.hammfg.com/electronics/small-case/plastic/1591",
+    "decision": "NOT SELECTED",
+    "reason": "Customprinttime and ordinaryASA doesnot establishflameretardantwallbox;smallstockFRABSboxretains knownmaterial for13.35."
+  },
+  {
+    "family": "threadlocker",
+    "candidate": "2xMcMaster91458A130 Loctite222MS single-usecapsule",
+    "merchandise_price_usd": 6.82,
+    "url": "https://www.mcmaster.com/91458A130/",
+    "decision": "SELECTED",
+    "reason": "Two0.02fl.ozcapsules (~1.18mLtotal) instead10mLbottle;11.65merchandisesaving,oneassemblyplusreworkreserve. Lowstrengthsmallmetalfastenerfamily retained;cleanmetal/fullcure;do notapply toplastic."
+  },
+  {
+    "family": "threadlocker",
+    "candidate": "Highstrength red or generalmediumstrength blue",
+    "merchandise_price_usd": null,
+    "url": "https://www.mcmaster.com/products/threadlockers/locking-strength~low/",
+    "decision": "REJECTED",
+    "reason": "Not equivalent to intended removable smallfastenerjoint. Packagingchange isbettervalue than altering fastening method."
+  },
+  {
+    "family": "spring",
+    "candidate": "McMaster8969T968316SS33mm single",
+    "merchandise_price_usd": 5.07,
+    "url": "https://www.mcmaster.com/8969T968/",
+    "decision": "REJECTED",
+    "reason": "Same14.5OD/10.5ID and nominal rate,but minimumworkinglength25.2mm/max~107N. Cannotcompress to21mmnominal/20mmstop or supply154.8N. Apparentsaving16.79 isnotreal."
+  },
+  {
+    "family": "spring",
+    "candidate": "McMaster8969T967316SS22.5mm single",
+    "merchandise_price_usd": 5.07,
+    "url": "https://www.mcmaster.com/8969T967/",
+    "decision": "REJECTED",
+    "reason": "At21mmlength only~30N,not required~155N;differentminlengthandload."
+  },
+  {
+    "family": "spring",
+    "candidate": "ServoCity2916-0001-0002springpack2",
+    "merchandise_price_usd": 3.99,
+    "url": "https://www.servocity.com/2916-series-compression-spring-2-3kg-25mm-length-2-pack/",
+    "decision": "REJECTED",
+    "reason": "~22.6Nmaxand6mmID versus8mmstop;fails both force and bore. Springcurrent2006N3185pack21.86retained."
+  },
+  {
+    "family": "hinge",
+    "candidate": "ServoCity2902-0005-0038stockhinge",
+    "merchandise_price_usd": 7.99,
+    "url": "https://www.servocity.com/2902-series-hinge-5-hole-38mm-length/",
+    "decision": "UNQUALIFIED",
+    "reason": "WouldavoidWinco16.90shipment,but38mmlong/8mmpitchthreadedM4/16mmrowspacing,2mmpin inexistingvendorCAD versuscurrent3mmpin/18mmgrid. Cannotinherit current8\u201310Nmcontingencyreaction check;requiresnewhanger/baseinterface and strengthproof. Not changed solely tosavevendor."
+  },
+  {
+    "family": "hinge",
+    "candidate": "McMaster5537T847for30mmTslot",
+    "merchandise_price_usd": 14.94,
+    "url": "https://www.mcmaster.com/5537T847/",
+    "decision": "REJECTED",
+    "reason": "58.74x47.625body isnot30x30currenthinge. Samecatalograilname doesnot mean same mountinggeometry. No confirmedconsolidation equivalent."
+  },
+  {
+    "family": "hinge",
+    "candidate": "ServoCityplasticstockhingepair",
+    "merchandise_price_usd": 4.99,
+    "url": "https://www.servocity.com",
+    "decision": "REJECTED",
+    "reason": "Hotstructuralhingecreep/material/loaddata not established;not equivalenttoaluminumpinhinge."
+  },
+  {
+    "family": "limits",
+    "candidate": "SmallerOmronD2SW goldsealed",
+    "merchandise_price_usd": 7.35,
+    "url": "https://www.mcmaster.com/products/limit-switches/",
+    "decision": "UNQUALIFIED",
+    "reason": "Potentialpair savingplusavoidedtariff,butdifferentM2mounting,travel/actuator/leadsnotcompletedasinterchangeablefieldmount. CurrentprovenmicroloadspecD2VW/M3keepsstandardfixings;not counted asselectedsaving."
+  },
+  {
+    "family": "limits",
+    "candidate": "Generic5A silver-contactmicroswitch",
+    "merchandise_price_usd": null,
+    "url": "https://components.omron.com/us-en/products/switches/D2VW",
+    "decision": "REJECTED",
+    "reason": "Highpowercontactsnotqualifiedfor~2mAdrycontrol loops;sealedmicroloadgoldpartretained."
+  },
+  {
+    "family": "wiring",
+    "candidate": "McMaster6452T64TCER16/7jacketed cable",
+    "merchandise_price_usd": 94.2,
+    "url": "https://www.mcmaster.com/6452T64/",
+    "decision": "REJECTED",
+    "reason": "3.14/ftminimum30ft=94.20beforeglands versus82.75existingwire/conduit/fittings. Consolidation alone doesnot save."
+  },
+  {
+    "family": "wiring",
+    "candidate": "McMaster7081K6SOOW16/7",
+    "merchandise_price_usd": 115.25,
+    "url": "https://www.mcmaster.com/7081K6/",
+    "decision": "REJECTED",
+    "reason": "4.61/ftminimum25=115.25beforeglands;oversizedanddearer. Other16/7controlcableschecked126.60+ minimum."
+  },
+  {
+    "family": "wiring",
+    "candidate": "AutomationDirectVNTC16/7",
+    "merchandise_price_usd": 47.25,
+    "url": "https://www.automationdirect.com/adc/shopping/catalog/bulk_wire_-a-_cable/600v_control_cable/general_purpose",
+    "decision": "UNQUALIFIED",
+    "reason": "1.89/ftmin25=47.25beforeglands/freight;OD/heat/flexandglandintegrationnotmatchedasdropin. MayneedM20baseportandbendligamentrecheck;do notcountrawcablepriceasinstalledsaving."
+  },
+  {
+    "family": "wiring",
+    "candidate": "Belden5205UE16/7compactcable",
+    "merchandise_price_usd": null,
+    "url": "https://www.belden.com/products/cable/safety-sound-security/burglar-alarm-cable/5205ue",
+    "decision": "NOT SELECTED",
+    "reason": "6.325mmODfitsM16cablegland,75Crating and4.27A/conductor25Cspecneedhot/fusecoordination;newretailer25ftprice/freightnotverified. Existing104.4C16AWGconduitkeepsmargin andmechanicalentry."
+  },
+  {
+    "family": "wiring",
+    "candidate": "HomeDepot1/2EMT2x10ft",
+    "merchandise_price_usd": 13.96,
+    "url": "https://www.homedepot.com",
+    "decision": "NOT SELECTED",
+    "reason": "6.98per10ftscreenpricecoversrigidstockonly;needsflexiblemovementloop,connectors,bends,transitionandfixings. Not13.96equivalenttoentire49.52conduitpackage. Userpickupavailableiflaterroutebenefits."
+  },
+  {
+    "family": "wiring",
+    "candidate": "SealconPFM1610BKDN10M16fitting",
+    "merchandise_price_usd": 1.92,
+    "url": "https://www.productsforautomation.com/sealcon-conduit-fitting-pfm1610bk-p/pfm1610-bk.htm",
+    "decision": "UNQUALIFIED",
+    "reason": "CheapDN10fittingnotproofcorrugation/pitchmatchesMcMasterconduit. Separatefreight/locknuts,compatibilityunverified. Cableglandcannotreplaceconduitfittingonsixloosewires."
+  },
+  {
+    "family": "hardware",
+    "candidate": "AllMcMaster mechanical/fastener consolidation",
+    "merchandise_price_usd": null,
+    "url": "https://www.mcmaster.com",
+    "decision": "NOT SELECTED",
+    "reason": "Existingcomparisonfindshigherpack/minimumcosts and noqualifiedmatchedmotor,tirehub,cartridge,hinge. SmallBelMetric8.56basketplus9.20ship cheaper thanmanybulkpackorders;retainedM4/M5mechanicalstandard."
+  },
+  {
+    "family": "drivetrain",
+    "candidate": "Directmotorwheel or onebarefloorbushing",
+    "merchandise_price_usd": null,
+    "url": "https://www.servocity.com/dual-bearing-pillow-block-6mm-bore-/",
+    "decision": "REJECTED",
+    "reason": "Wouldtransfer tirepressingload/overhungmomentintomotor bearing orrequirepreciselyalignedcustombearingseat. Independent9.99dualcartridge/6mmshaftretained;notremovedforlowstickerprice."
+  }
+]

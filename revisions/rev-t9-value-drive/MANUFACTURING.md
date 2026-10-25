@@ -1,0 +1,11 @@
+# T9 assembly and manufacturing changes
+
+UseT9 native/assembly exchange andS01base files. Relative toT8.1,the base's front return free rear corner is roundedR8. No hole,bend,thread,countersink,spring seat or cover-fixing position moves. The rear hanger,front capture plate/keeper and ASA shapes retain their prior bytes. Replace the base upload in any existing SendCutSend cart;keep its configured material,thickness,fivebends,fourfloorcountersinks andtwotopM4taps. Confirm the supplier preview with the manifest before ordering. No order is placed by the release.
+
+Install one stock32mmclamp for the independent axle cartridge on two3mm spacers. Install one stock37mmclamp for the motor on two10mm spacers. Clock the motor's eccentric output7mm below its body axis,so both output and axle axes are27mm above the floor. Fit the motor while clamps/coupling are loose;do not force a misaligned shaft. MotorM4x20 screws have5.2507mm nominal insertion;axleM4x12 screws4.2507mm. Manufacturer-thread core witnesses include0.5mm tip reserve. Confirm purchased thread depth and clamp seating before torque.
+
+The stock60mm6mmD axle is uncut. Motor shaft tip isZ=-54.35mm;newgearboxfaceZ=-76.35mm,boss6mm,exposedshaft16mm. Preserve12.5mm motor and11mm axle insertion,1.5mm shaft-end gap,0.10–0.30mm cold axial endplay and inner-ring-only spacer contact. Published stock-fit tolerances do not replace a received-part dry-fit. Check grip after warm operation.
+
+Closest nominal motor-to-base gap is1.265mm afterR8;check that the actual assembly retains a visible non-rubbing gap. Keep the minimum useful spring preload at21mm nominal springlength;20mm metalstop retained. Hinge setup slots are tightened before operation,not sliding bearings. The spring/hinge loads remain in metal;the printed covers carry no structural preload.
+
+Use theM3 electrical plan andmatched lower-current buying bundle. The oldM2four-pinconnector,10Afuse,18kVREFsetting and2991driver are superseded for this candidate. All electrical field drilling is in the stockwallbox;building-specific anchors,tools,solder and temperature/current test equipment are installation supplies. Nothing here authorizes unattended operation or establishes140°Fqualification.
