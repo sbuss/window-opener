@@ -1,0 +1,136 @@
+{
+  "revision": "T9-F1",
+  "passed": true,
+  "checks": {
+    "S01_base_source_volume": true,
+    "FIT_01_base_STEP": true,
+    "FIT_01_base_STL": true,
+    "FIT_01_base_STL_dimensions": true,
+    "FIT_01_base_200_bed_with_brim": true,
+    "base_geometry_identical_to_production": true,
+    "S02_rear_hanger_source_volume": true,
+    "FIT_02_rear_hanger_STEP": true,
+    "FIT_02_rear_hanger_STL": true,
+    "FIT_02_rear_hanger_STL_dimensions": true,
+    "S03_front_plate_source_volume": true,
+    "FIT_03_front_plate_STEP": true,
+    "FIT_03_front_plate_STL": true,
+    "FIT_03_front_plate_STL_dimensions": true,
+    "S04_keeper_source_volume": true,
+    "FIT_04_keeper_STEP": true,
+    "FIT_04_keeper_STL": true,
+    "FIT_04_keeper_STL_dimensions": true,
+    "FIT_05_spring_placeholder_STEP": true,
+    "FIT_05_spring_placeholder_STL": true,
+    "FIT_05_spring_placeholder_STL_dimensions": true,
+    "OPTIONAL_100mm_calibration_coupon_STEP": true,
+    "OPTIONAL_100mm_calibration_coupon_STL": true,
+    "OPTIONAL_100mm_calibration_coupon_STL_dimensions": true,
+    "production_files_preserved": true
+  },
+  "native_sha256": "17d8698b2c21020e5241ecbd868ede6b596f78949f6d4d0337a87214754ec1bd",
+  "source_hashes": {
+    "revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd": "c24d8b186bb3c2a4c9807e7ec981096445e89d859aafa106c7bad8215a1668b2",
+    "controls/thread-m5/encoder/cad/installed_pickup.FCStd": "63943f76b4a0ab43d645bb301616dc42c0aadbd1a3d89480c418189c93c05e9a",
+    "revisions/rev-t9-value-drive/machining/S02_rear_hanger_finished_reference.step": "72a00c59aead7456708c54038c420999a6b47b13a60f925eb9ceed6c93b90b4f",
+    "revisions/rev-t9-value-drive/machining/S01_base_finished_reference.step": "5ada572c6e6379267e98cbfd2c0829979e3175f7340f7405322f67a25f348e24",
+    "revisions/rev-t9-value-drive/machining/S03_front_plate_finished_reference.step": "b2555a7a48cb54389a887c276faa10a7508d501fb5e7d283addc9c8c28e0380b",
+    "revisions/rev-t9-value-drive/machining/S04_keeper_finished_reference.step": "1eac44aa9321b10e7ccf88ebc15a5378b0c037deebe3dceb21abaf977a41b668"
+  },
+  "parts": [
+    {
+      "name": "FIT_01_base",
+      "quantity": 1,
+      "folder": "print",
+      "stl": "print/FIT_01_base.stl",
+      "step": "cad/FIT_01_base.step",
+      "volume_mm3": 132060.5468698392,
+      "print_dimensions_mm": [
+        77.5,
+        162.5,
+        64.66600252130002
+      ],
+      "source": "revisions/rev-t9-value-drive/machining/S01_base_finished_reference.step",
+      "use": "Exact future metal base;cover tap-prep bores retained3.41mm"
+    },
+    {
+      "name": "FIT_02_rear_hanger",
+      "quantity": 1,
+      "folder": "optional",
+      "stl": "optional/FIT_02_rear_hanger.stl",
+      "step": "cad/FIT_02_rear_hanger.step",
+      "volume_mm3": 11120.239103833677,
+      "print_dimensions_mm": [
+        66.0,
+        30.097026111063798,
+        33.71688080923001
+      ],
+      "source": "revisions/rev-t9-value-drive/machining/S02_rear_hanger_finished_reference.step",
+      "use": "Exact formed/flat metal fit copy;do not clamp tightly"
+    },
+    {
+      "name": "FIT_03_front_plate",
+      "quantity": 1,
+      "folder": "optional",
+      "stl": "optional/FIT_03_front_plate.stl",
+      "step": "cad/FIT_03_front_plate.step",
+      "volume_mm3": 9110.106532322836,
+      "print_dimensions_mm": [
+        66.0,
+        45.00000000000001,
+        3.175000000000015
+      ],
+      "source": "revisions/rev-t9-value-drive/machining/S03_front_plate_finished_reference.step",
+      "use": "Exact formed/flat metal fit copy;do not clamp tightly"
+    },
+    {
+      "name": "FIT_04_keeper",
+      "quantity": 1,
+      "folder": "optional",
+      "stl": "optional/FIT_04_keeper.stl",
+      "step": "cad/FIT_04_keeper.step",
+      "volume_mm3": 3785.791333802891,
+      "print_dimensions_mm": [
+        56.0,
+        22.000000000000007,
+        3.1750000000000043
+      ],
+      "source": "revisions/rev-t9-value-drive/machining/S04_keeper_finished_reference.step",
+      "use": "Exact formed/flat metal fit copy;do not clamp tightly"
+    },
+    {
+      "name": "FIT_05_spring_placeholder",
+      "quantity": 1,
+      "folder": "optional",
+      "stl": "optional/FIT_05_spring_placeholder.stl",
+      "step": "cad/FIT_05_spring_placeholder.step",
+      "volume_mm3": 1649.3361431346411,
+      "print_dimensions_mm": [
+        14.495493139011838,
+        14.500000000000014,
+        21.00000000000002
+      ],
+      "source": "T9 spring envelope",
+      "use": "Rigid21mm dummy;omit real compression spring"
+    },
+    {
+      "name": "OPTIONAL_100mm_calibration_coupon",
+      "quantity": 1,
+      "folder": "optional",
+      "stl": "optional/OPTIONAL_100mm_calibration_coupon.stl",
+      "step": "cad/OPTIONAL_100mm_calibration_coupon.step",
+      "volume_mm3": 6221.982682028712,
+      "print_dimensions_mm": [
+        100.0,
+        14.0,
+        4.7498
+      ],
+      "source": "Generated dimensional print check",
+      "use": "Measure100mm overall and test holes3.2/4.2/4.5/5.3/6.2mm"
+    }
+  ],
+  "print_count_default": 1,
+  "physical_validation": false,
+  "purpose": "Unpowered room-temperature dimensional fit mockup;not structural hardware",
+  "geometry_exception": "None:base and three metal attachment fit copies preserve exact finished metal geometry,including holes,bends and thickness."
+}

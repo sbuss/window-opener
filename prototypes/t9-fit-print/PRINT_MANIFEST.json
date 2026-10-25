@@ -1,0 +1,41 @@
+{
+  "revision": "T9-F1",
+  "units": "mm",
+  "scale_percent": 100,
+  "primary_print": "print/FIT_01_base.stl",
+  "base_print_dimensions_mm": [
+    77.5,
+    162.5,
+    64.66600252129868
+  ],
+  "minimum_usable_bed_with_5mm_brim_mm": [
+    87.5,
+    172.5
+  ],
+  "chosen_bed_mm": [
+    200,
+    200
+  ],
+  "purpose": "Unpowered fit only,no real spring preload",
+  "outer_covers_included": false,
+  "files": {
+    "README.md": "17b0d72eee01fb5a5ab67e8b903cbe2e3ae4b197118236e9fa37f9f6cbdeb707",
+    "FIT_CHECKLIST.md": "3561c72d48c6950e97e444453678476aa227bc87270852f0eb26c07c94f79d15",
+    "verification.json": "cda8f77feb3d14d59a2138c87e8f2d084dc1cc39b20539e9110f544b6756e125",
+    "export_verification.json": "45097188ffd864860c841bcab93d6b6f7ef9b6dc313134e88b8a6897a398a38a",
+    "cad/fit_mockup.FCStd": "17d8698b2c21020e5241ecbd868ede6b596f78949f6d4d0337a87214754ec1bd",
+    "cad/parameters.json": "5d47a8fca9813e7dc176dd300f22024feea63b07bb0fc306ae32de4d1082adc4",
+    "print/FIT_01_base.stl": "fd11a072f3ff66537b8c0dc4be7633df84ea2acd33cbf8e47091e633de32c39b",
+    "optional/FIT_02_rear_hanger.stl": "c1369ae39c85411c3815372f904dc0b05d2f37ef12a5cbbb12bb82ad12c27d49",
+    "optional/FIT_04_keeper.stl": "3e95c9d17022e32b938b92bd4265a45ad3d627a61ae4e20df570c21ae72597f7",
+    "optional/OPTIONAL_100mm_calibration_coupon.stl": "edd7e929de67438ebbad0cf6d7767cc835ab1230554c084ad224deec011af086",
+    "optional/FIT_05_spring_placeholder.stl": "8ec594d84d2bf10849ee4ad35f2e05a28b8b8729aefba0ba391b081a7f25ad35",
+    "optional/FIT_03_front_plate.stl": "334ab9082f62d3337fc9ad1275a39d672eae00d3fd80d743387bf64aba4b3dee",
+    "cad/FIT_01_base.step": "ab39cfef1b8b9585f00baa2d76dc9a8479cc6e2ac6ba1d8bfff734218e87c2e0",
+    "cad/FIT_02_rear_hanger.step": "89aa80630866cbbb2e41cba4b4a074395fd0bafe6f2dc35091d0f033680eddab",
+    "cad/FIT_05_spring_placeholder.step": "db1bf02d69878682417a1a561ab21acacc0dec5f569a0a8f204b20179a18d76f",
+    "cad/FIT_04_keeper.step": "99d573263a27a61f5e4131a9cf3fe9db720876d1dd80889ef9d7cdfadf625ef7",
+    "cad/FIT_03_front_plate.step": "a40acbed7a89f4d443a0bac5484383171fa2a1a8ad3a54b79ee7be32d6ac9803",
+    "cad/OPTIONAL_100mm_calibration_coupon.step": "779f65ac9cacc392ab958c2ef76e3ffc056987ee475f4497632bf1f452c3823d"
+  }
+}

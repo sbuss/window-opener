@@ -1,3 +1,11 @@
+## T9-F1 disposable metal-base fit print —2026-10-25
+
+User requested a printable copy to check fit before ordering metal,and explicitly excluded the outer covers. User chose200×200mm bed. Separateprototype underprototypes/t9-fit-print/:primarybaseSTL77.5×162.5×64.666mm,alreadyformed/floor-down,with5mmbrimfits87.5×172.5mm. OptionalSTLs:rearhanger,frontplate,keeper,rigid21mmspringplaceholder and100mmcalibrationcoupon. No outercoverSTLs.
+
+Base andthreeattachmentcopies preserveexactfinishedT9metalgeometry,includingthickness,bends,holes,countersinks andslots. No resizingorholediameterchanges. NativeFreeCADfitparts/installedreference,STEPs,printSTLs,generator/parameters,smallprintZIP,instructions,physicalfitrecord andbase-onlyinteractivepreview saved together. Springplaceholderisadimensionallycorrectunloadeddummy;real154.8Nspringpreload andpoweredmotoroperation areexcluded. PLA/PETG/ASAstaticroomtemperaturefitcopydoesnotreplaceheat-resistantguardsorstructuralmetal.
+
+55read-onlynative/export/200mmbedchecks pass;exactCADsymmetricdifferenceagainstfinishedmetalreferencespasses,STLsclosed/volume/boundsmatch,andproductionnative/referencehashespreserved. Requiredresearch/verify_exports.py supports --fit-print for this package;existingT9verificationstillpasses. Nominalprintedfitdoesnotprovesupplierbendtolerances,physicalprintaccuracy,strengthorheatsuitability. T9andM5.2productionCAD/SendCutSend/firmwareunchanged;noorder/push. Branchcodex/t9-print-fit-check.
+
 ## T9 / M5.2 eight-pulse pulley pickup —2026-10-25
 
 User requested higher pulley resolution. Eight stockN802magnets atR48/45°spacing replace one;the existing10pack supplies8used/2spare. One Hall sensor,PCB,wiring,bracket,limits and2sno-pulse timeout retained. Existing capsule STL prints8times. NativeFreeCADinstalledscene/STEP/mesh and45°paperplacementtemplate updated together;priorM5.1release/native preserved in commit e06a7f7. No SendCutSend or base/cover geometry changes.

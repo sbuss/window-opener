@@ -6,6 +6,13 @@ import FreeCAD as App
 import Part, Mesh
 
 root = Path(__file__).resolve().parents[1]
+# Disposable metal fit-copy package has its own native/STEP/STL checks.
+if len(sys.argv)==3 and sys.argv[1]=='--fit-print':
+    import runpy
+    target=(root/sys.argv[2]).resolve()
+    assert target.is_relative_to(root) and (target/'verify_fit.py').is_file()
+    runpy.run_path(str(target/'verify_fit.py'),run_name='__main__')
+    raise SystemExit(0)
 # Optional current revision audit; the original root-model check remains the default.
 if len(sys.argv)>1:
     assert len(sys.argv)==3 and sys.argv[1]=='--revision'

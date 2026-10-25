@@ -11,3 +11,7 @@ Actual-pulleyHallpickup is now included:stockDRV5033,eightN802capturedmagnets,on
 **$418.08stock** + **estimated$53–93PCB lot** = **$471.08–511.08**,before freight,tax,custommetal/printing. Estimate explicitly chosen;not an exact delivered quote or factoryassemblyapproval. No order.
 
 Desktop validation covers nativePCB/ERC/DRC,exports,firmwarebuild/controltests,andpickupnominal/fullwheelrotation/slot/releaseclearance. Real current calibration,railramps,magnetfield/bond/runout,traction,physicalendpointplacement,heat,RFandGooglepairing require assembledhardware. [Commissioning](controls/thread-m5/COMMISSIONING.md). No140°Fqualification or physicallyprovenmechanismclaim. No offdevicepush/backup.
+
+## Before ordering metal: disposable fit copy
+
+[Print the base STL](prototypes/t9-fit-print/print/FIT_01_base.stl) · [Small print ZIP](prototypes/t9-fit-print/T9-metal-fit-print.zip) · [Instructions](prototypes/t9-fit-print/README.md) · [Base preview](prototypes/t9-fit-print/preview.html). T9-F1 matches the finished metal base,with optional attachment-piece prints. Outer covers excluded. Fits200×200mm bed at100%scale. Unpowered room-temperature fit only;omit real spring preload. Production files remain unchanged.
