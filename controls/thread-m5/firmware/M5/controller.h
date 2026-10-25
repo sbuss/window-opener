@@ -3,17 +3,32 @@
 #include <cmath>
 #include <algorithm>
 enum class Cmd:uint8_t {None,Open,Close,Stop};
-enum class Fault:uint8_t {None,Scheduler,Timeout,Temperature,Sensor,Driver,Bus,Enable,HardCurrent,Jam,NoCurrent,Commands,Budget};
-struct Input {bool open_ok=true,close_ok=true,stop_ok=true,open_edge=false,close_edge=false,driver_ok=true,driver_edge=false,sensor_ok=true,bus_ok=true,en=true,both_buttons=false;float amps=0,temp=25;};
+enum class Fault:uint8_t {None,Scheduler,Timeout,Temperature,Sensor,Driver,Bus,Enable,HardCurrent,Jam,NoCurrent,Commands,Budget,Encoder};
+struct Input {bool open_ok=true,close_ok=true,stop_ok=true,open_edge=false,close_edge=false,encoder_ok=true,driver_ok=true,driver_edge=false,sensor_ok=true,bus_ok=true,en=true,both_buttons=false;float amps=0,temp=25;};
 inline bool fresh(uint64_t now,uint64_t stamp){return now>=stamp&&now-stamp<=500;}
 struct EncoderPosition {
  int64_t count=0,travel=0;bool zero=false,valid=false;
  void edge(int32_t delta){count+=delta;}
+ void observePulses(int delta,bool running,bool closing){if(delta<0||(!running&&delta)){reset();return;}count+=closing?-delta:delta;}
+ void finishSample(bool wasRunning,bool wasClosing,bool nowRunning,bool closeEdge,bool openEdge,bool healthy){
+  if(!healthy){reset();return;}
+  if(wasRunning&&!nowRunning){if(wasClosing&&closeEdge)closed();else if(!wasClosing&&openEdge)opened();else reset();}
+ }
  void closed(){count=0;zero=true;}
  void opened(){if(zero&&count>0){travel=count;valid=true;}else valid=false;}
  bool known() const{return valid;}int64_t span() const{return travel;}
  int percentClosed() const {return valid?int(std::clamp<int64_t>(100-100*count/travel,0,100)):-1;}
  void reset(){count=travel=0;zero=valid=false;}
+};
+struct PulseWatch {
+ bool active=false;uint64_t lastPulse=0;
+ bool healthy(uint64_t now,bool running,int pulses,bool counterOk=true){
+  if(!counterOk||pulses<0)return false;
+  if(!running){active=false;return true;}
+  if(!active){active=true;lastPulse=now;}
+  if(pulses)lastPulse=now;
+  return now-lastPulse<2000;
+ }
 };
 class Controller {
  uint64_t boot=0,last=0,started=0,waitUntil=0,lastStop=0,used=0,coolUntil=0,hard=0,jam=0,low=0,enableBad=0,stopSince=0;
@@ -31,7 +46,7 @@ public:
   if((run||waiting)&&dt>100){last=now;trip(now,Fault::Scheduler);reason="scheduler gap";return;}last=now;
   if(!run&&!waiting&&lastStop&&now-lastStop>=60000)used=0;
   bool sensor=i.sensor_ok&&std::isfinite(i.amps)&&i.amps>=0&&i.amps<=5.8&&std::isfinite(i.temp)&&i.temp>=-40&&i.temp<=125;
-  Fault problem=!i.bus_ok?Fault::Bus:!sensor?Fault::Sensor:i.temp>=65?Fault::Temperature:(i.stop_ok&&(!i.driver_ok||i.driver_edge))?Fault::Driver:i.both_buttons?Fault::Commands:Fault::None;
+  Fault problem=!i.bus_ok?Fault::Bus:!i.encoder_ok?Fault::Encoder:!sensor?Fault::Sensor:i.temp>=65?Fault::Temperature:(i.stop_ok&&(!i.driver_ok||i.driver_edge))?Fault::Driver:i.both_buttons?Fault::Commands:Fault::None;
   if(problem!=Fault::None&&fault==Fault::None)trip(now,problem);
   if(!i.stop_ok){
    stop(now);needsLocal=true;reason="physical STOP";

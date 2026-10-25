@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "window_and_pickup_slot_poses": 27,
+  "hinge_setup_x_mm": [
+    -1,
+    0,
+    1
+  ],
+  "pair_checks": 954,
+  "collisions": [],
+  "native_sha256": "8a96227b15aef373e588c5b5b6fdf20e15d89a94e7e88251e80023add6a75a52",
+  "physical_validation": false,
+  "scope": "9 illustrative window poses x3 pickup axial settings;full360capsule annulus;fixed context+dynamic screw/cranks. Inherited rear hinge setup \u00b11mm checked separately;motor release screen in verification.json. Photo-derived surroundings and physical endpoints remain provisional."
+}

@@ -39,5 +39,14 @@ int main(){
  // Review: transient STOP/driver edge persists even when the sampled pin recovered.
  {Rig r;r.ready();r.i.driver_edge=true;r.step();r.i.driver_edge=false;r.wait(200);assert(!r.c.run&&r.c.fault==Fault::Driver);}
  {Rig r;r.ready();r.i.stop_ok=false;r.i.driver_ok=false;r.i.driver_edge=true;r.step();assert(!r.c.run&&r.c.fault==Fault::None);r.i.stop_ok=true;r.i.driver_ok=true;r.i.driver_edge=false;r.step(20,Cmd::Open);r.wait(600);assert(!r.c.run);r.step(20,Cmd::Open,true);r.wait(520);assert(r.c.run);}
- std::cout<<"26 controller/queue/encoder scenarios passed\n";
+ // M5.1 real-pulley pulses: signed only while RUN, no false position from idle events.
+ {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.opened();assert(e.valid&&e.travel==49);e.observePulses(4,true,true);assert(e.count==45);e.observePulses(1,false,false);assert(!e.zero&&!e.valid);}
+ {PulseWatch w;assert(w.healthy(100,false,0));assert(w.healthy(5000,true,0));assert(w.healthy(6999,true,0));assert(!w.healthy(7000,true,0));}
+ {PulseWatch w;assert(w.healthy(100,true,0));assert(w.healthy(1800,true,1));assert(w.healthy(3799,true,0));assert(!w.healthy(3800,true,0));assert(w.healthy(4000,false,0));assert(w.healthy(9000,true,0));}
+ {Rig r;r.ready();r.i.encoder_ok=false;r.step();assert(!r.c.run&&r.c.fault==Fault::Encoder);}
+ {EncoderPosition e;e.closed();e.observePulses(20,true,false);e.finishSample(true,false,false,false,false,true);assert(!e.zero&&!e.valid);}
+ {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.finishSample(true,false,false,false,true,true);assert(e.valid&&e.span()==49);e.finishSample(true,true,false,true,false,true);assert(e.zero&&e.count==0);}
+ {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.finishSample(true,false,false,false,true,false);assert(!e.zero&&!e.valid);}
+ {PulseWatch w;assert(!w.healthy(0,false,0,false));assert(!w.healthy(10,true,-1));}
+ std::cout<<"34 controller/queue/encoder scenarios passed\n";
 }

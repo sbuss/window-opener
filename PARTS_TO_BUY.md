@@ -1,7 +1,5 @@
-# Current parts —T9 / M5 prototype
+# Current parts —T9 / M5.1 Wi-Fi
 
-[Full buying list with links](procurement/2026-10-25/BUYING_LIST.md) · [CSV](procurement/2026-10-25/buying_list.csv) · [PCB prices/files](controls/thread-m5/PRICING.md) · [Visual review](controls/thread-m5/review.html)
+[Full buying list with links](procurement/2026-10-25/BUYING_LIST.md) · [CSV](procurement/2026-10-25/buying_list.csv) · [Review](controls/thread-m5/review.html) · [Build package](controls/thread-m5/release/M5.1-build-package.zip)
 
-**$388.42 stock merchandise**, plus **estimated$53–93** for5bareboards/2SMT-assembledcarriers. Shipping,tax,metalwork/printing and optionalpulleyencoder are additional. One set of stockmodules is included;sparecarrier is not asecondcompletecontroller. JLCestimatewas explicitly chosen instead oflogin;no exact delivered total,order or factoryplacementapproval.
-
-All new stockelectronics group intoDigiKey. Existingmechanicalsources remain. Threadfirmware currentlybuilt;MatteroverWiFirecommendedbased on reportedcoverage,pendingchoice. SameC6fits both. Before assemblyuse [instructions](controls/thread-m5/ASSEMBLY.md) and [physical acceptance](controls/thread-m5/COMMISSIONING.md). OldM4list remains archived inprocurement/2026-10-24/.
+**$418.08stock merchandise**,plus**estimated$53–93PCB lot** = **$471.08–511.08** before freight,tax,custommetal/printing. Includes actual-pulleyHall pickup,extra wire and epoxy. Factory estimate explicitly chosen;no exact delivered total or order. Newpartsconsolidatedinto existingDigiKey/McMaster/BelMetricorders,epoxy localpickup. [Assembly](controls/thread-m5/ASSEMBLY.md) and [physical acceptance](controls/thread-m5/COMMISSIONING.md) are part of the build.

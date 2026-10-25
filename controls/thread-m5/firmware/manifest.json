@@ -1,19 +1,19 @@
 {
-  "revision": "M5.0",
+  "revision": "M5.1",
   "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app",
   "core": "esp32:esp32 3.3.12",
-  "transport": "Matter.selectNetwork(MATTER_NETWORK_THREAD); BLE commissioning; Wi-Fi not selected",
+  "transport": "Matter.selectNetwork(MATTER_NETWORK_WIFI); BLE supplies Wi-Fi credentials; Thread not selected",
   "factory_flash_offset": "0x0",
-  "encoder_enabled_by_default": false,
+  "encoder_enabled_by_default": true,
   "physical_execution": "not performed",
   "build_summary": [
-    "Sketch uses 2699256 bytes (85%) of program storage space. Maximum is 3145728 bytes.",
-    "Global variables use 139212 bytes (42%) of dynamic memory, leaving 188468 bytes for local variables. Maximum is 327680 bytes."
+    "Sketch uses 2706332 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
+    "Global variables use 139252 bytes (42%) of dynamic memory, leaving 188428 bytes for local variables. Maximum is 327680 bytes."
   ],
   "binaries": {
     "M5.ino.bin": {
-      "bytes": 2699408,
-      "sha256": "91afd6cbdb3eb7e553596170b3e5df0fc385937599e4b54826cbc2c99916d201"
+      "bytes": 2706480,
+      "sha256": "7720304f0b71b3a6afc309b213379c97c4c5e1e777d264f5091032be2ce16bac"
     },
     "M5.ino.bootloader.bin": {
       "bytes": 20720,
@@ -21,7 +21,7 @@
     },
     "M5.ino.merged.bin": {
       "bytes": 4194304,
-      "sha256": "ab9c1e120350203f0798228528dbe3326b7d8853aea577562b288d15898ad137"
+      "sha256": "542bc1ffbad3c2ff6303e26b4e1d9a7a2d0992a4e5169ab3f0c742a44b224c67"
     },
     "M5.ino.partitions.bin": {
       "bytes": 3072,
@@ -29,7 +29,7 @@
     }
   },
   "sources": {
-    "firmware/M5/M5.ino": "652cb28f1a7f7ecb9b762da72439ff08a9dc5205a5a22d7c5fe44ecc32427df2",
-    "firmware/M5/controller.h": "879838d719b716ac770713bdd6f0757840eadd4b6c5b5f7ad0733cd96e87973d"
+    "firmware/M5/M5.ino": "f38540c5ad5885752df59af716e72bb6cc511718d421f8ba518cc751b306eb5b",
+    "firmware/M5/controller.h": "2c6d1411178b39b6d3b20e0fb05795a5a2cd7ca051aaa419bf94268448460b65"
   }
 }

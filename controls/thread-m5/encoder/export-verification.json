@@ -1,0 +1,25 @@
+{
+  "passed": true,
+  "checks": {
+    "hash_cad/parameters.json": true,
+    "hash_cad/pulley_pickup.step": true,
+    "hash_cad/pulley_pickup.FCStd": true,
+    "hash_cad/build_pickup.py": true,
+    "hash_cad/installed_pickup.FCStd": true,
+    "hash_print/Hall_carrier_ASA.stl": true,
+    "hash_print/Magnet_capsule_ASA.step": true,
+    "hash_print/Hall_carrier_ASA.step": true,
+    "hash_print/Magnet_capsule_ASA.stl": true,
+    "T9_preserved": true,
+    "carrier_gap_actual": true,
+    "hall_recess_actual": true,
+    "all_native_solids_valid": true,
+    "step_volume_matches_native": true,
+    "Hall_carrier_ASA_step": true,
+    "Hall_carrier_ASA_stl": true,
+    "Magnet_capsule_ASA_step": true,
+    "Magnet_capsule_ASA_stl": true,
+    "exact_sweep_and_slot_checks": true
+  },
+  "physical_validation": false
+}

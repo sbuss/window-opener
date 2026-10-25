@@ -1,5 +1,5 @@
 {
-  "revision": "M5.0",
+  "revision": "M5.1",
   "passed": true,
   "checks": {
     "binary_M5.ino.bin": true,
@@ -46,12 +46,12 @@
     "gerber_zip_matches_files": true,
     "stock_sum": true,
     "no_false_delivered_quote": true,
-    "thread_explicit": true,
+    "wifi_explicit": true,
     "USB_CDC_guard": true,
     "latched_fault_edge": true,
     "atomic_stop": true
   },
   "physical_validation": "Not performed; see COMMISSIONING.md",
-  "network": "Thread compiled; Wi-Fi preference pending",
+  "network": "Matter over Wi-Fi; BLE commissioning; no embedded network credentials",
   "assembly_pricing": "Estimate by user choice; no factory approval or order"
 }

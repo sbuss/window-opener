@@ -1,5 +1,5 @@
 {
-  "revision": "T9/M5.0 prototype",
+  "revision": "T9/M5.1 Wi-Fi + pulley pickup prototype",
   "date": "2026-10-25",
   "delivery_zip": "94131",
   "currency": "USD",
@@ -226,7 +226,7 @@
       "unit_price": 1.02,
       "line_total": 25.5,
       "url": "https://www.mcmaster.com/6959T25/",
-      "note": "Order quantity25 FEET of6959T252, not1 foot. Same25ft nylon conduit as the baseline:20ft route/service loop plus5ft reserve,9.906mm nominal ID. Retain current M16 fittings. Supplier order units are feet even when the catalog describes a25ft length.",
+      "note": "Order quantity25 FEET of6959T252, not1 foot. Same25ft nylon conduit as the baseline:20ft route/service loop plus5ft reserve,9.906mm nominal ID. Retain current M16 fittings. Supplier order units are feet even when the catalog describes a25ft length. M5.1 fill with two16AWG plus seven22AWG is27.22% of nominal9.906mmID; no new conduit size.",
       "checked": "2026-10-24 live cart"
     },
     {
@@ -257,7 +257,7 @@
       "unit_price": 12.91,
       "line_total": 12.91,
       "url": "https://www.mcmaster.com/8054T13/",
-      "note": "ONE100ftspool plus W22_RESERVE25ft. Four20ftNCloopconductors retained; commandout/NCreturn for eachdirection. Spare covers wall-board signalwiring. Labelbothends; no motorcurrent.",
+      "note": "Black100ft plus white100ft:200ft total. Seven23ft field conductors=161ft plus39ft local/slack. Four independent NC-limit wires and Hall5V/GND/A. No motor current.",
       "checked": "2026-10-24 live cart",
       "required_length_ft": 100
     },
@@ -265,17 +265,17 @@
       "id": "W22_RESERVE",
       "category": "manual controls",
       "vendor": "McMaster-Carr",
-      "sku": "8054T13 \u2014 White, 25 ft",
-      "item": "22 AWG stranded tinned-copper signal wire, 25 ft white spool",
+      "sku": "8054T13 \u2014 White, 100 ft",
+      "item": "22 AWG stranded tinned-copper signal wire, 100 ft white spool",
       "need": 1,
       "buy": 1,
-      "unit": "25 ft spool",
-      "unit_price": 3.91,
-      "line_total": 3.91,
+      "unit": "100 ft spool",
+      "unit_price": 12.91,
+      "line_total": 12.91,
       "url": "https://www.mcmaster.com/8054T13/",
-      "note": "Select WHITE and 25 FT, quantity ONE spool. Same 22 AWG / 7-strand / 104.4 C rating as W22. Reserve for local limit branches, controller wiring and slack. Two spools together provide 125 conductor-ft. Received branch routing still determines final cut lengths.",
-      "checked": "2026-10-24 live cart",
-      "required_length_ft": 25
+      "note": "Together with black spool:200conductor-ft. Seven23ft field signals=161ft;39ft remain for local branches/slack. Three new Hall wires share conduit with four limit-loop wires. Label all ends.",
+      "checked": "100ft size price carried from same 8054T13 spool; color/checkout price not freshly quoted",
+      "required_length_ft": 100
     },
     {
       "id": "F01",
@@ -463,13 +463,13 @@
       "vendor": "BelMetric",
       "sku": "SF4X20SS",
       "item": "M4x20 countersunk socket screw",
-      "need": 8,
-      "buy": 8,
+      "need": 7,
+      "buy": 7,
       "unit": "each",
       "unit_price": 0.18,
-      "line_total": 1.44,
+      "line_total": 1.26,
       "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/",
-      "note": "Two motor-floor screws,two front-jaw screws andfour stock-hinge screws. Motor nominal5.2507mm thread engagement plus.5mm checked tip reserve;M4 sizes remain standardized.",
+      "note": "Two motor-floor,four stock-hinge and RIGHT front-jaw screw. LEFT front-jaw is now M4x25 for pickup secondary nut; do not replace primary metal nut with plastic.",
       "checked": "2026-10-24 supplier page/cart"
     },
     {
@@ -478,13 +478,13 @@
       "vendor": "BelMetric",
       "sku": "WF4SS",
       "item": "M4 plain stainless washer,4.3x9x0.8mm",
-      "need": 4,
-      "buy": 4,
+      "need": 5,
+      "buy": 5,
       "unit": "each",
       "unit_price": 0.07,
-      "line_total": 0.28,
+      "line_total": 0.35,
       "url": "https://belmetric.com/flat-washer-a2-stainless-din-125a/",
-      "note": "Four stock DIN125 M4 A2 washers,4.3IDx9ODx0.8mm,one below each hinge nut to bridge the4.8x6.8mm setup slot.",
+      "note": "Four hinge washers plus one secondary pickup washer above printed foot;4.3IDx9ODx0.8mm.",
       "checked": "2026-10-23"
     },
     {
@@ -493,13 +493,13 @@
       "vendor": "BelMetric",
       "sku": "NR4SS",
       "item": "Standard M4 DIN934 hex nut",
-      "need": 6,
-      "buy": 6,
+      "need": 7,
+      "buy": 7,
       "unit": "each",
       "unit_price": 0.1,
-      "line_total": 0.6,
+      "line_total": 0.7,
       "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
-      "note": "6 identical NR4SS:2 front jaws,4 hinge.7mm AF,3.2mm high.",
+      "note": "Two primary front-jaw nuts,four hinge nuts,one additional secondary pickup retaining nut. Primary clamp tightened before printed mount is fitted.",
       "checked": "2026-10-23"
     },
     {
@@ -546,7 +546,7 @@
       "url": "https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE100E3103JB0/769411",
       "dk_part": "BC2301-ND",
       "checked": "2026-10-24 supplier catalog; stock observed",
-      "note": "M4 control addition. See manual-m4 netlist and commissioning; not a replacement for mechanical position/heat checks."
+      "note": "Driver NTC retained on M5 J5. See controls/thread-m5/ASSEMBLY.md and COMMISSIONING.md;not a room-air automation sensor."
     },
     {
       "id": "AC1",
@@ -874,9 +874,84 @@
       "url": "https://www.digikey.com/en/products/detail/c-k/752703000/241399",
       "note": "",
       "checked": "2026-10-25 public USD product listing; not checkout"
+    },
+    {
+      "id": "ENC_HALL",
+      "category": "pulley pickup",
+      "vendor": "DigiKey",
+      "sku": "DRV5033AJQLPG",
+      "item": "TI omnipolar TO92 open-drain Hall sensor",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 1.01,
+      "line_total": 1.01,
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/DRV5033AJQLPG/5031905",
+      "note": "Pin1VCC,2GND,3OUT. AJoperatepoint12mTmaximum;2.5\u201338V,3.6mAmaximum,\u221240\u2026125C. Use printed pickup and100nFbypass.",
+      "checked": "2026-10-25 public product listing, not checkout"
+    },
+    {
+      "id": "ENC_MAG",
+      "category": "pulley pickup",
+      "vendor": "DigiKey",
+      "sku": "N802",
+      "item": "Eclipse 4mm diameter x3mm axial NdFeB magnets",
+      "need": 1,
+      "buy": 1,
+      "unit": "10-pack",
+      "unit_price": 11.7,
+      "line_total": 11.7,
+      "url": "https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N802/16630846",
+      "note": "One magnet used,nine spare. Mechanically captured in print-pause ASA capsule. No magnet-temperature qualification inferred from Curie temperature.",
+      "checked": "2026-10-25 live DigiKey USD page:11.70 per10pack,5packs stock"
+    },
+    {
+      "id": "ENC_CAP",
+      "category": "pulley pickup",
+      "vendor": "DigiKey",
+      "sku": "C315C104K5R5TA",
+      "item": "100nF50VX7R radial sensor bypass capacitor",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 0.79,
+      "line_total": 0.79,
+      "url": "https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330",
+      "note": "One at Hall pins1/2,within5mm;envelope5x7x3.2mm checked in carrier. Insulate three lead joints.",
+      "checked": "Retained2026-10-23unit price;one-piece scope"
+    },
+    {
+      "id": "ENC_M4",
+      "category": "pulley pickup",
+      "vendor": "BelMetric",
+      "sku": "SF4X25SS",
+      "item": "M4x25 countersunk socket screw",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 0.19,
+      "line_total": 0.19,
+      "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/?sku=SF4X25SS",
+      "note": "Replaces LEFT front-jaw M4x20. Primary metal clamp stack unchanged;3mm printed foot,.8washer,3.2secondary nut above it;1.47mm nominal tip projection.",
+      "checked": "2026-10-25 selected25mm/fullthread live page:0.19qty1\u201324"
+    },
+    {
+      "id": "ENC_BOND",
+      "category": "pulley pickup",
+      "vendor": "Home Depot pickup",
+      "sku": "8265-S /100189012",
+      "item": "J-BWeld Original twin-tube epoxy",
+      "need": 1,
+      "buy": 1,
+      "unit": "twin-tube pack",
+      "unit_price": 6.98,
+      "line_total": 6.98,
+      "url": "https://www.homedepot.com/p/100189012",
+      "note": "Local pickup with existing hardware trip;no parcel assumed. Bond capsule to cleaned solid pulley steel,thin0.2mm film,full24h cure. Validate ASA/steel bond;not loose/flaking paint. Also seal Hall solder cavity.",
+      "checked": "2026-10-25 public product listing, not checkout"
     }
   ],
-  "stock_subtotal_usd": 388.42,
+  "stock_subtotal_usd": 418.08,
   "stock_subtotal_status": "Retained M4 prices plus dated M5 public listings; changed baskets not checkout-quoted.",
   "removed_m4_ids": [
     "BUF1",
@@ -897,7 +972,7 @@
     "U1"
   ],
   "removed_m4_stock_usd": 33.22,
-  "added_stock_usd": 48.92,
+  "added_stock_usd": 78.58,
   "pcb_lot": {
     "quantity_bare": 5,
     "quantity_smt_assembled": 2,
@@ -933,18 +1008,17 @@
     "tax_tariff_scope": "No final taxes, duty or exact delivered total verified; do not add stale M4 tariffs as if current."
   },
   "stock_plus_pcb_estimate_before_all_shipping_usd": [
-    441.42,
-    481.42
+    471.08,
+    511.08
   ],
   "final_delivered_total_usd": null,
   "shipping_note": "M5 DigiKey basket changed; no fresh shipping/tariff quote. McMaster freight intentionally unconfirmed. JLCcountry-level31.49display is not94131checkout. PriorM4shipping/tariffallowances are not reused as verified costs.",
   "exclusions": [
     "tax",
     "unconfirmed shipping/tariffs",
-    "SendCutSend quote and ASA printing",
-    "optional encoder and mount/cable",
-    "tools/solder/thermal attachment consumables if not owned"
+    "SendCutSend quote and ASA printing (including two pickup prints)",
+    "tools/solder/heatshrink/thermal attachment consumables if not owned"
   ],
   "orders_placed": false,
-  "network_status": "Thread binary delivered; Wi-Fi recommendation awaiting user preference."
+  "network_status": "Matter over Wi-Fi selected and compiled; BLE commissioning, local operation independent."
 }

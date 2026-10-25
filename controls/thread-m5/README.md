@@ -1,19 +1,31 @@
-# M5 custom controller prototype
+# M5.1 Wi-Fi controller and pulley pickup
 
-[Visual review](review.html) · [Parts and prices](PRICING.md) · [Build and wire](ASSEMBLY.md) · [Firmware and Google Home](INSTALL.md) · [Commissioning](COMMISSIONING.md) · [Electrical/thermal audit](CALCULATIONS.md)
+[Visual review](review.html) · [Parts and prices](PRICING.md) · [Build package](release/M5.1-build-package.zip) · [Assembly](ASSEMBLY.md) · [Firmware and pairing](INSTALL.md) · [Commissioning](COMMISSIONING.md) · [Pulley pickup](ENCODER.md)
 
-A100×55mm custom carrier replaces the M4 hand-wired board. StockXIAO ESP32-C6 and Pololu4035 remain removable manufacturing stages:49 small components are factory SMT-assembled, stock modules/terminals installed afterward. Tap OPEN/CLOSE to move to a physical endpoint; tap either while moving to stop. Separate NC STOP gates enable electrically. Local controls operate without a network. The delivered binary uses Matter over Thread; the user has raised a range concern and Wi-Fi is recommended pending their choice. The same C6 supports either; there is no Ethernet/PoE interface on this carrier.
+The custom 100 × 55 mm carrier has 49 factory-assembled SMT components. You install the stock XIAO ESP32-C6, Pololu motor driver, RECOM regulator and screw terminals afterward. Tap OPEN or CLOSE to travel to a physical endpoint; tap either direction while moving to stop. A separate normally closed STOP button gates motor enable electrically. Local operation works without a network.
 
-Electronics stay at the shaded wall box. T9 motor, pulley friction drive, metal base/plates, ASA guards and SendCutSend files remain unchanged. The optional quadrature port does not mean an encoder fits the actual pulley: that mount and extra cable are not released or purchased. No uncalibrated percentage is advertised to Google Home.
+The supplied firmware uses **Matter over Wi-Fi**. Your access point provides radio coverage; the Google TV Streamer communicates across the home network. Bluetooth supplies the Wi-Fi credentials during commissioning. No additional Thread router, Ethernet or PoE hardware is required. The controller and driver stay in the shaded wall box, away from the hot motor cover.
 
-## Files to send to JLCPCB
+The magnetic pickup measures the existing pulley itself, using one captured magnet and a stock Hall sensor. Two small ASA prints attach it above an existing clamp nut. It needs no additional axle or coupling. The buying list includes its parts, a longer stock M4 bolt and three additional signal wires. Counts are diagnostic: direction is inferred while running, and Google Home receives open/close/stop functionality without percentage positioning. Independent endpoint switches remain required.
 
-- manufacturing/M5-gerbers.zip —two-layer100×55mm carrier,1.6mmFR4,1oz,green mask,lead-freeHASL.
-- manufacturing/BOM-JLCPCB.csv —49 SMT placements; exact LCSC codes.
-- manufacturing/CPL-JLCPCB.csv —top-side placement; factory preview must be compared to pad1 before ordering.
+## Manufacturing files
 
-Order planning is five bare boards and two assembled top sides. Quote stopped at required login; user chose estimate. No parts matching, factory DFM approval, payment or order has occurred. Electronics files go to a PCB manufacturer, not SendCutSend.
+Send these files to the PCB manufacturer:
 
-Editable source: hardware/M5.kicad_pro, .kicad_sch and .kicad_pcb. Reproducible source: define_circuit.py→build_hardware.py→freerouting session→finish_route.py→export_release.py. The routed native board is already included; regenerating placement overwrites routes, so inspect Git/native edits first. Source, router session and exports are kept together.
+- `manufacturing/M5-gerbers.zip`: two layers, 100 × 55 mm, 1.6 mm FR4, 1 oz copper, green mask, lead-free HASL.
+- `manufacturing/BOM-JLCPCB.csv`: exact parts for 49 SMT placements.
+- `manufacturing/CPL-JLCPCB.csv`: top-side placement. Compare the factory preview against pad 1 before ordering.
 
-Firmware source and four flash binaries are in firmware/; manifest records the pinnedEspressif3.3.12 board build and hashes. `verify.py` runs the host tests, KiCad checks, export comparisons and frozen T9 hash checks. It requires KiCad10 and aC++17 compiler. Physical RF,pairing,stopping,current and closed-box heat tests are not simulated by these checks; follow COMMISSIONING.md. This is a desktop-verified prototype, not a physically proven or certified actuator.
+The estimate covers five bare boards with two top sides assembled. One set of stock modules is priced; the second assembled carrier is a spare. You chose an estimate instead of JLCPCB sign-in. Factory part matching, placement approval and ordering have not occurred.
+
+Editable electronics are in `hardware/M5.kicad_pro`, `.kicad_sch` and `.kicad_pcb`. Generators, routed source, router session and exports are included. Rebuilding placement overwrites routes, so inspect native edits first. Firmware source, flash binaries and exact build manifest are in `firmware/`.
+
+T9 metalwork and existing ASA guards remain unchanged. Use the preserved [SendCutSend ZIP](../../revisions/rev-t9-value-drive/output/sendcutsend_rev_t9.zip) and [existing print ZIP](../../revisions/rev-t9-value-drive/output/asa_print_rev_t9.zip). The separate pickup native CAD, STEP and two new STL files are under `encoder/`. Only the left front-jaw stock bolt changes from M4 × 20 to M4 × 25.
+
+## Validation
+
+`verify.py` checks circuit/control behavior, native KiCad consistency, exports and firmware hashes. `encoder/verify_pickup.py` checks the native pickup, STEP and printable meshes using FreeCAD Python. The pickup generator also checks full wheel rotation, setup slots and the permitted rocking range against the preserved T9 solids.
+
+These are design checks. Current calibration, actual magnet field and bond, wheel runout, stopping distance, heat, radio reception and Google Home pairing require assembled hardware. Follow the commissioning checklist before operating the window. This is a prototype, not a physically proven or certified actuator.
+
+The historical folder name `thread-m5` and M5 PCB silkscreen do not select the network. M5.1 explicitly selects Wi-Fi; the prior M5.0 Thread release remains in local Git commit `1a46a51`.

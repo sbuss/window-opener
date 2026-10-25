@@ -39,6 +39,13 @@ class CircuitTests(unittest.TestCase):
   self.assertEqual([b['U8']['pins'][str(i)]['net'] for i in [1,2,3]],['VREF','VREF_FB','GND'])
   self.assertEqual([b['D2']['pins'][str(i)]['net'] for i in [1,2]],['12V_FUSED','GND'])
   self.assertEqual(b['F1']['footprint'],'Fuse:Fuse_0603_1608Metric')
+ def test_m51_wifi_ble_transport(self):
+  s=(ROOT/'firmware/M5/M5.ino').read_text()
+  self.assertIn('Matter.selectNetwork(MATTER_NETWORK_WIFI)',s)
+  self.assertNotIn('WiFi.begin(',s)
+  self.assertNotIn('WIFI_PASSWORD',s)
+  self.assertIn('constexpr bool ENCODER_INSTALLED=true',s)
+  self.assertIn('pcnt_channel_set_edge_action(ca,PCNT_CHANNEL_EDGE_ACTION_HOLD,PCNT_CHANNEL_EDGE_ACTION_INCREASE)',s)
  def test_all_reference_pin_net_and_footprints_explicit(self):
   refs=[]
   for comp in self.c['components']:

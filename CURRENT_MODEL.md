@@ -1,11 +1,13 @@
-# Current working model —T9 mechanics / M5 controller prototype
+# Current working model —T9 mechanics / M5.1 Wi-Fi controller
 
-[Controller review](controls/thread-m5/review.html) · [Assembly and firmware](controls/thread-m5/README.md) · [Current parts](procurement/2026-10-25/BUYING_LIST.md) · [Price estimate](controls/thread-m5/PRICING.md) · [Mechanical cutaway](revisions/rev-t9-value-drive/output/comparison.html) · [FreeCAD](revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd)
+[Current review](controls/thread-m5/review.html) · [Complete build package](controls/thread-m5/release/M5.1-build-package.zip) · [Parts/prices](procurement/2026-10-25/BUYING_LIST.md) · [Instructions](controls/thread-m5/README.md) · [Current interactive assembly](controls/thread-m5/encoder/viewer.html).
 
-M5 replaces M4hand wiring with a100×55mm customPCB, stockXIAOC6 and Pololu4035. User chose tapOPEN/CLOSE plus separateNCSTOP and GoogleHomecontrol. Compiledbinary is MatteroverThread; with distantStreamer/goodWiFi, MatteroverWiFi is now recommended and awaiting the user's preference. Electronics are in the shaded wall-switch box; motor is connected over the20ftwire route. No new hub is needed.
+Custom100×55mmPCB with stockXIAOC6/Pololu4035. Matter over Wi-Fi explicitly selected;BLEcommissioning supplies network credentials. GoogleTVStreamer is the existing hub;controller reaches the home's Wi-Fi access point. Electronics live at the shaded wall box,not the hot opener cover. TapOPEN/CLOSE to endpoint,tapwhilemovingstops,separateNCSTOPdirectlygatesenable.
 
-T9motor/tractionmechanics, all metal/ASAgeometry and [SendCutSend ZIP](revisions/rev-t9-value-drive/output/sendcutsend_rev_t9.zip) remain unchanged. Existing M4manual controls remain archived under controls/manual-m4/. No custom axle or CNC housing.
+Actual-pulleyHallpickup is now included:stockDRV5033,N802capturedmagnet,twoASAprints,one longerM4stockbolt,one secondarynut/washer and3extra22AWGwires. No custom shaft or encoder coupling. [Pickup CAD/instructions](controls/thread-m5/ENCODER.md). Sensor foot is above the primary metal clampnut;motor preload stays metal. Counter is diagnostic,no Matter percentage. Independent NC limits remain.
 
-Stockmerchandise$388.42;PCBminimumlotestimated$53–93 before freight/tax. Metalwork/printing,shipping,tax and optionalencoder are additional. User chose an estimate instead of signing in toJLCPCB;factorymatching/placementapprovalnotperformed. No final delivered total or order.
+[T9 SendCutSend ZIP](revisions/rev-t9-value-drive/output/sendcutsend_rev_t9.zip),base/plates,existingASAguards and preservedT9native remain unchanged. Newpickupnative and matchingSTEP/STLare undercontrols/thread-m5/encoder/. [Installed scene](controls/thread-m5/encoder/cad/installed_pickup.FCStd). M5.0Threadrelease preserved in Git1a46a51.
 
-Desktopchecks pass; physical currentcalibration/limiting, railramps, stops, traction, heat, RF and Googlepairing remain required. Read [commissioning](controls/thread-m5/COMMISSIONING.md). Currentloop3.870Anominal is an engineering setting; upperrangeaccuracyis not guaranteed byTIabove4A. No140°Fqualification or physically proven mechanism claim. LocalGitmilestones preserve source/native/exports; no off-device backup or push.
+**$418.08stock** + **estimated$53–93PCB lot** = **$471.08–511.08**,before freight,tax,custommetal/printing. Estimate explicitly chosen;not an exact delivered quote or factoryassemblyapproval. No order.
+
+Desktop validation covers nativePCB/ERC/DRC,exports,firmwarebuild/controltests,andpickupnominal/fullwheelrotation/slot/releaseclearance. Real current calibration,railramps,magnetfield/bond/runout,traction,physicalendpointplacement,heat,RFandGooglepairing require assembledhardware. [Commissioning](controls/thread-m5/COMMISSIONING.md). No140°Fqualification or physicallyprovenmechanismclaim. No offdevicepush/backup.

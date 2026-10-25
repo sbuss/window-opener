@@ -112,5 +112,31 @@
       "bytes": 1084956,
       "sha256": "671cb119639e489091b87a64e070d4aba1f22860ddfdbecc85ff143c0c295e28"
     }
-  }
+  },
+  "m51_sources": [
+    {
+      "url": "https://www.ti.com/lit/ds/symlink/drv5033.pdf",
+      "use": "AJthresholds,supply,current,TO92pins/package/dieheight;local vendor/drv5033.pdf"
+    },
+    {
+      "url": "https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N802/16630846",
+      "use": "4x3mm axialdisc,10pack,$11.70 liveUSD"
+    },
+    {
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/2430/Disc%20Magnet.pdf",
+      "use": "Magnet size,not Curie asworkingtemperature"
+    },
+    {
+      "url": "https://www.homedepot.com/p/100189012",
+      "use": "8265-S$6.98publicpickupprice"
+    },
+    {
+      "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/?sku=SF4X25SS",
+      "use": "25mm,22.7thread,0.19qty1"
+    },
+    {
+      "url": "https://github.com/espressif/arduino-esp32/tree/3.3.12/libraries/Matter/examples/Commissioning/MatterCHIPoBLEWiFi",
+      "use": "PinnedlocalSDKexample explicitly selectsWiFi andBLEcredentials"
+    }
+  ]
 }

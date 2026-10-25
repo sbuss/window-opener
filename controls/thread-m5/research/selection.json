@@ -121,7 +121,7 @@
       "checked": "2026-10-25 public USD product listing; not checkout"
     }
   ],
-  "stock_additions_usd": 48.92,
+  "stock_additions_usd": 78.58,
   "assembly_quote_status": "User chose estimate rather than JLCPCB account sign-in. No BOM/CPL matching or factory placement approval performed.",
   "assembly_estimate": {
     "quantity_bare": 5,
@@ -158,13 +158,91 @@
     "tax_tariff_scope": "No final taxes, duty or exact delivered total verified; do not add stale M4 tariffs as if current."
   },
   "encoder": {
-    "required_for_open_close_stop": false,
-    "factory_interface": "J6, 5 V/GND/A/B quadrature, max25mA",
-    "mechanical_selection": "Not released: actual-pulley mounting unresolved, default firmware disabled.",
-    "price_allowance_usd": [
-      30,
-      60
-    ],
-    "not_included_in_current_buy": true
-  }
+    "required_in_released_firmware": true,
+    "type": "Single-channel magnetic actual pulley pickup;direction inferred only during RUN",
+    "sensor": "DRV5033AJQLPG",
+    "magnet": "EclipseN8024x3mm",
+    "stock_head_items_usd": 13.5,
+    "wiring": "Three additional22AWG wires;200conductor-ft total bought",
+    "printed_mount": "encoder/cad/pulley_pickup.FCStd",
+    "not_a_quadrature_encoder": true,
+    "physical_validation": false
+  },
+  "pickup_purchase_lines": [
+    {
+      "id": "ENC_HALL",
+      "category": "pulley pickup",
+      "vendor": "DigiKey",
+      "sku": "DRV5033AJQLPG",
+      "item": "TI omnipolar TO92 open-drain Hall sensor",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 1.01,
+      "line_total": 1.01,
+      "url": "https://www.digikey.com/en/products/detail/texas-instruments/DRV5033AJQLPG/5031905",
+      "note": "Pin1VCC,2GND,3OUT. AJoperatepoint12mTmaximum;2.5\u201338V,3.6mAmaximum,\u221240\u2026125C. Use printed pickup and100nFbypass.",
+      "checked": "2026-10-25 public product listing, not checkout"
+    },
+    {
+      "id": "ENC_MAG",
+      "category": "pulley pickup",
+      "vendor": "DigiKey",
+      "sku": "N802",
+      "item": "Eclipse 4mm diameter x3mm axial NdFeB magnets",
+      "need": 1,
+      "buy": 1,
+      "unit": "10-pack",
+      "unit_price": 11.7,
+      "line_total": 11.7,
+      "url": "https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N802/16630846",
+      "note": "One magnet used,nine spare. Mechanically captured in print-pause ASA capsule. No magnet-temperature qualification inferred from Curie temperature.",
+      "checked": "2026-10-25 live DigiKey USD page:11.70 per10pack,5packs stock"
+    },
+    {
+      "id": "ENC_CAP",
+      "category": "pulley pickup",
+      "vendor": "DigiKey",
+      "sku": "C315C104K5R5TA",
+      "item": "100nF50VX7R radial sensor bypass capacitor",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 0.79,
+      "line_total": 0.79,
+      "url": "https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330",
+      "note": "One at Hall pins1/2,within5mm;envelope5x7x3.2mm checked in carrier. Insulate three lead joints.",
+      "checked": "Retained2026-10-23unit price;one-piece scope"
+    },
+    {
+      "id": "ENC_M4",
+      "category": "pulley pickup",
+      "vendor": "BelMetric",
+      "sku": "SF4X25SS",
+      "item": "M4x25 countersunk socket screw",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 0.19,
+      "line_total": 0.19,
+      "url": "https://belmetric.com/m4x0-7-flat-head-cap-screw-a2-stainless-iso-10642/?sku=SF4X25SS",
+      "note": "Replaces LEFT front-jaw M4x20. Primary metal clamp stack unchanged;3mm printed foot,.8washer,3.2secondary nut above it;1.47mm nominal tip projection.",
+      "checked": "2026-10-25 selected25mm/fullthread live page:0.19qty1\u201324"
+    },
+    {
+      "id": "ENC_BOND",
+      "category": "pulley pickup",
+      "vendor": "Home Depot pickup",
+      "sku": "8265-S /100189012",
+      "item": "J-BWeld Original twin-tube epoxy",
+      "need": 1,
+      "buy": 1,
+      "unit": "twin-tube pack",
+      "unit_price": 6.98,
+      "line_total": 6.98,
+      "url": "https://www.homedepot.com/p/100189012",
+      "note": "Local pickup with existing hardware trip;no parcel assumed. Bond capsule to cleaned solid pulley steel,thin0.2mm film,full24h cure. Validate ASA/steel bond;not loose/flaking paint. Also seal Hall solder cavity.",
+      "checked": "2026-10-25 public product listing, not checkout"
+    }
+  ]
 }

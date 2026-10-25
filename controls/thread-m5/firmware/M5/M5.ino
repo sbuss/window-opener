@@ -1,4 +1,4 @@
-// M5.0 private-build controller. See COMMISSIONING.md before connecting motor.
+// M5.1 private-build controller. See COMMISSIONING.md before connecting motor.
 #include <Arduino.h>
 #include <atomic>
 #include <Wire.h>
@@ -16,8 +16,8 @@
 #include "freertos/queue.h"
 using namespace esp_matter;
 constexpr int RUN_PIN=2,PH_PIN=16,FAULT_PIN=17,OPEN_PIN=20,CLOSE_PIN=21;
-constexpr bool ENCODER_INSTALLED=false; // Enable only for a mechanically independent pulley encoder.
-constexpr int ENCODER_SIGN=1; // Positive must mean opening; verify with motor disconnected.
+constexpr bool ENCODER_INSTALLED=true; // Included single-channel Hall pulley pickup; disable only for motor-disabled bench work.
+// Hall pulse direction is inferred from actual RUN/direction, never advertised as absolute position.
 constexpr float CS_ADC_VOLTS_PER_AMP=0.000450f/(1.f/2490.f+1.f/10000.f+1.f/2000000.f)/2.f;
 float currentZeroMv=0; // Measured only with RUN held low at startup.
 constexpr float ADC_CURRENT_SCALE=1.0f; // Commission against known current before motor operation.
@@ -29,6 +29,7 @@ portMUX_TYPE edgeMux=portMUX_INITIALIZER_UNLOCKED;
 volatile bool openEdge=false,closeEdge=false,driverEdge=false;
 Controller controller;
 EncoderPosition position;
+PulseWatch pulseWatch;
 pcnt_unit_handle_t counter=nullptr;
 int previousCount=0;
 uint64_t nowMs(){return uint64_t(esp_timer_get_time())/1000;}
@@ -103,14 +104,10 @@ void initEncoder(){
  ESP_ERROR_CHECK(pcnt_new_unit(&u,&counter));
  pcnt_glitch_filter_config_t filt{};filt.max_glitch_ns=1000;
  ESP_ERROR_CHECK(pcnt_unit_set_glitch_filter(counter,&filt));
- pcnt_chan_config_t a{};a.edge_gpio_num=18;a.level_gpio_num=19;
- pcnt_chan_config_t b{};b.edge_gpio_num=19;b.level_gpio_num=18;
- pcnt_channel_handle_t ca,cb;
- ESP_ERROR_CHECK(pcnt_new_channel(counter,&a,&ca));ESP_ERROR_CHECK(pcnt_new_channel(counter,&b,&cb));
- ESP_ERROR_CHECK(pcnt_channel_set_edge_action(ca,PCNT_CHANNEL_EDGE_ACTION_INCREASE,PCNT_CHANNEL_EDGE_ACTION_DECREASE));
- ESP_ERROR_CHECK(pcnt_channel_set_level_action(ca,PCNT_CHANNEL_LEVEL_ACTION_KEEP,PCNT_CHANNEL_LEVEL_ACTION_INVERSE));
- ESP_ERROR_CHECK(pcnt_channel_set_edge_action(cb,PCNT_CHANNEL_EDGE_ACTION_DECREASE,PCNT_CHANNEL_EDGE_ACTION_INCREASE));
- ESP_ERROR_CHECK(pcnt_channel_set_level_action(cb,PCNT_CHANNEL_LEVEL_ACTION_KEEP,PCNT_CHANNEL_LEVEL_ACTION_INVERSE));
+ pcnt_chan_config_t a{};a.edge_gpio_num=18;a.level_gpio_num=-1;
+ pcnt_channel_handle_t ca;
+ ESP_ERROR_CHECK(pcnt_new_channel(counter,&a,&ca));
+ ESP_ERROR_CHECK(pcnt_channel_set_edge_action(ca,PCNT_CHANNEL_EDGE_ACTION_HOLD,PCNT_CHANNEL_EDGE_ACTION_INCREASE));
  ESP_ERROR_CHECK(pcnt_unit_add_watch_point(counter,30000));ESP_ERROR_CHECK(pcnt_unit_add_watch_point(counter,-30000));
  ESP_ERROR_CHECK(pcnt_unit_enable(counter));ESP_ERROR_CHECK(pcnt_unit_clear_count(counter));ESP_ERROR_CHECK(pcnt_unit_start(counter));
 }
@@ -130,7 +127,7 @@ void setup(){
  for(int n=0;n<64;n++){currentZeroMv+=analogReadMilliVolts(0);delay(1);}
  currentZeroMv/=64.f;
  if(ENCODER_INSTALLED)initEncoder();
- if(Matter.selectNetwork(MATTER_NETWORK_THREAD)&&transom.begin()){
+ if(Matter.selectNetwork(MATTER_NETWORK_WIFI)&&transom.begin()){
   Matter.setVendorName("Private build");Matter.setProductName("Transom M5");
   Matter.begin();matterReady=true;
   Serial.println(Matter.getManualPairingCode());
@@ -160,17 +157,26 @@ void loop(){
  if(remoteStop.exchange(false)){cmd=Cmd::Stop;local=false;xQueueReset(requests);}
  else if(local)xQueueReset(requests);
  else {Request r{},latest{};bool found=false;while(xQueueReceive(requests,&r,0)==pdTRUE){if(fresh(now,r.at)){latest=r;found=true;}}if(found)cmd=latest.cmd;}
+ // Sample accumulated actual-pulley pulses before changing the output state.
+ if(ENCODER_INSTALLED){
+  int count=0;bool ok=pcnt_unit_get_count(counter,&count)==ESP_OK;
+  int delta=ok?count-previousCount:0;
+  if(ok)previousCount=count;
+  in.encoder_ok=pulseWatch.healthy(now,controller.run,delta,ok);
+  if(ok)position.observePulses(delta,controller.run,controller.closing);else position.reset();
+ }
+ bool wasRunning=controller.run,wasClosing=controller.closing;
  controller.step(now,in,cmd,local);
  // Disable before touching direction; direction changes happen only during the 500ms dwell.
  if(!controller.run)digitalWrite(RUN_PIN,LOW);
  if(digitalRead(PH_PIN)!=(controller.closing?HIGH:LOW)){digitalWrite(RUN_PIN,LOW);digitalWrite(PH_PIN,controller.closing?HIGH:LOW);}
  if(controller.run)digitalWrite(RUN_PIN,HIGH);
  if(ENCODER_INSTALLED){
-  int count=0;pcnt_unit_get_count(counter,&count);position.edge((count-previousCount)*ENCODER_SIGN);previousCount=count;
-  if(in.close_edge)position.closed();if(in.open_edge)position.opened();
+  position.finishSample(wasRunning,wasClosing,controller.run,in.close_edge,in.open_edge,
+   in.encoder_ok&&in.stop_ok&&cmd!=Cmd::Stop&&controller.fault==Fault::None);
  }
  if(now-lastReport>=100){lastReport=now;if(matterReady)transom.report(controller.run,controller.closing);}
- if(now-lastPrint>=1000){lastPrint=now;Serial.printf("run=%d dir=%s fault=%u current=%.3f temp=%.1f encoder=%lld position=%d reason=%s\n",controller.run,controller.closing?"close":"open",unsigned(controller.fault),in.amps,in.temp,(long long)position.count,position.percentClosed(),controller.reason);}
+ if(now-lastPrint>=1000){lastPrint=now;Serial.printf("run=%d dir=%s fault=%u current=%.3f temp=%.1f pulley_turn_count=%lld diagnostic_position=%d reason=%s\n",controller.run,controller.closing?"close":"open",unsigned(controller.fault),in.amps,in.temp,(long long)position.count,position.percentClosed(),controller.reason);}
  // Factory-reset command is accepted only with physical STOP pressed and motor disabled.
  if(Serial.available()&&Serial.read()=='R'&&!in.stop_ok&&!controller.run){digitalWrite(RUN_PIN,LOW);Matter.decommission();}
 }
