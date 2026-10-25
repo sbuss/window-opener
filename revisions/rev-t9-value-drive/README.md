@@ -1,6 +1,6 @@
 # T9 — value drive with maintained manual M4
 
-M4 changes only the controls: maintained OPEN–OFF–CLOSE, hardware endpoint/OFF gate, 40-second timeout, latched jam/fault stop and 60-second boot/reset cooling inhibit. Motor/head geometry and fabrication files are unchanged. Stock parts total $370.59; the $453.70 planning figure uses old freight/tariff allowances, not a new delivered quote.
+M4.1 changes only the controls: maintained OPEN–OFF–CLOSE, hardware endpoint/OFF gate, 40-second timeout, latched jam/fault stop and 60-second boot/reset cooling inhibit. Motor/head geometry and fabrication files are unchanged. Stock parts total $372.72; the $455.83 planning figure uses old freight/tariff allowances, not a new delivered quote.
 
 Current mechanical candidate: Pololu 4742 30:1 12 V motor, Pololu 4035 driver and 60 W external supply. User accepted approximately 30–35 second travel for lower cost. Nominal 49-turn reference is28.6seconds;hot/low-voltage sensitivity36.5seconds. It is an attended short-stroke prototype,not a physically qualified product.
 

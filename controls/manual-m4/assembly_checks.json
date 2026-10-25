@@ -1,0 +1,12 @@
+{
+  "pass_all": true,
+  "scope": "Nominal pad occupancy, cut-strip topology, jumper connectivity and package envelopes; physical soldering not performed",
+  "terminals": 102,
+  "jumpers": 42,
+  "cuts": 13,
+  "nets": 31,
+  "board_mm": [
+    81.28,
+    50.8
+  ]
+}

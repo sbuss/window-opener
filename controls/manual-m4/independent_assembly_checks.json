@@ -1,0 +1,11 @@
+{
+  "pass_all": true,
+  "manufacturer_trace_edges": 366,
+  "removed_edges": 13,
+  "pads": 420,
+  "net_count": 31,
+  "terminals": 102,
+  "jumpers": 42,
+  "wall_box_parts": 10,
+  "scope": "Source-copper connectivity and nominal3D envelope reconstruction, not physical solder/build validation"
+}

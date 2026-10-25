@@ -1,4 +1,4 @@
-# M4 pin-by-pin wiring
+# M4.1 pin-by-pin wiring
 
 Names below are separate electrical nets. A Perma-Proto contains connected copper strips: check/cut strips so differently named nets remain isolated. All grounds are common. Insulate unused terminals. Use the wiring diagram as an overview; this list defines connections.
 
@@ -24,7 +24,7 @@ Names below are separate electrical nets. A Perma-Proto contains connected coppe
 |DRV IMODE|Hard GND; fixed-off-time mode, overrides factory 20 kΩ|
 |DRV SLEEP|+5V|
 |DRV VREF|Factory network only; no added resistor|
-|DRV CS|R12 top of 1 MΩ ADC divider; never hard ground|
+|DRV CS|R12 top of buffered 1 MΩ sense divider; never hard ground|
 |DRV FAULT|QT Py SCK; R14 10 kΩ to QT Py 3V|
 |Switch COM|+5V|
 |Switch OPEN throw = OPEN_CMD|OPEN loop outgoing wire; R4 top divider|
@@ -53,16 +53,18 @@ Each top resistor is 1.5 kΩ, each bottom resistor is 2.2 kΩ. Four independent 
 
 ## Analog sensing
 
-CS → R12 1 MΩ → A0/GP29. R13 1 MΩ from A0 to GND, plus C4 100 nF from A0 to GND. Keep this node, its ground and leads short at the controller. The 2 MΩ path loads the carrier's 2.49 kΩ setting by about 0.125%; the approximate current gain becomes 0.5493 V/A at A0. Do not use low-value CS divider resistors: they would raise the driver's current limit.
+CS → R12 1 MΩ → CS_FILTER. R13 1 MΩ and C_CS100nF from CS_FILTER to GND. CS_FILTER → MCP6002 pin3. Join pins1/2; pin1 → R18 220Ω → A0/GP29. Keep this node, its ground and leads short at the controller. The 2 MΩ path loads the carrier's 2.49 kΩ setting by about 0.125%; the approximate current gain becomes 0.5493 V/A at A0. Do not use low-value CS divider resistors: they would raise the driver's current limit.
 
-QT Py 3V → R15 10 kΩ → A3/GP26 → TEMP1 10 kΩ B3977 bead → GND. C5 100 nF from A3 to GND. Insulate and secure the bead at the driver PCB. Firmware detects the open/short rails and trips at 65°C; reset requires below 50°C.
+QT Py3V → R15 10kΩ → NTC_FILTER → TEMP1 bead → GND. C_NTC100nF from NTC_FILTER to GND. NTC_FILTER → MCP6002 pin5. Join pins6/7; pin7 → R19 220Ω → A3/GP26. MCP6002 pin8 = QT Py3V, pin4 = GND; add100nF supply bypass directly at pins8/4, supply-side body within2mm of pin8. The nearby QT Py3.3V bulk capacitor is shared. Both amplifiers are unity-gain followers. Keep the two high-impedance input nodes off the ADC pins. Output resistors isolate capacitive loading. The1M/1M divider gain is unchanged; physical CS calibration includes amplifier/carrier/ADC errors. Insulate and secure the bead at the driver PCB. Firmware detects the open/short rails and trips at 65°C; reset requires below 50°C.
 
 FAULT has a 10 kΩ pullup to 3.3 V, not 5 V. Exposed pin aliases are TX/GP20, RX/GP5 and SCK/GP6 on this QT Py; do not use RP2040 GP0/GP1 UART assumptions. MISO/GP4 and MOSI/GP3 are unused. STEMMA QT is unused; no I2C device is required.
 
-## Capacitor count
+## Capacitor count and assembly
 
-Five C315C104K5R5TA 100 nF parts: motor, U1 output, HCT supply, CS ADC filter and NTC ADC filter. One separate 330 nF part goes at U1 input. The retained 470 µF bulk capacitor is additional. Motor power does not flow through any logic-board trace.
+Six C315C104K5R5TA100nF parts: motor, U1 output, HCT supply, CS input filter, NTC input filter and buffer supply. One separate 330 nF part goes at U1 input. The retained 470 µF bulk capacitor is additional. Motor power does not flow through any logic-board trace.
 
 ## Regulator minimum load
 
 R16 1.5 kΩ and R17 2.2 kΩ are connected in parallel from regulated +5V to GND. They provide more than 5 mA minimum load even with the QT Py unplugged, meeting L7805C regulation conditions. These are the fifth purchased resistor of each value; they are separate from the four input dividers. Do not omit them.
+
+Use [exact board assembly](ASSEMBLY.md), including its13 trace cuts and complete jumper list. The stock1609 board replaces the quarter board.

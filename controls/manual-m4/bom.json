@@ -1,5 +1,5 @@
 {
-  "revision": "M4",
+  "revision": "M4.1",
   "items": [
     {
       "id": "W16",
@@ -36,6 +36,18 @@
       "note": "Select WHITE and 25 FT, quantity ONE spool. Same 22 AWG / 7-strand / 104.4 C rating as W22. Reserve for local limit branches, controller wiring and slack. Two spools together provide 125 conductor-ft. Received branch routing still determines final cut lengths.",
       "vendor": "McMaster-Carr",
       "checked": "2026-10-24 live cart"
+    },
+    {
+      "id": "BUF1",
+      "part": "Dual rail-to-rail analog buffer, DIP8",
+      "sku": "MCP6002-I/P",
+      "quantity": 1,
+      "unit": "each",
+      "unit_price": 0.45,
+      "url": "https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-P/500875",
+      "note": "M4 control addition. See manual-m4 netlist and commissioning; not a replacement for mechanical position/heat checks.",
+      "vendor": "DigiKey",
+      "checked": "2026-10-24 supplier catalog; stock observed"
     },
     {
       "id": "C_IN",
@@ -122,6 +134,18 @@
       "checked": "2026-10-24 supplier catalog; stock observed"
     },
     {
+      "id": "R_220",
+      "part": "220 ohm 1% analog-output isolation resistor",
+      "sku": "MFR-25FBF52-220R",
+      "quantity": 2,
+      "unit": "each",
+      "unit_price": 0.1,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-220R/9138097",
+      "note": "M4 control addition. See manual-m4 netlist and commissioning; not a replacement for mechanical position/heat checks.",
+      "vendor": "DigiKey",
+      "checked": "2026-10-24 supplier catalog; stock observed"
+    },
+    {
       "id": "R_2K2",
       "part": "2.2 k\u03a9 1% input-divider bottom resistor",
       "sku": "MFR-25FBF52-2K2",
@@ -173,11 +197,11 @@
       "id": "C1",
       "part": "100 nF 50 V X7R radial ceramic",
       "sku": "C315C104K5R5TA",
-      "quantity": 5,
+      "quantity": 6,
       "unit": "each",
       "unit_price": 0.79,
       "url": "https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330",
-      "note": "Five100nF: motor,U1output,HCTsupply,CSADCfilter,NTCADCfilter. Separate330nFinput capacitor added. Polarity-free; no motor current through logic board.",
+      "note": "Six100nF: motor,U1output,HCTsupply,CSADCfilter,NTCADCfilter,bufferbypass. Separate330nFinput capacitor added. Polarity-free; no motor current through logic board.",
       "vendor": "DigiKey",
       "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
     },
@@ -279,15 +303,15 @@
     },
     {
       "id": "PCB1",
-      "part": "Quarter Perma-Proto board55x44 mm",
-      "sku": "1608",
+      "part": "Stock half-size Perma-Proto board 81.28 x 50.8 mm",
+      "sku": "1609",
       "quantity": 1,
       "unit": "each",
-      "unit_price": 3.95,
-      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/1608/5154676",
-      "note": "QuarterPermaProto55x44 with QT Py,driver,HCTDIP anduprightregulator; see placement/netlist. Cut copper strips to isolate separate nets;pointtopoint signal wiring. Power pads wired directly; no motor current through proto buses.",
+      "unit_price": 4.5,
+      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/1609/5353655",
+      "note": "Stock1609 half-size81.28x50.8mm board; exact13 trace cuts,102 terminations and42 insulated jumpers in M4.1 assembly map. Replaces1608 quarter board. Motor power uses direct carrier pigtails.",
       "vendor": "DigiKey",
-      "checked": "2026-10-24"
+      "checked": "2026-10-24 supplier catalog; stock observed"
     },
     {
       "id": "PS1",
@@ -362,5 +386,5 @@
       "checked": "2026-10-24 supplier page/cart"
     }
   ],
-  "stock_electrical_subtotal_usd": 160.32
+  "stock_electrical_subtotal_usd": 162.31
 }

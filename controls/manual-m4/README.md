@@ -1,4 +1,4 @@
-# M4 — select OPEN or CLOSE and let go
+# M4.1 — select OPEN or CLOSE and let go
 
 M4 replaces the hold-to-run M3 controls. Select **OPEN** or **CLOSE** and release the toggle: the motor continues to the selected endpoint. **OFF stops midway.** Return to OFF for at least one second before another selection; this also acknowledges a cleared fault. The switch carries only low-voltage control signals.
 
@@ -8,9 +8,9 @@ The T9 motor, bearings, wheel, base, attachment plates, printed cover and six-wi
 
 ## What to assemble
 
-Use the existing Hammond 1591DBK wall box and quarter Perma-Proto board. Add a stock Adafruit QT Py RP2040 and one SN74HCT08N DIP logic chip. Replace the momentary toggle with **TE 1-1825137-9 / A103SYZB04**, a maintained gold ON–OFF–ON version with the same 6.35 mm mounting hole. Replace the small TO-92 regulator with **L7805CV in TO-220** for the added controller load. Additional resistors, capacitors, an isolation diode and temperature bead complete the circuit. Two resistors provide the regulator’s required minimum load even with the controller unplugged. Loose QT Py headers are included; no custom PCB is required.
+Use the existing Hammond 1591DBK wall box and stock 1609 half-size Perma-Proto board (81.28×50.8mm). Add a stock Adafruit QT Py RP2040, one SN74HCT08N DIP logic chip and one MCP6002 dual analog buffer. Replace the momentary toggle with **TE 1-1825137-9 / A103SYZB04**, a maintained gold ON–OFF–ON version with the same 6.35 mm mounting hole. Replace the small TO-92 regulator with **L7805CV in TO-220** for the added controller load. The buffer isolates the current/temperature dividers from ADC loading. Additional resistors, capacitors, an isolation diode and temperature bead complete the circuit. Two resistors provide the regulator’s required minimum load even with the controller unplugged. Loose QT Py headers are included; no custom PCB is required.
 
-The [wiring overview](wiring.svg), [pin-by-pin netlist](NETLIST.md), [placement plan](wall_box_layout.svg) and [firmware files](firmware/) belong together. The placement plan reserves component space and wiring corridors; it is not an etched-board routing file. Verify the real board mounting holes and solder-strip isolation before soldering. Cut copper connections where necessary on the Perma-Proto so separately named nets are not joined by its breadboard-style strips. Check every net with a continuity meter before plugging in boards.
+The [wiring overview](wiring.svg), [netlist](NETLIST.md), [exact board assembly](ASSEMBLY.md), [wall-box layout](wall_box_layout.svg), [commissioning procedure](COMMISSIONING.md) and [firmware files](firmware/) belong together. The assembly package gives all 13 copper cuts, 102 component terminals and 42 insulated jumpers on the manufacturer's actual hole grid. Four local bypass capacitors attach directly to IC/regulator leads; isolated regulator/bulk nodes use explicitly marked sleeved lead joints. No custom circuit board is needed. Continuity checks verify the completed solder joints before power-up.
 
 ## Power and hardware stopping
 
@@ -61,7 +61,7 @@ The USB connection is for installation/service. External 5 V feeds the QT Py thr
 
 Bench-check with the motor disconnected: polarity, regulated 5 V, QT Py 3.3 V, PMODE/IMODE hard ground, and all four divided inputs below 3.2 V. Verify OFF and either selected-limit disconnect pulls EN low even with a temporary RUN-high test. Remove that test jumper afterward. Never defeat the limits for normal use.
 
-With the motor unloaded, verify both directions and release/endpoint stopping. Check current sense against a meter; nominal ADC gain is 0.5493 V/A. Confirm simulated high current, timeout, driver fault, unplugged NTC, power cycling with a selected switch and limit bounce all stay stopped until OFF. Perform current-injection tests at the **ADC side of the 1 MΩ resistor** with an isolated 0–3.3 V source; do not force voltage onto driver CS or short a running motor to test a fuse. The CS conversion gain can be calibrated in `io_adapter.py`; the trip thresholds are in `controller.py`. Retain the documented acceptance limits.
+With the motor unloaded, verify both directions and release/endpoint stopping. Check current sense against a meter; nominal buffered ADC gain is 0.5493 V/A. Confirm simulated high current, timeout, driver fault, unplugged NTC, power cycling with a selected switch and limit bounce all stay stopped until OFF. Perform current-injection tests at the **CS_FILTER input of the buffer** with an isolated 0–3.3 V source; do not force voltage onto driver CS or short a running motor to test a fuse. The CS conversion gain can be calibrated in `io_adapter.py`; the trip thresholds are in `controller.py`. Retain the documented acceptance limits.
 
 Secure the temperature bead in insulated contact with the driver PCB near its IC, using a small nonconductive tape/retainer. Keep bead leads from touching exposed copper. It measures the wall driver board, not motor temperature. Use the existing heat-shrink and spare signal wire for local wiring; solder, tape and measurement tools are installation consumables.
 

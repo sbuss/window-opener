@@ -112,6 +112,36 @@
       "url": "https://www.digikey.com/en/products/detail/tdk/FG24X7R1H334KNT06/5802993",
       "stock_observed": 15903,
       "note": "NRND but existing stock suitable for this one-off; no speculative future production availability"
+    },
+    {
+      "id": "BUF1",
+      "sku": "MCP6002-I/P",
+      "dk_part": "MCP6002-I/P-ND",
+      "item": "Dual rail-to-rail analog buffer, DIP8",
+      "quantity": 1,
+      "unit_price": 0.45,
+      "url": "https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-P/500875",
+      "stock_observed": 6069
+    },
+    {
+      "id": "R_220",
+      "sku": "MFR-25FBF52-220R",
+      "dk_part": "MFR-25FBF52-220R-ND",
+      "item": "220 ohm 1% analog-output isolation resistor",
+      "quantity": 2,
+      "unit_price": 0.1,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-220R/9138097",
+      "stock_observed": 17415
+    },
+    {
+      "id": "PCB1",
+      "sku": "1609",
+      "dk_part": "1528-1195-ND",
+      "item": "Stock half-size Perma-Proto board 81.28 x 50.8 mm",
+      "quantity": 1,
+      "unit_price": 4.5,
+      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/1609/5353655",
+      "stock_observed": 560
     }
   ],
   "technical_sources": {
@@ -123,6 +153,9 @@
     "firmware_board_aliases": "https://raw.githubusercontent.com/adafruit/circuitpython/main/ports/raspberrypi/boards/adafruit_qtpy_rp2040/pins.c",
     "circuitpython": "https://circuitpython.org/board/adafruit_qtpy_rp2040/",
     "background_input_capture": "https://docs.circuitpython.org/en/latest/shared-bindings/keypad/index.html",
-    "watchdog": "https://docs.circuitpython.org/en/latest/shared-bindings/watchdog/index.html"
+    "watchdog": "https://docs.circuitpython.org/en/latest/shared-bindings/watchdog/index.html",
+    "analog_buffer": "https://ww1.microchip.com/downloads/aemDocuments/documents/MSLD/ProductDocuments/DataSheets/MCP6001-1R-1U-2-4-1-MHz-Low-Power-Op-Amp-DS20001733L.pdf",
+    "adc": "https://datasheets.raspberrypi.com/rp2040/rp2040-datasheet.pdf",
+    "proto": "https://github.com/adafruit/Adafruit-Perma-Proto-PCB"
   }
 }

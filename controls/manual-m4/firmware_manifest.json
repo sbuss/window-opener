@@ -1,17 +1,24 @@
 {
-  "revision": "M4",
+  "revision": "M4.1",
   "runtime": "CircuitPython10.3.1/QT Py RP2040",
   "files": {
     "controller.py": "b26f647a74503017767169ca976c7218a04dc4110f6bc4f9df52be3327fe721b",
     "io_adapter.py": "0b08f26565b0ad63c4a628fecd552e518f692dc77747d097c1b0278a90188961",
     "code.py": "0197ee3b9258749945892ea73461fd13a8bc4203fca1feb280480d77b03b8725",
+    "diagnostic.py": "a03edac78c94b92476796009ba899fb1f37d113e07c4b370103f0d4a31b5fe6a",
     "circuitpython-qtpy-rp2040-10.3.1.uf2": "6191f66ad6c9f561b3dc21848dad558469b6b45efc8d21eb186bba4492acdfbf",
-    "INSTALL.md": "8fd8e7f0f491c587ac457b9cc2df027504ed3a81331de6fbdded5b6fcfd3b36c",
-    "NETLIST.md": "6c35624a701c90a3c30786f15c45fc66b34f8f5c076f139a6d6759195dfe7f57",
+    "VENDOR_NOTICES.md": "50c0e67db268c27ab2d19d6b8462b3683996857e95a299bed07088a798111399",
+    "driver_pinout.jpg": "80dfa7bafaede6468d2722bba1bf827e0f85194375f8cf88882f877492e5654a",
+    "INSTALL.md": "24d0a35d464527dfd3fa743a8edd397b62e565a8ad3d004f9a2c8221010ae05c",
+    "NETLIST.md": "34c22bd70afd86e9a6f295a4cd53a71c12fa54fd7ec3abc5ef34c48caa660caa",
     "RUNTIME_NOTICE.md": "2ca1468716b4a22ed82559a2f8bd67ac6483229392c9fa1883dcb6906be2bda9",
-    "wiring.svg": "8eabc31113b262919d97d507307838aec33bab2bc304b7e189c0bb29523e13db",
-    "wall_box_layout.svg": "9c759a78e55c990d9de30620a4e2ec456160c606d385523147bff70e5853e3ce",
-    "board_placement.svg": "2c1a1daac5b2e85cf9c1e4f0051db97ee3976786f5b48f8012fc077cd97f3d78"
+    "wiring.svg": "1df2b453af55666aca60f691dfc761279dd5a407985f5b5b17747b165d390c79",
+    "wall_box_layout.svg": "74bf13bff8b44d8bea5f20acfcc2a326ad5e37abb928937e1c97288cc6b13523",
+    "board_placement.svg": "b26f16d8ea3bff989a4cda69921e0807cab0ef54900881b5abb2fb35e9837b20",
+    "ASSEMBLY.md": "11930e69819a187608b15adf52d893be9dd8d8ae2531ac3ceaee0d04c46c093e",
+    "assembly_map.svg": "b26f16d8ea3bff989a4cda69921e0807cab0ef54900881b5abb2fb35e9837b20",
+    "assembly_map.json": "1e56781ca99d2398006fca608ccfc6321faddde25e16b35a1b5e07380b18cf0c",
+    "COMMISSIONING.md": "c27b835dbe5d4be25bd2f14b0fe8df7259f7d7f9a2cc2601ecb40d18dd6da69b"
   },
   "installed_on_hardware": false
 }

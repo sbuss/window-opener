@@ -1,20 +1,20 @@
-# Current buying list — T9 mechanics / M4 maintained controls
+# Current buying list — T9 mechanics / M4.1 maintained controls
 
-**$370.59 stock parts**, $17.79 above the M3 list. No new vendor.
+**$372.72 stock parts**, $19.92 above the M3 list. No new vendor.
 
-Planning figure **$453.70** carries forward $60.47 freight and $22.64 tariff allowances. M4 DigiKey freight/tariffs have not been requoted. Tax, intentionally unconfirmed McMaster freight, fabrication and printing are additional. This is not a delivered quote. No order placed.
+Planning figure **$455.83** carries forward $60.47 freight and $22.64 tariff allowances. M4 DigiKey freight/tariffs have not been requoted. Tax, intentionally unconfirmed McMaster freight, fabrication and printing are additional. This is not a delivered quote. No order placed.
 
 [M4 wiring and firmware](../../controls/manual-m4/README.md) · [Current model](../../revisions/rev-t9-value-drive/output/comparison.html) · [Original ranked value study](value-optimization/README.md)
 
-M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, sensing/passive parts and firmware. PMODE and IMODE must both be hard-grounded. The mechanical CAD and all SendCutSend/print geometry remain unchanged.
+M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, analog buffer, sensing/passive parts and firmware. PMODE and IMODE must both be hard-grounded. The mechanical CAD and all SendCutSend/print geometry remain unchanged.
 
 |Vendor|Merchandise|Freight allowance|
 |---|---:|---:|
 |ServoCity|$49.15|$8.91|
 |AndyMark|$9.20|$9.52|
 |McMaster-Carr|$123.20|Unknown at user request|
-|BelMetric|$8.28|$9.20|
-|DigiKey|$115.15|$8.49|
+|BelMetric|$8.42|$9.20|
+|DigiKey|$117.14|$8.49|
 |Pololu|$50.89|$7.45|
 |JW Winco|$14.72|$16.90|
 
@@ -61,7 +61,7 @@ M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, 
 |Ref|Exact item / buying link|Buy|Line|
 |---|---|---:|---:|
 |L_M3_20|[M3x20 stock socket screw for factory limit holes — BSH3X20SS](https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/)|6 each|$0.66|
-|L_M3_NUT|[M3 stock hex nut — NR3SS](https://belmetric.com/hex-nut-a2-stainless-din-934/)|8 each|$0.56|
+|L_M3_NUT|[M3 stock hex nut — NR3SS](https://belmetric.com/hex-nut-a2-stainless-din-934/)|10 each|$0.70|
 |L_M3_WASHER|[M3 stock flat washer — WF3SS](https://belmetric.com/flat-washer-a2-stainless-din-125a/)|8 each|$0.56|
 |H07|[M5x70 countersunk socket spring adjuster — SF5X70SS](https://belmetric.com/m5x0-8-flat-head-cap-screw-a2-stainless-iso-10642/)|1 each|$0.92|
 |T2_FIN4|[M4 solid stainless countersunk finishing washer — WFNSH4SS](https://belmetric.com/finish-washer-stainless/)|4 each|$1.28|
@@ -77,6 +77,7 @@ M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, 
 
 |Ref|Exact item / buying link|Buy|Line|
 |---|---|---:|---:|
+|BUF1|[Dual rail-to-rail analog buffer, DIP8 — MCP6002-I/P](https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-P/500875)|1 each|$0.45|
 |C_IN|[330 nF 50 V X7R regulator input bypass — FG24X7R1H334KNT06](https://www.digikey.com/en/products/detail/tdk/FG24X7R1H334KNT06/5802993)|1 each|$0.35|
 |D3|[Schottky diode for external controller power isolation — 1N5817](https://www.digikey.com/en/products/detail/taiwan-semiconductor-corporation/1N5817/7371277)|1 each|$0.34|
 |GATE1|[5 V HCT AND gate, through-hole DIP-14 — SN74HCT08N](https://www.digikey.com/en/products/detail/texas-instruments/SN74HCT08N/277252)|1 each|$0.93|
@@ -84,11 +85,12 @@ M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, 
 |R_10K|[10 kΩ 1% FAULT pullup and NTC divider resistor — MFR-25FBF52-10K](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-10K/13219)|2 each|$0.20|
 |R_1K5|[1.5 kΩ 1% input-divider top resistor — MFR-25FRF52-1K5](https://www.digikey.com/en/products/detail/yageo/MFR-25FRF52-1K5/14908)|5 each|$0.50|
 |R_1M|[1 MΩ 1% high-impedance current-sense divider resistor — MFR-25FBF52-1M](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-1M/13714)|2 each|$0.20|
+|R_220|[220 ohm 1% analog-output isolation resistor — MFR-25FBF52-220R](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-220R/9138097)|2 each|$0.20|
 |R_2K2|[2.2 kΩ 1% input-divider bottom resistor — MFR-25FBF52-2K2](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-2K2/9138108)|5 each|$0.50|
 |TEMP1|[10 kΩ B3977 driver-board temperature bead — NTCLE100E3103JB0](https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/NTCLE100E3103JB0/769411)|1 each|$0.60|
 |AC1|[Grounded NEMA5-15P to C13 cord,7.5 ft — 312003-01](https://www.digikey.com/en/products/detail/qualtek/312003-01/245574)|1 each|$6.98|
 |BOX1|[150x80x50mm flame-retardantABS wall controlbox — 1591DBK](https://www.digikey.com/en/products/detail/hammond-manufacturing/1591DBK/130910)|1 each|$13.35|
-|C1|[100 nF 50 V X7R radial ceramic — C315C104K5R5TA](https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330)|5 each|$3.95|
+|C1|[100 nF 50 V X7R radial ceramic — C315C104K5R5TA](https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330)|6 each|$4.74|
 |CB1|[470uF35 V105 C low-ESR bulk capacitor — EEU-FM1V471](https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FM1V471/613776)|1 each|$1.07|
 |D1,D2|[Small-signal OR diodes — 1N4148](https://www.digikey.com/en/products/detail/onsemi/1N4148/458603)|2 each|$0.20|
 |F1+spare|[5A32V ATO/ATC fuse,one plus spare — 0287005.U](https://www.digikey.com/en/products/detail/littelfuse-inc/0287005-U/3996899)|2 each|$0.94|
@@ -97,7 +99,7 @@ M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, 
 |HS2|[Qualtek 1/4 in heat shrink, 20 pieces x 6 in — Q2-F-RK1-1/4-01-6IN-20 / Q2F7-KIT-ND](https://www.digikey.com/en/products/detail/qualtek/Q2-F-RK1-1-4-01-6IN-20/1692271)|1 refill pack|$1.61|
 |J1|[5A2.1mm panel-mount DC jack — 721A](https://www.digikey.com/en/products/detail/switchcraft-inc/721A/8571716)|1 each|$5.06|
 |LO,LC|[Sealed gold-contact roller-lever limits — D2VW-01L2-1MS](https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2VW-01L2-1MS/277823)|2 each|$24.62|
-|PCB1|[Quarter Perma-Proto board55x44 mm — 1608](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1608/5154676)|1 each|$3.95|
+|PCB1|[Stock half-size Perma-Proto board 81.28 x 50.8 mm — 1609](https://www.digikey.com/en/products/detail/adafruit-industries-llc/1609/5353655)|1 each|$4.50|
 |PS1|[12V5A60W grounded external desktop supply — GST60A12-P1J](https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST60A12-P1J/7703712)|1 each|$19.40|
 |R1,R2,R3|[3.9kOhm1%1/4 W pulldown — MFR-25FBF52-3K9](https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-3K9/9138150)|3 each|$0.30|
 |SW1|[Gold SPDT maintained OPEN–OFF–CLOSE toggle — 1-1825137-9](https://www.digikey.com/en/products/detail/te-connectivity-alcoswitch-switches/1-1825137-9/1021736)|1 each|$8.78|
@@ -119,6 +121,6 @@ M4 replaces the momentary switch and small regulator, adds the QT Py, HCT gate, 
 
 ## Assembly and buying notes
 
-Use the M4 netlist, firmware and current import together. The old M3 driver wiring is superseded; its files remain archived. Bench current calibration, real endpoint overtravel/stopping distance, received-part dry fit, hot-duty logging and supplier fabrication preflight remain necessary. Neither desktop checks nor firmware qualify a 140°F room. A current-only jam detector cannot detect every obstruction or slipping tire; the timeout remains a separate stop.
+Use the M4.1 netlist, firmware and current import together. The old M3 driver wiring is superseded; its files remain archived. Bench current calibration, real endpoint overtravel/stopping distance, received-part dry fit, hot-duty logging and supplier fabrication preflight remain necessary. Neither desktop checks nor firmware qualify a 140°F room. A current-only jam detector cannot detect every obstruction or slipping tire; the timeout remains a separate stop.
 
-Solder, short mounting/insulating tape, tools, meter/temperature instruments, wall-specific anchors and a USB-C data cable are installation supplies. Existing heat-shrink and spare wire cover the local signal wiring. The QT Py includes loose header pins. No custom PCB, extra metal part or extra conduit conductor is needed.
+Solder, short mounting/insulating tape, tools, meter/temperature instruments, wall-specific anchors and a USB-C data cable are installation supplies. Existing heat-shrink and spare wire cover the local signal wiring. The QT Py includes loose header pins. No custom PCB, extra fabricated metal part or extra conduit conductor is needed. The stock1609 replaces1608; two additional identical M3 nuts complete the board mounting.

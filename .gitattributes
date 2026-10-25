@@ -23,3 +23,6 @@ research/*-audit-2026-10-15/*.txt -text -diff
 
 # Retained supplier washer CAD for the measured revision.
 revisions/rev-t7-measured-fit/research/*.step -text -diff
+
+# Preserve retained manufacturer board files and attribution byte-for-byte.
+controls/manual-m4/research/vendor/* -text -diff whitespace=-trailing-space,-blank-at-eof

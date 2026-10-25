@@ -82,4 +82,9 @@ class Tests(unittest.TestCase):
   with patch.dict(sys.modules,dict(microcontroller=types.SimpleNamespace(watchdog=w),watchdog=types.SimpleNamespace(WatchDogMode=types.SimpleNamespace(RESET='reset')))),contextlib.redirect_stdout(io.StringIO()):
    m=self.load_main();m.Controller=lambda:c;m.main(io=b,clock=clock,max_steps=1)
   self.assertFalse(outputs[0]['run']);self.assertEqual(outputs[0]['fault'],'scheduler')
+ def test_diagnostic_cannot_enable_motor(self):
+  b=self.make();FakePin.trace=[]
+  spec=importlib.util.spec_from_file_location('m4_diagnostic',Path(__file__).parent/'firmware/diagnostic.py');m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
+  with contextlib.redirect_stdout(io.StringIO()):m.main(io=b,clock=Clock(),max_steps=4)
+  self.assertFalse(any(value for pin,value in FakePin.trace if pin=='TX'));self.assertFalse(b.run_pin.value)
 if __name__=='__main__':unittest.main()

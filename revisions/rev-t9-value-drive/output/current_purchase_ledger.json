@@ -1,8 +1,8 @@
 {
-  "revision": "T9 mechanical + M4 maintained controls / VE3",
+  "revision": "T9 mechanical + M4.1 maintained controls / VE3",
   "date": "2026-10-24",
   "delivery_zip": "94131",
-  "stock_subtotal_usd": 370.59,
+  "stock_subtotal_usd": 372.72,
   "known_shipping_usd": 60.47,
   "shipping_allowances_include_unrequoted_baskets": true,
   "tariff_estimate_usd": null,
@@ -379,14 +379,14 @@
       "vendor": "BelMetric",
       "sku": "NR3SS",
       "item": "M3 stock hex nut",
-      "need": 8,
-      "buy": 8,
+      "need": 10,
+      "buy": 10,
       "unit": "each",
       "unit_price": 0.07,
-      "line_total": 0.56,
+      "line_total": 0.7,
       "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
       "checked": "2026-10-24 supplier page/cart",
-      "note": "M3 electrical hardware:four limit-switch screws,two PCB screws;two extra nuts provideboard standoff. Jacknowusesitsownpanelnut. Keep ordinaryheads forplasticlimits;fieldcheckstacksbeforetrimming."
+      "note": "Four nuts for field limits; six for two board fixings, including four nuts as4.8mm standoff stacks."
     },
     {
       "id": "L_M3_WASHER",
@@ -539,6 +539,22 @@
       "checked": "2026-10-23"
     },
     {
+      "id": "BUF1",
+      "category": "electronics",
+      "vendor": "DigiKey",
+      "unit": "each",
+      "sku": "MCP6002-I/P",
+      "item": "Dual rail-to-rail analog buffer, DIP8",
+      "need": 1,
+      "buy": 1,
+      "unit_price": 0.45,
+      "line_total": 0.45,
+      "url": "https://www.digikey.com/en/products/detail/microchip-technology/MCP6002-I-P/500875",
+      "dk_part": "MCP6002-I/P-ND",
+      "checked": "2026-10-24 supplier catalog; stock observed",
+      "note": "M4 control addition. See manual-m4 netlist and commissioning; not a replacement for mechanical position/heat checks."
+    },
+    {
       "id": "C_IN",
       "category": "electronics",
       "vendor": "DigiKey",
@@ -651,6 +667,22 @@
       "note": "M4 control addition. See manual-m4 netlist and commissioning; not a replacement for mechanical position/heat checks."
     },
     {
+      "id": "R_220",
+      "category": "electronics",
+      "vendor": "DigiKey",
+      "unit": "each",
+      "sku": "MFR-25FBF52-220R",
+      "item": "220 ohm 1% analog-output isolation resistor",
+      "need": 2,
+      "buy": 2,
+      "unit_price": 0.1,
+      "line_total": 0.2,
+      "url": "https://www.digikey.com/en/products/detail/yageo/MFR-25FBF52-220R/9138097",
+      "dk_part": "MFR-25FBF52-220R-ND",
+      "checked": "2026-10-24 supplier catalog; stock observed",
+      "note": "M4 control addition. See manual-m4 netlist and commissioning; not a replacement for mechanical position/heat checks."
+    },
+    {
       "id": "R_2K2",
       "category": "electronics",
       "vendor": "DigiKey",
@@ -718,13 +750,13 @@
       "vendor": "DigiKey",
       "sku": "C315C104K5R5TA",
       "item": "100 nF 50 V X7R radial ceramic",
-      "need": 5,
-      "buy": 5,
+      "need": 6,
+      "buy": 6,
       "unit": "each",
       "unit_price": 0.79,
-      "line_total": 3.95,
+      "line_total": 4.74,
       "url": "https://www.digikey.com/en/products/detail/kemet/C315C104K5R5TA/12701330",
-      "note": "Five100nF: motor,U1output,HCTsupply,CSADCfilter,NTCADCfilter. Separate330nFinput capacitor added. Polarity-free; no motor current through logic board.",
+      "note": "Six100nF: motor,U1output,HCTsupply,CSADCfilter,NTCADCfilter,bufferbypass. Separate330nFinput capacitor added. Polarity-free; no motor current through logic board.",
       "checked": "2026-10-23 retained price;quantity/scope updated24Oct"
     },
     {
@@ -851,16 +883,17 @@
       "id": "PCB1",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "1608",
-      "item": "Quarter Perma-Proto board55x44 mm",
+      "sku": "1609",
+      "item": "Stock half-size Perma-Proto board 81.28 x 50.8 mm",
       "need": 1,
       "buy": 1,
       "unit": "each",
-      "unit_price": 3.95,
-      "line_total": 3.95,
-      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/1608/5154676",
-      "note": "QuarterPermaProto55x44 with QT Py,driver,HCTDIP anduprightregulator; see placement/netlist. Cut copper strips to isolate separate nets;pointtopoint signal wiring. Power pads wired directly; no motor current through proto buses.",
-      "checked": "2026-10-24"
+      "unit_price": 4.5,
+      "line_total": 4.5,
+      "url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/1609/5353655",
+      "note": "Stock1609 half-size81.28x50.8mm board; exact13 trace cuts,102 terminations and42 insulated jumpers in M4.1 assembly map. Replaces1608 quarter board. Motor power uses direct carrier pigtails.",
+      "checked": "2026-10-24 supplier catalog; stock observed",
+      "dk_part": "1528-1195-ND"
     },
     {
       "id": "PS1",
@@ -1009,15 +1042,15 @@
     },
     {
       "vendor": "BelMetric",
-      "subtotal_usd": 8.28,
+      "subtotal_usd": 8.42,
       "lines": 12,
       "shipping_usd": 9.2,
       "shipping_status": "Previous94131rate retained as comparison allowance;revisedbasketneedsrateconfirmation"
     },
     {
       "vendor": "DigiKey",
-      "subtotal_usd": 115.15,
-      "lines": 26,
+      "subtotal_usd": 117.14,
+      "lines": 28,
       "shipping_usd": 8.49,
       "shipping_status": "Previous8.49direct rate retained as an allowance; M4 basket not requoted"
     },
@@ -1042,7 +1075,7 @@
   "mcmaster_shipping": "Intentionally unconfirmed;do not inventdeliveredtotal",
   "shipping_note": "Existing supplier groups retained; M4 DigiKey freight/tariffs not requoted. Prior22.64tariffs are only a planning allowance,not a current quote.",
   "previous_stock_subtotal_usd": 352.8,
-  "control_change_usd": 17.79,
+  "control_change_usd": 19.92,
   "previous_tariff_allowance_usd": 22.64,
-  "planning_subtotal_with_previous_freight_and_tariff_allowances_usd": 453.7
+  "planning_subtotal_with_previous_freight_and_tariff_allowances_usd": 455.83
 }

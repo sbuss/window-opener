@@ -1,0 +1,13 @@
+{
+  "source": "Unmodified Adafruit repository board files and notices; Pololu4035 pinout image",
+  "files": {
+    "qtpy.brd": "37043a6cc669c9ba29413a4c00e33724d1de67b6b3cc9f2759a8b3d5101437e2",
+    "half.brd": "80096912cfa4d9bd58d512586213c24b7b2abbb61b2647ed19d0742102b89efe",
+    "quarter.brd": "b329d14973c2eb572492f387ae6f7c2a6c35cb5a517b88785b4b7b79083cb617",
+    "ADAFRUIT_LICENSE.txt": "1f63e1f4676a433423b2c2ff1ccd9e80093f341f10b81f0ac0106342bc7bbe89",
+    "QTPY_LICENSE.txt": "075dad5e5fc96c27014fabc269f4f5732909cffd178a486f546d982b6cf86b74",
+    "PERMAPROTO_README.md": "fcfa01ef11ba675037bc2adb0b2c40a7d2f0718f4fc5d4d6442cbd0a37c566a4",
+    "driver_pinout.jpg": "80dfa7bafaede6468d2722bba1bf827e0f85194375f8cf88882f877492e5654a",
+    "QTPY_README.md": "669997de48f1d3f074f8a4c6b03fed1b816880a496bceb42e267b485d9b492ff"
+  }
+}

@@ -1,5 +1,6 @@
 test_adc_high_invalidates (test_adapter.Tests.test_adc_high_invalidates) ... ok
 test_cs_conversion (test_adapter.Tests.test_cs_conversion) ... ok
+test_diagnostic_cannot_enable_motor (test_adapter.Tests.test_diagnostic_cannot_enable_motor) ... ok
 test_direction_change_first_disables (test_adapter.Tests.test_direction_change_first_disables) ... ok
 test_exception_stops (test_adapter.Tests.test_exception_stops) ... ok
 test_initial_outputs_low (test_adapter.Tests.test_initial_outputs_low) ... ok
@@ -11,6 +12,12 @@ test_pin_names_and_scan_rate (test_adapter.Tests.test_pin_names_and_scan_rate) .
 test_real_main_arms_watchdog_and_exits_stopped (test_adapter.Tests.test_real_main_arms_watchdog_and_exits_stopped) ... ok
 test_slow_sample_cannot_enable_waiting_motor (test_adapter.Tests.test_slow_sample_cannot_enable_waiting_motor) ... ok
 test_stop_first_disables (test_adapter.Tests.test_stop_first_disables) ... ok
+test_analog_buffer_present (test_analog_layout.Tests.test_analog_buffer_present) ... ok
+test_driver_components_up_header_order (test_analog_layout.Tests.test_driver_components_up_header_order) ... ok
+test_notch_left_dip_pin1_is_bottom_left (test_analog_layout.Tests.test_notch_left_dip_pin1_is_bottom_left) ... ok
+test_pad_level_connectivity_audited (test_analog_layout.Tests.test_pad_level_connectivity_audited) ... ok
+test_regulator_face_points_to_row30 (test_analog_layout.Tests.test_regulator_face_points_to_row30) ... ok
+test_stock_board_dimensions (test_analog_layout.Tests.test_stock_board_dimensions) ... ok
 test_boot_cooling_inhibits_start (test_controller.Tests.test_boot_cooling_inhibits_start) ... ok
 test_boot_cooling_selection_does_not_queue (test_controller.Tests.test_boot_cooling_selection_does_not_queue) ... ok
 test_both_commands_stop (test_controller.Tests.test_both_commands_stop) ... ok
@@ -49,6 +56,6 @@ test_timeout_not_renewed_by_held_switch (test_controller.Tests.test_timeout_not_
 test_unselected_return_crosswire (test_controller.Tests.test_unselected_return_crosswire) ... ok
 
 ----------------------------------------------------------------------
-Ran 49 tests in 0.100s
+Ran 56 tests in 0.101s
 
 OK
