@@ -36,6 +36,12 @@ sensor=box(-50.05,-.987,bodyback,4.1,3.25,1.62)
 items=[('Hall_carrier_ASA',carrier,[.82,.81,.72],'print'),('Magnet_capsule_ASA',capsule,[.82,.81,.72],'print'),('DRV5033_body_envelope',sensor,[.13,.16,.16],'stock'),('N802_magnet',magnet,[.65,.65,.67],'stock'),('Head_100nF_envelope',box(-50.5,-4,-28,5,7,3.2),[.7,.45,.25],'stock')]
 for x in P['mount_bolt_x_mm']:
  items += [('Pickup_washer_'+str(x),washer(4.5,2.15,.8,(x,-17.47,-41.81)),[.6,.65,.66],'stock'),('Pickup_nut_'+str(x),nut(x,-16.67,-41.81,7,3.2,hole=2.05),[.6,.65,.66],'stock')]
+# Eight identical printed capsules; one STL is printed eight times.
+for i in range(1,P['magnet_count']):
+ angle=360*i/P['magnet_count']
+ cs=capsule.copy();cs.rotate(V(0,0,0),V(0,0,1),angle)
+ mg=magnet.copy();mg.rotate(V(0,0,0),V(0,0,1),angle)
+ items.extend([('Magnet_capsule_instance_'+str(i),cs,[.82,.81,.72],'print_instance'),('N802_magnet_'+str(i),mg,[.65,.65,.67],'stock')])
 src=A.openDocument(str(native));parts={};roles={}
 for ob in src.Objects:
  if 'Role' not in ob.PropertiesList:continue
@@ -117,9 +123,15 @@ for row in data['parts']:
   mesh=MeshPart.meshFromShape(Shape=parts[row['name']],LinearDeflection=.3,AngularDeflection=.2,Relative=False);vs,fs=mesh.Topology;row.update(vertices=[[round(c,4) for c in v]for v in vs],faces=[list(f)for f in fs])
 for name,sh,color,kind in items:
  mesh=MeshPart.meshFromShape(Shape=sh,LinearDeflection=.15,AngularDeflection=.15,Relative=False);vs,fs=mesh.Topology
- data['parts'].append(dict(name=name,group='adapter',spring_moving=False,sku=name,note='M5.1 additive pulley pickup; see ENCODER.md',color=color,opacity=1,vertices=[[round(c,4) for c in v]for v in vs],faces=[list(f)for f in fs]))
+ data['parts'].append(dict(name=name,group='adapter',spring_moving=False,sku=name,note='M5.2 eight-pulse pickup; see ENCODER.md',color=color,opacity=1,vertices=[[round(c,4) for c in v]for v in vs],faces=[list(f)for f in fs]))
 (R/'model_data.json').write_text(json.dumps(data,separators=(',',':')))
-result=dict(revision='M5.1',passed=all(checks.values()),checks=checks,collisions=rows,sweep_collisions=sweephits,physical_validation=False,native_sha256=hashlib.sha256(old.read_bytes()).hexdigest(),baseline_sha256=P['baseline_sha256'],carrier_to_capsule_gap_mm=2.5,hall_case_to_capsule_gap_mm=3.3,slot_gap_range_mm=[1.5,3.5],hot_minimum_gap_budget_mm=.55,minimum_m4_tip_projection_mm=1.47,limits=['Existing pulley flare face at R48 is a photo-derived proxy; printed axial setup slots and receipt installation establish actual gap.','Accept minimum hand-turned cold carrier-to-capsule gap>=1.5mm at every angle and full travel; observed runout must fit the gap.','Steel-backed magnet field, ASA/paint bond, exact Hall die depth and high-temperature print creep require physical commissioning; no certified environmental claim.'])
+capsules=[sh for name,sh,color,kind in items if name=='Magnet_capsule_ASA' or kind=='print_instance']
+centers=[s.Solids[0].CenterOfMass for s in capsules]
+spacing=min((a-b).Length for i,a in enumerate(centers)for b in centers[i+1:])
+checks['eight_capsules']=len(capsules)==8
+checks['capsule_neighbor_clear']=spacing-8.5>28
+checks['all_capsules_clear_carrier']=all(carrier.distToShape(s)[0]>=2.499 for s in capsules)
+result=dict(magnet_count=len(capsules),magnet_pitch_deg=360/len(capsules),minimum_capsule_edge_spacing_mm=spacing-8.5,revision='M5.2',passed=all(checks.values()),checks=checks,collisions=rows,sweep_collisions=sweephits,physical_validation=False,native_sha256=hashlib.sha256(old.read_bytes()).hexdigest(),baseline_sha256=P['baseline_sha256'],carrier_to_capsule_gap_mm=2.5,hall_case_to_capsule_gap_mm=3.3,slot_gap_range_mm=[1.5,3.5],hot_minimum_gap_budget_mm=.55,minimum_m4_tip_projection_mm=1.47,limits=['Existing pulley flare face at R48 is a photo-derived proxy; printed axial setup slots and receipt installation establish actual gap.','Accept minimum hand-turned cold carrier-to-capsule gap>=1.5mm at every angle and full travel; observed runout must fit the gap.','Steel-backed magnet field, ASA/paint bond, exact Hall die depth and high-temperature print creep require physical commissioning; no certified environmental claim.'])
 (R/'verification.json').write_text(json.dumps(result,indent=2)+'\n');print(json.dumps({k:result[k] for k in ('passed','collisions','sweep_collisions','carrier_to_capsule_gap_mm')},indent=2),flush=True)
 manifest={str(p.relative_to(R)):hashlib.sha256(p.read_bytes()).hexdigest()for folder in ('cad','print')for p in (R/folder).iterdir()if p.suffix in ('.FCStd','.step','.stl','.json','.py')}
 (R/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')

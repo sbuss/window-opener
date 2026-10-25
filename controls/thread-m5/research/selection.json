@@ -166,7 +166,10 @@
     "wiring": "Three additional22AWG wires;200conductor-ft total bought",
     "printed_mount": "encoder/cad/pulley_pickup.FCStd",
     "not_a_quadrature_encoder": true,
-    "physical_validation": false
+    "physical_validation": false,
+    "magnet_count": 8,
+    "pulses_per_revolution": 8,
+    "printed_capsule_quantity": 8
   },
   "pickup_purchase_lines": [
     {
@@ -196,7 +199,7 @@
       "unit_price": 11.7,
       "line_total": 11.7,
       "url": "https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N802/16630846",
-      "note": "One magnet used,nine spare. Mechanically captured in print-pause ASA capsule. No magnet-temperature qualification inferred from Curie temperature.",
+      "note": "Eight magnets used,two spare. Mechanically captured in print-pause ASA capsule. No magnet-temperature qualification inferred from Curie temperature.",
       "checked": "2026-10-25 live DigiKey USD page:11.70 per10pack,5packs stock"
     },
     {

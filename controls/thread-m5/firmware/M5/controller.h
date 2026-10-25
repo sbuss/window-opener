@@ -2,6 +2,7 @@
 #include <cstdint>
 #include <cmath>
 #include <algorithm>
+inline constexpr int PULSES_PER_REVOLUTION=8;
 enum class Cmd:uint8_t {None,Open,Close,Stop};
 enum class Fault:uint8_t {None,Scheduler,Timeout,Temperature,Sensor,Driver,Bus,Enable,HardCurrent,Jam,NoCurrent,Commands,Budget,Encoder};
 struct Input {bool open_ok=true,close_ok=true,stop_ok=true,open_edge=false,close_edge=false,encoder_ok=true,driver_ok=true,driver_edge=false,sensor_ok=true,bus_ok=true,en=true,both_buttons=false;float amps=0,temp=25;};
@@ -16,6 +17,7 @@ struct EncoderPosition {
  }
  void closed(){count=0;zero=true;}
  void opened(){if(zero&&count>0){travel=count;valid=true;}else valid=false;}
+ double revolutions() const{return double(count)/PULSES_PER_REVOLUTION;}
  bool known() const{return valid;}int64_t span() const{return travel;}
  int percentClosed() const {return valid?int(std::clamp<int64_t>(100-100*count/travel,0,100)):-1;}
  void reset(){count=travel=0;zero=valid=false;}

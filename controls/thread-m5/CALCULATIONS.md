@@ -55,3 +55,9 @@ At3turns/s,a1g capsule at48mmradius hascentrifugalforce mω²r=0.0171N. Nominalb
 Nominal2.5mm airgap,−1mmsetup,−.25mmprint,−.5mmrunout,−.2mmthermal gives0.55mmremaining CADbudget. Require actualcoldgap≥1.5mm through360°andallwindowpositions. Printedframe50mm at100ppm/K×40K≈.2mmthermalchange. Neither CTE nor runout allowances are measured tolerances. Free-airdiscfield B=Br/2[(z+h)/√((z+h)²+r²)−z/√(z²+r²)],r2,h3,Br1.17T gives0.02437T atz5mm (~24.37mT),aboveAJ12mTmaxthreshold;releaseawayfrommagnet≤1mT target. Steelbacking anddieoffset require installedfield/pulsetest.
 
 Final review correction: clearance is between **printed carrier and capsule**,not hidden Hall case. Hall case is0.8mmbehindcarrier;casegapnominal3.3mm. Worst nominal magnet-to-die stack:0.8capsuleskin+2.5air+0.8carrierwall+1.62maxpackage+0.18pocketfloat+0.1magnetfloat=6.0mm. Free-airfield at6mm=16.09mT;widestslotadds1mm and may not meet12mTmaxthreshold. Only accept a gap passing the actual pulsetest;the slot is installation adjustment,not a guarantee of sensing across its full range.
+
+## M5.2 higher-resolution pickup
+
+Eight4×3mm magnets atR48,45°pitch:chordspacing2×48×sin22.5°=36.7376mm,capsuleedgegap28.2376mm.49wheelturns×8=392pulsesnominal;1count=1/8turn,about0.255%fullstroke. At3turns/s,pulsefrequency24Hz,well belowtheHallresponse/boardfilter limits. Counter timing and2sno-pulse fault unchanged.
+
+Each captured magnet/capsule has the same radial/axial envelope;the already-checked fullrotationannulus also bounds all8. Equalspacing reduces the imbalance compared withone magnet. Installed field must release between neighboring magnets:steel returnpaths and fringe fields are not inferred safe from switching bandwidth. Commissioneight separate lows/eight intervening highs over a fullturn,bothslowhandturn andmotornoise. Position still inferred from signedpulsecount duringRUN,not quadrature.

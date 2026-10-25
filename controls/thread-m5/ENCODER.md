@@ -1,6 +1,6 @@
-# M5.1 actual-pulley pickup
+# M5.2 actual-pulley pickup
 
-A **TI DRV5033AJQLPG Hall sensor** watches one **Eclipse N8024mm×3mm axial disc magnet** on the existing pulley. The pickup is included in the firmware and buying list. It produces one active-low pulse per pulley revolution,about49 per stroke. It measures the pulley itself; a motor encoder would miss friction-wheel slip. No additional shaft,coupling,bearing,metal machining or field PCB.
+A **TI DRV5033AJQLPG Hall sensor** watches eight **Eclipse N8024mm×3mm axial disc magnets** on the existing pulley. The pickup is included in the firmware and buying list. It produces eight active-low pulses per pulley revolution,about392 per49-turn stroke. It measures the pulley itself; a motor encoder would miss friction-wheel slip. No additional shaft,coupling,bearing,metal machining or field PCB.
 
 This is a single-channel pulse pickup,not a quadrature rotary encoder. Firmware infers direction only while the motor is commanded to run. It cannot distinguish manual direction or detect every movement smaller than a revolution. Position is diagnostic only;Google Home exposes OPEN/CLOSE/STOP,not percentage positioning. Independent NC endpoint switches remain required.
 
@@ -8,7 +8,7 @@ This is a single-channel pulse pickup,not a quadrature rotary encoder. Firmware 
 
 [Editable FreeCAD](encoder/cad/pulley_pickup.FCStd) · [Installed scene](encoder/cad/installed_pickup.FCStd) · [STEP](encoder/cad/pulley_pickup.step) · [Print files](encoder/print/) · [Interactive assembly](encoder/viewer.html) · [Dimensions/source](encoder/cad/parameters.json) · [Exact-solid checks](encoder/verification.json).
 
-Use white ASA,0.2mm layers,at least4perimeters and solid small features. Two prints:Hall carrier and magnet capsule. STL files are oriented for printing with support. Carrier needs a brim and support under the raised foot,head and arm;the indexing tab reaches the bed first; keep support out of package pocket and bolt slot. Dry ASA and use an enclosed printer. Fit sample sensor and screw in the print before bonding or fitting.
+Use white ASA,0.2mm layers,at least4perimeters and solid small features. Two print designs:one Hall carrier and **eight identical magnet capsules**. STL files are oriented for printing with support. Carrier needs a brim and support under the raised foot,head and arm;the indexing tab reaches the bed first; keep support out of package pocket and bolt slot. Dry ASA and use an enclosed printer. Fit sample sensor and screw in the print before bonding or fitting.
 
 Capsule is8.5mmOD×4.8mm long,with4.2mmD×3.2mm cavity and0.8mm end skins. **Pause after layer20 at4.0mm**,place one4×3mm magnet fully below the next layer,then resume to close the0.8mm cap. Its bottom/bond face is solid. Check polarity is irrelevant to this omnipolar sensor. Do not fit a larger magnet or force one into the hot print. Confirm slicer pause layer after any layer-height change. Capturing the magnet mechanically avoids relying on an exposed magnet's glue joint.
 
@@ -16,7 +16,7 @@ Replace only the **LEFT front-jaw M4×20** with stock **SF4X25SS**. Retain the o
 
 The1mm-long-each-way axial setup slot allows **1.5–3.5mm nominal carrier-to-capsule clearance**;start at2.5mm. Adjust while turning the whole pulley by hand,then tighten. Require at least1.5mm actual cold carrier-to-capsule clearance at every wheel angle and every window position. The CAD uses a proxy for the pulley flare face at48mmradius; the actual face/runout is established by this adjustable installation,not falsely declared measured. If runout needs more clearance,move outward within the slot and repeat the electrical sensing test;do not accept rubbing.
 
-Capsule attaches to the pulley's **tube-side broad face at48mmradius**,away from rope groove,outer lip and friction tire. Use the dimensioned plan in encoder/installation.svg. Remove flaking paint/rust locally to sound steel,roughen/clean mating faces,apply about0.2mm J-BWeldOriginal film,hold until set and allow24h full cure. Pull and twist capsule firmly by hand before motor operation. Verify bond after hot soak. Epoxy's bulk tensile/heat ratings do not prove adhesion to this ASA or old paint. The magnet must stay captured if the capsule is handled.
+Each capsule attaches to the pulley's **tube-side broad face at48mmradius**,spaced exactly45°apart,away from rope groove,outer lip and friction tire. Use the dimensioned plan in encoder/installation.svg. Remove flaking paint/rust locally to sound steel,roughen/clean mating faces,apply about0.2mm J-BWeldOriginal film,hold until set and allow24h full cure. Pull and twist capsule firmly by hand before motor operation. Verify bond after hot soak. Epoxy's bulk tensile/heat ratings do not prove adhesion to this ASA or old paint. The magnet must stay captured if the capsule is handled.
 
 ## Sensor head and wiring
 
@@ -28,8 +28,16 @@ Sensor current≤3.6mA plus2.2k pullup≈2.3mA fits the25mAhead budget. Continuo
 
 ## Commissioning and behavior
 
-With motor disconnected,turn pulley slowly through at least3revolutions. OUT must fall below0.5V once per turn and return above4V away from magnet. Test the selected gap through all49turns;no extra pulses and no permanently asserted output. Watch GPIO18's count with scoped/serial diagnostic;motor idle pulses invalidate calibration by design. A Hall stuck high/low or a slipped tire results in an encoder fault after **2s of RUN without a fresh pulse**. Timeout starts at actual RUN,not the500ms dwell. Confirm the slowest real loaded wheel produces a pulse within2s;current/endpoint protections remain independent.
+With motor disconnected,turn pulley slowly through at least3revolutions. OUT must fall below0.5V eight times per turn and return above4V in every gap between magnets. Test the selected gap through all49turns;no extra pulses and no permanently asserted output. Watch GPIO18's count with scoped/serial diagnostic;motor idle pulses invalidate calibration by design. A Hall stuck high/low or a slipped tire results in an encoder fault after **2s of RUN without a fresh pulse**. Timeout starts at actual RUN,not the500ms dwell. Confirm the slowest real loaded wheel produces a pulse within2s;current/endpoint protections remain independent.
 
 First home closed,then open completely without an intermediate stop to learn a coarse span. Direction selected for the stopping endpoint must match actual motor direction. Firmware rejects counter errors,invalidates position on a non-endpoint stop/fault or observed idle pulse,and never trusts the count after reset. Unobserved sub-revolution manual movement can still shift phase;rehoming is required after manual rope use. The count is not used to bypass limits or claim sash-angle accuracy.
 
 After motor commissioning,verify counts under motor electrical noise,full wheel rotation,release −0.2…+0.3°,full window travel and hot soak. Magnet field,bond,printedcreep,realrunout and RF/physical endpoint behavior require the built hardware. Exact CAD/STL checks do not replace those tests.
+
+## Eight-magnet layout
+
+Use eight magnets from the existing ten-pack;two remain spare. Print the same capsule STL eight times. Bond at48mmradius and45°spacing around the tube-side face. All magnets may face the same way because the sensor is omnipolar. Neighbor capsule centers are36.74mm apart;their edges have28.24mm clearance. The existing full360°sweep check covers all eight positions.
+
+[Full-size placement template](encoder/placement-template.svg):print at100%/actualsize,verify its50mmcalibrationbar,and align the126mmpulleyoutline before marking centers. The center opening/radial slit is an optional paper cut for fitting around the tube/hub;it is not a new metal part. Position error changes pulse spacing,so check eight clean,distinct pulses per complete turn before enabling the motor. Check every inter-magnet gap releases the Hall output;additional magnets must not merge into one long asserted signal.
+
+One count now represents45° of pulley rotation,roughly0.255% of the49-turn stroke. That is coarse progress sensing,not guaranteed sash-angle accuracy. The supplied firmware logs both raw pulses and pulses/8 as revolutions;closed-to-open homing still learns actual endpoint span. The2sno-pulse safety timeout is unchanged. No additional Hall sensor,PCB,wiring or parcel purchase. This remains single-channel:actual direction cannot be established during manual rope movement.

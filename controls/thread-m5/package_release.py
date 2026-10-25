@@ -24,7 +24,7 @@ files.extend(ROOT/p for p in ('CURRENT_MODEL.md','PARTS_TO_BUY.md','VERSION_HIST
 files.extend(p for p in (P/'firmware/release').glob('*.bin'))
 manifest={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest()for p in sorted(set(files))}
 (R/'PACKAGE_SHA256.json').write_text(json.dumps(manifest,indent=2)+'\n')
-out=R/'M5.1-build-package.zip'
+out=R/'M5.2-build-package.zip'
 with zipfile.ZipFile(out,'w',zipfile.ZIP_DEFLATED,compresslevel=6)as z:
  for p in sorted(set(files)):z.write(p,str(p.relative_to(ROOT)))
  z.write(R/'PACKAGE_SHA256.json','PACKAGE_SHA256.json')

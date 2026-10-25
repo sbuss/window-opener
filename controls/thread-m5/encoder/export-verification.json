@@ -11,6 +11,8 @@
     "hash_print/Hall_carrier_ASA.step": true,
     "hash_print/Magnet_capsule_ASA.stl": true,
     "T9_preserved": true,
+    "eight_native_capsules_and_magnets": true,
+    "even_45_degree_spacing": true,
     "carrier_gap_actual": true,
     "hall_recess_actual": true,
     "all_native_solids_valid": true,

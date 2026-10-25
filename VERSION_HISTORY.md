@@ -1,3 +1,11 @@
+## T9 / M5.2 eight-pulse pulley pickup —2026-10-25
+
+User requested higher pulley resolution. Eight stockN802magnets atR48/45°spacing replace one;the existing10pack supplies8used/2spare. One Hall sensor,PCB,wiring,bracket,limits and2sno-pulse timeout retained. Existing capsule STL prints8times. NativeFreeCADinstalledscene/STEP/mesh and45°paperplacementtemplate updated together;priorM5.1release/native preserved in commit e06a7f7. No SendCutSend or base/cover geometry changes.
+
+Eightpulses/turn (~392 over49turns),45°percount;firmware displaysrawpulses and revolutions=count/8. Still single-channel,command-inferred direction,endpoint-homed diagnostic position;noMatterpercentage. Check8distinct pulses and8released gaps per fullturn on installedsteel before motor use. This is improved resolution,not direction sensing or physicalvalidation.
+
+35hostscenarios/11circuit-release tests;zeroKiCadERC/DRC/unconnected/parity,59hardware+48releasechecks;21pickupnative/exportchecks;fullwheelannulus and27window/slotposes954pairs clear. Source/binaryhashes and preservedT9export checks pass. Magnet centers36.74mm apart,edges28.24mm;actualfield,bond,runout,printcreep,current,heat,stops andnetworkpairing retain physicalacceptance requirements. No stockcostincrease:$418.08;PCB53–93estimate,471.08–511.08 beforefreight/tax/metal/printing. ExtraASA/epoxyusageonly. No order/push. Currentpackage:controls/thread-m5/release/M5.2-build-package.zip.
+
 ## T9 / M5.1 Wi-Fi controller with actual-pulley pickup — 2026-10-25
 
 User explicitly selected Matter over Wi-Fi. Rebuilt the pinned ESP32-C6 firmware with Bluetooth commissioning and no embedded Wi-Fi credentials. Local tap OPEN/CLOSE and separate hardware STOP remain independent of network connectivity. Firmware uses 2,706,332 bytes (86% flash),139,252 bytes static RAM (42%);34 host control scenarios and10 circuit/release tests pass. Native PCB remains unchanged:zero ERC/DRC/unconnected/parity violations,59 hardware/export and48 release checks pass.

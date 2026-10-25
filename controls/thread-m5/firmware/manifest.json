@@ -1,19 +1,20 @@
 {
-  "revision": "M5.1",
+  "revision": "M5.2",
   "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app",
   "core": "esp32:esp32 3.3.12",
   "transport": "Matter.selectNetwork(MATTER_NETWORK_WIFI); BLE supplies Wi-Fi credentials; Thread not selected",
   "factory_flash_offset": "0x0",
   "encoder_enabled_by_default": true,
+  "pulley_pulses_per_revolution": 8,
   "physical_execution": "not performed",
   "build_summary": [
-    "Sketch uses 2706332 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
+    "Sketch uses 2706414 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
     "Global variables use 139252 bytes (42%) of dynamic memory, leaving 188428 bytes for local variables. Maximum is 327680 bytes."
   ],
   "binaries": {
     "M5.ino.bin": {
-      "bytes": 2706480,
-      "sha256": "7720304f0b71b3a6afc309b213379c97c4c5e1e777d264f5091032be2ce16bac"
+      "bytes": 2706560,
+      "sha256": "07ed99ff90092fd07ca815ba31b69c44624da166d82a2943f0ba34ea1c374f23"
     },
     "M5.ino.bootloader.bin": {
       "bytes": 20720,
@@ -21,7 +22,7 @@
     },
     "M5.ino.merged.bin": {
       "bytes": 4194304,
-      "sha256": "542bc1ffbad3c2ff6303e26b4e1d9a7a2d0992a4e5169ab3f0c742a44b224c67"
+      "sha256": "6d9637fa8393e14ba9bb928804d204eaec82ab1bb51a83253bed27c0a10450ad"
     },
     "M5.ino.partitions.bin": {
       "bytes": 3072,
@@ -29,7 +30,7 @@
     }
   },
   "sources": {
-    "firmware/M5/M5.ino": "f38540c5ad5885752df59af716e72bb6cc511718d421f8ba518cc751b306eb5b",
-    "firmware/M5/controller.h": "2c6d1411178b39b6d3b20e0fb05795a5a2cd7ca051aaa419bf94268448460b65"
+    "firmware/M5/M5.ino": "90fb22c1b292bb618faeb1d8667d3c7db42c674ebe75f91cea341353c02c6247",
+    "firmware/M5/controller.h": "09155170725f0949d28224ac118a19e6495555daf53581264f5dcc52ab62e064"
   }
 }

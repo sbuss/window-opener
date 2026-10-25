@@ -48,5 +48,6 @@ int main(){
  {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.finishSample(true,false,false,false,true,true);assert(e.valid&&e.span()==49);e.finishSample(true,true,false,true,false,true);assert(e.zero&&e.count==0);}
  {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.finishSample(true,false,false,false,true,false);assert(!e.zero&&!e.valid);}
  {PulseWatch w;assert(!w.healthy(0,false,0,false));assert(!w.healthy(10,true,-1));}
- std::cout<<"34 controller/queue/encoder scenarios passed\n";
+ {EncoderPosition e;e.closed();e.observePulses(392,true,false);e.opened();assert(e.known()&&e.span()==392);assert(e.revolutions()==49);e.observePulses(8,true,true);assert(e.revolutions()==48);}
+ std::cout<<"35 controller/queue/encoder scenarios passed\n";
 }

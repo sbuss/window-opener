@@ -25,6 +25,6 @@ Price the new PCB/support components, stock modules and any changed switches/ter
 ## Completion contract
 Native schematic and routed board are internally consistent; electrical and PCB rule checks pass or every material exception is resolved in the design. Gerbers/drills independently match the board and outline. Footprints and 3D enclosure clearances match manufacturer drawings. Firmware builds for the selected C6 board and Wi-Fi transport, and all host safety tests pass. Assembly instructions, commissioning steps, source licensing, prices, quote evidence, buying-list deltas and a visual review are complete and linked. Commit a coherent local milestone and record scope/validation in VERSION_HISTORY.md. Preserve M4.1 and all mechanical manufacturing files.
 
-## M5.1 additive pickup
+## M5.2 additive pickup
 
 The Hall carrier rests above an already-tightened primary frontnut. A secondary washer/nut holds the nonstructural print;one existing bolt becomes25mmstock. A captured4×3mmmagnet bonds atR48 on the actual pulley. Axialslot,package/bypasspocket,wirestrainrelief,fullrotation/releaseclearances,nativeSTEP/STL and pricing are released under encoder/. Onechannel infers direction during RUN; no pulse2s faults;nonendpointstops invalidate position. Limits still stop independently.

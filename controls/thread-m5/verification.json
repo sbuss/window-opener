@@ -1,5 +1,5 @@
 {
-  "revision": "M5.1",
+  "revision": "M5.2",
   "passed": true,
   "checks": {
     "binary_M5.ino.bin": true,

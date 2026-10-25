@@ -1,4 +1,4 @@
-# T9 mechanics / M5.1 Wi-Fi controller buying list
+# T9 mechanics / M5.2 Wi-Fi controller buying list
 
 Stock merchandise **$418.08** including the Hall pickup, extra wire and epoxy. Add **estimated$53–93** for5bareboards/2SMT-assembledcarriers: **$471.08–511.08 before shipping,tax,metalwork and printing**. One set of modules included; second assembled carrier is a spare. User chose estimate rather than JLC sign-in. No order placed.
 
@@ -117,3 +117,5 @@ The49SMT components are factory assembled from the JLC BOM; do not buy them indi
 [T9 SendCutSend ZIP](../../revisions/rev-t9-value-drive/output/sendcutsend_rev_t9.zip) is unchanged. [M5 PCB manufacturing](../../controls/thread-m5/manufacturing/) and [new pickup prints](../../controls/thread-m5/encoder/print/) are separate. [Assembly](../../controls/thread-m5/ASSEMBLY.md),[pickup instructions](../../controls/thread-m5/ENCODER.md),[pricing assumptions](../../controls/thread-m5/PRICING.md).
 
 Shipping to94131 has not been freshly quoted for the changed electronics basket. McMaster shipping remains intentionally unconfirmed. JLC country-level31.49 display is provisional,not address-specific. Taxes/tariffs are not copied from old baskets. Custom metal/printing and tools/consumables if not owned are additional. This is a complete purchasing specification with an estimated PCB price,not a final delivered quote.
+
+M5.2:use8 of the10N802magnets and print8identical capsules;2magnets spare. Same Hall sensor and wiring,no additional stock purchase. Stocksubtotal remains$418.08.

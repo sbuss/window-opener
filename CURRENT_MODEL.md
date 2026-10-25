@@ -1,10 +1,10 @@
-# Current working model —T9 mechanics / M5.1 Wi-Fi controller
+# Current working model —T9 mechanics / M5.2 Wi-Fi controller
 
-[Current review](controls/thread-m5/review.html) · [Complete build package](controls/thread-m5/release/M5.1-build-package.zip) · [Parts/prices](procurement/2026-10-25/BUYING_LIST.md) · [Instructions](controls/thread-m5/README.md) · [Current interactive assembly](controls/thread-m5/encoder/viewer.html).
+[Current review](controls/thread-m5/review.html) · [Complete build package](controls/thread-m5/release/M5.2-build-package.zip) · [Parts/prices](procurement/2026-10-25/BUYING_LIST.md) · [Instructions](controls/thread-m5/README.md) · [Current interactive assembly](controls/thread-m5/encoder/viewer.html).
 
 Custom100×55mmPCB with stockXIAOC6/Pololu4035. Matter over Wi-Fi explicitly selected;BLEcommissioning supplies network credentials. GoogleTVStreamer is the existing hub;controller reaches the home's Wi-Fi access point. Electronics live at the shaded wall box,not the hot opener cover. TapOPEN/CLOSE to endpoint,tapwhilemovingstops,separateNCSTOPdirectlygatesenable.
 
-Actual-pulleyHallpickup is now included:stockDRV5033,N802capturedmagnet,twoASAprints,one longerM4stockbolt,one secondarynut/washer and3extra22AWGwires. No custom shaft or encoder coupling. [Pickup CAD/instructions](controls/thread-m5/ENCODER.md). Sensor foot is above the primary metal clampnut;motor preload stays metal. Counter is diagnostic,no Matter percentage. Independent NC limits remain.
+Actual-pulleyHallpickup is now included:stockDRV5033,eightN802capturedmagnets,onecarrierprint/eightcapsules,one longerM4stockbolt,one secondarynut/washer and3extra22AWGwires. No custom shaft or encoder coupling. [Pickup CAD/instructions](controls/thread-m5/ENCODER.md). Sensor foot is above the primary metal clampnut;motor preload stays metal. Eightpulses/turn(~392/stroke);counter is diagnostic,no Matter percentage. Independent NC limits remain.
 
 [T9 SendCutSend ZIP](revisions/rev-t9-value-drive/output/sendcutsend_rev_t9.zip),base/plates,existingASAguards and preservedT9native remain unchanged. Newpickupnative and matchingSTEP/STLare undercontrols/thread-m5/encoder/. [Installed scene](controls/thread-m5/encoder/cad/installed_pickup.FCStd). M5.0Threadrelease preserved in Git1a46a51.
 

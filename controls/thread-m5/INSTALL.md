@@ -28,6 +28,6 @@ To factory-reset Matter, disconnect motor power, connect USB, hold physical STOP
 
 ## Included pulley pickup
 
-Install the single-channelHall pickup per [ENCODER.md](ENCODER.md). It is enabled in the suppliedbinary. J6pin1=5V,2=GND,3=HallOUT,4unused. It counts one fallingedge per pulleyrevolution;direction is inferred only during RUN. No pulse for2swhileRUN produces a latched encoderfault. Endpoint,current,STOP and runtimeprotections remain.
+Install the single-channelHall pickup per [ENCODER.md](ENCODER.md). It is enabled in the suppliedbinary. J6pin1=5V,2=GND,3=HallOUT,4unused. It counts eight fallingedges per pulleyrevolution;direction is inferred only during RUN. No pulse for2swhileRUN produces a latched encoderfault. Endpoint,current,STOP and runtimeprotections remain.
 
 Home closed then open completely without an intermediate stop for a coarse diagnostic span. Nonendpointstop,fault,observedidlepulse orresetinvalidates calibration. Rehome after manualropeuse;subrevolutionmanualmotionmay be undetected. No intermediate Matter percentage is advertised. Do not disable this protection for normal use;motor-disabled benchwork may deliberately rebuild with ENCODER_INSTALLED=false.

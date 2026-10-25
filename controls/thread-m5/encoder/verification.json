@@ -1,5 +1,8 @@
 {
-  "revision": "M5.1",
+  "magnet_count": 8,
+  "magnet_pitch_deg": 45.0,
+  "minimum_capsule_edge_spacing_mm": 28.23760950704861,
+  "revision": "M5.2",
   "passed": true,
   "checks": {
     "no_unintended_nominal_overlap": true,
@@ -107,12 +110,15 @@
     "step_Hall_carrier_ASA": true,
     "stl_Hall_carrier_ASA": true,
     "step_Magnet_capsule_ASA": true,
-    "stl_Magnet_capsule_ASA": true
+    "stl_Magnet_capsule_ASA": true,
+    "eight_capsules": true,
+    "capsule_neighbor_clear": true,
+    "all_capsules_clear_carrier": true
   },
   "collisions": [],
   "sweep_collisions": [],
   "physical_validation": false,
-  "native_sha256": "8a96227b15aef373e588c5b5b6fdf20e15d89a94e7e88251e80023add6a75a52",
+  "native_sha256": "e40697feb0b12c458928795e1f6e1da0f284ab6bd7ca94b5c15029fdeb87712c",
   "baseline_sha256": "c24d8b186bb3c2a4c9807e7ec981096445e89d859aafa106c7bad8215a1668b2",
   "carrier_to_capsule_gap_mm": 2.5,
   "hall_case_to_capsule_gap_mm": 3.3,

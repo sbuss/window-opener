@@ -1,4 +1,4 @@
-# M5.1 price estimate —2026-10-25
+# M5.2 price estimate —2026-10-25
 
 User chose an estimate rather than JLCPCB sign-in. This is not an assembly or delivered quote. Nothing purchased.
 
@@ -8,7 +8,7 @@ User chose an estimate rather than JLCPCB sign-in. This is not an assembly or de
 | Five bare PCBs,two top-side SMT assembled:estimated lot | **53–93** |
 | Stock plus PCB lot before freight/tax,custom metal/printing | **471.08–511.08** |
 
-The pickup adds$29.66 over M5.0:Hall$1.01,magnet10-pack$11.70,bypass$0.79,epoxy$6.98,extra wire$9.00,and net$0.18 hardware. Only one magnet is used;nine spare. Same DigiKey/McMaster/BelMetric orders;epoxy local Home Depot pickup. No extra shipping vendor. Installed-consumed cost is not confused with cash purchase.
+The pickup adds$29.66 over M5.0:Hall$1.01,magnet10-pack$11.70,bypass$0.79,epoxy$6.98,extra wire$9.00,and net$0.18 hardware. Eight magnets are used;two spare. Same DigiKey/McMaster/BelMetric orders;epoxy local Home Depot pickup. No extra shipping vendor. Installed-consumed cost is not confused with cash purchase.
 
 The49SMT placements/23SKUs are bought assembled by JLC;do not source each separately. User installs stockXIAO,Pololu driver,RECOM and terminals. One module set is included;second assembled carrier is a spare.
 
@@ -21,3 +21,5 @@ JLC displayed$31.49 country-levelDHLDDP,not a94131checkoutquote. Planning PCB+pr
 [Full buying list](../../procurement/2026-10-25/BUYING_LIST.md) · [CSV](../../procurement/2026-10-25/buying_list.csv) · [Ledger](../../procurement/2026-10-25/purchase_ledger.json).
 
 Custom SendCutSend metalwork,ASAprinting and owned/notowned tools/solder/heatshrink/thermal attachment are additional. No extra Google hub,Ethernet orPoE parts. SameC6runs Matter over Wi-Fi with BLE provisioning;Thread range no longer determines reachability.
+
+M5.2 uses eight magnets from the same purchased ten-pack,so stockmerchandise remains$418.08. Only the small capsule print quantity and epoxy usage increase;printing remains outside the stock subtotal.

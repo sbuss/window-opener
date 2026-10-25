@@ -1,4 +1,4 @@
-// M5.1 private-build controller. See COMMISSIONING.md before connecting motor.
+// M5.2 private-build controller. See COMMISSIONING.md before connecting motor.
 #include <Arduino.h>
 #include <atomic>
 #include <Wire.h>
@@ -176,7 +176,7 @@ void loop(){
    in.encoder_ok&&in.stop_ok&&cmd!=Cmd::Stop&&controller.fault==Fault::None);
  }
  if(now-lastReport>=100){lastReport=now;if(matterReady)transom.report(controller.run,controller.closing);}
- if(now-lastPrint>=1000){lastPrint=now;Serial.printf("run=%d dir=%s fault=%u current=%.3f temp=%.1f pulley_turn_count=%lld diagnostic_position=%d reason=%s\n",controller.run,controller.closing?"close":"open",unsigned(controller.fault),in.amps,in.temp,(long long)position.count,position.percentClosed(),controller.reason);}
+ if(now-lastPrint>=1000){lastPrint=now;Serial.printf("run=%d dir=%s fault=%u current=%.3f temp=%.1f pulley_pulses=%lld pulley_turns=%.3f diagnostic_position=%d reason=%s\n",controller.run,controller.closing?"close":"open",unsigned(controller.fault),in.amps,in.temp,(long long)position.count,position.revolutions(),position.percentClosed(),controller.reason);}
  // Factory-reset command is accepted only with physical STOP pressed and motor disabled.
  if(Serial.available()&&Serial.read()=='R'&&!in.stop_ok&&!controller.run){digitalWrite(RUN_PIN,LOW);Matter.decommission();}
 }

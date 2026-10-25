@@ -9,4 +9,12 @@ class PickupRelease(unittest.TestCase):
   text=(R/'ENCODER.md').read_text()
   self.assertIn('carrier-to-capsule clearance',text)
   self.assertNotIn('nominal case-to-capsule gap',text)
-if __name__=='__main__':unittest.main()
+ def test_eight_magnets_and_firmware_scale(self):
+  j=json.loads((R/'encoder/verification.json').read_text())
+  self.assertEqual(j['magnet_count'],8)
+  self.assertAlmostEqual(j['magnet_pitch_deg'],45)
+  self.assertGreater(j['minimum_capsule_edge_spacing_mm'],28)
+  firmware=(R/'firmware/M5/controller.h').read_text()
+  self.assertIn('PULSES_PER_REVOLUTION=8',firmware)
+  self.assertIn('ENCODER_INSTALLED=true',(R/'firmware/M5/M5.ino').read_text())
+if __name__=='__main__' :unittest.main()

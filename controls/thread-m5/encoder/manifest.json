@@ -1,11 +1,11 @@
 {
-  "cad/parameters.json": "29899ac1a114e8c7cec9fb7a1fe9957016ff39efdb06674f8cf00024d4912075",
-  "cad/pulley_pickup.step": "649f18e296fd39becce2f34e2ab9ead77d16d317fba2a827889ff302ad35a7a0",
-  "cad/pulley_pickup.FCStd": "8a96227b15aef373e588c5b5b6fdf20e15d89a94e7e88251e80023add6a75a52",
-  "cad/build_pickup.py": "bca4889c3af998f5b0ba8ed582fae33e2f7e29e5049c114af9d629f7e5a12cb3",
-  "cad/installed_pickup.FCStd": "c04107730203a8b6472c7d452c86081f98c9ad0335b0c2bbe9a6f70b39a45251",
+  "cad/parameters.json": "b9d5c4e9ce5e93848c116864c5ec7309603777451f24f8d2788016d502b0e4cf",
+  "cad/pulley_pickup.step": "e318bfc822bf2b828b2abca8455566aead1b660bfcdd1e1973aac5b32a9dd36c",
+  "cad/pulley_pickup.FCStd": "e40697feb0b12c458928795e1f6e1da0f284ab6bd7ca94b5c15029fdeb87712c",
+  "cad/build_pickup.py": "13b83834e5eef5b27bf58aae50843c418b14e7d5055c1a445bef21dc1e1e9ea0",
+  "cad/installed_pickup.FCStd": "63943f76b4a0ab43d645bb301616dc42c0aadbd1a3d89480c418189c93c05e9a",
   "print/Hall_carrier_ASA.stl": "e0554d9dea5e22c4a015577ebaffed03243cb89c58547a3f2ecaca5394cd6e56",
-  "print/Magnet_capsule_ASA.step": "68b9648c46d5d4abe5ff3f87ee4a8e3d3ca8a236ff0c0a02fe1314e1cf1d9647",
-  "print/Hall_carrier_ASA.step": "b5424f971ac34bb59a6a2e567d2fc5439874d3e212104e8bf50234e788207d32",
+  "print/Magnet_capsule_ASA.step": "4819735f4b6ec269025488d091ca2e8186afd8955b843c38f4276a45dde41a59",
+  "print/Hall_carrier_ASA.step": "a153ba6e3bca0d8d7be70d5e6c2cca78f447c6df0549a8e34408fccc1bc78e03",
   "print/Magnet_capsule_ASA.stl": "219cbaa966ac664d681a49bb6daa93958ccb89c7f551fe82f3bf706094bfe0c7"
 }
