@@ -1,6 +1,6 @@
 {
   "pass_all": true,
-  "check_count": 80,
+  "check_count": 81,
   "checks": [
     {
       "name": "Unique purchasing references",
@@ -316,6 +316,10 @@
     },
     {
       "name": "Local viewer link sendcutsend_rev_t8.zip",
+      "pass": true
+    },
+    {
+      "name": "Local viewer link deal_check.html",
       "pass": true
     },
     {

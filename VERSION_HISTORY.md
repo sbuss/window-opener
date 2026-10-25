@@ -1,5 +1,11 @@
 # Model milestones
 
+## Exact-part delivered-price follow-up — 2026-10-24
+
+Branch: `codex/dimensional-torque-audit`. Documentation/procurement review only; no new model release. Compared the same GST120A12-R7B at DigiKey, Newark, TME, Jameco, Mouser and TRC, plus exact limit switches, the fuse holder, hinge shipping and existing consolidated groups. Newark cart confirms $49.78 plus $9.99 freight before tax, only $0.36 below the incremental DigiKey supply-plus-tariff cost; it adds a supplier. TME's current published US freight is $14.90, superseding an old $9.90 search result. Its live cart is blocked by website security verification, so no combined TME savings are counted. Its cheaper Hammond box listing shows zero US-page stock. No speculative substitution is released.
+
+Current VE1 list, quantities, imports, $428.13 merchandise and $521.77 comparable subtotal remain. Tax, intentionally unconfirmed McMaster freight, fabrication and printing are additional. Saved comparison and privacy-safe Newark cart evidence in `procurement/2026-10-24/deal-check/`; linked the review from the reproducible buying page. Native T8.1, circuit and manufacturing outputs unchanged; existing physical commissioning and supplier preflight remain. No orders, quote emails or remote push.
+
 ## Procurement VE1 — wire, packaging and shipping reduction — 2026-10-24
 
 Branch: `codex/dimensional-torque-audit`. Procurement and documentation milestone; native T8.1 CAD, all geometry sources and manufacturing exports remain unchanged. Current native SHA256 remains `965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8`. Existing measured interfaces and unresolved physical commissioning/preflight requirements are retained.

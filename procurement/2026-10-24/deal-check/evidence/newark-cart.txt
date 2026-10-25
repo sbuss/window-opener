@@ -1,0 +1,511 @@
+- alert:
+  - paragraph: "Important Information:"
+  - generic: Due to recent system changes, processing times may be longer than normal. We appreciate your understanding and continued partnership.
+  - button "closes notification":
+    - img "close notification"
+- banner:
+  - button:
+  - link "Home Link":
+    - /url: /
+  - img "io"
+  - generic: "1"
+  - search:
+    - searchbox
+  - button "Search":
+- heading "Shopping Cart" [level=3]
+- button:
+- button [disabled]:
+- button [disabled]:
+- button:
+- alert:
+  - paragraph
+  - strong: Great News!
+  - text: All the items in your cart are in stock and ready to ship.
+- alert:
+  - paragraph
+  - img "Prop65WarningIcon"
+  - generic: "WARNING: Some products are covered by Proposition 65"
+  - button "closes notification":
+    - img "close notification"
+- button "Most recently added first Open menu":
+  - generic: Most recently added first
+  - img "Open menu"
+- listbox
+- button "Clear Basket":
+  - generic: Clear Basket
+- checkbox "Add Line Notes/Your Part Numbers"
+- text: Add Line Notes/Your Part Numbers
+- generic: 68 In Stock.
+- generic: Delivery in 4-6 business days from our UK warehouse
+- link "MEAN WELL GST120A12-R7B":
+  - /url: /mean-well/gst120a12-r7b/adaptor-ac-dc-12v-8-5a/dp/44AC5108
+  - img "MEAN WELL GST120A12-R7B"
+- link "GST120A12-R7B AC/DC Power Supply, ITE, 1 Output, 102 W, 12 V, 8.5 A":
+  - /url: /mean-well/gst120a12-r7b/adaptor-ac-dc-12v-8-5a/dp/44AC5108
+  - generic: GST120A12-R7B
+  - generic: AC/DC Power Supply, ITE, 1 Output, 102 W, 12 V, 8.5 A
+- generic: MEAN WELL
+- link "44AC5108":
+  - /url: /mean-well/gst120a12-r7b/adaptor-ac-dc-12v-8-5a/dp/44AC5108
+- link:
+  - /url: /webapp/wcs/stores/servlet/PFCMSContentRequest?requestURI=help-pricing-availability&storeId=10194&langId=-1&catalogId=15003
+- generic: $49.780
+- generic: "- Each"
+- spinbutton "Numeric input field with increment and decrement buttons": "1"
+- generic: More Pricing...
+- generic: $49.78
+- generic: Product 44AC5108 will ship from our UK warehouse. Delivery time is 2 to 4 days dependent on final destination.
+- generic: If Product 44AC5108 exceeds available US inventory, additional stock will ship from our UK warehouse with a delivery time of 2-4 days
+- img "Prop65WarningIcon"
+- generic: "WARNING: Proposition 65"
+- heading "You Might Need" [level=2]
+- heading "14 Products Found" [level=3]
+- link "FAIR-RITE 0443164151":
+  - /url: https://www.newark.com/fair-rite/0443164151/ferrite-core-split-12-7mm-250/dp/83K0482?MER=BR-MER-CART-RECO-YMN
+  - img "FAIR-RITE 0443164151"
+- link "0443164151":
+  - /url: https://www.newark.com/fair-rite/0443164151/ferrite-core-split-12-7mm-250/dp/83K0482?MER=BR-MER-CART-RECO-YMN
+  - heading "0443164151" [level=4]
+- generic: Split Core Ferrite, 12.7 mm, 25 MHz, 300 MHz, 250 ohm
+- generic: FAIR-RITE
+- generic: 7,518 In Stock
+- table:
+  - rowgroup:
+    - row "Quantity Price":
+      - columnheader "Quantity"
+      - columnheader "Price"
+    - row "1+ $5.500":
+      - cell "1+"
+      - cell "$5.500"
+    - row "10+ $3.990":
+      - cell "10+"
+      - cell "$3.990"
+    - row "25+ $3.460":
+      - cell "25+"
+      - cell "$3.460"
+- generic: "Price for:"
+- spinbutton "Numeric input field with increment and decrement buttons": "1"
+- button "Add":
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link "TDK CGA5L2C0G1H104J160AA":
+  - /url: https://www.newark.com/tdk/cga5l2c0g1h104j160aa/cap-mlcc-smd-0-1uf-50v-c0g-np0/dp/52W9845?MER=BR-MER-CART-RECO-YMN
+  - img "TDK CGA5L2C0G1H104J160AA"
+- link "CGA5L2C0G1H104J160AA":
+  - /url: https://www.newark.com/tdk/cga5l2c0g1h104j160aa/cap-mlcc-smd-0-1uf-50v-c0g-np0/dp/52W9845?MER=BR-MER-CART-RECO-YMN
+  - heading "CGA5L2C0G1H104J160AA" [level=4]
+- generic: SMD Multilayer Ceramic Capacitor, 0.1 µF, 50 V, 1206 [3216 Metric], ± 5%, C0G / NP0
+- generic: TDK
+- generic: 30,692 In Stock
+- table:
+  - rowgroup:
+    - row "Quantity Price":
+      - columnheader "Quantity"
+      - columnheader "Price"
+    - row "1+ $0.695":
+      - cell "1+"
+      - cell "$0.695"
+    - row "25+ $0.382":
+      - cell "25+"
+      - cell "$0.382"
+    - row "100+ $0.342":
+      - cell "100+"
+      - cell "$0.342"
+- generic: "Price for:"
+- spinbutton "Numeric input field with increment and decrement buttons": "1"
+- button "Add":
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link "ANALOG DEVICES MAX14662ETI+T":
+  - /url: https://www.newark.com/analog-devices/max14662eti-t/analogue-sw-8-ch-spst-no-tqfn/dp/62AK7369?MER=BR-MER-CART-RECO-YMN
+  - img "ANALOG DEVICES MAX14662ETI+T"
+- link "MAX14662ETI+T":
+  - /url: https://www.newark.com/analog-devices/max14662eti-t/analogue-sw-8-ch-spst-no-tqfn/dp/62AK7369?MER=BR-MER-CART-RECO-YMN
+  - heading "MAX14662ETI+T" [level=4]
+- generic: ANALOGUE SW, 8-CH, SPST-NO, TQFN-EP-28
+- generic: ANALOG DEVICES
+- generic: 1,727 In Stock
+- table:
+  - rowgroup:
+    - row "Quantity Price":
+      - columnheader "Quantity"
+      - columnheader "Price"
+    - row "1+ $6.920":
+      - cell "1+"
+      - cell "$6.920"
+    - row "25+ $4.930":
+      - cell "25+"
+      - cell "$4.930"
+    - row "50+ $4.710":
+      - cell "50+"
+      - cell "$4.710"
+- generic: "Price for:"
+- spinbutton "Numeric input field with increment and decrement buttons": "1"
+- button "Add":
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/panasonic/erjs14d1180u/chip-res-smd-118r-0-5-500mw/dp/66AC8269?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/panasonic/erjs14d1180u/chip-res-smd-118r-0-5-500mw/dp/66AC8269?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: ERJS14D1180U
+- generic: SMD Chip Resistor, 118 ohm, ± 0.5%, 500 mW, 1210 [3225 Metric], Thick Film, Sulfur Resistant
+- generic: PANASONIC
+- generic: Available to Order
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 5000+
+      - cell: $0.194
+- generic: "Price for:"
+- spinbutton: "5000"
+- button:
+  - generic: Add
+- generic: "Min: 5000 / Mult: 5000"
+- link:
+  - /url: https://www.newark.com/amphenol-pcd/m28840-20uf1cbs1/cir-conn-mil-dtl-28840-rcpt-cbl/dp/69AK6889?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/amphenol-pcd/m28840-20uf1cbs1/cir-conn-mil-dtl-28840-rcpt-cbl/dp/69AK6889?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: M28840/20UF1CBS1
+- generic: Circular Connector, MIL-DTL-28840, M28840/20 Series, Cable Mount Receptacle, 64 Contacts
+- generic: AMPHENOL PCD
+- generic: Available to Order
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 25+
+      - cell: $1,104.380
+    - row:
+      - cell: 100+
+      - cell: $1,039.630
+    - row:
+      - cell: 500+
+      - cell: $957.990
+- generic: "Price for:"
+- spinbutton: "25"
+- button:
+  - generic: Add
+- generic: "Min: 25 / Mult: 25"
+- link:
+  - /url: https://www.newark.com/multicomp-pro/lf-65b/ferrite-core-split-6-5mm-220-ohm/dp/97K3064?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/multicomp-pro/lf-65b/ferrite-core-split-6-5mm-220-ohm/dp/97K3064?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: LF-65B
+- generic: Split Core Ferrite, 6.5 mm, 10 MHz, 300 MHz, 220 ohm
+- generic: MULTICOMP PRO
+- generic: 74,761 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $1.600
+    - row:
+      - cell: 25+
+      - cell: $1.320
+    - row:
+      - cell: 100+
+      - cell: $1.220
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/kyocera-avx/06035a4r7kat2a/cap-mlcc-smd-4-7pf-50v-c0g-np0/dp/22K2994?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/kyocera-avx/06035a4r7kat2a/cap-mlcc-smd-4-7pf-50v-c0g-np0/dp/22K2994?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: 06035A4R7KAT2A
+- generic: SMD Multilayer Ceramic Capacitor, 4.7 pF, 50 V, 0603 [1608 Metric], ± 10%, C0G / NP0
+- generic: KYOCERA AVX
+- generic: Available to Order
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 4000+
+      - cell: $0.057
+    - row:
+      - cell: 8000+
+      - cell: $0.051
+    - row:
+      - cell: 12000+
+      - cell: $0.050
+- generic: "Price for:"
+- spinbutton: "4000"
+- button:
+  - generic: Add
+- generic: "Min: 4000 / Mult: 4000"
+- link:
+  - /url: https://www.newark.com/kemet/c1210c107m4pactu/cap-mlcc-smd-100uf-16v-x5r/dp/96Y7333?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/kemet/c1210c107m4pactu/cap-mlcc-smd-100uf-16v-x5r/dp/96Y7333?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: C1210C107M4PACTU
+- generic: SMD Multilayer Ceramic Capacitor, 100 µF, 16 V, 1210 [3225 Metric], ± 20%, X5R
+- generic: KEMET
+- generic: 1,273 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $3.240
+    - row:
+      - cell: 25+
+      - cell: $2.490
+    - row:
+      - cell: 100+
+      - cell: $1.950
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/littelfuse/0273-500h/fuse-pcb-500ma-125v-125v/dp/28F073?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/littelfuse/0273-500h/fuse-pcb-500ma-125v-125v/dp/28F073?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: 0273.500H
+- generic: Fuse, PCB Leaded, 500 mA, 125 V, MICRO 273 Series, 125 V, Very Fast Acting, Radial Leaded
+- generic: LITTELFUSE
+- generic: Available to Order
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $10.640
+    - row:
+      - cell: 25+
+      - cell: $8.150
+    - row:
+      - cell: 100+
+      - cell: $6.230
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/tdk/ckg57nx7r1e107m500jj/cap-mlcc-100uf-25v-2220/dp/71AH2995?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/tdk/ckg57nx7r1e107m500jj/cap-mlcc-100uf-25v-2220/dp/71AH2995?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: CKG57NX7R1E107M500JJ
+- generic: Multilayer Ceramic Capacitor, 100 µF, 25 V, ± 20%, X7R, 5 mm, Surface Mount
+- generic: TDK
+- generic: 2,184 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $14.960
+    - row:
+      - cell: 10+
+      - cell: $12.090
+    - row:
+      - cell: 25+
+      - cell: $11.480
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/schaffner-te-connectivity/806169-sf/rfi-power-line-filter-65a-29-4ma/dp/60K9749?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/schaffner-te-connectivity/806169-sf/rfi-power-line-filter-65a-29-4ma/dp/60K9749?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: FN3270H-65-34
+- generic: Power Line Filter, Installation, General Purpose, 520 VAC, 65 A, Three Phase, 1 Stage
+- generic: TE CONNECTIVITY - SCHAFFNER
+- generic: 31 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $433.680
+    - row:
+      - cell: 5+
+      - cell: $429.440
+    - row:
+      - cell: 10+
+      - cell: $425.200
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/vishay/15a31b10/turns-counting-dial-10-6-35mm/dp/20M1642?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/vishay/15a31b10/turns-counting-dial-10-6-35mm/dp/20M1642?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: 15A31B10
+- generic: Turns Counting Dial, 10 Turns, 6.35 mm, Satin Body w/ Black Dial
+- generic: VISHAY
+- generic: 142 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $87.570
+    - row:
+      - cell: 5+
+      - cell: $76.280
+    - row:
+      - cell: 10+
+      - cell: $64.980
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/fair-rite/0443167251/ferrite-core-split-9-85mm-225ohm/dp/72K6749?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/fair-rite/0443167251/ferrite-core-split-9-85mm-225ohm/dp/72K6749?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: "0443167251"
+- generic: Split Core Ferrite, 9.85 mm, 25 MHz, 300 MHz, 225 ohm
+- generic: FAIR-RITE
+- generic: 39,534 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $3.490
+    - row:
+      - cell: 10+
+      - cell: $2.510
+    - row:
+      - cell: 25+
+      - cell: $2.180
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- link:
+  - /url: https://www.newark.com/littelfuse/v511ba60/metal-oxide-varistor-mov/dp/25R6236?MER=BR-MER-CART-RECO-YMN
+- link:
+  - /url: https://www.newark.com/littelfuse/v511ba60/metal-oxide-varistor-mov/dp/25R6236?MER=BR-MER-CART-RECO-YMN
+  - heading [level=4]: V511BA60
+- generic: TVS Varistor, MOV, 510 V, 675 V, BA Series, 1.3 kV, Disc 60mm, Metal Oxide Varistor (MOV)
+- generic: LITTELFUSE
+- generic: 70 In Stock
+- table:
+  - rowgroup:
+    - row:
+      - columnheader: Quantity
+      - columnheader: Price
+    - row:
+      - cell: 1+
+      - cell: $153.810
+    - row:
+      - cell: 5+
+      - cell: $151.480
+    - row:
+      - cell: 10+
+      - cell: $149.150
+- generic: "Price for:"
+- spinbutton: "1"
+- button:
+  - generic: Add
+- generic: "Min: 1 / Mult: 1"
+- list:
+  - button "• 1"
+  - button "• 2"
+  - button "• 3"
+  - button "• 4"
+  - button "• 5"
+- generic: Order Summary
+- button:
+- paragraph: Sub Total
+- generic: $49.78
+- paragraph: Shipping
+- generic: $9.99
+- generic: Total
+- generic: $59.77
+- alert:
+  - paragraph
+  - generic: Spend $100.22 more for FREE Standard Delivery
+- alert:
+  - paragraph
+  - generic: Price shown includes applicable duties and tariffs
+- button "Add voucher code":
+  - text: Add voucher code
+- button "Checkout Now":
+  - generic: Checkout Now
+- paragraph:
+  - text: FREE SHIPPING on orders of
+  - generic: $150
+  - text: or more. Applies to continental US only. Taxes calculated in Checkout.
+- paragraph: Taxes calculated in Checkout. International shipments are subject to additional charges.
+- generic: Tax Exempt can be applied within the checkout at Order Review step.
+- button "Help and Feedback":
+- contentinfo:
+  - list:
+    - button "Customer Service":
+      - generic: Customer Service
+    - button "Quick Links":
+      - generic: Quick Links
+    - button "Our Company":
+      - generic: Our Company
+- contentinfo:
+  - list:
+    - button "Social Media +":
+      - generic: Social Media +
+- contentinfo:
+  - img "Norton Secured"
+  - img "BSI 9001"
+- contentinfo:
+  - img "AMEX"
+  - img "Mastercard"
+  - img "Visa"
+  - img "Trade Account"
+- contentinfo:
+  - link "Terms of Use / Privacy Policy":
+    - /url: /terms-of-access
+  - link "Terms of Use for API":
+    - /url: /terms-of-use-for-api
+  - link "Legal and Copyright Notices":
+    - /url: /legal-and-copyright
+  - link "Terms & Conditions":
+    - /url: /terms-and-conditions
+  - link "Privacy Statement":
+    - /url: /terms-of-access
+  - link "Sitemap":
+    - /url: /sitemap
+  - button "Cookie Settings"
+- contentinfo:
+  - link "en español":
+    - /url: /es/cart
+- contentinfo:
+  - link "An Avnet Company":
+    - /url: https://www.avnet.com/
+  - text: © 2026 Premier Farnell Limited. All Rights Reserved.
+- status
+- status

@@ -102,6 +102,7 @@ with (Q/'digikey_import.csv').open('w',newline='') as f:
     w.writerow(['237-AL-30-30-A-EL',1,'H01'])
 
 notes = [
+ 'A further exact-part deal check found no meaningful additional confirmed delivered saving. Newark adds a supplier for only $0.36 supply-only savings; the TME combined basket remains unquoted because of website security verification. Current VE1 quantities and prices are retained. See the linked deal comparison for source prices and quote limitations.',
  'Same motor, drivetrain, spring, hinge, power supply, driver, fuse and end switches. Hold-to-run logic and electrical braking are unchanged. No CAD or SendCutSend file changes are needed for these wire/package/vendor substitutions.',
  'Wire is ordered by spool quantity: ONE 50 ft black 16 AWG spool, ONE 100 ft black 22 AWG spool and ONE 25 ft white 22 AWG spool. Do not order 50/100/25 spools. Label the separately cut conductors at both ends.',
  'Retain the existing flexible conduit and M16 fittings. Six replacement conductors occupy approximately 20.1% nominal conduit area; the jackets are rated 220 F / 104.4 C. This does not raise the motor or complete assembly temperature limit.',
@@ -127,7 +128,7 @@ md += ['','[Buying CSV](purchase_ledger.csv) · [DigiKey import](digikey_import.
 page=['<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Current transom buying list — VE1</title><style>body{font:16px/1.5 system-ui;background:#f5f4ee;color:#263c43;margin:0}main{max-width:1100px;margin:auto;padding:25px}section{background:#fff;padding:18px;margin:20px 0;border:1px solid #ccd5d0;border-radius:6px}table{border-collapse:collapse;width:100%}td,th{padding:9px;text-align:left;border-bottom:1px solid #ddd}a{color:#167383}small,details{font-size:13px}.scroll{overflow:auto}.note{border-left:4px solid #627c68;padding:12px;background:#e9eee5}@media(max-width:650px){table{min-width:600px}}</style><main>',
       '<h1>Transom opener / current buying list</h1><p><strong>$428.13 parts · $521.77 with known shipping and estimated tariffs</strong><br>Additional: tax, McMaster shipping, fabrication and printing.<br>Procurement VE1 · 24 October 2026 · ZIP 94131</p>',
       '<p class="note">$102.34 lower than the previous comparable subtotal, before any change in McMaster freight. Same motor, controls and mechanical design. No orders placed.</p>',
-      '<p><a href="comparison.html">Current model</a> · <a href="current_purchase_ledger.csv">Buying CSV</a> · <a href="current_digikey_import.csv">DigiKey import</a> · <a href="manual_wiring.html">Wiring</a> · <a href="sendcutsend_rev_t8.zip">SendCutSend ZIP</a> · <a href="#savings">Savings / fit audit</a></p>',
+      '<p><a href="comparison.html">Current model</a> · <a href="current_purchase_ledger.csv">Buying CSV</a> · <a href="current_digikey_import.csv">DigiKey import</a> · <a href="manual_wiring.html">Wiring</a> · <a href="sendcutsend_rev_t8.zip">SendCutSend ZIP</a> · <a href="#savings">Savings / fit audit</a> · <a href="deal_check.html">Further deal comparison</a></p>',
       '<section id="savings"><h2>Where the $102.34 reduction comes from</h2><table><tr><th>Change</th><th>Reduction</th></tr><tr><td>Same gauges and lengths of wire, from McMaster</td><td>$61.75</td></tr><tr><td>Short heat-shrink refill packs and combined shipping</td><td>$38.49</td></tr><tr><td>Same driver, direct from Pololu</td><td>$3.50</td></tr><tr><td>Increase in quoted tariff</td><td>−$1.40</td></tr></table><p>Same motor, circuit and metal/printed parts. New wire nominal diameters fit the existing conduit at20.1% area fill; wire rating104.4°C. Existing hot-operation limits and physical commissioning remain. McMaster freight is unconfirmed and could change with the added spools; this reduction excludes that difference.</p></section>']
 for b in baskets:
     freight='Freight unconfirmed at your request.' if b['shipping_usd'] is None else f'Quoted freight ${b["shipping_usd"]:.2f}.'
@@ -137,6 +138,13 @@ for b in baskets:
     page += ['</table></div></section>']
 page += ['<h2>Ordering notes</h2>']+['<p>'+html.escape(n)+'</p>' for n in notes]+['</main></html>']
 (MODEL/'output/parts_list.html').write_text('\n'.join(page)+'\n')
+deal_readme=Q/'deal-check/README.md'
+if deal_readme.exists():
+    # Preserve readable sourcing evidence beside the buying page without new dependencies.
+    import re
+    text=html.escape(deal_readme.read_text())
+    text=re.sub(r'\[([^\]]+)\]\((https://[^)]+)\)',r'<a href="\2">\1</a>',text)
+    (MODEL/'output/deal_check.html').write_text('<!doctype html><meta charset="utf-8"><title>Exact-part deal comparison</title><style>body{font:16px/1.6 system-ui;max-width:1100px;margin:40px auto;padding:20px;color:#203943;background:#f7f6f1}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}a{color:#176780}</style><p><a href="parts_list.html">Back to current buying list</a></p><pre>'+text+'</pre>')
 for name in ['purchase_ledger.csv','digikey_import.csv']:shutil.copyfile(Q/name,MODEL/'output'/('current_'+name))
 (ROOT/'PARTS_TO_BUY.md').write_text('# Current transom buying list\n\n[Current VE1 list](procurement/2026-10-24/BUYING_LIST.md): **$428.13 stock parts; $521.77 including quoted shipping and estimated tariffs**, before tax, McMaster shipping, custom metal and printing. $102.34 lower than the prior comparable subtotal, before unknown McMaster freight differences.\n\n[Shopping page](revisions/rev-t8-compact-drive/output/parts_list.html) · [Savings and substitution audit](procurement/2026-10-24/value-engineering/README.md) · [Manual wiring](controls/manual-m2/README.md).\n\nSame T8.1 native CAD and manufacturing files. Wire gauges/total lengths, motor, driver and circuit remain unchanged. Supplier preflight and physical commissioning remain required. No orders placed.\n')
 assert subtotal==428.13
