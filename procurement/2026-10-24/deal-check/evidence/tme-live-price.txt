@@ -1,0 +1,712 @@
+- navigation "Quick access":
+  - list:
+    - link "Skip to content":
+      - /url: /us/en-us/details/gst120a12-r7b/desktop-power-supplies/mean-well/#main-content-heading
+    - link "Go to the footer":
+      - /url: /us/en-us/details/gst120a12-r7b/desktop-power-supplies/mean-well/#footer-section
+- iframe
+- banner:
+  - button "User panel":
+  - link "Main page":
+    - /url: /us/en-us/
+  - textbox "Enter the search phrase"
+  - button "Search":
+  - generic "Cart":
+    - button "Cart":
+  - button "Open menu":
+- paragraph: We would like to inform that on October 25, 2026 at 02:00 AM - 03:00 AM (CET) some problems with access to the website and online orders may occur. We apologize for any inconvenience.
+- paragraph:
+  - text: "We've added a new feature that allows you to schedule a meeting with a consultant. You can find it at the following link:"
+  - link "Book an online meeting":
+    - /url: https://outlook.office.com/book/TMEBookings@tme.pl/?ismsaljsauthenabled
+  - text: .
+- paragraph: No surprise tariffs – what You see is what You pay
+- link "Here you will find out more":
+  - /url: /us/en-us/information-bar/64694/tariffs-and-duties-are-already-included-in-all-displayed-prices
+- navigation "Breadcrumb":
+  - list:
+    - link "Main page":
+      - /url: /us/en-us/
+    - link "Catalogue":
+      - /url: /us/en-us/katalog/
+    - link "Power Sources":
+      - /url: /us/en-us/katalog/power-sources_67/
+    - link "Power Supplies":
+      - /url: /us/en-us/katalog/power-supplies_112530/
+    - link "Desktop Power Supplies":
+      - /url: /us/en-us/katalog/desktop-power-supplies_113629/
+    - listitem: GST120A12-R7B
+- heading "GST120A12-R7B" [level=1]
+- 'heading "Power supply: switching; 12VDC; 8.5A; Out: KYCON KPPX-4P; 102W" [level=2]'
+- button "Additional information to the product description" [expanded]:
+- paragraph: Manufacturer, product symbols
+- paragraph: "Manufacturer: MEAN WELL"
+- generic: "Manufacturer part number:"
+- generic: GST120A12-R7B
+- button "Copy the symbol":
+- generic: "TME Symbol:"
+- generic: GST120A12-R7B
+- button "Copy the symbol":
+- button "Additional information to product details" [expanded]:
+- generic: DETAILS
+- button "Add to Favourites":
+- button "Set an availability notification":
+- button "Add to compare":
+- button "See all documents":
+- button "Share":
+- button "Open a photo preview for this product":
+  - 'img "MEAN WELL GST120A12-R7B - Power supply: switching"'
+- button "Open a photo preview for this product" [disabled]:
+  - 'img "thumbnail 01 MEAN WELL GST120A12-R7B - Power supply: switching"'
+- generic: The pictures of products are only demonstrative
+- button "The pictures of products are only demonstrative - Find out more":
+- link "Documentation EN":
+  - /url: /Document/faae2f34ddd43f20ff8ac3b25fe4476b/GST120A.PDF
+- link "Manual EN":
+  - /url: /Document/05b60fc1d4934add494b01f857aa7e97/INB-MN-ADAPTOR-EN.pdf
+- link "Manual BG":
+  - /url: /Document/e4c0e29eba09199426864a33b94ca205/INB-MN-ADAPTOR-BG.pdf
+- link "Manual CS":
+  - /url: /Document/0cb90dfba42bfd791c292930389f70ab/INB-MN-ADAPTOR-CS.pdf
+- link "Product family":
+  - /url: https://www.tme.com/html/EN/power-supply-switching-desktop-mains-constant-voltage-mean-well/ramka_16908_EN_pelny.html
+- button "See all documents (24)"
+- generic: The documentation is not updated automatically
+- button "The documentation is not updated automatically - Find out more":
+- button "Additional information for the ordering section" [expanded]:
+- generic: Adding to the order
+- generic: 1445 in TME stock
+- generic: 1 445
+- generic: in TME stock
+- button "Check availability"
+- generic: "No. of pieces (Multiplicity: 1)"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- generic: "Total: 61.46 USD"
+- button "Add to cart":
+  - text: ✓
+  - generic: Add to cart
+- generic: Prices quoted include customs duties and tariffs
+- generic: Quantity [pcs]
+- generic: Net price [USD/pcs]
+- generic: Net value [USD]
+- button "Quantity from 1 to 4, regular price 61.46":
+  - generic: 1+
+  - generic: "61.46"
+  - generic: "61.46"
+- button "Quantity from 5 to 9, regular price 58.44":
+  - generic: 5+
+  - generic: "58.44"
+  - generic: "292.20"
+- button "Quantity from 10 to 19, regular price 55.96":
+  - generic: 10+
+  - generic: "55.96"
+  - generic: "559.60"
+- 'button "Quantity: 20 and more, regular price 54.31"':
+  - generic: 20+
+  - generic: "54.31"
+  - generic: 1 086.20
+- button "Ask for price for larger quantity"
+- button "See price details":
+  - generic: See price details
+- generic: "Packaging method by the manufacturer:"
+- generic: Cardboard = 20 pcs
+- button "Way and cost of delivery"
+- button "Payments"
+- button "Additional information to the product specification" [expanded]:
+- heading "Specification" [level=2]
+- table:
+  - rowgroup:
+    - row "Manufacturer MEAN WELL Manufacturer":
+      - cell "Manufacturer":
+        - generic: Manufacturer
+      - cell "MEAN WELL":
+        - link "MEAN WELL":
+          - /url: /us/en-us/katalog/p,mean-well_339/
+      - cell "Manufacturer":
+        - checkbox "Manufacturer"
+        - generic "Manufacturer":
+    - row "Type of power supply switching Type of power supply":
+      - cell "Type of power supply":
+        - generic: Type of power supply
+      - cell "switching":
+        - link "switching":
+          - /url: /us/en-us/katalog/desktop-power-supplies_113629/params/b622_type-of-power-supply/p1449829_switching/
+      - cell "Type of power supply":
+        - checkbox "Type of power supply" [checked]
+        - generic "Type of power supply":
+    - row "Output voltage 12V DC Output voltage":
+      - cell "Output voltage":
+        - generic: Output voltage
+      - cell "12V DC":
+        - link "12V DC":
+          - /url: /us/en-us/katalog/desktop-power-supplies_113629/params/b364_output-voltage/p1450066_12v-dc/
+      - cell "Output voltage":
+        - checkbox "Output voltage"
+        - generic "Output voltage":
+    - row "Maximum output current 8.5A Maximum output current":
+      - cell "Maximum output current":
+        - generic: Maximum output current
+      - cell "8.5A":
+        - generic: 8.5A
+      - cell "Maximum output current":
+        - checkbox "Maximum output current"
+        - generic "Maximum output current":
+    - row "Kind of output connector KYCON KPPX-4P Kind of output connector":
+      - cell "Kind of output connector":
+        - generic: Kind of output connector
+      - cell "KYCON KPPX-4P":
+        - link "KYCON KPPX-4P":
+          - /url: /us/en-us/katalog/desktop-power-supplies_113629/params/b637_kind-of-output-connector/p1874631_kycon-kppx-4p/
+      - cell "Kind of output connector":
+        - checkbox "Kind of output connector"
+        - generic "Kind of output connector":
+    - row "Power 102W Power":
+      - cell "Power":
+        - generic: Power
+      - cell "102W":
+        - generic: 102W
+      - cell "Power":
+        - checkbox "Power"
+        - generic "Power":
+    - row "Kind of power supply desktop, mains Kind of power supply":
+      - cell "Kind of power supply":
+        - generic: Kind of power supply
+      - cell "desktop, mains":
+        - generic: desktop, mains
+      - cell "Kind of power supply":
+        - checkbox "Kind of power supply"
+        - generic "Kind of power supply":
+    - row "Kit contents without power cable Kit contents":
+      - cell "Kit contents":
+        - generic: Kit contents
+      - cell "without power cable":
+        - generic: without power cable
+      - cell "Kit contents":
+        - checkbox "Kit contents"
+        - generic "Kit contents":
+    - row "Length of output cable 1m Length of output cable":
+      - cell "Length of output cable":
+        - generic: Length of output cable
+      - cell "1m":
+        - generic: 1m
+      - cell "Length of output cable":
+        - checkbox "Length of output cable"
+        - generic "Length of output cable":
+    - row "Body dimensions 167x67x35mm Body dimensions":
+      - cell "Body dimensions":
+        - generic: Body dimensions
+      - cell "167x67x35mm":
+        - generic: 167x67x35mm
+      - cell "Body dimensions":
+        - checkbox "Body dimensions"
+        - generic "Body dimensions":
+    - row "Operating temperature -30...70°C Operating temperature":
+      - cell "Operating temperature":
+        - generic: Operating temperature
+      - cell "-30...70°C":
+        - generic: "-30...70°C"
+      - cell "Operating temperature":
+        - checkbox "Operating temperature"
+        - generic "Operating temperature":
+    - row "Protection specification.additionalParameterDescription anti-overload OPP, anti-overvoltage OVP, overheating OTP, short circuit protection SCP Protection":
+      - cell "Protection specification.additionalParameterDescription":
+        - generic: Protection
+        - button "specification.additionalParameterDescription":
+      - cell "anti-overload OPP, anti-overvoltage OVP, overheating OTP, short circuit protection SCP":
+        - generic: anti-overload OPP, anti-overvoltage OVP, overheating OTP, short circuit protection SCP
+      - cell "Protection":
+        - checkbox "Protection"
+        - generic "Protection":
+    - row "Conform to the norm Energy efficiency Level VI Conform to the norm":
+      - cell "Conform to the norm":
+        - generic: Conform to the norm
+      - cell "Energy efficiency Level VI":
+        - generic: Energy efficiency Level VI
+      - cell "Conform to the norm":
+        - checkbox "Conform to the norm"
+        - generic "Conform to the norm":
+    - row "Connector variant straight Connector variant":
+      - cell "Connector variant":
+        - generic: Connector variant
+      - cell "straight":
+        - generic: straight
+      - cell "Connector variant":
+        - checkbox "Connector variant"
+        - generic "Connector variant":
+    - row "Kind of input connector IEC C14 Kind of input connector":
+      - cell "Kind of input connector":
+        - generic: Kind of input connector
+      - cell "IEC C14":
+        - generic: IEC C14
+      - cell "Kind of input connector":
+        - checkbox "Kind of input connector"
+        - generic "Kind of input connector":
+    - row "Efficiency 88.5% Efficiency":
+      - cell "Efficiency":
+        - generic: Efficiency
+      - cell "88.5%":
+        - link "88.5%":
+          - /url: /us/en-us/katalog/desktop-power-supplies_113629/params/b632_efficiency/p1819816_88-5/
+      - cell "Efficiency":
+        - checkbox "Efficiency"
+        - generic "Efficiency":
+    - row "Operating modes constant voltage Operating modes":
+      - cell "Operating modes":
+        - generic: Operating modes
+      - cell "constant voltage":
+        - generic: constant voltage
+      - cell "Operating modes":
+        - checkbox "Operating modes"
+        - generic "Operating modes":
+- button "Show similar products (13 221)":
+  - generic: Show similar products (13 221)
+- generic: Supply voltage
+- list:
+  - listitem: 85...264V AC
+  - listitem: 120...370V DC
+- generic: Gross weight
+- generic: 622.8 g
+- generic: Certificates
+- link "RoHS":
+  - /url: /us/en-us/information/about-company/6637/rohs/
+- generic: EAN code
+- text: "4711287429250"
+- button "Copy the text":
+- heading "Transfer Multisort Elektronik Sp. z o.o. is an importer of products of this brand" [level=3]
+- generic: Warning
+- text: This product may expose you to chemicals known by the state of California to cause cancer or reproductive harm, for more information go to
+- link "www.P65Warnings.ca.gov":
+  - /url: https://www.P65Warnings.ca.gov/
+- text: "See other products in this category:"
+- link "Desktop Power Supplies MEAN WELL":
+  - /url: https://www.tme.com/us/en-us/katalog/desktop-power-supplies_113629/p,mean-well_339/
+- text: ","
+- link "switching MEAN WELL":
+  - /url: https://www.tme.com/us/en-us/katalog/power-supplies_112530/p,mean-well_339/params/b622_type-of-power-supply/p1449829_switching/
+- text: "*"
+- text: All prices are net prices (excluding Sales tax) and do not include shipping costs, which will be added to your order. Shipping cost is available under
+- link "\"How to Buy\"":
+  - /url: /us/en-us/how-to-buy/7428/method-and-cost-of-transportation/
+- text: . Details of special offers are available in
+- link "\"Promotion Terms and Conditions\"":
+  - /url: /us/en-us/landing/16789/regulation-general-promotion/
+- text: .
+- button "Ask about product":
+  - generic: Ask about product
+- button "Report error":
+  - generic: Report error
+- button "Print the page":
+  - generic: Print the page
+- button "Products related to GST120A12-R7B":
+  - generic: Products related to GST120A12-R7B
+- heading "Others also bought" [level=2]
+- button "Scroll left" [disabled]:
+- button "Scroll right":
+- link "GST60A12-P1J":
+  - /url: /us/en-us/details/gst60a12-p1j/desktop-power-supplies/mean-well/
+  - paragraph: GST60A12-P1J
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST60A12-P1J - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 12VDC; 5A; Out: 5,5/2,1; 60W; 90÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "GST160A12-R7B":
+  - /url: /us/en-us/details/gst160a12-r7b/desktop-power-supplies/mean-well/
+  - paragraph: GST160A12-R7B
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST160A12-R7B - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 12VDC; 11.5A; Out: KYCON KPPX-4P; 138W"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "MF30101V1-G99-A":
+  - /url: /us/en-us/details/mf30101v1-g99-a/dc12v-fans/sunon/mf30101v1-1000u-g99/
+  - paragraph: MF30101V1-G99-A
+  - paragraph: SUNON
+  - 'img "SUNON MF30101V1-1000U-G99 - Fan: DC"'
+  - paragraph: "Fan: DC; 30x30x10mm; axial; 12VDC; 9.3m3/h; 23dBA; Vapo; Out: F type"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "FCI-65240-006":
+  - /url: /us/en-us/details/fci-65240-006/raster-signal-connectors-2-54mm/amphenol-communications-solutions/65240-006lf/
+  - paragraph: FCI-65240-006
+  - paragraph: AMPHENOL COMMUNICATIONS SOLUTIONS
+  - 'img "AMPHENOL COMMUNICATIONS SOLUTIONS 65240-006LF - Connector: wire-board"'
+  - paragraph: "Connector: wire-board; plug; female; data; Dubox®; PIN: 6; 2.54mm"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "MX-5557-04R":
+  - /url: /us/en-us/details/mx-5557-04r/raster-signal-connectors-4-20mm/molex/39-01-2040/
+  - paragraph: MX-5557-04R
+  - paragraph: MOLEX
+  - 'img "MOLEX 39-01-2040 - Connector: wire-wire/PCB"'
+  - paragraph: "Connector: wire-wire/PCB; plug; female; data; Mini-Fit Jr; 600V"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "FCI-65240-003":
+  - /url: /us/en-us/details/fci-65240-003/raster-signal-connectors-2-54mm/amphenol-communications-solutions/65240-003lf/
+  - paragraph: FCI-65240-003
+  - paragraph: AMPHENOL COMMUNICATIONS SOLUTIONS
+  - 'img "AMPHENOL COMMUNICATIONS SOLUTIONS 65240-003LF - Connector: wire-board"'
+  - paragraph: "Connector: wire-board; plug; female; data; Dubox®; PIN: 3; 2.54mm"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "0031.7701.11":
+  - /url: /us/en-us/details/0031.7701.11/pcb-fuseholders/schurter/
+  - paragraph: 0031.7701.11
+  - paragraph: SCHURTER
+  - img "SCHURTER 0031.7701.11 - Fuse holder"
+  - img "SCHURTER logo"
+  - paragraph: Fuse holder; miniature fuses,SMD fuses; OMF 125,OMF 63,OMT 125
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "DR316/3.2X2":
+  - /url: /us/en-us/details/dr316_3.2x2/metal-spacers/dremec/316-3-2x02/
+  - paragraph: DR316/3.2X2
+  - paragraph: DREMEC
+  - img "DREMEC 316/3.2X02 - Spacer sleeve"
+  - img "DREMEC logo"
+  - paragraph: "Spacer sleeve; 2mm; cylindrical; brass; nickel; Out.diam: 6mm"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "10"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "VCT.32B-M6":
+  - /url: /us/en-us/details/vct.32b-m6/knobs/elesa-ganter/vct-32-b-m6/
+  - paragraph: VCT.32B-M6
+  - paragraph: ELESA+GANTER
+  - img "ELESA+GANTER VCT.32 B-M6 - Knob"
+  - img "ELESA+GANTER logo"
+  - paragraph: "Knob; Ø: 32mm; Int.thread: M6; 12mm; H: 23mm; technopolymer PP; brass"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- heading "Find out more" [level=3]
+- button "Scroll left" [disabled]:
+- button "Scroll right":
+- link "Go to the article Jan Czochralski – from silicon to smartphone":
+  - /url: /us/en-us/news/library-articles/inventors/page/83618/jan-czochralski-from-silicon-to-smartphone/
+  - img "Jan Czochralski – from silicon to smartphone"
+  - heading "Jan Czochralski – from silicon to smartphone" [level=3]
+  - paragraph: 10/23/2026
+  - paragraph: Invention penned (and discovered) with a pen.
+- link "Go to the article Microchip Technology at TME – analog circuits":
+  - /url: /us/en-us/news/library-articles/page/83732/microchip-technology-at-tme-analog-circuits/
+  - img "Microchip Technology at TME – analog circuits"
+  - heading "Microchip Technology at TME – analog circuits" [level=3]
+  - paragraph: 10/22/2026
+  - paragraph: Amplifiers, converters, controllers, and more.
+- link "Go to the article Axiomet meters and recorders":
+  - /url: /us/en-us/news/about-product/page/83694/axiomet-meters-and-recorders/
+  - img "Axiomet meters and recorders"
+  - heading "Axiomet meters and recorders" [level=3]
+  - paragraph: 10/20/2026
+  - paragraph: Wide selection of devices for hobbyists and specialists.
+- link "Go to the article Intelligent and multidimensional flowmeter Endress+Hauser":
+  - /url: /us/en-us/news/about-product/page/83616/intelligent-and-multidimensional-flowmeter-endress-hauser/
+  - paragraph: NEWS
+  - img "Intelligent and multidimensional flowmeter Endress+Hauser"
+  - heading "Intelligent and multidimensional flowmeter Endress+Hauser" [level=3]
+  - paragraph: 10/20/2026
+  - paragraph: We present a plug-and-play component for municipal installations.
+- link "Go to the article LED strips by Wisva Optoelectronics":
+  - /url: /us/en-us/news/about-product/page/83576/led-strips-by-wisva-optoelectronics/
+  - paragraph: PRODUCT OF THE WEEK
+  - img "LED strips by Wisva Optoelectronics"
+  - heading "LED strips by Wisva Optoelectronics" [level=3]
+  - paragraph: 10/19/2026
+  - paragraph: Available in IP65 versions, coated with a silicone layer.
+- link "Go to the article 8-bit microcontrollers by Microchip Technology":
+  - /url: /us/en-us/news/library-articles/page/83510/8-bit-microcontrollers-by-microchip-technology/
+  - img "8-bit microcontrollers by Microchip Technology"
+  - heading "8-bit microcontrollers by Microchip Technology" [level=3]
+  - paragraph: 10/16/2026
+  - paragraph: What functionality distinguishes the classic microcontrollers from the manufacturer?
+- link "Go to the article LED strips for interiors - how to choose power supply, brightness, and light color for the installation location?":
+  - /url: /us/en-us/news/library-articles/page/83494/led-strips-for-interiors-how-to-choose-power-supply-brightness-and-light-color-for-the-installation-location/
+  - img "LED strips for interiors - how to choose power supply, brightness, and light color for the installation location?"
+  - heading "LED strips for interiors - how to choose power supply, brightness, and light color for the installation location?" [level=3]
+  - paragraph: 10/15/2026
+  - paragraph: Practical guide to parameters and applications.
+- link "Go to the article Eyes that always follow – get ready for Halloween with Arduino GIGA R1 WiFi":
+  - /url: /us/en-us/news/library-articles/diy/page/83444/eyes-that-always-follow-get-ready-for-halloween-with-arduino-giga-r1-wifi/
+  - img "Eyes that always follow – get ready for Halloween with Arduino GIGA R1 WiFi"
+  - heading "Eyes that always follow – get ready for Halloween with Arduino GIGA R1 WiFi" [level=3]
+  - paragraph: 10/14/2026
+  - paragraph: Learn how to set up following eyes on Arduino GIGA Display Shield in time for Halloween.
+- link "Go to the article Kradex enclosures and accessories – solutions for electronics and automation":
+  - /url: /us/en-us/news/about-product/page/83396/kradex-enclosures-and-accessories-solutions-for-electronics-and-automation/
+  - img "Kradex enclosures and accessories – solutions for electronics and automation"
+  - heading "Kradex enclosures and accessories – solutions for electronics and automation" [level=3]
+  - paragraph: 10/14/2026
+  - paragraph: Wide selection and high availability.
+- link "Go to the article How does a diode work? Why does it mainly conduct current in one direction?":
+  - /url: /us/en-us/news/library-articles/page/83486/how-does-a-diode-work-why-does-it-mainly-conduct-current-in-one-direction/
+  - img "How does a diode work? Why does it mainly conduct current in one direction?"
+  - heading "How does a diode work? Why does it mainly conduct current in one direction?" [level=3]
+  - paragraph: 10/13/2026
+  - paragraph: Construction, operating principle, and applications of diodes.
+- link "Go to the article New range of BLOCK encapsulated transformers":
+  - /url: /us/en-us/news/about-product/page/83482/new-range-of-block-encapsulated-transformers/
+  - paragraph: NEWS
+  - img "New range of BLOCK encapsulated transformers"
+  - heading "New range of BLOCK encapsulated transformers" [level=3]
+  - paragraph: 10/13/2026
+  - paragraph: Wide selection of formats and parameters.
+- link "Go to the article Overview of Display Elektronik's Offer":
+  - /url: /us/en-us/news/about-product/page/81380/overview-of-display-elektroniks-offer/
+  - img "Overview of Display Elektronik's Offer"
+  - heading "Overview of Display Elektronik's Offer" [level=3]
+  - paragraph: 10/13/2026
+  - paragraph: We present diverse technologies and versions of displays.
+- link "Go to the article Control cables ÖLFLEX® CLASSIC 130 H":
+  - /url: /us/en-us/news/about-product/page/83458/control-cables-olflex-r-classic-130-h/
+  - paragraph: PRODUCT OF THE WEEK
+  - img "Control cables ÖLFLEX® CLASSIC 130 H"
+  - heading "Control cables ÖLFLEX® CLASSIC 130 H" [level=3]
+  - paragraph: 10/12/2026
+  - paragraph: High safety while maintaining high parameters.
+- link "Go to the article Portable Halloween Arcade with the Arduino GIGA R1 WiFi and the GIGA Display Shield":
+  - /url: /us/en-us/news/library-articles/diy/page/81394/portable-halloween-arcade-with-the-arduino-giga-r1-wifi-and-the-giga-display-shield/
+  - img "Portable Halloween Arcade with the Arduino GIGA R1 WiFi and the GIGA Display Shield"
+  - heading "Portable Halloween Arcade with the Arduino GIGA R1 WiFi and the GIGA Display Shield" [level=3]
+  - paragraph: 10/12/2026
+  - paragraph: This Halloween build your own spooky Arcade with Arduino.
+- heading "Other products from category Desktop Power Supplies" [level=2]
+- button "Scroll left" [disabled]:
+- button "Scroll right":
+- link "GST90A24-P1M":
+  - /url: /us/en-us/details/gst90a24-p1m/desktop-power-supplies/mean-well/
+  - paragraph: GST90A24-P1M
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST90A24-P1M - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 24VDC; 3.75A; Out: 5,5/2,5; 90W; 90÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "GST90A12-P1M":
+  - /url: /us/en-us/details/gst90a12-p1m/desktop-power-supplies/mean-well/
+  - paragraph: GST90A12-P1M
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST90A12-P1M - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 12VDC; 6.67A; Out: 5,5/2,5; 80W; 90÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "GST60A24-P1J":
+  - /url: /us/en-us/details/gst60a24-p1j/desktop-power-supplies/mean-well/
+  - paragraph: GST60A24-P1J
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST60A24-P1J - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 24VDC; 2.5A; Out: 5,5/2,1; 60W; 90÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "GST60A12-P1J":
+  - /url: /us/en-us/details/gst60a12-p1j/desktop-power-supplies/mean-well/
+  - paragraph: GST60A12-P1J
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST60A12-P1J - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 12VDC; 5A; Out: 5,5/2,1; 60W; 90÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "GST160A24-R7B":
+  - /url: /us/en-us/details/gst160a24-r7b/desktop-power-supplies/mean-well/
+  - paragraph: GST160A24-R7B
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST160A24-R7B - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 24VDC; 6.67A; Out: KYCON KPPX-4P; 160W"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "GST120A24-P1M":
+  - /url: /us/en-us/details/gst120a24-p1m/desktop-power-supplies/mean-well/
+  - paragraph: GST120A24-P1M
+  - paragraph: MEAN WELL
+  - 'img "MEAN WELL GST120A24-P1M - Power supply: switching"'
+  - img "MEAN WELL logo"
+  - paragraph: "Power supply: switching; 24VDC; 5A; Out: 5,5/2,5; 120W; 85÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Add to cart" [disabled]:
+  - text: ✓
+- link "CLD-6012-T2-E":
+  - /url: /us/en-us/details/cld-6012-t2-e/desktop-power-supplies/cellevia-power/
+  - paragraph: CLD-6012-T2-E
+  - paragraph: CELLEVIA POWER
+  - 'img "CELLEVIA POWER CLD-6012-T2-E - Power supply: switching"'
+  - img "CELLEVIA POWER logo"
+  - paragraph: "Power supply: switching; 12VDC; 5A; Out: 5,5/2,1; 60W; 90÷264VAC"
+- button "Decrease the value" [disabled]:
+- spinbutton "Enter a value": "1"
+- button "Increase the value":
+- status
+- button "Order from our International website" [disabled]:
+- generic: This product can be purchased only from our international offer.
+- generic: Sign up for the TME newsletter
+- link "Newsletter Terms & Conditions":
+  - /url: /us/en-us/newsletter/regulations/
+- button "Unsubscribe from the newsletter": Unsubscribe
+- textbox "Your e-mail address"
+- button "Subscribe"
+- contentinfo:
+  - paragraph: JOIN US
+  - link "Facebook logo":
+    - /url: https://www.facebook.com/TME.eu/
+    - img "Facebook logo"
+  - link "LinkedIn logo":
+    - /url: https://www.linkedin.com/company/1350565/
+    - img "LinkedIn logo"
+  - link "Instagram logo":
+    - /url: https://www.instagram.com/tme.eu/
+    - img "Instagram logo"
+  - link "Youtube logo":
+    - /url: https://www.youtube.com/user/TMElectroniComponent
+    - img "Youtube logo"
+  - link "TikTok logo":
+    - /url: https://www.tiktok.com/@tme.eu
+    - img "TikTok logo"
+  - text: About us
+  - list:
+    - link "Meet us":
+      - /url: /us/en-us/about-us/meet-us/
+    - link "TME Group":
+      - /url: /us/en-us/about-us/tme-group/
+    - link "Catalogues":
+      - /url: /us/en-us/printed-catalogs/
+    - link "Careers":
+      - /url: /us/en-us/about-us/tme-career/
+    - link "TME Education project":
+      - /url: /us/en-us/about-us/tme-education/
+    - link "Tech Master Event platform":
+      - /url: /us/en-us/about-us/tech-master-event/
+    - link "Project poweredby.tme.eu":
+      - /url: https://poweredby.tme.eu/en
+    - link "Contact":
+      - /url: /us/en-us/contact/
+    - link "Press Office":
+      - /url: /us/en-us/about-us/newsroom
+  - text: Shortcuts
+  - list:
+    - link "Means and cost of transport":
+      - /url: /us/en-us/how-to-buy/7227/means-and-cost-of-transport/
+    - link "Orders":
+      - /url: /us/en-us/how-to-buy/48302/orders/
+    - link "Prices":
+      - /url: /us/en-us/how-to-buy/48303/prices/
+    - link "Payments":
+      - /url: /us/en-us/how-to-buy/48304/payments/
+    - link "Sales documents":
+      - /url: /us/en-us/how-to-buy/48308/sales-documents/
+    - link "Complaint form":
+      - /url: /us/en-us/complaint
+    - link "Shopping made easy":
+      - /url: /us/en-us/how-to-buy/vas
+    - link "Help":
+      - /url: /us/en-us/help/
+  - text: Your account
+  - list:
+    - link "Your account":
+      - /url: /us/en-us/profile/account/addresses
+    - link "Order status":
+      - /url: /us/en-us/order-status
+    - link "Sales history":
+      - /url: /us/en-us/Profile/Orders/ProductsNotDelivered.html
+    - link "Favourites":
+      - /url: /us/en-us/profile/favourites/
+    - link "Proforma Invoices":
+      - /url: /us/en-us/Profile/Orders/Invoices.html
+    - link "Offers":
+      - /url: /us/en-us/Profile/Offers/Show.html
+    - link "Customer symbols":
+      - /url: /us/en-us/profile/symbols
+    - link "Quick Buy":
+      - /url: /us/en-us/Profile/QuickBuy/load.html
+    - link "TME API":
+      - /url: https://developers.tme.eu/
+  - text: Information
+  - list:
+    - link "Terms of cooperation":
+      - /url: /us/en-us/cooperation/
+    - link "Website Terms of Use":
+      - /url: /us/en-us/information/usa-dokumenty/45750/website-terms-of-use/
+    - link "Website privacy policy":
+      - /url: /us/en-us/information/data-protection-policy/45762/website-privacy-policy/
+    - link "Cookies policy":
+      - /url: /us/en-us/cookies
+    - link "Manage cookies":
+      - /url: ""
+    - link "Environmental information":
+      - /url: /us/en-us/information/environmental-information/16937/Informacje-srodowiskowe/
+    - img "ECIA logo"
+    - link "ERAI logo":
+      - /url: https://www.erai.com/erai_member_verification.aspx?id=7CUcvFLH3hT84FRuotwrbg%3d%3d
+      - img "ERAI logo"
+    - img "ERA logo"
+  - paragraph: AVAILABLE SHIPPING METHODS
+  - img "DHL EXPRESS"
+  - paragraph: PAYMENT SAFETY
+  - img "PayPal"
+  - img "Apple pay"
+  - img "Google pay"
+  - generic: Copyright © 2026 TME

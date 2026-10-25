@@ -107,7 +107,7 @@ This supersedes the earlier $494.41 live stock basket / $624.11 comparable subto
 
 ## Ordering and commissioning
 
-- A further exact-part deal check found no meaningful additional confirmed delivered saving. Newark adds a supplier for only $0.36 supply-only savings; the TME combined basket remains unquoted because of website security verification. Current VE1 quantities and prices are retained. See the linked deal comparison for source prices and quote limitations.
+- A further exact-part deal check found no meaningful additional confirmed delivered saving. Newark adds a supplier for only $0.36 supply-only savings. TME is accessible again, but its live US supply price is $61.46 before freight, exceeding DigiKey supply plus tariff at $60.13. No user security verification is pending and no combined TME saving is claimed. Current VE1 quantities and prices are retained; see the linked deal comparison.
 - Same motor, drivetrain, spring, hinge, power supply, driver, fuse and end switches. Hold-to-run logic and electrical braking are unchanged. No CAD or SendCutSend file changes are needed for these wire/package/vendor substitutions.
 - Wire is ordered by spool quantity: ONE 50 ft black 16 AWG spool, ONE 100 ft black 22 AWG spool and ONE 25 ft white 22 AWG spool. Do not order 50/100/25 spools. Label the separately cut conductors at both ends.
 - Retain the existing flexible conduit and M16 fittings. Six replacement conductors occupy approximately 20.1% nominal conduit area; the jackets are rated 220 F / 104.4 C. This does not raise the motor or complete assembly temperature limit.

@@ -1,5 +1,9 @@
 # Model milestones
 
+## TME live-price correction — 2026-10-24
+
+Documentation only. The retained Chrome TME tab became accessible without user verification. Live US quantity-one GST120A12-R7B price is $61.46 including duties, superseding the cached $44.71 source and its indicative $59.61 with freight. The live supply alone costs $1.33 more than the existing DigiKey supply-plus-tariff amount, so that sourcing route is rejected. No user security action remains pending; no combined TME quote or saving is claimed. Updated sourcing review and buying-page notice, saved live DOM/screenshot evidence. Existing VE1 prices, BOM, circuit, native CAD and manufacturing files remain unchanged. No purchases or private contact transmissions.
+
 ## Exact-part delivered-price follow-up — 2026-10-24
 
 Branch: `codex/dimensional-torque-audit`. Documentation/procurement review only; no new model release. Compared the same GST120A12-R7B at DigiKey, Newark, TME, Jameco, Mouser and TRC, plus exact limit switches, the fuse holder, hinge shipping and existing consolidated groups. Newark cart confirms $49.78 plus $9.99 freight before tax, only $0.36 below the incremental DigiKey supply-plus-tariff cost; it adds a supplier. TME's current published US freight is $14.90, superseding an old $9.90 search result. Its live cart is blocked by website security verification, so no combined TME savings are counted. Its cheaper Hammond box listing shows zero US-page stock. No speculative substitution is released.
