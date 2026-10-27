@@ -1,3 +1,7 @@
+## T9-F1 printer handoff — 2026-10-27
+
+Added START_HERE.txt with exact print quantities, supplied orientations, 200 × 200 mm bed fit, slicer starting settings, support-removal guidance and the unloaded fit-check procedure. The ZIP includes the instructions and all six STL choices, with one required base and optional attachment copies, spring dummy and calibration coupon. Added quantities to the manifest and removed references to unpackaged repository extras from the ZIP README links. Geometry and production manufacturing files are unchanged. ZIP integrity, manifest hashes and packaged local links checked; no physical print or slicer profile has been validated. Existing physical fit checks remain required. Local branch: codex/t9-print-fit-check; no upload, order or push.
+
 ## T9-F1 disposable metal-base fit print —2026-10-25
 
 User requested a printable copy to check fit before ordering metal,and explicitly excluded the outer covers. User chose200×200mm bed. Separateprototype underprototypes/t9-fit-print/:primarybaseSTL77.5×162.5×64.666mm,alreadyformed/floor-down,with5mmbrimfits87.5×172.5mm. OptionalSTLs:rearhanger,frontplate,keeper,rigid21mmspringplaceholder and100mmcalibrationcoupon. No outercoverSTLs.

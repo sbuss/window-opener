@@ -1,0 +1,56 @@
+T9-F1 — TRANSOM OPENER FIT-CHECK PRINT
+Printer handoff • 27 October 2026
+
+Unzip this folder before opening files. All STL files use millimetres.
+This is a disposable plastic copy of the METAL parts, not an outer cover.
+No manual bending is needed: formed metal parts print in their finished shape.
+
+WHAT TO PRINT — quantity ONE of each selected file
+Required:
+  print/FIT_01_base.stl
+  Supplied orientation: large floor flat on bed.
+  Finished size: 77.50 mm wide × 162.50 mm long × 64.67 mm high.
+  With a 5 mm brim: 87.50 × 172.50 mm footprint; fits a 200 × 200 mm bed.
+
+Recommended for checking the complete mounting arrangement:
+  optional/FIT_02_rear_hanger.stl
+  optional/FIT_03_front_plate.stl
+  optional/FIT_04_keeper.stl
+  optional/FIT_05_spring_placeholder.stl
+  Print these in their supplied orientations. The rigid spring placeholder
+  sets a 21 mm space without loading the plastic. It is not a working spring.
+
+Optional printer calibration, quantity ONE, before the other parts:
+  optional/OPTIONAL_100mm_calibration_coupon.stl
+  Length 100 mm; hole diameters left to right: 3.2, 4.2, 4.5, 5.3, 6.2 mm.
+
+SLICER STARTING SETTINGS
+  Material: ordinary PLA for a cool, unpowered fit test; PETG also suitable.
+  Scale: 100% in ALL axes. Do not scale the model to correct hole fit.
+  Nozzle: 0.4 mm. Layer height: 0.20 mm.
+  Walls/perimeters: 4. Top and bottom layers: 5 each.
+  Infill: 25–35%. Base adhesion: 5 mm brim.
+  Supports: support the overhanging upper return shelves on the base and
+  any overhangs on the rear hanger. Allow supports to start on model surfaces
+  (the base floor), not only on the build plate. Inspect the slice and ensure
+  support can be removed without damaging shelves or mounting faces.
+  Use the printer/filament manufacturer's temperatures and cooling settings.
+
+These are starting settings, not a tested printer profile. Your friend should
+slice for their own machine. No machine-specific G-code is included.
+Native FreeCAD and STEP files are extras; the STL files are sufficient to slice.
+
+AFTER PRINTING
+  Remove brim and supports carefully. Check for warping and measure the base.
+  Do not sand away mating faces to make the assembly fit. Printed small holes
+  may need light cleaning; record every drilled/filed hole and the change made.
+  Leave the two 3.41 mm upper tapping-preparation bores unused: they are not
+  printed M4 threads. Do not force screws into them.
+  Return all printed parts plus printer/material/settings and any cleanup notes.
+  Use FIT_CHECKLIST.md when checking the actual hardware and window structure.
+
+FIT ONLY — support the assembly by hand; power disconnected.
+Do NOT install the real compression spring or preload the plastic.
+Do NOT run the motor, hang the hardware's weight from these copies, or leave
+this mockup in hot sunshine. Plastic fit copies do not prove metal strength,
+operating temperature, supplier bend accuracy or the actual mechanism's fit.

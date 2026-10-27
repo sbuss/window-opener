@@ -1,5 +1,7 @@
 # T9 metal-base fit print
 
+For your printer-owning friend, start with **[START_HERE.txt](START_HERE.txt)**. It lists quantities, orientation and slicer settings.
+
 Print **[print/FIT_01_base.stl](print/FIT_01_base.stl)**. This is a disposable plastic copy of the final formed metal base, ready to print in its bent shape. No manual bending. Outer covers are excluded, as requested.
 
 The base's print footprint is **77.5 × 162.5 mm**, height **64.67 mm**. It fits the selected **200 × 200 mm bed**, including a 5 mm brim on every side. Units are millimetres; print at **100% scale**. The supplied orientation has the large base floor down.
@@ -18,7 +20,7 @@ The two3.41mm bores on the upper returns are the production M4 tapping-preparati
 
 ## Optional parts
 
-All optional files also fit a200mm bed in the supplied orientations:
+Print **one of each** optional part you select. All optional files also fit a200mm bed in the supplied orientations:
 
 | File | Purpose |
 |---|---|
@@ -41,6 +43,6 @@ The small attachment copies preserve their exact metal thickness and geometry. T
 
 **Fit-only: no powered motor operation,no spring preload,no heat/strength qualification.** A successful print fit does not prove future bend accuracy,traction,load capacity or operating temperature.
 
-Editable [FreeCAD fit parts](cad/fit_mockup.FCStd),[installed reference scene](cad/installed_fit_mockup.FCStd),individual STEP files,source generator/parameters and [verification](export_verification.json) are included in the repository. [Preview the base](preview.html). The installed scene shows stock hardware as reference context,not printable substitutes.
+The handoff ZIP contains the STL files, these instructions, the fit checklist, editable [FreeCAD fit parts](cad/fit_mockup.FCStd), individual STEP files, parameters and [verification](export_verification.json). The STLs are all your friend needs for slicing. The repository additionally contains the source generator, an installed hardware reference scene and an interactive preview; those extras are not needed to print and are not in the ZIP.
 
 All original T9 production CAD,SendCutSend files and M5.2 controller/pickup files remain unchanged. This is a separate prototype,not a replacement manufacturing release.

@@ -18,8 +18,41 @@
   ],
   "purpose": "Unpowered fit only,no real spring preload",
   "outer_covers_included": false,
+  "print_jobs": [
+    {
+      "file": "print/FIT_01_base.stl",
+      "quantity": 1,
+      "required": true
+    },
+    {
+      "file": "optional/FIT_02_rear_hanger.stl",
+      "quantity": 1,
+      "required": false
+    },
+    {
+      "file": "optional/FIT_03_front_plate.stl",
+      "quantity": 1,
+      "required": false
+    },
+    {
+      "file": "optional/FIT_04_keeper.stl",
+      "quantity": 1,
+      "required": false
+    },
+    {
+      "file": "optional/FIT_05_spring_placeholder.stl",
+      "quantity": 1,
+      "required": false
+    },
+    {
+      "file": "optional/OPTIONAL_100mm_calibration_coupon.stl",
+      "quantity": 1,
+      "required": false
+    }
+  ],
   "files": {
-    "README.md": "17b0d72eee01fb5a5ab67e8b903cbe2e3ae4b197118236e9fa37f9f6cbdeb707",
+    "START_HERE.txt": "90352ec31d72ffe1ed40da969c0035db26a2dd61de872c641f0a256f63ebdc76",
+    "README.md": "245b709eda8c4caa967a0a6c1dfdbf0aa1232129ed945d97e5e941c885cc0971",
     "FIT_CHECKLIST.md": "3561c72d48c6950e97e444453678476aa227bc87270852f0eb26c07c94f79d15",
     "verification.json": "cda8f77feb3d14d59a2138c87e8f2d084dc1cc39b20539e9110f544b6756e125",
     "export_verification.json": "45097188ffd864860c841bcab93d6b6f7ef9b6dc313134e88b8a6897a398a38a",
