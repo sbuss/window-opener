@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-27",
+  "source": "User-reported measurements in conversation; no instrument accuracy stated.",
+  "rotating_output_rod_diameter_mm": 21.5,
+  "stationary_pulley_cover_flange_thickness_mm": 5.0,
+  "stationary_pulley_cover_flange_height_mm": 51.0,
+  "space_left_reported_mm": 37.0,
+  "space_right_reported_inches": 12.0,
+  "space_right_converted_mm": 304.8,
+  "space_basis": "User said space left 37mm / space right 12 inches. Treated provisionally as lateral room at the proposed stationary switch mount; edge-versus-center datums and usable axial rod length are not established.",
+  "mount_concept": "Clamp-on rotating tab on actual output rod; two roller-lever endpoint switches mounted to stationary pulley cover near rod.",
+  "diameter_supersedes": "16mm photo-derived cross_shaft_diameter placeholder in T9 context CAD. The 27mm rear worm housing tube is a separate part.",
+  "validation": "Recorded dimensions only. No bracket/cam sweep, fastening, stop margin or stock clamp selection validated; production CAD and print files unchanged."
+}

@@ -1,3 +1,7 @@
+## Endpoint switch mount measurements — 2026-10-27
+
+Recorded user-reported 21.5 mm rotating output rod OD, 5 mm flange thickness, 51 mm flange height, 37 mm left space and approximately 12 inches right space in research/limit-switch-mount-2026-10-27. Rod OD supersedes the 16 mm photo-derived context assumption; the measured 27 mm worm housing is a different component. Left/right datums and usable axial rod length remain unestablished. No geometry regeneration or production/print file changes. Existing switches, M3 hardware and wiring are listed; rod clamp/tab and cover brackets remain unselected and outside the current price. JSON/docs and purchasing-list presence checked; no physical fit or motion validation. Local history only.
+
 ## T9-F1 printer handoff — 2026-10-27
 
 Added START_HERE.txt with exact print quantities, supplied orientations, 200 × 200 mm bed fit, slicer starting settings, support-removal guidance and the unloaded fit-check procedure. The ZIP includes the instructions and all six STL choices, with one required base and optional attachment copies, spring dummy and calibration coupon. Added quantities to the manifest and removed references to unpackaged repository extras from the ZIP README links. Geometry and production manufacturing files are unchanged. ZIP integrity, manifest hashes and packaged local links checked; no physical print or slicer profile has been validated. Existing physical fit checks remain required. Local branch: codex/t9-print-fit-check; no upload, order or push.
