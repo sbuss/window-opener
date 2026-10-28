@@ -1,0 +1,50 @@
+{
+  "revision": "T13 concept study",
+  "physical_fit_verified": false,
+  "files": {
+    "cad/LIMIT_B_mount_reference.step": {
+      "bytes": 96213,
+      "sha256": "1f5beb5db2509de1e9c8ccbc4ae276b33e117e71d03e17765f35de080bc8d2e8"
+    },
+    "cad/transom_endpoint_t13.step": {
+      "bytes": 15822651,
+      "sha256": "4ded45b929dbc6d82ba54e6b16a9d8bea561fa829646198f8b0fd0ae015d23d1"
+    },
+    "cad/parameters.json": {
+      "bytes": 15239,
+      "sha256": "e8ad7ad806489ab959537e436ce61afa94ca4a1628e886af7c746a2671b422f9"
+    },
+    "cad/transom_endpoint_t13.FCStd": {
+      "bytes": 4082456,
+      "sha256": "00073851095ab013b90864263f705b182e2fffeac46add353b82b7416d102233"
+    },
+    "cad/LIMIT_A_mount_reference.step": {
+      "bytes": 96837,
+      "sha256": "19b3b02c7d41f61605aa8ca4adf15a08ed88e24915553a5ee940285c4e1a98d3"
+    },
+    "print/Collar_half_A.step": {
+      "bytes": 100376,
+      "sha256": "88dddd8c4f8d71c44da6d999bc75bebd552f9ec3735abdcd495579f6e5f26f86"
+    },
+    "print/PRINTING.txt": {
+      "bytes": 763,
+      "sha256": "cb92f186e5f36af0930e4da0b2efdcd5f34c1d0d53b2c1527d9db78d600f69e7"
+    },
+    "print/T13_dual_limit_fit_print.zip": {
+      "bytes": 142390,
+      "sha256": "33f2ed1f1aa4be48625f89da917864127d6a8981e6b920240c6f23fc2886663e"
+    },
+    "print/Collar_half_A.stl": {
+      "bytes": 206484,
+      "sha256": "7759fc05152e1f839260d6dbc8481392160b17d174461fbc30417f9ae0a204e1"
+    },
+    "print/Collar_half_B.step": {
+      "bytes": 123774,
+      "sha256": "bf21951dbb0f58aeef6c904c691810f4a324468ece67f4a271813529d613f91a"
+    },
+    "print/Collar_half_B.stl": {
+      "bytes": 222884,
+      "sha256": "5715229c1ba9e581a2d5eae2c38a3760d3ae838695664a370d1beff1b5197ea4"
+    }
+  }
+}

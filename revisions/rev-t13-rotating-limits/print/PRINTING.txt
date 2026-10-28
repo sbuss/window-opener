@@ -1,0 +1,11 @@
+T13 rotating dual-limit collar — concept fit study
+Print ONE Collar_half_A.stl and ONE Collar_half_B.stl.
+Units mm,100% scale,supplied orientation,both fit200x200mm bed.
+ASA for installed parts. PLA only for cool/unpowered fit check.
+Start0.4mm nozzle,0.2mm layers,4-5walls,5top/bottom layers,40%infill,5mmbrim.
+Supports REQUIRED under projecting arms/seats. Inspect the actual slice.
+Remove supports from3.3/3.4mm slots, locating-post pockets and clamp holes.
+No outer motor cover is included or required for this print.
+Read ../README.md: roof clearance31.25mm above rod top is ASSUMED, not measured.
+Actual endpoint angles also remain unconfirmed. Do not force switches to fit.
+No printer-specific slicing, physical print or hot clamp qualification claimed.

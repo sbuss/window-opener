@@ -1,0 +1,8 @@
+Ref,Installed quantity,Part,Description,Buy link,Reference price USD,Notes
+LO LC,2,D2HW-C222M,Sealed gold NC long-lever switch with 300mm molded leads,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2HW-C222M/1811914,20.58,Same switches and two independent NC loops as T12
+COLLAR_A,1,Collar_half_A.stl,ASA split collar half with switch A seat,,Not quoted,New printed sensing mount; no custom metal
+COLLAR_B,1,Collar_half_B.stl,ASA split collar half with switch B seat,,Not quoted,Completes two-piece collar; nominal21.7mm bore on21.5mm rod
+M3_SCREW,4,BSH3X16SS,M3x16 stainless socket screw,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/?sku=BSH3X16SS,0.60 allowance,Two for collar and one per switch; same M3x16 size
+M3_NUT,4,NN3SS,M3 stainless nylon-insert locknut,https://belmetric.com/nuts/locking-nylon-insert-nuts/?sku=NN3SS,0.48 allowance,Four installed
+M3_WASHER,8,WF3SS,M3 washer ID3.2 OD7 t0.5,https://belmetric.com/flat-washer-a2-stainless-din-125a/?sku=WF3SS,0.56 historical,Two per fixing; four additional relative to T12
+LEADS,4,Included switch leads,Flexible stationary-to-rotating service loop,,Included,Retain slack and smooth bends; no tight ties at molded exit

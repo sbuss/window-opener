@@ -1,0 +1,17 @@
+{
+  "endpoint_A": "A TRIPPED; B released",
+  "endpoint_B": "A released; B TRIPPED",
+  "benchmark": {
+    "renderer": "Three.js r180",
+    "frames": 60,
+    "mean_ms": 0.7666666667287548,
+    "max_ms": 1.3999999994412065,
+    "mean_frame_interval_ms": 16.66779661016964,
+    "pose_updates_during_orbit": 0,
+    "geometry_rebuilt_during_orbit": 0,
+    "parts": 152,
+    "geometry_triangles": 645848
+  },
+  "warning_error_logs": [],
+  "review_image": "rotating_limits_review.png"
+}

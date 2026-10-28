@@ -1,0 +1,16 @@
+{
+  "loop_polyline_min_mm": 100.04550952614191,
+  "loop_polyline_max_mm": 124.22352128797594,
+  "lead_case_routes_mm": {
+    "A": 34.83845861107753,
+    "B": 85.61602728891599
+  },
+  "factory_lead_length_mm": 300,
+  "splice_and_dressing_allowance_mm": 40,
+  "total_worst_case_mm": {
+    "A": 199.06197989905348,
+    "B": 249.83954857689193
+  },
+  "scope": "Route-length allowance only; dress actual smooth slack bends, no stretch or flex-life rating implied.",
+  "passed": true
+}

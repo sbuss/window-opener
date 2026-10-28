@@ -1,0 +1,10 @@
+{
+  "renderer": "Three.js r180 WebGLRenderer, retained indexed buffers",
+  "parts": 152,
+  "vertices": 323565,
+  "triangles": 645848,
+  "source_model_sha256": "fad052c42f4f5e0e8814216d06a50e5d36d88118daab59e6f49e91753063d910",
+  "scene_bytes": 8550012,
+  "geometry_simplified": false,
+  "runtime_network_dependencies": []
+}

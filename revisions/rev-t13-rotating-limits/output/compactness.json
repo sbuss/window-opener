@@ -1,0 +1,24 @@
+{
+  "scope": "Switches, actuators, mounts and fasteners; wire routing excluded for comparable scope. Generic washers/locknuts are counted separately; no claim of fewer total pieces.",
+  "prior": {
+    "component_count": 17,
+    "envelope_mm": [
+      81.79,
+      64.64,
+      91.5
+    ]
+  },
+  "current": {
+    "component_count": 22,
+    "envelope_mm": [
+      19.35,
+      66.06,
+      101.51
+    ]
+  },
+  "axis_reductions_percent": [
+    76.3,
+    -2.2,
+    -10.9
+  ]
+}
