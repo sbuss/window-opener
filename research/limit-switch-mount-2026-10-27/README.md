@@ -7,10 +7,10 @@ The user proposes one clamp-on actuating tab on the rotating output rod and two 
 | Rotating rod outside diameter | 21.5 mm |
 | Fixed cover flange thickness | 5 mm |
 | Fixed cover flange height | 51 mm |
-| Space left | 37 mm |
+| Exposed rod length on left, along rod axis | 37 mm |
 | Space right | 12 inches / 304.8 mm |
 
-Left/right are recorded as reported; their exact edge/center datums and the clear axial rod length are not established. The flange height is not silently treated as ledge width. See measurements.json for provenance.
+The clarification photo establishes the left 37 mm as exposed axial rod length between the existing rotating arm/collar and the stationary cover plate. It constrains clamp/tab axial width, including running clearance at both ends; it is not lateral mounting space for the switches. The right 12 inch report is retained with its exact end datums unconfirmed. The flange height is not silently treated as ledge width. See measurements.json for provenance.
 
 The 21.5 mm rod measurement supersedes the 16 mm photo-derived cross-shaft placeholder for future context CAD regeneration. It does not change the measured 27 mm worm housing tube or the 6 mm motor/drive axle. Production CAD, metal manufacturing files and fit-print geometry have not been regenerated in this measurement-only update.
 

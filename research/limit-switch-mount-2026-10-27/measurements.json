@@ -7,8 +7,10 @@
   "space_left_reported_mm": 37.0,
   "space_right_reported_inches": 12.0,
   "space_right_converted_mm": 304.8,
-  "space_basis": "User said space left 37mm / space right 12 inches. Treated provisionally as lateral room at the proposed stationary switch mount; edge-versus-center datums and usable axial rod length are not established.",
+  "space_basis": "User clarification photo shows 37 mm measured axially along the 21.5 mm rod, between the existing rotating arm/collar face and the stationary pulley-cover plate face. This is available exposed rod length for the clamp/tab assembly, not lateral switch mounting room. The right-side 12 inch report is retained; its exact end datums have not been separately pictured.",
   "mount_concept": "Clamp-on rotating tab on actual output rod; two roller-lever endpoint switches mounted to stationary pulley cover near rod.",
   "diameter_supersedes": "16mm photo-derived cross_shaft_diameter placeholder in T9 context CAD. The 27mm rear worm housing tube is a separate part.",
-  "validation": "Recorded dimensions only. No bracket/cam sweep, fastening, stop margin or stock clamp selection validated; production CAD and print files unchanged."
+  "validation": "Recorded dimensions only. No bracket/cam sweep, fastening, stop margin or stock clamp selection validated; production CAD and print files unchanged.",
+  "left_clear_axial_rod_length_mm": 37.0,
+  "left_clear_axial_rod_length_photo": ".codex-attachments/c9864e9a-758e-4ae8-aa8f-055594c1152f/f3946291-8435-45cf-bf26-6e433d51e06e/image-1793149973808.jpg"
 }
