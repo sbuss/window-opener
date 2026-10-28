@@ -1,0 +1,7 @@
+Ref,Installed quantity,Part,Description,Buy link,Change
+"LO,LC",2,D2VW-01L2-1MS,Stock sealed gold-contact roller-lever switches,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2VW-01L2-1MS/277823,Already in M5.2 list; unchanged
+SADDLE,2,Compact_switch_saddle.stl,"Identical ASA print, 17.85x33x18 mm",,New prints; no custom metal
+LS_M3_20,4,BSH3X20SS,M3x20 switch-to-saddle socket screws,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Already allocated to limits; PCB two M3x20 remain separate
+LS_M3_16,4,BSH3X16SS,M3x16 saddle-to-cover socket screws,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Additional for this mount
+LS_NUT,8,NN3SS,"M3 A2 nylon-insert locknut, 4 mm high",https://belmetric.com/nuts/locking-nylon-insert-nuts/,New locking nuts; four previously allocated plain limit nuts become spare
+LS_WASH,16,WF3SS,"M3 A2 washer, ID3.2 OD7 t0.5",https://belmetric.com/flat-washer-a2-stainless-din-125a/,"Four already allocated to limits, twelve additional"

@@ -1,0 +1,10 @@
+T11 compact limit-switch saddles
+
+Print TWO copies of Compact_switch_saddle.stl.
+Units mm; 100% scale; supplied orientation on bed.
+17.85 x 33 x 18 mm each.
+ASA for installed brackets; PLA only for a cool static fit check.
+Starting settings: 0.4 mm nozzle, 0.20 mm layer, 4 walls, 5 top/bottom layers, 30-40% infill.
+Inspect the small 3.4 mm cross-hole bridges in your slicer; clear holes for a free M3 fit.
+Read ../README.md for assembly and hot-commissioning requirements.
+These brackets do not replace the metal drive base or carry its motor/spring loads.

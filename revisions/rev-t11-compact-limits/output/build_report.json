@@ -1,0 +1,1449 @@
+{
+  "revision": "T11",
+  "passed": true,
+  "checks": {
+    "mount_fasteners_have_clear_seats_and_holes": true,
+    "actuators_do_not_penetrate_arm": true,
+    "new_mounts_clear_moving_linkage": true,
+    "new_mounts_clear_fixed_structure_and_rod": true,
+    "all_inherited_mesh_parts_preserved": true,
+    "measured_rod_diameter": true,
+    "measured_37mm_gap": true,
+    "bodies_inside_axial_gap": true,
+    "four_mm_body_to_arm_axial_clearance": true,
+    "no_long_standoffs_or_metal_extension": true,
+    "two_identical_saddles": true,
+    "mount_holes_inside_existing_cover": true,
+    "cover_screw_projection_mm": true,
+    "body_screw_projection_mm": true,
+    "LIMIT_A_endpoint_operates": true,
+    "LIMIT_A_nominal_overtravel": true,
+    "LIMIT_A_released_midstroke": true,
+    "LIMIT_A_max_depression": true,
+    "LIMIT_B_endpoint_operates": true,
+    "LIMIT_B_nominal_overtravel": true,
+    "LIMIT_B_released_midstroke": true,
+    "LIMIT_B_max_depression": true
+  },
+  "collisions": [],
+  "fixed_collisions": [],
+  "actuator_collisions": [],
+  "self_collisions": [],
+  "motion": [
+    {
+      "angle": -68,
+      "switch": "LIMIT_A",
+      "depression_mm": 4.800000000745058,
+      "tripped": true
+    },
+    {
+      "angle": -68,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -67,
+      "switch": "LIMIT_A",
+      "depression_mm": 4.407038815319538,
+      "tripped": true
+    },
+    {
+      "angle": -67,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -66,
+      "switch": "LIMIT_A",
+      "depression_mm": 4.01688605453819,
+      "tripped": true
+    },
+    {
+      "angle": -66,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -65,
+      "switch": "LIMIT_A",
+      "depression_mm": 3.629307650960982,
+      "tripped": false
+    },
+    {
+      "angle": -65,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -64,
+      "switch": "LIMIT_A",
+      "depression_mm": 3.2440730314701796,
+      "tripped": false
+    },
+    {
+      "angle": -64,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -63,
+      "switch": "LIMIT_A",
+      "depression_mm": 2.8609545826911926,
+      "tripped": false
+    },
+    {
+      "angle": -63,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -62,
+      "switch": "LIMIT_A",
+      "depression_mm": 2.4797270838171244,
+      "tripped": false
+    },
+    {
+      "angle": -62,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -61,
+      "switch": "LIMIT_A",
+      "depression_mm": 2.1001671785488725,
+      "tripped": false
+    },
+    {
+      "angle": -61,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -60,
+      "switch": "LIMIT_A",
+      "depression_mm": 1.7220528665930033,
+      "tripped": false
+    },
+    {
+      "angle": -60,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -59,
+      "switch": "LIMIT_A",
+      "depression_mm": 1.3451629104092717,
+      "tripped": false
+    },
+    {
+      "angle": -59,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -58,
+      "switch": "LIMIT_A",
+      "depression_mm": 0.9692763593047857,
+      "tripped": false
+    },
+    {
+      "angle": -58,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -57,
+      "switch": "LIMIT_A",
+      "depression_mm": 0.5941719692200422,
+      "tripped": false
+    },
+    {
+      "angle": -57,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -56,
+      "switch": "LIMIT_A",
+      "depression_mm": 0.21962765511125326,
+      "tripped": false
+    },
+    {
+      "angle": -56,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -55,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -55,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -54,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -54,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -53,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -53,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -52,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -52,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -51,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -51,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -50,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -50,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -49,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -49,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -48,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -48,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -47,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -47,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -46,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -46,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -45,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -45,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -44,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -44,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -43,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -43,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -42,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -42,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -41,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -41,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -40,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -40,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -39,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -39,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -38,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -38,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -37,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -37,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -36,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -36,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -35,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -35,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -34,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -34,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -33,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -33,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -32,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -32,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -31,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -31,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -30,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -30,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -29,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -29,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -28,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -28,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -27,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -27,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -26,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -26,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -25,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -25,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -24,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -24,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -23,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -23,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -22,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -22,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -21,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -21,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -20,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -20,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -19,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -19,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -18,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -18,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -17,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -17,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -16,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -16,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -15,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -15,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -14,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -14,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -13,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -13,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -12,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -12,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -11,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -11,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -10,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -10,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -9,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -9,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -8,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -8,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -7,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -7,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -6,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -6,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -5,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -5,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -4,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -4,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -3,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -3,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -2,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -2,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -1,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": -1,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 0,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 0,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 1,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 1,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 2,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 2,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 3,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 3,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 4,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 4,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 5,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 5,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 6,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 6,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 7,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 7,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 8,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 8,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 9,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 9,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 10,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 10,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 11,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 11,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 12,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 12,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 13,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 13,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 14,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 14,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 15,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 15,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 16,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 16,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 17,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 17,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 18,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 18,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 19,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 19,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 20,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 20,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 21,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 21,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 22,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 22,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 23,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 23,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 24,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 24,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 25,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 25,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 26,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 26,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 27,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 27,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 28,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 28,
+      "switch": "LIMIT_B",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 29,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 29,
+      "switch": "LIMIT_B",
+      "depression_mm": 0.004696049727499485,
+      "tripped": false
+    },
+    {
+      "angle": 30,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 30,
+      "switch": "LIMIT_B",
+      "depression_mm": 0.2458749832585454,
+      "tripped": false
+    },
+    {
+      "angle": 31,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 31,
+      "switch": "LIMIT_B",
+      "depression_mm": 0.48751893546432257,
+      "tripped": false
+    },
+    {
+      "angle": 32,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 32,
+      "switch": "LIMIT_B",
+      "depression_mm": 0.7297663427889347,
+      "tripped": false
+    },
+    {
+      "angle": 33,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 33,
+      "switch": "LIMIT_B",
+      "depression_mm": 0.9727544030174613,
+      "tripped": false
+    },
+    {
+      "angle": 34,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 34,
+      "switch": "LIMIT_B",
+      "depression_mm": 1.2166194533929229,
+      "tripped": false
+    },
+    {
+      "angle": 35,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 35,
+      "switch": "LIMIT_B",
+      "depression_mm": 1.4614972965791821,
+      "tripped": false
+    },
+    {
+      "angle": 36,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 36,
+      "switch": "LIMIT_B",
+      "depression_mm": 1.7075235918164253,
+      "tripped": false
+    },
+    {
+      "angle": 37,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 37,
+      "switch": "LIMIT_B",
+      "depression_mm": 1.954834128729999,
+      "tripped": false
+    },
+    {
+      "angle": 38,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 38,
+      "switch": "LIMIT_B",
+      "depression_mm": 2.20356522500515,
+      "tripped": false
+    },
+    {
+      "angle": 39,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 39,
+      "switch": "LIMIT_B",
+      "depression_mm": 2.453853993676603,
+      "tripped": false
+    },
+    {
+      "angle": 40,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 40,
+      "switch": "LIMIT_B",
+      "depression_mm": 2.7058387082070112,
+      "tripped": false
+    },
+    {
+      "angle": 41,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 41,
+      "switch": "LIMIT_B",
+      "depression_mm": 2.959659108892083,
+      "tripped": false
+    },
+    {
+      "angle": 42,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 42,
+      "switch": "LIMIT_B",
+      "depression_mm": 3.215456728823483,
+      "tripped": false
+    },
+    {
+      "angle": 43,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 43,
+      "switch": "LIMIT_B",
+      "depression_mm": 3.4733752263709903,
+      "tripped": false
+    },
+    {
+      "angle": 44,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 44,
+      "switch": "LIMIT_B",
+      "depression_mm": 3.733560717664659,
+      "tripped": false
+    },
+    {
+      "angle": 45,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 45,
+      "switch": "LIMIT_B",
+      "depression_mm": 3.9961621090769768,
+      "tripped": false
+    },
+    {
+      "angle": 46,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 46,
+      "switch": "LIMIT_B",
+      "depression_mm": 4.26133144274354,
+      "tripped": true
+    },
+    {
+      "angle": 47,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 47,
+      "switch": "LIMIT_B",
+      "depression_mm": 4.52922426816076,
+      "tripped": true
+    },
+    {
+      "angle": 48,
+      "switch": "LIMIT_A",
+      "depression_mm": 0,
+      "tripped": false
+    },
+    {
+      "angle": 48,
+      "switch": "LIMIT_B",
+      "depression_mm": 4.800000000745058,
+      "tripped": true
+    }
+  ],
+  "native_sha256": "8481d81a7ab8ba1c0252b06fc52bd444302bcec8bbb180622133d3b57926842c",
+  "source_hashes": {
+    "revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd": "c24d8b186bb3c2a4c9807e7ec981096445e89d859aafa106c7bad8215a1668b2",
+    "controls/thread-m5/encoder/cad/installed_pickup.FCStd": "63943f76b4a0ab43d645bb301616dc42c0aadbd1a3d89480c418189c93c05e9a",
+    "controls/thread-m5/encoder/model_data.json": "942e1665ccf5cc43caaf6fe67598fd5fbb75d8ad214f9bb9b387cb72aa04ad66",
+    "prototypes/t9-fit-print/print/FIT_01_base.stl": "fd11a072f3ff66537b8c0dc4be7633df84ea2acd33cbf8e47091e633de32c39b",
+    "revisions/rev-t10-endpoint-switches/cad/transom_endpoint_t10.FCStd": "302b9de3aaf13238390021bdd23e5b8e17107a17a6a0dd432fafeb902c95fe70"
+  },
+  "saddle_volume_mm3": 2588.769037617251,
+  "physical_validation": false,
+  "angle_basis": "Inherited illustrative endpoints; physical trip/stopping adjustment required."
+}

@@ -1,6 +1,6 @@
 # T9 mechanics / M5.2 Wi-Fi controller buying list
 
-> **2026-10-27 switch-mount supplement:** [T10 mount BOM](../../revisions/rev-t10-endpoint-switches/mount_bom.csv) adds two 35 mm and two 40 mm stock spacers, M3 mounting hardware and one small flat extension. Those additions have not been added to the subtotal below. The existing two Omron switches are reused. Four switch M3×20 screws are replaced by M3×16; PCB hardware remains unchanged.
+> **2026-10-27 compact switch mounts:** [T11 mount BOM](../../revisions/rev-t11-compact-limits/mount_bom.csv) supersedes the T10 scaffold: no long spacers or metal extension. Retain the two Omron switches and four M3×20 switch bolts; add four M3×16 bolts, eight NN3SS locking nuts and twelve extra M3 washers. Print two identical small ASA saddles. The four old plain limit nuts become spares. These fastener/printing additions are outside the subtotal below; no new vendor or fabrication order is needed.
 
 Stock merchandise **$418.08** including the Hall pickup, extra wire and epoxy. Add **estimated$53–93** for5bareboards/2SMT-assembledcarriers: **$471.08–511.08 before shipping,tax,metalwork and printing**. One set of modules included; second assembled carrier is a spare. User chose estimate rather than JLC sign-in. No order placed.
 

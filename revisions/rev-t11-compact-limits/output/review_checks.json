@@ -1,0 +1,10 @@
+{
+  "javascript_syntax": true,
+  "local_links_checked": 12,
+  "all_links_exist": true,
+  "python_syntax": true,
+  "endpoint_A_ui": "A TRIPPED; B released",
+  "endpoint_B_ui": "A released; B TRIPPED",
+  "browser_warning_error_logs": [],
+  "review_image": "compact_mount_review.png"
+}

@@ -21,3 +21,7 @@ Before releasing mount hardware, establish open/closed rod angles, an existing-a
 ## Modeled arrangement
 
 The additive [T10 model](../../revisions/rev-t10-endpoint-switches/README.md) now shows the existing arm, two stock roller-lever switches, direct standoffs and one flat extension. It uses the measured 21.5 mm rod and 37 mm axial gap; inherited endpoint angles and arm profile remain provisional. T9 manufacturing and base fit-print geometry remain preserved. See the T10 BOM for the mounting additions, which are outside the prior subtotal.
+
+## Compact revision
+
+The current [T11 candidate](../../revisions/rev-t11-compact-limits/README.md) rotates the same switch bodies axially into the 37 mm gap. Two identical small ASA saddles replace the T10 long standoffs and metal extension. Existing arm/rod actuation and electronics are unchanged. Actual site endpoints and hot-print performance still require commissioning.
