@@ -73,9 +73,13 @@ def build(source, data, output):
 <pre id="benchmarkResult" style="white-space:pre-wrap;font-size:11px"></pre></details></aside>''')
     page += f'''<script type="module" src="../viewer/three-viewer.mjs?v={module_hash}"
 data-scene="scene.json?v={metadata_hash}" data-buffer="scene.bin?v={binary_hash}"></script></html>'''
+    sys.path.insert(0, str(HERE.parents[2] / 'research/viewer_runtime'))
+    from portable import package
+    page, portable = package(page, HERE, output)
     (output / 'motion_review.html').write_text(page)
     render = page.replace('</style>',
         'aside{display:none}.layout{display:block;height:calc(100vh - 92px)}'
+        '.model-stage{height:calc(100vh - 92px)!important;max-height:none}'
         'canvas{height:100%!important;width:100%!important}'
         'header{height:92px;padding:18px 26px}</style>')
     render = render.replace('value="18"', 'value="48"').replace(
@@ -89,5 +93,6 @@ data-scene="scene.json?v={metadata_hash}" data-buffer="scene.bin?v={binary_hash}
         'source_model_sha256': hashlib.sha256((output / 'model_data.json').read_bytes()).hexdigest(),
         'scene_bytes': len(binary),
         'geometry_simplified': False,
+        'portable': portable,
         'runtime_network_dependencies': [],
     }, indent=2) + '\n')

@@ -1,0 +1,22 @@
+{
+  "rev-t12-clamp-limits": {
+    "passed": true,
+    "embedded_binary_exact": true,
+    "embedded_poster_exact": true,
+    "standalone_script_syntax": true,
+    "no_module_or_fetch_dependencies": true,
+    "controls_disabled_until_first_frame": true,
+    "html_bytes": 12639831,
+    "scene_sha256": "e26791d51960ba563d502522acd78fa3e8bd72820a7c028f09cbd49d5c7c9245"
+  },
+  "rev-t13-rotating-limits": {
+    "passed": true,
+    "embedded_binary_exact": true,
+    "embedded_poster_exact": true,
+    "standalone_script_syntax": true,
+    "no_module_or_fetch_dependencies": true,
+    "controls_disabled_until_first_frame": true,
+    "html_bytes": 12031964,
+    "scene_sha256": "4de6077372a81379951cfab6820200efc228754b43661bcdb18d34e11712ebeb"
+  }
+}

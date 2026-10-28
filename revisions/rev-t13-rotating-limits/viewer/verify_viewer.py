@@ -48,7 +48,7 @@ links = []
 for file in (OUT / 'motion_review.html', OUT / 'render.html'):
     text = file.read_text()
     for uri in re.findall(r'(?:href|src|data-scene|data-buffer)=["\']([^"\']+)', text):
-        if uri.startswith(('http:', 'https:', '#')):
+        if uri.startswith(('http:', 'https:', '#', 'data:')):
             continue
         target = (file.parent / uri.split('?')[0]).resolve()
         assert target.exists(), target

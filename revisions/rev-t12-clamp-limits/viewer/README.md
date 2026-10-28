@@ -16,11 +16,13 @@ triangle from `output/model_data.json`. No CAD simplification or fabrication
 change is involved. GPU positions use float32, with a verified maximum rounding
 error below 0.000008 mm in this scene.
 
+First install the pinned build tool with `npm ci --prefix research/viewer_runtime`.
 Regenerate with `python3 revisions/rev-t12-clamp-limits/build_viewer.py` from the
 repository root. The builder keeps the legacy motion equations and control markup
 as inputs, then packages binary mesh data and replaces the rendering path.
-`render.html` also uses the new renderer. Serve over the existing localhost
-HTTP server; opening the HTML directly as a file is unsupported for ES modules.
+`render.html` also uses the new renderer. The HTML now embeds its runtime and scene buffers. A portrait CAD image remains
+visible if scripts or WebGL are blocked. See the shared
+[portable build notes](../../../research/viewer_runtime/README.md).
 
 Validation:
 

@@ -41,3 +41,7 @@ The generator checks117 nominal rod positions at1° intervals for rigid mount, f
 [Build report](output/build_report.json) · [Independent export report](output/export_verification.json) · [Service-loop check](output/service_loop_checks.json) · [Viewer checks](output/viewer_verification.json)
 
 Digital checks cover the nominal inherited geometry and sampled travel only. Actual roof/angle measurements, printed fit/grip, switch settings, lead flex life, heat behavior and stopping margin remain physical commissioning work.
+
+Mobile preview update: the model appears above controls at phone widths. The
+review HTML embeds its scripts and meshes, with an actual CAD image fallback
+when interactive graphics are unavailable. See [mobile preview checks](../../research/viewer_runtime/mobile_browser_checks.json).

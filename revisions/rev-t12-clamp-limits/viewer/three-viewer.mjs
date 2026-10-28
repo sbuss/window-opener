@@ -131,6 +131,8 @@ function draw(){
   camera.left=-halfWidth;camera.right=halfWidth;
   camera.top=halfHeight;camera.bottom=-halfHeight;camera.updateProjectionMatrix();
   renderer.render(scene,camera);
+  el('model-stage').dataset.ready='true';
+  document.querySelectorAll('aside input,aside button,aside select').forEach(e=>e.disabled=false);
   frames++;samples.push(performance.now()-start);if(samples.length>120)samples.shift();
   status.textContent=`Three.js · ${renderer.info.render.triangles.toLocaleString()} visible triangles · ${renderer.info.render.calls} draws · ${(samples.reduce((a,b)=>a+b,0)/samples.length).toFixed(1)} ms CPU/frame`;
   status.dataset.frames=frames;status.dataset.poseUpdates=poseUpdates;
@@ -173,7 +175,7 @@ cv.onpointerup=cv.onpointercancel=()=>drag=null;
 cv.oncontextmenu=e=>e.preventDefault();
 cv.onwheel=e=>{e.preventDefault();zoom=Math.max(.35,Math.min(4,zoom*Math.exp(-e.deltaY*.001)));request();};
 new ResizeObserver(request).observe(cv);
-cv.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();status.textContent='Graphics context lost; reload the preview to restore it.';el('diagnostics').open=true;});
+cv.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();el('model-stage').dataset.ready='false';el('model-message').textContent='Graphics interrupted. Model image shown; reload to restore 3D.';status.textContent='Graphics context lost; reload the preview to restore it.';el('diagnostics').open=true;});
 el('benchmarkRun').onclick=()=>{
   stop();benchmarking=true;
   const times=[],intervals=[],saved=ay,oldPose=poseUpdates,oldGeometry=geometryBuilds;let previous=0;

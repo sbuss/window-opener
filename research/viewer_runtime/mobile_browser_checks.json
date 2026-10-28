@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-28",
+  "reported_surface": "ChatGPT mobile app link preview",
+  "environment": "Desktop in-app browser with responsive viewport override",
+  "physical_phone_test": false,
+  "exact_original_failure_reproduced": false,
+  "checks": [
+    {
+      "revision": "T12",
+      "viewport": [
+        390,
+        844
+      ],
+      "stage_before_controls": true,
+      "stage_height_px": 472.6328125,
+      "renderer_ready": true
+    },
+    {
+      "revision": "T12",
+      "viewport": [
+        360,
+        780
+      ],
+      "renderer_ready": true,
+      "endpoint_B_angle": "48.0\u00b0",
+      "warning_error_logs": []
+    },
+    {
+      "revision": "T13",
+      "viewport": [
+        390,
+        844
+      ],
+      "stage_before_controls": true,
+      "stage_height_px": 472.6328125,
+      "renderer_ready": true,
+      "endpoint_A_angle": "-68.0\u00b0",
+      "endpoint_state": "End A: TRIPPED \u00b7 End B: released",
+      "warning_error_logs": []
+    },
+    {
+      "revision": "T12",
+      "viewport": [
+        360,
+        780
+      ],
+      "scripts_removed": true,
+      "poster_loaded": true,
+      "horizontal_overflow": false
+    },
+    {
+      "revision": "T13",
+      "viewport": [
+        390,
+        844
+      ],
+      "scripts_removed": true,
+      "poster_loaded": true,
+      "poster_natural_size": [
+        390,
+        420
+      ],
+      "controls_enabled": false
+    },
+    {
+      "revision": "T13",
+      "isolated_html_outside_scene_directory": true,
+      "renderer_ready": true,
+      "mesh_groups": 152,
+      "warning_error_logs": []
+    },
+    {
+      "revisions": [
+        "T12",
+        "T13"
+      ],
+      "viewport": [
+        1280,
+        720
+      ],
+      "renderer_ready": true,
+      "temporary_overrides_cleared": true
+    }
+  ],
+  "screenshots": [
+    "../../revisions/rev-t12-clamp-limits/output/mobile_review.png",
+    "../../revisions/rev-t13-rotating-limits/output/mobile_review.png",
+    "../../revisions/rev-t13-rotating-limits/output/mobile_fallback_review.png"
+  ]
+}

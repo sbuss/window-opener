@@ -6,5 +6,11 @@
   "source_model_sha256": "fad052c42f4f5e0e8814216d06a50e5d36d88118daab59e6f49e91753063d910",
   "scene_bytes": 8550012,
   "geometry_simplified": false,
+  "portable": {
+    "self_contained": true,
+    "embedded_scene_bytes": 8550012,
+    "embedded_poster": true,
+    "build_tool": "esbuild 0.28.2"
+  },
   "runtime_network_dependencies": []
 }

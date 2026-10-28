@@ -43,3 +43,7 @@ The generator samples the inherited -68°..48° linkage sweep at 117 positions, 
 The switch body/lead models are conservative dimensional envelopes from the manufacturer drawing, not vendor internal-motion CAD. Actual flange outline/rod station, arm profile/radius/thickness, OPEN/CLOSE angles, paint grip, wrench access, molded-lead diameter/bending and printer tolerances still need physical fit checks. Adjustment-extreme powered sweeps are not claimed validated. Installed ASA at approximately 140°F, switch repeatability, lead retention and stopping allowance require hot commissioning. A valid CAD/export set is not a physically proven mechanism or fabrication approval.
 
 T9 SendCutSend files, the disposable metal-base fit-print package, encoder and controller manufacturing files remain unchanged. No supplier upload, order or remote push.
+
+Mobile preview update: the model appears above controls at phone widths. The
+review HTML embeds its scripts and meshes, with an actual CAD image fallback
+when interactive graphics are unavailable. See [mobile preview checks](../../research/viewer_runtime/mobile_browser_checks.json).

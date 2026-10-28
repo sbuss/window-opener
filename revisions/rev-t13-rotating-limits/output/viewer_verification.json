@@ -12,7 +12,7 @@
   },
   "exact_triangles": 645848,
   "max_float32_error_mm": 7.61718749231477e-06,
-  "local_links_checked": 20,
+  "local_links_checked": 14,
   "preserved_files": [
     "revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd",
     "controls/thread-m5/encoder/cad/installed_pickup.FCStd",
