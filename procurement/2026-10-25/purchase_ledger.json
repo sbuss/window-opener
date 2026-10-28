@@ -1,6 +1,6 @@
 {
-  "revision": "T9/M5.2 Wi-Fi + eight-pulse pulley pickup prototype",
-  "date": "2026-10-25",
+  "revision": "T9/M5.2 Wi-Fi plus T12 clamp-on endpoint mounting",
+  "date": "2026-10-28",
   "delivery_zip": "94131",
   "currency": "USD",
   "items": [
@@ -304,7 +304,7 @@
       "unit_price": 3.41,
       "line_total": 6.82,
       "url": "https://www.mcmaster.com/91458A130/",
-      "note": "Two~0.59mL capsules:assembly plusrework reserve. Lowstrengthsmallmetalfasteners;not medium/highstrength substitute. Clean/degrease,applysmallamount andallowfullcure. Stainless/aluminum cure can be slower;followHenkel instructions and verify curedjoint. Keep off plastic/tire;do not use bearing adhesive.",
+      "note": "Two~0.59mL capsules:assembly plusrework reserve. Lowstrengthsmallmetalfasteners;not medium/highstrength substitute. Clean/degrease,applysmallamount andallowfullcure. Stainless/aluminum cure can be slower;followHenkel instructions and verify curedjoint. Keep off plastic/tire;do not use bearing adhesive. T12: a tiny amount in the metal clamp attachment thread also retains the carrier button screw; keep it off the ASA and allow the prescribed cure. T12: a tiny amount in the metal clamp attachment thread also retains the carrier button screw; keep it off the ASA and allow the prescribed cure.",
       "checked": "2026-10-24 supplier page/cart"
     },
     {
@@ -357,15 +357,15 @@
       "category": "installation",
       "vendor": "BelMetric",
       "sku": "BSH3X20SS",
-      "item": "M3x20 stock socket screw for factory limit holes",
-      "need": 6,
-      "buy": 6,
+      "item": "M3x20 PCB mounting screws only",
+      "need": 2,
+      "buy": 2,
       "unit": "each",
       "unit_price": 0.11,
-      "line_total": 0.66,
+      "line_total": 0.22,
       "url": "https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/",
       "checked": "2026-10-24 supplier page/cart",
-      "note": "M3 electrical hardware:four limit-switch screws,two PCB screws;two extra nuts provideboard standoff. Jacknowusesitsownpanelnut. Keep ordinaryheads forplasticlimits;fieldcheckstacksbeforetrimming."
+      "note": "Two board screws remain. The four old D2VW mounting screws are removed; T12 limits use two M3x16 instead."
     },
     {
       "id": "L_M3_NUT",
@@ -373,14 +373,14 @@
       "vendor": "BelMetric",
       "sku": "NR3SS",
       "item": "M3 stock hex nut",
-      "need": 10,
-      "buy": 10,
+      "need": 6,
+      "buy": 6,
       "unit": "each",
       "unit_price": 0.07,
-      "line_total": 0.7,
+      "line_total": 0.42,
       "url": "https://belmetric.com/hex-nut-a2-stainless-din-934/",
       "checked": "2026-10-24 supplier page/cart",
-      "note": "Four nuts for field limits; six for two board fixings, including four nuts as4.8mm standoff stacks."
+      "note": "Six retained for the two board fixings including standoff stacks. Old four plain limit nuts removed; two NN3SS locknuts used for T12 instead."
     },
     {
       "id": "L_M3_WASHER",
@@ -672,16 +672,16 @@
       "id": "LO,LC",
       "category": "manual controls",
       "vendor": "DigiKey",
-      "sku": "D2VW-01L2-1MS",
-      "item": "Sealed gold-contact roller-lever limits",
+      "sku": "D2HW-C222M",
+      "item": "Sealed gold-contact NC long-lever limits with downward molded leads",
       "need": 2,
       "buy": 2,
       "unit": "each",
-      "unit_price": 12.31,
-      "line_total": 24.62,
-      "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2VW-01L2-1MS/277823",
-      "note": "Microload version,not old5 A silver switch. COM/NC in separate direction loops.300 mm leads,IP67,-40..85 C. Mount on existing frame to sense actual linkage position,not wheel rotations.",
-      "checked": "2026-10-24"
+      "unit_price": 10.29,
+      "line_total": 20.58,
+      "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2HW-C222M/1811914",
+      "note": "T12 replaces old D2VW switches. Black COM/red NC; same two 5V direction loops. Factory M3 mounting ear plus locating post; one carrier screw each. IP67 molded lead model,-40..85C with manufacturer humidity conditions. Independent fine-adjustment slots; actual endpoints/stopping still require commissioning.",
+      "checked": "2026-10-28 supplier listing; not cart"
     },
     {
       "id": "PS1",
@@ -950,10 +950,85 @@
       "url": "https://www.homedepot.com/p/100189012",
       "note": "Local pickup with existing hardware trip;no parcel assumed. Bond capsule to cleaned solid pulley steel,thin0.2mm film,full24h cure. Validate ASA/steel bond;not loose/flaking paint. Also seal Hall solder cavity.",
       "checked": "2026-10-25 public product listing, not checkout"
+    },
+    {
+      "id": "T12_CLAMP",
+      "category": "T12 endpoint mounting",
+      "vendor": "McMaster-Carr",
+      "sku": "88715T713",
+      "item": "Stock flange edge clamp with included closure screw",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 2.7,
+      "line_total": 2.7,
+      "url": "https://www.mcmaster.com/88715T713/",
+      "note": "Single stock metal clamp; no cover holes, print carries switch payload only. Unmodified vendor CAD and source archived.",
+      "checked": "2026-10-28 live supplier page and STEP"
+    },
+    {
+      "id": "T12_M3_16",
+      "category": "T12 endpoint mounting",
+      "vendor": "BelMetric",
+      "sku": "BSH3X16SS",
+      "item": "M3x16 stainless switch mounting screw",
+      "need": 2,
+      "buy": 2,
+      "unit": "each",
+      "unit_price": 0.15,
+      "line_total": 0.3,
+      "url": "https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/?sku=BSH3X16SS",
+      "note": "BUDGET ALLOWANCE ONLY; one per factory switch M3 ear; do not buy four T11 cover bolts.",
+      "checked": "2026-10-28 allowance; not refreshed quote"
+    },
+    {
+      "id": "T12_M3_NYLOC",
+      "category": "T12 endpoint mounting",
+      "vendor": "BelMetric",
+      "sku": "NN3SS",
+      "item": "M3 A2 nylon-insert locknut4mm high",
+      "need": 2,
+      "buy": 2,
+      "unit": "each",
+      "unit_price": 0.12,
+      "line_total": 0.24,
+      "url": "https://belmetric.com/nuts/locking-nylon-insert-nuts/?sku=NN3SS",
+      "note": "BUDGET ALLOWANCE ONLY; two for switches, not eight T11 locknuts.",
+      "checked": "2026-10-28 allowance; not refreshed quote"
+    },
+    {
+      "id": "T12_WASHER",
+      "category": "T12 endpoint mounting",
+      "vendor": "BelMetric",
+      "sku": "WF6SS",
+      "item": "M6 flat washer ID6.4 OD12 t1.6 for carrier bolt",
+      "need": 1,
+      "buy": 1,
+      "unit": "each",
+      "unit_price": 0.08,
+      "line_total": 0.08,
+      "url": "https://belmetric.com/flat-washer-a2-stainless-din-125a/?sku=WF6SS",
+      "note": "BUDGET ALLOWANCE ONLY. Clears stock1/4in6.35mm shank.",
+      "checked": "2026-10-28 allowance; not refreshed quote"
+    },
+    {
+      "id": "T12_BOLT",
+      "category": "T12 endpoint mounting",
+      "vendor": "Home Depot pickup",
+      "sku": "866788 /323371223",
+      "item": "1/4-20x5/8 stainless button screw2pack",
+      "need": 1,
+      "buy": 1,
+      "unit": "2-pack",
+      "unit_price": 4.0,
+      "line_total": 4.0,
+      "url": "https://www.homedepot.com/p/323371223",
+      "note": "BUDGET ALLOWANCE: one installed/one spare; pick up with existing local materials to avoid a new parcel. Existing low-strength threadlocker used only in metal thread.",
+      "checked": "2026-10-28 product specification;4USD allowance, not destination quote"
     }
   ],
-  "stock_subtotal_usd": 418.08,
-  "stock_subtotal_status": "Retained M4 prices plus dated M5 public listings; changed baskets not checkout-quoted.",
+  "stock_subtotal_usd": 420.64,
+  "stock_subtotal_status": "Mixed historical checked prices, new supplier reference prices and4.62USD of explicit small-hardware/local-bolt allowances. Not a fresh basket or delivered quote.",
   "removed_m4_ids": [
     "BUF1",
     "C1",
@@ -1009,8 +1084,8 @@
     "tax_tariff_scope": "No final taxes, duty or exact delivered total verified; do not add stale M4 tariffs as if current."
   },
   "stock_plus_pcb_estimate_before_all_shipping_usd": [
-    471.08,
-    511.08
+    473.64,
+    513.64
   ],
   "final_delivered_total_usd": null,
   "shipping_note": "M5 DigiKey basket changed; no fresh shipping/tariff quote. McMaster freight intentionally unconfirmed. JLCcountry-level31.49display is not94131checkout. PriorM4shipping/tariffallowances are not reused as verified costs.",
@@ -1021,5 +1096,15 @@
     "tools/solder/heatshrink/thermal attachment consumables if not owned"
   ],
   "orders_placed": false,
-  "network_status": "Matter over Wi-Fi selected and compiled; BLE commissioning, local operation independent."
+  "network_status": "Matter over Wi-Fi selected and compiled; BLE commissioning, local operation independent.",
+  "prior_stock_subtotal_usd": 418.08,
+  "mount_revision": "revisions/rev-t12-clamp-limits",
+  "mount_prints": [
+    {
+      "file": "revisions/rev-t12-clamp-limits/print/Shared_limit_carrier.stl",
+      "quantity": 1,
+      "material": "ASA",
+      "price": null
+    }
+  ]
 }

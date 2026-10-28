@@ -25,3 +25,7 @@ The additive [T10 model](../../revisions/rev-t10-endpoint-switches/README.md) no
 ## Compact revision
 
 The current [T11 candidate](../../revisions/rev-t11-compact-limits/README.md) rotates the same switch bodies axially into the 37 mm gap. Two identical small ASA saddles replace the T10 long standoffs and metal extension. Existing arm/rod actuation and electronics are unchanged. Actual site endpoints and hot-print performance still require commissioning.
+
+## Clamp-on revision — 2026-10-28
+
+The current [T12 model](../../revisions/rev-t12-clamp-limits/README.md) uses one stock metal edge clamp and a shared ASA carrier with independent switch slots. Smaller D2HW-C222M sealed NC long-lever switches replace the D2VW pair to clear their wire exits. No new flange holes or wire port; the measured rod/gap and original drive/base files are preserved. T11 remains a prior milestone. Actual endpoints, clamp grip, flange-edge access and hot commissioning remain physical checks.

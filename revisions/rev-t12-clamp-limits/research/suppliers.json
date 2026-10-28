@@ -1,0 +1,30 @@
+{
+  "date": "2026-10-28",
+  "clamp": {
+    "sku": "88715T713",
+    "vendor": "McMaster-Carr",
+    "url": "https://www.mcmaster.com/88715T713/",
+    "each_USD": 2.7,
+    "source": "Observed supplier product page and downloaded no-thread STEP. Clamp has included set screw.",
+    "for_flange": "flat or tapered; max15.875mm",
+    "throat_mm": 12.7,
+    "catalog_dimensions_mm": [
+      34.925,
+      28.575,
+      34.925
+    ]
+  },
+  "switch": {
+    "sku": "D2HW-C222M",
+    "url": "https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2HW-C222M/1811914",
+    "each_USD": 10.29,
+    "contact": "SPST-NC gold alloy",
+    "ambient_C": [
+      -40,
+      85
+    ],
+    "ip": "IP67 molded lead model",
+    "electrical_compatibility": "Same NC two-wire 5V loop; existing M5 R10/R11 3.9kohm => nominal1.282mA. Same5V1mA minimum-applicable-load reference as old gold switch. No PCB or firmware change."
+  },
+  "purchase_status": "No order or quote checkout; current availability/tax/shipping not guaranteed."
+}

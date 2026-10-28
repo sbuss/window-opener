@@ -1,0 +1,9 @@
+Ref,Installed quantity,Part,Description,Buy link,Reference price USD,Notes
+LO LC,2,D2HW-C222M,Sealed gold-contact NC long-lever switch with molded downward leads,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2HW-C222M/1811914,20.58,Replaces two D2VW switches; two-wire NC input unchanged
+CLAMP,1,88715T713,Stock metal flange clamp with included closure screw,https://www.mcmaster.com/88715T713/,2.70,Joins existing McMaster order; no drilling or purchased-part machining
+CARRIER,1,Shared_limit_carrier.stl,ASA shared carrier with independent switch slots and wire grooves,,Not quoted,Print one; replaces both T11 saddles
+CARRIER_BOLT,1,Everbilt866788,1/4-20x5/8 stainless button screw; buy2pack,https://www.homedepot.com/p/323371223,4.00 allowance,Local pickup; one installed and one spare; price/location not checkout verified
+CARRIER_WASH,1,WF6SS,M6 A2 washer ID6.4 OD12 t1.6 clearing1/4in shank,https://belmetric.com/flat-washer-a2-stainless-din-125a/?sku=WF6SS,0.08 allowance,Joins existing BelMetric order
+SWITCH_SCREW,2,BSH3X16SS,M3x16 A2 socket screw through factory M3 ear,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/?sku=BSH3X16SS,0.30 allowance,Two installed; omit four old limit M3x20 and four T11 cover M3x16
+SWITCH_NUT,2,NN3SS,M3 A2 nylon-insert locking nut4mm high,https://belmetric.com/nuts/locking-nylon-insert-nuts/?sku=NN3SS,0.24 allowance,Two installed instead of eight T11 mount locknuts
+SWITCH_WASH,4,WF3SS,M3 A2 washer ID3.2 OD7 t0.5,https://belmetric.com/flat-washer-a2-stainless-din-125a/?sku=WF3SS,0.28 previously allocated,Four installed; no twelve-extra T11 mount washers needed

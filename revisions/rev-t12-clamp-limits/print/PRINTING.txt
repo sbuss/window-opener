@@ -1,0 +1,9 @@
+T12 clamp-on limit-switch carrier
+Print ONE Shared_limit_carrier.stl. Units mm;100% scale.
+Use supplied orientation: broad clamp foot down. Bounds52.0x91.5x54.92mm; fits200x200mm bed.
+ASA for installed bracket. PLA only for cool static fit checking.
+Start0.4mm nozzle,0.20mm layers,4-5walls,5top/bottom layers,40%infill,5mmbrim.
+SUPPORTS REQUIRED under arms and switch seats. Inspect your actual slice.
+Clear all support from locating-post slots, M3 slots, carrier hole and wire grooves.
+No printer-specific slice or physical print has been validated.
+Read ../README.md for assembly, endpoint adjustment and hot commissioning.

@@ -1,0 +1,13 @@
+{
+  "python_syntax": true,
+  "javascript_syntax": true,
+  "local_links_checked": 12,
+  "all_links_exist": true,
+  "procurement_rows": 69,
+  "procurement_csv_json_parity": true,
+  "stock_merchandise_budget_usd": 420.64,
+  "endpoint_A_ui": "A TRIPPED; B released",
+  "endpoint_B_ui": "A released; B TRIPPED",
+  "browser_warning_error_logs": [],
+  "review_image": "clamp_mount_review.png"
+}

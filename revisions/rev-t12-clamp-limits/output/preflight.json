@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "mount_fasteners_have_clear_seats_and_holes": true,
+    "actuators_do_not_penetrate_arm": true,
+    "new_mounts_clear_moving_linkage": true,
+    "new_mounts_clear_fixed_structure_and_rod": true,
+    "all_inherited_mesh_parts_preserved": true,
+    "measured_rod_diameter": true,
+    "measured_37mm_gap": true,
+    "bodies_inside_axial_gap": true,
+    "no_new_cover_holes": true,
+    "clamp_fixed_jaw_seated": true,
+    "clamp_screw_seated": true,
+    "stock_metal_clamp": true,
+    "one_printed_carrier": true,
+    "LIMIT_A_endpoint_operates": true,
+    "LIMIT_A_endpoint_above_total_travel": true,
+    "LIMIT_A_released_midstroke": true,
+    "LIMIT_A_max_depression": true,
+    "LIMIT_B_endpoint_operates": true,
+    "LIMIT_B_endpoint_above_total_travel": true,
+    "LIMIT_B_released_midstroke": true,
+    "LIMIT_B_max_depression": true
+  },
+  "moving": [],
+  "fixed": [],
+  "self": [],
+  "lever": []
+}
