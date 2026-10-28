@@ -1,0 +1,34 @@
+{
+  "baseline": {
+    "renderer": "legacy",
+    "frames": 12,
+    "mean_ms": 496.100000000001,
+    "max_ms": 554.7000000000116,
+    "samples_ms": [
+      554.7,
+      512,
+      486.6,
+      529.3,
+      472.1,
+      483.2,
+      505.9,
+      460.2,
+      496.3,
+      499.3,
+      493,
+      460.6
+    ]
+  },
+  "current": {
+    "renderer": "Three.js r180",
+    "frames": 60,
+    "mean_ms": 0.8400000000042686,
+    "max_ms": 1.599999999976717,
+    "mean_frame_interval_ms": 16.667254237288113,
+    "pose_updates_during_orbit": 0,
+    "geometry_rebuilt_during_orbit": 0,
+    "parts": 142,
+    "geometry_triangles": 684082
+  },
+  "scope": "Same browser and default switch-detail view; CPU draw timings exclude asynchronous GPU completion. RAF intervals include presentation cadence. All CAD triangles retained."
+}

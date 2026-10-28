@@ -1,0 +1,13 @@
+{
+  "endpoint_A": "TRIPPED/released",
+  "endpoint_B": "released/TRIPPED",
+  "animation_advanced_from_degrees": 18,
+  "animation_observed_degrees": 21.82,
+  "pointer_orbit": true,
+  "cover_toggle": true,
+  "overview": true,
+  "idle_start_frames": "688",
+  "idle_end_frames": "688",
+  "idle_no_frames": true,
+  "warning_error_logs": []
+}

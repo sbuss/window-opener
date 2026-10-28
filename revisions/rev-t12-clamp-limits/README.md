@@ -2,6 +2,8 @@
 
 [Interactive model](output/motion_review.html) · [FreeCAD](cad/transom_endpoint_t12.FCStd) · [Assembly STEP](cad/transom_endpoint_t12.step) · [Carrier STL](print/Shared_limit_carrier.stl) · [Mount BOM](mount_bom.csv)
 
+The interactive and static review pages now use a locally bundled Three.js GPU renderer. All CAD meshes and motion equations are retained; camera movement no longer rebuilds the triangles. See [renderer validation and performance evidence](viewer/README.md). This is a preview update, with no mechanical or manufacturing change.
+
 One **stock McMaster 88715T713 metal beam/edge clamp** grips the free edge of the existing 5 mm flange. Its included set screw closes against the opposite face. One keyed ASA carrier supports both limit switches from the clamp's factory 1/4-20 attachment hole. The existing flange has **no new mounting holes and no wire pass-through**. The existing rod/shaft opening remains context geometry, not a request to drill or enlarge it. T11 is preserved separately.
 
 The two switches change to **Omron D2HW-C222M**, sealed gold-contact normally closed switches with 20 mm straight hinge levers and downward molded leads. The old 33 mm D2VW axial arrangement left its wire exit against the cover; merely removing that hole would pinch the leads. The smaller cases and downward exits avoid that issue. No added rotating collar/tab is used: the existing arm presses the factory levers. These are straight-lever switches, not roller switches.

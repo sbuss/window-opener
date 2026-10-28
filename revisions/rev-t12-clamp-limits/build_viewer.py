@@ -48,3 +48,6 @@ def stats(path):
 old=stats(ROOT/'revisions/rev-t11-compact-limits/output/model_data.json');new=stats(R/'output/model_data.json')
 report=dict(scope='Switches, actuators, mounts and fasteners; wire routing excluded for comparable scope. Generic washers/locknuts are counted separately; no claim of fewer total pieces.',prior=old,current=new,axis_reductions_percent=[round((a-b)/a*100,1)for a,b in zip(old['envelope_mm'],new['envelope_mm'])])
 (R/'output/compactness.json').write_text(json.dumps(report,indent=2)+'\n')
+# Replace the legacy per-triangle frame builder with retained GPU meshes.
+from viewer.build_three import build
+build(s,data,R/'output')

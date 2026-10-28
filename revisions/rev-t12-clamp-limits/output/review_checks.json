@@ -1,7 +1,7 @@
 {
   "python_syntax": true,
   "javascript_syntax": true,
-  "local_links_checked": 12,
+  "local_links_checked": 18,
   "all_links_exist": true,
   "procurement_rows": 69,
   "procurement_csv_json_parity": true,
@@ -9,5 +9,11 @@
   "endpoint_A_ui": "A TRIPPED; B released",
   "endpoint_B_ui": "A released; B TRIPPED",
   "browser_warning_error_logs": [],
-  "review_image": "clamp_mount_review.png"
+  "review_image": "threejs_review.png",
+  "renderer": "Three.js r180",
+  "gpu_packaging_check_count": 8,
+  "motion_matrix_point_checks": 6390,
+  "animation_advances_at_60fps": true,
+  "pointer_orbit_checked": true,
+  "cover_and_overview_checked": true
 }

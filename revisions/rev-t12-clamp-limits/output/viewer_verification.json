@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "checks": {
+    "same_parameters": true,
+    "all_142_parts": true,
+    "all_triangle_indices_exact": true,
+    "float32_error_under_0_00004mm": true,
+    "no_decimation": true,
+    "mechanical_release_unchanged": true,
+    "all_page_assets_local_and_present": true,
+    "javascript_syntax": true
+  },
+  "exact_triangles": 684082,
+  "max_float32_error_mm": 7.61718749231477e-06,
+  "local_links_checked": 18,
+  "preserved_files": [
+    "revisions/rev-t12-clamp-limits/output/model_data.json",
+    "revisions/rev-t12-clamp-limits/cad/LIMIT_A_mount_reference.step",
+    "revisions/rev-t12-clamp-limits/cad/LIMIT_B_mount_reference.step",
+    "revisions/rev-t12-clamp-limits/cad/build_limits.py",
+    "revisions/rev-t12-clamp-limits/cad/parameters.json",
+    "revisions/rev-t12-clamp-limits/cad/transom_endpoint_t12.FCStd",
+    "revisions/rev-t12-clamp-limits/cad/transom_endpoint_t12.step",
+    "revisions/rev-t12-clamp-limits/print/PRINTING.txt",
+    "revisions/rev-t12-clamp-limits/print/Shared_limit_carrier.step",
+    "revisions/rev-t12-clamp-limits/print/Shared_limit_carrier.stl",
+    "revisions/rev-t12-clamp-limits/mount_bom.csv"
+  ]
+}
