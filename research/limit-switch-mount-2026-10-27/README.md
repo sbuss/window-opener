@@ -17,3 +17,7 @@ The 21.5 mm rod measurement supersedes the 16 mm photo-derived cross-shaft place
 The current M5.2 buying list includes two Omron D2VW-01L2-1MS switches, four M3 switch screws and their nuts/washers, and field wiring. The cover-mounted adjustable switch brackets and their attachment hardware are not yet selected or covered by the published total. A separate rod clamp/tab is no longer part of the preferred concept; the 21.5 mm rod and 37 mm axial clearance remain useful site dimensions.
 
 Before releasing mount hardware, establish open/closed rod angles, an existing-arm contact path that holds the appropriate switch actuated at each endpoint, clearance/overtravel and measured stopping allowance. Keep switch bodies rigidly mounted to stationary structure and allow roller overtravel without using switches as hard stops. Bracket screw lengths must account for the 5 mm mounting substrate plus actual bracket/washer/nut stack. No physical or CAD fit approval is implied by this record.
+
+## Modeled arrangement
+
+The additive [T10 model](../../revisions/rev-t10-endpoint-switches/README.md) now shows the existing arm, two stock roller-lever switches, direct standoffs and one flat extension. It uses the measured 21.5 mm rod and 37 mm axial gap; inherited endpoint angles and arm profile remain provisional. T9 manufacturing and base fit-print geometry remain preserved. See the T10 BOM for the mounting additions, which are outside the prior subtotal.

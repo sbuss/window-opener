@@ -13,6 +13,13 @@ if len(sys.argv)==3 and sys.argv[1]=='--fit-print':
     assert target.is_relative_to(root) and (target/'verify_fit.py').is_file()
     runpy.run_path(str(target/'verify_fit.py'),run_name='__main__')
     raise SystemExit(0)
+# Additive endpoint-switch assembly has no changes to the T9 manufacturing set.
+if len(sys.argv)==3 and sys.argv[1]=='--endpoint-mount':
+    import runpy
+    target=(root/sys.argv[2]).resolve()
+    assert target.is_relative_to(root) and (target/'verify.py').is_file()
+    runpy.run_path(str(target/'verify.py'),run_name='__main__')
+    raise SystemExit(0)
 # Optional current revision audit; the original root-model check remains the default.
 if len(sys.argv)>1:
     assert len(sys.argv)==3 and sys.argv[1]=='--revision'

@@ -1,5 +1,7 @@
 # T9 mechanics / M5.2 Wi-Fi controller buying list
 
+> **2026-10-27 switch-mount supplement:** [T10 mount BOM](../../revisions/rev-t10-endpoint-switches/mount_bom.csv) adds two 35 mm and two 40 mm stock spacers, M3 mounting hardware and one small flat extension. Those additions have not been added to the subtotal below. The existing two Omron switches are reused. Four switch M3×20 screws are replaced by M3×16; PCB hardware remains unchanged.
+
 Stock merchandise **$418.08** including the Hall pickup, extra wire and epoxy. Add **estimated$53–93** for5bareboards/2SMT-assembledcarriers: **$471.08–511.08 before shipping,tax,metalwork and printing**. One set of modules included; second assembled carrier is a spare. User chose estimate rather than JLC sign-in. No order placed.
 
 Matter over Wi-Fi is selected. Controller stays at shaded wall switch;20ft route includes flexible service loop. New Hall head uses3extra22AWG wires;limits use4,motor2x16AWG. No extra hub,shaft,bearing or PCB for pickup.

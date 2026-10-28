@@ -1,0 +1,9 @@
+Ref,Installed quantity,Part,Description,Buy link,Procurement change
+"LO,LC",2,Omron D2VW-01L2-1MS,Existing listed gold-contact roller-lever switch,https://www.digikey.com/en/products/detail/omron-electronics-inc-emc-div/D2VW-01L2-1MS/277823,Already on M5.2 list; no duplicate purchase
+LS35,2,Wurth970350366,"35 mm M3 F/F aluminum spacer, 6AF",https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970350366/9488512,Added; A switch
+LS40,2,Wurth970400366,"40 mm M3 F/F aluminum spacer, 6AF",https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/970400366/9488514,Added; B switch
+LS_M3_10,4,M3x10 DIN912 A2,Socket screws from cover/extension into spacers,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Added
+LS_M3_16,6,M3x16 DIN912 A2,"Four switch screws, two extension cover bolts",https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Replaces four M3x20 switch screws; PCB hardware unchanged
+LS_WASH,12,M3 washer ID3.2 OD7 t0.5,"Four switch, four spacer/cover and four extension washers",https://belmetric.com/flat-washer-a2-stainless-din-125a/,Includes four already allocated to limits; eight additional
+LS_NUT,2,M3 DIN934 A2,Extension attachment nuts,https://belmetric.com/hex-nut-a2-stainless-din-934/,Reuse two of four nuts previously allocated to limits
+L01,1,L01_extension_cut_mm.dxf,39.5x43x3.175 mm flat 6061-T6 plate,,New simple fabricated attachment plate; no bending or threading
