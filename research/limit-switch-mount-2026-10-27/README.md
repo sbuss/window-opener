@@ -1,6 +1,6 @@
 # Endpoint switch mounting measurements — 2026-10-27
 
-The user proposes one clamp-on actuating tab on the rotating output rod and two roller-lever endpoint switches on the existing stationary pulley cover at the rod support. This senses actual linkage angle. These are separate from the eight-pulse pulley pickup.
+The preferred arrangement now reuses the existing screw-driven swing/crank arm as the actuator for two roller-lever endpoint switches mounted on adjustable brackets on the stationary pulley cover. The user supplied a close-up identifying that arm. This removes the separate rod clamp and actuating tab if its sweep provides safe contact at both endpoints. It senses actual linkage angle, separately from the eight-pulse pulley pickup.
 
 | Measurement | User report |
 |---|---:|
@@ -14,6 +14,6 @@ The clarification photo establishes the left 37 mm as exposed axial rod length b
 
 The 21.5 mm rod measurement supersedes the 16 mm photo-derived cross-shaft placeholder for future context CAD regeneration. It does not change the measured 27 mm worm housing tube or the 6 mm motor/drive axle. Production CAD, metal manufacturing files and fit-print geometry have not been regenerated in this measurement-only update.
 
-The current M5.2 buying list includes two Omron D2VW-01L2-1MS switches, four M3 switch screws and their nuts/washers, and field wiring. It does not include a selected rod clamp/tab or the new switch brackets and their attachment hardware. Those are not covered by the published total. Select a clamp expressly compatible with 21.5 mm OD; do not assume a larger fixed-bore collar will close correctly.
+The current M5.2 buying list includes two Omron D2VW-01L2-1MS switches, four M3 switch screws and their nuts/washers, and field wiring. The cover-mounted adjustable switch brackets and their attachment hardware are not yet selected or covered by the published total. A separate rod clamp/tab is no longer part of the preferred concept; the 21.5 mm rod and 37 mm axial clearance remain useful site dimensions.
 
-Before releasing mount hardware, establish open/closed rod angles, a tab profile that holds the appropriate switch actuated at each endpoint, clearance/overtravel and measured stopping allowance. Keep switch bodies rigidly mounted to stationary structure and allow roller overtravel without using switches as hard stops. Bracket screw lengths must account for the 5 mm mounting substrate plus actual bracket/washer/nut stack. No physical or CAD fit approval is implied by this record.
+Before releasing mount hardware, establish open/closed rod angles, an existing-arm contact path that holds the appropriate switch actuated at each endpoint, clearance/overtravel and measured stopping allowance. Keep switch bodies rigidly mounted to stationary structure and allow roller overtravel without using switches as hard stops. Bracket screw lengths must account for the 5 mm mounting substrate plus actual bracket/washer/nut stack. No physical or CAD fit approval is implied by this record.

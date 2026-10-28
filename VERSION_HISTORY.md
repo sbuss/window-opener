@@ -1,3 +1,7 @@
+## Existing swing-arm endpoint actuator concept — 2026-10-27
+
+User photo identifies the existing screw-driven rotating swing arm as the preferred limit-switch actuator. Updated the mounting record to reuse it, eliminating the proposed separate rod clamp/tab if endpoint sweep and roller contact permit. Two adjustable cover-mounted switch brackets remain to be selected. Recorded site dimensions retained. No geometry or manufacturing changes; physical endpoint poses, bracket reach, overtravel/endpoint hold and stopping clearance remain unchecked. Documentation-only local revision.
+
 ## Endpoint switch mount measurements — 2026-10-27
 
 Recorded user-reported 21.5 mm rotating output rod OD, 5 mm flange thickness, 51 mm flange height, 37 mm left space and approximately 12 inches right space in research/limit-switch-mount-2026-10-27. Rod OD supersedes the 16 mm photo-derived context assumption; the measured 27 mm worm housing is a different component. A subsequent user clarification photo establishes the left 37 mm as exposed axial rod length between the existing rotating arm/collar and the stationary cover plate, replacing the initial lateral-space interpretation. Right-side end datums remain unconfirmed. No geometry regeneration or production/print file changes. Existing switches, M3 hardware and wiring are listed; rod clamp/tab and cover brackets remain unselected and outside the current price. JSON/docs and purchasing-list presence checked; no physical fit or motion validation. Local history only.
