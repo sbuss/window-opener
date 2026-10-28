@@ -6,7 +6,10 @@ projection and demand rendering. There are no CDN or runtime network dependencie
 
 The previous viewer did vertex transforms, normal shading, transparent triangle
 sorting, array allocation and GPU uploads on every frame. The new path uploads
-each mesh once; camera orbit changes the root matrix and projection. Mechanical
+each mesh once; camera orbit changes the root matrix with fixed projection scale
+and a fixed world-space target. Fitting happens only on initial load, a view
+preset or an explicit focus-mode change. Scroll controls zoom; resize updates
+aspect without refitting. Mechanical
 motion changes part matrices, including an affine spring stretch. Only the two
 dynamic rods use stock Three.js geometry; the 142 CAD components retain every
 triangle from `output/model_data.json`. No CAD simplification or fabrication
@@ -24,6 +27,7 @@ Validation:
 ```
 python3 revisions/rev-t12-clamp-limits/viewer/verify_viewer.py
 node revisions/rev-t12-clamp-limits/viewer/verify_motion.mjs
+node revisions/rev-t12-clamp-limits/viewer/verify_camera.mjs
 ```
 
 The first checks every vertex/index against the source, local assets and the

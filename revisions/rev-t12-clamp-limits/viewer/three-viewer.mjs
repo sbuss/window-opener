@@ -1,5 +1,6 @@
 import * as THREE from './vendor/three.module.min.js';
 import {createKinematics} from './kinematics.mjs';
+import {createFraming} from './camera-framing.mjs';
 
 const el = id => document.getElementById(id), cv = el('view');
 const script = document.querySelector('script[data-scene]');
@@ -58,6 +59,8 @@ let ay=1.05,ax=.52,zoom=1,panX=0,panY=0,drag=null,pending=false;
 let playing=false,last=0,direction=1,poseKey='',frames=0,poseUpdates=0;
 let animatedTheta=18;
 let width=0,height=0,benchmarking=false;
+const framing=createFraming();
+let fitNeeded=true,pixelsPerUnit=1;
 const v0=new THREE.Vector3(),v1=new THREE.Vector3(),axis=new THREE.Vector3(0,1,0);
 const samples=[];
 function visible(m){
@@ -100,10 +103,6 @@ function updatePose(theta,release){
   el('readout').textContent=`Housing ${(s.phi*180/Math.PI).toFixed(2)}° · A–B ${s.len.toFixed(1)} mm`;
   el('limitstate').textContent=P.limit_switches.map(c=>c.id.replace('LIMIT_','End ')+': '+(limitDep(c,theta)>=3?'TRIPPED':'released')).join(' · ');
 }
-function rotate(p){
-  const [x,y,z]=p,u=Math.cos(ay)*x+Math.sin(ay)*z,d=-Math.sin(ay)*x+Math.cos(ay)*z;
-  return [u,Math.cos(ax)*y-Math.sin(ax)*d,Math.sin(ax)*y+Math.cos(ax)*d];
-}
 function draw(){
   pending=false;
   const start=performance.now(),W=cv.clientWidth,H=cv.clientHeight;
@@ -116,33 +115,37 @@ function draw(){
     mesh.material.color.setRGB(...(selected===m.name?[.84,.55,.25]:m.color));
   }
   rods.forEach(m=>m.visible=el('structure').checked);
-  const points=el('detailmode').checked
-    ?corners([[-85,-25,85],[30,70,190]])
-    :M.filter(visible).flatMap(m=>corners(m.bounds));
-  const box=new THREE.Box3().setFromPoints(points.map(p=>new THREE.Vector3(...rotate(p))));
-  const size=box.getSize(v0),center=box.getCenter(v1);
-  const scale=Math.min((W-65)/(size.x||1),(H-75)/(size.y||1))*zoom;
-  root.matrix.set(Math.cos(ay),0,Math.sin(ay),-center.x+panX,
-    Math.sin(ax)*Math.sin(ay),Math.cos(ax),-Math.sin(ax)*Math.cos(ay),-center.y+panY,
-    -Math.cos(ax)*Math.sin(ay),Math.sin(ax),Math.cos(ax)*Math.cos(ay),-center.z,
+  if(fitNeeded){
+    const points=el('detailmode').checked
+      ?corners([[-85,-25,85],[30,70,190]])
+      :M.filter(visible).flatMap(m=>corners(m.bounds));
+    framing.fit(points,ay,ax,W,H);fitNeeded=false;
+  }
+  const {center,scale,halfWidth,halfHeight}=framing.project(ay,ax,W,H,zoom);
+  pixelsPerUnit=scale;
+  root.matrix.set(Math.cos(ay),0,Math.sin(ay),-center[0]+panX,
+    Math.sin(ax)*Math.sin(ay),Math.cos(ax),-Math.sin(ax)*Math.cos(ay),-center[1]+panY,
+    -Math.cos(ax)*Math.sin(ay),Math.sin(ax),Math.cos(ax)*Math.cos(ay),-center[2],
     0,0,0,1);
   root.matrixWorldNeedsUpdate=true;
-  camera.left=-W/2/scale;camera.right=W/2/scale;
-  camera.top=H/2/scale;camera.bottom=-H/2/scale;camera.updateProjectionMatrix();
+  camera.left=-halfWidth;camera.right=halfWidth;
+  camera.top=halfHeight;camera.bottom=-halfHeight;camera.updateProjectionMatrix();
   renderer.render(scene,camera);
   frames++;samples.push(performance.now()-start);if(samples.length>120)samples.shift();
   status.textContent=`Three.js · ${renderer.info.render.triangles.toLocaleString()} visible triangles · ${renderer.info.render.calls} draws · ${(samples.reduce((a,b)=>a+b,0)/samples.length).toFixed(1)} ms CPU/frame`;
   status.dataset.frames=frames;status.dataset.poseUpdates=poseUpdates;
   status.dataset.meshes=meshes.length;
+  status.dataset.cameraHalfHeight=halfHeight;
+  status.dataset.cameraTarget=JSON.stringify(framing.target());
 }
 function request(){if(!pending&&!benchmarking){pending=true;requestAnimationFrame(draw);}}
 for(const id of ['structure','roof','drive','adapter','rejected','crank','release','plates','cover','detailmode']){
-  const element=el(id);if(element)element.oninput=request;
+  const element=el(id);if(element)element.oninput=()=>{if(id==='detailmode')fitNeeded=true;request();};
 }
 el('part').append(new Option('None',''));
 M.filter(m=>m.group!=='rejected').forEach(m=>el('part').append(new Option(m.name.replaceAll('_',' '),m.name)));
 el('part').onchange=()=>{el('note').textContent=M.find(m=>m.name===el('part').value)?.note||'Measured model; physical stopping margins require installation checks.';request();};
-function preset(y,x,detail){ay=y;ax=x;zoom=1;panX=panY=0;el('detailmode').checked=detail;request();}
+function preset(y,x,detail){ay=y;ax=x;zoom=1;panX=panY=0;el('detailmode').checked=detail;fitNeeded=true;request();}
 el('detail').onclick=()=>preset(1.05,.52,true);
 el('iso').onclick=()=>preset(1.05,.52,false);
 el('side').onclick=()=>preset(Math.PI/2,0,el('detailmode').checked);
@@ -162,7 +165,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden)stop();});
 cv.onpointerdown=e=>{drag=[e.clientX,e.clientY,e.shiftKey||e.button===2];cv.setPointerCapture(e.pointerId);};
 cv.onpointermove=e=>{
   if(!drag)return;
-  if(drag[2]){panX+=(e.clientX-drag[0])/3/zoom;panY-=(e.clientY-drag[1])/3/zoom;}
+  if(drag[2]){panX+=(e.clientX-drag[0])/pixelsPerUnit;panY-=(e.clientY-drag[1])/pixelsPerUnit;}
   else {ay+=(e.clientX-drag[0])*.008;ax+=(e.clientY-drag[1])*.008;}
   drag=[e.clientX,e.clientY,drag[2]];request();
 };

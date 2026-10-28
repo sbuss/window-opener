@@ -1,3 +1,9 @@
+## T12 fixed-scale camera orbit — 2026-10-28
+
+Preview-only follow-up on `codex/t12-threejs-preview`. Removes automatic rotated-bounds refitting on each draw. Initial load, explicit view presets and focus-mode changes fit once; orbit, animation, part selection and visibility toggles preserve the world-space target and zoom. Scroll still zooms; resize preserves the vertical view span and updates aspect. Panning now converts pixels to world units using the actual view scale.
+
+Verified 120 asymmetric-model orbit poses retain identical orthographic extents and target, explicit zoom halves the view span, resize preserves vertical scale, and a view preset can refit. Browser drag retained half-height92.61128218242455 and target[-27.5,22.5,137.5] exactly; scroll changed half-height to24.888627495573292. Browser warning/error logs empty; review screenshot saved. All8 mesh packaging/preservation checks still pass. CAD, manufacturing files and physical validation status unchanged; no remote push.
+
 ## T12 Three.js preview renderer — 2026-10-28
 
 Branch: `codex/t12-threejs-preview`. Preview-only update; native model, CAD generator/parameters, assembly/reference STEP, print files, BOM and control design remain byte-identical to T12 milestone `c902a02`. Replaces the CPU per-triangle frame builder with locally bundled Three.js r180 WebGL2 rendering, indexed GPU buffers and per-part affine matrices. Camera orbit does not rebuild geometry or update mechanical poses. All 142 CAD components / 684,082 triangles retained; no decimation. Both interactive and static render pages use the new path, with locally served binary mesh data and no CDN dependency. Fixed animation accumulation/slider resolution so high-frame-rate playback advances rather than rounding small steps to zero. Geometry stays on GPU; rendering stops when idle and animation stops when backgrounded.

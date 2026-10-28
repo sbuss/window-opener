@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "before": {
+    "height": "92.61128218242455",
+    "target": "[-27.5,22.5,137.5]"
+  },
+  "after_orbit": {
+    "height": "92.61128218242455",
+    "target": "[-27.5,22.5,137.5]"
+  },
+  "after_scroll_half_height": "24.888627495573292",
+  "warning_error_logs": []
+}

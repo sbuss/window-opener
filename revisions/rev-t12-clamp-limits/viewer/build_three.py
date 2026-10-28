@@ -61,7 +61,8 @@ def build(source, data, output):
     metadata_hash = hashlib.sha256((output / 'scene.json').read_bytes()).hexdigest()[:12]
     binary_hash = hashlib.sha256(binary).hexdigest()[:12]
     module_hash = hashlib.sha256((HERE / 'three-viewer.mjs').read_bytes() +
-                                  (HERE / 'kinematics.mjs').read_bytes()).hexdigest()[:12]
+                                  (HERE / 'kinematics.mjs').read_bytes() +
+                                  (HERE / 'camera-framing.mjs').read_bytes()).hexdigest()[:12]
     page = source[:source.index('<script>')]
     page = page.replace('id="crank" type="range" min="-68" max="48" step=".5"',
                         'id="crank" type="range" min="-68" max="48" step=".01"')
