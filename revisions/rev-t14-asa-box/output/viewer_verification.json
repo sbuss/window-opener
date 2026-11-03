@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "same_parameters": true,
+    "all_parts": true,
+    "all_triangle_indices_exact": true,
+    "float32_error_under_0_00004mm": true,
+    "no_decimation": true,
+    "source_milestones_unchanged": true,
+    "all_page_assets_local_and_present": true,
+    "javascript_syntax": true
+  },
+  "exact_triangles": 687030,
+  "max_float32_error_mm": 7.61718749231477e-06,
+  "local_links_checked": 14,
+  "preserved_files": [
+    "revisions/rev-t13-rotating-limits/cad/transom_endpoint_t13.FCStd",
+    "revisions/rev-t13-rotating-limits/output/model_data.json",
+    "revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd",
+    "prototypes/t9-fit-print/print/FIT_01_base.stl"
+  ]
+}

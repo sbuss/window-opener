@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "printer_STL_count": 9,
+  "printer_quantity_total": 16,
+  "zip_bytes": 889641,
+  "zip_sha256": "42ab84b1127773a789ad1ac7b6cd9b495c0473bc75143ed8960346d635d78ab5",
+  "native_sha256": "b8bfeaa2703b403536c330f87bba9baf8047843cd1109ed08def83990aaaad2f",
+  "self_contained_viewer": true,
+  "embedded_binary_and_poster_exact": true,
+  "browser_interaction_tested": false,
+  "browser_limitation": "Local browser use disabled in Work settings;actual CAD geometry rendered offline and viewer syntax/matrices/camera behavior verified.",
+  "geometry_export_checks": 85,
+  "nominal_exact_pairs": 325,
+  "combined_linkage_release_poses": 90,
+  "minimum_clearances_mm": {
+    "ASA_Roof_bridge / ASA_Front_jaw": 2.1205588303531493,
+    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167,
+    "S_printed_nose_guard / Stealth_tire": 6.6000000000001195
+  },
+  "physical_validation": false
+}

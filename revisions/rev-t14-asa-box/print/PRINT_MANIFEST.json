@@ -1,0 +1,252 @@
+{
+  "revision": "T14 ASA working prototype",
+  "units": "mm",
+  "scale_percent": 100,
+  "bed_mm": [
+    200,
+    200
+  ],
+  "print_rows": [
+    {
+      "name": "ASA_Main_tray",
+      "file": "01_chassis",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        164.5,
+        69.91620252129869
+      ],
+      "volume_mm3": 376370.78097896645,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Roof_bridge",
+      "file": "02_roof",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        147.20000000000005,
+        16.233797478701373
+      ],
+      "volume_mm3": 161382.24000367156,
+      "rotation_axis": "x",
+      "rotation_deg": -90
+    },
+    {
+      "name": "S_printed_nose_guard",
+      "file": "03_nose",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        67.05000000000001,
+        61.0
+      ],
+      "volume_mm3": 111070.59559780016,
+      "rotation_axis": "x",
+      "rotation_deg": 180
+    },
+    {
+      "name": "ASA_Front_jaw",
+      "file": "04_front_jaw",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.0,
+        53.19,
+        19.080000000000023
+      ],
+      "volume_mm3": 50015.74581084188,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Rear_hanger",
+      "file": "05_rear_hanger",
+      "quantity": 1,
+      "dimensions_mm": [
+        32.954528443980216,
+        40.74486488564257,
+        66.0
+      ],
+      "volume_mm3": 32141.16004501478,
+      "rotation_axis": "y",
+      "rotation_deg": 90
+    },
+    {
+      "name": "Hall_carrier_ASA",
+      "file": "06_pickup_bracket",
+      "quantity": 1,
+      "dimensions_mm": [
+        25.690000000000005,
+        26.470000000000002,
+        38.00000000000001
+      ],
+      "volume_mm3": 4104.659803187985,
+      "rotation_axis": "y",
+      "rotation_deg": 90
+    },
+    {
+      "name": "LIMIT_collar_half_A",
+      "file": "07_collar_A",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.69673474865502,
+        32.875988004302954,
+        17.000000000000014
+      ],
+      "inherited": true
+    },
+    {
+      "name": "LIMIT_collar_half_B",
+      "file": "07_collar_B",
+      "quantity": 1,
+      "dimensions_mm": [
+        61.36331164262387,
+        32.38651620792889,
+        17.000000000000014
+      ],
+      "inherited": true
+    }
+  ],
+  "magnet_capsule_quantity": 8,
+  "support_profile_validated": false,
+  "physical_proven": false,
+  "files": {
+    "STL/07_collar_A.stl": {
+      "bytes": 206484,
+      "sha256": "7759fc05152e1f839260d6dbc8481392160b17d174461fbc30417f9ae0a204e1"
+    },
+    "STL/07_collar_B.stl": {
+      "bytes": 222884,
+      "sha256": "5715229c1ba9e581a2d5eae2c38a3760d3ae838695664a370d1beff1b5197ea4"
+    },
+    "STL/04_front_jaw.stl": {
+      "bytes": 128484,
+      "sha256": "425c08682bdd0d201a654bb395de4f42d4a6ca7374ab3e1b5458ea210a715585"
+    },
+    "STL/03_nose.stl": {
+      "bytes": 45484,
+      "sha256": "4cf7d898ec9f00f73e782a01fb5bfa14c5e59dc071bf8aa8432afcbc1808d419"
+    },
+    "STL/06_pickup_bracket.stl": {
+      "bytes": 56484,
+      "sha256": "b07787ed78ec8e2674a653aea9dbea169282cc10463bd015165153f43189cc3a"
+    },
+    "STL/05_rear_hanger.stl": {
+      "bytes": 118884,
+      "sha256": "78cfd50b08b5a0842cf3dd7e143ba66e547916dc72330460eda65166793cbbed"
+    },
+    "STL/08_magnet_capsule.stl": {
+      "bytes": 50084,
+      "sha256": "219cbaa966ac664d681a49bb6daa93958ccb89c7f551fe82f3bf706094bfe0c7"
+    },
+    "STL/02_roof.stl": {
+      "bytes": 257684,
+      "sha256": "37d4779602c479b47581f4bfa53ec186d26a1d8dfdab36a53421a2f5fd11a6d6"
+    },
+    "STL/01_chassis.stl": {
+      "bytes": 752684,
+      "sha256": "23714c6b04a8481af9d9d4ac9f048a5e29435d33a34c8b7851ce86823fcc4e2c"
+    },
+    "REFERENCE_STEP/01_chassis.step": {
+      "bytes": 207271,
+      "sha256": "54efc526307a6c9b48981703979430981df53f898c9383d6b6fbbdd64954b108"
+    },
+    "REFERENCE_STEP/04_front_jaw.step": {
+      "bytes": 25841,
+      "sha256": "8d8b583876868ea94adba806638cdac6c6d2fd6306056647c6c38f013ab119a4"
+    },
+    "REFERENCE_STEP/03_nose.step": {
+      "bytes": 25661,
+      "sha256": "633e32c8611e84ab409bb3cf2bef961e584436921622cb56cf50d7c21a1b8e95"
+    },
+    "REFERENCE_STEP/08_magnet_capsule.step": {
+      "bytes": 5568,
+      "sha256": "4819735f4b6ec269025488d091ca2e8186afd8955b843c38f4276a45dde41a59"
+    },
+    "REFERENCE_STEP/06_pickup_bracket_installed.step": {
+      "bytes": 55980,
+      "sha256": "ed18f661bc7a967bd73f62ff917e706e1297adebf75984e51f357596211d0117"
+    },
+    "REFERENCE_STEP/04_front_jaw_installed.step": {
+      "bytes": 24710,
+      "sha256": "dd7caf46461f9697392564246e38467bf1101a77898601abb8a7589b04f9a878"
+    },
+    "REFERENCE_STEP/07_collar_A.step": {
+      "bytes": 100376,
+      "sha256": "88dddd8c4f8d71c44da6d999bc75bebd552f9ec3735abdcd495579f6e5f26f86"
+    },
+    "REFERENCE_STEP/05_rear_hanger.step": {
+      "bytes": 63836,
+      "sha256": "38dbac5fdb5dfa1a0f5f6b2f57001cc3e661769b3be0d4f6d6a1805a66beba6b"
+    },
+    "REFERENCE_STEP/02_roof_installed.step": {
+      "bytes": 59245,
+      "sha256": "41ca958bfd4032acf085287f0a633023de1b014e4a1c96be6ac20908fe87c3bd"
+    },
+    "REFERENCE_STEP/05_rear_hanger_installed.step": {
+      "bytes": 59163,
+      "sha256": "843c4b98ecca5880c27a9491a80ad90093b853847f75a9aedaf28b0307fc0b17"
+    },
+    "REFERENCE_STEP/07_collar_B.step": {
+      "bytes": 123774,
+      "sha256": "bf21951dbb0f58aeef6c904c691810f4a324468ece67f4a271813529d613f91a"
+    },
+    "REFERENCE_STEP/01_chassis_installed.step": {
+      "bytes": 200014,
+      "sha256": "4a71a674ec778c184da2d01e52816ef6dc606831f4445ecb7ab4b53d682dde35"
+    },
+    "REFERENCE_STEP/06_pickup_bracket.step": {
+      "bytes": 59126,
+      "sha256": "871940f517603e07e352412fb0f84c2f1aed5fafc0381d3a9cce0c3f58761d37"
+    },
+    "REFERENCE_STEP/03_nose_installed.step": {
+      "bytes": 24851,
+      "sha256": "995feae5d71723874baab3752d3e1b586f8c61c1594b8921040d5498b7084341"
+    },
+    "REFERENCE_STEP/02_roof.step": {
+      "bytes": 62091,
+      "sha256": "66014eb2685ceec719185f4cab44346c27df2fa3abc960bb96afe7d1638cbb24"
+    },
+    "START_HERE.txt": {
+      "bytes": 1580,
+      "sha256": "51662b924dd9fe62db55cc32e2cb9aa44079081bd478e6701bf70689ec834158"
+    },
+    "DESIGN_OVERVIEW.md": {
+      "bytes": 545,
+      "sha256": "337cdf48b1cf9fd1955a690e41d7e8a6cec52781dcdb16c79726994f3007c920"
+    },
+    "PRINTING.md": {
+      "bytes": 5394,
+      "sha256": "82925d1a05d3d55113b09db81939226cfa0653ddc3fb3cf0778f8144033c8acf"
+    },
+    "ASSEMBLY.md": {
+      "bytes": 5469,
+      "sha256": "1bb08bcb56e3123050e26d18bcff70510b68772ca5500299475cf32979291246"
+    },
+    "hardware_bom.csv": {
+      "bytes": 1786,
+      "sha256": "947a41734262a9a7f45593f3a2e98dbeb25f4e73519b991b7a3b5ac7f3b21356"
+    },
+    "REVIEW/assembled.png": {
+      "bytes": 58982,
+      "sha256": "bd554fc83d6c48dfb8f76b9d96723b13d92cd2ff60ba13dca6edff72e3540911"
+    },
+    "REVIEW/cutaway.png": {
+      "bytes": 93717,
+      "sha256": "523d2e18e7554fd06874dcda2372e86fa7f697def03eb7d93accd3f26bb4b543"
+    },
+    "REVIEW/export_verification.json": {
+      "bytes": 3779,
+      "sha256": "ff3f9a6ef57d0d10765fc11a1074530350c62f86e9eff4525e2d84f51bbfc885"
+    },
+    "REVIEW/motion_checks.json": {
+      "bytes": 948,
+      "sha256": "1f8e2143e6b7212386ec3af27086770269e0a3bcc49e540d27012fb2bacd228d"
+    },
+    "REVIEW/load_screen.json": {
+      "bytes": 3856,
+      "sha256": "391124a21e6c52f1ab57f44ca485625d0d9cda8be20fbbbced45bbc79b2d3e3e"
+    }
+  }
+}

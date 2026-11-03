@@ -1,0 +1,79 @@
+{
+  "revision": "T14",
+  "passed": true,
+  "checks": {
+    "max_spring_within_catalog": true,
+    "nominal_and_max_roof_under_assumed_6MPa": true,
+    "front_jaw_max_under_assumed_6MPa": true,
+    "rear_hinge_max_under_assumed_6MPa": true,
+    "313N_local_screen_under_assumed_10MPa": true,
+    "box150N_under_assumed_6MPa": true,
+    "floor_washer_300N_bearing_under_6MPa": true,
+    "steel_washer_max_under_100MPa_screen": true,
+    "roof_deflection_max_under_1mm_assumed_E": true
+  },
+  "method": "Simple beam/net-section and bearing screens; no FEA,stress concentrations,joint slip or creep-life prediction.",
+  "assumptions": {
+    "temperature_target_C": 60,
+    "ASA_effective_E_MPa": 500.0,
+    "ASA_sustained_screen_MPa": 6.0,
+    "ASA_brief_screen_MPa": 10.0,
+    "hot_values_are_designer_assumptions": true,
+    "solid_infill_required": true,
+    "roof_net_depth_mm": 15.5,
+    "roof_loaded_thickness_mm": 16.233797478701355,
+    "physical_proof": false
+  },
+  "spring_cases": [
+    {
+      "force_N": 154.798112,
+      "roof_bridge_bending_MPa": 4.320147403742045,
+      "roof_bridge_simple_beam_deflection_mm": 0.5123708000084898,
+      "roof_foreaft_bending_MPa": 1.713472522631579,
+      "front_jaw_foreaft_MPa": 3.2921473472222225,
+      "front_jaw_cross_bending_MPa": 0.5888943067739231,
+      "front_jaw_combined_screen_MPa": 3.8810416539961454,
+      "rear_hinge_pad_bending_MPa": 3.4890633809166043,
+      "left_yoke_bridge_force_N": 136.68343931914893,
+      "steel_fender_washer_bending_screen_MPa": 66.27379797423254,
+      "roof_spreader_bearing_MPa": 0.3953287019591278,
+      "roof_pocket_punch_shear_MPa": 0.2701412796720707
+    },
+    {
+      "force_N": 209.066416,
+      "roof_bridge_bending_MPa": 5.834681848652355,
+      "roof_bridge_simple_beam_deflection_mm": 0.6919950472059229,
+      "roof_foreaft_bending_MPa": 2.3141726639473688,
+      "front_jaw_foreaft_MPa": 4.446290965277778,
+      "front_jaw_cross_bending_MPa": 0.795345760547962,
+      "front_jaw_combined_screen_MPa": 5.24163672582574,
+      "rear_hinge_pad_bending_MPa": 4.7122407813673926,
+      "left_yoke_bridge_force_N": 184.60119710638298,
+      "steel_fender_washer_bending_screen_MPa": 89.50771581232759,
+      "roof_spreader_bearing_MPa": 0.5339209489875886,
+      "roof_pocket_punch_shear_MPa": 0.36484598180818556
+    },
+    {
+      "force_N": 313.599624,
+      "roof_bridge_bending_MPa": 8.752022772978535,
+      "roof_bridge_simple_beam_deflection_mm": 1.0379925708088844,
+      "roof_foreaft_bending_MPa": 3.4712589959210534,
+      "front_jaw_foreaft_MPa": 6.6694364479166675,
+      "front_jaw_cross_bending_MPa": 1.1930186408219434,
+      "front_jaw_combined_screen_MPa": 7.862455088738611,
+      "rear_hinge_pad_bending_MPa": 7.06836117205109,
+      "left_yoke_bridge_force_N": 276.9017956595745,
+      "steel_fender_washer_bending_screen_MPa": 134.2615737184914,
+      "roof_spreader_bearing_MPa": 0.8008814234813829,
+      "roof_pocket_punch_shear_MPa": 0.5472689727122784
+    }
+  ],
+  "box_sidewall_only_bending_MPa": 3.5552953215934706,
+  "floor_spreader_300N_bearing_MPa": 3.0646009581237874,
+  "floor_spreader_note": "Four recessed12OD steel washers under stock spacers;300N per-seat sensitivity includes assumed bolt preload,not a published tightening torque.",
+  "closed_box_4Nm_torsion_shear_MPa": 0.06589655558703945,
+  "clamp_preload_note": "Use flat washers and captive nuts. Snug without crushing; published metal bolt torques are unsuitable for ASA. Actual grip/retightening/creep require hot-cycle check.",
+  "actual_motor_thermal_qualification": false,
+  "source": "https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf",
+  "source_scope": "ASA supplier room-temperature data/HDT and print dependence only; not a source for the assumed hot allowables."
+}

@@ -1,3 +1,5 @@
+> New optional variant: [T14 — printed ASA structural box](revisions/rev-t14-asa-box/README.md), with [printer ZIP](revisions/rev-t14-asa-box/print/T14_ASA_print_package.zip). The metal model below remains preserved.
+
 > Current release: [T9 model and validation](CURRENT_MODEL.md), [buying list](PARTS_TO_BUY.md), [M4 maintained controls](controls/manual-m4/README.md). The earlier guide below is historical.
 
 # Transom window motorization

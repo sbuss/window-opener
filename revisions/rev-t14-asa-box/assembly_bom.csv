@@ -1,0 +1,182 @@
+Model component,Part/specification,Role,Notes
+Motor_clamp_37,1400-0032-0037,follower,"Stock37mm clamp,24mm foot-to-body-axis plus10mm metal spacers. Body axis7mm above output;output stays27mm above floor. Same32mm foot pitch."
+PM37_motor_envelope,Pololu4742,follower,"Pololu37D30:1:36.8mm gearbox,34.8mm motor,52.2mm body plus5mm terminals. Output axis7mm below body. Manufacturer drawing envelope;not a custom motor."
+PM37_output_shaft,included with Pololu4742,follower,"Stock6mm D shaft,16mm exposed beyond6mm boss;22mm tip from face. Drawing5.4mm across flat. No extra thrust/radial wheel load on motor."
+Stock_6mm_D_shaft,2101-0006-0060,follower,Purchased6x60mm stainless D shaft. Full-length flat;manufacturer explicitly matches this shaft family to1614 bearing cartridge. Alloy/yield/fatigue not published;do not inherit17-4 capacity. No641 bearing bond.
+Flexible_6_to_6_coupler,4002-0006-0006,follower,Q5 25 mm coupling; rear axial stop via 2 mm spacer. Rear4mm spacer meets coupling;0.15mm cold gap is before the rear INNER ring. Front2mm spacer meets Nub and front inner ring. Rear inner journal remains unbonded for thermal slip.
+Stealth_hub,am-3156_blk,follower,"50.8 mm diameter, 25.4 mm width; 60A black tread. Stock Nub mounting pattern."
+Stealth_tire,am-3156_blk,follower,"50.8 mm diameter, 25.4 mm width; 60A black tread. Stock Nub mounting pattern."
+HD_Nub_0,am-4308,follower,6 mm D bore; 8 mm pilot; four 6-32 holes on 16 mm bolt circle. Rotate 45 degrees to match wheel holes.
+HD_Nub_1,am-4308,follower,6 mm D bore; 8 mm pilot; four 6-32 holes on 16 mm bolt circle. Rotate 45 degrees to match wheel holes.
+Wheel_6_32_screw_0,6-32 x 1-1/4 inch,follower,Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks.
+Wheel_6_32_screw_1,6-32 x 1-1/4 inch,follower,Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks.
+Wheel_6_32_screw_2,6-32 x 1-1/4 inch,follower,Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks.
+Wheel_6_32_screw_3,6-32 x 1-1/4 inch,follower,Nominal screw envelope. 25.4 mm wheel + 6.35 mm Nub engagement; thread mesh is excluded from interference checks.
+Existing_pulley,,housing,"Measured126ODx23.62wide,9.93groove mouth. Groove depth/profile proxy only;outer lips are tire contacts."
+Operator_tube,,housing,"Measured27mm bare OD. Display crop ends atZ=-210;actual tube continues,cap station unmeasured."
+Housing_trunnion_boss_left,,housing,User-identified swivel; position and dimensions estimated.
+Housing_trunnion_boss_right,,housing,User-identified swivel; position and dimensions estimated.
+Front_inner_race_spacer,1521-0008-0020,follower,Stock inner-ring spacer;rear4mm/front2mm. Rear spacer ends0.15mm before rear inner ring;front touches Nub and front inner ring. Rear journal remains unbonded to float axially. See Q17_INTERFACE_CONTROL.md.
+Stock_bearing_cartridge,1614-0016-0006,follower,"Stock dual-bearing6mm block,nominal32ODx16wide. Two supplier-installed bearings;11mm centre spacing. No machined enclosure bearing fits. Source CAD nominal only;no manufacturer hot/load capacity published."
+Stock_bearing_floor_clamp,1400-0032-0032,follower,"Stock32mm clamp;24mm axis height,32mm M4 foot pattern. Feet seat on3mm floor pads. Clamp adjustment holds the supplier32mm dual-bearing cartridge;no custom bearing-seat bore."
+Existing_worm_head_casting,,housing,Collar clearance envelope inferred from26.85leg top minus5.34gap;profile is a proxy.
+Existing_cover_flange_-1,,housing,"Measured16.51 strip width,4.48 thickness,lower topY=-26.85;upper flange mirrored. Remaining stepped profile is approximate."
+Existing_cover_bolt_-1_-55,,housing,"Existing yoke bolts point vertically;keptclearanduntouched. Photo-derivedstations,not new fasteners."
+Existing_cover_bolt_-1_-85,,housing,"Existing yoke bolts point vertically;keptclearanduntouched. Photo-derivedstations,not new fasteners."
+Existing_cover_flange_1,,housing,"Measured16.51 strip width,4.48 thickness,lower topY=-26.85;upper flange mirrored. Remaining stepped profile is approximate."
+Existing_cover_bolt_1_-55,,housing,"Existing yoke bolts point vertically;keptclearanduntouched. Photo-derivedstations,not new fasteners."
+Existing_cover_bolt_1_-85,,housing,"Existing yoke bolts point vertically;keptclearanduntouched. Photo-derivedstations,not new fasteners."
+Existing_yoke_front_return,,housing,Vertical front return joins upper/lower legs behindpulley. Local shape is a clearance proxy;not a new part.
+Existing_swivel_pad,,housing,Existing integral swivel pad joins tube to transversetrunnion;photo-based keepoutextends toZ=-140.
+Conduit_entry_fitting,166-21001,follower,"Rear metal-mounted entry:4.7498mm flange,1.5mm seal,3.5mm defined nut;27mm ASA clearance. Nominal thread projection1.2502mm. Route wires around motor;see rear_entry_checks.json."
+Conduit_entry_seal,166-50501,follower,"Rear metal-mounted entry:4.7498mm flange,1.5mm seal,3.5mm defined nut;27mm ASA clearance. Nominal thread projection1.2502mm. Route wires around motor;see rear_entry_checks.json."
+Conduit_entry_locknut,166-50126,follower,"Rear metal-mounted entry:4.7498mm flange,1.5mm seal,3.5mm defined nut;27mm ASA clearance. Nominal thread projection1.2502mm. Route wires around motor;see rear_entry_checks.json."
+Rear_U_bolt,National N222-422,adapter,Stock1/4x1-1/8x2-1/4 stainless U-bolt;included nuts. No clamp-boss thread depth assumption.
+Rear_U_nut_-17.4625,included1/4-20 nut,adapter,Nut bears directly on3.175mm steel;no extra spacer/washer. U-bolt grip/torque needs installed acceptance.
+Rear_U_nut_17.4625,included1/4-20 nut,adapter,Nut bears directly on3.175mm steel;no extra spacer/washer. U-bolt grip/torque needs installed acceptance.
+T_motor_spacer_-16,1502-0006-0100,follower,Stock10mm metal spacer / M4x20 floor screw for eccentric37D motor;retained floor holes.
+T_motor_spacer_16,1502-0006-0100,follower,Stock10mm metal spacer / M4x20 floor screw for eccentric37D motor;retained floor holes.
+T_bearing_spacer_-16,1502-0006-0030,follower,Purchased metal spacer under stock mounting foot.
+T_bearing_spacer_16,1502-0006-0030,follower,Purchased metal spacer under stock mounting foot.
+Rear_inner_race_spacer,1521-0008-0040,follower,4mm spacer;0.15mm rear inner-ring clearance. Motor/coupling return2mm forward;11mm axle grip.
+Stock_rear_hinge_fixed_leaf,GN237-AL-30-30-A-EL,adapter,Catalog-envelope reconstruction;stock casting fillets simplified.
+Stock_rear_hinge_moving_leaf,included hinge,follower,
+Stock_rear_hinge_pin,included hinge pin,adapter,
+Front_drawbolt,M5x70 DIN7991 A2,adapter,Stock countersunk spring adjuster with WFNSH5SS metal finishing washer. Slot/preload adjustment retained.
+Front_slot_top_washer,WFNSH5SS,adapter,
+Front_slot_bottom_washer,DIN9021 M5 A2 5.3x15x1.2,adapter,
+Front_slot_jamnut,DIN980 M5 A2 AML5SS,adapter,
+Spring_bottom_washer,DIN9021 M5 A2 15ODx1.2,adapter,
+Spring_adjust_locknut,DIN980 M5 A2 AML5SS,adapter,
+Spring_stop_sleeve,McMaster92871A063,adapter,
+Front_compression_spring,McMaster2006N318,spring,
+Spring_top_washer,DIN9021 M6 18OD x1.6,spring,Larger stock spring bearing washer;raised seat retains21mm spring length.
+Hall_carrier_ASA,Hall_carrier_ASA,adapter,Revised mounting foot for ASA front jaw and stock washer bridge; Hall sensor position unchanged.
+Magnet_capsule_ASA,Magnet_capsule_ASA,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+DRV5033_body_envelope,DRV5033_body_envelope,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet,N802_magnet,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Head_100nF_envelope,Head_100nF_envelope,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Pickup_washer_-22,Pickup_washer_-22,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Pickup_nut_-22,Pickup_nut_-22,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_1,Magnet_capsule_instance_1,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_1,N802_magnet_1,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_2,Magnet_capsule_instance_2,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_2,N802_magnet_2,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_3,Magnet_capsule_instance_3,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_3,N802_magnet_3,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_4,Magnet_capsule_instance_4,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_4,N802_magnet_4,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_5,Magnet_capsule_instance_5,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_5,N802_magnet_5,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_6,Magnet_capsule_instance_6,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_6,N802_magnet_6,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+Magnet_capsule_instance_7,Magnet_capsule_instance_7,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+N802_magnet_7,N802_magnet_7,adapter,M5.2 eight-pulse pickup; see ENCODER.md
+LIMIT_clamp_121_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
+LIMIT_clamp_121_washer_0,WF3SS,limits,M3 washer.
+LIMIT_clamp_121_washer_1,WF3SS,limits,M3 washer.
+LIMIT_clamp_121_nut,NN3SS,limits,Stock M3 locking nut.
+LIMIT_clamp_159_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
+LIMIT_clamp_159_washer_0,WF3SS,limits,M3 washer.
+LIMIT_clamp_159_washer_1,WF3SS,limits,M3 washer.
+LIMIT_clamp_159_nut,NN3SS,limits,Stock M3 locking nut.
+LIMIT_A_body,D2HW-C222M,limits,Sealed gold NC Omron long-lever switch on rotating collar. Same electrical loop as T12.
+LIMIT_A_body_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
+LIMIT_A_body_washer_0,WF3SS,limits,M3 washer.
+LIMIT_A_body_washer_1,WF3SS,limits,M3 washer.
+LIMIT_A_body_nut,NN3SS,limits,Stock M3 locking nut.
+LIMIT_A_lead_bundle,Included switch leads,wiring,OEM leads tied to rotating carrier; stationary transition uses a slack service loop.
+LIMIT_B_body,D2HW-C222M,limits,Sealed gold NC Omron long-lever switch on rotating collar. Same electrical loop as T12.
+LIMIT_B_body_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
+LIMIT_B_body_washer_0,WF3SS,limits,M3 washer.
+LIMIT_B_body_washer_1,WF3SS,limits,M3 washer.
+LIMIT_B_body_nut,NN3SS,limits,Stock M3 locking nut.
+LIMIT_B_lead_bundle,Included switch leads,wiring,OEM leads tied to rotating carrier; stationary transition uses a slack service loop.
+LIMIT_collar_half_A,Print Collar_half_A.stl x1,limits,ASA split collar half with switch seat; low-force sensing only. Fit/creep/grip require commissioning.
+LIMIT_collar_half_B,Print Collar_half_B.stl x1,limits,ASA split collar half with switch seat; low-force sensing only. Fit/creep/grip require commissioning.
+LIMIT_A_lever,Included D2HW-C222M lever,limit_actuator,"Factory long lever rotates with bar, depressed only by existing roof underside."
+LIMIT_B_lever,Included D2HW-C222M lever,limit_actuator,"Factory long lever rotates with bar, depressed only by existing roof underside."
+LIMIT_service_loop_0,Included switch leads,limit_flex,Constant-diameter four-lead service-loop envelope; fit actual smooth slack bends.
+LIMIT_service_loop_1,Included switch leads,limit_flex,Constant-diameter four-lead service-loop envelope; fit actual smooth slack bends.
+LIMIT_service_loop_2,Included switch leads,limit_flex,Constant-diameter four-lead service-loop envelope; fit actual smooth slack bends.
+LIMIT_service_loop_3,Included switch leads,limit_flex,Constant-diameter four-lead service-loop envelope; fit actual smooth slack bends.
+LIMIT_service_loop_4,Included switch leads,limit_flex,Constant-diameter four-lead service-loop envelope; fit actual smooth slack bends.
+ASA_recessed_seat_washer_-16_-85.85,M4 washer 12OD x1,follower,Recessed steel load spreader under stock spacer;top remains at original floor datum.
+ASA_recessed_seat_washer_-16_-29.7,M4 washer 12OD x1,follower,Recessed steel load spreader under stock spacer;top remains at original floor datum.
+ASA_motor_screw_-16,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_motor_screw_-16_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_bearing_screw_-16,M4x20 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_bearing_screw_-16_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_bearing_extra_washer_-16_0,M4 washer 12OD x1,follower,Additional standard washer limits female thread insertion to4mm.
+ASA_bearing_extra_washer_-16_1,M4 washer 12OD x1,follower,Additional standard washer limits female thread insertion to4mm.
+ASA_recessed_seat_washer_16_-85.85,M4 washer 12OD x1,follower,Recessed steel load spreader under stock spacer;top remains at original floor datum.
+ASA_recessed_seat_washer_16_-29.7,M4 washer 12OD x1,follower,Recessed steel load spreader under stock spacer;top remains at original floor datum.
+ASA_motor_screw_16,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_motor_screw_16_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_bearing_screw_16,M4x20 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_bearing_screw_16_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_bearing_extra_washer_16_0,M4 washer 12OD x1,follower,Additional standard washer limits female thread insertion to4mm.
+ASA_bearing_extra_washer_16_1,M4 washer 12OD x1,follower,Additional standard washer limits female thread insertion to4mm.
+ASA_hinge_screw_False_-9,M4x30 DIN7991 A2,follower,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_washer_False_-9,M4 washer 12OD x1,follower,12OD load spreader.
+ASA_hinge_nut_False_-9,M4 locknut DIN985 A2,follower,M4 locknut.
+ASA_hinge_screw_False_9,M4x30 DIN7991 A2,follower,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_washer_False_9,M4 washer 12OD x1,follower,12OD load spreader.
+ASA_hinge_nut_False_9,M4 locknut DIN985 A2,follower,M4 locknut.
+ASA_hinge_screw_True_-9,M4x30 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_washer_True_-9,M4 washer 12OD x1,adapter,12OD load spreader.
+ASA_hinge_nut_True_-9,M4 locknut DIN985 A2,adapter,M4 locknut.
+ASA_hinge_screw_True_9,M4x30 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_washer_True_9,M4 washer 12OD x1,adapter,12OD load spreader.
+ASA_hinge_nut_True_9,M4 locknut DIN985 A2,adapter,M4 locknut.
+ASA_nose_screw_-31,M4x30 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_nose_screw_-31_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_nose_nut_-31,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_nose_lower_washer_-31,M4 washer 12OD x1,follower,Stock underside load spreader.
+ASA_nose_screw_31,M4x30 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_nose_screw_31_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_nose_nut_31,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_nose_lower_washer_31,M4 washer 12OD x1,follower,Stock underside load spreader.
+ASA_Main_tray,Printed ASA,follower,"10mm floor,7mm walls,integral roof posts and reinforced hinge wall. Structural ASA chassis."
+ASA_roof_screw_-32_-151,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_roof_screw_-32_-151_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_roof_nut_-32_-151,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_roof_spreader_-32_-151,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
+ASA_roof_screw_32_-151,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_roof_screw_32_-151_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_roof_nut_32_-151,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_roof_spreader_32_-151,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
+ASA_roof_screw_-32_-111,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_roof_screw_-32_-111_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_roof_nut_-32_-111,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_roof_spreader_-32_-111,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
+ASA_roof_screw_32_-111,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_roof_screw_32_-111_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_roof_nut_32_-111,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_roof_spreader_32_-111,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
+ASA_roof_screw_-35_-82,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_roof_screw_-35_-82_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_roof_nut_-35_-82,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_roof_spreader_-35_-82,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
+ASA_roof_screw_35_-82,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
+ASA_roof_screw_35_-82_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
+ASA_roof_nut_35_-82,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
+ASA_roof_spreader_35_-82,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
+ASA_Roof_bridge,Printed ASA,follower,Structural screw-on roof; wide spring seat supported by both box sidewalls. Remove before motor service.
+S_printed_nose_guard,Printed ASA,follower,Separate low front guard and tire floor; no axle loads. Two bottom M4 screws; rear overlap leaves motor base within200mm bed.
+ASA_front_clamp_screw_-23.5,M4x35 DIN912 A2,adapter,Stock M4 socket screw; length excludes head.
+ASA_front_clamp_screw_-23.5_washer,M4 washer 12OD x1,adapter,Stock flat bearing washer.
+ASA_front_bridge_-23.5,DIN9021 M12 37OD x3,adapter,Stock washer; no fabricated metal keeper.
+ASA_front_reducer_-23.5,DIN9021 M6 18OD x1.6,adapter,Stock washer; no fabricated metal keeper.
+ASA_front_M4_-23.5,DIN125 M4 9OD x0.8,adapter,Stock washer; no fabricated metal keeper.
+ASA_front_primary_nut_-23.5,DIN934 M4 A2,adapter,Primary steel clamp nut; tighten before pickup bracket.
+ASA_front_clamp_screw_23.5,M4x30 DIN912 A2,adapter,Stock M4 socket screw; length excludes head.
+ASA_front_clamp_screw_23.5_washer,M4 washer 12OD x1,adapter,Stock flat bearing washer.
+ASA_front_bridge_23.5,DIN9021 M12 37OD x3,adapter,Stock washer; no fabricated metal keeper.
+ASA_front_reducer_23.5,DIN9021 M6 18OD x1.6,adapter,Stock washer; no fabricated metal keeper.
+ASA_front_M4_23.5,DIN125 M4 9OD x0.8,adapter,Stock washer; no fabricated metal keeper.
+ASA_front_primary_nut_23.5,DIN934 M4 A2,adapter,Primary steel clamp nut; tighten before pickup bracket.
+ASA_Front_jaw,Printed ASA,adapter,12mm ASA load plate. M12 steel fender washers bridge the yoke; locating posts do not carry preload.
+ASA_U_washer_-17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
+ASA_U_washer_17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
+ASA_Rear_hanger,Printed ASA,adapter,"12mm ASA saddle with27.4mm concave tube seat and11mm hinge pad,with side gussets; stock U-bolt and hinge retained."

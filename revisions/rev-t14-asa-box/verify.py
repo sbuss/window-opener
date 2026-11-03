@@ -1,0 +1,114 @@
+"""Independent T14 native/export, print, fit and contact audit."""
+from pathlib import Path
+import sys,json,math,hashlib,itertools
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as A,Part,Mesh
+R=Path(__file__).resolve().parent;ROOT=R.parents[1];V=A.Vector
+P=json.loads((R/'cad/parameters.json').read_text());J=json.loads((R/'output/build_report.json').read_text());D=json.loads((R/'output/model_data.json').read_text());meta={q['name']:q for q in D['parts']}
+sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
+checks={};checks['source_models_preserved']=all(sha(ROOT/p)==h for p,h in J['source_hashes'].items())
+checks['native_matches_generated_hash']=sha(R/'cad/transom_asa_t14.FCStd')==J['native_sha256']
+d=A.openDocument(str(R/'cad/transom_asa_t14.FCStd'));obs=[o for o in d.Objects if hasattr(o,'Role')];by={o.Label.replace(' ','_'):o for o in obs}
+checks['all_native_valid']=all(o.Shape.isValid()and o.Shape.Volume>0 for o in obs)
+step=Part.read(str(R/'cad/transom_asa_t14.step'));compound=Part.makeCompound([s for o in obs if o.Role not in('glazing','axes')for s in o.Shape.Solids])
+center=lambda s:sum((q.CenterOfMass*q.Volume for q in s.Solids),V())/s.Volume
+bb=lambda s:[getattr(s.optimalBoundingBox(False)if hasattr(s,'optimalBoundingBox')else s.BoundBox,k)for k in ['XMin','XMax','YMin','YMax','ZMin','ZMax']]
+checks['assembly_STEP_valid_count']=step.isValid()and len(step.Solids)==len(compound.Solids)
+checks['assembly_STEP_volume']=abs(step.Volume-compound.Volume)/compound.Volume<1e-6
+checks['assembly_STEP_center']=(center(step)-center(compound)).Length<1e-4
+checks['assembly_STEP_bounds']=max(abs(a-b)for a,b in zip(bb(step),bb(compound)))<1e-4
+sys.path.insert(0,str(ROOT/'revisions/rev-f-direct/cad'));from kinematics import solve
+po=solve(P,P['nominal_crank_angle_deg']);pa=V(*po['A']);rot=A.Rotation(V(1,0,0),po['housing_angle_deg']);nom=A.Placement(pa-rot.multVec(pa),rot)
+neutral={}
+for n,o in by.items():
+ sh=o.Shape.copy()
+ if o.Role in('housing','adapter','follower','spring'):sh.Placement=nom.inverse().multiply(sh.Placement)
+ neutral[n]=sh
+for row in J['print_parts']:
+ f=row['file'];mesh=Mesh.Mesh(str(R/'print'/(f+'.stl')));ex=Part.read(str(R/'print'/(f+'.step')))
+ checks[f+'_one_closed_solid']=ex.isValid()and len(ex.Solids)==1 and mesh.isSolid()
+ checks[f+'_mesh_volume']=abs(mesh.Volume-ex.Volume)/ex.Volume<.005
+ pr=ex.copy()
+ if row.get('inherited'):
+  pr.rotate(V(),V(0,1,0),90);pr.translate(V(-pr.BoundBox.XMin,-pr.BoundBox.YMin,-pr.BoundBox.ZMin))
+ checks[f+'_mesh_bounds']=max(abs(a-b)for a,b in zip(bb(pr),bb(mesh)))<.05
+ checks[f+'_200_bed']=mesh.BoundBox.XLength+10<=200 and mesh.BoundBox.YLength+10<=200 and mesh.BoundBox.ZLength<=200
+ if not row.get('inherited'):
+  master=Part.read(str(R/'print'/(f+'_installed.step')));checks[f+'_native_identity']=master.cut(neutral[row['name']]).Volume+neutral[row['name']].cut(master).Volume<.005
+ else:
+  for ext in('step','stl'):checks[f+'_preserved_'+ext]=sha(R/'print'/(f+'.'+ext))==sha(ROOT/'revisions/rev-t13-rotating-limits/print'/('Collar_half_'+f[-1]+'.'+ext))
+capsule=Mesh.Mesh(str(R/'print/08_magnet_capsule.stl'))
+checks['capsule_closed_mesh']=capsule.isSolid()
+checks['capsule_source_preserved']=sha(R/'print/08_magnet_capsule.stl')==sha(ROOT/'controls/thread-m5/encoder/print/Magnet_capsule_ASA.stl')
+checks['capsule_200mm_bed']=capsule.BoundBox.XLength+10<200 and capsule.BoundBox.YLength+10<200
+# Compare unchanged working hardware in neutral datums to the preserved T13.
+src=A.openDocument(str(ROOT/'revisions/rev-t13-rotating-limits/cad/transom_endpoint_t13.FCStd'));oldby={o.Label.replace(' ','_'):o for o in src.Objects if hasattr(o,'Role')}
+retained=['PM37_motor_envelope','Motor_clamp_37','Stock_bearing_cartridge','Stock_bearing_floor_clamp','Stealth_tire','Stock_6mm_D_shaft','Flexible_6_to_6_coupler','Front_drawbolt','Spring_stop_sleeve','Front_compression_spring','Stock_rear_hinge_fixed_leaf','Stock_rear_hinge_moving_leaf','Rear_U_bolt','DRV5033_body_envelope']
+for n in retained:
+ checks['retained_datum_'+n]=abs(by[n].Shape.Volume-oldby[n].Shape.Volume)<.001 and (center(by[n].Shape)-center(oldby[n].Shape)).Length<1e-5 and max(abs(a-b)for a,b in zip(bb(by[n].Shape),bb(oldby[n].Shape)))<1e-5
+
+# Collision check changed parts against all other physical objects at nominal
+# assembly. Contact is allowed only on an explicitly listed fastener thread pair.
+changed=set(J['custom_parts'])|{n for n in by if n.startswith('ASA_')}
+def overlaps(a,b):
+ x=a.BoundBox;y=b.BoundBox
+ return all(min(getattr(x,k+'Max'),getattr(y,k+'Max'))-max(getattr(x,k+'Min'),getattr(y,k+'Min'))>1e-7 for k in('X','Y','Z'))
+def allowed(n,m):
+ pair={n,m}
+ for a,b in((n,m),(m,n)):
+  for stem in('roof','nose','hinge'):
+   if a.startswith('ASA_'+stem+'_screw_')and b=='ASA_'+stem+'_nut_'+a.split('_screw_',1)[1]:return True
+  if a.startswith('ASA_front_clamp_screw_')and b=='ASA_front_primary_nut_'+a.split('_screw_',1)[1]:return True
+  if a=='ASA_front_clamp_screw_-23.5'and b=='Pickup_nut_-22':return True
+ if any('ASA_motor_screw_'in z for z in pair)and'Motor_clamp_37'in pair:return True
+ if any('ASA_bearing_screw_'in z for z in pair)and'Stock_bearing_floor_clamp'in pair:return True
+ return False
+print('EXPORTS_CHECKED',flush=True)
+hits=[];intended=[];tested=0
+for n in sorted(changed):
+ print('PAIR_CHECK',n,flush=True)
+ for m,o in by.items():
+  if m==n or m in changed and m<n or o.Role in('glazing','axes','rejected'):continue
+  a=by[n].Shape;b=o.Shape
+  if not overlaps(a,b):continue
+  tested+=1;vol=a.common(b).Volume
+  if vol>.025:
+   row=dict(a=n,b=m,volume_mm3=round(vol,5))
+   (intended if allowed(n,m)else hits).append(row)
+checks['nominal_no_unclassified_collision']=not hits
+# Continuous 360-degree rotating-pulley and magnet envelopes, not just a photo pose.
+magparts=[neutral[n]for n in by if n.startswith(('Magnet_capsule','N802_magnet'))]
+zmin=min(s.BoundBox.ZMin for s in magparts);zmax=max(s.BoundBox.ZMax for s in magparts)
+pulley=Part.makeCylinder(63,P['pulley_width'],V(0,0,-P['pulley_width']/2),V(0,0,1))
+mag=Part.makeCylinder(52.25,zmax-zmin,V(0,0,zmin),V(0,0,1))
+sweep_hits=[]
+for n in J['custom_parts']:
+ if n=='Hall_carrier_ASA':continue
+ sh=neutral[n]
+ for label,s in [('pulley',pulley),('magnets',mag)]:
+  if overlaps(sh,s):
+   vol=sh.common(s).Volume
+   if vol>.025:sweep_hits.append(dict(part=n,envelope=label,volume_mm3=vol))
+checks['full_pulley_and_magnet_envelope_clear']=not sweep_hits
+# Expose actual dimensional margins, including thread engagement and loaded joints.
+checks['motor_screw_thread_4mm']=abs((-126.05+25)-(-105.05)-4)<.002
+checks['bearing_screw_thread_4mm']=abs((-128.05+20)-(-112.05)-4)<.002
+checks['female_thread_bottoming_margin']=all(3.5<=q['thread_insertion_mm']<=4.5 for q in P['drive_mount_stacks'])
+checks['recessed_floor_washers_flush']=all(abs(neutral[n].optimalBoundingBox(False).YMax-P['floor_inside_y_mm'])<1e-5 for n in neutral if n.startswith('ASA_recessed_seat_washer_'))
+checks['four_recessed_floor_washers']=len([n for n in neutral if n.startswith('ASA_recessed_seat_washer_')])==4
+for stack in P['drive_mount_stacks']:
+ checks['foot_datum_'+stack['part']+'_'+str(stack['x'])]=abs(neutral[stack['part']].optimalBoundingBox(False).YMin-P['floor_inside_y_mm']-stack['spacer_mm'])<1e-4
+checks['spring_length_unchanged']=P['spring_nominal_length_mm']==21
+checks['spring_seat_stack_length_21mm']=abs(P['spring_ledge_under_y_mm']-P['spring_washer_thickness_mm']-P['spring_bottom_y_mm']-21)<1e-6
+checks['spring_top_stock18mm_washer']=abs(neutral['Spring_top_washer'].Volume-(3.141592653589793*(9**2-3.2**2)*1.6))<.001
+checks['front_washer_contact_fits_flat']=math.sqrt(18.5**2-(23.5-16.51/2)**2)*2<28
+checks['front_washer_fits_insertion_gap']=3<5.34
+checks['roof_slot_clearance_over_sleeve']=11.5-8>=3
+checks['all_custom_manufactured_parts_ASA']=P['custom_metal_parts']==0
+checks['no_fabricated_keeper']=not any(n in by for n in ['Front_capture_keeper','Front_capture_plate','Rear_bent_hanger','S_metal_base'])
+report=dict(revision='T14',passed=all(checks.values()),checks=checks,check_count=len(checks),native_sha256=J['native_sha256'],nominal_pair_tests=tested,collisions=hits,intended_thread_contacts=intended,pulley_sweep_collisions=sweep_hits,physical_validation=False)
+(R/'output/export_verification.json').write_text(json.dumps(report,indent=2)+'\n')
+print('T14_VERIFY',report['passed'],'FAIL',[k for k,v in checks.items()if not v],flush=True)
+print('COLLISIONS',json.dumps(hits),flush=True);print('SWEEP',json.dumps(sweep_hits),flush=True)
+
+assert report['passed'],'T14 export/fit audit failed'

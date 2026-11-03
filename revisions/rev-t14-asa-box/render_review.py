@@ -1,0 +1,42 @@
+"""Offline depth-tested render of actual saved CAD triangles; no browser needed."""
+from pathlib import Path
+import json,subprocess,struct,math
+import numpy as np
+from PIL import Image,ImageDraw,ImageFont
+R=Path(__file__).resolve().parent;ROOT=R.parents[1]
+D=json.loads((R/'output/model_data.json').read_text());P=D['parameters']
+a=math.radians(P['nominal_crank_angle_deg']);dy=P['cross_shaft_y']-P['crank_radius']*math.cos(a);dz=P['cross_shaft_z']+P['crank_radius']*math.sin(a)-P['housing_pivot_z'];phi=-math.atan2(dy,dz)
+source=(ROOT/'research/design_history/render.cpp').read_text().replace('int y0=std::max(int(H*.195),','int y0=std::max(0,').replace('std::min(int(H*.795),','std::min(H-1,').replace('for(int y=int(H*.195);y<int(H*.795);y++)','for(int y=1;y<H-1;y++)')
+cpp=R/'output/raster_tmp.cpp';exe=R/'output/raster_tmp';cpp.write_text(source)
+subprocess.run(['clang++','-O3','-std=c++17',str(cpp),'-o',str(exe)],check=True)
+def render(mode,W,H,dest,title=''):
+ out=[];points=[];selected=[];yaw=1.05;pitch=.56
+ for q in D['parts']:
+  n=q['name'];g=q['group']
+  if g not in('housing','adapter','follower','spring'):continue
+  if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
+  if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge','S_printed_nose_guard']:continue
+  if mode=='assembled'and n.endswith('_cutaway'):continue
+  v=np.array(q['vertices'],dtype=np.float64)
+  yy=v[:,1].copy();zz=v[:,2]-P['housing_pivot_z'];v[:,1]=yy*np.cos(phi)-zz*np.sin(phi);v[:,2]=P['housing_pivot_z']+yy*np.sin(phi)+zz*np.cos(phi)
+  rgb=q['color']
+  if n.startswith(('ASA_','S_printed_')):rgb=[.53,.68,.67]
+  if n.startswith(('Existing_cover','Existing_yoke','Existing_worm')):rgb=[.58,.51,.36]
+  f=np.array(q['faces'],dtype=np.int32);coords=v[f].reshape(-1,9);out.append(np.c_[coords,np.tile(rgb,(len(f),1))]);points.append(v);selected.append(n)
+ pts=np.concatenate(points);center=(pts.min(0)+pts.max(0))/2
+ centered=pts-center;u=np.cos(yaw)*centered[:,0]+np.sin(yaw)*centered[:,2];dep=-np.sin(yaw)*centered[:,0]+np.cos(yaw)*centered[:,2];vv=np.cos(pitch)*centered[:,1]-np.sin(pitch)*dep
+ scale=min((W-32)/(u.max()-u.min()),(H-70)/(vv.max()-vv.min()))*.94
+ tri=np.concatenate(out).astype('<f4');mesh=R/'output/scene_raster_tmp.bin';mesh.write_bytes(struct.pack('<I',len(tri))+tri.tobytes())
+ raw=subprocess.check_output([str(exe),str(mesh),str(W),str(H),'1',str(yaw),str(pitch),str(scale),*[str(x)for x in center]])
+ image=Image.frombytes('RGB',(W,H),raw)
+ if title:
+  draw=ImageDraw.Draw(image);font=ImageFont.truetype('/System/Library/Fonts/Supplemental/Arial.ttf',24 if W>600 else 16)
+  draw.text((22,18),title,fill='#263c43',font=font)
+ image.save(dest)
+ return dict(mode=mode,width=W,height=H,triangles=len(tri),parts=selected)
+reports=[]
+reports.append(render('assembled',1200,850,R/'output/assembled.png','T14 · ASA structural box'))
+reports.append(render('cutaway',1200,850,R/'output/cutaway.png','T14 · Cutaway of the actual printed parts'))
+reports.append(render('cutaway',390,420,R/'output/mobile_poster.png'))
+(R/'output/render_manifest.json').write_text(json.dumps(dict(renderer='Offline depth-tested CAD mesh rasterizer',browser_tested=False,views=reports),indent=2)+'\n')
+for p in[cpp,exe,R/'output/scene_raster_tmp.bin']:p.unlink(missing_ok=True)

@@ -1,0 +1,30 @@
+T14 ASA WORKING-PROTOTYPE PRINT PACKAGE
+
+This is the new structural ASA version,not the T9 disposable fit copy.
+Read PRINTING.md and ASSEMBLY.md before slicing. All STL units are mm.
+Keep supplied orientations and100%scale.200x200mm bed with5mm brim.
+
+PRINT QUANTITIES:
+  01_chassis.stl             1 (100%infill,6walls)
+  02_roof.stl                1 (100%infill,6walls)
+  03_nose.stl                1 (40-60%infill,5walls)
+  04_front_jaw.stl           1 (100%infill,6walls)
+  05_rear_hanger.stl         1 (100%infill,6walls)
+  06_pickup_bracket.stl      1 (60-100%infill,5walls)
+  07_collar_A.stl            1 (60-100%infill,5walls)
+  07_collar_B.stl            1 (60-100%infill,5walls)
+  08_magnet_capsule.stl      8 (100%infill)
+
+If the T13 switch collars and M5.2 magnet capsules are already printed in ASA,
+reuse them;their geometry is unchanged. The other six prints are T14-specific.
+All custom fabricated pieces are ASA;stock motor/bearings/hinge/spring/steel
+fasteners and load-spreading washers are NOT printed substitutes.
+
+Inspect actual support/bridge layers. Roof nut pockets and the hanger/Hall/
+switch arms may need small supports. No printer-specific G-code is supplied.
+Use6wall/solid structural settings;the earlier25-35%fit-copy settings do notapply.
+The six new parts have about0.8kg nominal solid ASA volume,plus supports/brims.
+
+This is a powered-prototype design with digital fit/load checks. Real site,
+printed fit,layer quality and warm loaded commissioning remain necessary.
+Do not treat ASA supplier HDT as a long-term loaded-part temperature rating.

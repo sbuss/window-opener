@@ -1,0 +1,279 @@
+{
+  "revision": "T14",
+  "native_sha256": "b8bfeaa2703b403536c330f87bba9baf8047843cd1109ed08def83990aaaad2f",
+  "source_hashes": {
+    "revisions/rev-t13-rotating-limits/cad/transom_endpoint_t13.FCStd": "00073851095ab013b90864263f705b182e2fffeac46add353b82b7416d102233",
+    "revisions/rev-t13-rotating-limits/output/model_data.json": "fad052c42f4f5e0e8814216d06a50e5d36d88118daab59e6f49e91753063d910",
+    "revisions/rev-t9-value-drive/cad/transom_hybrid_rev_t9.FCStd": "c24d8b186bb3c2a4c9807e7ec981096445e89d859aafa106c7bad8215a1668b2",
+    "prototypes/t9-fit-print/print/FIT_01_base.stl": "fd11a072f3ff66537b8c0dc4be7633df84ea2acd33cbf8e47091e633de32c39b"
+  },
+  "custom_parts": [
+    "ASA_Main_tray",
+    "ASA_Roof_bridge",
+    "S_printed_nose_guard",
+    "ASA_Front_jaw",
+    "ASA_Rear_hanger",
+    "Hall_carrier_ASA"
+  ],
+  "print_parts": [
+    {
+      "name": "ASA_Main_tray",
+      "file": "01_chassis",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        164.5,
+        69.91620252129869
+      ],
+      "volume_mm3": 376370.78097896645,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Roof_bridge",
+      "file": "02_roof",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        147.20000000000005,
+        16.233797478701373
+      ],
+      "volume_mm3": 161382.24000367156,
+      "rotation_axis": "x",
+      "rotation_deg": -90
+    },
+    {
+      "name": "S_printed_nose_guard",
+      "file": "03_nose",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        67.05000000000001,
+        61.0
+      ],
+      "volume_mm3": 111070.59559780016,
+      "rotation_axis": "x",
+      "rotation_deg": 180
+    },
+    {
+      "name": "ASA_Front_jaw",
+      "file": "04_front_jaw",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.0,
+        53.19,
+        19.080000000000023
+      ],
+      "volume_mm3": 50015.74581084188,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Rear_hanger",
+      "file": "05_rear_hanger",
+      "quantity": 1,
+      "dimensions_mm": [
+        32.954528443980216,
+        40.74486488564257,
+        66.0
+      ],
+      "volume_mm3": 32141.16004501478,
+      "rotation_axis": "y",
+      "rotation_deg": 90
+    },
+    {
+      "name": "Hall_carrier_ASA",
+      "file": "06_pickup_bracket",
+      "quantity": 1,
+      "dimensions_mm": [
+        25.690000000000005,
+        26.470000000000002,
+        38.00000000000001
+      ],
+      "volume_mm3": 4104.659803187985,
+      "rotation_axis": "y",
+      "rotation_deg": 90
+    },
+    {
+      "name": "LIMIT_collar_half_A",
+      "file": "07_collar_A",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.69673474865502,
+        32.875988004302954,
+        17.000000000000014
+      ],
+      "inherited": true
+    },
+    {
+      "name": "LIMIT_collar_half_B",
+      "file": "07_collar_B",
+      "quantity": 1,
+      "dimensions_mm": [
+        61.36331164262387,
+        32.38651620792889,
+        17.000000000000014
+      ],
+      "inherited": true
+    }
+  ],
+  "removed_names": [
+    "Front_capture_keeper",
+    "T_motor_screw_-16",
+    "T_motor_screw_16",
+    "T_bearing_screw_-16",
+    "T_bearing_screw_16",
+    "T_top_upper_sleeve_-157.0",
+    "T_top_screw_-157.0",
+    "T_top_finish_washer_-157.0",
+    "T_top_upper_sleeve_-73.5",
+    "T_top_screw_-73.5",
+    "T_top_finish_washer_-73.5",
+    "T_hinge_screw_False_-9",
+    "T_hinge_washer_False_-9",
+    "T_hinge_nut_False_-9",
+    "T_hinge_screw_False_9",
+    "T_hinge_washer_False_9",
+    "T_hinge_nut_False_9",
+    "T_hinge_screw_True_-9",
+    "T_hinge_washer_True_-9",
+    "T_hinge_nut_True_-9",
+    "T_hinge_screw_True_9",
+    "T_hinge_washer_True_9",
+    "T_hinge_nut_True_9",
+    "Front_capture_M4_-22",
+    "Front_capture_finish_washer_-22",
+    "Front_capture_nut_-22",
+    "Front_capture_M4_22",
+    "Front_capture_finish_washer_22",
+    "Front_capture_nut_22",
+    "S_metal_base",
+    "Rear_bent_hanger",
+    "Front_capture_plate",
+    "S_printed_left_half",
+    "S_printed_right_half"
+  ],
+  "hardware": [
+    {
+      "name": "ASA_motor_screw_-16",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_bearing_screw_-16",
+      "quantity": 1,
+      "part": "M4x20 DIN912 A2"
+    },
+    {
+      "name": "ASA_motor_screw_16",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_bearing_screw_16",
+      "quantity": 1,
+      "part": "M4x20 DIN912 A2"
+    },
+    {
+      "name": "ASA_nose_screw_-31",
+      "quantity": 1,
+      "part": "M4x30 DIN912 A2"
+    },
+    {
+      "name": "ASA_nose_nut_-31",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_nose_screw_31",
+      "quantity": 1,
+      "part": "M4x30 DIN912 A2"
+    },
+    {
+      "name": "ASA_nose_nut_31",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_roof_screw_-32_-151",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_roof_nut_-32_-151",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_roof_screw_32_-151",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_roof_nut_32_-151",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_roof_screw_-32_-111",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_roof_nut_-32_-111",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_roof_screw_32_-111",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_roof_nut_32_-111",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_roof_screw_-35_-82",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_roof_nut_-35_-82",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_roof_screw_35_-82",
+      "quantity": 1,
+      "part": "M4x25 DIN912 A2"
+    },
+    {
+      "name": "ASA_roof_nut_35_-82",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
+    },
+    {
+      "name": "ASA_front_clamp_screw_-23.5",
+      "quantity": 1,
+      "part": "M4x35 DIN912 A2"
+    },
+    {
+      "name": "ASA_front_clamp_screw_23.5",
+      "quantity": 1,
+      "part": "M4x30 DIN912 A2"
+    }
+  ],
+  "physical_validation": false,
+  "passed": true,
+  "validation_status": "Completed digital working-prototype design;physical commissioning required",
+  "validation_reports": [
+    "export_verification.json",
+    "motion_checks.json",
+    "load_screen.json",
+    "viewer_verification.json",
+    "viewer_motion_verification.json",
+    "camera_verification.json"
+  ]
+}

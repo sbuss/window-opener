@@ -1,0 +1,654 @@
+{
+  "status": "T14 digital working-prototype design;physical commissioning required",
+  "coordinate_system": "Origin at pulley center; Z along screw toward crank, X parallel to cross-shaft, Y toward roof; room is negative Y. All dimensions mm.",
+  "pulley_od": 126.0,
+  "pulley_width": 23.62,
+  "carrier_inside_width": 150,
+  "carrier_wall": 3,
+  "carrier_web_y": 68,
+  "carrier_flange_tip_y": 5,
+  "carrier_z_min": -135,
+  "carrier_z_max": 165,
+  "tube_od": 27.0,
+  "tube_z_min": -210,
+  "tube_z_max": -13,
+  "cross_shaft_diameter": 21.5,
+  "cross_shaft_y": 26,
+  "cross_shaft_z": 140,
+  "crank_radius": 52,
+  "crank_angle_min_deg": -68,
+  "crank_angle_max_deg": 48,
+  "crank_clearance_margin": 10,
+  "roof_rail_width": 50,
+  "roof_rail_depth": 32,
+  "roof_rail_y": 85,
+  "screen_y": 125,
+  "hardware_collision_threshold_mm3": 0.05,
+  "source_notes": {
+    "pulley_od": "Direct user caliper/ruler report126mm,23 October;runout not measured.",
+    "tube_length": "Tube shown toZ=-210 only as a display crop;cap omitted. User says clear region continues about12in beyond its90mm-from-lip start.",
+    "carrier": "Inherited photo-derived carrier/roof/linkage/pivot geometry;not measured endpoint or swept-site proof.",
+    "crank": "182029985 and 182125630 show different screw extensions. Shaft position, arm length and angular bounds are assumptions, not measured endpoint poses.",
+    "roof": "Primary roof rail appears parallel to the screw/tube axis in 182236640 and 182253099. Its transverse offset, section and bracket connections are placeholders. Wider frame and screen planes are contextual.",
+    "yoke": "User thickness4.48,width16.51,leg top26.85 below axis,gap5.34;upper leg mirrored provisionally. Longitudinal25mm starts at tube-side flared rim."
+  },
+  "roof_rail_center_x": -90,
+  "housing_pivot_z": -115.0,
+  "housing_pivot_y": 0.0,
+  "nominal_crank_angle_deg": 18.0,
+  "motion_sample_step_deg": 4.0,
+  "revision": "T14 \u2014 printed ASA structural box",
+  "nominal_release_deg": 0,
+  "roller_center_y_mm": -88.05000000000001,
+  "engagement_angle_deg": 0,
+  "roller_base_center_y_mm": -88.05000000000001,
+  "tire_nominal_compression_mm": 0.35,
+  "motor_clamp_count": 1,
+  "plate_thickness_mm": 3.175,
+  "cover_thickness_mm": 3,
+  "body_floor_mm": 10,
+  "body_wall_mm": 7,
+  "body_bottom_radius_mm": 2,
+  "cover_outer_radius_mm": 0.5,
+  "bridge_outer_radius_mm": 1,
+  "jaw_bolt_z_mm": -36.0,
+  "body_rear_z_mm": -180.5,
+  "body_length_mm": 209.5,
+  "motor_forward_shift_mm": 0.15,
+  "shaft_length_mm": 60,
+  "bearing_model": "goBILDA1614-0016-0006",
+  "stock_bearing_post_centres_z_mm": [
+    -29.7
+  ],
+  "stock_bearing_centres_z_mm": [
+    -35.2,
+    -24.2
+  ],
+  "bearing_floor_pad_height_mm": 3,
+  "wheel_overhang_mm": 24.2,
+  "shaft_axial_endplay_mm": 0.15,
+  "rear_shaft_collar_removed": true,
+  "front_bearing_reversed": false,
+  "floor_screen_load_N": 150,
+  "body_width_mm": 90,
+  "rear_end_wall_mm": 8,
+  "front_end_wall_mm": 8,
+  "gland_center_xy_mm": [
+    -16,
+    -92.63379747870135
+  ],
+  "conduit_sku": "McMaster6963T93",
+  "conduit_port_hole_mm": 16.5,
+  "conduit_local_wall_mm": 4.7498,
+  "controller_location": "Shaded plastic wall control station",
+  "gland_sku": "6963T93",
+  "gland_thread_length_mm": 11.43,
+  "shaft_material": "Stainless steel;vendor grade and heat treatment unpublished",
+  "shaft_journal_diameter_mm": 6,
+  "rear_bearing_inner_float_mm": 0.15,
+  "front_capture_z_mm": -36.81,
+  "existing_yoke_plane": "YZ, vertical above/below tube; user-corrected",
+  "existing_yoke_strip_width_mm": 16.51,
+  "existing_yoke_strip_width_basis": "User caliper16.51mm,23 October;supersedes30mm estimate.",
+  "existing_yoke_mouth_height_mm": 60.0,
+  "existing_yoke_strip_thickness_mm": 4.48,
+  "keeper_width_mm": 56.0,
+  "keeper_length_mm": 22.0,
+  "keeper_bolt_x_mm": 22.0,
+  "keeper_bolt_length_mm": 20.0,
+  "front_capture_note": "12mm ASA jaw with two stock M12/M6/M4 steel washer bridges;no custom metal keeper",
+  "clear_tube_mount_zone_estimate_z_mm": [
+    -406.61,
+    -101.81
+  ],
+  "rear_bare_tube_photo_reading_mm": null,
+  "site_structure_source": "Measured27mm clear tube starts90mm behindtube-side rim and continuesabout12in;carrier/roof/brackets remainphoto-derived context",
+  "rear_hinge_axis_mm": [
+    0,
+    -51.133797478701354,
+    -180.2
+  ],
+  "rear_hinge_sku": "GN237-AL-30-30-A-EL",
+  "rear_hinge_fixed_tilt_deg": -3,
+  "drawbolt_xz_mm": [
+    -18,
+    -61.81
+  ],
+  "drawbolt_length_mm": 70,
+  "drawbolt_head_seat_y_mm": -28.330000000000002,
+  "spring_ledge_under_y_mm": -62.233797478701355,
+  "spring_washer_thickness_mm": 1.6,
+  "spring_bottom_y_mm": -84.83379747870136,
+  "compression_spring_sku": "2006N318",
+  "compression_spring_free_mm": 33,
+  "compression_spring_od_mm": 14.5,
+  "compression_spring_id_mm": 10.5,
+  "compression_spring_wire_mm": 2,
+  "compression_spring_rate_N_per_mm": 12.899842684369998,
+  "compression_spring_min_working_length_mm": 16.4,
+  "compression_spring_max_load_N": 209.0664159191,
+  "spring_stop_sleeve_length_mm": 20,
+  "spring_stop_sku": "McMaster92871A063",
+  "drawbolt_ledge_hole_mm": 8.5,
+  "drawbolt_cover_hole_mm": 9.5,
+  "release_range_deg": [
+    -0.2,
+    0.3
+  ],
+  "hinge_nominal_open_deg": 177,
+  "rear_clamp_sku": "McMaster8896T104",
+  "rear_clamp_station_z_mm": -163.5,
+  "sheet_thickness_mm": 3.175,
+  "rear_hanger_width_mm": 66,
+  "shaft_sku": "2101-0006-0060",
+  "shaft_profile": "Constant full-length stock D profile;no custom round journals or runouts",
+  "shaft_retention": "Front Nub and stock spacer;rear coupling and spacer;0.10-0.30mm cold axial clearance;no bearing adhesive",
+  "pivot_architecture": "One stock external transverse hinge; no internal ears,drops,pins,shims or arc stops",
+  "spring_architecture": "Stock coil bears on local roof pad; bridge carries load to both sidewalls",
+  "spring_nominal_length_mm": 21.0,
+  "base_thickness_mm": 10,
+  "base_inside_radius_mm": 6.35,
+  "base_K_factor": 0.43,
+  "spring_slot_travel_mm": 6,
+  "spring_slot_z_range_mm": [
+    -64.81,
+    -58.81
+  ],
+  "shell_wall_mm": 3,
+  "print_material": "ASA",
+  "temperature_design_target_C": 60,
+  "motor_architecture": "Stock37mm clamp,10mm spacers,M4x25 socket cap with1mm washer;4mm engagement",
+  "head_conduit_location": "One rear entry through4.7498mm local ASA seat in11mm rear wall",
+  "conduit_mount_rear_z_mm": -180.5,
+  "conduit_shell_clearance_diameter_mm": 27,
+  "rear_spacer_mm": 4,
+  "coupling_axle_insertion_mm": 11,
+  "coupling_shaft_gap_mm": 1.5,
+  "main_screw": "M4 DIN912 and DIN7991 stock screws with steel nuts/washers",
+  "spring_screw": "M5x70 DIN7991 A2",
+  "custom_CNC_parts": 0,
+  "shell_outer_width_mm": 86.5,
+  "shell_outer_length_mm": 219.5,
+  "hinge_slot_width_mm": 4.8,
+  "hinge_slot_length_mm": 6.8,
+  "hinge_setup_slide_x_mm": [
+    -1,
+    1
+  ],
+  "hinge_slot_rule": "Setup adjustment only;tighten both leaves before operation;no M4 hinge tapping",
+  "base_corner_relief_inset_mm": 5.5,
+  "base_corner_relief_extension_mm": 6.0,
+  "base_corner_relief_root_radius_mm": 1.5,
+  "drive_countersink_major_mm": 8.001,
+  "drive_countersink_minor_mm": 4.1655999999999995,
+  "drive_countersink_depth_mm": 1.9177,
+  "drive_head_recess_mm": 0.0004999999999997229,
+  "motor_mount_z_mm": -85.85,
+  "coupler_front_z_mm": -41.85,
+  "bearing_mount_screw_count": 2,
+  "bearing_architecture": "Stock cartridge in bought32mm clamp,3mm spacers,M4x20 socket cap with3x1mm washers;4mm engagement",
+  "drive_mount_stacks": [
+    {
+      "part": "Motor_clamp_37",
+      "x": -16,
+      "z": -85.85,
+      "spacer_mm": 10,
+      "screw_length_mm": 25,
+      "head_recess_mm": 0.0004999999999997229,
+      "thread_insertion_mm": 4,
+      "base_thickness_mm": 10,
+      "washer_thickness_mm": 1,
+      "head_style": "DIN912 socket cap with flat washer;length under head"
+    },
+    {
+      "part": "Motor_clamp_37",
+      "x": 16,
+      "z": -85.85,
+      "spacer_mm": 10,
+      "screw_length_mm": 25,
+      "head_recess_mm": 0.0004999999999997229,
+      "thread_insertion_mm": 4,
+      "base_thickness_mm": 10,
+      "washer_thickness_mm": 1,
+      "head_style": "DIN912 socket cap with flat washer;length under head"
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x": -16,
+      "z": -29.7,
+      "spacer_mm": 3,
+      "screw_length_mm": 20,
+      "head_recess_mm": 0.0004999999999997229,
+      "thread_insertion_mm": 4,
+      "base_thickness_mm": 10,
+      "washer_thickness_mm": 3,
+      "head_style": "DIN912 socket cap with flat washer;length under head"
+    },
+    {
+      "part": "Stock_bearing_floor_clamp",
+      "x": 16,
+      "z": -29.7,
+      "spacer_mm": 3,
+      "screw_length_mm": 20,
+      "head_recess_mm": 0.0004999999999997229,
+      "thread_insertion_mm": 4,
+      "base_thickness_mm": 10,
+      "washer_thickness_mm": 3,
+      "head_style": "DIN912 socket cap with flat washer;length under head"
+    }
+  ],
+  "floor_inside_y_mm": -115.05000000000001,
+  "base_front_edge_z_mm": -18,
+  "cover_fasteners_xz_mm": [
+    [
+      -32,
+      -151.0
+    ],
+    [
+      32,
+      -151.0
+    ],
+    [
+      -32,
+      -111.0
+    ],
+    [
+      32,
+      -111.0
+    ],
+    [
+      -35,
+      -82.0
+    ],
+    [
+      35,
+      -82.0
+    ]
+  ],
+  "cover_architecture": "Structural ASA roof with six M4 screws and captive nuts; separate two-screw nose",
+  "printed_floor_y_mm": -124.2998,
+  "printed_floor_thickness_mm": 3,
+  "cover_split_x_mm": -18,
+  "top_joint_print_span_mm": 3.7,
+  "top_joint_metal_span_mm": 5,
+  "pulley_groove_clear_width_mm": 9.93,
+  "front_yoke_lower_leg_top_y_mm": -26.85,
+  "front_yoke_lower_leg_bottom_y_mm": -31.330000000000002,
+  "front_jaw_insertion_gap_mm": 5.34,
+  "clear_rear_tube_start_z_mm": -101.81,
+  "clear_rear_tube_length_estimate_mm": 304.8,
+  "site_measurement_source": "research/site-measurements-2026-10-23/measurements.json",
+  "measured_geometry_changes": {
+    "drive_raise_y_mm": 1.3662025212986464,
+    "front_shift_z_mm": -5.810000000000002,
+    "front_lower_jaw_shift_y_mm": -1.3300000000000018,
+    "front_keeper_shift_y_mm": -0.8500000000000014,
+    "old_native_sha256": "1cd1d52622c8355c2dbab71cb1e31216213ce92d7c79b0e687744c80af9fe8aa"
+  },
+  "motor_sku": "Pololu4742",
+  "motor_vendor": "Pololu",
+  "motor_nominal_voltage_V": 12,
+  "motor_ambient_max_C": null,
+  "motor_nominal_speed_RPM": 330,
+  "motor_rated_speed_RPM": null,
+  "motor_rated_torque_Nm": null,
+  "motor_rated_current_A": null,
+  "rear_extension_mm": 15.0,
+  "terminal_clearance_design_note": "15 mm rear extension includes rear motor solder lugs and wire bend space; stock axle/tire/coupler retained.",
+  "stroke_time_goal_s": [
+    30,
+    35
+  ],
+  "stroke_time_is_hard_limit": false,
+  "commissioning_max_motor_case_and_internal_air_C": 55,
+  "heat_screen_upper_sensitivity_C": 65.5555556,
+  "model_metadata_update": "T8 current purchase labels and thermal operating criteria;geometry unchanged",
+  "spring_preload_change_mm": 1.5,
+  "audit_revision": "T9",
+  "motor_shaft_visible_mm": 16,
+  "motor_shaft_tip_from_face_mm": 22,
+  "motor_shaft_flat_length_mm": null,
+  "motor_shaft_across_flat_mm": 5.4,
+  "nominal_motor_coupler_insertion_mm": 12.5,
+  "gearbox_face_z_mm": -76.35,
+  "motor_boss_length_mm": 6,
+  "stock_hinge_pin_diameter_mm": 3.0,
+  "stock_hinge_moving_knuckle_center_span_mm": 12.0,
+  "new_motor_source": "procurement/2026-10-24/value-optimization/evidence/37d-dimensions.pdf",
+  "input_native_sha256": "965b2b63f9716f836ffa5f7921fbf25ea119a1b6739fb69b7df3ca04bb4690e8",
+  "rear_shifted_parts": [
+    "Conduit_entry_fitting",
+    "Conduit_entry_seal",
+    "Conduit_entry_locknut",
+    "Rear_U_bolt",
+    "Rear_U_nut_-17.4625",
+    "Rear_U_nut_17.4625",
+    "T_top_upper_sleeve_-142",
+    "T_top_screw_-142",
+    "T_top_finish_washer_-142",
+    "Stock_rear_hinge_fixed_leaf",
+    "Stock_rear_hinge_moving_leaf",
+    "Stock_rear_hinge_pin",
+    "T_hinge_screw_False_-9",
+    "T_hinge_washer_False_-9",
+    "T_hinge_nut_False_-9",
+    "T_hinge_screw_False_9",
+    "T_hinge_washer_False_9",
+    "T_hinge_nut_False_9",
+    "T_hinge_screw_True_-9",
+    "T_hinge_washer_True_-9",
+    "T_hinge_nut_True_-9",
+    "T_hinge_screw_True_9",
+    "T_hinge_washer_True_9",
+    "T_hinge_nut_True_9",
+    "Rear_bent_hanger"
+  ],
+  "motor_stall_torque_Nm": 1.372931,
+  "motor_stall_current_A": 5.5,
+  "motor_no_load_current_A": 0.2,
+  "motor_body_axis_offset_y_mm": 7,
+  "temperature_qualification": "No published motor ambient rating;hot-operation commissioning required.55C case/air stop criterion is provisional,not a vendor rating.",
+  "motor_ledge_corner_radius_mm": 8.0,
+  "limit_cover_inner_x_mm": -61,
+  "limit_arm_outer_x_mm": -24,
+  "limit_axial_gap_mm": 37,
+  "limit_cover_thickness_mm": 5,
+  "limit_cover_local_width_mm": 51,
+  "limit_standoff_length_mm": 0,
+  "limit_roller_center_x_mm": -23,
+  "limit_model_angle_basis": "Inherited -68..48 deg context sweep, NOT measured site endpoint angles",
+  "physical_validation": false,
+  "limit_roof_underside_y_mm": 68,
+  "limit_roof_clearance_basis": "Inherited cover roof proxy, not a user-measured clearance",
+  "limit_clamp_bore_mm": 21.7,
+  "limit_clamp_split_gap_mm": 0.8,
+  "limit_switches": [
+    {
+      "id": "LIMIT_A",
+      "angle": -68,
+      "origin": [
+        -43.0,
+        9.216685452218275,
+        106.2557321993159
+      ],
+      "W": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "U": [
+        0.0,
+        -0.9271838545667874,
+        -0.3746065934159118
+      ],
+      "normal": [
+        0.0,
+        -0.3746065934159118,
+        0.9271838545667874
+      ],
+      "free_position_mm": 11.5,
+      "operating_position_min_mm": 8.5,
+      "operating_position_max_mm": 10.1,
+      "total_travel_position_max_mm": 7,
+      "endpoint_position_mm": 8.15,
+      "nominal_endpoint_depression_mm": 3.35,
+      "lever_length_mm": 20,
+      "lever_hinge_local": [
+        12.15,
+        12.4
+      ],
+      "lever_free_height_mm": 7.95,
+      "mount_rotates_with_bar": true,
+      "actual_endpoint_depression_mm": 3.496233467012644
+    },
+    {
+      "id": "LIMIT_B",
+      "angle": 48,
+      "origin": [
+        -42.99999999999999,
+        33.96067482211666,
+        166.47299443498557
+      ],
+      "W": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "U": [
+        0.0,
+        0.7431448254773942,
+        -0.6691306063588581
+      ],
+      "normal": [
+        0.0,
+        -0.6691306063588581,
+        -0.7431448254773942
+      ],
+      "free_position_mm": 11.5,
+      "operating_position_min_mm": 8.5,
+      "operating_position_max_mm": 10.1,
+      "total_travel_position_max_mm": 7,
+      "endpoint_position_mm": 8.15,
+      "nominal_endpoint_depression_mm": 3.35,
+      "lever_length_mm": 20,
+      "lever_hinge_local": [
+        12.15,
+        12.4
+      ],
+      "lever_free_height_mm": 7.95,
+      "mount_rotates_with_bar": true,
+      "actual_endpoint_depression_mm": 3.496233467012644
+    }
+  ],
+  "individual_switch_adjustment_mm": [
+    -2,
+    2
+  ],
+  "limit_service_loop_start": [
+    -32.0,
+    12.0,
+    126.0
+  ],
+  "limit_service_loop_fixed": [
+    -55.0,
+    -8.0,
+    92.0
+  ],
+  "limit_service_loop_points": [
+    [
+      -32.0,
+      12.0,
+      126.0
+    ],
+    [
+      -29,
+      -6.0,
+      108.0
+    ],
+    [
+      -29,
+      -28.0,
+      101.0
+    ],
+    [
+      -47.0,
+      -30.0,
+      86.0
+    ],
+    [
+      -55.0,
+      -16.0,
+      81.0
+    ],
+    [
+      -55.0,
+      -8.0,
+      92.0
+    ]
+  ],
+  "limit_service_loop_radius_mm": 2.7,
+  "lead_route_length_mm": {
+    "A": 34.83845861107753,
+    "B": 85.61602728891599
+  },
+  "service_loop_length_mm": 102.71816955466225,
+  "limit_mount_holes": [],
+  "limit_wire_ports": [],
+  "print_rotation_deg_about_X": 0,
+  "print_dimensions_mm": {
+    "A": [
+      78.69673474865502,
+      32.875988004302954,
+      17.000000000000014
+    ],
+    "B": [
+      61.36331164262387,
+      32.38651620792889,
+      17.000000000000014
+    ]
+  },
+  "custom_metal_parts": 0,
+  "box_roof_thickness_mm": 12,
+  "front_keeper_architecture": "Two standard steel M12 fender washers with M6/M4 reducers; no fabricated keeper",
+  "asa_floor_inside_y_mm": -115.05000000000001,
+  "asa_roof_posts": [
+    [
+      -32,
+      -151.0
+    ],
+    [
+      32,
+      -151.0
+    ],
+    [
+      -32,
+      -111.0
+    ],
+    [
+      32,
+      -111.0
+    ],
+    [
+      -35,
+      -82.0
+    ],
+    [
+      35,
+      -82.0
+    ]
+  ],
+  "asa_print_bed_mm": [
+    200,
+    200
+  ],
+  "asa_roof_gap_mm": 0.3,
+  "asa_rear_saddle_radius_mm": 13.7,
+  "asa_front_clamp_x_mm": [
+    -23.5,
+    23.5
+  ],
+  "asa_front_clamp_z_mm": -37.31,
+  "asa_collision_threshold_mm3": 0.025,
+  "asa_prints": [
+    {
+      "name": "ASA_Main_tray",
+      "file": "01_chassis",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        164.5,
+        69.91620252129869
+      ],
+      "volume_mm3": 376370.78097896645,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Roof_bridge",
+      "file": "02_roof",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        147.20000000000005,
+        16.233797478701373
+      ],
+      "volume_mm3": 161382.24000367156,
+      "rotation_axis": "x",
+      "rotation_deg": -90
+    },
+    {
+      "name": "S_printed_nose_guard",
+      "file": "03_nose",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        67.05000000000001,
+        61.0
+      ],
+      "volume_mm3": 111070.59559780016,
+      "rotation_axis": "x",
+      "rotation_deg": 180
+    },
+    {
+      "name": "ASA_Front_jaw",
+      "file": "04_front_jaw",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.0,
+        53.19,
+        19.080000000000023
+      ],
+      "volume_mm3": 50015.74581084188,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Rear_hanger",
+      "file": "05_rear_hanger",
+      "quantity": 1,
+      "dimensions_mm": [
+        32.954528443980216,
+        40.74486488564257,
+        66.0
+      ],
+      "volume_mm3": 32141.16004501478,
+      "rotation_axis": "y",
+      "rotation_deg": 90
+    },
+    {
+      "name": "Hall_carrier_ASA",
+      "file": "06_pickup_bracket",
+      "quantity": 1,
+      "dimensions_mm": [
+        25.690000000000005,
+        26.470000000000002,
+        38.00000000000001
+      ],
+      "volume_mm3": 4104.659803187985,
+      "rotation_axis": "y",
+      "rotation_deg": 90
+    },
+    {
+      "name": "LIMIT_collar_half_A",
+      "file": "07_collar_A",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.69673474865502,
+        32.875988004302954,
+        17.000000000000014
+      ],
+      "inherited": true
+    },
+    {
+      "name": "LIMIT_collar_half_B",
+      "file": "07_collar_B",
+      "quantity": 1,
+      "dimensions_mm": [
+        61.36331164262387,
+        32.38651620792889,
+        17.000000000000014
+      ],
+      "inherited": true
+    }
+  ]
+}
