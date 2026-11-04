@@ -2073,3 +2073,20 @@ verification, and no exact exception cause is asserted. The source now
 provides an initial drawing without runtime geometry generation and a
 separate PNG fallback. Existing physical/fabrication/security limitations
 remain. No native CAD regeneration, upload, purchase or remote push.
+
+## Stellar gate source-template preview correction — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User screenshot shows the finished
+gate rendering in chat, but the side panel is previewing the build source
+`finite-rays-template.html`. That template intentionally contains unresolved
+`__PRERENDERED_SCENE__`, `__OPTIONS__` and `__CONTROLLER__` tokens. Executing
+the latter as JavaScript reproduces `ReferenceError: __CONTROLLER__ is not
+defined`. This identifies the source-file/finished-preview mixup shown in
+the screenshot, rather than a demonstrated failure of the generated view.
+
+Renames the build input to `finite-rays-template.html.in`, updates the
+generator and adds a check that the misleading `.html` source filename is
+absent. The generated preview remains `finite-wedding-rays-fixed.html`.
+Requested the Codex right panel open that finished file; the UI tool
+reported the request queued. Root targeted checks pass. No star positions,
+material geometry, native CAD or physical validation status changed.

@@ -55,6 +55,8 @@ for count in params['counts']:
     assert len(ids)==len(set(ids))
     checks.append(dict(count=count,exact_star_endpoints=count,extended_rays=0))
 fragment=(ROOT/'finite-wedding-rays.html').read_text()
+assert not (ROOT/'finite-rays-template.html').exists()
+assert (ROOT/'finite-rays-template.html.in').is_file()
 assert len(fragment.encode())<1000000 and '<html' not in fragment.lower()
 assert '__FINITE_DATA__' not in fragment and '__RENDERER__' not in fragment
 # The default gate must be present in the literal markup without script execution.

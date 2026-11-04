@@ -293,6 +293,16 @@ visually inspected. Live embedded-host behavior remains unverified because
 browser use is disabled. The prior three unhighlighted SVG/PNG exports and
 all star positions remain unchanged.
 
+The subsequent user screenshot identifies the remaining side-panel error:
+it is opening `finite-rays-template.html`, while the completed generated
+preview is already rendering in the chat. The source template contains
+`__CONTROLLER__`, which throws a ReferenceError if treated as a finished
+script; its options and drawing placeholders are also unresolved by design.
+The build source is now named `finite-rays-template.html.in`, so it is not
+offered as a finished HTML preview. Open `finite-wedding-rays-fixed.html`
+(or `finite-wedding-rays.html`) for the generated, fully substituted view.
+The verifier checks that the misleading `.html` source filename is absent.
+
 ## Source and limitations
 
 [RECONS: The One Hundred Nearest Star Systems](https://www.astro.gsu.edu/RECONS/TOP100.posted.htm),

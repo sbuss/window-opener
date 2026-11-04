@@ -48,7 +48,6 @@
   "limits": "Free-ended cantilevers, strip merging, tiny slots, steel thickness and security require physical/fabrication review.",
   "hashes": {
     "finite-rays-2000.svg": "1896bf8f8277881130f31d71f39bf312e4e42486b8e3827f3acf7b706b560fb9",
-    "finite-rays-template.html": "51dfa4f59698df0a0f20b20a52ae9947ce1e37ea5afef30cce2950a5904c0e0d",
     "finite-wedding-rays.html": "d484ea98244f1e2bb9371d73a18caf8ae4e1396f166be4c7db7d4ba50c468e7b",
     "finite-rays-renderer.js": "c13c845b3503c910de0ffc0d198b30ad33ec844c7af6e7420edc904a4282fe34",
     "finite-rays-2000.png": "235cb1d06fd9dcd12bc212ff5146eaf605510ac0ac463e6ecb387f9411741ada",

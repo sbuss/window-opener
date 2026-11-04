@@ -74,7 +74,7 @@ for(const n of data.parameters.counts){
     subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/'finite-rays-interactive.png'),str(ROOT/'finite-rays-interactive.svg')],check=True)
     options=dict(default_count=data['parameters']['default_count'],counts=data['parameters']['counts'],
                  density_stats=data['density_stats'],examples=examples)
-    fragment=(ROOT/'finite-rays-template.html').read_text().replace('__OPTIONS__',json.dumps(options,separators=(',',':')))
+    fragment=(ROOT/'finite-rays-template.html.in').read_text().replace('__OPTIONS__',json.dumps(options,separators=(',',':')))
     fragment=fragment.replace('__PRERENDERED_SCENE__',literal).replace('__CONTROLLER__',(ROOT/'finite-rays.js').read_text())
     (ROOT/'finite-wedding-rays.html').write_text(fragment)
     (ROOT/'finite-wedding-rays-fixed.html').write_text(fragment)
