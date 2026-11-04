@@ -57,28 +57,74 @@ for count in params['counts']:
 fragment=(ROOT/'finite-wedding-rays.html').read_text()
 assert len(fragment.encode())<1000000 and '<html' not in fragment.lower()
 assert '__FINITE_DATA__' not in fragment and '__RENDERER__' not in fragment
+# The default gate must be present in the literal markup without script execution.
+literal=fragment[fragment.index('<svg'):fragment.index('</svg>')+6]
+preview=ET.fromstring(literal)
+layers=preview.findall('.//s:g[@data-density-layer]',ns)
+assert len(layers)==3
+visible=0;previous=0
+for layer in layers:
+    n=int(layer.get('data-density-layer'))
+    paths=layer.find('s:g',ns).findall('s:path',ns)
+    nodes=layer.findall('s:g',ns)[1].findall('s:circle',ns)
+    assert len(paths)==len(nodes)==n-previous
+    for row,path,node in zip(data['stars'][previous:n],paths,nodes):
+        coords=list(map(float,re.findall(r'-?\d+(?:\.\d+)?',path.get('d'))))
+        assert coords==[80,900,row['x_mm'],row['y_mm']]
+        assert float(node.get('cx'))==row['x_mm'] and float(node.get('cy'))==row['y_mm']
+        assert float(node.get('r'))==row['radius_mm']
+    if layer.get('style')!='display:none':visible+=n-previous
+    previous=n
+assert visible==1000
+assert len(fragment.encode())<256*1024
+assert (ROOT/'finite-wedding-rays-fixed.html').read_text()==fragment
+from html.parser import HTMLParser
+class Scripts(HTMLParser):
+    def __init__(self):super().__init__();self.blocks=[];self.active=False
+    def handle_starttag(self,tag,attrs):
+        if tag=='script':self.blocks.append([dict(attrs),'']);self.active=True
+    def handle_data(self,text):
+        if self.active:self.blocks[-1][1]+=text
+    def handle_endtag(self,tag):
+        if tag=='script':self.active=False
+scripts=Scripts();scripts.feed(fragment)
+assert len(scripts.blocks)==2
+options=json.loads(scripts.blocks[0][1])
+assert options['default_count']==1000 and 'stars' not in options and len(scripts.blocks[0][1])<2048
+assert scripts.blocks[1][1]==(ROOT/'finite-rays.js').read_text()
+assert 'innerHTML' not in scripts.blocks[1][1] and 'renderFiniteStarGate' not in scripts.blocks[1][1]
 for filename in ('finite-rays-renderer.js','finite-rays.js'):
     subprocess.run(['node','--check',str(ROOT/filename)],check=True)
 harness=r'''
-const fs=require('fs'),assert=require('assert'),root=process.argv[1],data=JSON.parse(fs.readFileSync(root+'/data/finite-rays-runtime.json','utf8'));
-const e={};let saves=[];
-function el(k){return e[k]||(e[k]={value:'',innerHTML:'',textContent:'',events:{},addEventListener(t,f){this.events[t]=f;}});}
-el('[data-finite]').textContent=JSON.stringify(data);
-global.document={getElementById:()=>({querySelector:el,querySelectorAll:()=>[]})};
-global.window={addEventListener(){},openai:{setWidgetState(s){saves.push(s);return Promise.resolve();}}};
-eval(fs.readFileSync(root+'/finite-rays-renderer.js','utf8')+'\n'+fs.readFileSync(root+'/finite-rays.js','utf8'));
-assert(el('[data-count]').value==='1000');
-assert((el('[data-scene]').innerHTML.match(/data-finite-ray=/g)||[]).length===1000);
-assert(el('[data-detail]').textContent.includes('Rigel'));
-el('[data-count]').value='2000';el('[data-count]').events.change();
-assert((el('[data-scene]').innerHTML.match(/data-finite-ray=/g)||[]).length===2000);
-el('[data-example]').value='none';el('[data-example]').events.change();
-assert(!el('[data-scene]').innerHTML.includes('data-example-ray'));
-assert(saves.at(-1).modelContent.count===2000);
-console.log('Finite-ray count selector, endpoint highlight and saved state pass.');
+const fs=require('fs'),assert=require('assert'),root=process.argv[1];
+const html=fs.readFileSync(root+'/finite-wedding-rays-fixed.html','utf8');
+const data=JSON.parse(html.match(/<script type="application\/json" data-options>([\s\S]*?)<\/script>/)[1]);
+const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+for(const hostThrows of [false,true]){
+ const e={};let saves=[];
+ function el(k){return e[k]||(e[k]={value:'',textContent:'',events:{},addEventListener(t,f){this.events[t]=f;},set innerHTML(v){throw new Error('Dynamic HTML must not be used');}});}
+ el('[data-options]').textContent=JSON.stringify(data);
+ const layers=[500,1000,2000].map(n=>({dataset:{densityLayer:String(n)},style:{}}));
+ const examples=['hip-24436','hip-27989','hip-67301'].map(key=>({dataset:{exampleKey:key},style:{}}));
+ global.document={getElementById:()=>({querySelector:el,querySelectorAll:k=>k==='[data-density-layer]'?layers:examples})};
+ const win={addEventListener(){}};
+ if(hostThrows)Object.defineProperty(win,'openai',{get(){throw new Error('Optional host API unavailable');}});
+ else win.openai={setWidgetState(s){saves.push(s);return Promise.resolve();}};
+ global.window=win;
+ eval(script);
+ assert(el('[data-count]').value==='1000' && layers[2].style.display==='none');
+ assert(el('[data-detail]').textContent.includes('Rigel'));
+ el('[data-count]').value='2000';el('[data-count]').events.change();
+ assert(layers.every(x=>x.style.display===''));
+ el('[data-example]').value='none';el('[data-example]').events.change();
+ assert(examples.every(x=>x.style.display==='none'));
+ if(!hostThrows)assert(saves.at(-1).modelContent.count===2000);
+}
+console.log('Pre-rendered finite-ray controls pass with dynamic HTML disabled and with optional host APIs throwing.');
 '''
 subprocess.run(['node','-e',harness,str(ROOT)],check=True)
 report=dict(status='PASS: finite-ray appearance study only',checks=checks,density_stats=data['density_stats'],
+    display=dict(initial_static_rays=1000,fragment_bytes=len(fragment.encode()),dynamic_html=False,inline_global_renderer=False,host_api_failure_test='PASS',live_host_error_trace='unavailable'),
     limits='Free-ended cantilevers, strip merging, tiny slots, steel thickness and security require physical/fabrication review.',
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'finite' in p.name and p.name!='finite-rays-validation.json' and p.suffix in ('.svg','.png','.html','.js','.json')})
 (ROOT/'finite-rays-validation.json').write_text(json.dumps(report,indent=2)+'\n')

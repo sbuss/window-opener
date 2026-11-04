@@ -40,10 +40,45 @@ for(const n of data.parameters.counts){
     subprocess.run(['node','-e',harness,str(ROOT)],check=True)
     for n in data['parameters']['counts']:
         subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/f'finite-rays-{n}.png'),str(ROOT/f'finite-rays-{n}.svg')],check=True)
-    fragment=(ROOT/'finite-rays-template.html').read_text().replace('__FINITE_DATA__',compact)
-    fragment=fragment.replace('__RENDERER__',(ROOT/'finite-rays-renderer.js').read_text()).replace('__CONTROLLER__',(ROOT/'finite-rays.js').read_text())
+    # Render the initial view as literal SVG, with only three density layers.
+    # The embedded view no longer parses the full catalog, inserts innerHTML,
+    # creates thousands of hit targets, or relies on a global renderer function.
+    preview=ET.parse(ROOT/'finite-rays-2000.svg').getroot()
+    pmask=preview.find('.//'+tag('mask'))
+    for node in list(pmask)[4:]:pmask.remove(node)
+    previous=0
+    for n in data['parameters']['counts']:
+        layer=ET.SubElement(pmask,tag('g'),{'data-density-layer':str(n)})
+        if n>data['parameters']['default_count']:layer.set('style','display:none')
+        lines=ET.SubElement(layer,tag('g'),fill='none',stroke='white',**{'stroke-width':'4','stroke-linecap':'butt'})
+        nodes=ET.SubElement(layer,tag('g'),fill='white')
+        for s in data['stars'][previous:n]:
+            ET.SubElement(lines,tag('path'),d=f"M80 900L{s['x_mm']} {s['y_mm']}")
+            ET.SubElement(nodes,tag('circle'),cx=str(s['x_mm']),cy=str(s['y_mm']),r=str(s['radius_mm']))
+        previous=n
+    overlays=next(x for x in preview.iter(tag('g')) if x.get('clip-path'))
+    for node in list(overlays):overlays.remove(node)
+    examples={}
+    for key in ('hip-24436','hip-27989','hip-67301'):
+        s=next(s for s in data['stars'] if s['key']==key)
+        examples[key]=s['name']
+        layer=ET.SubElement(overlays,tag('g'),{'data-example-key':key})
+        if key!='hip-24436':layer.set('style','display:none')
+        ET.SubElement(layer,tag('path'),d=f"M80 900L{s['x_mm']} {s['y_mm']}",fill='none',stroke='#e7b35b',**{'stroke-width':'4','stroke-linecap':'butt'})
+        ET.SubElement(layer,tag('circle'),cx=str(s['x_mm']),cy=str(s['y_mm']),r=str(s['radius_mm']+2),fill='#e7b35b')
+    title=preview.find(tag('title'))
+    title.text='1000 retained steel rays, each ending at its catalog star'
+    title.set('data-chart-title','')
+    literal=ET.tostring(preview,encoding='unicode')
+    (ROOT/'finite-rays-interactive.svg').write_text(literal+'\n')
+    subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/'finite-rays-interactive.png'),str(ROOT/'finite-rays-interactive.svg')],check=True)
+    options=dict(default_count=data['parameters']['default_count'],counts=data['parameters']['counts'],
+                 density_stats=data['density_stats'],examples=examples)
+    fragment=(ROOT/'finite-rays-template.html').read_text().replace('__OPTIONS__',json.dumps(options,separators=(',',':')))
+    fragment=fragment.replace('__PRERENDERED_SCENE__',literal).replace('__CONTROLLER__',(ROOT/'finite-rays.js').read_text())
     (ROOT/'finite-wedding-rays.html').write_text(fragment)
-    print('Built 500 / 1000 / 2000 finite-ray material previews and shared interactive review.')
+    (ROOT/'finite-wedding-rays-fixed.html').write_text(fragment)
+    print('Built 500 / 1000 / 2000 previews and pre-rendered interactive review; initial geometry needs no JavaScript.')
 
 
 if __name__=='__main__':build()

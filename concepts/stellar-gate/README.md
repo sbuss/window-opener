@@ -239,9 +239,12 @@ not open-slot dimensions or mechanical/reach-through performance.
 Parameters are in `finite-rays-parameters.json`: assumed 900×1800 mm gate,
 4 mm retained strips, 40 mm frame and the prior 220 mm solid handle radius.
 `prepare_finite_rays.py` regenerates catalog data (requires numpy).
-`finite-rays-renderer.js` is shared by the three matching SVG/PNG previews
-and the interactive review. `data/finite-rays-runtime.json` is the derived
-review dataset with its base SVG. Reproduction:
+`finite-rays-renderer.js` builds the three matching SVG/PNG previews.
+The repaired inline review contains a literal pre-rendered SVG with three
+density layers from the same coordinates, and a small controller that only
+toggles those layers. It does not parse the full star catalog or insert
+runtime SVG/HTML. `data/finite-rays-runtime.json` remains the build dataset
+with its base SVG. Reproduction:
 
 ```sh
 python3 concepts/stellar-gate/prepare_finite_rays.py /tmp/gate-hyg-v41.csv
@@ -260,6 +263,35 @@ Free-ended strips change the mechanics: stiffness, bending/snags, merged
 webs and narrow slits, material thickness, welding/finish, true dimensions,
 mass, hinges and reach-through performance require fabricator/physical
 review. A connected masked illustration is not a proven steel mechanism.
+
+### Embedded-display repair
+
+The user reported "An error occurred inside the visualization" for the
+original concept F fragment. Its syntax, data and standalone geometry
+checks passed, but those tests did not exercise the actual embedded host.
+An exact host exception trace was unavailable. The original fragment had
+no literal SVG drawing and required a roughly 496 KB JSON payload, global
+renderer function, runtime `innerHTML` insertion and thousands of event
+targets before anything appeared. This was a fragile initial-display path;
+the specific host exception is not claimed to be reproduced.
+
+The replacement is 195,375 bytes and includes the 1,000-ray view and Rigel
+highlight as literal SVG. A tiny options payload and controller toggle only
+three prebuilt density layers and three example overlays. Optional host
+state failures cannot block local rendering. The canonical fragment is
+updated, and `finite-wedding-rays-fixed.html` is an identical newly named
+reference. `finite-rays-interactive.svg/.png` captures the default with its
+gold endpoint example and provides a direct static fallback.
+
+Regression checks parse the actual final fragment, confirm 1,000 initial
+rays without script execution, compare all pre-rendered endpoints and
+terminal discs with the catalog coordinates, enforce a sub-256-KiB
+fragment and tiny options payload, and execute its actual inline script
+with dynamic HTML forbidden and optional host APIs throwing. Controls
+pass in both normal and failing-host-state cases. The default PNG was
+visually inspected. Live embedded-host behavior remains unverified because
+browser use is disabled. The prior three unhighlighted SVG/PNG exports and
+all star positions remain unchanged.
 
 ## Source and limitations
 

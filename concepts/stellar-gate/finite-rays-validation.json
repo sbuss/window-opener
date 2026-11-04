@@ -37,18 +37,29 @@
       "total_endpoint_bins": 144
     }
   ],
+  "display": {
+    "initial_static_rays": 1000,
+    "fragment_bytes": 195375,
+    "dynamic_html": false,
+    "inline_global_renderer": false,
+    "host_api_failure_test": "PASS",
+    "live_host_error_trace": "unavailable"
+  },
   "limits": "Free-ended cantilevers, strip merging, tiny slots, steel thickness and security require physical/fabrication review.",
   "hashes": {
     "finite-rays-2000.svg": "1896bf8f8277881130f31d71f39bf312e4e42486b8e3827f3acf7b706b560fb9",
-    "finite-rays-template.html": "e648cc43eae065af120bd332d07537616ad958634cab32ff6f71312c44aa2ebd",
-    "finite-wedding-rays.html": "25950887c5355c36356b2ac01264625694fd958189c6018be00240e34a9e6281",
+    "finite-rays-template.html": "51dfa4f59698df0a0f20b20a52ae9947ce1e37ea5afef30cce2950a5904c0e0d",
+    "finite-wedding-rays.html": "d484ea98244f1e2bb9371d73a18caf8ae4e1396f166be4c7db7d4ba50c468e7b",
     "finite-rays-renderer.js": "c13c845b3503c910de0ffc0d198b30ad33ec844c7af6e7420edc904a4282fe34",
     "finite-rays-2000.png": "235cb1d06fd9dcd12bc212ff5146eaf605510ac0ac463e6ecb387f9411741ada",
-    "finite-rays.js": "0002dbce2b2b2c77f074158a2df20e2e54b6aac9980e1c866c16a08597a0f69e",
+    "finite-rays.js": "149b42ae2f42fcad6fa34c87efb90c87a8671366ebfbac018cb898e9d34c803c",
     "finite-rays-1000.svg": "fbd15b8d079eaf4be0be4f7bf685d7355b420ed9b4bedd0a2ebb7070f127bf31",
     "finite-rays-500.png": "5f514ec8604e80472eef603a6b89d8cda5c5a81283c33ce7460efba6e08d4034",
+    "finite-rays-interactive.svg": "6dd76382d6e63e864f30225cf4395d7844a8a2b80670383790f385ab77ccb616",
     "finite-rays-parameters.json": "3daa98c335e4a913ab8a1cd5538c5e3aef408bd201447a2d371c8046acd21a8c",
     "finite-rays-1000.png": "0db399a6f26b204959285e4a68076dcc171bec0ebe62830044f70f3b6b9d0cce",
-    "finite-rays-500.svg": "497ad1fc8f92e0c99c9236667f412db248242383a73b935969dcdc8b1add8b17"
+    "finite-rays-interactive.png": "68062b58e022d8e2238f73bb59204c784a738bf3a471bb48c471180edf101112",
+    "finite-rays-500.svg": "497ad1fc8f92e0c99c9236667f412db248242383a73b935969dcdc8b1add8b17",
+    "finite-wedding-rays-fixed.html": "d484ea98244f1e2bb9371d73a18caf8ae4e1396f166be4c7db7d4ba50c468e7b"
   }
 }

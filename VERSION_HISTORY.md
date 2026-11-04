@@ -2046,3 +2046,30 @@ stiffness and snag/bending behavior, merged strips and narrow slits, frame
 and hub joints, finish, hinges/mass and reach-through checks. Finite beams
 are not structurally proven by valid preview geometry. No uploads,
 purchases or remote push.
+
+## Stellar gate concept F embedded-display repair — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User reported a generic embedded
+visualization error. Local source/data/render tests had passed, but the
+exact host exception could not be retrieved. Replaces the runtime-only
+initial drawing (no literal SVG, approximately 496 KB embedded catalog,
+global renderer and dynamic HTML insertion) with a pre-rendered 1,000-ray
+SVG, small options payload and controls that toggle three density layers
+and example overlays. The fragment decreases from 501,632 to 195,375 bytes.
+Optional host-state API failures cannot block the local view. No underlying
+star geometry, endpoint rule or earlier material export was changed.
+
+Saves updated builder/controller/template and canonical review, newly named
+`finite-wedding-rays-fixed.html` reference, default highlighted SVG/PNG
+fallback and regression evidence. Checks parse the final literal fragment,
+verify 1,000 visible initial rays without JavaScript, compare every
+pre-rendered line endpoint and star center with source coordinates, check
+the actual inline script with dynamic HTML disabled and optional host
+APIs throwing, and verify count/highlight/state controls. Root targeted
+export checks pass; the highlighted static fallback was visually inspected.
+
+Limit: the actual embedded host was not accessible for direct browser
+verification, and no exact exception cause is asserted. The source now
+provides an initial drawing without runtime geometry generation and a
+separate PNG fallback. Existing physical/fabrication/security limitations
+remain. No native CAD regeneration, upload, purchase or remote push.
