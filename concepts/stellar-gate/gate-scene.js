@@ -2,17 +2,21 @@
   const root = document.getElementById('stellar-gate-concept');
   const data = JSON.parse(root.querySelector('[data-systems]').textContent);
   const base = JSON.parse(root.querySelector('[data-parameters]').textContent);
+  const wedding = JSON.parse(root.querySelector('[data-wedding]').textContent);
   const holder = root.querySelector('[data-scene]');
   const mode = root.querySelector('[data-mode]');
+  const time = root.querySelector('[data-time]');
+  const timeField = root.querySelector('[data-time-field]');
   const web = root.querySelector('[data-web]');
   const shield = root.querySelector('[data-shield]');
   const map = root.querySelector('[data-map]');
   const detail = root.querySelector('[data-detail]');
-  const state = { mode: base.default_projection, web: base.web_mm, shield: base.shield_radius_mm, map: false };
+  const state = { mode: base.default_projection, time:wedding.event.default_time, web: base.web_mm, shield: base.shield_radius_mm, map: false };
   function restore(saved) {
     const value = saved && saved.modelContent;
-    if (!value || value.concept !== 'stellar-gate-a') return;
-    if (['hemisphere', 'compressed'].includes(value.mode)) state.mode = value.mode;
+    if (!value || value.concept !== 'stellar-gate-b') return;
+    if (['hemisphere', 'compressed', 'wedding'].includes(value.mode)) state.mode = value.mode;
+    if (wedding.frames.some(f=>f.time===value.time)) state.time=value.time;
     if (Number.isFinite(value.web)) state.web = Math.max(6, Math.min(14, value.web));
     if (Number.isFinite(value.shield)) state.shield = Math.max(140, Math.min(300, value.shield));
     state.map = !!value.map;
@@ -21,9 +25,16 @@
   function esc(text) { return String(text).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
   function render() {
     mode.value = state.mode; web.value = state.web; shield.value = state.shield; map.checked = state.map;
+    time.value=state.time; timeField.hidden=state.mode!=='wedding';
     root.querySelector('[data-web-value]').textContent = state.web + ' mm';
     root.querySelector('[data-shield-value]').textContent = state.shield + ' mm';
-    const systems = data.systems.filter(s => state.mode === 'compressed' || s.visible);
+    const frame=wedding.frames.find(f=>f.time===state.time);
+    const systems = state.mode==='wedding'
+      ? frame.systems.filter(s=>s.above_horizon).map(s=>({...data.systems[s.rank-1],...s}))
+      : data.systems.filter(s => state.mode === 'compressed' || s.visible);
+    const description=state.mode==='wedding'
+      ? `${systems.length} of the same 100 nearby systems above the geometric horizon in San Francisco on 27 April 2024 at ${frame.label}. North is up the fan, zenith points inward, south is down. Evening time is assumed. Most sampled systems are too faint for unaided sight.`
+      : state.mode === 'compressed' ? 'All 100 system azimuths compressed two to one.' : '61 of 100 system directions in the densest searched hemisphere.';
     let rays = '', nodes = '', overlay = '', hits = '';
     systems.forEach(s => {
       // Full signed azimuth [-pi,pi] is halved in compressed mode.
@@ -40,14 +51,14 @@
         overlay += `<path d="M${x} ${y}L${rx} ${ry}" stroke="#d69a43" stroke-width="1.5" opacity=".75"/>`;
         overlay += `<circle cx="${nx}" cy="${ny}" r="6" fill="#eac17e"/>`;
       }
-      const label = `${s.name} · ${s.distance_ly.toFixed(2)} light-years`;
+      const label = `${s.name} · ${s.distance_ly.toFixed(2)} light-years${state.mode==='wedding' ? ' · altitude '+s.altitude_deg.toFixed(1)+'°' : ''}`;
       hits += `<circle cx="${nx}" cy="${ny}" r="22" fill="transparent" data-rank="${s.rank}" data-tooltip="${esc(label)}" aria-label="${esc(label)}"/>`;
     });
     const x=base.handle_x_mm, y=base.handle_y_mm, w=base.width_mm, h=base.height_mm, f=base.frame_mm;
     const steel = `<mask id="sg-steel" maskUnits="userSpaceOnUse" x="0" y="0" width="${w}" height="${h}"><rect width="${w}" height="${h}" fill="black"/><rect width="${x}" height="${h}" fill="white"/><rect width="${w}" height="${h}" fill="none" stroke="white" stroke-width="${f*2}"/><circle cx="${x}" cy="${y}" r="${state.shield}" fill="white"/>${rays}${nodes}</mask>`;
     const scene = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 920" role="img" aria-labelledby="sg-title sg-desc" class="sg-drawing">
       <title id="sg-title">${systems.length} nearby-system rays retained in a charcoal steel gate</title>
-      <desc id="sg-desc">Front elevation. The Sun is the handle at the left edge. Pale and green spaces are cut away; dark rays, circular star nodes, border and handle shield remain steel. ${state.mode === 'compressed' ? 'All 100 system azimuths compressed two to one.' : '61 of 100 system directions in the densest searched hemisphere.'} Assumed gate 900 by 1800 millimeters.</desc>
+      <desc id="sg-desc">Front elevation. The Sun is the handle at the left edge. Pale and green spaces are cut away; dark rays, circular star nodes, border and handle shield remain steel. ${description} Assumed gate 900 by 1800 millimeters.</desc>
       <defs>
         <linearGradient id="sg-stone" x2="1" y2=".2"><stop stop-color="#d9d0c0"/><stop offset="1" stop-color="#bfb6a6"/></linearGradient>
         <linearGradient id="sg-yard" x2="0" y2="1"><stop stop-color="#e3dfd2"/><stop offset=".48" stop-color="#b4b9a2"/><stop offset="1" stop-color="#777f67"/></linearGradient>
@@ -81,19 +92,24 @@
       <g fill="#273033"><rect x="542" y="188" width="16" height="48" rx="3"/><rect x="542" y="670" width="16" height="48" rx="3"/></g>
     </svg>`;
     holder.innerHTML = scene;
-    root.querySelector('[data-count]').textContent = state.mode === 'hemisphere' ? '61 / 100 systems · densest hemisphere' : '100 / 100 systems · 360° compressed to 180°';
-    detail.textContent = state.mode === 'hemisphere' ? 'True projected bearings · rays extend to the frame' : 'Angular order retained · angular separations halved';
+    root.querySelector('[data-count]').textContent = state.mode === 'wedding'
+      ? `${systems.length} / 100 systems · 27 Apr 2024 · ${frame.label} · San Francisco`
+      : state.mode === 'hemisphere' ? '61 / 100 systems · densest hemisphere' : '100 / 100 systems · 360° compressed to 180°';
+    detail.textContent = state.mode === 'wedding' ? 'North ↑ · zenith → · south ↓ · above horizon; mostly telescopic'
+      : state.mode === 'hemisphere' ? 'True projected bearings · rays extend to the frame' : 'Angular order retained · angular separations halved';
     holder.querySelectorAll('[data-rank]').forEach(el => el.addEventListener('click', () => {
       const s = data.systems.find(v => v.rank === Number(el.dataset.rank));
-      detail.textContent = `${s.name} · ${s.distance_ly.toFixed(2)} light-years · catalog rank ${s.rank}`;
+      const above=frame.systems.find(v=>v.rank===s.rank);
+      detail.textContent = `${s.name} · ${s.distance_ly.toFixed(2)} light-years${state.mode==='wedding' ? ' · altitude '+above.altitude_deg.toFixed(1)+'°' : ' · catalog rank '+s.rank}`;
     }));
   }
   function save() {
     if (window.openai && window.openai.setWidgetState) {
-      window.openai.setWidgetState({modelContent:{concept:'stellar-gate-a', ...state},privateContent:null}).catch(()=>{});
+      window.openai.setWidgetState({modelContent:{concept:'stellar-gate-b', ...state},privateContent:null}).catch(()=>{});
     }
   }
   mode.addEventListener('change', () => {state.mode=mode.value;render();save();});
+  time.addEventListener('change', () => {state.time=time.value;render();save();});
   web.addEventListener('input', () => {state.web=Number(web.value);render();});
   web.addEventListener('change', save);
   shield.addEventListener('input', () => {state.shield=Number(shield.value);render();});

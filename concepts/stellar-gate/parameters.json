@@ -6,6 +6,6 @@
   "frame_mm": 40,
   "web_mm": 8,
   "shield_radius_mm": 220,
-  "default_projection": "hemisphere",
+  "default_projection": "wedding",
   "status": "Visual concept only. Dimensions assumed; no thickness, fabrication or security approval."
 }

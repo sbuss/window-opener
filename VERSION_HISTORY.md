@@ -1875,3 +1875,35 @@ minimum webs/slots and corner radii, kerf/supplier preflight, mounting holes,
 support/welding and finish, updated star catalog and landmark preferences.
 The proposed shield is not physically security-tested. This is a review
 milestone only; no fabrication approval, upload, purchase or remote push.
+
+## Stellar gate concept B — wedding-night hemisphere — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. Adds a third idea to the same review:
+the portion of the existing nearby-system sample above San Francisco's
+geometric horizon on the user's wedding date, April 27, 2024. City and date
+are user-supplied; **9 p.m. PDT and city-center coordinates are assumptions**.
+The review includes eight half-hour time choices from 8–11:30 p.m. PDT.
+At 9 p.m., 46/100 systems are above the horizon. Catalog proper motion and
+IAU 1976 precession are applied before the USNO mean sidereal-time and
+altitude/azimuth calculation. The north–zenith meridian-plane projection
+maps zenith inward, north upward and south downward on the half fan.
+
+Saved source calculation, normalized motion inputs and time snapshots,
+updated interactive review and matching wedding SVG/PNG material preview.
+The original 61-system and compressed 100-system SVG/PNG previews remain
+unchanged. All source, parameters and review outputs are versioned together;
+no native FreeCAD geometry was regenerated.
+
+Validation: independent Cartesian horizon/projection arithmetic over all
+800 system/time combinations, time-zone/UTC rollover, epoch/precession and
+sidereal-time sanity checks; matching 61/100/46-ray SVG/PNG outputs; three
+projection choices, wedding-time selection and existing local controls.
+Wedding static view visually inspected. This is still an illustrative,
+masked SVG review rather than a laser toolpath or fabrication release.
+
+Unresolved: actual commemorative time and venue, whether to replace the
+mostly telescopic nearby-system sample with naked-eye bright stars, local
+skyline/weather/visibility, and all prior dimensions/material/strength and
+reach-through checks. Refraction, nutation, aberration, parallax and
+perspective acceleration are omitted. No security performance is proven,
+and no upload, purchase or remote push was made.

@@ -17,6 +17,19 @@
       <select class="form-select" data-mode>
         <option value="hemisphere">Densest true hemisphere</option>
         <option value="compressed">All 100 systems, compressed fan</option>
+        <option value="wedding" selected>Wedding night · San Francisco · 27 Apr 2024</option>
+      </select>
+    </label>
+    <label class="form-label sg-mode" data-time-field>Wedding time · provisional
+      <select class="form-select" data-time>
+        <option value="20:00">8:00 p.m. PDT</option>
+        <option value="20:30">8:30 p.m. PDT</option>
+        <option value="21:00" selected>9:00 p.m. PDT</option>
+        <option value="21:30">9:30 p.m. PDT</option>
+        <option value="22:00">10:00 p.m. PDT</option>
+        <option value="22:30">10:30 p.m. PDT</option>
+        <option value="23:00">11:00 p.m. PDT</option>
+        <option value="23:30">11:30 p.m. PDT</option>
       </select>
     </label>
     <label class="form-label">Steel ray width · <span data-web-value class="tabular-nums">8 mm</span>
@@ -26,7 +39,7 @@
       <input class="form-range" data-shield type="range" min="140" max="300" step="10" value="220" aria-label="Solid handle shield radius in millimeters">
     </label>
   </div>
-  <div class="sg-summary tabular-nums" data-count aria-live="polite">61 / 100 systems · densest hemisphere</div>
+  <div class="sg-summary tabular-nums" data-count aria-live="polite">46 / 100 systems · wedding-night horizon</div>
   <div data-scene></div>
   <div class="sg-legend text-small">
     <span><span class="sg-swatch"></span>Steel retained</span>
@@ -40,5 +53,6 @@
   <div class="sg-summary text-small">Concept · assumed 900 × 1800 mm · RECONS 2012 sample · reach-through protection untested</div>
   <script type="application/json" data-systems>__SYSTEMS__</script>
   <script type="application/json" data-parameters>__PARAMETERS__</script>
+  <script type="application/json" data-wedding>__WEDDING__</script>
   <script>__SCRIPT__</script>
 </div>
