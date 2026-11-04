@@ -36,7 +36,6 @@ Keep supplied orientations and100%scale.200x200mm bed with5mm brim.
 PRINT QUANTITIES:
   01_chassis.stl             1 (100%infill,6walls)
   02_roof.stl                1 (100%infill,6walls)
-  03_nose.stl                1 (40-60%infill,5walls)
   04_front_jaw.stl           1 (100%infill,6walls)
   05_rear_hanger.stl         1 (100%infill,6walls)
   06_pickup_bracket.stl      1 (60-100%infill,5walls)
@@ -45,14 +44,14 @@ PRINT QUANTITIES:
   08_magnet_capsule.stl      8 (100%infill)
 
 If the T13 switch collars and M5.2 magnet capsules are already printed in ASA,
-reuse them;their geometry is unchanged. The other six prints are T14-specific.
+reuse them;their geometry is unchanged. The other five prints are T14-specific. The wheel guard is removed;discard obsolete03_nose files.
 All custom fabricated pieces are ASA;stock motor/bearings/hinge/spring/steel
 fasteners and load-spreading washers are NOT printed substitutes.
 
 Inspect actual support/bridge layers. Roof nut pockets and the hanger/Hall/
 switch arms may need small supports. No printer-specific G-code is supplied.
 Use6wall/solid structural settings;the earlier25-35%fit-copy settings do notapply.
-The six new parts have about0.8kg nominal solid ASA volume,plus supports/brims.
+The five new parts have about0.67kg nominal solid ASA volume,plus supports/brims.
 
 This is a powered-prototype design with digital fit/load checks. Real site,
 printed fit,layer quality and warm loaded commissioning remain necessary.
@@ -62,7 +61,7 @@ Do not treat ASA supplier HDT as a long-term loaded-part temperature rating.
 overview='''# T14 ASA working prototype
 
 Start with START_HERE.txt,then PRINTING.md and ASSEMBLY.md.
-The STL folder contains9unique printable files;print quantities are listed in START_HERE.
+The STL folder contains8unique printable files;print quantities are listed in START_HERE.
 The reference STEP files are optional CAD references,not a multi-part print job.
 
 ![Assembled](REVIEW/assembled.png)

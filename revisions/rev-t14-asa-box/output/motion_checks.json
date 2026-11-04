@@ -47,8 +47,7 @@
   "site_collisions": [],
   "minimum_sampled_distances_mm": {
     "ASA_Roof_bridge / ASA_Front_jaw": 2.1205588303531493,
-    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167,
-    "S_printed_nose_guard / Stealth_tire": 6.6000000000001195
+    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167
   },
   "scope": "Changed ASA components against retained stock/site shapes; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured."
 }

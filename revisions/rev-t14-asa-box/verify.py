@@ -56,7 +56,7 @@ def overlaps(a,b):
 def allowed(n,m):
  pair={n,m}
  for a,b in((n,m),(m,n)):
-  for stem in('roof','nose','hinge'):
+  for stem in('roof','hinge'):
    if a.startswith('ASA_'+stem+'_screw_')and b=='ASA_'+stem+'_nut_'+a.split('_screw_',1)[1]:return True
   if a.startswith('ASA_front_clamp_screw_')and b=='ASA_front_primary_nut_'+a.split('_screw_',1)[1]:return True
   if a=='ASA_front_clamp_screw_-23.5'and b=='Pickup_nut_-22':return True
@@ -106,6 +106,11 @@ checks['front_washer_fits_insertion_gap']=3<5.34
 checks['roof_slot_clearance_over_sleeve']=11.5-8>=3
 checks['all_custom_manufactured_parts_ASA']=P['custom_metal_parts']==0
 checks['no_fabricated_keeper']=not any(n in by for n in ['Front_capture_keeper','Front_capture_plate','Rear_bent_hanger','S_metal_base'])
+checks['no_wheel_guard_or_mount_hardware']=not any('nose'in n.lower() for n in by)
+checks['obsolete_guard_prints_removed']=not any((R/'print'/n).exists()for n in('03_nose.stl','03_nose.step','03_nose_installed.step'))
+for x in(-31,31):
+ plug=Part.makeCylinder(2,8,V(x,P['floor_inside_y_mm']-9,-25),V(0,1,0))
+ checks['former_guard_hole_closed_'+str(x)]=abs(neutral['ASA_Main_tray'].common(plug).Volume-plug.Volume)<1e-5
 # Check exposed screw tails in the actual neutral solids, along each joint's
 # axis (including the tilted fixed hinge leaf). Do not infer from a screenshot.
 tails=[]
@@ -126,11 +131,10 @@ for fixed in(False,True):
 for x,z in P['asa_roof_posts']:
  stem=str(x)+'_'+str(int(z))
  fastener_tail('ASA_roof_screw_'+stem,'ASA_roof_nut_'+stem,(0,-1,0),.7,2)
-for x in(-31,31):fastener_tail('ASA_nose_screw_'+str(x),'ASA_nose_nut_'+str(x),(0,-1,0),.7,5)
 fastener_tail('ASA_front_clamp_screw_-23.5','Pickup_nut_-22',(0,1,0),.7,1.82)
 fastener_tail('ASA_front_clamp_screw_23.5','ASA_front_primary_nut_23.5',(0,1,0),.7,3.82)
 fastener_tail('Front_drawbolt','Spring_adjust_locknut',(0,-1,0),.8,8.29620252129864)
-(R/'output/fastener_audit.json').write_text(json.dumps(dict(passed=all(v for k,v in checks.items()if k.startswith(('tail_','hinge_25mm_'))),hinge_length_before_mm=30,hinge_length_now_mm=25,rows=tails,notes=['Countersunk length includes head;socket-cap length excludes head.','Motor and bearing female-thread insertion remains4mm nominal.','Nose,front clamps and spring retain their shortest practical existing common lengths;spring tail also provides preload adjustment.']),indent=2)+'\n')
+(R/'output/fastener_audit.json').write_text(json.dumps(dict(passed=all(v for k,v in checks.items()if k.startswith(('tail_','hinge_25mm_'))),hinge_length_before_mm=30,hinge_length_now_mm=25,rows=tails,notes=['Countersunk length includes head;socket-cap length excludes head.','Motor and bearing female-thread insertion remains4mm nominal.','Front clamps and spring retain existing common lengths;spring tail also provides preload adjustment.','Wheel guard and its two screws,two nuts and four washers removed.']),indent=2)+'\n')
 report=dict(revision='T14',passed=all(checks.values()),checks=checks,check_count=len(checks),native_sha256=J['native_sha256'],nominal_pair_tests=tested,collisions=hits,intended_thread_contacts=intended,pulley_sweep_collisions=sweep_hits,physical_validation=False)
 (R/'output/export_verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print('T14_VERIFY',report['passed'],'FAIL',[k for k,v in checks.items()if not v],flush=True)

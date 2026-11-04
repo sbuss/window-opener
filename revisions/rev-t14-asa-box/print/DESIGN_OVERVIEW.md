@@ -1,7 +1,7 @@
 # T14 ASA working prototype
 
 Start with START_HERE.txt,then PRINTING.md and ASSEMBLY.md.
-The STL folder contains9unique printable files;print quantities are listed in START_HERE.
+The STL folder contains8unique printable files;print quantities are listed in START_HERE.
 The reference STEP files are optional CAD references,not a multi-part print job.
 
 ![Assembled](REVIEW/assembled.png)

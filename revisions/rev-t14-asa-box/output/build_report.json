@@ -1,6 +1,6 @@
 {
   "revision": "T14",
-  "native_sha256": "e49edcb1e9b474b1d195c9e573866db4f8675796ca287808b7c11c6691f2ed28",
+  "native_sha256": "ef131e285565fd91bf9b210e5163f03f2023b408300f30383138012a76686080",
   "source_hashes": {
     "revisions/rev-t13-rotating-limits/cad/transom_endpoint_t13.FCStd": "00073851095ab013b90864263f705b182e2fffeac46add353b82b7416d102233",
     "revisions/rev-t13-rotating-limits/output/model_data.json": "fad052c42f4f5e0e8814216d06a50e5d36d88118daab59e6f49e91753063d910",
@@ -10,7 +10,6 @@
   "custom_parts": [
     "ASA_Main_tray",
     "ASA_Roof_bridge",
-    "S_printed_nose_guard",
     "ASA_Front_jaw",
     "ASA_Rear_hanger",
     "Hall_carrier_ASA"
@@ -25,7 +24,7 @@
         164.5,
         69.91620252129869
       ],
-      "volume_mm3": 376370.78097896645,
+      "volume_mm3": 376703.16148171556,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -41,19 +40,6 @@
       "volume_mm3": 161382.24000367156,
       "rotation_axis": "x",
       "rotation_deg": -90
-    },
-    {
-      "name": "S_printed_nose_guard",
-      "file": "03_nose",
-      "quantity": 1,
-      "dimensions_mm": [
-        90.0,
-        67.05000000000001,
-        61.0
-      ],
-      "volume_mm3": 111070.59559780016,
-      "rotation_axis": "x",
-      "rotation_deg": 180
     },
     {
       "name": "ASA_Front_jaw",
@@ -173,26 +159,6 @@
       "name": "ASA_bearing_screw_16",
       "quantity": 1,
       "part": "M4x20 DIN912 A2"
-    },
-    {
-      "name": "ASA_nose_screw_-31",
-      "quantity": 1,
-      "part": "M4x30 DIN912 A2"
-    },
-    {
-      "name": "ASA_nose_nut_-31",
-      "quantity": 1,
-      "part": "M4 locknut DIN985 A2"
-    },
-    {
-      "name": "ASA_nose_screw_31",
-      "quantity": 1,
-      "part": "M4x30 DIN912 A2"
-    },
-    {
-      "name": "ASA_nose_nut_31",
-      "quantity": 1,
-      "part": "M4 locknut DIN985 A2"
     },
     {
       "name": "ASA_roof_screw_-32_-151",

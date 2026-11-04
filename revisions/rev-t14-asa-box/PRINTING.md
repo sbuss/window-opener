@@ -1,7 +1,7 @@
 # T14 ASA printer handoff
 
 This is the **working-prototype ASA variant**, not the T9 disposable metal-fit
-copy. The custom chassis, roof, nose, front jaw, rear hanger and sensing brackets
+copy. The custom chassis, roof, front jaw, rear hanger and sensing brackets
 are printed. The motor, axle, purchased bearing/motor clamps, stock hinge,
 U-bolt, spring, conduit fitting and all fasteners remain bought metal components.
 No SendCutSend cutting or custom machining is needed for T14.
@@ -14,7 +14,6 @@ brim. The structural parts were sized as solid ASA, not sparse infill.
 |---|---:|---|---|
 | 01_chassis.stl | 1 | ASA,0.20mm layers,6walls,100%infill | Floor down as supplied; small internal captive-nut ceilings need bridging or removable supports. Keep screw holes/pockets clear. |
 | 02_roof.stl | 1 | ASA,0.20mm,6walls,100%infill | Flat outer top down; spring bridge grows upward. Shallow head-clearance recesses on bed side may need supports. |
-| 03_nose.stl | 1 | ASA,0.20mm,5walls,40–60%infill | Front face down as supplied; inspect rear floor-tab transition in slicer. This guard carries no axle load. |
 | 04_front_jaw.stl | 1 | ASA,0.20mm,6walls,100%infill | Large lower face down; locating posts up. No tall free overhang. |
 | 05_rear_hanger.stl | 1 | ASA,0.20mm,6walls,100%infill | Supplied side orientation puts bending in the layer plane. Support the projecting hinge pad/gussets; outside support is accessible for removal. |
 | 06_pickup_bracket.stl | 1 | ASA,0.20mm,5walls,60–100%infill | Supplied side down; support mounting foot/sensor pocket as needed. Do not remove the Hall pocket faces. |
@@ -28,8 +27,8 @@ actual layer previews and support removal paths before printing. Print structura
 parts together from the same ASA formulation where practical. Light colors
 reduce solar heating; the actual motor temperature still needs checking.
 
-At modeled solid volume the new six custom parts use roughly0.8kg ASA before
-supports/brims; slicing the nonstructural nose at lower infill reduces this.
+At modeled solid volume the five new custom parts use roughly0.67kg ASA before
+supports/brims. The wheel guard is removed;do not print the obsolete03_nose file.
 Use the slicer's estimate to ensure sufficient filament. No exact print-time or
 filament-cost claim is made.
 
@@ -51,7 +50,7 @@ structural roof. Do not replace it with a thin cosmetic lid.
 Use `hardware_bom.csv` and `ASSEMBLY.md`. Notable changes are M4x25 motor screws
 with one1mm flat washer each; M4x20 bearing screws with **three1mm flat washers
 each**; six M4x25 roof screws with captive nuts and load-spreading washers; four
-M4x30 countersunk screws for the retained stock hinge; two M4x30 nose screws;
+M4x25 countersunk screws for the retained stock hinge;
 M4x35 left and M4x30 right front clamp screws. The older short floor screws and
 top-cover tapping instructions do not apply. Four additional12OD×1mm steel washers sit flush in the floor under the stock spacers. No structural printed threads.
 

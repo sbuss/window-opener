@@ -15,7 +15,7 @@ def render(mode,W,H,dest,title=''):
   n=q['name'];g=q['group']
   if g not in('housing','adapter','follower','spring'):continue
   if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
-  if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge','S_printed_nose_guard']:continue
+  if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge']:continue
   if mode=='assembled'and n.endswith('_cutaway'):continue
   v=np.array(q['vertices'],dtype=np.float64)
   yy=v[:,1].copy();zz=v[:,2]-P['housing_pivot_z'];v[:,1]=yy*np.cos(phi)-zz*np.sin(phi);v[:,2]=P['housing_pivot_z']+yy*np.sin(phi)+zz*np.cos(phi)

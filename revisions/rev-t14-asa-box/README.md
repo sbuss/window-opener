@@ -2,8 +2,9 @@
 
 [Interactive model](output/motion_review.html) · [Printer ZIP](print/T14_ASA_print_package.zip) · [FreeCAD](cad/transom_asa_t14.FCStd) · [Assembly STEP](cad/transom_asa_t14.step) · [Print instructions](PRINTING.md) · [Assembly](ASSEMBLY.md) · [Hardware BOM](hardware_bom.csv)
 
-November4 fastener correction:the four hinge screws are now M4×25 countersunk,
-5mm shorter each. Printed parts are unchanged. See the [screw-length audit](FASTENERS.md).
+November4 update:the wheel guard and its mounting hardware are removed. The
+chassis has no unused guard holes. The four hinge screws remain M4×25 countersunk;
+see the [screw-length audit](FASTENERS.md).
 
 This separate variant replaces the fabricated metal base/front jaw/rear hanger
 and outer cover with printed ASA parts. It is intended for a **working powered
@@ -11,7 +12,7 @@ prototype**, unlike the earlier T9 disposable fit copy. T9 metal manufacturing
 files,T13's model and the original fit-print package remain preserved.
 
 The new housing is a thick-walled box:10mm floor,7mm walls,a12mm structural roof
-with a broad spring bridge,and a removable low front guard. Six roof screws
+with a broad spring bridge. The wheel is exposed. Six roof screws
 and captive steel nuts/washers transfer spring load into the sidewalls. It has
 no long thin bent-sheet overhang. A broad concave rear saddle and gusseted hinge
 pad replace the bent hanger. At the front,ordinary steel fender washers bridge
@@ -34,8 +35,8 @@ mounting foot for the front washer stack;its sensing face and magnets stay put.
 The T13 switch collars are included unchanged.
 
 The largest print has a90×164.5mm footprint,including enough room for a5mm brim
-on a200×200mm bed. The roof,nose,front jaw,rear hanger and sensing bracket are
-separate jobs. Approximate solid ASA usage for the six new custom parts is0.8kg
+on a200×200mm bed. The roof,front jaw,rear hanger and sensing bracket are
+separate jobs. Approximate solid ASA usage for the five new custom parts is0.67kg
 before supports. Structural parts require100%infill;see the handoff rather than
 reusing the sparse-infill T9 fit-copy settings.
 

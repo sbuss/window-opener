@@ -1,3 +1,24 @@
+## T14 exposed wheel / guard removed — 2026-11-04
+
+On `codex/t14-asa-box`,removes the separate printed wheel guard at the user's
+request,including its two M4×30 screws,two locknuts and four washers. Fills its
+two now-unused mounting holes in the10mm chassis floor. The housing ends behind
+the tire;the stock bearing support and all drive/spring/sensing datums remain
+unchanged. Seven remaining non-chassis STL files are byte-identical to the prior
+release. Deletes obsolete03_nose STL/STEP files from the current printer handoff;
+the previous version remains in Git.
+
+Saved matching native/STEP assembly,chassis print exports,single-model viewer,
+assembled/cutaway images,BOM,print/assembly instructions and printer ZIP. Eight
+unique STL files/15 printed pieces remain. Five new custom ASA parts use about
+0.67kg at nominal solid volume before supports,versus about0.8kg with the guard.
+All101 CAD/export/interface checks pass;280 nominal exact-solid pairs and90
+sampled linkage/release poses have no checked interference. Viewer packaging,
+8,550 transformed point poses and120 camera poses pass. Physical validation is
+unchanged:actual printed/hot-loaded fit and retained T13 roof clearance and
+endpoint-angle measurements still require commissioning. Local milestone only;
+no supplier upload,order or remote push.
+
 ## T14 hinge-fastener length correction — 2026-11-04
 
 On `codex/t14-asa-box`,shortens all four GN237 hinge screws from M4×30 to

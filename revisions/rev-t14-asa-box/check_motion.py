@@ -39,7 +39,7 @@ for ang in releases:
    if not bbox(posed[n],posed[m]):continue
    pairs+=1;vol=posed[n].common(posed[m]).Volume
    if vol>.025:hits.append(dict(release_deg=ang,a=n,b=m,volume_mm3=vol))
- for n,m in [('ASA_Roof_bridge','ASA_Front_jaw'),('ASA_Roof_bridge','PM37_motor_envelope'),('S_printed_nose_guard','Stealth_tire')]:
+ for n,m in [('ASA_Roof_bridge','ASA_Front_jaw'),('ASA_Roof_bridge','PM37_motor_envelope')]:
   key=n+' / '+m;gap=posed[n].distToShape(posed[m])[0];minimums[key]=min(gap,minimums.get(key,1e9))
 # Fixed reference roof/frame and rotating linkage are outside the head; test
 # the actual posed solids instead of assuming neutral clearance implies travel.

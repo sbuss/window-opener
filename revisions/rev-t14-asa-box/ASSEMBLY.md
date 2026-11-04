@@ -51,9 +51,8 @@ screws or its two tapped-cover joints on this variant.
     This part carries spring load;it is not a cosmetic cover. The spring and
     upper washer sit below its slotted bearing pad. Confirm the washer actually
     bears on the pad,not an edge or a loose print-support remnant.
-11. Fit the nose guard's rear tabs beneath the floor. Two M4x30 screws run
-    downward from the tray floor through these tabs,with washers at both ends
-    and M4 locknuts below. The guard has no bearing/alignment function.
+11. Leave the wheel exposed;the former nose guard and its hardware are removed.
+    Do not print or install the obsolete03_nose part.
 12. Install the retained T13 dual-limit collar and8magnet capsules if not already
     fitted. Check the actual stationary cover clearance and endpoint angles;
     those T13 site dimensions were never confirmed by the digital model.

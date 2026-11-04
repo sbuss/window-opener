@@ -129,14 +129,6 @@ ASA_hinge_nut_True_-9,M4 locknut DIN985 A2,adapter,M4 locknut.
 ASA_hinge_screw_True_9,M4x25 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
 ASA_hinge_washer_True_9,M4 washer 12OD x1,adapter,12OD load spreader.
 ASA_hinge_nut_True_9,M4 locknut DIN985 A2,adapter,M4 locknut.
-ASA_nose_screw_-31,M4x30 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_nose_screw_-31_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_nose_nut_-31,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_nose_lower_washer_-31,M4 washer 12OD x1,follower,Stock underside load spreader.
-ASA_nose_screw_31,M4x30 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_nose_screw_31_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_nose_nut_31,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_nose_lower_washer_31,M4 washer 12OD x1,follower,Stock underside load spreader.
 ASA_Main_tray,Printed ASA,follower,"10mm floor,7mm walls,integral roof posts and reinforced hinge wall. Structural ASA chassis."
 ASA_roof_screw_-32_-151,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
 ASA_roof_screw_-32_-151_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
@@ -163,7 +155,6 @@ ASA_roof_screw_35_-82_washer,M4 washer 12OD x1,follower,Stock flat bearing washe
 ASA_roof_nut_35_-82,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
 ASA_roof_spreader_35_-82,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
 ASA_Roof_bridge,Printed ASA,follower,Structural screw-on roof; wide spring seat supported by both box sidewalls. Remove before motor service.
-S_printed_nose_guard,Printed ASA,follower,Separate low front guard and tire floor; no axle loads. Two bottom M4 screws; rear overlap leaves motor base within200mm bed.
 ASA_front_clamp_screw_-23.5,M4x35 DIN912 A2,adapter,Stock M4 socket screw; length excludes head.
 ASA_front_clamp_screw_-23.5_washer,M4 washer 12OD x1,adapter,Stock flat bearing washer.
 ASA_front_bridge_-23.5,DIN9021 M12 37OD x3,adapter,Stock washer; no fabricated metal keeper.

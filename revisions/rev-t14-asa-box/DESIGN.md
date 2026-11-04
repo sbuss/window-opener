@@ -23,9 +23,9 @@ Construction chosen by the designer:
   spring-bearing bridge to retain the existing spring length21mm;the18OD top washer raises the seat0.4mm toY=-62.2338. The roof carries the
   spring across the whole box to both side walls, using six M4 fasteners into
   accessible captive nuts. No snap joint carries spring load.
-- Separate bolted front nose guard:keeps the main tray and roof within200mm bed,
-  provides a low floor beneath the tire and a tire opening without obstructing
-  the126mm pulley or eight pickup magnets. The guard is not a bearing support.
+- Wheel left exposed,as requested November4. No separate nose guard,lower wheel
+  floor,guard attachment tabs or guard hardware. The tray ends atZ=-16,behind
+  the wheel. Its two former guard-mounting holes are filled.
 - Rear ASA hanger:12mm saddle plate with27.4mm concave seat and thick gusseted hinge web,using the
   existing stock U-bolt. Longer/relocated stock fasteners as necessary.
 - Front ASA jaw:12mm load plate with substantial material under the drawbolt.

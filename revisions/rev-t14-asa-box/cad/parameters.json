@@ -53,7 +53,7 @@
   "bridge_outer_radius_mm": 1,
   "jaw_bolt_z_mm": -36.0,
   "body_rear_z_mm": -180.5,
-  "body_length_mm": 209.5,
+  "body_length_mm": 164.5,
   "motor_forward_shift_mm": 0.15,
   "shaft_length_mm": 60,
   "bearing_model": "goBILDA1614-0016-0006",
@@ -265,7 +265,7 @@
       -82.0
     ]
   ],
-  "cover_architecture": "Structural ASA roof with six M4 screws and captive nuts; separate two-screw nose",
+  "cover_architecture": "Structural ASA roof with six M4 screws and captive nuts; exposed wheel, no nose guard",
   "printed_floor_y_mm": -124.2998,
   "printed_floor_thickness_mm": 3,
   "cover_split_x_mm": -18,
@@ -508,6 +508,7 @@
     ]
   },
   "custom_metal_parts": 0,
+  "asa_wheel_guard": false,
   "box_roof_thickness_mm": 12,
   "front_keeper_architecture": "Two standard steel M12 fender washers with M6/M4 reducers; no fabricated keeper",
   "asa_floor_inside_y_mm": -115.05000000000001,
@@ -559,7 +560,7 @@
         164.5,
         69.91620252129869
       ],
-      "volume_mm3": 376370.78097896645,
+      "volume_mm3": 376703.16148171556,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -575,19 +576,6 @@
       "volume_mm3": 161382.24000367156,
       "rotation_axis": "x",
       "rotation_deg": -90
-    },
-    {
-      "name": "S_printed_nose_guard",
-      "file": "03_nose",
-      "quantity": 1,
-      "dimensions_mm": [
-        90.0,
-        67.05000000000001,
-        61.0
-      ],
-      "volume_mm3": 111070.59559780016,
-      "rotation_axis": "x",
-      "rotation_deg": 180
     },
     {
       "name": "ASA_Front_jaw",

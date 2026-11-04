@@ -24,7 +24,7 @@ for o in src.Objects:
  # the inherited native nominal shapes remain installed reference objects.
  q['native_nominal']=o.Shape.copy();items[n]=q
 A.closeDocument(src.Name)
-removed={n:q for n,q in items.items()if n in ['S_metal_base','Rear_bent_hanger','Front_capture_plate','Front_capture_keeper','S_printed_left_half','S_printed_right_half']or n.startswith(('T_top_','T_motor_screw_','T_bearing_screw_','T_hinge_screw_','T_hinge_washer_','T_hinge_nut_','Front_capture_M4_','Front_capture_finish_washer_','Front_capture_nut_'))}
+removed={n:q for n,q in items.items()if n in ['S_metal_base','Rear_bent_hanger','Front_capture_plate','Front_capture_keeper','S_printed_left_half','S_printed_right_half','S_printed_nose_guard']or n.startswith(('T_top_','T_motor_screw_','T_bearing_screw_','T_hinge_screw_','T_hinge_washer_','T_hinge_nut_','Front_capture_M4_','Front_capture_finish_washer_','Front_capture_nut_'))}
 for n in removed:items.pop(n)
 box=lambda x,y,z,w,h,d:Part.makeBox(w,h,d,V(x,y,z))
 def cyl(r,h,p,u=(0,1,0)):return Part.makeCylinder(r,h,V(*p),V(*u))
@@ -97,12 +97,7 @@ for fixed in(False,True):
   add('ASA_hinge_washer_'+str(fixed)+'_'+str(x),wn,group,'12OD load spreader.','M4 washer 12OD x1')
   add('ASA_hinge_nut_'+str(fixed)+'_'+str(x),nn,group,'M4 locknut.','M4 locknut DIN985 A2')
   if not fixed:tray=tray.cut(cyl(2.4,14,(x,yy,BACK-1),(0,0,1)))
-# Front guard mounts under the floor, well outside the tire.
-for x in(-31,31):
- tray=tray.cut(cyl(2.3,12,(x,F-11,-25)))
- cap('ASA_nose_screw_'+str(x),x,F+1,-25,30,axis=(0,-1,0))
- hnut('ASA_nose_nut_'+str(x),x,F-24,-25,axis=(0,1,0))
- add('ASA_nose_lower_washer_'+str(x),washer(6,2.2,1,(x,F-19,-25)),note='Stock underside load spreader.',sku='M4 washer 12OD x1')
+# The wheel remains exposed. No separate nose guard or guard-mounting holes.
 tray=tray.removeSplitter();add('ASA_Main_tray',tray,note='10mm floor,7mm walls,integral roof posts and reinforced hinge wall. Structural ASA chassis.')
 # Roof has a broad local spring pad; all other underside stays above the motor.
 roof=xzface(rounded(-45,BACK+11.3,90,(-22.)-(BACK+11.3),3),TOP).extrude(V(0,12,0))
@@ -124,13 +119,6 @@ for x in(-9,9):
  cut=cyl(7,35,(x,H.y+9,BACK-1),(0,0,1));cut.rotate(H,V(1,0,0),-3);roof=roof.cut(cut)
 for x in(-23.5,23.5):roof=roof.cut(cyl(8,9,(x,-50,-37.31)))
 roof=roof.removeSplitter();add('ASA_Roof_bridge',roof,note='Structural screw-on roof; wide spring seat supported by both box sidewalls. Remove before motor service.')
-# Nose guard is a low U box. The entire pulley/magnet cylinder clears its top.
-NB=F-18;NI=F-5
-nose=union(box(-45,NB,-16,90,NI-NB,45),box(-45,NI,-16,7,-66-NI,45),box(38,NI,-16,7,-66-NI,45),box(-45,NI,24,90,-66-NI,5))
-for x in(-31,31):
- nose=nose.fuse(box(x-8,F-18,-32,16,8,16))
- nose=nose.cut(cyl(2.3,22,(x,F-20,-25)))
-nose=nose.removeSplitter();add('S_printed_nose_guard',nose,note='Separate low front guard and tire floor; no axle loads. Two bottom M4 screws; rear overlap leaves motor base within200mm bed.')
 # Thick printed front jaw. Standard steel washers bridge the thin insertion gap;
 # there is no thin ASA keeper carrying the clamp load.
 jaw=xzface(rounded(-39,-76,78,53.19,4),-43.33).extrude(V(0,12,0))
@@ -175,13 +163,15 @@ for x in(-9,9):
  cut=cyl(2.4,16,(x,H.y+9,H.z-1),(0,0,1));cut.rotate(H,V(1,0,0),-3);hanger=hanger.cut(cut)
 hanger=hanger.removeSplitter();add('ASA_Rear_hanger',hanger,'adapter','12mm ASA saddle with27.4mm concave tube seat and11mm hinge pad,with side gussets; stock U-bolt and hinge retained.')
 # Preserve original spring physics and working hardware datums.
-P.update(revision='T14 — printed ASA structural box',status='T14 digital working-prototype design;physical commissioning required',body_floor_mm=10,print_material='ASA',custom_CNC_parts=0,custom_metal_parts=0,base_thickness_mm=10,body_wall_mm=7,body_width_mm=90,box_roof_thickness_mm=12,cover_architecture='Structural ASA roof with six M4 screws and captive nuts; separate two-screw nose',spring_architecture='Stock coil bears on local roof pad; bridge carries load to both sidewalls',front_keeper_architecture='Two standard steel M12 fender washers with M6/M4 reducers; no fabricated keeper',physical_validation=False,asa_floor_inside_y_mm=F,asa_roof_posts=posts,asa_print_bed_mm=[200,200],asa_roof_gap_mm=.3,asa_rear_saddle_radius_mm=13.7,asa_front_clamp_x_mm=[-23.5,23.5],asa_front_clamp_z_mm=-37.31,asa_collision_threshold_mm3=.025)
+P.update(revision='T14 — printed ASA structural box',status='T14 digital working-prototype design;physical commissioning required',body_floor_mm=10,print_material='ASA',custom_CNC_parts=0,custom_metal_parts=0,base_thickness_mm=10,body_wall_mm=7,body_width_mm=90,body_length_mm=164.5,asa_wheel_guard=False,box_roof_thickness_mm=12,cover_architecture='Structural ASA roof with six M4 screws and captive nuts; exposed wheel, no nose guard',spring_architecture='Stock coil bears on local roof pad; bridge carries load to both sidewalls',front_keeper_architecture='Two standard steel M12 fender washers with M6/M4 reducers; no fabricated keeper',physical_validation=False,asa_floor_inside_y_mm=F,asa_roof_posts=posts,asa_print_bed_mm=[200,200],asa_roof_gap_mm=.3,asa_rear_saddle_radius_mm=13.7,asa_front_clamp_x_mm=[-23.5,23.5],asa_front_clamp_z_mm=-37.31,asa_collision_threshold_mm3=.025)
 for stack in P['drive_mount_stacks']:
  stack.update(base_thickness_mm=10,washer_thickness_mm=1 if stack['part']=='Motor_clamp_37'else 3,screw_length_mm=25 if stack['part']=='Motor_clamp_37'else 20,thread_insertion_mm=4,head_style='DIN912 socket cap with flat washer;length under head')
 P.update(motor_architecture='Stock37mm clamp,10mm spacers,M4x25 socket cap with1mm washer;4mm engagement',bearing_architecture='Stock cartridge in bought32mm clamp,3mm spacers,M4x20 socket cap with3x1mm washers;4mm engagement',main_screw='M4 DIN912 and DIN7991 stock screws with steel nuts/washers',head_conduit_location='One rear entry through4.7498mm local ASA seat in11mm rear wall',front_capture_note='12mm ASA jaw with two stock M12/M6/M4 steel washer bridges;no custom metal keeper',cover_fasteners_xz_mm=posts)
 # Export exact neutral print masters, their bed-ready orientations and native
 # installed assembly. Limit collars use their already-validated T13 masters.
-masters={'ASA_Main_tray':('01_chassis',90,'x'),'ASA_Roof_bridge':('02_roof',-90,'x'),'S_printed_nose_guard':('03_nose',180,'x'),'ASA_Front_jaw':('04_front_jaw',90,'x'),'ASA_Rear_hanger':('05_rear_hanger',90,'y'),'Hall_carrier_ASA':('06_pickup_bracket',90,'y')}
+masters={'ASA_Main_tray':('01_chassis',90,'x'),'ASA_Roof_bridge':('02_roof',-90,'x'),'ASA_Front_jaw':('04_front_jaw',90,'x'),'ASA_Rear_hanger':('05_rear_hanger',90,'y'),'Hall_carrier_ASA':('06_pickup_bracket',90,'y')}
+for obsolete in('03_nose.stl','03_nose.step','03_nose_installed.step'):
+ (R/'print'/obsolete).unlink(missing_ok=True)
 print_rows=[]
 for n,(file,angle,axis)in masters.items():
  sh=items[n]['shape'];assert sh.isValid()and len(sh.Solids)==1,(n,len(sh.Solids))
