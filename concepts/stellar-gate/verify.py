@@ -31,7 +31,7 @@ assert data['systems'][4]['name'] == 'Sirius'
 # Check geometric horizon with a separate Cartesian east/north/zenith basis.
 assert wedding['event']['date']=='2024-04-27'
 assert wedding['event']['time_zone']=='America/Los_Angeles'
-assert len(wedding['frames'])==8
+assert len(wedding['frames'])==14
 for frame in wedding['frames']:
     phi=math.radians(wedding['event']['latitude_deg'])
     lst=math.radians(frame['lmst_hours']*15)
@@ -48,9 +48,10 @@ for frame in wedding['frames']:
         assert abs(s['azimuth_deg']-math.degrees(math.atan2(dot(v,east),dot(v,north)))%360)<1e-7
     assert sum(s['above_horizon'] for s in frame['systems'])==frame['above_horizon_count']
 default_frame=next(f for f in wedding['frames'] if f['time']==wedding['event']['default_time'])
-assert default_frame['above_horizon_count']==46
-assert default_frame['utc']=='2024-04-28T04:00:00+00:00'
-assert abs(default_frame['julian_date']-2460428.6666666665)<1e-9
+assert wedding['event']['default_time']=='18:00'
+assert default_frame['above_horizon_count']==49
+assert default_frame['utc']=='2024-04-28T01:00:00+00:00'
+assert abs(default_frame['julian_date']-2460428.5416666665)<1e-9
 import runpy
 astro=runpy.run_path(str(ROOT/'prepare_wedding.py'))
 assert abs(astro['gmst_hours'](2451545.0)-18.6973748878605)<1e-8
@@ -60,7 +61,7 @@ assert abs(astro['horizon'](0,0,0,0)['altitude_deg']-90)<1e-10
 assert abs(astro['horizon'](0,math.pi/2,37.7749,0)['altitude_deg']-37.7749)<1e-10
 
 ns={'s':'http://www.w3.org/2000/svg'}
-for mode, expected in [('hemisphere',61),('compressed',100),('wedding',46)]:
+for mode, expected in [('hemisphere',61),('compressed',100),('wedding',49)]:
     doc=ET.parse(ROOT/f'{mode}-concept.svg').getroot()
     mask=doc.find('.//s:mask',ns)
     assert mask is not None
@@ -93,7 +94,8 @@ const root={querySelector:el};let saves=[];
 global.document={getElementById:()=>root};
 global.window={addEventListener(){},openai:{setWidgetState(s){saves.push(s);return Promise.resolve();}}};
 eval(fs.readFileSync(folder+'/gate-scene.js','utf8'));
-assert(el('[data-count]').textContent.startsWith('46 / 100'));
+assert(el('[data-count]').textContent.startsWith('49 / 100'));
+assert(el('[data-time]').value==='18:00');
 assert(el('[data-time-field]').hidden===false);
 el('[data-time]').value='21:30';el('[data-time]').events.change();
 assert(el('[data-count]').textContent.startsWith('48 / 100'));
@@ -116,8 +118,8 @@ subprocess.run(['node','-e',harness,str(ROOT)],check=True)
 report=dict(status='PASS: visual concept integrity only',
             scope='Coordinates, projection, preview SVG/PNG, local interactions. No CAD, toolpaths, thickness, strength or security validation.',
             system_count=100, hemisphere_count=61, candidate_orientations=39600,
-            wedding_default_time='2024-04-27 21:00 PDT (assumed)',wedding_default_count=46,wedding_time_frames=8,
+            wedding_default_time='2024-04-27 18:00 PDT (user: around 6 p.m.)',wedding_default_count=49,wedding_time_frames=14,
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if p.suffix in ('.svg','.png','.html','.js')},
             unresolved=['Exact wedding time and venue coordinates; naked-eye star selection preference','Actual gate dimensions and handle/lock position','Required reach exclusion region and adjacent gaps','Steel thickness, support, web and slot sizes, corner radii, kerf and laser preflight','Updated nearby-star census and preferred landmark inclusion'])
 (ROOT/'validation.json').write_text(json.dumps(report,indent=2)+'\n')
-print('PASS: 100 directions; 61/100/46-ray SVG/PNG reviews; eight wedding horizon calculations; local controls.')
+print('PASS: 100 directions; 61/100/49-ray SVG/PNG reviews; 14 wedding horizon calculations; local controls.')

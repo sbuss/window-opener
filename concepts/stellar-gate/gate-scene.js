@@ -14,7 +14,7 @@
   const state = { mode: base.default_projection, time:wedding.event.default_time, web: base.web_mm, shield: base.shield_radius_mm, map: false };
   function restore(saved) {
     const value = saved && saved.modelContent;
-    if (!value || value.concept !== 'stellar-gate-b') return;
+    if (!value || value.concept !== 'stellar-gate-c') return;
     if (['hemisphere', 'compressed', 'wedding'].includes(value.mode)) state.mode = value.mode;
     if (wedding.frames.some(f=>f.time===value.time)) state.time=value.time;
     if (Number.isFinite(value.web)) state.web = Math.max(6, Math.min(14, value.web));
@@ -33,7 +33,7 @@
       ? frame.systems.filter(s=>s.above_horizon).map(s=>({...data.systems[s.rank-1],...s}))
       : data.systems.filter(s => state.mode === 'compressed' || s.visible);
     const description=state.mode==='wedding'
-      ? `${systems.length} of the same 100 nearby systems above the geometric horizon in San Francisco on 27 April 2024 at ${frame.label}. North is up the fan, zenith points inward, south is down. Evening time is assumed. Most sampled systems are too faint for unaided sight.`
+      ? `${systems.length} of the same 100 nearby systems above the geometric horizon in San Francisco on 27 April 2024 at ${frame.label}. North is up the fan, zenith points inward, south is down. Commemorative time is approximate. Above the horizon does not imply visible in daylight or unaided.`
       : state.mode === 'compressed' ? 'All 100 system azimuths compressed two to one.' : '61 of 100 system directions in the densest searched hemisphere.';
     let rays = '', nodes = '', overlay = '', hits = '';
     systems.forEach(s => {
@@ -95,7 +95,7 @@
     root.querySelector('[data-count]').textContent = state.mode === 'wedding'
       ? `${systems.length} / 100 systems · 27 Apr 2024 · ${frame.label} · San Francisco`
       : state.mode === 'hemisphere' ? '61 / 100 systems · densest hemisphere' : '100 / 100 systems · 360° compressed to 180°';
-    detail.textContent = state.mode === 'wedding' ? 'North ↑ · zenith → · south ↓ · above horizon; mostly telescopic'
+    detail.textContent = state.mode === 'wedding' ? 'North ↑ · zenith → · south ↓ · geometric horizon, independent of daylight'
       : state.mode === 'hemisphere' ? 'True projected bearings · rays extend to the frame' : 'Angular order retained · angular separations halved';
     holder.querySelectorAll('[data-rank]').forEach(el => el.addEventListener('click', () => {
       const s = data.systems.find(v => v.rank === Number(el.dataset.rank));
@@ -105,7 +105,7 @@
   }
   function save() {
     if (window.openai && window.openai.setWidgetState) {
-      window.openai.setWidgetState({modelContent:{concept:'stellar-gate-b', ...state},privateContent:null}).catch(()=>{});
+      window.openai.setWidgetState({modelContent:{concept:'stellar-gate-c', ...state},privateContent:null}).catch(()=>{});
     }
   }
   mode.addEventListener('change', () => {state.mode=mode.value;render();save();});

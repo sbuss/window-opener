@@ -78,10 +78,10 @@ def prepare(source):
     assert len(motion)==100
     event=dict(date='2024-04-27',location='San Francisco',latitude_deg=37.7749,
                longitude_deg=-122.4194,time_zone='America/Los_Angeles',
-               default_time='21:00',time_status='Assumed evening time; user supplied city and date only.',
+               default_time='18:00',time_status='User supplied approximately 6 p.m. local time; modeled at 18:00 PDT.',
                coordinate_status='Approximate city center, not a measured venue location.')
     frames=[]
-    for minutes in range(20*60,24*60,30):
+    for minutes in range(17*60,24*60,30):
         time=f'{minutes//60:02}:{minutes%60:02}'
         local=datetime.fromisoformat(event['date']+'T'+time).replace(tzinfo=ZoneInfo(event['time_zone']))
         utc=local.astimezone(timezone.utc)

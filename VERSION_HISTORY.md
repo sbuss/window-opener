@@ -1907,3 +1907,28 @@ skyline/weather/visibility, and all prior dimensions/material/strength and
 reach-through checks. Refraction, nutation, aberration, parallax and
 perspective acceleration are omitted. No security performance is proven,
 and no upload, purchase or remote push was made.
+
+## Stellar gate concept C — reported 6 p.m. wedding time — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User clarified the April 27, 2024
+San Francisco wedding was around 6 p.m. Replaces the assumed 9 p.m. default
+with **18:00 PDT**, corresponding to April 28 at 01:00 UTC. The same
+100-system sample yields **49 above-horizon rays** at that time. Expands
+time choices to fourteen half-hour snapshots, 5–11:30 p.m., so the reported
+approximate time can be compared with adjacent times. Labels now describe
+a wedding moment. This was before sunset: the concept depicts the overhead
+geometric hemisphere, including stars obscured by daylight, rather than
+claiming naked-eye visibility.
+
+Updated calculation source, time data, labels, interactive review and
+matching wedding SVG/PNG material preview together. The original two
+projection SVG/PNG views remain unchanged; earlier wedding timing is
+preserved in the prior commit. Targeted root export checks pass for all
+1,400 system/time horizon combinations, the 6 p.m. PDT/UTC conversion,
+61/100/49-ray outputs and local controls. Updated wedding preview visually
+inspected. No native CAD regeneration or manufacturing release.
+
+Unresolved: precise commemorative time within the reported approximate
+6 p.m., venue coordinates, brightness/catalog preference and all prior
+physical dimensions, fabrication and reach-through validation. No security
+performance is proven. No upload, purchase or remote push.

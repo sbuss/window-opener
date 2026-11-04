@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A and B
+# Solar neighborhood gate — concepts A, B and C
 
 A front elevation of a single flat steel gate infill. The Sun is at the
 handle. Dark material remains steel; the spaces between the radial beams
@@ -33,15 +33,17 @@ their ray; the ray continues beyond the node to the frame. Thus the nodes
 encode distance, while the silhouette beams provide the visual connection.
 Some near-origin or overlapping nodes merge into the retained steel.
 
-## Third idea: your wedding-night hemisphere (concept B)
+## Third idea: your wedding-moment hemisphere (concept C)
 
-User-supplied date and location: **April 27, 2024, San Francisco**. The exact
-time and venue coordinates were not supplied. Use 9:00 p.m. PDT provisionally
-at 37.7749° N, 122.4194° W (approximate city center). This corresponds to
-April 28 at 04:00 UTC. Eight half-hour snapshots, 8:00–11:30 p.m. PDT on
-April 27, let the review show how the design changes with the chosen time.
+User-supplied date, location and approximate time: **April 27, 2024,
+San Francisco, around 6 p.m.** Model the moment at 6:00 p.m. PDT using
+37.7749° N, 122.4194° W (approximate city center; venue unspecified). This
+corresponds to April 28 at 01:00 UTC. Fourteen half-hour snapshots,
+5:00–11:30 p.m. PDT on April 27, show how the design changes around the
+reported time and later that evening. This supersedes concept B's assumed
+9 p.m. time; its original review remains available in Git history.
 
-At the assumed 9 p.m. time, **46 of the same 100 sampled systems** are above
+At the modeled 6 p.m. time, **49 of the same 100 sampled systems** are above
 the geometric horizon. This option changes the hemisphere's selection to
 the actual date, time and location, rather than maximizing its star count.
 It is now the initial interactive selection; the two original projections
@@ -64,9 +66,11 @@ retroactively applied to the original two artistic projection studies.
 
 This keeps the original nearby-system subject. Most are too faint for
 unaided sight, and brown-dwarf systems remain in the sample. A familiar
-naked-eye wedding-sky variant would need a different, brighter-star catalog;
-the current concept makes no claim that all depicted systems could actually
-be seen by a person in San Francisco that night.
+naked-eye wedding-sky variant would need a different, brighter-star catalog.
+Furthermore, the reported 6 p.m. moment was before sunset (approximately
+7:58 p.m. that day), so this option commemorates the overhead hemisphere,
+including stars hidden by daylight. It does not claim actual visual
+visibility. [Date-specific sunset table](https://www.sunrisesunset.com/calendar.asp?comb_city_info=San+Francisco%2C+California%3B122.4194%3B37.7749%3B-8%3B1&month=4&year=2024).
 
 Sources for the horizon calculation:
 [USNO mean sidereal time](https://aa.usno.navy.mil/faq/GAST),
@@ -113,7 +117,7 @@ The depicted hardware is illustrative and has no modeled mounting holes.
 - `stellar-gate.html`: inline interactive review, self-contained fragment.
 - `hemisphere-concept.svg/.png`: default 61-system material preview.
 - `compressed-concept.svg/.png`: alternate 100-system material preview.
-- `wedding-concept.svg/.png`: 46-system, assumed 9 p.m. wedding-night preview.
+- `wedding-concept.svg/.png`: 49-system, approximately 6 p.m. wedding preview.
 - `parameters.json`, `gate-scene.js`, `template.html`, `build.py`: matching
   review sources; both static views use the same renderer as the inline view.
 - `prepare_data.py`: parse source and rerun orientation search (numpy).

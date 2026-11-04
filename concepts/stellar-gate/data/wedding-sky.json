@@ -5,11 +5,5477 @@
     "latitude_deg": 37.7749,
     "longitude_deg": -122.4194,
     "time_zone": "America/Los_Angeles",
-    "default_time": "21:00",
-    "time_status": "Assumed evening time; user supplied city and date only.",
+    "default_time": "18:00",
+    "time_status": "User supplied approximately 6 p.m. local time; modeled at 18:00 PDT.",
     "coordinate_status": "Approximate city center, not a measured venue location."
   },
   "frames": [
+    {
+      "time": "17:00",
+      "label": "5:00 PM PDT",
+      "utc": "2024-04-28T00:00:00+00:00",
+      "julian_date": 2460428.5,
+      "gmst_hours": 14.43060050868246,
+      "lmst_hours": 6.269307175349127,
+      "above_horizon_count": 54,
+      "systems": [
+        {
+          "rank": 1,
+          "ra_of_date_deg": 217.845531892,
+          "dec_of_date_deg": -62.781509678,
+          "altitude_deg": -48.234622411,
+          "azimuth_deg": 145.209270123,
+          "angle_rad": -2.50881205,
+          "above_horizon": false
+        },
+        {
+          "rank": 2,
+          "ra_of_date_deg": 269.747055477,
+          "dec_of_date_deg": 4.762153269,
+          "altitude_deg": -47.276019291,
+          "azimuth_deg": 6.311859638,
+          "angle_rad": 2.398948295,
+          "above_horizon": false
+        },
+        {
+          "rank": 3,
+          "ra_of_date_deg": 164.411719277,
+          "dec_of_date_deg": 6.866019806,
+          "altitude_deg": 19.684314748,
+          "azimuth_deg": 96.696525389,
+          "angle_rad": -0.315101446,
+          "above_horizon": true
+        },
+        {
+          "rank": 4,
+          "ra_of_date_deg": 166.164686435,
+          "dec_of_date_deg": 35.806411619,
+          "altitude_deg": 33.720096498,
+          "azimuth_deg": 68.121053832,
+          "angle_rad": 0.509220659,
+          "above_horizon": true
+        },
+        {
+          "rank": 5,
+          "ra_of_date_deg": 101.554952175,
+          "dec_of_date_deg": -16.751176789,
+          "altitude_deg": 35.01778323,
+          "azimuth_deg": 171.203525413,
+          "angle_rad": -0.954049138,
+          "above_horizon": true
+        },
+        {
+          "rank": 6,
+          "ra_of_date_deg": 25.072225199,
+          "dec_of_date_deg": -17.82368921,
+          "altitude_deg": 4.736215017,
+          "azimuth_deg": 243.077711393,
+          "angle_rad": -1.389815497,
+          "above_horizon": true
+        },
+        {
+          "rank": 7,
+          "ra_of_date_deg": 282.830517196,
+          "dec_of_date_deg": -23.807768931,
+          "altitude_deg": -74.141419099,
+          "azimuth_deg": 329.224110399,
+          "angle_rad": 2.90220181,
+          "above_horizon": false
+        },
+        {
+          "rank": 8,
+          "ra_of_date_deg": 355.780308787,
+          "dec_of_date_deg": 44.299101344,
+          "altitude_deg": 20.276384711,
+          "azimuth_deg": 310.968442428,
+          "angle_rad": 1.057661704,
+          "above_horizon": true
+        },
+        {
+          "rank": 9,
+          "ra_of_date_deg": 53.519425799,
+          "dec_of_date_deg": -9.377422945,
+          "altitude_deg": 29.539485003,
+          "azimuth_deg": 227.460063922,
+          "angle_rad": -0.873216632,
+          "above_horizon": true
+        },
+        {
+          "rank": 10,
+          "ra_of_date_deg": 346.857170797,
+          "dec_of_date_deg": -35.712305375,
+          "altitude_deg": -33.172126346,
+          "azimuth_deg": 247.934017616,
+          "angle_rad": -2.619983705,
+          "above_horizon": false
+        },
+        {
+          "rank": 11,
+          "ra_of_date_deg": 177.250816595,
+          "dec_of_date_deg": 0.660977771,
+          "altitude_deg": 5.767732968,
+          "azimuth_deg": 93.647020165,
+          "angle_rad": -0.562008861,
+          "above_horizon": true
+        },
+        {
+          "rank": 12,
+          "ra_of_date_deg": 339.980078881,
+          "dec_of_date_deg": -15.159747896,
+          "altitude_deg": -28.113633842,
+          "azimuth_deg": 272.231105817,
+          "angle_rad": 3.068852976,
+          "above_horizon": false
+        },
+        {
+          "rank": 13,
+          "ra_of_date_deg": 316.997764614,
+          "dec_of_date_deg": 38.870287583,
+          "altitude_deg": -3.782111444,
+          "azimuth_deg": 327.877944748,
+          "angle_rad": 1.648693633,
+          "above_horizon": false
+        },
+        {
+          "rank": 14,
+          "ra_of_date_deg": 115.143341899,
+          "dec_of_date_deg": 5.160821155,
+          "altitude_deg": 52.140793942,
+          "azimuth_deg": 144.246502867,
+          "angle_rad": -0.562786335,
+          "above_horizon": true
+        },
+        {
+          "rank": 15,
+          "ra_of_date_deg": 280.761205727,
+          "dec_of_date_deg": 59.667630908,
+          "altitude_deg": 7.601097629,
+          "azimuth_deg": 356.581219543,
+          "angle_rad": 1.4378984,
+          "above_horizon": true
+        },
+        {
+          "rank": 16,
+          "ra_of_date_deg": 4.945141911,
+          "dec_of_date_deg": 44.160763043,
+          "altitude_deg": 25.830904346,
+          "azimuth_deg": 307.162656659,
+          "angle_rad": 0.895227597,
+          "above_horizon": true
+        },
+        {
+          "rank": 17,
+          "ra_of_date_deg": 331.300706116,
+          "dec_of_date_deg": -56.684734336,
+          "altitude_deg": -48.303539555,
+          "azimuth_deg": 223.990258259,
+          "angle_rad": -2.571617227,
+          "above_horizon": false
+        },
+        {
+          "rank": 18,
+          "ra_of_date_deg": 127.813263472,
+          "dec_of_date_deg": 26.69020598,
+          "altitude_deg": 59.560596975,
+          "azimuth_deg": 101.372371311,
+          "angle_rad": -0.115355474,
+          "above_horizon": true
+        },
+        {
+          "rank": 19,
+          "ra_of_date_deg": 26.299660518,
+          "dec_of_date_deg": -15.810183397,
+          "altitude_deg": 6.961414749,
+          "azimuth_deg": 243.776373456,
+          "angle_rad": -1.30119934,
+          "above_horizon": true
+        },
+        {
+          "rank": 20,
+          "ra_of_date_deg": 54.209616164,
+          "dec_of_date_deg": -44.435710881,
+          "altitude_deg": 0.261509854,
+          "azimuth_deg": 207.216466416,
+          "angle_rad": -1.565663889,
+          "above_horizon": true
+        },
+        {
+          "rank": 21,
+          "ra_of_date_deg": 18.434758656,
+          "dec_of_date_deg": -16.865955362,
+          "altitude_deg": 0.591794107,
+          "azimuth_deg": 247.97040771,
+          "angle_rad": -1.543265229,
+          "above_horizon": true
+        },
+        {
+          "rank": 22,
+          "ra_of_date_deg": 112.178973267,
+          "dec_of_date_deg": 5.150114801,
+          "altitude_deg": 53.426718162,
+          "azimuth_deg": 148.64181543,
+          "angle_rad": -0.56473641,
+          "above_horizon": true
+        },
+        {
+          "rank": 23,
+          "ra_of_date_deg": 281.894897007,
+          "dec_of_date_deg": -63.931921921,
+          "altitude_deg": -63.422496524,
+          "azimuth_deg": 187.714511889,
+          "angle_rad": -2.681355755,
+          "above_horizon": false
+        },
+        {
+          "rank": 24,
+          "ra_of_date_deg": 43.617715186,
+          "dec_of_date_deg": 16.95397539,
+          "altitude_deg": 41.325812919,
+          "azimuth_deg": 259.035956807,
+          "angle_rad": -0.213014049,
+          "above_horizon": true
+        },
+        {
+          "rank": 25,
+          "ra_of_date_deg": 78.160326547,
+          "dec_of_date_deg": -45.02906415,
+          "altitude_deg": 5.966527413,
+          "azimuth_deg": 191.21128636,
+          "angle_rad": -1.464649926,
+          "above_horizon": true
+        },
+        {
+          "rank": 26,
+          "ra_of_date_deg": 319.667908088,
+          "dec_of_date_deg": -38.772323204,
+          "altitude_deg": -54.542855157,
+          "azimuth_deg": 253.885457662,
+          "angle_rad": -2.946440892,
+          "above_horizon": false
+        },
+        {
+          "rank": 27,
+          "ra_of_date_deg": 162.327924609,
+          "dec_of_date_deg": -40.070668896,
+          "altitude_deg": -9.820427306,
+          "azimuth_deg": 133.818683087,
+          "angle_rad": -1.815778461,
+          "above_horizon": false
+        },
+        {
+          "rank": 28,
+          "ra_of_date_deg": 337.215028712,
+          "dec_of_date_deg": 57.817385302,
+          "altitude_deg": 19.175662929,
+          "azimuth_deg": 329.786300773,
+          "angle_rad": 1.188197931,
+          "above_horizon": true
+        },
+        {
+          "rank": 29,
+          "ra_of_date_deg": 97.657208545,
+          "dec_of_date_deg": -2.835753462,
+          "altitude_deg": 49.251073596,
+          "azimuth_deg": 174.459703589,
+          "angle_rad": -0.70888827,
+          "above_horizon": true
+        },
+        {
+          "rank": 30,
+          "ra_of_date_deg": 247.914643973,
+          "dec_of_date_deg": -12.721790533,
+          "altitude_deg": -55.806578324,
+          "azimuth_deg": 49.843637788,
+          "angle_rad": 2.728637694,
+          "above_horizon": false
+        },
+        {
+          "rank": 31,
+          "ra_of_date_deg": 12.614050348,
+          "dec_of_date_deg": 5.502520148,
+          "altitude_deg": 10.139345298,
+          "azimuth_deg": 269.12019194,
+          "angle_rad": -0.085650553,
+          "above_horizon": true
+        },
+        {
+          "rank": 32,
+          "ra_of_date_deg": 1.70842024,
+          "dec_of_date_deg": -37.23790659,
+          "altitude_deg": -23.345381596,
+          "azimuth_deg": 240.043030028,
+          "angle_rad": -2.28355637,
+          "above_horizon": false
+        },
+        {
+          "rank": 33,
+          "ra_of_date_deg": 188.617881398,
+          "dec_of_date_deg": 8.888478944,
+          "altitude_deg": 1.851730303,
+          "azimuth_deg": 80.181553787,
+          "angle_rad": 1.383430786,
+          "above_horizon": true
+        },
+        {
+          "rank": 34,
+          "ra_of_date_deg": 30.390250821,
+          "dec_of_date_deg": 13.157229037,
+          "altitude_deg": 28.754900125,
+          "azimuth_deg": 264.446819445,
+          "angle_rad": -0.174557139,
+          "above_horizon": true
+        },
+        {
+          "rank": 35,
+          "ra_of_date_deg": 264.074827568,
+          "dec_of_date_deg": 68.316647318,
+          "altitude_deg": 16.354441988,
+          "azimuth_deg": 3.820523666,
+          "angle_rad": 1.284755793,
+          "above_horizon": true
+        },
+        {
+          "rank": 36,
+          "ra_of_date_deg": 162.35994091,
+          "dec_of_date_deg": -11.476484936,
+          "altitude_deg": 9.455364176,
+          "azimuth_deg": 112.597419569,
+          "angle_rad": -1.161818607,
+          "above_horizon": true
+        },
+        {
+          "rank": 37,
+          "ra_of_date_deg": 298.675003289,
+          "dec_of_date_deg": 44.476098782,
+          "altitude_deg": -4.789636464,
+          "azimuth_deg": 342.633838016,
+          "angle_rad": 1.658363854,
+          "above_horizon": false
+        },
+        {
+          "rank": 38,
+          "ra_of_date_deg": 262.627036785,
+          "dec_of_date_deg": -46.919129677,
+          "altitude_deg": -77.585190256,
+          "azimuth_deg": 141.049160688,
+          "angle_rad": -2.972040299,
+          "above_horizon": false
+        },
+        {
+          "rank": 39,
+          "ra_of_date_deg": 176.765696603,
+          "dec_of_date_deg": -64.978890675,
+          "altitude_deg": -30.846853833,
+          "azimuth_deg": 150.746405493,
+          "angle_rad": -2.171063974,
+          "above_horizon": false
+        },
+        {
+          "rank": 40,
+          "ra_of_date_deg": 343.647660517,
+          "dec_of_date_deg": -14.138351841,
+          "altitude_deg": -24.626379178,
+          "azimuth_deg": 270.876344594,
+          "angle_rad": 3.108239531,
+          "above_horizon": false
+        },
+        {
+          "rank": 41,
+          "ra_of_date_deg": 1.988002958,
+          "dec_of_date_deg": -7.416744773,
+          "altitude_deg": -6.150058403,
+          "azimuth_deg": 265.368270485,
+          "angle_rad": -2.498470439,
+          "above_horizon": false
+        },
+        {
+          "rank": 42,
+          "ra_of_date_deg": 161.31548118,
+          "dec_of_date_deg": -61.327334845,
+          "altitude_deg": -23.013241009,
+          "azimuth_deg": 151.260557438,
+          "angle_rad": -2.021903059,
+          "above_horizon": false
+        },
+        {
+          "rank": 43,
+          "ra_of_date_deg": 166.6696679,
+          "dec_of_date_deg": 43.401385018,
+          "altitude_deg": 36.323367728,
+          "azimuth_deg": 59.391121522,
+          "angle_rad": 0.605718782,
+          "above_horizon": true
+        },
+        {
+          "rank": 44,
+          "ra_of_date_deg": 153.211220305,
+          "dec_of_date_deg": 49.33009507,
+          "altitude_deg": 46.768768161,
+          "azimuth_deg": 54.788400393,
+          "angle_rad": 0.496721466,
+          "above_horizon": true
+        },
+        {
+          "rank": 45,
+          "ra_of_date_deg": 155.230253481,
+          "dec_of_date_deg": 19.746304775,
+          "altitude_deg": 34.43437539,
+          "azimuth_deg": 90.749160116,
+          "angle_rad": -0.019068599,
+          "above_horizon": true
+        },
+        {
+          "rank": 46,
+          "ra_of_date_deg": 323.79515481,
+          "dec_of_date_deg": -48.905436655,
+          "altitude_deg": -52.87264508,
+          "azimuth_deg": 236.224550062,
+          "angle_rad": -2.743224381,
+          "above_horizon": false
+        },
+        {
+          "rank": 47,
+          "ra_of_date_deg": 55.13219239,
+          "dec_of_date_deg": -35.348421249,
+          "altitude_deg": 8.470020024,
+          "azimuth_deg": 211.193406024,
+          "angle_rad": -1.398439015,
+          "above_horizon": true
+        },
+        {
+          "rank": 48,
+          "ra_of_date_deg": 43.986425087,
+          "dec_of_date_deg": -46.920669152,
+          "altitude_deg": -5.784303878,
+          "azimuth_deg": 211.756022416,
+          "angle_rad": -1.689371756,
+          "above_horizon": false
+        },
+        {
+          "rank": 49,
+          "ra_of_date_deg": 64.097966299,
+          "dec_of_date_deg": -7.616424792,
+          "altitude_deg": 36.705141774,
+          "azimuth_deg": 218.102087467,
+          "angle_rad": -0.812404853,
+          "above_horizon": true
+        },
+        {
+          "rank": 50,
+          "ra_of_date_deg": 341.970740044,
+          "dec_of_date_deg": 44.459442699,
+          "altitude_deg": 12.537165616,
+          "azimuth_deg": 317.342867972,
+          "angle_rad": 1.27715939,
+          "above_horizon": true
+        },
+        {
+          "rank": 51,
+          "ra_of_date_deg": 264.702028302,
+          "dec_of_date_deg": -44.338527535,
+          "altitude_deg": -80.385789382,
+          "azimuth_deg": 135.986410882,
+          "angle_rad": -3.020367161,
+          "above_horizon": false
+        },
+        {
+          "rank": 52,
+          "ra_of_date_deg": 271.670337576,
+          "dec_of_date_deg": 2.497080265,
+          "altitude_deg": -49.668222387,
+          "azimuth_deg": 3.658696457,
+          "angle_rad": 2.438676761,
+          "above_horizon": false
+        },
+        {
+          "rank": 53,
+          "ra_of_date_deg": 297.992390251,
+          "dec_of_date_deg": 8.934186164,
+          "altitude_deg": -38.203603011,
+          "azimuth_deg": 329.311515352,
+          "angle_rad": 2.311941945,
+          "above_horizon": false
+        },
+        {
+          "rank": 54,
+          "ra_of_date_deg": 134.901924965,
+          "dec_of_date_deg": 19.666415938,
+          "altitude_deg": 50.270254786,
+          "azimuth_deg": 105.446489185,
+          "angle_rad": -0.217839504,
+          "above_horizon": true
+        },
+        {
+          "rank": 55,
+          "ra_of_date_deg": 90.334722855,
+          "dec_of_date_deg": 2.705975469,
+          "altitude_deg": 54.766865606,
+          "azimuth_deg": 186.423823429,
+          "angle_rad": -0.611969437,
+          "above_horizon": true
+        },
+        {
+          "rank": 56,
+          "ra_of_date_deg": 75.781035358,
+          "dec_of_date_deg": -6.916340946,
+          "altitude_deg": 42.175252814,
+          "azimuth_deg": 204.814673342,
+          "angle_rad": -0.786342198,
+          "above_horizon": true
+        },
+        {
+          "rank": 57,
+          "ra_of_date_deg": 145.177865484,
+          "dec_of_date_deg": -24.925806006,
+          "altitude_deg": 11.045609948,
+          "azimuth_deg": 133.989980758,
+          "angle_rad": -1.29680331,
+          "above_horizon": true
+        },
+        {
+          "rank": 58,
+          "ra_of_date_deg": 177.293560439,
+          "dec_of_date_deg": 78.559123994,
+          "altitude_deg": 38.229042255,
+          "azimuth_deg": 14.522525824,
+          "angle_rad": 0.887731317,
+          "above_horizon": true
+        },
+        {
+          "rank": 59,
+          "ra_of_date_deg": 206.740533114,
+          "dec_of_date_deg": 14.760474791,
+          "altitude_deg": -7.984600371,
+          "azimuth_deg": 64.26616723,
+          "angle_rad": 1.883266283,
+          "above_horizon": false
+        },
+        {
+          "rank": 60,
+          "ra_of_date_deg": 68.336808739,
+          "dec_of_date_deg": 59.013932629,
+          "altitude_deg": 63.102028103,
+          "azimuth_deg": 330.425872352,
+          "angle_rad": 0.415507068,
+          "above_horizon": true
+        },
+        {
+          "rank": 61,
+          "ra_of_date_deg": 104.096091276,
+          "dec_of_date_deg": 33.232837829,
+          "altitude_deg": 80.6455228,
+          "azimuth_deg": 116.025524854,
+          "angle_rad": -0.072154551,
+          "above_horizon": true
+        },
+        {
+          "rank": 62,
+          "ra_of_date_deg": 279.132049278,
+          "dec_of_date_deg": 33.01446234,
+          "altitude_deg": -19.051977591,
+          "azimuth_deg": 355.483625543,
+          "angle_rad": 1.904276802,
+          "above_horizon": false
+        },
+        {
+          "rank": 63,
+          "ra_of_date_deg": 83.172314534,
+          "dec_of_date_deg": -3.674913985,
+          "altitude_deg": 47.340173718,
+          "azimuth_deg": 196.119936272,
+          "angle_rad": -0.724603678,
+          "above_horizon": true
+        },
+        {
+          "rank": 64,
+          "ra_of_date_deg": 313.476965283,
+          "dec_of_date_deg": -16.88164196,
+          "altitude_deg": -49.644170539,
+          "azimuth_deg": 290.160240665,
+          "angle_rad": 2.856699461,
+          "above_horizon": false
+        },
+        {
+          "rank": 65,
+          "ra_of_date_deg": 64.137436059,
+          "dec_of_date_deg": -9.522346162,
+          "altitude_deg": 35.059162989,
+          "azimuth_deg": 216.915054366,
+          "angle_rad": -0.850437208,
+          "above_horizon": true
+        },
+        {
+          "rank": 66,
+          "ra_of_date_deg": 293.076981772,
+          "dec_of_date_deg": 69.70246452,
+          "altitude_deg": 18.380481478,
+          "azimuth_deg": 353.152048847,
+          "angle_rad": 1.247847856,
+          "above_horizon": true
+        },
+        {
+          "rank": 67,
+          "ra_of_date_deg": 92.900512309,
+          "dec_of_date_deg": -21.876093216,
+          "altitude_deg": 30.339383057,
+          "azimuth_deg": 181.224823325,
+          "angle_rad": -1.041174576,
+          "above_horizon": true
+        },
+        {
+          "rank": 68,
+          "ra_of_date_deg": 85.894108282,
+          "dec_of_date_deg": 12.488921093,
+          "altitude_deg": 63.689028048,
+          "azimuth_deg": 198.185648704,
+          "angle_rad": -0.439172873,
+          "above_horizon": true
+        },
+        {
+          "rank": 69,
+          "ra_of_date_deg": 267.150994713,
+          "dec_of_date_deg": -57.335653726,
+          "altitude_deg": -69.918878498,
+          "azimuth_deg": 169.132730894,
+          "angle_rad": -2.796906272,
+          "above_horizon": false
+        },
+        {
+          "rank": 70,
+          "ra_of_date_deg": 289.526544537,
+          "dec_of_date_deg": 5.20481656,
+          "altitude_deg": -44.669338561,
+          "azimuth_deg": 338.042870397,
+          "angle_rad": 2.388052364,
+          "above_horizon": false
+        },
+        {
+          "rank": 71,
+          "ra_of_date_deg": 224.723176117,
+          "dec_of_date_deg": -21.523716,
+          "altitude_deg": -44.754523236,
+          "azimuth_deg": 83.411787437,
+          "angle_rad": 3.026384949,
+          "above_horizon": false
+        },
+        {
+          "rank": 72,
+          "ra_of_date_deg": 290.647254747,
+          "dec_of_date_deg": -45.529652004,
+          "altitude_deg": -75.410609801,
+          "azimuth_deg": 232.645157747,
+          "angle_rad": -2.984959843,
+          "above_horizon": false
+        },
+        {
+          "rank": 73,
+          "ra_of_date_deg": 233.45018158,
+          "dec_of_date_deg": -41.363523504,
+          "altitude_deg": -58.793004058,
+          "azimuth_deg": 109.529973172,
+          "angle_rad": -2.941779966,
+          "above_horizon": false
+        },
+        {
+          "rank": 74,
+          "ra_of_date_deg": 4.181107332,
+          "dec_of_date_deg": -16.002991567,
+          "altitude_deg": -9.613379451,
+          "azimuth_deg": 257.144765404,
+          "angle_rad": -2.221481982,
+          "above_horizon": false
+        },
+        {
+          "rank": 75,
+          "ra_of_date_deg": 12.648251268,
+          "dec_of_date_deg": 57.943710982,
+          "altitude_deg": 35.588333097,
+          "azimuth_deg": 319.811624937,
+          "angle_rad": 0.818035201,
+          "above_horizon": true
+        },
+        {
+          "rank": 76,
+          "ra_of_date_deg": 259.212193501,
+          "dec_of_date_deg": -26.636288007,
+          "altitude_deg": -73.26281396,
+          "azimuth_deg": 52.590730223,
+          "angle_rad": 2.960895464,
+          "above_horizon": false
+        },
+        {
+          "rank": 77,
+          "ra_of_date_deg": 357.620194865,
+          "dec_of_date_deg": 2.52984556,
+          "altitude_deg": -3.511527306,
+          "azimuth_deg": 275.94100865,
+          "angle_rad": 2.105955817,
+          "above_horizon": false
+        },
+        {
+          "rank": 78,
+          "ra_of_date_deg": 116.484269453,
+          "dec_of_date_deg": 3.489405241,
+          "altitude_deg": 50.038513412,
+          "azimuth_deg": 143.605932503,
+          "angle_rad": -0.593417168,
+          "above_horizon": true
+        },
+        {
+          "rank": 79,
+          "ra_of_date_deg": 303.197782701,
+          "dec_of_date_deg": -36.038003134,
+          "altitude_deg": -66.714316931,
+          "azimuth_deg": 265.290096609,
+          "angle_rad": -3.106269187,
+          "above_horizon": false
+        },
+        {
+          "rank": 80,
+          "ra_of_date_deg": 50.224445451,
+          "dec_of_date_deg": -42.978003246,
+          "altitude_deg": -0.018079794,
+          "azimuth_deg": 210.432465199,
+          "angle_rad": -1.5711623,
+          "above_horizon": false
+        },
+        {
+          "rank": 81,
+          "ra_of_date_deg": 266.923851458,
+          "dec_of_date_deg": 70.874864398,
+          "altitude_deg": 18.770422769,
+          "azimuth_deg": 2.456736912,
+          "angle_rad": 1.242910392,
+          "above_horizon": true
+        },
+        {
+          "rank": 82,
+          "ra_of_date_deg": 139.006358957,
+          "dec_of_date_deg": 52.580985339,
+          "altitude_deg": 55.72243321,
+          "azimuth_deg": 49.681099349,
+          "angle_rad": 0.415353195,
+          "above_horizon": true
+        },
+        {
+          "rank": 83,
+          "ra_of_date_deg": 302.771965299,
+          "dec_of_date_deg": -66.116846234,
+          "altitude_deg": -57.2170116,
+          "azimuth_deg": 201.0667221,
+          "angle_rad": -2.600445448,
+          "above_horizon": false
+        },
+        {
+          "rank": 84,
+          "ra_of_date_deg": 107.917951,
+          "dec_of_date_deg": 38.481848695,
+          "altitude_deg": 79.070406072,
+          "azimuth_deg": 82.015534973,
+          "angle_rad": 0.026816793,
+          "above_horizon": true
+        },
+        {
+          "rank": 85,
+          "ra_of_date_deg": 144.758951939,
+          "dec_of_date_deg": 29.408946209,
+          "altitude_deg": 47.454205529,
+          "azimuth_deg": 85.735503851,
+          "angle_rad": 0.068142867,
+          "above_horizon": true
+        },
+        {
+          "rank": 86,
+          "ra_of_date_deg": 303.904756016,
+          "dec_of_date_deg": -45.089853789,
+          "altitude_deg": -66.599892568,
+          "azimuth_deg": 242.276659727,
+          "angle_rad": -2.942935669,
+          "above_horizon": false
+        },
+        {
+          "rank": 87,
+          "ra_of_date_deg": 218.898055035,
+          "dec_of_date_deg": -12.621050839,
+          "altitude_deg": -35.07838969,
+          "azimuth_deg": 78.086382095,
+          "angle_rad": 2.855681339,
+          "above_horizon": false
+        },
+        {
+          "rank": 88,
+          "ra_of_date_deg": 353.277224505,
+          "dec_of_date_deg": 20.071232755,
+          "altitude_deg": 4.105150617,
+          "azimuth_deg": 292.313759511,
+          "angle_rad": 1.383969089,
+          "above_horizon": true
+        },
+        {
+          "rank": 89,
+          "ra_of_date_deg": 230.179105132,
+          "dec_of_date_deg": -7.809895115,
+          "altitude_deg": -40.381252993,
+          "azimuth_deg": 64.3142448,
+          "angle_rad": 2.670276947,
+          "above_horizon": false
+        },
+        {
+          "rank": 90,
+          "ra_of_date_deg": 135.444344907,
+          "dec_of_date_deg": 21.734592856,
+          "altitude_deg": 51.036896268,
+          "azimuth_deg": 102.312547238,
+          "angle_rad": -0.170774854,
+          "above_horizon": true
+        },
+        {
+          "rank": 91,
+          "ra_of_date_deg": 190.029035744,
+          "dec_of_date_deg": -38.523928842,
+          "altitude_deg": -26.490777901,
+          "azimuth_deg": 119.616317109,
+          "angle_rad": -2.360417028,
+          "above_horizon": false
+        },
+        {
+          "rank": 92,
+          "ra_of_date_deg": 258.212209802,
+          "dec_of_date_deg": 45.627213733,
+          "altitude_deg": -5.390544529,
+          "azimuth_deg": 11.045070118,
+          "angle_rad": 1.666643927,
+          "above_horizon": false
+        },
+        {
+          "rank": 93,
+          "ra_of_date_deg": 89.095880854,
+          "dec_of_date_deg": -4.184517697,
+          "altitude_deg": 47.789876575,
+          "azimuth_deg": 187.349784719,
+          "angle_rad": -0.73260173,
+          "above_horizon": true
+        },
+        {
+          "rank": 94,
+          "ra_of_date_deg": 248.028237356,
+          "dec_of_date_deg": 40.816210416,
+          "altitude_deg": -7.886775879,
+          "azimuth_deg": 19.576677484,
+          "angle_rad": 1.716775648,
+          "above_horizon": false
+        },
+        {
+          "rank": 95,
+          "ra_of_date_deg": 254.195115996,
+          "dec_of_date_deg": -8.379583476,
+          "altitude_deg": -55.570009389,
+          "azimuth_deg": 36.441060037,
+          "angle_rad": 2.63763712,
+          "above_horizon": false
+        },
+        {
+          "rank": 96,
+          "ra_of_date_deg": 246.49659189,
+          "dec_of_date_deg": 54.248864599,
+          "altitude_deg": 5.02869105,
+          "azimuth_deg": 15.736688764,
+          "angle_rad": 1.479629895,
+          "above_horizon": true
+        },
+        {
+          "rank": 97,
+          "ra_of_date_deg": 145.805922112,
+          "dec_of_date_deg": -68.989361985,
+          "altitude_deg": -23.356222461,
+          "azimuth_deg": 162.135373447,
+          "angle_rad": -1.996729366,
+          "above_horizon": false
+        },
+        {
+          "rank": 98,
+          "ra_of_date_deg": 185.051786062,
+          "dec_of_date_deg": 10.991757482,
+          "altitude_deg": 5.917076504,
+          "azimuth_deg": 80.665688923,
+          "angle_rad": 1.002198449,
+          "above_horizon": true
+        },
+        {
+          "rank": 99,
+          "ra_of_date_deg": 348.616306502,
+          "dec_of_date_deg": 57.303002546,
+          "altitude_deg": 23.699409988,
+          "azimuth_deg": 325.340176646,
+          "angle_rad": 1.080585924,
+          "above_horizon": true
+        },
+        {
+          "rank": 100,
+          "ra_of_date_deg": 224.519128716,
+          "dec_of_date_deg": -28.266652593,
+          "altitude_deg": -47.904592138,
+          "azimuth_deg": 92.058976687,
+          "angle_rad": -3.109145666,
+          "above_horizon": false
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "label": "5:30 PM PDT",
+      "utc": "2024-04-28T00:30:00+00:00",
+      "julian_date": 2460428.5208333335,
+      "gmst_hours": 14.931969462425059,
+      "lmst_hours": 6.770676129091726,
+      "above_horizon_count": 50,
+      "systems": [
+        {
+          "rank": 1,
+          "ra_of_date_deg": 217.845532871,
+          "dec_of_date_deg": -62.781509916,
+          "altitude_deg": -44.815904702,
+          "azimuth_deg": 144.682854876,
+          "angle_rad": -2.454042929,
+          "above_horizon": false
+        },
+        {
+          "rank": 2,
+          "ra_of_date_deg": 269.747056169,
+          "dec_of_date_deg": 4.762153431,
+          "altitude_deg": -46.067478664,
+          "azimuth_deg": 17.10039529,
+          "angle_rad": 2.397391141,
+          "above_horizon": false
+        },
+        {
+          "rank": 3,
+          "ra_of_date_deg": 164.411719957,
+          "dec_of_date_deg": 6.866019457,
+          "altitude_deg": 25.550839018,
+          "azimuth_deg": 101.70365353,
+          "angle_rad": -0.401289441,
+          "above_horizon": true
+        },
+        {
+          "rank": 4,
+          "ra_of_date_deg": 166.164687209,
+          "dec_of_date_deg": 35.806411235,
+          "altitude_deg": 39.293495236,
+          "azimuth_deg": 71.201770248,
+          "angle_rad": 0.375139076,
+          "above_horizon": true
+        },
+        {
+          "rank": 5,
+          "ra_of_date_deg": 101.554952803,
+          "dec_of_date_deg": -16.751176872,
+          "altitude_deg": 35.473922909,
+          "azimuth_deg": 180.006101496,
+          "angle_rad": -0.951659571,
+          "above_horizon": true
+        },
+        {
+          "rank": 6,
+          "ra_of_date_deg": 25.072225942,
+          "dec_of_date_deg": -17.823688913,
+          "altitude_deg": -0.669204135,
+          "azimuth_deg": 247.776457532,
+          "angle_rad": -1.601668832,
+          "above_horizon": false
+        },
+        {
+          "rank": 7,
+          "ra_of_date_deg": 282.830518075,
+          "dec_of_date_deg": -23.807768863,
+          "altitude_deg": -75.990736693,
+          "azimuth_deg": 355.193537953,
+          "angle_rad": 2.897911023,
+          "above_horizon": false
+        },
+        {
+          "rank": 8,
+          "ra_of_date_deg": 355.780309497,
+          "dec_of_date_deg": 44.299101635,
+          "altitude_deg": 15.900953104,
+          "azimuth_deg": 314.26386276,
+          "angle_rad": 1.183281959,
+          "above_horizon": true
+        },
+        {
+          "rank": 9,
+          "ra_of_date_deg": 53.519426472,
+          "dec_of_date_deg": -9.377422756,
+          "altitude_deg": 24.93612745,
+          "azimuth_deg": 234.008990772,
+          "angle_rad": -0.901448578,
+          "above_horizon": true
+        },
+        {
+          "rank": 10,
+          "ra_of_date_deg": 346.857171712,
+          "dec_of_date_deg": -35.712305044,
+          "altitude_deg": -38.73907724,
+          "azimuth_deg": 251.032739106,
+          "angle_rad": -2.756667858,
+          "above_horizon": false
+        },
+        {
+          "rank": 11,
+          "ra_of_date_deg": 177.250817336,
+          "dec_of_date_deg": 0.660977434,
+          "altitude_deg": 11.678038619,
+          "azimuth_deg": 98.353338297,
+          "angle_rad": -0.612652385,
+          "above_horizon": true
+        },
+        {
+          "rank": 12,
+          "ra_of_date_deg": 339.98007968,
+          "dec_of_date_deg": -15.159747562,
+          "altitude_deg": -34.03665323,
+          "azimuth_deg": 277.134678434,
+          "angle_rad": 2.959740866,
+          "above_horizon": false
+        },
+        {
+          "rank": 13,
+          "ra_of_date_deg": 316.997765255,
+          "dec_of_date_deg": 38.870287867,
+          "altitude_deg": -6.717626441,
+          "azimuth_deg": 332.964181909,
+          "angle_rad": 1.702268779,
+          "above_horizon": false
+        },
+        {
+          "rank": 14,
+          "ra_of_date_deg": 115.143342645,
+          "dec_of_date_deg": 5.160821004,
+          "altitude_deg": 55.114975009,
+          "azimuth_deg": 155.859608141,
+          "angle_rad": -0.566645809,
+          "above_horizon": true
+        },
+        {
+          "rank": 15,
+          "ra_of_date_deg": 280.761205882,
+          "dec_of_date_deg": 59.667630996,
+          "altitude_deg": 7.44477335,
+          "azimuth_deg": 0.4068953,
+          "angle_rad": 1.44085728,
+          "above_horizon": true
+        },
+        {
+          "rank": 16,
+          "ra_of_date_deg": 4.945142733,
+          "dec_of_date_deg": 44.160763366,
+          "altitude_deg": 21.188274925,
+          "azimuth_deg": 310.157117326,
+          "angle_rad": 1.02957051,
+          "above_horizon": true
+        },
+        {
+          "rank": 17,
+          "ra_of_date_deg": 331.300707193,
+          "dec_of_date_deg": -56.684734098,
+          "altitude_deg": -52.415418473,
+          "azimuth_deg": 223.408654621,
+          "angle_rad": -2.631754295,
+          "above_horizon": false
+        },
+        {
+          "rank": 18,
+          "ra_of_date_deg": 127.813264308,
+          "dec_of_date_deg": 26.690205775,
+          "altitude_deg": 65.298648477,
+          "azimuth_deg": 108.964445044,
+          "angle_rad": -0.148385271,
+          "above_horizon": true
+        },
+        {
+          "rank": 19,
+          "ra_of_date_deg": 26.299661181,
+          "dec_of_date_deg": -15.810183099,
+          "altitude_deg": 1.524403413,
+          "azimuth_deg": 248.565575661,
+          "angle_rad": -1.498101693,
+          "above_horizon": true
+        },
+        {
+          "rank": 20,
+          "ra_of_date_deg": 54.209616659,
+          "dec_of_date_deg": -44.435710701,
+          "altitude_deg": -2.663933346,
+          "azimuth_deg": 211.718799632,
+          "angle_rad": -1.625439531,
+          "above_horizon": false
+        },
+        {
+          "rank": 21,
+          "ra_of_date_deg": 18.434759377,
+          "dec_of_date_deg": -16.86595505,
+          "altitude_deg": -5.001553341,
+          "azimuth_deg": 252.503892522,
+          "angle_rad": -1.854066231,
+          "above_horizon": false
+        },
+        {
+          "rank": 22,
+          "ra_of_date_deg": 112.178974034,
+          "dec_of_date_deg": 5.150114622,
+          "altitude_deg": 55.969293691,
+          "azimuth_deg": 160.855876037,
+          "angle_rad": -0.567852424,
+          "above_horizon": true
+        },
+        {
+          "rank": 23,
+          "ra_of_date_deg": 281.894898467,
+          "dec_of_date_deg": -63.931921846,
+          "altitude_deg": -63.842207636,
+          "azimuth_deg": 180.333688881,
+          "angle_rad": -2.685059763,
+          "above_horizon": false
+        },
+        {
+          "rank": 24,
+          "ra_of_date_deg": 43.61771604,
+          "dec_of_date_deg": 16.953975559,
+          "altitude_deg": 35.445308102,
+          "azimuth_deg": 264.328531296,
+          "angle_rad": -0.137944896,
+          "above_horizon": true
+        },
+        {
+          "rank": 25,
+          "ra_of_date_deg": 78.160327112,
+          "dec_of_date_deg": -45.029064176,
+          "altitude_deg": 4.54951255,
+          "azimuth_deg": 196.353843487,
+          "angle_rad": -1.48805925,
+          "above_horizon": true
+        },
+        {
+          "rank": 26,
+          "ra_of_date_deg": 319.667908918,
+          "dec_of_date_deg": -38.77232298,
+          "altitude_deg": -60.284384862,
+          "azimuth_deg": 256.085419309,
+          "angle_rad": -3.005193458,
+          "above_horizon": false
+        },
+        {
+          "rank": 27,
+          "ra_of_date_deg": 162.327925234,
+          "dec_of_date_deg": -40.070669214,
+          "altitude_deg": -5.67786545,
+          "azimuth_deg": 137.848988888,
+          "angle_rad": -1.704106672,
+          "above_horizon": false
+        },
+        {
+          "rank": 28,
+          "ra_of_date_deg": 337.215029222,
+          "dec_of_date_deg": 57.817385587,
+          "altitude_deg": 16.315625853,
+          "azimuth_deg": 332.728183531,
+          "angle_rad": 1.252659226,
+          "above_horizon": true
+        },
+        {
+          "rank": 29,
+          "ra_of_date_deg": 97.657209272,
+          "dec_of_date_deg": -2.835753514,
+          "altitude_deg": 49.228447006,
+          "azimuth_deg": 185.975409311,
+          "angle_rad": -0.708904478,
+          "above_horizon": true
+        },
+        {
+          "rank": 30,
+          "ra_of_date_deg": 247.914644769,
+          "dec_of_date_deg": -12.721790671,
+          "altitude_deg": -50.964483481,
+          "azimuth_deg": 59.107132572,
+          "angle_rad": 2.7471155,
+          "above_horizon": false
+        },
+        {
+          "rank": 31,
+          "ra_of_date_deg": 12.614051106,
+          "dec_of_date_deg": 5.502520415,
+          "altitude_deg": 4.19835476,
+          "azimuth_deg": 273.712619102,
+          "angle_rad": 0.722838524,
+          "above_horizon": true
+        },
+        {
+          "rank": 32,
+          "ra_of_date_deg": 1.708421076,
+          "dec_of_date_deg": -37.237906309,
+          "altitude_deg": -28.577403176,
+          "azimuth_deg": 243.279159927,
+          "angle_rad": -2.451507229,
+          "above_horizon": false
+        },
+        {
+          "rank": 33,
+          "ra_of_date_deg": 188.617882092,
+          "dec_of_date_deg": 8.888478634,
+          "altitude_deg": 7.74316238,
+          "azimuth_deg": 84.726918289,
+          "angle_rad": 0.594362521,
+          "above_horizon": true
+        },
+        {
+          "rank": 34,
+          "ra_of_date_deg": 30.390251608,
+          "dec_of_date_deg": 13.157229283,
+          "altitude_deg": 22.821158793,
+          "azimuth_deg": 269.216577851,
+          "angle_rad": -0.03248145,
+          "above_horizon": true
+        },
+        {
+          "rank": 35,
+          "ra_of_date_deg": 264.074827492,
+          "dec_of_date_deg": 68.316647266,
+          "altitude_deg": 16.897895794,
+          "azimuth_deg": 6.662625705,
+          "angle_rad": 1.273982472,
+          "above_horizon": true
+        },
+        {
+          "rank": 36,
+          "ra_of_date_deg": 162.359941631,
+          "dec_of_date_deg": -11.476485263,
+          "altitude_deg": 14.834603373,
+          "azimuth_deg": 117.752860159,
+          "angle_rad": -1.053648703,
+          "above_horizon": true
+        },
+        {
+          "rank": 37,
+          "ra_of_date_deg": 298.675003756,
+          "dec_of_date_deg": 44.476098925,
+          "altitude_deg": -6.307120702,
+          "azimuth_deg": 347.803448268,
+          "angle_rad": 1.683397192,
+          "above_horizon": false
+        },
+        {
+          "rank": 38,
+          "ra_of_date_deg": 262.627037866,
+          "dec_of_date_deg": -46.919129732,
+          "altitude_deg": -73.351960866,
+          "azimuth_deg": 129.325324119,
+          "angle_rad": -2.954313631,
+          "above_horizon": false
+        },
+        {
+          "rank": 39,
+          "ra_of_date_deg": 176.765697395,
+          "dec_of_date_deg": -64.978890997,
+          "altitude_deg": -28.015226476,
+          "azimuth_deg": 152.405698277,
+          "angle_rad": -2.111465166,
+          "above_horizon": false
+        },
+        {
+          "rank": 40,
+          "ra_of_date_deg": 343.647661286,
+          "dec_of_date_deg": -14.138351547,
+          "altitude_deg": -30.559527782,
+          "azimuth_deg": 275.664613726,
+          "angle_rad": 2.975953572,
+          "above_horizon": false
+        },
+        {
+          "rank": 41,
+          "ra_of_date_deg": 1.988003674,
+          "dec_of_date_deg": -7.416744486,
+          "altitude_deg": -12.087890564,
+          "azimuth_deg": 269.940111659,
+          "angle_rad": -3.136712011,
+          "above_horizon": false
+        },
+        {
+          "rank": 42,
+          "ra_of_date_deg": 161.315481713,
+          "dec_of_date_deg": -61.32733512,
+          "altitude_deg": -20.268525637,
+          "azimuth_deg": 153.777700597,
+          "angle_rad": -1.961306448,
+          "above_horizon": false
+        },
+        {
+          "rank": 43,
+          "ra_of_date_deg": 166.669668604,
+          "dec_of_date_deg": 43.401384724,
+          "altitude_deg": 41.498702192,
+          "azimuth_deg": 61.638620065,
+          "angle_rad": 0.492768514,
+          "above_horizon": true
+        },
+        {
+          "rank": 44,
+          "ra_of_date_deg": 153.211221169,
+          "dec_of_date_deg": 49.330094779,
+          "altitude_deg": 51.648427295,
+          "azimuth_deg": 55.456936308,
+          "angle_rad": 0.421721592,
+          "above_horizon": true
+        },
+        {
+          "rank": 45,
+          "ra_of_date_deg": 155.230254251,
+          "dec_of_date_deg": 19.746304485,
+          "altitude_deg": 40.368053762,
+          "azimuth_deg": 95.612428556,
+          "angle_rad": -0.114539542,
+          "above_horizon": true
+        },
+        {
+          "rank": 46,
+          "ra_of_date_deg": 323.795155754,
+          "dec_of_date_deg": -48.905436412,
+          "altitude_deg": -57.812784674,
+          "azimuth_deg": 236.03926561,
+          "angle_rad": -2.803483684,
+          "above_horizon": false
+        },
+        {
+          "rank": 47,
+          "ra_of_date_deg": 55.132192943,
+          "dec_of_date_deg": -35.348421063,
+          "altitude_deg": 5.162464775,
+          "azimuth_deg": 216.395183528,
+          "angle_rad": -1.459024428,
+          "above_horizon": true
+        },
+        {
+          "rank": 48,
+          "ra_of_date_deg": 43.986425606,
+          "dec_of_date_deg": -46.920668932,
+          "altitude_deg": -9.087074046,
+          "azimuth_deg": 215.721387568,
+          "angle_rad": -1.765311705,
+          "above_horizon": false
+        },
+        {
+          "rank": 49,
+          "ra_of_date_deg": 64.097966956,
+          "dec_of_date_deg": -7.616424708,
+          "altitude_deg": 32.729822392,
+          "azimuth_deg": 225.779008421,
+          "angle_rad": -0.82619467,
+          "above_horizon": true
+        },
+        {
+          "rank": 50,
+          "ra_of_date_deg": 341.970740663,
+          "dec_of_date_deg": 44.459442994,
+          "altitude_deg": 8.654035124,
+          "azimuth_deg": 321.111136454,
+          "angle_rad": 1.377694058,
+          "above_horizon": true
+        },
+        {
+          "rank": 51,
+          "ra_of_date_deg": 264.702029326,
+          "dec_of_date_deg": -44.338527579,
+          "altitude_deg": -75.731411555,
+          "azimuth_deg": 122.695149383,
+          "angle_rad": -3.005075084,
+          "above_horizon": false
+        },
+        {
+          "rank": 52,
+          "ra_of_date_deg": 271.670338295,
+          "dec_of_date_deg": 2.497080259,
+          "altitude_deg": -48.698766985,
+          "azimuth_deg": 15.068808955,
+          "angle_rad": 2.438057447,
+          "above_horizon": false
+        },
+        {
+          "rank": 53,
+          "ra_of_date_deg": 297.992390946,
+          "dec_of_date_deg": 8.93418632,
+          "altitude_deg": -40.829457435,
+          "azimuth_deg": 338.326316853,
+          "angle_rad": 2.31983898,
+          "above_horizon": false
+        },
+        {
+          "rank": 54,
+          "ra_of_date_deg": 134.901925761,
+          "dec_of_date_deg": 19.666415714,
+          "altitude_deg": 55.889773959,
+          "azimuth_deg": 112.640654274,
+          "angle_rad": -0.255052792,
+          "above_horizon": true
+        },
+        {
+          "rank": 55,
+          "ra_of_date_deg": 90.334723605,
+          "dec_of_date_deg": 2.705975466,
+          "altitude_deg": 53.451844589,
+          "azimuth_deg": 199.058745946,
+          "angle_rad": -0.611148457,
+          "above_horizon": true
+        },
+        {
+          "rank": 56,
+          "ra_of_date_deg": 75.781036042,
+          "dec_of_date_deg": -6.916340877,
+          "altitude_deg": 39.258075305,
+          "azimuth_deg": 213.888768642,
+          "angle_rad": -0.793199601,
+          "above_horizon": true
+        },
+        {
+          "rank": 57,
+          "ra_of_date_deg": 145.177866141,
+          "dec_of_date_deg": -24.925806283,
+          "altitude_deg": 15.115896123,
+          "azimuth_deg": 139.608384921,
+          "angle_rad": -1.229978957,
+          "above_horizon": true
+        },
+        {
+          "rank": 58,
+          "ra_of_date_deg": 177.293561303,
+          "dec_of_date_deg": 78.559123684,
+          "altitude_deg": 39.719266825,
+          "azimuth_deg": 14.473132637,
+          "angle_rad": 0.861668485,
+          "above_horizon": true
+        },
+        {
+          "rank": 59,
+          "ra_of_date_deg": 206.740533837,
+          "dec_of_date_deg": 14.760474485,
+          "altitude_deg": -2.526502213,
+          "azimuth_deg": 69.093681481,
+          "angle_rad": 1.693824611,
+          "above_horizon": false
+        },
+        {
+          "rank": 60,
+          "ra_of_date_deg": 68.336810001,
+          "dec_of_date_deg": 59.013932714,
+          "altitude_deg": 59.946758496,
+          "azimuth_deg": 325.719279643,
+          "angle_rad": 0.445959831,
+          "above_horizon": true
+        },
+        {
+          "rank": 61,
+          "ra_of_date_deg": 104.096092195,
+          "dec_of_date_deg": 33.232837746,
+          "altitude_deg": 85.011369357,
+          "azimuth_deg": 154.811043537,
+          "angle_rad": -0.078824692,
+          "above_horizon": true
+        },
+        {
+          "rank": 62,
+          "ra_of_date_deg": 279.132049804,
+          "dec_of_date_deg": 33.014462378,
+          "altitude_deg": -19.17453589,
+          "azimuth_deg": 2.155487569,
+          "angle_rad": 1.905674753,
+          "above_horizon": false
+        },
+        {
+          "rank": 63,
+          "ra_of_date_deg": 83.172315257,
+          "dec_of_date_deg": -3.67491398,
+          "altitude_deg": 45.17491801,
+          "azimuth_deg": 206.523068864,
+          "angle_rad": -0.726876452,
+          "above_horizon": true
+        },
+        {
+          "rank": 64,
+          "ra_of_date_deg": 313.476966079,
+          "dec_of_date_deg": -16.881641741,
+          "altitude_deg": -55.074490023,
+          "azimuth_deg": 297.913006334,
+          "angle_rad": 2.825659257,
+          "above_horizon": false
+        },
+        {
+          "rank": 65,
+          "ra_of_date_deg": 64.137436777,
+          "dec_of_date_deg": -9.522346015,
+          "altitude_deg": 31.181237097,
+          "azimuth_deg": 224.468621501,
+          "angle_rad": -0.867454544,
+          "above_horizon": true
+        },
+        {
+          "rank": 66,
+          "ra_of_date_deg": 293.076981741,
+          "dec_of_date_deg": 69.702464617,
+          "altitude_deg": 17.80928555,
+          "azimuth_deg": 355.828293912,
+          "angle_rad": 1.259192289,
+          "above_horizon": true
+        },
+        {
+          "rank": 67,
+          "ra_of_date_deg": 92.90051291,
+          "dec_of_date_deg": -21.876093244,
+          "altitude_deg": 29.795388384,
+          "azimuth_deg": 189.265328766,
+          "angle_rad": -1.045086998,
+          "above_horizon": true
+        },
+        {
+          "rank": 68,
+          "ra_of_date_deg": 85.894109115,
+          "dec_of_date_deg": 12.488921091,
+          "altitude_deg": 61.106486813,
+          "azimuth_deg": 213.067854604,
+          "angle_rad": -0.433192635,
+          "above_horizon": true
+        },
+        {
+          "rank": 69,
+          "ra_of_date_deg": 267.150995906,
+          "dec_of_date_deg": -57.335653763,
+          "altitude_deg": -68.258961384,
+          "azimuth_deg": 158.74103098,
+          "angle_rad": -2.785769366,
+          "above_horizon": false
+        },
+        {
+          "rank": 70,
+          "ra_of_date_deg": 289.526545231,
+          "dec_of_date_deg": 5.204816645,
+          "altitude_deg": -46.385603968,
+          "azimuth_deg": 348.457897872,
+          "angle_rad": 2.390574814,
+          "above_horizon": false
+        },
+        {
+          "rank": 71,
+          "ra_of_date_deg": 224.723176954,
+          "dec_of_date_deg": -21.523716253,
+          "altitude_deg": -38.826817938,
+          "azimuth_deg": 88.402178396,
+          "angle_rad": 3.106959483,
+          "above_horizon": false
+        },
+        {
+          "rank": 72,
+          "ra_of_date_deg": 290.647255795,
+          "dec_of_date_deg": -45.529651938,
+          "altitude_deg": -79.706438482,
+          "azimuth_deg": 218.2555383,
+          "angle_rad": -2.999933648,
+          "above_horizon": false
+        },
+        {
+          "rank": 73,
+          "ra_of_date_deg": 233.450182511,
+          "dec_of_date_deg": -41.36352371,
+          "altitude_deg": -53.216903152,
+          "azimuth_deg": 111.079808951,
+          "angle_rad": -2.878905805,
+          "above_horizon": false
+        },
+        {
+          "rank": 74,
+          "ra_of_date_deg": 4.181108068,
+          "dec_of_date_deg": -16.002991261,
+          "altitude_deg": -15.45358091,
+          "azimuth_deg": 261.510805227,
+          "angle_rad": -2.651123804,
+          "above_horizon": false
+        },
+        {
+          "rank": 75,
+          "ra_of_date_deg": 12.648252142,
+          "dec_of_date_deg": 57.943711283,
+          "altitude_deg": 31.811647409,
+          "azimuth_deg": 321.357491724,
+          "angle_rad": 0.899608304,
+          "above_horizon": true
+        },
+        {
+          "rank": 76,
+          "ra_of_date_deg": 259.21219438,
+          "dec_of_date_deg": -26.636288084,
+          "altitude_deg": -68.139946475,
+          "azimuth_deg": 65.896686469,
+          "angle_rad": 2.979197087,
+          "above_horizon": false
+        },
+        {
+          "rank": 77,
+          "ra_of_date_deg": 357.620195611,
+          "dec_of_date_deg": 2.529845862,
+          "altitude_deg": -9.392270902,
+          "azimuth_deg": 280.64897119,
+          "angle_rad": 2.300908295,
+          "above_horizon": false
+        },
+        {
+          "rank": 78,
+          "ra_of_date_deg": 116.484270196,
+          "dec_of_date_deg": 3.489405092,
+          "altitude_deg": 53.094552603,
+          "azimuth_deg": 154.654032901,
+          "angle_rad": -0.596274235,
+          "above_horizon": true
+        },
+        {
+          "rank": 79,
+          "ra_of_date_deg": 303.197783634,
+          "dec_of_date_deg": -36.038002986,
+          "altitude_deg": -72.650194989,
+          "azimuth_deg": 269.1172927,
+          "angle_rad": -3.136779705,
+          "above_horizon": false
+        },
+        {
+          "rank": 80,
+          "ra_of_date_deg": 50.224446021,
+          "dec_of_date_deg": -42.978003032,
+          "altitude_deg": -3.227781417,
+          "azimuth_deg": 214.901513836,
+          "angle_rad": -1.639451281,
+          "above_horizon": false
+        },
+        {
+          "rank": 81,
+          "ra_of_date_deg": 266.923851214,
+          "dec_of_date_deg": 70.874864397,
+          "altitude_deg": 19.158714552,
+          "azimuth_deg": 5.027913574,
+          "angle_rad": 1.235216691,
+          "above_horizon": true
+        },
+        {
+          "rank": 82,
+          "ra_of_date_deg": 139.00635992,
+          "dec_of_date_deg": 52.58098509,
+          "altitude_deg": 60.206255229,
+          "azimuth_deg": 48.034747782,
+          "angle_rad": 0.3656434,
+          "above_horizon": true
+        },
+        {
+          "rank": 83,
+          "ra_of_date_deg": 302.771966681,
+          "dec_of_date_deg": -66.11684608,
+          "altitude_deg": -59.142807513,
+          "azimuth_deg": 196.595368626,
+          "angle_rad": -2.621574447,
+          "above_horizon": false
+        },
+        {
+          "rank": 84,
+          "ra_of_date_deg": 107.917951962,
+          "dec_of_date_deg": 38.481848582,
+          "altitude_deg": 84.950100591,
+          "azimuth_deg": 79.998457993,
+          "angle_rad": 0.015345785,
+          "above_horizon": true
+        },
+        {
+          "rank": 85,
+          "ra_of_date_deg": 144.758952791,
+          "dec_of_date_deg": 29.408945929,
+          "altitude_deg": 53.393076807,
+          "azimuth_deg": 90.083952753,
+          "angle_rad": -0.001088466,
+          "above_horizon": true
+        },
+        {
+          "rank": 86,
+          "ra_of_date_deg": 303.904757029,
+          "dec_of_date_deg": -45.089853614,
+          "altitude_deg": -71.797879481,
+          "azimuth_deg": 239.232286911,
+          "angle_rad": -2.974939874,
+          "above_horizon": false
+        },
+        {
+          "rank": 87,
+          "ra_of_date_deg": 218.898055804,
+          "dec_of_date_deg": -12.621051076,
+          "altitude_deg": -29.213581205,
+          "azimuth_deg": 83.301748318,
+          "angle_rad": 2.935953814,
+          "above_horizon": false
+        },
+        {
+          "rank": 88,
+          "ra_of_date_deg": 353.277225232,
+          "dec_of_date_deg": 20.071233069,
+          "altitude_deg": -1.29957832,
+          "azimuth_deg": 296.864070223,
+          "angle_rad": 1.620957902,
+          "above_horizon": false
+        },
+        {
+          "rank": 89,
+          "ra_of_date_deg": 230.179105877,
+          "dec_of_date_deg": -7.80989532,
+          "altitude_deg": -34.889556732,
+          "azimuth_deg": 70.680616351,
+          "angle_rad": 2.698615039,
+          "above_horizon": false
+        },
+        {
+          "rank": 90,
+          "ra_of_date_deg": 135.444345718,
+          "dec_of_date_deg": 21.73459262,
+          "altitude_deg": 56.758770822,
+          "azimuth_deg": 109.13387938,
+          "angle_rad": -0.211611769,
+          "above_horizon": true
+        },
+        {
+          "rank": 91,
+          "ra_of_date_deg": 190.029036506,
+          "dec_of_date_deg": -38.523929176,
+          "altitude_deg": -21.407903322,
+          "azimuth_deg": 122.857138256,
+          "angle_rad": -2.196542877,
+          "above_horizon": false
+        },
+        {
+          "rank": 92,
+          "ra_of_date_deg": 258.212210222,
+          "dec_of_date_deg": 45.627213643,
+          "altitude_deg": -3.993176809,
+          "azimuth_deg": 16.130503183,
+          "angle_rad": 1.643336801,
+          "above_horizon": false
+        },
+        {
+          "rank": 93,
+          "ra_of_date_deg": 89.09588157,
+          "dec_of_date_deg": -4.184517728,
+          "altitude_deg": 46.472060294,
+          "azimuth_deg": 198.212926858,
+          "angle_rad": -0.734086394,
+          "above_horizon": true
+        },
+        {
+          "rank": 94,
+          "ra_of_date_deg": 248.028237829,
+          "dec_of_date_deg": 40.816210302,
+          "altitude_deg": -5.638747634,
+          "azimuth_deg": 24.840625289,
+          "angle_rad": 1.679169906,
+          "above_horizon": false
+        },
+        {
+          "rank": 95,
+          "ra_of_date_deg": 254.195116758,
+          "dec_of_date_deg": -8.379583576,
+          "altitude_deg": -51.604918822,
+          "azimuth_deg": 47.070530788,
+          "angle_rad": 2.646663756,
+          "above_horizon": false
+        },
+        {
+          "rank": 96,
+          "ra_of_date_deg": 246.496592228,
+          "dec_of_date_deg": 54.24886447,
+          "altitude_deg": 6.841708378,
+          "azimuth_deg": 19.758662116,
+          "angle_rad": 1.443993399,
+          "above_horizon": true
+        },
+        {
+          "rank": 97,
+          "ra_of_date_deg": 145.805922376,
+          "dec_of_date_deg": -68.989362229,
+          "altitude_deg": -21.642857365,
+          "azimuth_deg": 164.386779906,
+          "angle_rad": -1.961601094,
+          "above_horizon": false
+        },
+        {
+          "rank": 98,
+          "ra_of_date_deg": 185.051786767,
+          "dec_of_date_deg": 10.991757169,
+          "altitude_deg": 11.814571395,
+          "azimuth_deg": 85.162152898,
+          "angle_rad": 0.383246217,
+          "above_horizon": true
+        },
+        {
+          "rank": 99,
+          "ra_of_date_deg": 348.616307196,
+          "dec_of_date_deg": 57.303002862,
+          "altitude_deg": 20.428817721,
+          "azimuth_deg": 327.937320193,
+          "angle_rad": 1.156701339,
+          "above_horizon": true
+        },
+        {
+          "rank": 100,
+          "ra_of_date_deg": 224.519129558,
+          "dec_of_date_deg": -28.266652832,
+          "altitude_deg": -41.977299251,
+          "azimuth_deg": 96.240362414,
+          "angle_rad": -3.021355999,
+          "above_horizon": false
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "label": "6:00 PM PDT",
+      "utc": "2024-04-28T01:00:00+00:00",
+      "julian_date": 2460428.5416666665,
+      "gmst_hours": 15.433338404961319,
+      "lmst_hours": 7.272045071627986,
+      "above_horizon_count": 49,
+      "systems": [
+        {
+          "rank": 1,
+          "ra_of_date_deg": 217.845533849,
+          "dec_of_date_deg": -62.781510155,
+          "altitude_deg": -41.378422016,
+          "azimuth_deg": 144.749371542,
+          "angle_rad": -2.394062127,
+          "above_horizon": false
+        },
+        {
+          "rank": 2,
+          "ra_of_date_deg": 269.74705686,
+          "dec_of_date_deg": 4.762153593,
+          "altitude_deg": -43.821954393,
+          "azimuth_deg": 27.211732741,
+          "angle_rad": 2.394238685,
+          "above_horizon": false
+        },
+        {
+          "rank": 3,
+          "ra_of_date_deg": 164.411720637,
+          "dec_of_date_deg": 6.866019108,
+          "altitude_deg": 31.307145437,
+          "azimuth_deg": 107.115902802,
+          "angle_rad": -0.450694343,
+          "above_horizon": true
+        },
+        {
+          "rank": 4,
+          "ra_of_date_deg": 166.164687984,
+          "dec_of_date_deg": 35.806410851,
+          "altitude_deg": 44.968684188,
+          "azimuth_deg": 74.213313114,
+          "angle_rad": 0.265904787,
+          "above_horizon": true
+        },
+        {
+          "rank": 5,
+          "ra_of_date_deg": 101.554953431,
+          "dec_of_date_deg": -16.751176955,
+          "altitude_deg": 35.016527755,
+          "azimuth_deg": 188.808511611,
+          "angle_rad": -0.954055788,
+          "above_horizon": true
+        },
+        {
+          "rank": 6,
+          "ra_of_date_deg": 25.072226685,
+          "dec_of_date_deg": -17.823688617,
+          "altitude_deg": -6.254924448,
+          "azimuth_deg": 252.264421844,
+          "angle_rad": -1.916177381,
+          "above_horizon": false
+        },
+        {
+          "rank": 7,
+          "ra_of_date_deg": 282.830518953,
+          "dec_of_date_deg": -23.807768796,
+          "altitude_deg": -75.046575835,
+          "azimuth_deg": 22.706871916,
+          "angle_rad": 2.900026418,
+          "above_horizon": false
+        },
+        {
+          "rank": 8,
+          "ra_of_date_deg": 355.780310207,
+          "dec_of_date_deg": 44.299101926,
+          "altitude_deg": 11.773777428,
+          "azimuth_deg": 317.820105889,
+          "angle_rad": 1.29660923,
+          "above_horizon": true
+        },
+        {
+          "rank": 9,
+          "ra_of_date_deg": 53.519427145,
+          "dec_of_date_deg": -9.377422567,
+          "altitude_deg": 19.951320944,
+          "azimuth_deg": 239.958677129,
+          "angle_rad": -0.943415298,
+          "above_horizon": true
+        },
+        {
+          "rank": 10,
+          "ra_of_date_deg": 346.857172627,
+          "dec_of_date_deg": -35.712304714,
+          "altitude_deg": -44.409288022,
+          "azimuth_deg": 254.06114455,
+          "angle_rad": -2.868275212,
+          "above_horizon": false
+        },
+        {
+          "rank": 11,
+          "ra_of_date_deg": 177.250818077,
+          "dec_of_date_deg": 0.660977098,
+          "altitude_deg": 17.51570321,
+          "azimuth_deg": 103.254622916,
+          "angle_rad": -0.628281217,
+          "above_horizon": true
+        },
+        {
+          "rank": 12,
+          "ra_of_date_deg": 339.980080479,
+          "dec_of_date_deg": -15.159747228,
+          "altitude_deg": -39.892632483,
+          "azimuth_deg": 282.509235613,
+          "angle_rad": 2.888053937,
+          "above_horizon": false
+        },
+        {
+          "rank": 13,
+          "ra_of_date_deg": 316.997765896,
+          "dec_of_date_deg": 38.870288151,
+          "altitude_deg": -9.169993868,
+          "azimuth_deg": 338.331267654,
+          "angle_rad": 1.742782337,
+          "above_horizon": false
+        },
+        {
+          "rank": 14,
+          "ra_of_date_deg": 115.14334339,
+          "dec_of_date_deg": 5.160820853,
+          "altitude_deg": 56.920813674,
+          "azimuth_deg": 168.88823462,
+          "angle_rad": -0.568719206,
+          "above_horizon": true
+        },
+        {
+          "rank": 15,
+          "ra_of_date_deg": 280.761206038,
+          "dec_of_date_deg": 59.667631083,
+          "altitude_deg": 7.685323827,
+          "azimuth_deg": 4.228497146,
+          "angle_rad": 1.436300396,
+          "above_horizon": true
+        },
+        {
+          "rank": 16,
+          "ra_of_date_deg": 4.945143554,
+          "dec_of_date_deg": 44.160763688,
+          "altitude_deg": 16.754691725,
+          "azimuth_deg": 313.405578,
+          "angle_rad": 1.157868815,
+          "above_horizon": true
+        },
+        {
+          "rank": 17,
+          "ra_of_date_deg": 331.30070827,
+          "dec_of_date_deg": -56.684733859,
+          "altitude_deg": -56.449765199,
+          "azimuth_deg": 221.89890402,
+          "angle_rad": -2.683080907,
+          "above_horizon": false
+        },
+        {
+          "rank": 18,
+          "ra_of_date_deg": 127.813265145,
+          "dec_of_date_deg": 26.690205571,
+          "altitude_deg": 70.723240559,
+          "azimuth_deg": 119.640485564,
+          "angle_rad": -0.171271351,
+          "above_horizon": true
+        },
+        {
+          "rank": 19,
+          "ra_of_date_deg": 26.299661844,
+          "dec_of_date_deg": -15.810182801,
+          "altitude_deg": -4.090056835,
+          "azimuth_deg": 253.132799122,
+          "angle_rad": -1.812424226,
+          "above_horizon": false
+        },
+        {
+          "rank": 20,
+          "ra_of_date_deg": 54.209617154,
+          "dec_of_date_deg": -44.435710522,
+          "altitude_deg": -5.975199984,
+          "azimuth_deg": 215.956534035,
+          "angle_rad": -1.69938668,
+          "above_horizon": false
+        },
+        {
+          "rank": 21,
+          "ra_of_date_deg": 18.434760097,
+          "dec_of_date_deg": -16.865954739,
+          "altitude_deg": -10.734120753,
+          "azimuth_deg": 256.897929431,
+          "angle_rad": -2.267259217,
+          "above_horizon": false
+        },
+        {
+          "rank": 22,
+          "ra_of_date_deg": 112.1789748,
+          "dec_of_date_deg": 5.150114444,
+          "altitude_deg": 57.253126847,
+          "azimuth_deg": 174.288708682,
+          "angle_rad": -0.569279053,
+          "above_horizon": true
+        },
+        {
+          "rank": 23,
+          "ra_of_date_deg": 281.894899926,
+          "dec_of_date_deg": -63.93192177,
+          "altitude_deg": -63.490605866,
+          "azimuth_deg": 172.92597385,
+          "angle_rad": -2.681961462,
+          "above_horizon": false
+        },
+        {
+          "rank": 24,
+          "ra_of_date_deg": 43.617716894,
+          "dec_of_date_deg": 16.953975729,
+          "altitude_deg": 29.51208508,
+          "azimuth_deg": 269.15466002,
+          "angle_rad": -0.026057872,
+          "above_horizon": true
+        },
+        {
+          "rank": 25,
+          "ra_of_date_deg": 78.160327678,
+          "dec_of_date_deg": -45.029064202,
+          "altitude_deg": 2.629277691,
+          "azimuth_deg": 201.317902009,
+          "angle_rad": -1.521541551,
+          "above_horizon": true
+        },
+        {
+          "rank": 26,
+          "ra_of_date_deg": 319.667909748,
+          "dec_of_date_deg": -38.772322756,
+          "altitude_deg": -66.078401906,
+          "azimuth_deg": 258.064363114,
+          "angle_rad": -3.050108646,
+          "above_horizon": false
+        },
+        {
+          "rank": 27,
+          "ra_of_date_deg": 162.32792586,
+          "dec_of_date_deg": -40.070669532,
+          "altitude_deg": -1.856234004,
+          "azimuth_deg": 142.159876055,
+          "angle_rad": -1.611811281,
+          "above_horizon": false
+        },
+        {
+          "rank": 28,
+          "ra_of_date_deg": 337.215029731,
+          "dec_of_date_deg": 57.817385873,
+          "altitude_deg": 13.737716486,
+          "azimuth_deg": 335.900085368,
+          "angle_rad": 1.309121756,
+          "above_horizon": true
+        },
+        {
+          "rank": 29,
+          "ra_of_date_deg": 97.657209998,
+          "dec_of_date_deg": -2.835753567,
+          "altitude_deg": 48.031388509,
+          "azimuth_deg": 197.206223207,
+          "angle_rad": -0.709788203,
+          "above_horizon": true
+        },
+        {
+          "rank": 30,
+          "ra_of_date_deg": 247.914645565,
+          "dec_of_date_deg": -12.72179081,
+          "altitude_deg": -45.669741598,
+          "azimuth_deg": 66.758090127,
+          "angle_rad": 2.773652907,
+          "above_horizon": false
+        },
+        {
+          "rank": 31,
+          "ra_of_date_deg": 12.614051863,
+          "dec_of_date_deg": 5.502520682,
+          "altitude_deg": -1.711828103,
+          "azimuth_deg": 278.31002013,
+          "angle_rad": 1.774703671,
+          "above_horizon": false
+        },
+        {
+          "rank": 32,
+          "ra_of_date_deg": 1.708421912,
+          "dec_of_date_deg": -37.237906029,
+          "altitude_deg": -33.956680196,
+          "azimuth_deg": 246.353107867,
+          "angle_rad": -2.604396689,
+          "above_horizon": false
+        },
+        {
+          "rank": 33,
+          "ra_of_date_deg": 188.617882787,
+          "dec_of_date_deg": 8.888478324,
+          "altitude_deg": 13.677852297,
+          "azimuth_deg": 89.279016286,
+          "angle_rad": 0.051659242,
+          "above_horizon": true
+        },
+        {
+          "rank": 34,
+          "ra_of_date_deg": 30.390252394,
+          "dec_of_date_deg": 13.157229528,
+          "altitude_deg": 16.880371899,
+          "azimuth_deg": 273.771508098,
+          "angle_rad": 0.213464359,
+          "above_horizon": true
+        },
+        {
+          "rank": 35,
+          "ra_of_date_deg": 264.074827415,
+          "dec_of_date_deg": 68.316647213,
+          "altitude_deg": 17.730952901,
+          "azimuth_deg": 9.43745787,
+          "angle_rad": 1.257357836,
+          "above_horizon": true
+        },
+        {
+          "rank": 36,
+          "ra_of_date_deg": 162.359942352,
+          "dec_of_date_deg": -11.476485589,
+          "altitude_deg": 19.954787348,
+          "azimuth_deg": 123.310438943,
+          "angle_rad": -0.986635691,
+          "above_horizon": true
+        },
+        {
+          "rank": 37,
+          "ra_of_date_deg": 298.675004224,
+          "dec_of_date_deg": 44.476099068,
+          "altitude_deg": -7.293074386,
+          "azimuth_deg": 353.113843064,
+          "angle_rad": 1.698999308,
+          "above_horizon": false
+        },
+        {
+          "rank": 38,
+          "ra_of_date_deg": 262.627038947,
+          "dec_of_date_deg": -46.919129787,
+          "altitude_deg": -68.554074909,
+          "azimuth_deg": 123.674509452,
+          "angle_rad": -2.927133222,
+          "above_horizon": false
+        },
+        {
+          "rank": 39,
+          "ra_of_date_deg": 176.765698188,
+          "dec_of_date_deg": -64.97889132,
+          "altitude_deg": -25.349319308,
+          "azimuth_deg": 154.34407166,
+          "angle_rad": -2.054687595,
+          "above_horizon": false
+        },
+        {
+          "rank": 40,
+          "ra_of_date_deg": 343.647662056,
+          "dec_of_date_deg": -14.138351253,
+          "altitude_deg": -36.440971676,
+          "azimuth_deg": 280.84064864,
+          "angle_rad": 2.892175235,
+          "above_horizon": false
+        },
+        {
+          "rank": 41,
+          "ra_of_date_deg": 1.988004391,
+          "dec_of_date_deg": -7.416744198,
+          "altitude_deg": -18.026008988,
+          "azimuth_deg": 274.614616281,
+          "angle_rad": 2.899225029,
+          "above_horizon": false
+        },
+        {
+          "rank": 42,
+          "ra_of_date_deg": 161.315482246,
+          "dec_of_date_deg": -61.327335396,
+          "altitude_deg": -17.769193356,
+          "azimuth_deg": 156.528032599,
+          "angle_rad": -1.906919967,
+          "above_horizon": false
+        },
+        {
+          "rank": 43,
+          "ra_of_date_deg": 166.669669308,
+          "dec_of_date_deg": 43.40138443,
+          "altitude_deg": 46.778021584,
+          "azimuth_deg": 63.594572404,
+          "angle_rad": 0.395876491,
+          "above_horizon": true
+        },
+        {
+          "rank": 44,
+          "ra_of_date_deg": 153.211222033,
+          "dec_of_date_deg": 49.330094487,
+          "altitude_deg": 56.547438467,
+          "azimuth_deg": 55.404566232,
+          "angle_rad": 0.358883308,
+          "above_horizon": true
+        },
+        {
+          "rank": 45,
+          "ra_of_date_deg": 155.230255022,
+          "dec_of_date_deg": 19.746304196,
+          "altitude_deg": 46.248512281,
+          "azimuth_deg": 101.035039084,
+          "angle_rad": -0.181233383,
+          "above_horizon": true
+        },
+        {
+          "rank": 46,
+          "ra_of_date_deg": 323.795156699,
+          "dec_of_date_deg": -48.905436169,
+          "altitude_deg": -62.711640471,
+          "azimuth_deg": 234.73295872,
+          "angle_rad": -2.852096956,
+          "above_horizon": false
+        },
+        {
+          "rank": 47,
+          "ra_of_date_deg": 55.132193495,
+          "dec_of_date_deg": -35.348420877,
+          "altitude_deg": 1.433883811,
+          "azimuth_deg": 221.273114929,
+          "angle_rad": -1.537503559,
+          "above_horizon": true
+        },
+        {
+          "rank": 48,
+          "ra_of_date_deg": 43.986426124,
+          "dec_of_date_deg": -46.920668713,
+          "altitude_deg": -12.712976265,
+          "azimuth_deg": 219.424452883,
+          "angle_rad": -1.854943704,
+          "above_horizon": false
+        },
+        {
+          "rank": 49,
+          "ra_of_date_deg": 64.097967613,
+          "dec_of_date_deg": -7.616424623,
+          "altitude_deg": 28.2266626,
+          "azimuth_deg": 232.676217916,
+          "angle_rad": -0.846143166,
+          "above_horizon": true
+        },
+        {
+          "rank": 50,
+          "ra_of_date_deg": 341.970741281,
+          "dec_of_date_deg": 44.459443289,
+          "altitude_deg": 5.086247839,
+          "azimuth_deg": 325.148728338,
+          "angle_rad": 1.462759511,
+          "above_horizon": true
+        },
+        {
+          "rank": 51,
+          "ra_of_date_deg": 264.70203035,
+          "dec_of_date_deg": -44.338527623,
+          "altitude_deg": -70.568417398,
+          "azimuth_deg": 117.452470314,
+          "angle_rad": -2.98037033,
+          "above_horizon": false
+        },
+        {
+          "rank": 52,
+          "ra_of_date_deg": 271.670339014,
+          "dec_of_date_deg": 2.497080253,
+          "altitude_deg": -46.619356733,
+          "azimuth_deg": 25.799427952,
+          "angle_rad": 2.436624315,
+          "above_horizon": false
+        },
+        {
+          "rank": 53,
+          "ra_of_date_deg": 297.992391642,
+          "dec_of_date_deg": 8.934186475,
+          "altitude_deg": -42.553385135,
+          "azimuth_deg": 348.009918109,
+          "angle_rad": 2.324491227,
+          "above_horizon": false
+        },
+        {
+          "rank": 54,
+          "ra_of_date_deg": 134.901926558,
+          "dec_of_date_deg": 19.666415489,
+          "altitude_deg": 61.181982521,
+          "azimuth_deg": 121.690546064,
+          "angle_rad": -0.281351794,
+          "above_horizon": true
+        },
+        {
+          "rank": 55,
+          "ra_of_date_deg": 90.334724356,
+          "dec_of_date_deg": 2.705975463,
+          "altitude_deg": 50.948364466,
+          "azimuth_deg": 210.632514083,
+          "angle_rad": -0.609426801,
+          "above_horizon": true
+        },
+        {
+          "rank": 56,
+          "ra_of_date_deg": 75.781036727,
+          "dec_of_date_deg": -6.916340807,
+          "altitude_deg": 35.596437788,
+          "azimuth_deg": 222.088008816,
+          "angle_rad": -0.803421833,
+          "above_horizon": true
+        },
+        {
+          "rank": 57,
+          "ra_of_date_deg": 145.177866797,
+          "dec_of_date_deg": -24.925806561,
+          "altitude_deg": 18.725024705,
+          "azimuth_deg": 145.657469171,
+          "angle_rad": -1.181243494,
+          "above_horizon": true
+        },
+        {
+          "rank": 58,
+          "ra_of_date_deg": 177.293562168,
+          "dec_of_date_deg": 78.559123375,
+          "altitude_deg": 41.191790616,
+          "azimuth_deg": 14.167943558,
+          "angle_rad": 0.836526355,
+          "above_horizon": true
+        },
+        {
+          "rank": 59,
+          "ra_of_date_deg": 206.740534559,
+          "dec_of_date_deg": 14.760474178,
+          "altitude_deg": 3.10622519,
+          "azimuth_deg": 73.695000434,
+          "angle_rad": 1.379858268,
+          "above_horizon": true
+        },
+        {
+          "rank": 60,
+          "ra_of_date_deg": 68.336811263,
+          "dec_of_date_deg": 59.013932799,
+          "altitude_deg": 56.454864202,
+          "azimuth_deg": 322.549575264,
+          "angle_rad": 0.484510515,
+          "above_horizon": true
+        },
+        {
+          "rank": 61,
+          "ra_of_date_deg": 104.096093114,
+          "dec_of_date_deg": 33.232837662,
+          "altitude_deg": 83.911402534,
+          "azimuth_deg": 223.251846624,
+          "angle_rad": -0.077535689,
+          "above_horizon": true
+        },
+        {
+          "rank": 62,
+          "ra_of_date_deg": 279.13205033,
+          "dec_of_date_deg": 33.014462417,
+          "altitude_deg": -18.607027131,
+          "azimuth_deg": 8.792663556,
+          "angle_rad": 1.899141895,
+          "above_horizon": false
+        },
+        {
+          "rank": 63,
+          "ra_of_date_deg": 83.172315979,
+          "dec_of_date_deg": -3.674913976,
+          "altitude_deg": 42.086896382,
+          "azimuth_deg": 215.983018934,
+          "angle_rad": -0.73057937,
+          "above_horizon": true
+        },
+        {
+          "rank": 64,
+          "ra_of_date_deg": 313.476966875,
+          "dec_of_date_deg": -16.881641522,
+          "altitude_deg": -60.07868363,
+          "azimuth_deg": 307.591754164,
+          "angle_rad": 2.803951101,
+          "above_horizon": false
+        },
+        {
+          "rank": 65,
+          "ra_of_date_deg": 64.137437496,
+          "dec_of_date_deg": -9.522345869,
+          "altitude_deg": 26.7707024,
+          "azimuth_deg": 231.288866399,
+          "angle_rad": -0.891993888,
+          "above_horizon": true
+        },
+        {
+          "rank": 66,
+          "ra_of_date_deg": 293.07698171,
+          "dec_of_date_deg": 69.702464714,
+          "altitude_deg": 17.517416436,
+          "azimuth_deg": 358.547307798,
+          "angle_rad": 1.264967452,
+          "above_horizon": true
+        },
+        {
+          "rank": 67,
+          "ra_of_date_deg": 92.900513511,
+          "dec_of_date_deg": -21.876093271,
+          "altitude_deg": 28.438285975,
+          "azimuth_deg": 197.102335679,
+          "angle_rad": -1.055284844,
+          "above_horizon": true
+        },
+        {
+          "rank": 68,
+          "ra_of_date_deg": 85.894109948,
+          "dec_of_date_deg": 12.488921089,
+          "altitude_deg": 57.33636138,
+          "azimuth_deg": 225.418921776,
+          "angle_rad": -0.422849328,
+          "above_horizon": true
+        },
+        {
+          "rank": 69,
+          "ra_of_date_deg": 267.150997099,
+          "dec_of_date_deg": -57.335653801,
+          "altitude_deg": -65.702209404,
+          "azimuth_deg": 150.66864441,
+          "angle_rad": -2.766621794,
+          "above_horizon": false
+        },
+        {
+          "rank": 70,
+          "ra_of_date_deg": 289.526545926,
+          "dec_of_date_deg": 5.20481673,
+          "altitude_deg": -47.018280181,
+          "azimuth_deg": 359.348695636,
+          "angle_rad": 2.39145235,
+          "above_horizon": false
+        },
+        {
+          "rank": 71,
+          "ra_of_date_deg": 224.72317779,
+          "dec_of_date_deg": -21.523716506,
+          "altitude_deg": -32.884434808,
+          "azimuth_deg": 92.961927277,
+          "angle_rad": -3.061841258,
+          "above_horizon": false
+        },
+        {
+          "rank": 72,
+          "ra_of_date_deg": 290.647256844,
+          "dec_of_date_deg": -45.529651871,
+          "altitude_deg": -82.157855479,
+          "azimuth_deg": 188.068870778,
+          "angle_rad": -3.006059814,
+          "above_horizon": false
+        },
+        {
+          "rank": 73,
+          "ra_of_date_deg": 233.450183442,
+          "dec_of_date_deg": -41.363523915,
+          "altitude_deg": -47.705909697,
+          "azimuth_deg": 112.987239672,
+          "angle_rad": -2.80022377,
+          "above_horizon": false
+        },
+        {
+          "rank": 74,
+          "ra_of_date_deg": 4.181108804,
+          "dec_of_date_deg": -16.002990954,
+          "altitude_deg": -21.360657687,
+          "azimuth_deg": 265.904773172,
+          "angle_rad": -2.960985445,
+          "above_horizon": false
+        },
+        {
+          "rank": 75,
+          "ra_of_date_deg": 12.648253016,
+          "dec_of_date_deg": 57.943711584,
+          "altitude_deg": 28.174771659,
+          "azimuth_deg": 323.25154835,
+          "angle_rad": 0.981543218,
+          "above_horizon": true
+        },
+        {
+          "rank": 76,
+          "ra_of_date_deg": 259.212195259,
+          "dec_of_date_deg": -26.636288162,
+          "altitude_deg": -62.537653921,
+          "azimuth_deg": 74.859216792,
+          "angle_rad": 3.006667734,
+          "above_horizon": false
+        },
+        {
+          "rank": 77,
+          "ra_of_date_deg": 357.620196357,
+          "dec_of_date_deg": 2.529846164,
+          "altitude_deg": -15.180674123,
+          "azimuth_deg": 285.55353043,
+          "angle_rad": 2.362113669,
+          "above_horizon": false
+        },
+        {
+          "rank": 78,
+          "ra_of_date_deg": 116.484270939,
+          "dec_of_date_deg": 3.489404943,
+          "altitude_deg": 55.051117906,
+          "azimuth_deg": 167.024968459,
+          "angle_rad": -0.597884055,
+          "above_horizon": true
+        },
+        {
+          "rank": 79,
+          "ra_of_date_deg": 303.197784568,
+          "dec_of_date_deg": -36.038002837,
+          "altitude_deg": -78.590240712,
+          "azimuth_deg": 274.450429382,
+          "angle_rad": 3.125933967,
+          "above_horizon": false
+        },
+        {
+          "rank": 80,
+          "ra_of_date_deg": 50.22444659,
+          "dec_of_date_deg": -42.978002817,
+          "altitude_deg": -6.806191421,
+          "azimuth_deg": 219.095399659,
+          "angle_rad": -1.723386287,
+          "above_horizon": false
+        },
+        {
+          "rank": 81,
+          "ra_of_date_deg": 266.92385097,
+          "dec_of_date_deg": 70.874864397,
+          "altitude_deg": 19.810228504,
+          "azimuth_deg": 7.546844342,
+          "angle_rad": 1.222259347,
+          "above_horizon": true
+        },
+        {
+          "rank": 82,
+          "ra_of_date_deg": 139.006360883,
+          "dec_of_date_deg": 52.580984842,
+          "altitude_deg": 64.52331516,
+          "azimuth_deg": 44.808055106,
+          "angle_rad": 0.32598622,
+          "above_horizon": true
+        },
+        {
+          "rank": 83,
+          "ra_of_date_deg": 302.771968062,
+          "dec_of_date_deg": -66.116845926,
+          "altitude_deg": -60.57933267,
+          "azimuth_deg": 191.249721285,
+          "angle_rad": -2.636364219,
+          "above_horizon": false
+        },
+        {
+          "rank": 84,
+          "ra_of_date_deg": 107.917952924,
+          "dec_of_date_deg": 38.481848469,
+          "altitude_deg": 88.844021213,
+          "azimuth_deg": 308.059419044,
+          "angle_rad": 0.012438889,
+          "above_horizon": true
+        },
+        {
+          "rank": 85,
+          "ra_of_date_deg": 144.758953643,
+          "dec_of_date_deg": 29.408945649,
+          "altitude_deg": 59.329849553,
+          "azimuth_deg": 95.099078895,
+          "angle_rad": -0.052660723,
+          "above_horizon": true
+        },
+        {
+          "rank": 86,
+          "ra_of_date_deg": 303.904758042,
+          "dec_of_date_deg": -45.08985344,
+          "altitude_deg": -76.727087078,
+          "azimuth_deg": 231.883296588,
+          "angle_rad": -2.997001552,
+          "above_horizon": false
+        },
+        {
+          "rank": 87,
+          "ra_of_date_deg": 218.898056574,
+          "dec_of_date_deg": -12.621051314,
+          "altitude_deg": -23.287336064,
+          "azimuth_deg": 88.131752428,
+          "angle_rad": 3.06599158,
+          "above_horizon": false
+        },
+        {
+          "rank": 88,
+          "ra_of_date_deg": 353.277225958,
+          "dec_of_date_deg": 20.071233383,
+          "altitude_deg": -6.484832815,
+          "azimuth_deg": 301.672844269,
+          "angle_rad": 1.78398788,
+          "above_horizon": false
+        },
+        {
+          "rank": 89,
+          "ra_of_date_deg": 230.179106622,
+          "dec_of_date_deg": -7.809895525,
+          "altitude_deg": -29.190406682,
+          "azimuth_deg": 76.347932357,
+          "angle_rad": 2.741855335,
+          "above_horizon": false
+        },
+        {
+          "rank": 90,
+          "ra_of_date_deg": 135.444346529,
+          "dec_of_date_deg": 21.734592385,
+          "altitude_deg": 62.214957385,
+          "azimuth_deg": 117.761609764,
+          "angle_rad": -0.240672742,
+          "above_horizon": true
+        },
+        {
+          "rank": 91,
+          "ra_of_date_deg": 190.029037267,
+          "dec_of_date_deg": -38.523929509,
+          "altitude_deg": -16.513480191,
+          "azimuth_deg": 126.308134461,
+          "angle_rad": -2.034991821,
+          "above_horizon": false
+        },
+        {
+          "rank": 92,
+          "ra_of_date_deg": 258.212210643,
+          "dec_of_date_deg": 45.627213553,
+          "altitude_deg": -2.097513568,
+          "azimuth_deg": 21.04136881,
+          "angle_rad": 1.610017647,
+          "above_horizon": false
+        },
+        {
+          "rank": 93,
+          "ra_of_date_deg": 89.095882286,
+          "dec_of_date_deg": -4.18451776,
+          "altitude_deg": 44.118833957,
+          "azimuth_deg": 208.346503176,
+          "angle_rad": -0.736991376,
+          "above_horizon": true
+        },
+        {
+          "rank": 94,
+          "ra_of_date_deg": 248.028238302,
+          "dec_of_date_deg": 40.816210188,
+          "altitude_deg": -2.907129667,
+          "azimuth_deg": 29.846308272,
+          "angle_rad": 1.629277764,
+          "above_horizon": false
+        },
+        {
+          "rank": 95,
+          "ra_of_date_deg": 254.195117521,
+          "dec_of_date_deg": -8.379583677,
+          "altitude_deg": -46.947470344,
+          "azimuth_deg": 55.981301552,
+          "angle_rad": 2.659975636,
+          "above_horizon": false
+        },
+        {
+          "rank": 96,
+          "ra_of_date_deg": 246.496592566,
+          "dec_of_date_deg": 54.248864341,
+          "altitude_deg": 9.038733048,
+          "azimuth_deg": 23.598627136,
+          "angle_rad": 1.398914406,
+          "above_horizon": true
+        },
+        {
+          "rank": 97,
+          "ra_of_date_deg": 145.80592264,
+          "dec_of_date_deg": -68.989362474,
+          "altitude_deg": -20.16262581,
+          "azimuth_deg": 166.797314073,
+          "angle_rad": -1.931456608,
+          "above_horizon": false
+        },
+        {
+          "rank": 98,
+          "ra_of_date_deg": 185.051787472,
+          "dec_of_date_deg": 10.991756856,
+          "altitude_deg": 17.751420133,
+          "azimuth_deg": 89.702755825,
+          "angle_rad": 0.016204088,
+          "above_horizon": true
+        },
+        {
+          "rank": 99,
+          "ra_of_date_deg": 348.61630789,
+          "dec_of_date_deg": 57.303003178,
+          "altitude_deg": 17.398277634,
+          "azimuth_deg": 330.794533206,
+          "angle_rad": 1.226140832,
+          "above_horizon": true
+        },
+        {
+          "rank": 100,
+          "ra_of_date_deg": 224.5191304,
+          "dec_of_date_deg": -28.266653072,
+          "altitude_deg": -36.095067759,
+          "azimuth_deg": 100.163238956,
+          "angle_rad": -2.904137096,
+          "above_horizon": false
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "label": "6:30 PM PDT",
+      "utc": "2024-04-28T01:30:00+00:00",
+      "julian_date": 2460428.5625,
+      "gmst_hours": 15.934707358703918,
+      "lmst_hours": 7.773414025370585,
+      "above_horizon_count": 51,
+      "systems": [
+        {
+          "rank": 1,
+          "ra_of_date_deg": 217.845534828,
+          "dec_of_date_deg": -62.781510394,
+          "altitude_deg": -37.968394811,
+          "azimuth_deg": 145.316477491,
+          "angle_rad": -2.330050889,
+          "above_horizon": false
+        },
+        {
+          "rank": 2,
+          "ra_of_date_deg": 269.747057551,
+          "dec_of_date_deg": 4.762153755,
+          "altitude_deg": -40.684606199,
+          "azimuth_deg": 36.415621738,
+          "angle_rad": 2.389189226,
+          "above_horizon": false
+        },
+        {
+          "rank": 3,
+          "ra_of_date_deg": 164.411721317,
+          "dec_of_date_deg": 6.866018759,
+          "altitude_deg": 36.888504929,
+          "azimuth_deg": 113.111635582,
+          "angle_rad": -0.481886695,
+          "above_horizon": true
+        },
+        {
+          "rank": 4,
+          "ra_of_date_deg": 166.164688758,
+          "dec_of_date_deg": 35.806410468,
+          "altitude_deg": 50.728440398,
+          "azimuth_deg": 77.201982727,
+          "angle_rad": 0.179181625,
+          "above_horizon": true
+        },
+        {
+          "rank": 5,
+          "ra_of_date_deg": 101.554954059,
+          "dec_of_date_deg": -16.751177038,
+          "altitude_deg": 33.6682859,
+          "azimuth_deg": 197.37855948,
+          "angle_rad": -0.961428087,
+          "above_horizon": true
+        },
+        {
+          "rank": 6,
+          "ra_of_date_deg": 25.072227428,
+          "dec_of_date_deg": -17.82368832,
+          "altitude_deg": -11.980359258,
+          "azimuth_deg": 256.619298381,
+          "angle_rad": -2.312891704,
+          "above_horizon": false
+        },
+        {
+          "rank": 7,
+          "ra_of_date_deg": 282.830519832,
+          "dec_of_date_deg": -23.807768728,
+          "altitude_deg": -71.740629645,
+          "azimuth_deg": 44.033351016,
+          "angle_rad": 2.90869715,
+          "above_horizon": false
+        },
+        {
+          "rank": 8,
+          "ra_of_date_deg": 355.780310917,
+          "dec_of_date_deg": 44.299102217,
+          "altitude_deg": 7.930426178,
+          "azimuth_deg": 321.642822007,
+          "angle_rad": 1.394984037,
+          "above_horizon": true
+        },
+        {
+          "rank": 9,
+          "ra_of_date_deg": 53.519427818,
+          "dec_of_date_deg": -9.377422378,
+          "altitude_deg": 14.66980525,
+          "azimuth_deg": 245.420172454,
+          "angle_rad": -1.009080089,
+          "above_horizon": true
+        },
+        {
+          "rank": 10,
+          "ra_of_date_deg": 346.857173542,
+          "dec_of_date_deg": -35.712304383,
+          "altitude_deg": -50.165327375,
+          "azimuth_deg": 257.065702255,
+          "angle_rad": -2.956997641,
+          "above_horizon": false
+        },
+        {
+          "rank": 11,
+          "ra_of_date_deg": 177.250818817,
+          "dec_of_date_deg": 0.660976761,
+          "altitude_deg": 23.232683525,
+          "azimuth_deg": 108.469323309,
+          "angle_rad": -0.635763542,
+          "above_horizon": true
+        },
+        {
+          "rank": 12,
+          "ra_of_date_deg": 339.980081279,
+          "dec_of_date_deg": -15.159746895,
+          "altitude_deg": -45.61869793,
+          "azimuth_deg": 288.594676647,
+          "angle_rad": 2.839110501,
+          "above_horizon": false
+        },
+        {
+          "rank": 13,
+          "ra_of_date_deg": 316.997766537,
+          "dec_of_date_deg": 38.870288435,
+          "altitude_deg": -11.092698364,
+          "azimuth_deg": 343.948015854,
+          "angle_rad": 1.772048624,
+          "above_horizon": false
+        },
+        {
+          "rank": 14,
+          "ra_of_date_deg": 115.143344135,
+          "dec_of_date_deg": 5.160820702,
+          "altitude_deg": 57.358842254,
+          "azimuth_deg": 182.692620048,
+          "angle_rad": -0.569194058,
+          "above_horizon": true
+        },
+        {
+          "rank": 15,
+          "ra_of_date_deg": 280.761206194,
+          "dec_of_date_deg": 59.667631171,
+          "altitude_deg": 8.319289699,
+          "azimuth_deg": 8.007972537,
+          "angle_rad": 1.424187811,
+          "above_horizon": true
+        },
+        {
+          "rank": 16,
+          "ra_of_date_deg": 4.945144375,
+          "dec_of_date_deg": 44.160764011,
+          "altitude_deg": 12.562120855,
+          "azimuth_deg": 316.913271893,
+          "angle_rad": 1.27465264,
+          "above_horizon": true
+        },
+        {
+          "rank": 17,
+          "ra_of_date_deg": 331.300709348,
+          "dec_of_date_deg": -56.684733621,
+          "altitude_deg": -60.321589594,
+          "azimuth_deg": 219.160105921,
+          "angle_rad": -2.725508213,
+          "above_horizon": false
+        },
+        {
+          "rank": 18,
+          "ra_of_date_deg": 127.813265982,
+          "dec_of_date_deg": 26.690205367,
+          "altitude_deg": 75.435614058,
+          "azimuth_deg": 136.303764038,
+          "angle_rad": -0.185686844,
+          "above_horizon": true
+        },
+        {
+          "rank": 19,
+          "ra_of_date_deg": 26.299662507,
+          "dec_of_date_deg": -15.810182503,
+          "altitude_deg": -9.83989369,
+          "azimuth_deg": 257.55989483,
+          "angle_rad": -2.248676932,
+          "above_horizon": false
+        },
+        {
+          "rank": 20,
+          "ra_of_date_deg": 54.209617648,
+          "dec_of_date_deg": -44.435710342,
+          "altitude_deg": -9.631191092,
+          "azimuth_deg": 219.9245982,
+          "angle_rad": -1.788567212,
+          "above_horizon": false
+        },
+        {
+          "rank": 21,
+          "ra_of_date_deg": 18.434760818,
+          "dec_of_date_deg": -16.865954428,
+          "altitude_deg": -16.569252332,
+          "azimuth_deg": 261.234833186,
+          "angle_rad": -2.668257215,
+          "above_horizon": false
+        },
+        {
+          "rank": 22,
+          "ra_of_date_deg": 112.178975567,
+          "dec_of_date_deg": 5.150114266,
+          "altitude_deg": 57.126983922,
+          "azimuth_deg": 188.133741731,
+          "angle_rad": -0.569142979,
+          "above_horizon": true
+        },
+        {
+          "rank": 23,
+          "ra_of_date_deg": 281.894901385,
+          "dec_of_date_deg": -63.931921695,
+          "altitude_deg": -62.400828893,
+          "azimuth_deg": 166.066329204,
+          "angle_rad": -2.672053287,
+          "above_horizon": false
+        },
+        {
+          "rank": 24,
+          "ra_of_date_deg": 43.617717747,
+          "dec_of_date_deg": 16.953975898,
+          "altitude_deg": 23.57111089,
+          "azimuth_deg": 273.691787378,
+          "angle_rad": 0.146526283,
+          "above_horizon": true
+        },
+        {
+          "rank": 25,
+          "ra_of_date_deg": 78.160328243,
+          "dec_of_date_deg": -45.029064228,
+          "altitude_deg": 0.239584534,
+          "azimuth_deg": 206.065214991,
+          "angle_rad": -1.566141358,
+          "above_horizon": true
+        },
+        {
+          "rank": 26,
+          "ra_of_date_deg": 319.667910578,
+          "dec_of_date_deg": -38.772322533,
+          "altitude_deg": -71.911709818,
+          "azimuth_deg": 259.685906979,
+          "angle_rad": -3.083179012,
+          "above_horizon": false
+        },
+        {
+          "rank": 27,
+          "ra_of_date_deg": 162.327926486,
+          "dec_of_date_deg": -40.070669851,
+          "altitude_deg": 1.600203601,
+          "azimuth_deg": 146.759982011,
+          "angle_rad": -1.537407618,
+          "above_horizon": true
+        },
+        {
+          "rank": 28,
+          "ra_of_date_deg": 337.215030241,
+          "dec_of_date_deg": 57.817386158,
+          "altitude_deg": 11.470335472,
+          "azimuth_deg": 339.28141289,
+          "angle_rad": 1.357163722,
+          "above_horizon": true
+        },
+        {
+          "rank": 29,
+          "ra_of_date_deg": 97.657210724,
+          "dec_of_date_deg": -2.835753619,
+          "altitude_deg": 45.757270298,
+          "azimuth_deg": 207.693157713,
+          "angle_rad": -0.711618835,
+          "above_horizon": true
+        },
+        {
+          "rank": 30,
+          "ra_of_date_deg": 247.914646361,
+          "dec_of_date_deg": -12.721790948,
+          "altitude_deg": -40.083717832,
+          "azimuth_deg": 73.257323181,
+          "angle_rad": 2.811797411,
+          "above_horizon": false
+        },
+        {
+          "rank": 31,
+          "ra_of_date_deg": 12.61405262,
+          "dec_of_date_deg": 5.502520949,
+          "altitude_deg": -7.552251076,
+          "azimuth_deg": 283.010087061,
+          "angle_rad": 2.103032798,
+          "above_horizon": false
+        },
+        {
+          "rank": 32,
+          "ra_of_date_deg": 1.708422748,
+          "dec_of_date_deg": -37.237905748,
+          "altitude_deg": -39.461075857,
+          "azimuth_deg": 249.28976645,
+          "angle_rad": -2.735835401,
+          "above_horizon": false
+        },
+        {
+          "rank": 33,
+          "ra_of_date_deg": 188.617883482,
+          "dec_of_date_deg": 8.888478013,
+          "altitude_deg": 19.618315627,
+          "azimuth_deg": 93.939892655,
+          "angle_rad": -0.190429111,
+          "above_horizon": true
+        },
+        {
+          "rank": 34,
+          "ra_of_date_deg": 30.390253181,
+          "dec_of_date_deg": 13.157229774,
+          "altitude_deg": 10.970059802,
+          "azimuth_deg": 278.228272922,
+          "angle_rad": 0.635993276,
+          "above_horizon": true
+        },
+        {
+          "rank": 35,
+          "ra_of_date_deg": 264.074827338,
+          "dec_of_date_deg": 68.31664716,
+          "altitude_deg": 18.843337808,
+          "azimuth_deg": 12.117280997,
+          "angle_rad": 1.234969107,
+          "above_horizon": true
+        },
+        {
+          "rank": 36,
+          "ra_of_date_deg": 162.359943073,
+          "dec_of_date_deg": -11.476485916,
+          "altitude_deg": 24.743662193,
+          "azimuth_deg": 129.370546862,
+          "angle_rad": -0.942475579,
+          "above_horizon": true
+        },
+        {
+          "rank": 37,
+          "ra_of_date_deg": 298.675004691,
+          "dec_of_date_deg": 44.476099211,
+          "altitude_deg": -7.727641626,
+          "azimuth_deg": 358.506854579,
+          "angle_rad": 1.705714374,
+          "above_horizon": false
+        },
+        {
+          "rank": 38,
+          "ra_of_date_deg": 262.627040028,
+          "dec_of_date_deg": -46.919129841,
+          "altitude_deg": -63.524848451,
+          "azimuth_deg": 121.110434355,
+          "angle_rad": -2.889725243,
+          "above_horizon": false
+        },
+        {
+          "rank": 39,
+          "ra_of_date_deg": 176.76569898,
+          "dec_of_date_deg": -64.978891642,
+          "altitude_deg": -22.876710958,
+          "azimuth_deg": 156.533356736,
+          "angle_rad": -2.001920016,
+          "above_horizon": false
+        },
+        {
+          "rank": 40,
+          "ra_of_date_deg": 343.647662825,
+          "dec_of_date_deg": -14.138350959,
+          "altitude_deg": -42.214685962,
+          "azimuth_deg": 286.607777107,
+          "angle_rad": 2.836384972,
+          "above_horizon": false
+        },
+        {
+          "rank": 41,
+          "ra_of_date_deg": 1.988005107,
+          "dec_of_date_deg": -7.41674391,
+          "altitude_deg": -23.923848319,
+          "azimuth_deg": 279.505812471,
+          "angle_rad": 2.785227668,
+          "above_horizon": false
+        },
+        {
+          "rank": 42,
+          "ra_of_date_deg": 161.31548278,
+          "dec_of_date_deg": -61.327335671,
+          "altitude_deg": -15.541845809,
+          "azimuth_deg": 159.488878815,
+          "angle_rad": -1.85943947,
+          "above_horizon": false
+        },
+        {
+          "rank": 43,
+          "ra_of_date_deg": 166.669670012,
+          "dec_of_date_deg": 43.401384136,
+          "altitude_deg": 52.140051546,
+          "azimuth_deg": 65.199997252,
+          "angle_rad": 0.31519388,
+          "above_horizon": true
+        },
+        {
+          "rank": 44,
+          "ra_of_date_deg": 153.211222898,
+          "dec_of_date_deg": 49.330094196,
+          "altitude_deg": 61.414733923,
+          "azimuth_deg": 54.319875505,
+          "angle_rad": 0.307714055,
+          "above_horizon": true
+        },
+        {
+          "rank": 45,
+          "ra_of_date_deg": 155.230255792,
+          "dec_of_date_deg": 19.746303907,
+          "altitude_deg": 52.011107948,
+          "azimuth_deg": 107.330228257,
+          "angle_rad": -0.228569784,
+          "above_horizon": true
+        },
+        {
+          "rank": 46,
+          "ra_of_date_deg": 323.795157644,
+          "dec_of_date_deg": -48.905435925,
+          "altitude_deg": -67.482330267,
+          "azimuth_deg": 231.662821851,
+          "angle_rad": -2.889890449,
+          "above_horizon": false
+        },
+        {
+          "rank": 47,
+          "ra_of_date_deg": 55.132194048,
+          "dec_of_date_deg": -35.348420691,
+          "altitude_deg": -2.662971394,
+          "azimuth_deg": 225.837797832,
+          "angle_rad": -1.637457347,
+          "above_horizon": false
+        },
+        {
+          "rank": 48,
+          "ra_of_date_deg": 43.986426642,
+          "dec_of_date_deg": -46.920668494,
+          "altitude_deg": -16.625230277,
+          "azimuth_deg": 222.862806413,
+          "angle_rad": -1.95763592,
+          "above_horizon": false
+        },
+        {
+          "rank": 49,
+          "ra_of_date_deg": 64.09796827,
+          "dec_of_date_deg": -7.616424539,
+          "altitude_deg": 23.310251598,
+          "azimuth_deg": 238.901618357,
+          "angle_rad": -0.875537387,
+          "above_horizon": true
+        },
+        {
+          "rank": 50,
+          "ra_of_date_deg": 341.9707419,
+          "dec_of_date_deg": 44.459443583,
+          "altitude_deg": 1.873828836,
+          "azimuth_deg": 329.455246911,
+          "angle_rad": 1.532826991,
+          "above_horizon": true
+        },
+        {
+          "rank": 51,
+          "ra_of_date_deg": 264.702031374,
+          "dec_of_date_deg": -44.338527668,
+          "altitude_deg": -65.239868647,
+          "azimuth_deg": 115.524945157,
+          "angle_rad": -2.945407127,
+          "above_horizon": false
+        },
+        {
+          "rank": 52,
+          "ra_of_date_deg": 271.670339733,
+          "dec_of_date_deg": 2.497080247,
+          "altitude_deg": -43.582670265,
+          "azimuth_deg": 35.546099711,
+          "angle_rad": 2.434242133,
+          "above_horizon": false
+        },
+        {
+          "rank": 53,
+          "ra_of_date_deg": 297.992392337,
+          "dec_of_date_deg": 8.93418663,
+          "altitude_deg": -43.272798843,
+          "azimuth_deg": 358.112319543,
+          "angle_rad": 2.326320067,
+          "above_horizon": false
+        },
+        {
+          "rank": 54,
+          "ra_of_date_deg": 134.901927355,
+          "dec_of_date_deg": 19.666415264,
+          "altitude_deg": 65.898479568,
+          "azimuth_deg": 133.60633598,
+          "angle_rad": -0.299272682,
+          "above_horizon": true
+        },
+        {
+          "rank": 55,
+          "ra_of_date_deg": 90.334725107,
+          "dec_of_date_deg": 2.705975461,
+          "altitude_deg": 47.471199437,
+          "azimuth_deg": 220.841061282,
+          "angle_rad": -0.606639702,
+          "above_horizon": true
+        },
+        {
+          "rank": 56,
+          "ra_of_date_deg": 75.781037412,
+          "dec_of_date_deg": -6.916340737,
+          "altitude_deg": 31.335429258,
+          "azimuth_deg": 229.442094327,
+          "angle_rad": -0.818235459,
+          "above_horizon": true
+        },
+        {
+          "rank": 57,
+          "ra_of_date_deg": 145.177867454,
+          "dec_of_date_deg": -24.925806838,
+          "altitude_deg": 21.79684245,
+          "azimuth_deg": 152.148616379,
+          "angle_rad": -1.146030516,
+          "above_horizon": true
+        },
+        {
+          "rank": 58,
+          "ra_of_date_deg": 177.293563032,
+          "dec_of_date_deg": 78.559123065,
+          "altitude_deg": 42.620215895,
+          "azimuth_deg": 13.594915329,
+          "angle_rad": 0.812758353,
+          "above_horizon": true
+        },
+        {
+          "rank": 59,
+          "ra_of_date_deg": 206.740535282,
+          "dec_of_date_deg": 14.760473871,
+          "altitude_deg": 8.870914786,
+          "azimuth_deg": 78.154170519,
+          "angle_rad": 0.920728984,
+          "above_horizon": true
+        },
+        {
+          "rank": 60,
+          "ra_of_date_deg": 68.336812525,
+          "dec_of_date_deg": 59.013932883,
+          "altitude_deg": 52.753314772,
+          "azimuth_deg": 320.598868644,
+          "angle_rad": 0.531192622,
+          "above_horizon": true
+        },
+        {
+          "rank": 61,
+          "ra_of_date_deg": 104.096094032,
+          "dec_of_date_deg": 33.232837578,
+          "altitude_deg": 78.864974844,
+          "azimuth_deg": 249.688984183,
+          "angle_rad": -0.068215823,
+          "above_horizon": true
+        },
+        {
+          "rank": 62,
+          "ra_of_date_deg": 279.132050856,
+          "dec_of_date_deg": 33.014462455,
+          "altitude_deg": -17.36590709,
+          "azimuth_deg": 15.292285065,
+          "angle_rad": 1.884310697,
+          "above_horizon": false
+        },
+        {
+          "rank": 63,
+          "ra_of_date_deg": 83.172316702,
+          "dec_of_date_deg": -3.674913971,
+          "altitude_deg": 38.246434227,
+          "azimuth_deg": 224.429055144,
+          "angle_rad": -0.736103699,
+          "above_horizon": true
+        },
+        {
+          "rank": 64,
+          "ra_of_date_deg": 313.476967671,
+          "dec_of_date_deg": -16.881641303,
+          "altitude_deg": -64.379102005,
+          "azimuth_deg": 320.028245392,
+          "angle_rad": 2.789393638,
+          "above_horizon": false
+        },
+        {
+          "rank": 65,
+          "ra_of_date_deg": 64.137438214,
+          "dec_of_date_deg": -9.522345722,
+          "altitude_deg": 21.937985628,
+          "azimuth_deg": 237.468014252,
+          "angle_rad": -0.927962036,
+          "above_horizon": true
+        },
+        {
+          "rank": 66,
+          "ra_of_date_deg": 293.076981679,
+          "dec_of_date_deg": 69.702464811,
+          "altitude_deg": 17.508514985,
+          "azimuth_deg": 1.281225775,
+          "angle_rad": 1.265143346,
+          "above_horizon": true
+        },
+        {
+          "rank": 67,
+          "ra_of_date_deg": 92.900514112,
+          "dec_of_date_deg": -21.876093298,
+          "altitude_deg": 26.321036369,
+          "azimuth_deg": 204.592423553,
+          "angle_rad": -1.072543035,
+          "above_horizon": true
+        },
+        {
+          "rank": 68,
+          "ra_of_date_deg": 85.894110782,
+          "dec_of_date_deg": 12.488921087,
+          "altitude_deg": 52.748241878,
+          "azimuth_deg": 235.451172014,
+          "angle_rad": -0.407166587,
+          "above_horizon": true
+        },
+        {
+          "rank": 69,
+          "ra_of_date_deg": 267.150998292,
+          "dec_of_date_deg": -57.335653838,
+          "altitude_deg": -62.518831803,
+          "azimuth_deg": 144.896868587,
+          "angle_rad": -2.739261562,
+          "above_horizon": false
+        },
+        {
+          "rank": 70,
+          "ra_of_date_deg": 289.52654662,
+          "dec_of_date_deg": 5.204816815,
+          "altitude_deg": -46.518951131,
+          "azimuth_deg": 10.267708224,
+          "angle_rad": 2.39076203,
+          "above_horizon": false
+        },
+        {
+          "rank": 71,
+          "ra_of_date_deg": 224.723178627,
+          "dec_of_date_deg": -21.523716759,
+          "altitude_deg": -26.965232273,
+          "azimuth_deg": 97.267614844,
+          "angle_rad": -2.897884175,
+          "above_horizon": false
+        },
+        {
+          "rank": 72,
+          "ra_of_date_deg": 290.647257892,
+          "dec_of_date_deg": -45.529651805,
+          "altitude_deg": -81.065930037,
+          "azimuth_deg": 152.100860439,
+          "angle_rad": -3.003542802,
+          "above_horizon": false
+        },
+        {
+          "rank": 73,
+          "ra_of_date_deg": 233.450184372,
+          "dec_of_date_deg": -41.363524121,
+          "altitude_deg": -42.278224329,
+          "azimuth_deg": 115.171786512,
+          "angle_rad": -2.704041267,
+          "above_horizon": false
+        },
+        {
+          "rank": 74,
+          "ra_of_date_deg": 4.181109541,
+          "dec_of_date_deg": -16.002990647,
+          "altitude_deg": -27.300427651,
+          "azimuth_deg": 270.429676109,
+          "angle_rad": 3.127064523,
+          "above_horizon": false
+        },
+        {
+          "rank": 75,
+          "ra_of_date_deg": 12.648253891,
+          "dec_of_date_deg": 57.943711885,
+          "altitude_deg": 24.708720704,
+          "azimuth_deg": 325.458424883,
+          "angle_rad": 1.061369008,
+          "above_horizon": true
+        },
+        {
+          "rank": 76,
+          "ra_of_date_deg": 259.212196138,
+          "dec_of_date_deg": -26.636288239,
+          "altitude_deg": -56.719217813,
+          "azimuth_deg": 81.545457522,
+          "angle_rad": 3.045383999,
+          "above_horizon": false
+        },
+        {
+          "rank": 77,
+          "ra_of_date_deg": 357.620197103,
+          "dec_of_date_deg": 2.529846466,
+          "altitude_deg": -20.828026679,
+          "azimuth_deg": 290.766974357,
+          "angle_rad": 2.39135879,
+          "above_horizon": false
+        },
+        {
+          "rank": 78,
+          "ra_of_date_deg": 116.484271682,
+          "dec_of_date_deg": 3.489404795,
+          "altitude_deg": 55.714337661,
+          "azimuth_deg": 180.20720411,
+          "angle_rad": -0.59839465,
+          "above_horizon": true
+        },
+        {
+          "rank": 79,
+          "ra_of_date_deg": 303.197785501,
+          "dec_of_date_deg": -36.038002688,
+          "altitude_deg": -84.4481712,
+          "azimuth_deg": 286.224261031,
+          "angle_rad": 3.114441285,
+          "above_horizon": false
+        },
+        {
+          "rank": 80,
+          "ra_of_date_deg": 50.224447159,
+          "dec_of_date_deg": -42.978002603,
+          "altitude_deg": -10.711411497,
+          "azimuth_deg": 223.015249422,
+          "angle_rad": -1.823951457,
+          "above_horizon": false
+        },
+        {
+          "rank": 81,
+          "ra_of_date_deg": 266.923850726,
+          "dec_of_date_deg": 70.874864397,
+          "altitude_deg": 20.716974946,
+          "azimuth_deg": 9.987304427,
+          "angle_rad": 1.204135521,
+          "above_horizon": true
+        },
+        {
+          "rank": 82,
+          "ra_of_date_deg": 139.006361846,
+          "dec_of_date_deg": 52.580984593,
+          "altitude_deg": 68.51912097,
+          "azimuth_deg": 39.232443638,
+          "angle_rad": 0.295872157,
+          "above_horizon": true
+        },
+        {
+          "rank": 83,
+          "ra_of_date_deg": 302.771969444,
+          "dec_of_date_deg": -66.116845771,
+          "altitude_deg": -61.435071549,
+          "azimuth_deg": 185.222165156,
+          "angle_rad": -2.644785364,
+          "above_horizon": false
+        },
+        {
+          "rank": 84,
+          "ra_of_date_deg": 107.917953886,
+          "dec_of_date_deg": 38.481848357,
+          "altitude_deg": 83.135613597,
+          "azimuth_deg": 278.581589357,
+          "angle_rad": 0.017961284,
+          "above_horizon": true
+        },
+        {
+          "rank": 85,
+          "ra_of_date_deg": 144.758954495,
+          "dec_of_date_deg": 29.408945369,
+          "altitude_deg": 65.21239719,
+          "azimuth_deg": 101.326494179,
+          "angle_rad": -0.090450303,
+          "above_horizon": true
+        },
+        {
+          "rank": 86,
+          "ra_of_date_deg": 303.904759054,
+          "dec_of_date_deg": -45.089853265,
+          "altitude_deg": -80.871009923,
+          "azimuth_deg": 214.4500264,
+          "angle_rad": -3.009849491,
+          "above_horizon": false
+        },
+        {
+          "rank": 87,
+          "ra_of_date_deg": 218.898057344,
+          "dec_of_date_deg": -12.621051552,
+          "altitude_deg": -17.344699236,
+          "azimuth_deg": 92.726185061,
+          "angle_rad": -2.990465309,
+          "above_horizon": false
+        },
+        {
+          "rank": 88,
+          "ra_of_date_deg": 353.277226685,
+          "dec_of_date_deg": 20.071233698,
+          "altitude_deg": -11.399028365,
+          "azimuth_deg": 306.810389735,
+          "angle_rad": 1.895390307,
+          "above_horizon": false
+        },
+        {
+          "rank": 89,
+          "ra_of_date_deg": 230.179107367,
+          "dec_of_date_deg": -7.80989573,
+          "altitude_deg": -23.357813517,
+          "azimuth_deg": 81.52240889,
+          "angle_rad": 2.812633013,
+          "above_horizon": false
+        },
+        {
+          "rank": 90,
+          "ra_of_date_deg": 135.44434734,
+          "dec_of_date_deg": 21.734592149,
+          "altitude_deg": 67.178460518,
+          "azimuth_deg": 129.329326724,
+          "angle_rad": -0.260629472,
+          "above_horizon": true
+        },
+        {
+          "rank": 91,
+          "ra_of_date_deg": 190.029038029,
+          "dec_of_date_deg": -38.523929843,
+          "altitude_deg": -11.838301166,
+          "azimuth_deg": 129.990958521,
+          "angle_rad": -1.886072072,
+          "above_horizon": false
+        },
+        {
+          "rank": 92,
+          "ra_of_date_deg": 258.212211064,
+          "dec_of_date_deg": 45.627213463,
+          "altitude_deg": 0.263539599,
+          "azimuth_deg": 25.739669683,
+          "angle_rad": 1.565690037,
+          "above_horizon": true
+        },
+        {
+          "rank": 93,
+          "ra_of_date_deg": 89.095883003,
+          "dec_of_date_deg": -4.184517792,
+          "altitude_deg": 40.882773035,
+          "azimuth_deg": 217.533028763,
+          "angle_rad": -0.741597528,
+          "above_horizon": true
+        },
+        {
+          "rank": 94,
+          "ra_of_date_deg": 248.028238774,
+          "dec_of_date_deg": 40.816210074,
+          "altitude_deg": 0.262549718,
+          "azimuth_deg": 34.573395794,
+          "angle_rad": 1.56523118,
+          "above_horizon": true
+        },
+        {
+          "rank": 95,
+          "ra_of_date_deg": 254.195118284,
+          "dec_of_date_deg": -8.379583777,
+          "altitude_deg": -41.81086586,
+          "azimuth_deg": 63.524556601,
+          "angle_rad": 2.679205203,
+          "above_horizon": false
+        },
+        {
+          "rank": 96,
+          "ra_of_date_deg": 246.496592905,
+          "dec_of_date_deg": 54.248864211,
+          "altitude_deg": 11.591192426,
+          "azimuth_deg": 27.231739804,
+          "angle_rad": 1.34408412,
+          "above_horizon": true
+        },
+        {
+          "rank": 97,
+          "ra_of_date_deg": 145.805922903,
+          "dec_of_date_deg": -68.989362719,
+          "altitude_deg": -18.932851026,
+          "azimuth_deg": 169.341816412,
+          "angle_rad": -1.906614608,
+          "above_horizon": false
+        },
+        {
+          "rank": 98,
+          "ra_of_date_deg": 185.051788177,
+          "dec_of_date_deg": 10.991756543,
+          "altitude_deg": 23.690433799,
+          "azimuth_deg": 94.394103874,
+          "angle_rad": -0.172873337,
+          "above_horizon": true
+        },
+        {
+          "rank": 99,
+          "ra_of_date_deg": 348.616308584,
+          "dec_of_date_deg": 57.303003494,
+          "altitude_deg": 14.637646064,
+          "azimuth_deg": 333.892889228,
+          "angle_rad": 1.287748041,
+          "above_horizon": true
+        },
+        {
+          "rank": 100,
+          "ra_of_date_deg": 224.519131242,
+          "dec_of_date_deg": -28.266653312,
+          "altitude_deg": -30.283099845,
+          "azimuth_deg": 103.961094411,
+          "angle_rad": -2.749800169,
+          "above_horizon": false
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "label": "7:00 PM PDT",
+      "utc": "2024-04-28T02:00:00+00:00",
+      "julian_date": 2460428.5833333335,
+      "gmst_hours": 16.43607631244663,
+      "lmst_hours": 8.274782979113297,
+      "above_horizon_count": 49,
+      "systems": [
+        {
+          "rank": 1,
+          "ra_of_date_deg": 217.845535807,
+          "dec_of_date_deg": -62.781510633,
+          "altitude_deg": -34.625587204,
+          "azimuth_deg": 146.312772293,
+          "angle_rad": -2.263484843,
+          "above_horizon": false
+        },
+        {
+          "rank": 2,
+          "ra_of_date_deg": 269.747058243,
+          "dec_of_date_deg": 4.762153917,
+          "altitude_deg": -36.818322074,
+          "azimuth_deg": 44.655503097,
+          "angle_rad": 2.381702961,
+          "above_horizon": false
+        },
+        {
+          "rank": 3,
+          "ra_of_date_deg": 164.411721997,
+          "dec_of_date_deg": 6.86601841,
+          "altitude_deg": 42.208222095,
+          "azimuth_deg": 119.915314902,
+          "angle_rad": -0.502729824,
+          "above_horizon": true
+        },
+        {
+          "rank": 4,
+          "ra_of_date_deg": 166.164689532,
+          "dec_of_date_deg": 35.806410084,
+          "altitude_deg": 56.557137503,
+          "azimuth_deg": 80.231853114,
+          "angle_rad": 0.111587959,
+          "above_horizon": true
+        },
+        {
+          "rank": 5,
+          "ra_of_date_deg": 101.554954687,
+          "dec_of_date_deg": -16.751177121,
+          "altitude_deg": 31.49203465,
+          "azimuth_deg": 205.527780627,
+          "angle_rad": -0.974382701,
+          "above_horizon": true
+        },
+        {
+          "rank": 6,
+          "ra_of_date_deg": 25.072228171,
+          "dec_of_date_deg": -17.823688024,
+          "altitude_deg": -17.809610786,
+          "azimuth_deg": 260.922122785,
+          "angle_rad": -2.685062859,
+          "above_horizon": false
+        },
+        {
+          "rank": 7,
+          "ra_of_date_deg": 282.830520711,
+          "dec_of_date_deg": -23.807768661,
+          "altitude_deg": -67.083932615,
+          "azimuth_deg": 58.558293598,
+          "angle_rad": 2.924548429,
+          "above_horizon": false
+        },
+        {
+          "rank": 8,
+          "ra_of_date_deg": 355.780311627,
+          "dec_of_date_deg": 44.299102508,
+          "altitude_deg": 4.409220957,
+          "azimuth_deg": 325.735596108,
+          "angle_rad": 1.477765551,
+          "above_horizon": true
+        },
+        {
+          "rank": 9,
+          "ra_of_date_deg": 53.519428491,
+          "dec_of_date_deg": -9.377422189,
+          "altitude_deg": 9.160504719,
+          "azimuth_deg": 250.502056766,
+          "angle_rad": -1.120731753,
+          "above_horizon": true
+        },
+        {
+          "rank": 10,
+          "ra_of_date_deg": 346.857174457,
+          "dec_of_date_deg": -35.712304053,
+          "altitude_deg": -55.991387394,
+          "azimuth_deg": 260.110304358,
+          "angle_rad": -3.026221568,
+          "above_horizon": false
+        },
+        {
+          "rank": 11,
+          "ra_of_date_deg": 177.250819558,
+          "dec_of_date_deg": 0.660976425,
+          "altitude_deg": 28.770362488,
+          "azimuth_deg": 114.134241604,
+          "angle_rad": -0.64007133,
+          "above_horizon": true
+        },
+        {
+          "rank": 12,
+          "ra_of_date_deg": 339.980082078,
+          "dec_of_date_deg": -15.159746561,
+          "altitude_deg": -51.12446394,
+          "azimuth_deg": 295.730594269,
+          "angle_rad": 2.804916939,
+          "above_horizon": false
+        },
+        {
+          "rank": 13,
+          "ra_of_date_deg": 316.997767178,
+          "dec_of_date_deg": 38.870288719,
+          "altitude_deg": -12.445221897,
+          "azimuth_deg": 349.765763512,
+          "angle_rad": 1.791406209,
+          "above_horizon": false
+        },
+        {
+          "rank": 14,
+          "ra_of_date_deg": 115.143344881,
+          "dec_of_date_deg": 5.16082055,
+          "altitude_deg": 56.374449115,
+          "azimuth_deg": 196.30071441,
+          "angle_rad": -0.568111878,
+          "above_horizon": true
+        },
+        {
+          "rank": 15,
+          "ra_of_date_deg": 280.76120635,
+          "dec_of_date_deg": 59.667631259,
+          "altitude_deg": 9.337690551,
+          "azimuth_deg": 11.708675428,
+          "angle_rad": 1.404422597,
+          "above_horizon": true
+        },
+        {
+          "rank": 16,
+          "ra_of_date_deg": 4.945145197,
+          "dec_of_date_deg": 44.160764334,
+          "altitude_deg": 8.645551112,
+          "azimuth_deg": 320.686316073,
+          "angle_rad": 1.376744503,
+          "above_horizon": true
+        },
+        {
+          "rank": 17,
+          "ra_of_date_deg": 331.300710425,
+          "dec_of_date_deg": -56.684733382,
+          "altitude_deg": -63.908676603,
+          "azimuth_deg": 214.780644735,
+          "angle_rad": -2.759176486,
+          "above_horizon": false
+        },
+        {
+          "rank": 18,
+          "ra_of_date_deg": 127.813266819,
+          "dec_of_date_deg": 26.690205163,
+          "altitude_deg": 78.486814113,
+          "azimuth_deg": 163.249321944,
+          "angle_rad": -0.192630391,
+          "above_horizon": true
+        },
+        {
+          "rank": 19,
+          "ra_of_date_deg": 26.299663169,
+          "dec_of_date_deg": -15.810182204,
+          "altitude_deg": -15.68794803,
+          "azimuth_deg": 261.930939496,
+          "angle_rad": -2.678126169,
+          "above_horizon": false
+        },
+        {
+          "rank": 20,
+          "ra_of_date_deg": 54.209618143,
+          "dec_of_date_deg": -44.435710162,
+          "altitude_deg": -13.592374141,
+          "azimuth_deg": 223.623983693,
+          "angle_rad": -1.893156225,
+          "above_horizon": false
+        },
+        {
+          "rank": 21,
+          "ra_of_date_deg": 18.434761538,
+          "dec_of_date_deg": -16.865954116,
+          "altitude_deg": -22.47298522,
+          "azimuth_deg": 265.604083515,
+          "angle_rad": -2.958378935,
+          "above_horizon": false
+        },
+        {
+          "rank": 22,
+          "ra_of_date_deg": 112.178976333,
+          "dec_of_date_deg": 5.150114087,
+          "altitude_deg": 55.606687802,
+          "azimuth_deg": 201.399011384,
+          "angle_rad": -0.567432326,
+          "above_horizon": true
+        },
+        {
+          "rank": 23,
+          "ra_of_date_deg": 281.894902845,
+          "dec_of_date_deg": -63.931921619,
+          "altitude_deg": -60.666088084,
+          "azimuth_deg": 160.165032753,
+          "angle_rad": -2.655316832,
+          "above_horizon": false
+        },
+        {
+          "rank": 24,
+          "ra_of_date_deg": 43.617718601,
+          "dec_of_date_deg": 16.953976068,
+          "altitude_deg": 17.659535117,
+          "azimuth_deg": 278.073377861,
+          "angle_rad": 0.415458105,
+          "above_horizon": true
+        },
+        {
+          "rank": 25,
+          "ra_of_date_deg": 78.160328808,
+          "dec_of_date_deg": -45.029064254,
+          "altitude_deg": -2.581356958,
+          "azimuth_deg": 210.569110747,
+          "angle_rad": -1.623109564,
+          "above_horizon": false
+        },
+        {
+          "rank": 26,
+          "ra_of_date_deg": 319.667911408,
+          "dec_of_date_deg": -38.772322309,
+          "altitude_deg": -77.769427974,
+          "azimuth_deg": 260.523320145,
+          "angle_rad": -3.105918066,
+          "above_horizon": false
+        },
+        {
+          "rank": 27,
+          "ra_of_date_deg": 162.327927112,
+          "dec_of_date_deg": -40.070670169,
+          "altitude_deg": 4.644768086,
+          "azimuth_deg": 151.649632263,
+          "angle_rad": -1.47874022,
+          "above_horizon": true
+        },
+        {
+          "rank": 28,
+          "ra_of_date_deg": 337.215030751,
+          "dec_of_date_deg": 57.817386443,
+          "altitude_deg": 9.540316565,
+          "azimuth_deg": 342.84900925,
+          "angle_rad": 1.396689555,
+          "above_horizon": true
+        },
+        {
+          "rank": 29,
+          "ra_of_date_deg": 97.65721145,
+          "dec_of_date_deg": -2.835753671,
+          "altitude_deg": 42.564795016,
+          "azimuth_deg": 217.18076502,
+          "angle_rad": -0.714571913,
+          "above_horizon": true
+        },
+        {
+          "rank": 30,
+          "ra_of_date_deg": 247.914647157,
+          "dec_of_date_deg": -12.721791086,
+          "altitude_deg": -34.314263328,
+          "azimuth_deg": 78.952447038,
+          "angle_rad": 2.867879727,
+          "above_horizon": false
+        },
+        {
+          "rank": 31,
+          "ra_of_date_deg": 12.614053377,
+          "dec_of_date_deg": 5.502521216,
+          "altitude_deg": -13.280371823,
+          "azimuth_deg": 287.912504072,
+          "angle_rad": 2.225347832,
+          "above_horizon": false
+        },
+        {
+          "rank": 32,
+          "ra_of_date_deg": 1.708423584,
+          "dec_of_date_deg": -37.237905468,
+          "altitude_deg": -45.071193929,
+          "azimuth_deg": 252.114034199,
+          "angle_rad": -2.844310139,
+          "above_horizon": false
+        },
+        {
+          "rank": 33,
+          "ra_of_date_deg": 188.617884176,
+          "dec_of_date_deg": 8.888477703,
+          "altitude_deg": 25.524363753,
+          "azimuth_deg": 98.825679506,
+          "angle_rad": -0.310898365,
+          "above_horizon": true
+        },
+        {
+          "rank": 34,
+          "ra_of_date_deg": 30.390253968,
+          "dec_of_date_deg": 13.15723002,
+          "altitude_deg": 5.125788432,
+          "azimuth_deg": 282.686542027,
+          "angle_rad": 1.183031711,
+          "above_horizon": true
+        },
+        {
+          "rank": 35,
+          "ra_of_date_deg": 264.074827261,
+          "dec_of_date_deg": 68.316647107,
+          "altitude_deg": 20.221589606,
+          "azimuth_deg": 14.675367328,
+          "angle_rad": 1.206969253,
+          "above_horizon": true
+        },
+        {
+          "rank": 36,
+          "ra_of_date_deg": 162.359943794,
+          "dec_of_date_deg": -11.476486243,
+          "altitude_deg": 29.113573895,
+          "azimuth_deg": 136.030588752,
+          "angle_rad": -0.912244072,
+          "above_horizon": true
+        },
+        {
+          "rank": 37,
+          "ra_of_date_deg": 298.675005158,
+          "dec_of_date_deg": 44.476099354,
+          "altitude_deg": -7.60177551,
+          "azimuth_deg": 3.918091038,
+          "angle_rad": 1.703779514,
+          "above_horizon": false
+        },
+        {
+          "rank": 38,
+          "ra_of_date_deg": 262.627041109,
+          "dec_of_date_deg": -46.919129896,
+          "altitude_deg": -58.406894513,
+          "azimuth_deg": 120.251529324,
+          "angle_rad": -2.841119785,
+          "above_horizon": false
+        },
+        {
+          "rank": 39,
+          "ra_of_date_deg": 176.765699773,
+          "dec_of_date_deg": -64.978891965,
+          "altitude_deg": -20.62343414,
+          "azimuth_deg": 158.94791246,
+          "angle_rad": -1.954108079,
+          "above_horizon": false
+        },
+        {
+          "rank": 40,
+          "ra_of_date_deg": 343.647663594,
+          "dec_of_date_deg": -14.138350665,
+          "altitude_deg": -47.803125859,
+          "azimuth_deg": 293.246716985,
+          "angle_rad": 2.797946226,
+          "above_horizon": false
+        },
+        {
+          "rank": 41,
+          "ra_of_date_deg": 1.988005824,
+          "dec_of_date_deg": -7.416743623,
+          "altitude_deg": -29.734345644,
+          "azimuth_deg": 284.74875552,
+          "angle_rad": 2.722314611,
+          "above_horizon": false
+        },
+        {
+          "rank": 42,
+          "ra_of_date_deg": 161.315483313,
+          "dec_of_date_deg": -61.327335947,
+          "altitude_deg": -13.61151138,
+          "azimuth_deg": 162.636690904,
+          "angle_rad": -1.819253155,
+          "above_horizon": false
+        },
+        {
+          "rank": 43,
+          "ra_of_date_deg": 166.669670716,
+          "dec_of_date_deg": 43.401383842,
+          "altitude_deg": 57.562697068,
+          "azimuth_deg": 66.343523014,
+          "angle_rad": 0.249687367,
+          "above_horizon": true
+        },
+        {
+          "rank": 44,
+          "ra_of_date_deg": 153.211223762,
+          "dec_of_date_deg": 49.330093905,
+          "altitude_deg": 66.171079448,
+          "azimuth_deg": 51.650840428,
+          "angle_rad": 0.267460636,
+          "above_horizon": true
+        },
+        {
+          "rank": 45,
+          "ra_of_date_deg": 155.230256562,
+          "dec_of_date_deg": 19.746303618,
+          "altitude_deg": 57.555949247,
+          "azimuth_deg": 114.982915547,
+          "angle_rad": -0.262300079,
+          "above_horizon": true
+        },
+        {
+          "rank": 46,
+          "ra_of_date_deg": 323.795158589,
+          "dec_of_date_deg": -48.905435682,
+          "altitude_deg": -71.964016315,
+          "azimuth_deg": 225.620078286,
+          "angle_rad": -2.917672952,
+          "above_horizon": false
+        },
+        {
+          "rank": 47,
+          "ra_of_date_deg": 55.1321946,
+          "dec_of_date_deg": -35.348420504,
+          "altitude_deg": -7.079293787,
+          "azimuth_deg": 230.109350338,
+          "angle_rad": -1.762074411,
+          "above_horizon": false
+        },
+        {
+          "rank": 48,
+          "ra_of_date_deg": 43.98642716,
+          "dec_of_date_deg": -46.920668274,
+          "altitude_deg": -20.789074771,
+          "azimuth_deg": 226.035839515,
+          "angle_rad": -2.071238288,
+          "above_horizon": false
+        },
+        {
+          "rank": 49,
+          "ra_of_date_deg": 64.097968926,
+          "dec_of_date_deg": -7.616424454,
+          "altitude_deg": 18.074555098,
+          "azimuth_deg": 244.57634723,
+          "angle_rad": -0.920800646,
+          "above_horizon": true
+        },
+        {
+          "rank": 50,
+          "ra_of_date_deg": 341.970742519,
+          "dec_of_date_deg": 44.459443878,
+          "altitude_deg": -0.941943388,
+          "azimuth_deg": 334.023560081,
+          "angle_rad": 1.589083461,
+          "above_horizon": false
+        },
+        {
+          "rank": 51,
+          "ra_of_date_deg": 264.702032398,
+          "dec_of_date_deg": -44.338527712,
+          "altitude_deg": -59.864640653,
+          "azimuth_deg": 115.226672787,
+          "angle_rad": -2.899051891,
+          "above_horizon": false
+        },
+        {
+          "rank": 52,
+          "ra_of_date_deg": 271.670340452,
+          "dec_of_date_deg": 2.497080241,
+          "altitude_deg": -39.767562437,
+          "azimuth_deg": 44.220959662,
+          "angle_rad": 2.43066235,
+          "above_horizon": false
+        },
+        {
+          "rank": 53,
+          "ra_of_date_deg": 297.992393033,
+          "dec_of_date_deg": 8.934186785,
+          "altitude_deg": -42.940553954,
+          "azimuth_deg": 8.28421832,
+          "angle_rad": 2.325483359,
+          "above_horizon": false
+        },
+        {
+          "rank": 54,
+          "ra_of_date_deg": 134.901928151,
+          "dec_of_date_deg": 19.66641504,
+          "altitude_deg": 69.608553584,
+          "azimuth_deg": 149.635714437,
+          "angle_rad": -0.310370967,
+          "above_horizon": true
+        },
+        {
+          "rank": 55,
+          "ra_of_date_deg": 90.334725858,
+          "dec_of_date_deg": 2.705975458,
+          "altitude_deg": 43.244737077,
+          "azimuth_deg": 229.691947278,
+          "angle_rad": -0.602489881,
+          "above_horizon": true
+        },
+        {
+          "rank": 56,
+          "ra_of_date_deg": 75.781038096,
+          "dec_of_date_deg": -6.916340668,
+          "altitude_deg": 26.60303255,
+          "azimuth_deg": 236.046565794,
+          "angle_rad": -0.839802493,
+          "above_horizon": true
+        },
+        {
+          "rank": 57,
+          "ra_of_date_deg": 145.177868111,
+          "dec_of_date_deg": -24.925807115,
+          "altitude_deg": 24.253664712,
+          "azimuth_deg": 159.061930892,
+          "angle_rad": -1.12132907,
+          "above_horizon": true
+        },
+        {
+          "rank": 58,
+          "ra_of_date_deg": 177.293563896,
+          "dec_of_date_deg": 78.559122756,
+          "altitude_deg": 43.976980387,
+          "azimuth_deg": 12.746237301,
+          "angle_rad": 0.790780959,
+          "above_horizon": true
+        },
+        {
+          "rank": 59,
+          "ra_of_date_deg": 206.740536004,
+          "dec_of_date_deg": 14.760473565,
+          "altitude_deg": 14.729881128,
+          "azimuth_deg": 82.556900514,
+          "angle_rad": 0.457819405,
+          "above_horizon": true
+        },
+        {
+          "rank": 60,
+          "ra_of_date_deg": 68.336813787,
+          "dec_of_date_deg": 59.013932968,
+          "altitude_deg": 48.934827335,
+          "azimuth_deg": 319.603616008,
+          "angle_rad": 0.585843962,
+          "above_horizon": true
+        },
+        {
+          "rank": 61,
+          "ra_of_date_deg": 104.096094951,
+          "dec_of_date_deg": 33.232837495,
+          "altitude_deg": 73.114269056,
+          "azimuth_deg": 260.445601589,
+          "angle_rad": -0.050342057,
+          "above_horizon": true
+        },
+        {
+          "rank": 62,
+          "ra_of_date_deg": 279.132051381,
+          "dec_of_date_deg": 33.014462494,
+          "altitude_deg": -15.485441207,
+          "azimuth_deg": 21.566858639,
+          "angle_rad": 1.860332436,
+          "above_horizon": false
+        },
+        {
+          "rank": 63,
+          "ra_of_date_deg": 83.172317425,
+          "dec_of_date_deg": -3.674913967,
+          "altitude_deg": 33.814627345,
+          "azimuth_deg": 231.925263895,
+          "angle_rad": -0.744129276,
+          "above_horizon": true
+        },
+        {
+          "rank": 64,
+          "ra_of_date_deg": 313.476968466,
+          "dec_of_date_deg": -16.881641084,
+          "altitude_deg": -67.545996984,
+          "azimuth_deg": 335.967116176,
+          "angle_rad": 2.780678007,
+          "above_horizon": false
+        },
+        {
+          "rank": 65,
+          "ra_of_date_deg": 64.137438932,
+          "dec_of_date_deg": -9.522345575,
+          "altitude_deg": 16.774981173,
+          "azimuth_deg": 243.114531696,
+          "angle_rad": -0.982841096,
+          "above_horizon": true
+        },
+        {
+          "rank": 66,
+          "ra_of_date_deg": 293.076981648,
+          "dec_of_date_deg": 69.702464908,
+          "altitude_deg": 17.782692568,
+          "azimuth_deg": 4.001998533,
+          "angle_rad": 1.2597191,
+          "above_horizon": true
+        },
+        {
+          "rank": 67,
+          "ra_of_date_deg": 92.900514713,
+          "dec_of_date_deg": -21.876093326,
+          "altitude_deg": 23.517792889,
+          "azimuth_deg": 211.64089163,
+          "angle_rad": -1.09825671,
+          "above_horizon": true
+        },
+        {
+          "rank": 68,
+          "ra_of_date_deg": 85.894111615,
+          "dec_of_date_deg": 12.488921084,
+          "altitude_deg": 47.620646829,
+          "azimuth_deg": 243.677207124,
+          "angle_rad": -0.384476148,
+          "above_horizon": true
+        },
+        {
+          "rank": 69,
+          "ra_of_date_deg": 267.150999485,
+          "dec_of_date_deg": -57.335653875,
+          "altitude_deg": -58.927513876,
+          "azimuth_deg": 141.03095394,
+          "angle_rad": -2.703460772,
+          "above_horizon": false
+        },
+        {
+          "rank": 70,
+          "ra_of_date_deg": 289.526547315,
+          "dec_of_date_deg": 5.2048169,
+          "altitude_deg": -44.926048155,
+          "azimuth_deg": 20.759043639,
+          "angle_rad": 2.388443386,
+          "above_horizon": false
+        },
+        {
+          "rank": 71,
+          "ra_of_date_deg": 224.723179464,
+          "dec_of_date_deg": -21.523717011,
+          "altitude_deg": -21.101328597,
+          "azimuth_deg": 101.447268247,
+          "angle_rad": -2.666569722,
+          "above_horizon": false
+        },
+        {
+          "rank": 72,
+          "ra_of_date_deg": 290.647258941,
+          "dec_of_date_deg": -45.529651738,
+          "altitude_deg": -77.32041133,
+          "azimuth_deg": 131.955048457,
+          "angle_rad": -2.992298414,
+          "above_horizon": false
+        },
+        {
+          "rank": 73,
+          "ra_of_date_deg": 233.450185303,
+          "dec_of_date_deg": -41.363524326,
+          "altitude_deg": -36.952502517,
+          "azimuth_deg": 117.594738928,
+          "angle_rad": -2.589659625,
+          "above_horizon": false
+        },
+        {
+          "rank": 74,
+          "ra_of_date_deg": 4.181110277,
+          "dec_of_date_deg": -16.00299034,
+          "altitude_deg": -33.236050755,
+          "azimuth_deg": 275.211416122,
+          "angle_rad": 3.003856428,
+          "above_horizon": false
+        },
+        {
+          "rank": 75,
+          "ra_of_date_deg": 12.648254765,
+          "dec_of_date_deg": 57.943712186,
+          "altitude_deg": 21.443793741,
+          "azimuth_deg": 327.951021131,
+          "angle_rad": 1.136852782,
+          "above_horizon": true
+        },
+        {
+          "rank": 76,
+          "ra_of_date_deg": 259.212197017,
+          "dec_of_date_deg": -26.636288317,
+          "altitude_deg": -50.806041976,
+          "azimuth_deg": 86.968523768,
+          "angle_rad": 3.098497044,
+          "above_horizon": false
+        },
+        {
+          "rank": 77,
+          "ra_of_date_deg": 357.620197849,
+          "dec_of_date_deg": 2.529846768,
+          "altitude_deg": -26.275157817,
+          "azimuth_deg": 296.415528542,
+          "angle_rad": 2.408156076,
+          "above_horizon": false
+        },
+        {
+          "rank": 78,
+          "ra_of_date_deg": 116.484272424,
+          "dec_of_date_deg": 3.489404646,
+          "altitude_deg": 55.008981517,
+          "azimuth_deg": 193.375644268,
+          "angle_rad": -0.59785104,
+          "above_horizon": true
+        },
+        {
+          "rank": 79,
+          "ra_of_date_deg": 303.197786434,
+          "dec_of_date_deg": -36.038002539,
+          "altitude_deg": -88.112530715,
+          "azimuth_deg": 23.321826443,
+          "angle_rad": 3.111339936,
+          "above_horizon": false
+        },
+        {
+          "rank": 80,
+          "ra_of_date_deg": 50.224447729,
+          "dec_of_date_deg": -42.978002388,
+          "altitude_deg": -14.903988226,
+          "azimuth_deg": 226.667346609,
+          "angle_rad": -1.940782977,
+          "above_horizon": false
+        },
+        {
+          "rank": 81,
+          "ra_of_date_deg": 266.923850481,
+          "dec_of_date_deg": 70.874864397,
+          "altitude_deg": 21.867963434,
+          "azimuth_deg": 12.323694531,
+          "angle_rad": 1.181002181,
+          "above_horizon": true
+        },
+        {
+          "rank": 82,
+          "ra_of_date_deg": 139.006362809,
+          "dec_of_date_deg": 52.580984345,
+          "altitude_deg": 71.930334002,
+          "azimuth_deg": 30.213486729,
+          "angle_rad": 0.274810039,
+          "above_horizon": true
+        },
+        {
+          "rank": 83,
+          "ra_of_date_deg": 302.771970825,
+          "dec_of_date_deg": -66.116845617,
+          "altitude_deg": -61.647339108,
+          "azimuth_deg": 178.849281908,
+          "angle_rad": -2.646829658,
+          "above_horizon": false
+        },
+        {
+          "rank": 84,
+          "ra_of_date_deg": 107.917954848,
+          "dec_of_date_deg": 38.481848244,
+          "altitude_deg": 77.250506413,
+          "azimuth_deg": 278.176474649,
+          "angle_rad": 0.032169249,
+          "above_horizon": true
+        },
+        {
+          "rank": 85,
+          "ra_of_date_deg": 144.758955347,
+          "dec_of_date_deg": 29.408945089,
+          "altitude_deg": 70.939483077,
+          "azimuth_deg": 109.917975325,
+          "angle_rad": -0.11716716,
+          "above_horizon": true
+        },
+        {
+          "rank": 86,
+          "ra_of_date_deg": 303.904760067,
+          "dec_of_date_deg": -45.08985309,
+          "altitude_deg": -82.683246357,
+          "azimuth_deg": 178.79704908,
+          "angle_rad": -3.013919052,
+          "above_horizon": false
+        },
+        {
+          "rank": 87,
+          "ra_of_date_deg": 218.898058114,
+          "dec_of_date_deg": -12.621051789,
+          "altitude_deg": -11.424157,
+          "azimuth_deg": 97.205060832,
+          "angle_rad": -2.586114925,
+          "above_horizon": false
+        },
+        {
+          "rank": 88,
+          "ra_of_date_deg": 353.277227412,
+          "dec_of_date_deg": 20.071234012,
+          "altitude_deg": -15.981344644,
+          "azimuth_deg": 312.344456198,
+          "angle_rad": 1.972816498,
+          "above_horizon": false
+        },
+        {
+          "rank": 89,
+          "ra_of_date_deg": 230.179108111,
+          "dec_of_date_deg": -7.809895935,
+          "altitude_deg": -17.448098376,
+          "azimuth_deg": 86.366720874,
+          "angle_rad": 2.942638698,
+          "above_horizon": false
+        },
+        {
+          "rank": 90,
+          "ra_of_date_deg": 135.444348151,
+          "dec_of_date_deg": 21.734591914,
+          "altitude_deg": 71.222795644,
+          "azimuth_deg": 145.488000473,
+          "angle_rad": -0.273147114,
+          "above_horizon": true
+        },
+        {
+          "rank": 91,
+          "ra_of_date_deg": 190.029038791,
+          "dec_of_date_deg": -38.523930176,
+          "altitude_deg": -7.417252692,
+          "azimuth_deg": 133.927244967,
+          "angle_rad": -1.756292517,
+          "above_horizon": false
+        },
+        {
+          "rank": 92,
+          "ra_of_date_deg": 258.212211485,
+          "dec_of_date_deg": 45.627213373,
+          "altitude_deg": 3.052638917,
+          "azimuth_deg": 30.198518488,
+          "angle_rad": 1.509171548,
+          "above_horizon": true
+        },
+        {
+          "rank": 93,
+          "ra_of_date_deg": 89.095883719,
+          "dec_of_date_deg": -4.184517823,
+          "altitude_deg": 36.930728929,
+          "azimuth_deg": 225.73266065,
+          "angle_rad": -0.748404465,
+          "above_horizon": true
+        },
+        {
+          "rank": 94,
+          "ra_of_date_deg": 248.028239247,
+          "dec_of_date_deg": 40.81620996,
+          "altitude_deg": 3.823972653,
+          "azimuth_deg": 39.014378776,
+          "angle_rad": 1.484982858,
+          "above_horizon": true
+        },
+        {
+          "rank": 95,
+          "ra_of_date_deg": 254.195119046,
+          "dec_of_date_deg": -8.379583878,
+          "altitude_deg": -36.347839489,
+          "azimuth_deg": 70.039825819,
+          "angle_rad": 2.707237839,
+          "above_horizon": false
+        },
+        {
+          "rank": 96,
+          "ra_of_date_deg": 246.496593243,
+          "dec_of_date_deg": 54.248864082,
+          "altitude_deg": 14.468543355,
+          "azimuth_deg": 30.637963908,
+          "angle_rad": 1.279434903,
+          "above_horizon": true
+        },
+        {
+          "rank": 97,
+          "ra_of_date_deg": 145.805923167,
+          "dec_of_date_deg": -68.989362964,
+          "altitude_deg": -17.968224039,
+          "azimuth_deg": 171.994394372,
+          "angle_rad": -1.887286203,
+          "above_horizon": false
+        },
+        {
+          "rank": 98,
+          "ra_of_date_deg": 185.051788881,
+          "dec_of_date_deg": 10.99175623,
+          "altitude_deg": 29.590570347,
+          "azimuth_deg": 99.3623716,
+          "angle_rad": -0.279002678,
+          "above_horizon": true
+        },
+        {
+          "rank": 99,
+          "ra_of_date_deg": 348.616309278,
+          "dec_of_date_deg": 57.30300381,
+          "altitude_deg": 12.176223468,
+          "azimuth_deg": 337.213089389,
+          "angle_rad": 1.340894577,
+          "above_horizon": true
+        },
+        {
+          "rank": 100,
+          "ra_of_date_deg": 224.519132084,
+          "dec_of_date_deg": -28.266653551,
+          "altitude_deg": -24.565569677,
+          "azimuth_deg": 107.729291439,
+          "angle_rad": -2.553922295,
+          "above_horizon": false
+        }
+      ]
+    },
+    {
+      "time": "19:30",
+      "label": "7:30 PM PDT",
+      "utc": "2024-04-28T02:30:00+00:00",
+      "julian_date": 2460428.6041666665,
+      "gmst_hours": 16.937445254982777,
+      "lmst_hours": 8.776151921649443,
+      "above_horizon_count": 48,
+      "systems": [
+        {
+          "rank": 1,
+          "ra_of_date_deg": 217.845536786,
+          "dec_of_date_deg": -62.781510871,
+          "altitude_deg": -31.385386922,
+          "azimuth_deg": 147.683069989,
+          "angle_rad": -2.19604785,
+          "above_horizon": false
+        },
+        {
+          "rank": 2,
+          "ra_of_date_deg": 269.747058934,
+          "dec_of_date_deg": 4.762154079,
+          "altitude_deg": -32.37644803,
+          "azimuth_deg": 51.994739887,
+          "angle_rad": 2.370843276,
+          "above_horizon": false
+        },
+        {
+          "rank": 3,
+          "ra_of_date_deg": 164.411722677,
+          "dec_of_date_deg": 6.866018061,
+          "altitude_deg": 47.146555446,
+          "azimuth_deg": 127.803620663,
+          "angle_rad": -0.517062097,
+          "above_horizon": true
+        },
+        {
+          "rank": 4,
+          "ra_of_date_deg": 166.164690307,
+          "dec_of_date_deg": 35.8064097,
+          "altitude_deg": 62.440029569,
+          "azimuth_deg": 83.405848181,
+          "angle_rad": 0.05986096,
+          "above_horizon": true
+        },
+        {
+          "rank": 5,
+          "ra_of_date_deg": 101.554955315,
+          "dec_of_date_deg": -16.751177204,
+          "altitude_deg": 28.577813669,
+          "azimuth_deg": 213.137129837,
+          "angle_rad": -0.994061493,
+          "above_horizon": true
+        },
+        {
+          "rank": 6,
+          "ra_of_date_deg": 25.072228914,
+          "dec_of_date_deg": -17.823687727,
+          "altitude_deg": -23.709365097,
+          "azimuth_deg": 265.261860223,
+          "angle_rad": -2.955675882,
+          "above_horizon": false
+        },
+        {
+          "rank": 7,
+          "ra_of_date_deg": 282.830521589,
+          "dec_of_date_deg": -23.807768593,
+          "altitude_deg": -61.752634239,
+          "azimuth_deg": 68.69109658,
+          "angle_rad": 2.948779925,
+          "above_horizon": false
+        },
+        {
+          "rank": 8,
+          "ra_of_date_deg": 355.780312337,
+          "dec_of_date_deg": 44.299102799,
+          "altitude_deg": 1.25063333,
+          "azimuth_deg": 330.097394259,
+          "angle_rad": 1.545617903,
+          "above_horizon": true
+        },
+        {
+          "rank": 9,
+          "ra_of_date_deg": 53.519429164,
+          "dec_of_date_deg": -9.377422,
+          "altitude_deg": 3.479834505,
+          "azimuth_deg": 255.306642656,
+          "angle_rad": -1.335496036,
+          "above_horizon": true
+        },
+        {
+          "rank": 10,
+          "ra_of_date_deg": 346.857175372,
+          "dec_of_date_deg": -35.712303723,
+          "altitude_deg": -61.872558973,
+          "azimuth_deg": 263.296575842,
+          "angle_rad": -3.079273527,
+          "above_horizon": false
+        },
+        {
+          "rank": 11,
+          "ra_of_date_deg": 177.250820299,
+          "dec_of_date_deg": 0.660976088,
+          "altitude_deg": 34.054123262,
+          "azimuth_deg": 120.409686224,
+          "angle_rad": -0.642806404,
+          "above_horizon": true
+        },
+        {
+          "rank": 12,
+          "ra_of_date_deg": 339.980082877,
+          "dec_of_date_deg": -15.159746227,
+          "altitude_deg": -56.272104494,
+          "azimuth_deg": 304.39872172,
+          "angle_rad": 2.78091965,
+          "above_horizon": false
+        },
+        {
+          "rank": 13,
+          "ra_of_date_deg": 316.997767818,
+          "dec_of_date_deg": 38.870289003,
+          "altitude_deg": -13.196667918,
+          "azimuth_deg": 355.719539747,
+          "angle_rad": 1.801743253,
+          "above_horizon": false
+        },
+        {
+          "rank": 14,
+          "ra_of_date_deg": 115.143345626,
+          "dec_of_date_deg": 5.160820399,
+          "altitude_deg": 54.086772318,
+          "azimuth_deg": 208.829998799,
+          "angle_rad": -0.565377282,
+          "above_horizon": true
+        },
+        {
+          "rank": 15,
+          "ra_of_date_deg": 280.761206506,
+          "dec_of_date_deg": 59.667631347,
+          "altitude_deg": 10.726499873,
+          "azimuth_deg": 15.296413646,
+          "angle_rad": 1.376875964,
+          "above_horizon": true
+        },
+        {
+          "rank": 16,
+          "ra_of_date_deg": 4.945146018,
+          "dec_of_date_deg": 44.160764657,
+          "altitude_deg": 5.042836266,
+          "azimuth_deg": 324.729265607,
+          "angle_rad": 1.463131782,
+          "above_horizon": true
+        },
+        {
+          "rank": 17,
+          "ra_of_date_deg": 331.300711502,
+          "dec_of_date_deg": -56.684733144,
+          "altitude_deg": -67.032456453,
+          "azimuth_deg": 208.263163885,
+          "angle_rad": -2.784329842,
+          "above_horizon": false
+        },
+        {
+          "rank": 18,
+          "ra_of_date_deg": 127.813267655,
+          "dec_of_date_deg": 26.690204959,
+          "altitude_deg": 78.454954141,
+          "azimuth_deg": 197.344257999,
+          "angle_rad": -0.192567022,
+          "above_horizon": true
+        },
+        {
+          "rank": 19,
+          "ra_of_date_deg": 26.299663832,
+          "dec_of_date_deg": -15.810181906,
+          "altitude_deg": -21.599695466,
+          "azimuth_deg": 266.336750919,
+          "angle_rad": -2.98159622,
+          "above_horizon": false
+        },
+        {
+          "rank": 20,
+          "ra_of_date_deg": 54.209618637,
+          "dec_of_date_deg": -44.435709983,
+          "altitude_deg": -17.821642318,
+          "azimuth_deg": 227.059155922,
+          "angle_rad": -2.011715989,
+          "above_horizon": false
+        },
+        {
+          "rank": 21,
+          "ra_of_date_deg": 18.434762259,
+          "dec_of_date_deg": -16.865953805,
+          "altitude_deg": -28.411640311,
+          "azimuth_deg": 270.109169591,
+          "angle_rad": 3.138070475,
+          "above_horizon": false
+        },
+        {
+          "rank": 22,
+          "ra_of_date_deg": 112.178977099,
+          "dec_of_date_deg": 5.150113909,
+          "altitude_deg": 52.866673103,
+          "azimuth_deg": 213.348645832,
+          "angle_rad": -0.56399406,
+          "above_horizon": true
+        },
+        {
+          "rank": 23,
+          "ra_of_date_deg": 281.894904304,
+          "dec_of_date_deg": -63.931921544,
+          "altitude_deg": -58.409851294,
+          "azimuth_deg": 155.403008759,
+          "angle_rad": -2.631741166,
+          "above_horizon": false
+        },
+        {
+          "rank": 24,
+          "ra_of_date_deg": 43.617719455,
+          "dec_of_date_deg": 16.953976237,
+          "altitude_deg": 11.811204061,
+          "azimuth_deg": 282.406198674,
+          "angle_rad": 0.798903496,
+          "above_horizon": true
+        },
+        {
+          "rank": 25,
+          "ra_of_date_deg": 78.160329374,
+          "dec_of_date_deg": -45.02906428,
+          "altitude_deg": -5.793197349,
+          "azimuth_deg": 214.813536571,
+          "angle_rad": -1.693747394,
+          "above_horizon": false
+        },
+        {
+          "rank": 26,
+          "ra_of_date_deg": 319.667912237,
+          "dec_of_date_deg": -38.772322085,
+          "altitude_deg": -83.6231017,
+          "azimuth_deg": 258.530790119,
+          "angle_rad": -3.119373863,
+          "above_horizon": false
+        },
+        {
+          "rank": 27,
+          "ra_of_date_deg": 162.327927738,
+          "dec_of_date_deg": -40.070670487,
+          "altitude_deg": 7.230028801,
+          "azimuth_deg": 156.817653461,
+          "angle_rad": -1.433657716,
+          "above_horizon": true
+        },
+        {
+          "rank": 28,
+          "ra_of_date_deg": 337.21503126,
+          "dec_of_date_deg": 57.817386728,
+          "altitude_deg": 7.972076022,
+          "azimuth_deg": 346.576174214,
+          "angle_rad": 1.42780157,
+          "above_horizon": true
+        },
+        {
+          "rank": 29,
+          "ra_of_date_deg": 97.657212177,
+          "dec_of_date_deg": -2.835753723,
+          "altitude_deg": 38.630687736,
+          "azimuth_deg": 225.616367515,
+          "angle_rad": -0.718963398,
+          "above_horizon": true
+        },
+        {
+          "rank": 30,
+          "ra_of_date_deg": 247.914647953,
+          "dec_of_date_deg": -12.721791224,
+          "altitude_deg": -28.436173119,
+          "azimuth_deg": 84.097929993,
+          "angle_rad": 2.953936259,
+          "above_horizon": false
+        },
+        {
+          "rank": 31,
+          "ra_of_date_deg": 12.614054134,
+          "dec_of_date_deg": 5.502521483,
+          "altitude_deg": -18.84686029,
+          "azimuth_deg": 293.123752042,
+          "angle_rad": 2.28631718,
+          "above_horizon": false
+        },
+        {
+          "rank": 32,
+          "ra_of_date_deg": 1.70842442,
+          "dec_of_date_deg": -37.237905188,
+          "altitude_deg": -50.769942621,
+          "azimuth_deg": 254.851994563,
+          "angle_rad": -2.931393812,
+          "above_horizon": false
+        },
+        {
+          "rank": 33,
+          "ra_of_date_deg": 188.617884871,
+          "dec_of_date_deg": 8.888477393,
+          "altitude_deg": 31.349173015,
+          "azimuth_deg": 104.07607656,
+          "angle_rad": -0.379849266,
+          "above_horizon": true
+        },
+        {
+          "rank": 34,
+          "ra_of_date_deg": 30.390254754,
+          "dec_of_date_deg": 13.157230266,
+          "altitude_deg": -0.615887142,
+          "azimuth_deg": 287.23699285,
+          "angle_rad": 1.607057086,
+          "above_horizon": false
+        },
+        {
+          "rank": 35,
+          "ra_of_date_deg": 264.074827184,
+          "dec_of_date_deg": 68.316647054,
+          "altitude_deg": 21.849396166,
+          "azimuth_deg": 17.085953266,
+          "angle_rad": 1.173605485,
+          "above_horizon": true
+        },
+        {
+          "rank": 36,
+          "ra_of_date_deg": 162.359944515,
+          "dec_of_date_deg": -11.47648657,
+          "altitude_deg": 32.960328509,
+          "azimuth_deg": 143.371571393,
+          "angle_rad": -0.891206723,
+          "above_horizon": true
+        },
+        {
+          "rank": 37,
+          "ra_of_date_deg": 298.675005625,
+          "dec_of_date_deg": 44.476099497,
+          "altitude_deg": -6.918115422,
+          "azimuth_deg": 9.281742424,
+          "angle_rad": 1.693126242,
+          "above_horizon": false
+        },
+        {
+          "rank": 38,
+          "ra_of_date_deg": 262.62704219,
+          "dec_of_date_deg": -46.919129951,
+          "altitude_deg": -53.273122779,
+          "azimuth_deg": 120.433271071,
+          "angle_rad": -2.780256603,
+          "above_horizon": false
+        },
+        {
+          "rank": 39,
+          "ra_of_date_deg": 176.765700565,
+          "dec_of_date_deg": -64.978892287,
+          "altitude_deg": -18.613901895,
+          "azimuth_deg": 161.563161859,
+          "angle_rad": -1.911945157,
+          "above_horizon": false
+        },
+        {
+          "rank": 40,
+          "ra_of_date_deg": 343.647664363,
+          "dec_of_date_deg": -14.138350371,
+          "altitude_deg": -53.091998596,
+          "azimuth_deg": 301.150031013,
+          "angle_rad": 2.771040595,
+          "above_horizon": false
+        },
+        {
+          "rank": 41,
+          "ra_of_date_deg": 1.98800654,
+          "dec_of_date_deg": -7.416743335,
+          "altitude_deg": -35.398793795,
+          "azimuth_deg": 290.510295383,
+          "angle_rad": 2.683521721,
+          "above_horizon": false
+        },
+        {
+          "rank": 42,
+          "ra_of_date_deg": 161.315483847,
+          "dec_of_date_deg": -61.327336222,
+          "altitude_deg": -12.001080907,
+          "azimuth_deg": 165.946010594,
+          "angle_rad": -1.78652198,
+          "above_horizon": false
+        },
+        {
+          "rank": 43,
+          "ra_of_date_deg": 166.66967142,
+          "dec_of_date_deg": 43.401383548,
+          "altitude_deg": 63.020101325,
+          "azimuth_deg": 66.809529326,
+          "angle_rad": 0.197848927,
+          "above_horizon": true
+        },
+        {
+          "rank": 44,
+          "ra_of_date_deg": 153.211224626,
+          "dec_of_date_deg": 49.330093613,
+          "altitude_deg": 70.675828854,
+          "azimuth_deg": 46.385145232,
+          "angle_rad": 0.237334881,
+          "above_horizon": true
+        },
+        {
+          "rank": 45,
+          "ra_of_date_deg": 155.230257332,
+          "dec_of_date_deg": 19.746303329,
+          "altitude_deg": 62.715731355,
+          "azimuth_deg": 124.754572759,
+          "angle_rad": -0.285973463,
+          "above_horizon": true
+        },
+        {
+          "rank": 46,
+          "ra_of_date_deg": 323.795159534,
+          "dec_of_date_deg": -48.905435439,
+          "altitude_deg": -75.823646643,
+          "azimuth_deg": 214.403306846,
+          "angle_rad": -2.936118732,
+          "above_horizon": false
+        },
+        {
+          "rank": 47,
+          "ra_of_date_deg": 55.132195152,
+          "dec_of_date_deg": -35.348420318,
+          "altitude_deg": -11.771056743,
+          "azimuth_deg": 234.113884508,
+          "angle_rad": -1.912359702,
+          "above_horizon": false
+        },
+        {
+          "rank": 48,
+          "ra_of_date_deg": 43.986427679,
+          "dec_of_date_deg": -46.920668055,
+          "altitude_deg": -25.172077178,
+          "azimuth_deg": 228.942194461,
+          "angle_rad": -2.191863869,
+          "above_horizon": false
+        },
+        {
+          "rank": 49,
+          "ra_of_date_deg": 64.097969583,
+          "dec_of_date_deg": -7.61642437,
+          "altitude_deg": 12.595368447,
+          "azimuth_deg": 249.819413335,
+          "angle_rad": -0.996043887,
+          "above_horizon": true
+        },
+        {
+          "rank": 50,
+          "ra_of_date_deg": 341.970743138,
+          "dec_of_date_deg": 44.459444173,
+          "altitude_deg": -3.320038787,
+          "azimuth_deg": 338.837345688,
+          "angle_rad": 1.632922025,
+          "above_horizon": false
+        },
+        {
+          "rank": 51,
+          "ra_of_date_deg": 264.702033423,
+          "dec_of_date_deg": -44.338527756,
+          "altitude_deg": -54.498565491,
+          "azimuth_deg": 115.859822918,
+          "angle_rad": -2.839952602,
+          "above_horizon": false
+        },
+        {
+          "rank": 52,
+          "ra_of_date_deg": 271.670341172,
+          "dec_of_date_deg": 2.497080235,
+          "altitude_deg": -35.344036276,
+          "azimuth_deg": 51.889160529,
+          "angle_rad": 2.425452295,
+          "above_horizon": false
+        },
+        {
+          "rank": 53,
+          "ra_of_date_deg": 297.992393728,
+          "dec_of_date_deg": 8.93418694,
+          "altitude_deg": -41.578762441,
+          "azimuth_deg": 18.158466388,
+          "angle_rad": 2.321909421,
+          "above_horizon": false
+        },
+        {
+          "rank": 54,
+          "ra_of_date_deg": 134.901928948,
+          "dec_of_date_deg": 19.666414815,
+          "altitude_deg": 71.670828344,
+          "azimuth_deg": 170.196790439,
+          "angle_rad": -0.315539223,
+          "above_horizon": true
+        },
+        {
+          "rank": 55,
+          "ra_of_date_deg": 90.334726609,
+          "dec_of_date_deg": 2.705975456,
+          "altitude_deg": 38.462723118,
+          "azimuth_deg": 237.361104851,
+          "angle_rad": -0.596460194,
+          "above_horizon": true
+        },
+        {
+          "rank": 56,
+          "ra_of_date_deg": 75.781038781,
+          "dec_of_date_deg": -6.916340598,
+          "altitude_deg": 21.505612671,
+          "azimuth_deg": 242.023572061,
+          "angle_rad": -0.872170632,
+          "above_horizon": true
+        },
+        {
+          "rank": 57,
+          "ra_of_date_deg": 145.177868767,
+          "dec_of_date_deg": -24.925807392,
+          "altitude_deg": 26.022833412,
+          "azimuth_deg": 166.337975139,
+          "angle_rad": -1.105196897,
+          "above_horizon": true
+        },
+        {
+          "rank": 58,
+          "ra_of_date_deg": 177.293564761,
+          "dec_of_date_deg": 78.559122446,
+          "altitude_deg": 45.233787363,
+          "azimuth_deg": 11.620131014,
+          "angle_rad": 0.77096556,
+          "above_horizon": true
+        },
+        {
+          "rank": 59,
+          "ra_of_date_deg": 206.740536726,
+          "dec_of_date_deg": 14.760473258,
+          "altitude_deg": 20.648050336,
+          "azimuth_deg": 86.995096242,
+          "angle_rad": 0.138223534,
+          "above_horizon": true
+        },
+        {
+          "rank": 60,
+          "ra_of_date_deg": 68.336815049,
+          "dec_of_date_deg": 59.013933052,
+          "altitude_deg": 45.068533335,
+          "azimuth_deg": 319.363663012,
+          "angle_rad": 0.647994817,
+          "above_horizon": true
+        },
+        {
+          "rank": 61,
+          "ra_of_date_deg": 104.09609587,
+          "dec_of_date_deg": 33.232837411,
+          "altitude_deg": 67.206989581,
+          "azimuth_deg": 266.876779765,
+          "angle_rad": -0.022890929,
+          "above_horizon": true
+        },
+        {
+          "rank": 62,
+          "ra_of_date_deg": 279.132051907,
+          "dec_of_date_deg": 33.014462532,
+          "altitude_deg": -13.01339519,
+          "azimuth_deg": 27.551722578,
+          "angle_rad": 1.825798293,
+          "above_horizon": false
+        },
+        {
+          "rank": 63,
+          "ra_of_date_deg": 83.172318147,
+          "dec_of_date_deg": -3.674913962,
+          "altitude_deg": 28.928697348,
+          "azimuth_deg": 238.602785557,
+          "angle_rad": -0.755867184,
+          "above_horizon": true
+        },
+        {
+          "rank": 64,
+          "ra_of_date_deg": 313.476969262,
+          "dec_of_date_deg": -16.881640865,
+          "altitude_deg": -69.044534815,
+          "azimuth_deg": 355.085922606,
+          "angle_rad": 2.777079011,
+          "above_horizon": false
+        },
+        {
+          "rank": 65,
+          "ra_of_date_deg": 64.13743965,
+          "dec_of_date_deg": -9.522345428,
+          "altitude_deg": 11.356670318,
+          "azimuth_deg": 248.338109249,
+          "angle_rad": -1.07248248,
+          "above_horizon": true
+        },
+        {
+          "rank": 66,
+          "ra_of_date_deg": 293.076981617,
+          "dec_of_date_deg": 69.702465005,
+          "altitude_deg": 18.33652782,
+          "azimuth_deg": 6.681739694,
+          "angle_rad": 1.248722737,
+          "above_horizon": true
+        },
+        {
+          "rank": 67,
+          "ra_of_date_deg": 92.900515315,
+          "dec_of_date_deg": -21.876093353,
+          "altitude_deg": 20.113183289,
+          "azimuth_deg": 218.204111503,
+          "angle_rad": -1.134695498,
+          "above_horizon": true
+        },
+        {
+          "rank": 68,
+          "ra_of_date_deg": 85.894112449,
+          "dec_of_date_deg": 12.488921082,
+          "altitude_deg": 42.143021337,
+          "azimuth_deg": 250.590110521,
+          "angle_rad": -0.351946104,
+          "above_horizon": true
+        },
+        {
+          "rank": 69,
+          "ra_of_date_deg": 267.151000678,
+          "dec_of_date_deg": -57.335653912,
+          "altitude_deg": -55.085177892,
+          "azimuth_deg": 138.636478205,
+          "angle_rad": -2.659034226,
+          "above_horizon": false
+        },
+        {
+          "rank": 70,
+          "ra_of_date_deg": 289.526548009,
+          "dec_of_date_deg": 5.204816985,
+          "altitude_deg": -42.351705681,
+          "azimuth_deg": 30.485926099,
+          "angle_rad": 2.384285102,
+          "above_horizon": false
+        },
+        {
+          "rank": 71,
+          "ra_of_date_deg": 224.7231803,
+          "dec_of_date_deg": -21.523717264,
+          "altitude_deg": -15.322975899,
+          "azimuth_deg": 105.600529868,
+          "angle_rad": -2.365534999,
+          "above_horizon": false
+        },
+        {
+          "rank": 72,
+          "ra_of_date_deg": 290.647259989,
+          "dec_of_date_deg": -45.529651672,
+          "altitude_deg": -72.571965715,
+          "azimuth_deg": 123.068083858,
+          "angle_rad": -2.971953899,
+          "above_horizon": false
+        },
+        {
+          "rank": 73,
+          "ra_of_date_deg": 233.450186234,
+          "dec_of_date_deg": -41.363524531,
+          "altitude_deg": -31.748801064,
+          "azimuth_deg": 120.23982353,
+          "angle_rad": -2.458445542,
+          "above_horizon": false
+        },
+        {
+          "rank": 74,
+          "ra_of_date_deg": 4.181111013,
+          "dec_of_date_deg": -16.002990033,
+          "altitude_deg": -39.123868908,
+          "azimuth_deg": 280.413669928,
+          "angle_rad": 2.922917925,
+          "above_horizon": false
+        },
+        {
+          "rank": 75,
+          "ra_of_date_deg": 12.64825564,
+          "dec_of_date_deg": 57.943712487,
+          "altitude_deg": 18.409923674,
+          "azimuth_deg": 330.707159173,
+          "angle_rad": 1.206208774,
+          "above_horizon": true
+        },
+        {
+          "rank": 76,
+          "ra_of_date_deg": 259.212197896,
+          "dec_of_date_deg": -26.636288394,
+          "altitude_deg": -44.863663673,
+          "azimuth_deg": 91.658154589,
+          "angle_rad": -3.112526587,
+          "above_horizon": false
+        },
+        {
+          "rank": 77,
+          "ra_of_date_deg": 357.620198595,
+          "dec_of_date_deg": 2.529847069,
+          "altitude_deg": -31.447672975,
+          "azimuth_deg": 302.642264524,
+          "angle_rad": 2.41880335,
+          "above_horizon": false
+        },
+        {
+          "rank": 78,
+          "ra_of_date_deg": 116.484273167,
+          "dec_of_date_deg": 3.489404497,
+          "altitude_deg": 53.014883641,
+          "azimuth_deg": 205.711041724,
+          "angle_rad": -0.596205262,
+          "above_horizon": true
+        },
+        {
+          "rank": 79,
+          "ra_of_date_deg": 303.197787367,
+          "dec_of_date_deg": -36.03800239,
+          "altitude_deg": -83.030640478,
+          "azimuth_deg": 78.138931347,
+          "angle_rad": 3.116472458,
+          "above_horizon": false
+        },
+        {
+          "rank": 80,
+          "ra_of_date_deg": 50.224448298,
+          "dec_of_date_deg": -42.978002174,
+          "altitude_deg": -19.347529361,
+          "azimuth_deg": 230.060528368,
+          "angle_rad": -2.071290923,
+          "above_horizon": false
+        },
+        {
+          "rank": 81,
+          "ra_of_date_deg": 266.923850237,
+          "dec_of_date_deg": 70.874864397,
+          "altitude_deg": 23.249432391,
+          "azimuth_deg": 14.53104016,
+          "angle_rad": 1.153094295,
+          "above_horizon": true
+        },
+        {
+          "rank": 82,
+          "ra_of_date_deg": 139.006363773,
+          "dec_of_date_deg": 52.580984096,
+          "altitude_deg": 74.330288856,
+          "azimuth_deg": 16.759790841,
+          "angle_rad": 0.262407644,
+          "above_horizon": true
+        },
+        {
+          "rank": 83,
+          "ra_of_date_deg": 302.771972207,
+          "dec_of_date_deg": -66.116845463,
+          "altitude_deg": -61.19951064,
+          "azimuth_deg": 172.554184776,
+          "angle_rad": -2.642496039,
+          "above_horizon": false
+        },
+        {
+          "rank": 84,
+          "ra_of_date_deg": 107.91795581,
+          "dec_of_date_deg": 38.481848131,
+          "altitude_deg": 71.375991749,
+          "azimuth_deg": 279.527693526,
+          "angle_rad": 0.055724556,
+          "above_horizon": true
+        },
+        {
+          "rank": 85,
+          "ra_of_date_deg": 144.758956199,
+          "dec_of_date_deg": 29.408944809,
+          "altitude_deg": 76.262574116,
+          "azimuth_deg": 123.645635358,
+          "angle_rad": -0.134628169,
+          "above_horizon": true
+        },
+        {
+          "rank": 86,
+          "ra_of_date_deg": 303.90476108,
+          "dec_of_date_deg": -45.089852916,
+          "altitude_deg": -80.673357964,
+          "azimuth_deg": 144.090016749,
+          "angle_rad": -3.009349568,
+          "above_horizon": false
+        },
+        {
+          "rank": 87,
+          "ra_of_date_deg": 218.898058883,
+          "dec_of_date_deg": -12.621052027,
+          "altitude_deg": -5.561647049,
+          "azimuth_deg": 101.670337718,
+          "angle_rad": -2.019442824,
+          "above_horizon": false
+        },
+        {
+          "rank": 88,
+          "ra_of_date_deg": 353.277228138,
+          "dec_of_date_deg": 20.071234327,
+          "altitude_deg": -20.160715574,
+          "azimuth_deg": 318.335902061,
+          "angle_rad": 2.02759133,
+          "above_horizon": false
+        },
+        {
+          "rank": 89,
+          "ra_of_date_deg": 230.179108856,
+          "dec_of_date_deg": -7.80989614,
+          "altitude_deg": -11.506846246,
+          "azimuth_deg": 91.012758825,
+          "angle_rad": -3.054987263,
+          "above_horizon": false
+        },
+        {
+          "rank": 90,
+          "ra_of_date_deg": 135.444348962,
+          "dec_of_date_deg": 21.734591678,
+          "altitude_deg": 73.627942183,
+          "azimuth_deg": 167.377690711,
+          "angle_rad": -0.279197673,
+          "above_horizon": true
+        },
+        {
+          "rank": 91,
+          "ra_of_date_deg": 190.029039553,
+          "dec_of_date_deg": -38.523930509,
+          "altitude_deg": -3.289490539,
+          "azimuth_deg": 138.137000791,
+          "angle_rad": -1.647818774,
+          "above_horizon": false
+        },
+        {
+          "rank": 92,
+          "ra_of_date_deg": 258.212211905,
+          "dec_of_date_deg": 45.627213283,
+          "altitude_deg": 6.230235273,
+          "azimuth_deg": 34.401255368,
+          "angle_rad": 1.439250866,
+          "above_horizon": true
+        },
+        {
+          "rank": 93,
+          "ra_of_date_deg": 89.095884435,
+          "dec_of_date_deg": -4.184517855,
+          "altitude_deg": 32.417086952,
+          "azimuth_deg": 233.022766315,
+          "angle_rad": -0.758280584,
+          "above_horizon": true
+        },
+        {
+          "rank": 94,
+          "ra_of_date_deg": 248.02823972,
+          "dec_of_date_deg": 40.816209846,
+          "altitude_deg": 7.732100202,
+          "azimuth_deg": 43.17169006,
+          "angle_rad": 1.386732453,
+          "above_horizon": true
+        },
+        {
+          "rank": 95,
+          "ra_of_date_deg": 254.195119809,
+          "dec_of_date_deg": -8.379583978,
+          "altitude_deg": -30.666306018,
+          "azimuth_deg": 75.807164692,
+          "angle_rad": 2.749507679,
+          "above_horizon": false
+        },
+        {
+          "rank": 96,
+          "ra_of_date_deg": 246.496593581,
+          "dec_of_date_deg": 54.248863953,
+          "altitude_deg": 17.639308707,
+          "azimuth_deg": 33.800757779,
+          "angle_rad": 1.205335143,
+          "above_horizon": true
+        },
+        {
+          "rank": 97,
+          "ra_of_date_deg": 145.805923431,
+          "dec_of_date_deg": -68.989363209,
+          "altitude_deg": -17.280490161,
+          "azimuth_deg": 174.728256971,
+          "angle_rad": -1.873602187,
+          "above_horizon": false
+        },
+        {
+          "rank": 98,
+          "ra_of_date_deg": 185.051789586,
+          "dec_of_date_deg": 10.991755917,
+          "altitude_deg": 35.402495892,
+          "azimuth_deg": 104.765173836,
+          "angle_rad": -0.344304155,
+          "above_horizon": true
+        },
+        {
+          "rank": 99,
+          "ra_of_date_deg": 348.616309972,
+          "dec_of_date_deg": 57.303004126,
+          "altitude_deg": 10.042178533,
+          "azimuth_deg": 340.733793017,
+          "angle_rad": 1.385359425,
+          "above_horizon": true
+        },
+        {
+          "rank": 100,
+          "ra_of_date_deg": 224.519132926,
+          "dec_of_date_deg": -28.266653791,
+          "altitude_deg": -18.9676489,
+          "azimuth_deg": 111.542091964,
+          "angle_rad": -2.323165111,
+          "above_horizon": false
+        }
+      ]
+    },
     {
       "time": "20:00",
       "label": "8:00 PM PDT",
