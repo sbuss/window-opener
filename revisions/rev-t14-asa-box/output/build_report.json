@@ -1,6 +1,6 @@
 {
   "revision": "T14",
-  "native_sha256": "b8bfeaa2703b403536c330f87bba9baf8047843cd1109ed08def83990aaaad2f",
+  "native_sha256": "e49edcb1e9b474b1d195c9e573866db4f8675796ca287808b7c11c6691f2ed28",
   "source_hashes": {
     "revisions/rev-t13-rotating-limits/cad/transom_endpoint_t13.FCStd": "00073851095ab013b90864263f705b182e2fffeac46add353b82b7416d102233",
     "revisions/rev-t13-rotating-limits/output/model_data.json": "fad052c42f4f5e0e8814216d06a50e5d36d88118daab59e6f49e91753063d910",
@@ -274,6 +274,7 @@
     "load_screen.json",
     "viewer_verification.json",
     "viewer_motion_verification.json",
-    "camera_verification.json"
+    "camera_verification.json",
+    "fastener_audit.json"
   ]
 }

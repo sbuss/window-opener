@@ -20,10 +20,12 @@ screws or its two tapped-cover joints on this variant.
 4. Assemble the existing axle,spacers,coupler and tire. Their axes and shaft
    insertions are unchanged. Align loose mounts so the shaft turns without
    side force,then snug the screws. Retain the existing cold endplay target.
-5. Attach the stock GN237 hinge:two M4x30 countersunk screws per leaf,with
+5. Attach the stock GN237 hinge:two M4x25 countersunk screws per leaf,with
    12OD washers and M4 locknuts inside the ASA parts. The moving leaf bolts
    through the tray's rear pad;the other through the printed rear hanger.
    These are ordinary stock hinge components,not printed bearings/pins.
+   Countersunk length includes the head. The25mm screws leave4mm nominal
+   beyond each locknut;the earlier30mm selection left9mm unnecessarily.
 6. Fit the rear hanger's concave27.4mm seat around the measured27mm tube,
    using the existing U-bolt. Place18OD×1.6mm M6 washers under the ASA saddle,
    then the original U-bolt nuts. Snug gradually and check witness marks for

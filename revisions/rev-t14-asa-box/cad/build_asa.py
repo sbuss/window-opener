@@ -81,18 +81,19 @@ for x in(-16,16):
 # Rear conduit: the original fitting needs its original local wall thickness.
 gx,gy=P['gland_center_xy_mm'];tray=tray.cut(cyl(8.25,16,(gx,gy,BACK-1),(0,0,1)))
 tray=tray.cut(cyl(15,10,(gx,gy,BACK+P['base_thickness_mm']),(0,0,1)))
-# Hinge bores and 30mm screws; use wide washers and steel nuts inside the box.
+# Hinge bores and 25mm overall-length flat-head screws. The former30mm
+# selection left9mm beyond the nuts;25mm retains4mm without changing the joint.
 for fixed in(False,True):
  yy=H.y+(9 if fixed else -9);group='adapter'if fixed else'follower'
  for x in(-9,9):
   old='T_hinge_screw_'+str(fixed)+'_'+str(x)
   s=removed[old]['shape'].copy()
   # Stock DIN7991 shape is recreated to retain the purchased hinge countersink.
-  back=H.z-4.3;bolt=cyl(2,30,(x,yy,back),(0,0,1)).fuse(Part.makeCone(4,2,2,V(x,yy,back),V(0,0,1)))
+  back=H.z-4.3;bolt=cyl(2,25,(x,yy,back),(0,0,1)).fuse(Part.makeCone(4,2,2,V(x,yy,back),V(0,0,1)))
   wn=washer(6,2.2,1,(x,yy,H.z-.3+11),(0,0,1));nn=nut(x,yy,H.z-.3+12,7,5,(0,0,1),2)
   if fixed:
    for sh in(bolt,wn,nn):sh.rotate(H,V(1,0,0),-3)
-  add('ASA_hinge_screw_'+str(fixed)+'_'+str(x),bolt,group,'Stock flat-head hinge screw, M4x30.','M4x30 DIN7991 A2')
+  add('ASA_hinge_screw_'+str(fixed)+'_'+str(x),bolt,group,'Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut.','M4x25 DIN7991 A2')
   add('ASA_hinge_washer_'+str(fixed)+'_'+str(x),wn,group,'12OD load spreader.','M4 washer 12OD x1')
   add('ASA_hinge_nut_'+str(fixed)+'_'+str(x),nn,group,'M4 locknut.','M4 locknut DIN985 A2')
   if not fixed:tray=tray.cut(cyl(2.4,14,(x,yy,BACK-1),(0,0,1)))

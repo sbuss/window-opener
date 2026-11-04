@@ -150,15 +150,15 @@
     },
     "REFERENCE_STEP/01_chassis.step": {
       "bytes": 207271,
-      "sha256": "54efc526307a6c9b48981703979430981df53f898c9383d6b6fbbdd64954b108"
+      "sha256": "c8bc80b9429da4c27f964d785368c4a42224d0c1e498a8d0c4c1943ef9ac92ff"
     },
     "REFERENCE_STEP/04_front_jaw.step": {
       "bytes": 25841,
-      "sha256": "8d8b583876868ea94adba806638cdac6c6d2fd6306056647c6c38f013ab119a4"
+      "sha256": "f97dd461b3c78455583dd635a2e237698fdf58f514e2646dc9c1368b5f164821"
     },
     "REFERENCE_STEP/03_nose.step": {
       "bytes": 25661,
-      "sha256": "633e32c8611e84ab409bb3cf2bef961e584436921622cb56cf50d7c21a1b8e95"
+      "sha256": "681de78e40bd87f324d5e30c3d219b6676efec0d01bb9f963ba804b26d8a02c5"
     },
     "REFERENCE_STEP/08_magnet_capsule.step": {
       "bytes": 5568,
@@ -166,11 +166,11 @@
     },
     "REFERENCE_STEP/06_pickup_bracket_installed.step": {
       "bytes": 55980,
-      "sha256": "ed18f661bc7a967bd73f62ff917e706e1297adebf75984e51f357596211d0117"
+      "sha256": "136206745a94d23d78d02efc450b7b487969886300c4777d28049ed19be54d91"
     },
     "REFERENCE_STEP/04_front_jaw_installed.step": {
       "bytes": 24710,
-      "sha256": "dd7caf46461f9697392564246e38467bf1101a77898601abb8a7589b04f9a878"
+      "sha256": "96833d782b5629ec325edf8e2c62bd07a460010f579f0f9d69e37a592a39f035"
     },
     "REFERENCE_STEP/07_collar_A.step": {
       "bytes": 100376,
@@ -178,15 +178,15 @@
     },
     "REFERENCE_STEP/05_rear_hanger.step": {
       "bytes": 63836,
-      "sha256": "38dbac5fdb5dfa1a0f5f6b2f57001cc3e661769b3be0d4f6d6a1805a66beba6b"
+      "sha256": "2ddb37a6fcb7b1e2de6834e39b0839a12e3e407a122f3d3ff30391f88f42179a"
     },
     "REFERENCE_STEP/02_roof_installed.step": {
       "bytes": 59245,
-      "sha256": "41ca958bfd4032acf085287f0a633023de1b014e4a1c96be6ac20908fe87c3bd"
+      "sha256": "ef6ee39ca82f6fcd4b6de02fd6e8d1995bb61ba4cf1bb7a1d5bf878909e065a1"
     },
     "REFERENCE_STEP/05_rear_hanger_installed.step": {
       "bytes": 59163,
-      "sha256": "843c4b98ecca5880c27a9491a80ad90093b853847f75a9aedaf28b0307fc0b17"
+      "sha256": "a3ad4d22550b4887c24c7c48a5b051831ddb1b9a277cbeae82626ef205f1866e"
     },
     "REFERENCE_STEP/07_collar_B.step": {
       "bytes": 123774,
@@ -194,19 +194,19 @@
     },
     "REFERENCE_STEP/01_chassis_installed.step": {
       "bytes": 200014,
-      "sha256": "4a71a674ec778c184da2d01e52816ef6dc606831f4445ecb7ab4b53d682dde35"
+      "sha256": "1fa4c81d21157d5ca879d883abb51a35a0e3a5fcda1a18332721f193f77149a5"
     },
     "REFERENCE_STEP/06_pickup_bracket.step": {
       "bytes": 59126,
-      "sha256": "871940f517603e07e352412fb0f84c2f1aed5fafc0381d3a9cce0c3f58761d37"
+      "sha256": "86c626616f72db434285370e432fbed301df30fe25632957ab0db47fa0820fa5"
     },
     "REFERENCE_STEP/03_nose_installed.step": {
       "bytes": 24851,
-      "sha256": "995feae5d71723874baab3752d3e1b586f8c61c1594b8921040d5498b7084341"
+      "sha256": "1f349146cd83209f67d02a9baf21e10552021524e8501604b0db3e01b74711ff"
     },
     "REFERENCE_STEP/02_roof.step": {
       "bytes": 62091,
-      "sha256": "66014eb2685ceec719185f4cab44346c27df2fa3abc960bb96afe7d1638cbb24"
+      "sha256": "70099cfc9e135808af1ea64c6937ec21cd34e8f06042707fb3c93a6d837424ef"
     },
     "START_HERE.txt": {
       "bytes": 1580,
@@ -221,24 +221,28 @@
       "sha256": "82925d1a05d3d55113b09db81939226cfa0653ddc3fb3cf0778f8144033c8acf"
     },
     "ASSEMBLY.md": {
-      "bytes": 5469,
-      "sha256": "1bb08bcb56e3123050e26d18bcff70510b68772ca5500299475cf32979291246"
+      "bytes": 5614,
+      "sha256": "4fa45c07e6bb39eb514f0b3e60a6b30983164ecca31ad6acb5a886170d66dfd5"
+    },
+    "FASTENERS.md": {
+      "bytes": 2003,
+      "sha256": "0bc0b581d221ad06c5f5ee73dc8cb85e084fdfedea94c82a2917f43877ed2efb"
     },
     "hardware_bom.csv": {
       "bytes": 1786,
-      "sha256": "947a41734262a9a7f45593f3a2e98dbeb25f4e73519b991b7a3b5ac7f3b21356"
+      "sha256": "fedb4e38e53d2c087bbc2f9ea2a1f5a17b6b4111869456c3c992f81510b90c8d"
     },
     "REVIEW/assembled.png": {
-      "bytes": 58982,
-      "sha256": "bd554fc83d6c48dfb8f76b9d96723b13d92cd2ff60ba13dca6edff72e3540911"
+      "bytes": 58651,
+      "sha256": "82959ba96401c0a1dddc7349e464d4b3537ef01ce8b13a83a1636af4a4471cc5"
     },
     "REVIEW/cutaway.png": {
-      "bytes": 93717,
-      "sha256": "523d2e18e7554fd06874dcda2372e86fa7f697def03eb7d93accd3f26bb4b543"
+      "bytes": 92724,
+      "sha256": "97f2de88aa96a523f35e883e57e5965fa436364cdeafcd15cc6cabed36a1c31f"
     },
     "REVIEW/export_verification.json": {
-      "bytes": 3779,
-      "sha256": "ff3f9a6ef57d0d10765fc11a1074530350c62f86e9eff4525e2d84f51bbfc885"
+      "bytes": 4520,
+      "sha256": "a965ed0828b8ccc6a4b4a731de0b86288a8e072957123bcc8045c0f69266b195"
     },
     "REVIEW/motion_checks.json": {
       "bytes": 948,
@@ -247,6 +251,10 @@
     "REVIEW/load_screen.json": {
       "bytes": 3856,
       "sha256": "391124a21e6c52f1ab57f44ca485625d0d9cda8be20fbbbced45bbc79b2d3e3e"
+    },
+    "REVIEW/fastener_audit.json": {
+      "bytes": 2989,
+      "sha256": "571daec27a3b784111bcf952c0d2d4ee25926e554fd77145a27639b4527ba666"
     }
   }
 }

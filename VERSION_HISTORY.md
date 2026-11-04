@@ -1,3 +1,22 @@
+## T14 hinge-fastener length correction — 2026-11-04
+
+On `codex/t14-asa-box`,shortens all four GN237 hinge screws from M4×30 to
+M4×25 DIN7991. Nominal exposed thread drops from9mm to4mm beyond each
+locknut. Other main fasteners checked against their actual installed stacks;
+roof screws project2mm beyond captive nuts and need their25mm length through
+the12mm roof. The spring adjuster retains setup/preload adjustment reserve.
+No printed part changes:all nine STL files remain byte-identical to the initial
+T14 release. Existing metal and T13 milestones remain preserved.
+
+Updated native/STEP assembly,viewer/images,BOM,assembly instructions,printer ZIP
+and matching reports. All104 CAD/export/fit checks pass,including19 added
+fastener length/projection checks;325 nominal solid pairs and90 sampled
+linkage/release poses have no checked interference. Viewer packaging,8,955
+pose checks and120 fixed-scale camera poses pass. Physical print fit,hot loaded
+retention and the retained T13 roof clearance/endpoint-angle measurements still
+require commissioning;this correction does not change physical validation status.
+Local milestone only;no order,upload or push.
+
 ## T14 printed ASA structural-box prototype — 2026-11-03
 
 Branch: `codex/t14-asa-box`. Separate working-prototype variant requested by the user;preserves the T9 metal design and fit-copy package and T13 limit mechanism. Replaces the fabricated base/front jaw/rear hanger and outer guards with six new ASA prints:a10mm-floor/7mm-wall tray,a12mm structural roof with a wide spring bridge,a low front guard,a12mm front jaw,a concave27.4mm rear saddle/gusseted hinge pad,and a revised Hall-bracket foot. Two retained T13 collar halves and eight retained M5.2 magnet capsules complete the printer package. All custom fabricated parts are ASA;stock motor,axle,bearing/motor clamps,hinge,U-bolt,spring,conduit fitting and steel fasteners/washers remain bought components. No custom metal keeper:two stock37OD fender washers bridge the existing steel yoke. Six roof screws/captive nuts replace structural snap fits and printed threads. Four recessed12OD steel washers spread spacer loads into the floor without moving shaft datums.

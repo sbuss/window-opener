@@ -117,16 +117,16 @@ ASA_bearing_screw_16,M4x20 DIN912 A2,follower,Stock M4 socket screw; length excl
 ASA_bearing_screw_16_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
 ASA_bearing_extra_washer_16_0,M4 washer 12OD x1,follower,Additional standard washer limits female thread insertion to4mm.
 ASA_bearing_extra_washer_16_1,M4 washer 12OD x1,follower,Additional standard washer limits female thread insertion to4mm.
-ASA_hinge_screw_False_-9,M4x30 DIN7991 A2,follower,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_screw_False_-9,M4x25 DIN7991 A2,follower,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
 ASA_hinge_washer_False_-9,M4 washer 12OD x1,follower,12OD load spreader.
 ASA_hinge_nut_False_-9,M4 locknut DIN985 A2,follower,M4 locknut.
-ASA_hinge_screw_False_9,M4x30 DIN7991 A2,follower,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_screw_False_9,M4x25 DIN7991 A2,follower,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
 ASA_hinge_washer_False_9,M4 washer 12OD x1,follower,12OD load spreader.
 ASA_hinge_nut_False_9,M4 locknut DIN985 A2,follower,M4 locknut.
-ASA_hinge_screw_True_-9,M4x30 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_screw_True_-9,M4x25 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
 ASA_hinge_washer_True_-9,M4 washer 12OD x1,adapter,12OD load spreader.
 ASA_hinge_nut_True_-9,M4 locknut DIN985 A2,adapter,M4 locknut.
-ASA_hinge_screw_True_9,M4x30 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x30."
+ASA_hinge_screw_True_9,M4x25 DIN7991 A2,adapter,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
 ASA_hinge_washer_True_9,M4 washer 12OD x1,adapter,12OD load spreader.
 ASA_hinge_nut_True_9,M4 locknut DIN985 A2,adapter,M4 locknut.
 ASA_nose_screw_-31,M4x30 DIN912 A2,follower,Stock M4 socket screw; length excludes head.

@@ -2,6 +2,9 @@
 
 [Interactive model](output/motion_review.html) · [Printer ZIP](print/T14_ASA_print_package.zip) · [FreeCAD](cad/transom_asa_t14.FCStd) · [Assembly STEP](cad/transom_asa_t14.step) · [Print instructions](PRINTING.md) · [Assembly](ASSEMBLY.md) · [Hardware BOM](hardware_bom.csv)
 
+November4 fastener correction:the four hinge screws are now M4×25 countersunk,
+5mm shorter each. Printed parts are unchanged. See the [screw-length audit](FASTENERS.md).
+
 This separate variant replaces the fabricated metal base/front jaw/rear hanger
 and outer cover with printed ASA parts. It is intended for a **working powered
 prototype**, unlike the earlier T9 disposable fit copy. T9 metal manufacturing

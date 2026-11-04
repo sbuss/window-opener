@@ -106,6 +106,31 @@ checks['front_washer_fits_insertion_gap']=3<5.34
 checks['roof_slot_clearance_over_sleeve']=11.5-8>=3
 checks['all_custom_manufactured_parts_ASA']=P['custom_metal_parts']==0
 checks['no_fabricated_keeper']=not any(n in by for n in ['Front_capture_keeper','Front_capture_plate','Rear_bent_hanger','S_metal_base'])
+# Check exposed screw tails in the actual neutral solids, along each joint's
+# axis (including the tilted fixed hinge leaf). Do not infer from a screenshot.
+tails=[]
+def fastener_tail(screw,nut_name,u,pitch,expected):
+ axis=V(*u)
+ extent=lambda n:max(v.Point.dot(axis) for v in neutral[n].Vertexes)
+ tail=extent(screw)-extent(nut_name)
+ tails.append(dict(screw=screw,nut=nut_name,projection_mm=round(tail,6),pitch_mm=pitch,exposed_threads=round(tail/pitch,3)))
+ checks['tail_'+screw]=abs(tail-expected)<.002 and tail>=2*pitch
+for fixed in(False,True):
+ u=A.Rotation(V(1,0,0),-3 if fixed else 0).multVec(V(0,0,1))
+ for x in(-9,9):
+  stem=str(fixed)+'_'+str(x)
+  fastener_tail('ASA_hinge_screw_'+stem,'ASA_hinge_nut_'+stem,tuple(u),.7,4)
+  sh=neutral['ASA_hinge_screw_'+stem]
+  length=max(v.Point.dot(u)for v in sh.Vertexes)-min(v.Point.dot(u)for v in sh.Vertexes)
+  checks['hinge_25mm_'+stem]=abs(length-25)<.001
+for x,z in P['asa_roof_posts']:
+ stem=str(x)+'_'+str(int(z))
+ fastener_tail('ASA_roof_screw_'+stem,'ASA_roof_nut_'+stem,(0,-1,0),.7,2)
+for x in(-31,31):fastener_tail('ASA_nose_screw_'+str(x),'ASA_nose_nut_'+str(x),(0,-1,0),.7,5)
+fastener_tail('ASA_front_clamp_screw_-23.5','Pickup_nut_-22',(0,1,0),.7,1.82)
+fastener_tail('ASA_front_clamp_screw_23.5','ASA_front_primary_nut_23.5',(0,1,0),.7,3.82)
+fastener_tail('Front_drawbolt','Spring_adjust_locknut',(0,-1,0),.8,8.29620252129864)
+(R/'output/fastener_audit.json').write_text(json.dumps(dict(passed=all(v for k,v in checks.items()if k.startswith(('tail_','hinge_25mm_'))),hinge_length_before_mm=30,hinge_length_now_mm=25,rows=tails,notes=['Countersunk length includes head;socket-cap length excludes head.','Motor and bearing female-thread insertion remains4mm nominal.','Nose,front clamps and spring retain their shortest practical existing common lengths;spring tail also provides preload adjustment.']),indent=2)+'\n')
 report=dict(revision='T14',passed=all(checks.values()),checks=checks,check_count=len(checks),native_sha256=J['native_sha256'],nominal_pair_tests=tested,collisions=hits,intended_thread_contacts=intended,pulley_sweep_collisions=sweep_hits,physical_validation=False)
 (R/'output/export_verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print('T14_VERIFY',report['passed'],'FAIL',[k for k,v in checks.items()if not v],flush=True)
