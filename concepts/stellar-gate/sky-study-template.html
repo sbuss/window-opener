@@ -1,0 +1,49 @@
+<div id="wedding-sky-study">
+  <style>
+    #wedding-sky-study {color:var(--foreground);}
+    #wedding-sky-study .sky-pair {display:grid;grid-template-columns:1fr 1fr;gap:calc(var(--font-size-base) * 1);margin-top:calc(var(--font-size-base) * .75);}
+    #wedding-sky-study .sky-drawing svg {display:block;width:100%;height:auto;}
+    #wedding-sky-study .sky-label {margin-top:calc(var(--font-size-base) * .4);}
+    #wedding-sky-study .sky-controls {display:flex;align-items:end;flex-wrap:wrap;gap:calc(var(--font-size-base) * 1);margin-top:calc(var(--font-size-base) * .75);}
+    #wedding-sky-study [data-detail] {margin-top:calc(var(--font-size-base) * .5);}
+    @media(max-width:620px){#wedding-sky-study .sky-pair {grid-template-columns:1fr;}}
+  </style>
+  <h3>Your wedding sky · 27 April 2024 · around 6 p.m. PDT · San Francisco</h3>
+  <div class="sky-controls">
+    <label class="form-label">Sky framing
+      <select class="form-select" data-scope>
+        <option value="window" selected>Constellation window · larger star patterns</option>
+        <option value="full">Full wedding hemisphere</option>
+      </select>
+    </label>
+    <label class="form-label">Highlight stars
+      <select class="form-select" data-group>
+        <option value="none">None</option>
+        <option value="Orion" selected>Orion · seven main stars</option>
+        <option value="Big Dipper">Big Dipper · seven stars</option>
+      </select>
+    </label>
+    <label class="form-check"><input class="form-check-input" type="checkbox" checked data-rays><span class="form-check-label">Show steel support rays</span></label>
+  </div>
+  <div class="sky-pair">
+    <section data-panel="nearby" aria-label="Nearby-system gate">
+      <h3>Nearby systems</h3>
+      <div class="text-small sky-label" data-count="nearby">23 nearby systems in this sky window</div>
+      <div class="sky-drawing" data-view="window">__WINDOW_NEARBY_SCENE__</div>
+      <div class="sky-drawing" data-view="full" hidden>__FULL_NEARBY_SCENE__</div>
+    </section>
+    <section data-panel="bright" aria-label="Bright-star gate">
+      <h3>Bright stars</h3>
+      <div class="text-small sky-label" data-count="bright">100 bright stars in this sky window</div>
+      <div class="sky-drawing" data-view="window">__WINDOW_BRIGHT_SCENE__</div>
+      <div class="sky-drawing" data-view="full" hidden>__FULL_BRIGHT_SCENE__</div>
+    </section>
+  </div>
+  <div class="text-small" data-detail aria-live="polite">Orion · seven main stars highlighted in the bright-star view</div>
+  <div class="text-small sky-label">Dark = retained steel · gold = review highlight · rays start at the handle · sky positions, not distance</div>
+  <div class="text-small sky-label">Daylight at 6 p.m. · bright-star selection assumes darkness · some markers merge into the solid shield</div>
+  <div class="text-small sky-label">Concept dimensions · 4 mm support webs · fabrication and reach-through protection unverified</div>
+  <div class="text-small sky-label">Bright-star data: David Nash / Astronomy Nexus, HYG v4.1 · CC BY-SA 4.0</div>
+  <script type="application/json" data-study>__STUDY__</script>
+  <script>__STUDY_SCRIPT__</script>
+</div>

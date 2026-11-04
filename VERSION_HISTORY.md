@@ -1932,3 +1932,50 @@ Unresolved: precise commemorative time within the reported approximate
 6 p.m., venue coordinates, brightness/catalog preference and all prior
 physical dimensions, fabrication and reach-through validation. No security
 performance is proven. No upload, purchase or remote push.
+
+## Stellar gate concept D — systems versus bright-star patterns — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User requested nearby star systems and
+visually familiar stars, with recognizable constellations but no connected
+constellation outlines. Adds a paired review at the reported April 27,
+2024, approximately 6 p.m. PDT San Francisco wedding moment. All prior
+concept material views and interactive sources remain unchanged.
+
+Both new subjects use projected sky positions for markers; distance no
+longer controls marker radius from the handle. The initial stereographic
+sky window frames Orion and the Big Dipper at larger scale: 23 of the
+original nearby-system sample versus 100 bright catalog stars. The full
+hemisphere alternative contains 49 nearby systems versus 101 bright stars
+(100 brightest plus Megrez to complete the Dipper). Full-hemisphere mapping
+uses a conformal disk-to-half-disk transform; the enlarged window uses a
+uniform-scale stereographic crop. All structural rays originate at the
+handle and continue through their markers to the frame. No star-to-star
+connections are generated. Seven-star Orion and Big Dipper memberships
+provide independent gold review highlights; rays can be hidden to inspect
+the points. The handle Sun is symbolic in this sky-position study.
+
+Saved HYG v4.1 normalized selections and source digest, attribution/license,
+both projection generators and parameters, paired review, four matching
+SVG/PNG material views and targeted validation. Uses provisional 4 mm webs
+on the prior assumed 900×1800 mm gate. Small star details remain a design
+tradeoff: Orion belt centers are about 7.18 mm apart in the full hemisphere
+and 18.55 mm apart in the enlarged window. Some unhighlighted nodes merge
+into the solid shield; all highlighted Orion/Dipper stars clear it.
+
+Validation: propagated bright-star positions and geometric-horizon
+selection, inverse full-hemisphere projection and independent window
+projection reconstruction, 23/100 and 49/101 marker/ray counts, every support
+ray starting at the handle and passing through its own marker, complete
+seven-star Orion/Dipper sets, SVG uniqueness, PNG dimensions, framing and
+unconnected-highlight/ray/state interactions. Root export checks pass for
+the earlier studies and new views. Material previews visually inspected;
+live browser use unavailable. SVGs remain material illustrations, not
+manufacturing toolpaths. No native CAD was regenerated.
+
+Unresolved: true site dimensions, exact commemorative time/venue, choice
+of full hemisphere versus crop, which patterns are readable on the physical
+gate, web/marker/slot dimensions and steel thickness/stiffness, frame/hinges,
+supplier preflight, corrosion finish and reach-through checks. Catalog
+brightness selects potentially unaided stars in darkness; the ceremony was
+in daylight, and actual visibility is not claimed. No security performance
+is proven. No upload, purchase or remote push.

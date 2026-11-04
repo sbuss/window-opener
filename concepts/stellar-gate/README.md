@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A, B and C
+# Solar neighborhood gate — concepts A, B, C and D
 
 A front elevation of a single flat steel gate infill. The Sun is at the
 handle. Dark material remains steel; the spaces between the radial beams
@@ -77,6 +77,85 @@ Sources for the horizon calculation:
 [USNO altitude/azimuth](https://aa.usno.navy.mil/faq/alt_az), and
 [ERFA's IAU 1976 precession model](https://github.com/liberfa/erfa/blob/master/src/prec76.c).
 Date-specific results and proper-motion inputs are in `data/wedding-sky.json`.
+
+## Concept D: nearby systems versus recognizable bright-star patterns
+
+The new `wedding-sky-comparison.html` compares two subjects for the same
+San Francisco wedding moment: April 27, 2024, approximately 6 p.m. PDT.
+It preserves all earlier reviews and exports, which remain unchanged.
+
+The initial **constellation window** is a uniformly scaled stereographic
+view centered between Orion and the Big Dipper, rotated to fit those two
+groups vertically within the gate. It crops the overhead hemisphere rather
+than squeezing every direction into the panel. The nearby-system version
+contains 23 of the original 100-system sample. The bright-star version
+contains the 100 brightest selected HYG catalog entries that are above the
+horizon and fit the sky window. Their faintest catalog visual magnitude is
+4.06. No star or group was independently repositioned. Local sky angles
+are preserved; projection scale varies with distance from the chart center.
+
+The **full hemisphere** setting retains all 49 above-horizon nearby systems,
+or the 100 brightest above-horizon HYG records plus Megrez (101 markers),
+which completes the seven-star Big Dipper. This sample reaches catalog
+visual magnitude 3.32. A stereographic horizon disk is mapped conformally
+into a right half disk. A single rotation is selected to keep Orion and the
+Dipper outside the handle shield. The transformation preserves local
+angles, while global sizes and shapes change across the field. In this
+full-sky view the minimum Orion-belt separation is only about 7.18 mm on the
+assumed gate. The enlarged window increases that separation to about
+18.55 mm, which is why it is the initial review setting.
+
+For both subjects, the new marker positions encode **sky direction**, not
+stellar distance. The handle still symbolizes the Sun and anchors the
+support beams. It does not depict the Sun's actual apparent position in
+the wedding sky. All support beams run from the handle to the perimeter
+through their star marker. There are **no star-to-star or constellation
+connection lines**. The Orion and Big Dipper selectors color their seven
+main stars independently as a review overlay. Hiding rays is a pattern
+inspection view; floating star markers are not an alternate fabrication.
+
+The main 220 mm shield and prior 900×1800 mm gate assumptions remain.
+Concept D uses provisional 4 mm support webs and magnitude-dependent
+bright-star marker sizes; nearby markers have uniform size. These are
+illustrative parameters with no material thickness or strength selection.
+Some markers merge into the solid shield: 7/100 bright window stars;
+12/49 nearby and 21/101 bright full-hemisphere stars. All 23 nearby window
+markers and all highlighted Orion/Dipper members clear the shield.
+Closely spaced beams and small marker gaps still require laser preflight,
+minimum-web/slot/radius review, and physical stiffness/security checks.
+
+"Bright" means potentially visible unaided **in darkness**, based on
+catalog visual magnitude. It does not assert visibility at the reported
+daylight ceremony time, through buildings/fog, or from a light-polluted
+San Francisco location. The set is stars, excluding the Sun, Moon, planets
+and deep-sky objects. Entries within one arcminute of a brighter selected
+record are suppressed to avoid duplicating unresolved components; no
+combined-light magnitude correction is claimed.
+
+Bright positions, proper motions, names, constellation identifiers and
+magnitudes come from [HYG v4.1](https://github.com/astronexus/HYG-Database),
+David Nash / Astronomy Nexus. The same proper-motion, mean-precession and
+geometric-horizon calculation as concept C is used. See
+`SKY_DATA_ATTRIBUTION.md` for attribution and the CC BY-SA 4.0 data/chart
+license. `data/sky-study.json` stores normalized selections, metadata,
+projection parameters, landmark memberships and source SHA256.
+
+```sh
+curl -L --fail --silent --show-error https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv -o /tmp/gate-hyg-v41.csv
+python3 concepts/stellar-gate/prepare_sky_study.py /tmp/gate-hyg-v41.csv
+python3 concepts/stellar-gate/build_sky_study.py
+python3 research/verify_exports.py --gate-concept concepts/stellar-gate
+```
+
+The new matching material views are `nearby-sky-concept.svg/.png` and
+`bright-sky-concept.svg/.png` for the full hemisphere, plus
+`window-nearby-sky-concept.svg/.png` and
+`window-bright-sky-concept.svg/.png` for the enlarged window. Static files
+show unhighlighted steel; the review adds optional gold highlights.
+`verify_sky_study.py` checks projection round trips, catalog propagation,
+landmark inclusion, handle-only beam topology, marker/export counts and
+local framing/highlight/ray/state interactions. Static material renders
+were visually inspected. Live browser use remains disabled in Work settings.
 
 ## Source and limitations
 

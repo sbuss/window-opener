@@ -1,0 +1,24 @@
+# Bright-star data and chart attribution
+
+HYG v4.1 by David Nash / Astronomy Nexus:
+https://github.com/astronexus/HYG-Database
+
+Source data:
+https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv
+
+Source and normalized factual subset licensed under Creative Commons
+Attribution-ShareAlike 4.0 International:
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Modifications for this study: selected catalog rows, removed close duplicate
+directions, propagated proper motion and precession to the wedding date,
+filtered the geometric horizon, selected framing, projected positions and
+scaled marker sizes. Source digest and normalized inputs are in
+`data/sky-study.json`. Added nearby-system comparison directions are from
+the separately attributed historical RECONS sample.
+
+The new HYG-derived bright-star chart graphics and comparison visualization
+are shared under CC BY-SA 4.0 with this attribution. This notice covers
+`data/sky-study.json`, `wedding-sky-comparison.html`, and the four new
+`*sky-concept.svg/.png` chart pairs. Original prior engineering models keep
+their existing licensing. No endorsement by the catalog author is implied.

@@ -1,0 +1,43 @@
+{
+  "status": "PASS: visual sky study only",
+  "checks": [
+    {
+      "scope": "full",
+      "subject": "nearby",
+      "count": 49,
+      "topology": "handle-origin rays only"
+    },
+    {
+      "scope": "full",
+      "subject": "bright",
+      "count": 101,
+      "topology": "handle-origin rays only"
+    },
+    {
+      "scope": "window",
+      "subject": "nearby",
+      "count": 23,
+      "topology": "handle-origin rays only"
+    },
+    {
+      "scope": "window",
+      "subject": "bright",
+      "count": 100,
+      "topology": "handle-origin rays only"
+    }
+  ],
+  "limits": "No physical/laser/security validation. Daylight visibility is not implied. Some stars merge into the solid handle shield.",
+  "hashes": {
+    "window-nearby-sky-concept.svg": "3bdba067b9045d11babeb67e10860984643db94f636879c8597bf90deb9d9467",
+    "nearby-sky-concept.png": "33dbe72a06689db7d5c88abe9c2a15a7ba1f16a52a160d2d34df62ebeb31e8c6",
+    "nearby-sky-concept.svg": "9ab573a8eb37d602f743e2783c830b8259f5d25d631a0e8ac9360f6492fd633d",
+    "window-nearby-sky-concept.png": "0fe574852212b96d4ad4f9805d35ca4066d9df674047bc5a9c375632376251cb",
+    "sky-study-template.html": "d0e1cbf16fc50e6f393d21b7cc9fd3e6e70e66cfe023766d5bbcc572657632dc",
+    "window-bright-sky-concept.svg": "7ec2d5223b71ed8fd0de35f0b59afe255ca301e315a6fec9542a707e6b90bb38",
+    "bright-sky-concept.png": "7b61b6e0683e8b90d0e3e7c7714b150908341ebf4142fa3086bac0c80b1f3476",
+    "wedding-sky-comparison.html": "3153d212526838657235813cc41f151b320bfa017ca5818a9b880d35949d91ee",
+    "sky-study.js": "ccb3a6fd8fdc02cf463c21d64eb388fd28383d5485829f01cb488eb52d4a9733",
+    "bright-sky-concept.svg": "7fd1675c8cdf5c458b7f44b67d5af9dbeb0315092a08e3c47ea12672f51c994f",
+    "window-bright-sky-concept.png": "c9ec48be2255a5cc114c80232a83a143ec02a0a9dce1a267135e74811c6a676d"
+  }
+}

@@ -123,3 +123,4 @@ report=dict(status='PASS: visual concept integrity only',
             unresolved=['Exact wedding time and venue coordinates; naked-eye star selection preference','Actual gate dimensions and handle/lock position','Required reach exclusion region and adjacent gaps','Steel thickness, support, web and slot sizes, corner radii, kerf and laser preflight','Updated nearby-star census and preferred landmark inclusion'])
 (ROOT/'validation.json').write_text(json.dumps(report,indent=2)+'\n')
 print('PASS: 100 directions; 61/100/49-ray SVG/PNG reviews; 14 wedding horizon calculations; local controls.')
+runpy.run_path(str(ROOT/'verify_sky_study.py'),run_name='__main__')
