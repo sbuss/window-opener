@@ -1,0 +1,44 @@
+<div id="stellar-gate-concept">
+  <style>
+    #stellar-gate-concept { color:var(--foreground); }
+    #stellar-gate-concept .sg-controls { display:grid; grid-template-columns:1fr 1fr; gap:calc(var(--font-size-base) * .75); margin-top:calc(var(--font-size-base) * .75); }
+    #stellar-gate-concept .sg-mode { grid-column:1 / -1; }
+    #stellar-gate-concept .sg-drawing { width:100%; display:block; max-height:690px; }
+    #stellar-gate-concept .sg-summary { margin-top:calc(var(--font-size-base) * .5); }
+    #stellar-gate-concept .sg-footer { display:flex; flex-wrap:wrap; align-items:center; gap:calc(var(--font-size-base) * .75); margin-top:calc(var(--font-size-base) * .5); }
+    #stellar-gate-concept .sg-legend { display:flex; gap:calc(var(--font-size-base) * .8); flex-wrap:wrap; }
+    #stellar-gate-concept .sg-swatch { display:inline-block; width:12px; height:12px; vertical-align:middle; margin-right:5px; background:#273134; }
+    #stellar-gate-concept .sg-swatch-open { background:#c2c6b2; }
+    @media(max-width:400px) { #stellar-gate-concept .sg-controls {grid-template-columns:1fr;} }
+  </style>
+  <h3>Solar neighborhood gate</h3>
+  <div class="sg-controls">
+    <label class="form-label sg-mode">Projection
+      <select class="form-select" data-mode>
+        <option value="hemisphere">Densest true hemisphere</option>
+        <option value="compressed">All 100 systems, compressed fan</option>
+      </select>
+    </label>
+    <label class="form-label">Steel ray width · <span data-web-value class="tabular-nums">8 mm</span>
+      <input class="form-range" data-web type="range" min="6" max="14" step="1" value="8" aria-label="Steel ray width in millimeters">
+    </label>
+    <label class="form-label">Solid handle radius · <span data-shield-value class="tabular-nums">220 mm</span>
+      <input class="form-range" data-shield type="range" min="140" max="300" step="10" value="220" aria-label="Solid handle shield radius in millimeters">
+    </label>
+  </div>
+  <div class="sg-summary tabular-nums" data-count aria-live="polite">61 / 100 systems · densest hemisphere</div>
+  <div data-scene></div>
+  <div class="sg-legend text-small">
+    <span><span class="sg-swatch"></span>Steel retained</span>
+    <span><span class="sg-swatch sg-swatch-open"></span>Cut away</span>
+    <span>Handle = Sun</span>
+  </div>
+  <div class="sg-footer">
+    <label class="form-check"><input class="form-check-input" type="checkbox" data-map><span class="form-check-label">Highlight star bearings</span></label>
+    <span data-detail class="text-small" aria-live="polite"></span>
+  </div>
+  <div class="sg-summary text-small">Concept · assumed 900 × 1800 mm · RECONS 2012 sample · reach-through protection untested</div>
+  <script type="application/json" data-systems>__SYSTEMS__</script>
+  <script type="application/json" data-parameters>__PARAMETERS__</script>
+  <script>__SCRIPT__</script>
+</div>

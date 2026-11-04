@@ -1843,3 +1843,35 @@ figures are not continuous-load or whole-device certification. Friend's
 printer/formulation, revised geometry, new quote and physical hot tests
 remain to be established. Native R2 SHA256 remains
 `4bb246228ad80578da1b9223ad7ed58a4131618e509fac5298c7af8d46df62f3`.
+
+## Stellar gate concept A — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. Separate front-gate visual study under
+`concepts/stellar-gate/`; no window-opener native model or geometry changed.
+Saved real nearby-system directions, reproducible orientation search,
+parameters, interactive review, matching 61-system and 100-system SVG/PNG
+material previews and targeted validation. One representative per system
+from the RECONS January 2012 list (including brown-dwarf systems), with
+J2000 coordinates; this is not a current nearest-100 individual-star census.
+
+The densest searched actual hemisphere contains 61/100 directions after
+39,600 candidate orientations. An alternate full-circle-to-semicircle view
+shows all 100 by halving projected angles. Retained steel rays join a solid
+handle-centered semicircle and frame; circular nodes are retained steel.
+Assumed gate 900×1800 mm, handle 80 mm from the left edge at midheight,
+40 mm frame, 8 mm rays and 220 mm solid-shield radius.
+
+Validation: coordinate/projection arithmetic, complete 100-system sample,
+matching SVG ray/node counts and PNG dimensions, JavaScript syntax and
+projection/web/shield/overlay/state interactions pass through the targeted
+`research/verify_exports.py --gate-concept` route. Both static views were
+visually inspected. Live browser review unavailable because browser use is
+disabled. The SVGs are masked illustrations, not closed laser toolpaths;
+no native CAD, STEP or DXF release is asserted.
+
+Unresolved: actual gate/site and lock dimensions, handle clearance and
+reach-around/reach-through access, thickness and stiffness, weight/hinges,
+minimum webs/slots and corner radii, kerf/supplier preflight, mounting holes,
+support/welding and finish, updated star catalog and landmark preferences.
+The proposed shield is not physically security-tested. This is a review
+milestone only; no fabrication approval, upload, purchase or remote push.

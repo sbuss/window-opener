@@ -1,6 +1,15 @@
 """Read-only verification of delivered CAD exchange files and native geometry."""
 import sys, json
 from pathlib import Path
+# A gate concept is an SVG material illustration, not a FreeCAD release.
+# Dispatch its targeted preview checks without loading the unrelated CAD.
+if len(sys.argv)==3 and sys.argv[1]=='--gate-concept':
+    import runpy
+    root=Path(__file__).resolve().parents[1]
+    target=(root/sys.argv[2]).resolve()
+    assert target.is_relative_to(root/'concepts') and (target/'verify.py').is_file()
+    runpy.run_path(str(target/'verify.py'),run_name='__main__')
+    raise SystemExit(0)
 sys.path.insert(0, '/Applications/FreeCAD.app/Contents/Resources/lib')
 import FreeCAD as App
 import Part, Mesh
