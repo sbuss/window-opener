@@ -41,13 +41,17 @@
     48
   ],
   "combined_linkage_release_poses": 90,
-  "internal_exact_pair_tests": 119,
+  "internal_exact_pair_tests": 156,
   "site_exact_pair_tests": 0,
   "internal_collisions": [],
   "site_collisions": [],
   "minimum_sampled_distances_mm": {
     "ASA_Roof_bridge / ASA_Front_jaw": 2.1205588303531493,
-    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167
+    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167,
+    "ASA_Roof_bridge / ASA_eye_nut_-14.0": 3.5351602509036377,
+    "ASA_Roof_bridge / ASA_eye_nut_14.0": 3.5351602509036377,
+    "ASA_Roof_bridge / ASA_metal_eye_-14.0": 1.5204085345577245,
+    "ASA_Roof_bridge / ASA_metal_eye_14.0": 1.5204085345577245
   },
-  "scope": "Changed ASA components against retained stock/site shapes; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured."
+  "scope": "Changed ASA and front metal pin-support hardware against retained stock/site shapes; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured."
 }

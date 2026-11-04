@@ -27,7 +27,7 @@ def release(n,angle):
 def bbox(a,b):
  x=a.BoundBox;y=b.BoundBox
  return all(min(getattr(x,k+'Max'),getattr(y,k+'Max'))-max(getattr(x,k+'Min'),getattr(y,k+'Min'))>1e-6 for k in('X','Y','Z'))
-new=J['custom_parts'];internal=[n for n in shapes if meta[n]['group']in('housing','adapter','follower','spring')]
+new=J['custom_parts']+[n for n in shapes if n.startswith(('ASA_metal_eye_','ASA_eye_nut_','ASA_eye_washer_'))]+['ASA_yoke_crosspin','ASA_crosspin_nut'];internal=[n for n in shapes if meta[n]['group']in('housing','adapter','follower','spring')]
 releases=[-.2,-.1,0,.1,.2,.3];hits=[];pairs=0;minimums={}
 for ang in releases:
  posed={n:release(n,ang)for n in internal}
@@ -39,7 +39,7 @@ for ang in releases:
    if not bbox(posed[n],posed[m]):continue
    pairs+=1;vol=posed[n].common(posed[m]).Volume
    if vol>.025:hits.append(dict(release_deg=ang,a=n,b=m,volume_mm3=vol))
- for n,m in [('ASA_Roof_bridge','ASA_Front_jaw'),('ASA_Roof_bridge','PM37_motor_envelope')]:
+ for n,m in [('ASA_Roof_bridge','ASA_Front_jaw'),('ASA_Roof_bridge','PM37_motor_envelope')]+[('ASA_Roof_bridge','ASA_eye_nut_'+str(x))for x in(-14.,14.)]+[('ASA_Roof_bridge','ASA_metal_eye_'+str(x))for x in(-14.,14.)]:
   key=n+' / '+m;gap=posed[n].distToShape(posed[m])[0];minimums[key]=min(gap,minimums.get(key,1e9))
 # Fixed reference roof/frame and rotating linkage are outside the head; test
 # the actual posed solids instead of assuming neutral clearance implies travel.
@@ -56,5 +56,5 @@ for theta in angles:
     if not bbox(sh,other):continue
     site_pairs+=1;vol=sh.common(other).Volume
     if vol>.025:sitehits.append(dict(angle_deg=theta,release_deg=rel,a=n,b=m,volume_mm3=vol))
-report=dict(passed=not hits and not sitehits,release_samples_deg=releases,linkage_angles_deg=angles,combined_linkage_release_poses=len(angles)*3,internal_exact_pair_tests=pairs,site_exact_pair_tests=site_pairs,internal_collisions=hits,site_collisions=sitehits,minimum_sampled_distances_mm=minimums,scope='Changed ASA components against retained stock/site shapes; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured.')
+report=dict(passed=not hits and not sitehits,release_samples_deg=releases,linkage_angles_deg=angles,combined_linkage_release_poses=len(angles)*3,internal_exact_pair_tests=pairs,site_exact_pair_tests=site_pairs,internal_collisions=hits,site_collisions=sitehits,minimum_sampled_distances_mm=minimums,scope='Changed ASA and front metal pin-support hardware against retained stock/site shapes; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured.')
 (R/'output/motion_checks.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True);assert report['passed']

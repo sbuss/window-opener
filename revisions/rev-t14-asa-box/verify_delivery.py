@@ -2,9 +2,14 @@
 from pathlib import Path
 import json,hashlib,base64,re,tempfile,subprocess,zipfile
 R=Path(__file__).resolve().parent;ROOT=R.parents[1];sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-reports={n:json.loads((R/'output'/n).read_text())for n in ['export_verification.json','motion_checks.json','load_screen.json','viewer_verification.json','viewer_motion_verification.json','camera_verification.json','fastener_audit.json','crosspin_access.json']}
+reports={n:json.loads((R/'output'/n).read_text())for n in ['export_verification.json','motion_checks.json','load_screen.json','viewer_verification.json','viewer_motion_verification.json','camera_verification.json','fastener_audit.json','crosspin_access.json','material_verification.json','print_change_audit.json']}
 assert all(q['passed']for q in reports.values())
 review=json.loads((R/'output/crosspin_review.json').read_text());assert review['reviewed']and not review['critical_or_important_open_issues']
+assert review['native_sha256']==reports['export_verification.json']['native_sha256']
+assert reports['load_screen.json']['native_sha256']==review['native_sha256']
+assert json.loads((R/'output/section_properties.json').read_text())['native_sha256']==review['native_sha256']
+assert reports['material_verification.json']['native_sha256']==review['native_sha256']
+for row in reports['print_change_audit.json']['rows']:assert sha(R/'print'/row['file'])==row['sha256']
 manifest=json.loads((R/'print/PRINT_MANIFEST.json').read_text());zpath=R/'print/T14_ASA_print_package.zip'
 with zipfile.ZipFile(zpath)as z:
  assert z.testzip()is None

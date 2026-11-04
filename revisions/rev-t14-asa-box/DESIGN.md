@@ -28,11 +28,13 @@ Construction chosen by the designer:
   the wheel. Its two former guard-mounting holes are filled.
 - Rear ASA hanger:12mm saddle plate with27.4mm concave seat and thick gusseted hinge web,using the
   existing stock U-bolt. Longer/relocated stock fasteners as necessary.
-- Front ASA jaw:12mm load plate with two16.445mm-thick cheeks outside the
- 16.51mm yoke strip. One stock5mm x50mm shoulder pin atY=-24.35,Z=-45.31 spans
- the measured5.34mm gap. M4 plain nut retains its threaded end;the spring seats
- this capture vertically. No thin plastic lip,bridge washers or custom metal
- keeper. Clear the worm casting with a22mm-radius relief ahead of the pin.
+- Front ASA jaw:12mm load plate with two stock WDS611-2005 steel swing bolts
+ atX=±14. Their5mm closed eyes carry a stock5mm×35mm shoulder pin atY=-24.35,
+ Z=-45.31,across the measured5.34mm gap. M5stems,plain nuts and15ODwashers
+ transfer load into the plate;M4plain nut retains the pin. No printed pin eyes.
+ Neck and stem holes have running clearance. Blind roof pockets clear the nuts
+ and tips. An8mm front underside rib restores roof strength;9.6Rrelief clears
+ the spring washer. Exact part dimensions and assembly are in CROSSPIN_CLAMP.md.
 - The Hall bracket has a separate M4x30/captive-nut boss atX=-30,Z=-32;keep the
  sensor pocket and magnets fixed. Details and load path are in CROSSPIN_CLAMP.md.
 - Retain T13's two ASA switch collar halves and eight magnetic capsule prints.
@@ -69,5 +71,9 @@ Bearing M4x20 screws use three1mm washers to retain4mm thread insertion.
 These are designer choices made through the interface/load checks.
 
 The final18OD spring washer is1.6mm thick;the spring seat is raised0.4mm.
-Independent review corrected the slot net section to15.5mm:33mm pad depth
-minus17.5mm total opening. Corrected deflection is about0.69mm at209N.
+The current roof/plate load screen integrates actual CAD net sections,including
+slot,stem/neck holes,washer/nut recesses and roof reinforcement. At209N,the roof
+central-load bound is5.02MPa;actual eccentric-load stress3.80MPa and deflection
+0.143mm. The jaw combined scalar screen is3.73MPa. The stock pin uses a33mm
+outside-face support bound and4.928mm minimum shoulder diameter. Independent
+review resolved the weaker initial roof pocket and wider-eye pin alternatives.

@@ -1,11 +1,14 @@
 Stock part specification,Installed quantity in T14 changed assemblies,Source/catalog reference,Notes
+DIN9021 M5 15OD x1.2,2,https://www.mcmaster.com/washers/for-screw-size~m5/,Retained original stock hardware not listed here remains required. No live price/stock quote.
 DIN9021 M6 18OD x1.6,3,https://www.asmc.net/product_images/ASMC_reference_full/metdin9021.pdf,Retained original stock hardware not listed here remains required. No live price/stock quote.
 DIN934 M4 A2,1,https://belmetric.com/nuts/,Retained original stock hardware not listed here remains required. No live price/stock quote.
+DIN934 M5 A2,2,https://www.mcmaster.com/nuts/thread-size~m5/,Retained original stock hardware not listed here remains required. No live price/stock quote.
 M4 locknut DIN985 A2,11,https://belmetric.com/nuts/locking-nylon-insert-nuts/,Retained original stock hardware not listed here remains required. No live price/stock quote.
 M4 washer 12OD x1,30,https://www.asmc.net/product_images/ASMC_reference_full/metdin9021.pdf,Retained original stock hardware not listed here remains required. No live price/stock quote.
 M4x20 DIN912 A2,2,https://www.mcmaster.com/screws/,Replaces the T9 short/countersunk fastener stack;use this exact dimension.
 M4x25 DIN7991 A2,4,https://www.mcmaster.com/screws/,Replaces the T9 short/countersunk fastener stack;use this exact dimension.
 M4x25 DIN912 A2,8,https://www.mcmaster.com/screws/,Replaces the T9 short/countersunk fastener stack;use this exact dimension.
 M4x30 DIN912 A2,1,https://www.mcmaster.com/screws/,Replaces the T9 short/countersunk fastener stack;use this exact dimension.
-McMaster92981A779,1,https://www.mcmaster.com/92981A779/,5mm shoulder x50mm;M4x0.7x5mm thread;9ODx4mm head. Alloy steel140000psi tensile. No live quote. Retain with M4 plain nut and metal-only threadlocker.
-Medium-strength metal threadlocker,Small amount;use existing supply if available,https://www.mcmaster.com/threadlockers/,Cross-pin retaining nut only;keep off ASA. No new structural fabricated part.
+McMaster92981A911,1,https://www.mcmaster.com/92981A911/,5mm shoulder x35mm;M4x0.7x5mm thread;9ODx4mm head. Alloy steel140000psi tensile. No live quote. Retain with M4 plain nut and metal-only threadlocker.
+WDS611-2005,2,https://www.wdscomponents.com/en-us/m5-x-25-x-5-swing-bolt-steel,"M5x25 swing bolt;5mm eye10ODx5thick,14mm thread. Replaces printed pin eyes. USmanufacturer pageprice$11.12each,$22.24pair;destination shipping/taxnotquoted. Use exact small-eye size,not DIN44412ODsubstitute."
+Medium-strength metal threadlocker,Small amount;use existing supply if available,https://www.mcmaster.com/threadlockers/,Cross-pin and both M5eye retaining nuts;keep off ASA. No new structural fabricated part.

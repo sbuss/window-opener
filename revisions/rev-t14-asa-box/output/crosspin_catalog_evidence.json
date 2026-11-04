@@ -1,16 +1,58 @@
 {
   "checked_on": "2026-11-04",
-  "catalog": "McMaster-Carr",
-  "part": "92981A779",
-  "source_url": "https://www.mcmaster.com/products/metric-steel-shoulder-screws/",
-  "item_url": "https://www.mcmaster.com/92981A779/",
-  "shoulder_diameter_mm": 5,
-  "shoulder_length_mm": 50,
-  "thread": "M4 x0.7",
-  "thread_length_mm": 5,
-  "head_diameter_mm": 9,
-  "head_height_mm": 4,
-  "hex_drive_mm": 2.5,
-  "tensile_strength_psi": 140000,
-  "evidence_scope": "Manufacturer indexed table row;exact item page unavailable to web reader. Price,inventory and shipping not quoted. No supplier upload or order."
+  "pin": {
+    "catalog": "McMaster-Carr",
+    "part": "92981A911",
+    "source_url": "https://www.mcmaster.com/products/metric-steel-shoulder-screws/",
+    "item_url": "https://www.mcmaster.com/92981A911/",
+    "shoulder_diameter_mm": 5,
+    "shoulder_diameter_tolerance_mm": [
+      -0.072,
+      -0.01
+    ],
+    "shoulder_length_mm": 35,
+    "thread": "M4x0.7",
+    "thread_length_mm": 5,
+    "head_diameter_mm": 9,
+    "head_height_mm": 4,
+    "hex_drive_mm": 2.5,
+    "tensile_strength_psi": 140000
+  },
+  "eyes": {
+    "catalog": "WDS Components",
+    "part": "611-2005",
+    "quantity": 2,
+    "source_url": "https://www.wdscomponents.com/en-us/m5-x-25-x-5-swing-bolt-steel",
+    "thread": "M5",
+    "eye_bore_mm": 5,
+    "eye_OD_mm": 10,
+    "eye_thickness_mm": 5,
+    "eye_center_to_tip_mm": 25,
+    "thread_length_mm": 14,
+    "material": "High tensile steel BS970606M36T;chemical black finish",
+    "price_scope": "USmanufacturer page price before shipping/tax;not deliveredcheckoutquote.",
+    "model_scope": "Supplier main-dimension envelope with5.5ODx11mm conservative neck allowance;not exact supplier CAD.",
+    "manufacturer_page_price_USD_each": 11.12,
+    "pair_page_price_USD": 22.24,
+    "stock_shown": "fewer than50;stockguaranteed"
+  },
+  "rejected_candidates": [
+    {
+      "part": "McMaster2434K111",
+      "reason": "12ODx6mm eye requires39mm outside-face span;fails retained conservative brief pin screen atminimum4.928mm shoulderdiameter."
+    },
+    {
+      "part": "SHF5/SK5",
+      "reason": "Considerably larger shaft-support blocks than needed for two closed pin eyes."
+    }
+  ],
+  "evidence_scope": "Primarymanufacturer table rows and WDSUSitempage. Destination shipping/taxnotquoted;no uploads or orders.",
+  "eye_washers": {
+    "specification": "DIN9021 M5 stainless",
+    "ID_mm": 5.3,
+    "OD_mm": 15,
+    "thickness_mm": 1.2,
+    "source": "https://belmetric.com/content/A-PDF_Drawings/WFE5X15SS.pdf",
+    "scope": "Primary dimensional reference;generic McMaster purchase link inBOM,sameDINsize."
+  }
 }

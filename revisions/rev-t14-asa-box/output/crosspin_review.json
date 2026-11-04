@@ -1,13 +1,30 @@
 {
   "reviewed": true,
-  "reviewer": "Independent crosspin_review agent",
-  "review_scope": "Printed clevis change against ac0d041;geometry,load paths,retention,BOM and instructions",
+  "reviewer": "Independent metal_eye_review agent",
+  "review_scope": "T14 stock-metal pin-holder replacement against c51a6d4;currentgenerator,netCADsections,loadformulas,fit/motion artifacts,assembly and BOM handoff",
+  "native_sha256": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
   "important_findings_resolved": [
-    "Replaced obsolete47mm washer-support transverse formula with current cross-pin/heel equilibrium and outer-support bounds;included drawbolt slot section loss."
+    "Replaced larger12ODx6eyes withstock10ODx5WDS611-2005 sooutside-face33mm pinspanpassesretainedbriefscreenatminimumshoulderdiameter.",
+    "Reinforcedroofafterblindnutpocketsreducedspringbridgesection;includedexplicit18ODwasherreliefandactualCADnetsectionintegration.",
+    "Extendedneckrelieftocover11mmunthreadedtransition."
   ],
   "critical_or_important_open_issues": [],
-  "verified_max_plate_screen_MPa": 5.763374906941592,
-  "verified_brief_plate_screen_MPa": 8.645062360412387,
-  "followup": "Corrected calculation matches independent check;no additional important issue. Stale cantilever comment corrected to16.5mm.",
-  "physical_validation": false
+  "verified_max_roof_central_bound_MPa": 5.015482202020213,
+  "verified_max_roof_eccentric_MPa": 3.798722237799996,
+  "verified_max_plate_screen_MPa": 3.72662205237751,
+  "verified_max_pin_bending_MPa": 305.6329103030368,
+  "verified_brief_pin_bending_MPa": 458.4493654545552,
+  "scope_limits": [
+    "Eye values are nominal gross/net/bearing/thread screens,not peak curved-eye/neck stress orsupplierWLL.",
+    "Pin tensile-basedscreenisnotyield/fatiguequalification."
+  ],
+  "physical_unknowns": [
+    "Actualcasting/gap/flatgeometry",
+    "Supplierneckshape/tolerances",
+    "Printedholealignmentandtoolaccess",
+    "Clampseating/hotASAcreep/washerindentation",
+    "Nutretentionaftercycling"
+  ],
+  "physical_validation": false,
+  "standard_washer_correction": "M5DIN9021washer15OD5.3IDx1.2;recess1.2mm,10.8mmASAremaining,nut/tipcoordinatesunchanged."
 }

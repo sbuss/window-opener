@@ -96,7 +96,7 @@
   "keeper_length_mm": 22.0,
   "keeper_bolt_x_mm": 22.0,
   "keeper_bolt_length_mm": 20.0,
-  "front_capture_note": "Printed ASA clevis and stock5mm shoulder cross-pin;no bridge washer stack or custom metal keeper",
+  "front_capture_note": "Stock WDS steel eye bolts and5mmx35mm shoulder cross-pin on ASA flat jaw;no printed pin supports",
   "clear_tube_mount_zone_estimate_z_mm": [
     -406.61,
     -101.81
@@ -510,7 +510,7 @@
   "custom_metal_parts": 0,
   "asa_wheel_guard": false,
   "box_roof_thickness_mm": 12,
-  "front_keeper_architecture": "Printed ASA clevis with one smooth5mm shoulder cross-pin;M4 retaining nut;no keeper plate",
+  "front_keeper_architecture": "Two stock WDS steel eyes bolted through ASA flat jaw;35mm smooth5mm shoulder cross-pin",
   "asa_floor_inside_y_mm": -115.05000000000001,
   "asa_roof_posts": [
     [
@@ -549,17 +549,24 @@
     -24.35,
     -45.31
   ],
-  "asa_crosspin_bore_y_mm": -24.5,
+  "asa_crosspin_bore_y_mm": -24.35,
   "asa_crosspin_shoulder_mm": [
     5,
-    50
+    35
   ],
   "asa_crosspin_thread_mm": [
     4,
     5
   ],
-  "asa_front_cheek_inner_x_mm": 8.555000000000001,
-  "asa_front_cheek_outer_x_mm": 25.0,
+  "asa_front_eye_centres_x_mm": [
+    -14.0,
+    14.0
+  ],
+  "asa_front_eye_thickness_mm": 5.0,
+  "asa_front_eye_outer_x_mm": 16.5,
+  "asa_front_eye_bore_mm": 5,
+  "asa_eye_roof_pocket_bottom_y_mm": -51.35,
+  "asa_roof_front_rib_depth_mm": 8,
   "asa_pickup_mount_xz_mm": [
     -30.0,
     -32.0
@@ -586,9 +593,9 @@
       "dimensions_mm": [
         90.0,
         147.20000000000005,
-        16.233797478701373
+        24.233797478701348
       ],
-      "volume_mm3": 161382.24000367156,
+      "volume_mm3": 165069.76986590828,
       "rotation_axis": "x",
       "rotation_deg": -90
     },
@@ -599,9 +606,9 @@
       "dimensions_mm": [
         78.0,
         53.19,
-        27.030000000000037
+        25.180000000000025
       ],
-      "volume_mm3": 63102.93952369489,
+      "volume_mm3": 48644.5554336243,
       "rotation_axis": "x",
       "rotation_deg": 90
     },

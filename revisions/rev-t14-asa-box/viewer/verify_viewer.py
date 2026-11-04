@@ -18,6 +18,7 @@ checks['same_parameters'] = meta['parameters'] == data['parameters']
 checks['all_parts'] = len(meta['parts']) == len(data['parts'])
 colors=meta['displayColors']
 checks['steel_crosspin_visually_distinct_from_ASA']=colors['ASA_yoke_crosspin']!=colors['ASA_Front_jaw'] and colors['ASA_yoke_crosspin'][0]>.9 and colors['ASA_Front_jaw'][2]>colors['ASA_Front_jaw'][0]
+checks['both_pin_holders_stock_steel']=all(colors[n]!=colors['ASA_Front_jaw']and next(q for q in data['parts']if q['name']==n)['sku']=='WDS611-2005'for n in ['ASA_metal_eye_-14.0','ASA_metal_eye_14.0'])
 checks['stock_metal_not_classified_as_printed']=colors['ASA_crosspin_nut']!=colors['ASA_Front_jaw']
 max_error = 0
 indices = 0

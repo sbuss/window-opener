@@ -1,3 +1,43 @@
+## T14 stock steel pin holders — 2026-11-04
+
+Branch `codex/t14-crosspin-clamp`,follow-up to `c51a6d4`. Replaces both ASA
+cross-pin cheeks with two stock WDS611-2005 high-tensile steel swing bolts:
+5mm bore,10OD×5mm eye,M5stem,25mm center-to-tip and14mm thread. Stems bolt
+through the12mm printed jaw using recessed15ODwashers and M5plain nuts.
+The pin shortens to a5mm×35mm McMaster92981A911 shoulder screw;its M4plain
+nut retains it on the metal shoulder. No printed pin bearing or structural
+printed thread. All custom fabricated parts remain ASA. Eye supplier main
+geometry is modeled with a conservative neck envelope,not exact vendor CAD.
+
+Blind roof pockets clear the stock nuts/tips. A broad8mm front underside rib
+and explicit spring-washer relief recover the spring bridge section. The
+spring seat/preload,drive and Hall positions stay fixed. Only02_roof and
+04_front_jaw STLs change;the other six are byte-identical to`c51a6d4`.
+Matching native/STEP/STL,source/parameters,BOM,assembly/printing instructions,
+interactive single-model view,actual-CAD images and printer ZIP are updated.
+WDSUSitempage lists$11.12 per eye ($22.24pair),before destination shipping/tax;
+no delivered checkout quote or purchase.
+
+All120 native/export/interface checks pass;273 nominal exact-solid pairs show
+no unclassified collision. All90 linkage/release poses pass. Minimum sampled
+roof-to-eye-tip clearance1.52mm;roof-to-eye-nut3.54mm. Net CAD section integration
+includes slots,holes,recesses,rib and washer relief. At209N spring load,the
+roof central-load bound is5.015MPa (actual eccentric3.799MPa),jaw combined
+screen3.727MPa and eye-washer ASA bearing2.814MPa. The5mm pin calculation uses
+the33mm outside-face support span and minimum4.928mm catalog diameter:
+305.6MPa maximum/458.4MPa brief sensitivity,below the retained483MPa assumed
+screen. Independent review caught and resolved the first pocket/large-eye
+alternatives and reproduced the final global calculations. Viewer packaging,
+8,460 transformed point poses and120 fixed-scale camera poses pass.
+
+Digital prototype validation only. Eye nominal section/bearing/thread and pin
+tensile-based screens are not peak curved-eye/neck,yield,fatigue or supplierWLL
+qualification. Actual supplier neck/tolerances,casting/gap/flat fit,printed-hole
+alignment,tool access,clamp seating,hot ASA creep/washer indentation and nut
+retention after cycling remain physical commissioning checks. Retained T13
+roof/endpoint measurements are still unconfirmed. No supplier upload,order or
+remote push;earlier milestones and native models remain preserved.
+
 ## T14 printed/metal material display clarified — 2026-11-04
 
 Presentation-only follow-up on `codex/t14-crosspin-clamp`. The cross-pin in the

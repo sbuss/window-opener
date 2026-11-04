@@ -16,15 +16,15 @@ PRINT QUANTITIES:
 
 If the T13 switch collars and M5.2 magnet capsules are already printed in ASA,
 reuse them;their geometry is unchanged. The other five prints are T14-specific. The wheel guard is removed;discard obsolete03_nose files.
-Use the updated04_front_jaw and06_pickup_bracket for the cross-pin clamp.
-The other six STLs are unchanged from the exposed-wheel release.
+Reprint updated02_roof and04_front_jaw for the stock steel eye-bolt mount.
+The other six STLs are unchanged from the c51a6d4 cross-pin release.
 All custom fabricated pieces are ASA;stock motor/bearings/hinge/spring/steel
 fasteners and load-spreading washers are NOT printed substitutes.
 
 Inspect actual support/bridge layers. Roof nut pockets and the hanger/Hall/
 switch arms may need small supports. No printer-specific G-code is supplied.
 Use6wall/solid structural settings;the earlier25-35%fit-copy settings do notapply.
-The five new parts have about0.68kg nominal solid ASA volume,plus supports/brims.
+The five new parts have about0.67kg nominal solid ASA volume,plus supports/brims.
 
 This is a powered-prototype design with digital fit/load checks. Real site,
 printed fit,layer quality and warm loaded commissioning remain necessary.

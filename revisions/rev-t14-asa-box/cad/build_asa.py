@@ -102,6 +102,8 @@ tray=tray.removeSplitter();add('ASA_Main_tray',tray,note='10mm floor,7mm walls,i
 # Roof has a broad local spring pad; all other underside stays above the motor.
 roof=xzface(rounded(-45,BACK+11.3,90,(-22.)-(BACK+11.3),3),TOP).extrude(V(0,12,0))
 roof=roof.fuse(xzface(rounded(-37.7,-77,75.4,33,3),SEAT).extrude(V(0,TOP-SEAT+.1,0)))
+rib=box(-37.7,SEAT-8,-53.9,75.4,8.1,9.9).cut(cyl(9.6,9,(SX,SEAT-8.1,SZ)))
+roof=roof.fuse(rib)
 roof=roof.cut(slot_y(SX,SZ,5.75,6,SEAT-1,20))
 # 0.8mm real geometric keepout around the motor behind the spring pad.
 motor_keep=cyl(19.9,23.5,(0,P['roller_center_y_mm']+7,-98.85),(0,0,1))
@@ -118,22 +120,32 @@ for x in(-9,9):roof=roof.cut(cyl(6.5,20,(x,H.y-9,BACK+10),(0,0,1)))
 for x in(-9,9):
  cut=cyl(7,35,(x,H.y+9,BACK-1),(0,0,1));cut.rotate(H,V(1,0,0),-3);roof=roof.cut(cut)
 for x in(-23.5,23.5):roof=roof.cut(cyl(8,9,(x,-50,-37.31)))
+# Blind clearance for the two stock eye-bolt nuts/tips during housing rocking.
+# These are clearance pockets,not bearing bores or pin supports.
+for x in(-14.,14.):roof=roof.cut(cyl(8.5,6.5,(x,-51.35,-45.31)))
 roof=roof.removeSplitter();add('ASA_Roof_bridge',roof,note='Structural screw-on roof; wide spring seat supported by both box sidewalls. Remove before motor service.')
-# Printed capture clevis: one stock smooth5mm shoulder pin crosses above the
-# steel yoke leg. Thick ASA cheeks carry pin bearing loads;no thin plastic lip.
+# Two purchased WDS steel swing bolts replace both printed pin eyes.
+# Supplier-dimension envelope:5mm bore,10OD eye,5mm eye thickness,
+#25mm eye-centre-to-tip,14mm threaded length. Conservative5.5OD neck allowance.
+# Catalog shape is simplified;neck clearance is larger than its nominal shank.
 jaw=xzface(rounded(-39,-76,78,53.19,4),-43.33).extrude(V(0,12,0))
-PIN_Y=-24.35;BORE_Y=-24.50;PIN_Z=-45.31;INNER=16.51/2+.30;OUTER=25.
-for xx in(-OUTER,INNER):
- cheek=box(xx,-31.33,-54.81,OUTER-INNER,15.03,30)
- # Smooth saddle bores;0.15mm radial offset shows the loaded upper contact.
- cheek=cheek.cut(cyl(2.65,52,(-26,BORE_Y,PIN_Z),(1,0,0)))
- cheek=cheek.cut(cyl(22,19.2,(0,0,-44.91),(0,0,1)))
- jaw=jaw.fuse(cheek)
-# Shoulder length50mm spans the50mm body directly. Its head and retaining
-# nut retain the pin laterally;this is not an axial-preload clamp on ASA.
-pin=cyl(2.5,50,(-25,PIN_Y,PIN_Z),(1,0,0)).fuse(cyl(4.5,4,(-29,PIN_Y,PIN_Z),(1,0,0))).fuse(cyl(2,5,(25,PIN_Y,PIN_Z),(1,0,0)))
-add('ASA_yoke_crosspin',pin,'adapter','Stock5mm shoulder x50mm;M4x0.7x5 threaded end;head9ODx4. Smooth shoulder takes yoke contact,not threads.','McMaster92981A779')
-add('ASA_crosspin_nut',nut(25,PIN_Y,PIN_Z,7,3.2,(1,0,0),2),'adapter','M4 plain nut seats on steel shoulder;retain with medium-strength threadlocker.1.8mm thread beyond nut.','DIN934 M4 A2')
+PIN_Y=-24.35;PIN_Z=-45.31;EYE_X=14.;EYE_T=5.;OUTER=EYE_X+EYE_T/2
+for x in(-EYE_X,EYE_X):
+ eye=cyl(5,EYE_T,(x-EYE_T/2,PIN_Y,PIN_Z),(1,0,0))
+ neck=cyl(2.75,11,(x,PIN_Y-11,PIN_Z))
+ stem=cyl(2.5,25,(x,PIN_Y-25,PIN_Z))
+ eye=union(eye,neck,stem).cut(cyl(2.5,EYE_T+2,(x-EYE_T/2-1,PIN_Y,PIN_Z),(1,0,0))).removeSplitter()
+ add('ASA_metal_eye_'+str(x),eye,'adapter','Stock WDS611-2005 high-tensile black-finished steel swing bolt;5mm eye,10OD,5mm eye thickness,M5;25mm eye-center-to-tip,14mm thread. Simplified catalog envelope with conservative neck allowance.','WDS611-2005')
+ # Free-running stem and neck;no printed pin bore or threaded ASA.
+ jaw=jaw.cut(cyl(2.8,15,(x,-44,PIN_Z))).cut(cyl(3.25,5.5,(x,-36.33,PIN_Z)))
+ jaw=jaw.cut(cyl(7.7,1.3,(x,-43.43,PIN_Z)))
+ add('ASA_eye_washer_'+str(x),washer(7.5,2.65,1.2,(x,-43.33,PIN_Z)),'adapter','Stock15ODx1.2 washer recessed1.2mm into jaw underside;transfers eye-bolt tension into thick plate.','DIN9021 M5 15OD x1.2')
+ add('ASA_eye_nut_'+str(x),nut(x,-47.33,PIN_Z,8,4,hole=2.5),'adapter','M5 plain nut with metal-only threadlocker;adjust to seat jaw under yoke;2.02mm nominal thread projection. Not a printed thread.','DIN934 M5 A2')
+#35mm shoulder spans the33mm outside-to-outside eye envelope with2mm total
+# axial freedom. Nut seats on metal shoulder,never squeezes printed material.
+pin=cyl(2.5,35,(-17.5,PIN_Y,PIN_Z),(1,0,0)).fuse(cyl(4.5,4,(-21.5,PIN_Y,PIN_Z),(1,0,0))).fuse(cyl(2,5,(17.5,PIN_Y,PIN_Z),(1,0,0)))
+add('ASA_yoke_crosspin',pin,'adapter','Stock5mm shoulder x35mm;M4x0.7x5 threaded end;head9ODx4. Smooth shoulder takes yoke and stock eye contact,not threads.','McMaster92981A911')
+add('ASA_crosspin_nut',nut(17.5,PIN_Y,PIN_Z,7,3.2,(1,0,0),2),'adapter','M4 plain nut seats on steel shoulder;retain with medium-strength threadlocker.1.8mm thread beyond nut.','DIN934 M4 A2')
 # Independent Hall foot on a printed boss outside the left cheek. The sensor
 # pocket stays fixed;its attachment no longer shares a front-clamp screw.
 HX,HZ=-30.,-32.
@@ -146,7 +158,7 @@ cap('ASA_pickup_screw',HX,-14.15,HZ,30,axis=(0,-1,0),group='adapter')
 hnut('ASA_pickup_nut',HX,-40.15,HZ,group='adapter')
 add('ASA_pickup_spreader',washer(6,2.2,1,(HX,-35.15,HZ)),'adapter','Steel washer above captive nut spreads Hall-foot fixing load.','M4 washer 12OD x1')
 jaw=jaw.cut(slot_y(SX,SZ,2.75,6,-45,18)).removeSplitter()
-add('ASA_Front_jaw',jaw,'adapter','12mm ASA jaw with two thick cheeks and one stock smooth5mm cross-pin over the yoke leg. No metal keeper plate or large bridge washers.')
+add('ASA_Front_jaw',jaw,'adapter','12mm ASA lower jaw with two bolted-on stock steel eyes and35mm smooth cross-pin. No printed pin holders or pin bores.')
 for n in ['Front_slot_bottom_washer','Front_slot_jamnut']:
  items[n]['shape'].translate(V(0,-8.825,0));items[n].pop('native_nominal',None)
 carrier=items['Hall_carrier_ASA']['shape']
@@ -172,10 +184,10 @@ for x in(-9,9):
  cut=cyl(2.4,16,(x,H.y+9,H.z-1),(0,0,1));cut.rotate(H,V(1,0,0),-3);hanger=hanger.cut(cut)
 hanger=hanger.removeSplitter();add('ASA_Rear_hanger',hanger,'adapter','12mm ASA saddle with27.4mm concave tube seat and11mm hinge pad,with side gussets; stock U-bolt and hinge retained.')
 # Preserve original spring physics and working hardware datums.
-P.update(revision='T14 — printed ASA structural box',status='T14 digital working-prototype design;physical commissioning required',body_floor_mm=10,print_material='ASA',custom_CNC_parts=0,custom_metal_parts=0,base_thickness_mm=10,body_wall_mm=7,body_width_mm=90,body_length_mm=164.5,asa_wheel_guard=False,box_roof_thickness_mm=12,cover_architecture='Structural ASA roof with six M4 screws and captive nuts; exposed wheel, no nose guard',spring_architecture='Stock coil bears on local roof pad; bridge carries load to both sidewalls',front_keeper_architecture='Printed ASA clevis with one smooth5mm shoulder cross-pin;M4 retaining nut;no keeper plate',physical_validation=False,asa_floor_inside_y_mm=F,asa_roof_posts=posts,asa_print_bed_mm=[200,200],asa_roof_gap_mm=.3,asa_rear_saddle_radius_mm=13.7,asa_crosspin_xyz_mm=[0,PIN_Y,PIN_Z],asa_crosspin_bore_y_mm=BORE_Y,asa_crosspin_shoulder_mm=[5,50],asa_crosspin_thread_mm=[4,5],asa_front_cheek_inner_x_mm=INNER,asa_front_cheek_outer_x_mm=OUTER,asa_pickup_mount_xz_mm=[HX,HZ],asa_collision_threshold_mm3=.025)
+P.update(revision='T14 — printed ASA structural box',status='T14 digital working-prototype design;physical commissioning required',body_floor_mm=10,print_material='ASA',custom_CNC_parts=0,custom_metal_parts=0,base_thickness_mm=10,body_wall_mm=7,body_width_mm=90,body_length_mm=164.5,asa_wheel_guard=False,box_roof_thickness_mm=12,cover_architecture='Structural ASA roof with six M4 screws and captive nuts; exposed wheel, no nose guard',spring_architecture='Stock coil bears on local roof pad; bridge carries load to both sidewalls',front_keeper_architecture='Two stock WDS steel eyes bolted through ASA flat jaw;35mm smooth5mm shoulder cross-pin',physical_validation=False,asa_floor_inside_y_mm=F,asa_roof_posts=posts,asa_print_bed_mm=[200,200],asa_roof_gap_mm=.3,asa_rear_saddle_radius_mm=13.7,asa_crosspin_xyz_mm=[0,PIN_Y,PIN_Z],asa_crosspin_bore_y_mm=PIN_Y,asa_crosspin_shoulder_mm=[5,35],asa_crosspin_thread_mm=[4,5],asa_front_eye_centres_x_mm=[-EYE_X,EYE_X],asa_front_eye_thickness_mm=EYE_T,asa_front_eye_outer_x_mm=OUTER,asa_front_eye_bore_mm=5,asa_eye_roof_pocket_bottom_y_mm=-51.35,asa_roof_front_rib_depth_mm=8,asa_pickup_mount_xz_mm=[HX,HZ],asa_collision_threshold_mm3=.025)
 for stack in P['drive_mount_stacks']:
  stack.update(base_thickness_mm=10,washer_thickness_mm=1 if stack['part']=='Motor_clamp_37'else 3,screw_length_mm=25 if stack['part']=='Motor_clamp_37'else 20,thread_insertion_mm=4,head_style='DIN912 socket cap with flat washer;length under head')
-P.update(motor_architecture='Stock37mm clamp,10mm spacers,M4x25 socket cap with1mm washer;4mm engagement',bearing_architecture='Stock cartridge in bought32mm clamp,3mm spacers,M4x20 socket cap with3x1mm washers;4mm engagement',main_screw='M4 DIN912 and DIN7991 stock screws with steel nuts/washers',head_conduit_location='One rear entry through4.7498mm local ASA seat in11mm rear wall',front_capture_note='Printed ASA clevis and stock5mm shoulder cross-pin;no bridge washer stack or custom metal keeper',cover_fasteners_xz_mm=posts)
+P.update(motor_architecture='Stock37mm clamp,10mm spacers,M4x25 socket cap with1mm washer;4mm engagement',bearing_architecture='Stock cartridge in bought32mm clamp,3mm spacers,M4x20 socket cap with3x1mm washers;4mm engagement',main_screw='M4 DIN912 and DIN7991 stock screws with steel nuts/washers',head_conduit_location='One rear entry through4.7498mm local ASA seat in11mm rear wall',front_capture_note='Stock WDS steel eye bolts and5mmx35mm shoulder cross-pin on ASA flat jaw;no printed pin supports',cover_fasteners_xz_mm=posts)
 # Export exact neutral print masters, their bed-ready orientations and native
 # installed assembly. Limit collars use their already-validated T13 masters.
 masters={'ASA_Main_tray':('01_chassis',90,'x'),'ASA_Roof_bridge':('02_roof',-90,'x'),'ASA_Front_jaw':('04_front_jaw',90,'x'),'ASA_Rear_hanger':('05_rear_hanger',90,'y'),'Hall_carrier_ASA':('06_pickup_bracket',90,'y')}

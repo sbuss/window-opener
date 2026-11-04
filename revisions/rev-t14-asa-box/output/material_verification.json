@@ -1,11 +1,17 @@
 {
   "passed": true,
-  "presentation_only": true,
-  "preserved_geometry_files": 26,
-  "crosspin_material": "Stock alloy steel McMaster92981A779",
+  "presentation_only": false,
+  "checks": {
+    "two_stock_metal_pin_eyes": true,
+    "eyes_display_as_dark_steel": true,
+    "pin_is_stock_35mm": true,
+    "no_printed_pin_cheeks": true
+  },
+  "native_sha256": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
+  "crosspin_material": "Stock alloy steel McMaster92981A911",
+  "pin_holder_material": "Stock high-tensile steel WDS611-2005",
   "pin_diameter_mm": 5,
   "measured_gap_mm": 5.34,
   "nominal_gap_clearance_mm": 0.34,
-  "printed_parts_outside_gap": true,
   "physical_validation": false
 }

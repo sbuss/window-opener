@@ -4,6 +4,7 @@
     "same_parameters": true,
     "all_parts": true,
     "steel_crosspin_visually_distinct_from_ASA": true,
+    "both_pin_holders_stock_steel": true,
     "stock_metal_not_classified_as_printed": true,
     "all_triangle_indices_exact": true,
     "float32_error_under_0_00004mm": true,
@@ -12,7 +13,7 @@
     "all_page_assets_local_and_present": true,
     "javascript_syntax": true
   },
-  "exact_triangles": 675920,
+  "exact_triangles": 683074,
   "max_float32_error_mm": 7.61718749231477e-06,
   "local_links_checked": 14,
   "preserved_files": [

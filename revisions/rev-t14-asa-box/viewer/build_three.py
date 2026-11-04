@@ -46,6 +46,8 @@ def build(source, data, output):
             display_colors[name] = [.24,.55,.68]
         elif name.startswith('ASA_'):
             display_colors[name] = [.81,.84,.88]
+    for name in display_colors:
+        if name.startswith('ASA_metal_eye_'):display_colors[name]=[.30,.33,.36]
     display_colors['ASA_yoke_crosspin'] = [.94,.95,.97]
     metadata = {'parameters': data['parameters'], 'parts': [],
                 'displayColors': display_colors}

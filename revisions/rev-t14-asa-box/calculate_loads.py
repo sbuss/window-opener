@@ -1,108 +1,82 @@
-"""Transparent hand-calculation screen, not FEA or a hot ASA life rating."""
+"""Reproducible prototype load screen from net CAD sections;not FEA/hot life rating."""
 from pathlib import Path
 import json,math
 R=Path(__file__).resolve().parent;P=json.loads((R/'cad/parameters.json').read_text())
-# Deliberately reduced assumptions, not vendor data at temperature. Full-solid
-# structural parts required. Datasheet values cannot define long-term creep.
-E=500.;sustained_screen=6.;brief_screen=10.
-seat_t=(-46)-P['spring_ledge_under_y_mm'];net_bridge_depth=33-(11.5+6)
-Z=net_bridge_depth*seat_t**2/6;I=net_bridge_depth*seat_t**3/12
+S=json.loads((R/'output/section_properties.json').read_text());J=json.loads((R/'output/build_report.json').read_text())
+assert S['native_sha256']==J['native_sha256'],'Stale net sections'
+sections=S['sections'];E=500.;sustained_screen=6.;brief_screen=10.
+roof=sections['ASA_Roof_bridge'];jaw=sections['ASA_Front_jaw'];fore=sections['ASA_Front_jaw_foreaft']
+position=lambda row:row['position_mm']
+a=P['asa_front_eye_outer_x_mm'];half_strip=16.51/2;pin_d=5-.072
+pin_span=2*a # Bound bearing at the outer faces,not nominal eye centers.
 cases=[]
 for F in[154.798112,209.066416,313.599624]:
- bridge_stress=F*76/4/Z
- bridge_deflection=F*76**3/(48*E*I)
- # Front jaw: conservative effective48mm strip,16.5mm fore/aft cantilever,
- # plus an independently screened off-center cross-bending component.
- jaw_fore=6*F*abs(61.81+P['asa_crosspin_xyz_mm'][2])/(48*12**2)
- rear_hinge=6*F*20/(44*11**2)
- roof_fore=6*F*20.19/(76*12**2)
- # Positive normal reactions at the rear cross-pin and front underside heel.
- # Heel patch spansZ=-37.31..-22.81;its centroid is-30.06. This includes the
- # spring's fore/aft overhang rather than treating pin load as simplyF.
- pin_load=F*((61.81-30.06)/(abs(P['asa_crosspin_xyz_mm'][2])-30.06));heel_load=pin_load-F
- # Equal/opposite transverse contact-centroid offsets balanceX=-18mm spring
- # eccentricity. Both centroids must remain inside the16.51mm steel strip.
+ # Positive pin/heel reactions needed to balance the spring overhang.
+ pin_load=F*(61.81-30.06)/(abs(P['asa_crosspin_xyz_mm'][2])-30.06);heel_load=pin_load-F
  contact_centre=18*F/(pin_load+heel_load)
- heel_contact_width=3*(16.51/2-contact_centre) # triangular edge pressure
+ heel_contact_width=3*(half_strip-contact_centre)
  heel_peak=2*heel_load/(heel_contact_width*14.5)
- # Replace the former47mm washer-support model with the actual pin/heel
- # system. Bound cheek reaction locations by their outer faces(+/-25mm),
- # sweep admissible pin/heel contact centroids within the steel strip,and
- # check section loss through the6mm-travel/5.5mm-wide drawbolt slot.
- a=P['asa_front_cheek_outer_x_mm'];half_strip=16.51/2
+ # Roof simple beam: ±38mm supports,point force atX=-18. Actual CAD section
+ # retains slots,recesses and front rib/washer relief. Also report the stronger
+ # central-load/global-minimum-Z bound,so improvement is not a load-model switch.
+ roof_moment=lambda x:F*(56/76*max(0,x+38)-max(0,x+18))
+ roof_stress=max(abs(roof_moment(position(r)))/r['section_modulus_mm3']for r in roof)
+ roof_bound=F*76/4/min(r['section_modulus_mm3']for r in roof)
+ # Castigliano/unit-load integral of M(x)^2/EI for deflection at the spring.
+ energies=[(roof_moment(position(r))/F)**2/r['Izz_mm4']for r in roof]
+ roof_deflection=F/E*sum((energies[i]+energies[i+1])/2*(position(roof[i+1])-position(roof[i]))for i in range(len(roof)-1))
+ # Fore/aft jaw bending uses the actual net section at eachZ,including both
+ # stem/neck holes,washer counterbores,drawbolt slot and Hall nut pocket.
+ fore_moment=lambda z:-F*max(0,z+61.81)+pin_load*max(0,z- P['asa_crosspin_xyz_mm'][2])-heel_load*max(0,z+30.06)
+ jaw_fore=max(abs(fore_moment(position(r)))/r['section_modulus_mm3']for r in fore)
+ # Roll: sweep all kinematically admissible pin/heel contact centroids in the
+ # measured16.51mm strip. Bound supports at±16.5mm eye outer faces rather than
+ # actual±14mm stem centers. Use actual net CAD section moduli,not solid plate.
  heel_min=max(-half_strip,(18*F-pin_load*half_strip)/heel_load)
  heel_max=min(half_strip,(18*F+pin_load*half_strip)/heel_load)
- jaw_cross=0.;cross_moment=0.;cross_location=None
- slot_x=[-18-2.75+5.5*i/100 for i in range(101)]
+ cross=0.;critical=None
  for i in range(2001):
-  xh=heel_min+(heel_max-heel_min)*i/2000
-  xp=(-18*F+heel_load*xh)/pin_load
-  left_reaction=pin_load*(a-xp)/(2*a)
-  for xx in [-a,-18,xh,a]+slot_x:
-   moment=abs(left_reaction*(xx+a)-F*max(0,xx+18)-heel_load*max(0,xx-xh))
-   cut_depth=6+2*math.sqrt(max(0,2.75**2-(xx+18)**2)) if abs(xx+18)<=2.75 else 0
-   stress=6*moment/((53.19-cut_depth)*12**2)
-   cross_moment=max(cross_moment,moment)
-   if stress>jaw_cross:jaw_cross=stress;cross_location=dict(section_x_mm=xx,heel_centroid_x_mm=xh,pin_centroid_x_mm=xp,net_section_depth_mm=53.19-cut_depth)
-
- cheek_t=P['asa_front_cheek_outer_x_mm']-P['asa_front_cheek_inner_x_mm']
- bearing=pin_load/(5*cheek_t) # deliberately put entire reaction on one cheek
- upper_ligament=-16.3-(-24.5+2.65)
- # Fore shear plane loses some inner top material to the casting relief.
- # Integrate its remaining ligament across cheek thickness;rear plane is full.
- dx=cheek_t/2000
- fore_area=sum(max(0,min(-16.3,-math.sqrt(max(0,22**2-(P['asa_front_cheek_inner_x_mm']+(i+.5)*dx)**2)))+21.85)*dx for i in range(2000))
- shear_area=fore_area+cheek_t*upper_ligament
- cheek_shear=pin_load/shear_area
- cheek_net=pin_load/(cheek_t*(30-5.3))
- pin_span=P['asa_front_cheek_outer_x_mm']+P['asa_front_cheek_inner_x_mm']
- pin_moment=pin_load*pin_span/4 # conservative central point contact
- pin_stress=32*pin_moment/(math.pi*5**3)
- pin_deflection=pin_load*pin_span**3/(48*200000*(math.pi*5**4/64))
- # Roof nut has a12OD spreader and four millimetres of ASA above its pocket.
- roof_per_bolt=F/4 # four nearest fasteners conservatively take the full load
- washer_pressure=roof_per_bolt/(math.pi*(6**2-2.2**2))
- roof_punch=roof_per_bolt/(2*math.pi*6*3.8)
- cases.append(dict(force_N=F,roof_bridge_bending_MPa=bridge_stress,
- roof_bridge_simple_beam_deflection_mm=bridge_deflection,
- roof_foreaft_bending_MPa=roof_fore,front_jaw_foreaft_MPa=jaw_fore,
- front_jaw_cross_bending_MPa=jaw_cross,front_jaw_cross_max_moment_Nmm=cross_moment,front_jaw_cross_governing_section=cross_location,front_jaw_combined_screen_MPa=jaw_fore+jaw_cross,
- rear_hinge_pad_bending_MPa=rear_hinge,crosspin_reaction_N=pin_load,heel_reaction_N=heel_load,
- contact_centroid_offset_x_mm=contact_centre,heel_triangular_contact_width_mm=heel_contact_width,heel_peak_bearing_MPa=heel_peak,
- cheek_bearing_MPa=bearing,cheek_shear_out_MPa=cheek_shear,cheek_net_tension_MPa=cheek_net,crosspin_bending_MPa=pin_stress,crosspin_deflection_mm=pin_deflection,
- roof_spreader_bearing_MPa=washer_pressure,roof_pocket_punch_shear_MPa=roof_punch))
+  xh=heel_min+(heel_max-heel_min)*i/2000;xp=(-18*F+heel_load*xh)/pin_load
+  left=pin_load*(a-xp)/(2*a)
+  for r in jaw:
+   x=position(r);moment=left*max(0,x+a)+(pin_load-left)*max(0,x-a)-F*max(0,x+18)-heel_load*max(0,x-xh)
+   stress=abs(moment)/r['section_modulus_mm3']
+   if stress>cross:cross=stress;critical=dict(section_x_mm=x,heel_centroid_x_mm=xh,pin_centroid_x_mm=xp,moment_Nmm=moment,section_modulus_mm3=r['section_modulus_mm3'])
+ pin_stress=32*(pin_load*pin_span/4)/(math.pi*pin_d**3)
+ pin_deflection=pin_load*pin_span**3/(48*200000*(math.pi*pin_d**4/64))
+ # Deliberately put the complete pin reaction into one steel eye and washer.
+ eye_net=pin_load/((10-5)*5);eye_bearing=pin_load/(5*5);eye_thread=pin_load/14.2
+ eye_pressure=pin_load/(math.pi*(7.5**2-2.65**2));eye_punch=pin_load/(2*math.pi*7.5*10.8)
+ roof_per=F/4
+ cases.append(dict(force_N=F,roof_bridge_bending_MPa=roof_bound,roof_actual_eccentric_bending_MPa=roof_stress,roof_bridge_simple_beam_deflection_mm=roof_deflection,
+  roof_foreaft_bending_MPa=6*F*20.19/(76*12**2),front_jaw_foreaft_MPa=jaw_fore,front_jaw_cross_bending_MPa=cross,front_jaw_cross_governing_section=critical,front_jaw_combined_screen_MPa=jaw_fore+cross,
+  rear_hinge_pad_bending_MPa=6*F*20/(44*11**2),crosspin_reaction_N=pin_load,heel_reaction_N=heel_load,contact_centroid_offset_x_mm=contact_centre,heel_triangular_contact_width_mm=heel_contact_width,heel_peak_bearing_MPa=heel_peak,
+  stock_eye_net_tension_MPa=eye_net,stock_eye_bearing_MPa=eye_bearing,stock_eye_M5_thread_tension_MPa=eye_thread,eye_washer_ASA_bearing_MPa=eye_pressure,eye_washer_ASA_punch_shear_MPa=eye_punch,crosspin_bending_MPa=pin_stress,crosspin_deflection_mm=pin_deflection,
+  roof_spreader_bearing_MPa=roof_per/(math.pi*(6**2-2.2**2)),roof_pocket_punch_shear_MPa=roof_per/(2*math.pi*6*3.8)))
 nom,maxcase,proof=cases
-# Box longitudinal bending screen: treat only two7mm sidewalls as beams,
-# omitting the10mm floor,roof and posts;150N at180mm ahead of rear support.
-wall_height=57.05;boxZ=2*7*wall_height**2/6
-boxstress=150*180/boxZ
-#4N m abnormal torsion sensitivity as a closed thin-walled rectangular box.
-torsion=4000/(2*(76*57.05)*7)
+boxstress=150*180/(2*7*57.05**2/6);torsion=4000/(2*76*57.05*7)
 checks={
  'max_spring_within_catalog':maxcase['force_N']<=209.067,
- 'nominal_and_max_roof_under_assumed_6MPa':all(q['roof_bridge_bending_MPa']<sustained_screen for q in cases[:2]),
- 'front_jaw_max_under_assumed_6MPa':maxcase['front_jaw_combined_screen_MPa']<sustained_screen,
- 'rear_hinge_max_under_assumed_6MPa':maxcase['rear_hinge_pad_bending_MPa']<sustained_screen,
- '313N_local_screen_under_assumed_10MPa':max(proof['roof_bridge_bending_MPa'],proof['front_jaw_combined_screen_MPa'],proof['rear_hinge_pad_bending_MPa'])<brief_screen,
- 'box150N_under_assumed_6MPa':boxstress<sustained_screen,
- 'floor_washer_300N_bearing_under_6MPa':300/(math.pi*(6**2-2.2**2))<sustained_screen,
- 'contact_centroids_within_yoke':all(q['contact_centroid_offset_x_mm']<16.51/2 for q in cases),
- 'heel_peak_bearing_under_assumed_6MPa':maxcase['heel_peak_bearing_MPa']<sustained_screen,
- 'cheek_bearing_under_assumed_6MPa':maxcase['cheek_bearing_MPa']<sustained_screen,
- 'cheek_shear_out_under_assumed_3MPa':maxcase['cheek_shear_out_MPa']<sustained_screen/2,
- 'cheek_net_tension_under_assumed_6MPa':maxcase['cheek_net_tension_MPa']<sustained_screen,
- 'brief_cheek_and_heel_under_assumed_10MPa':max(proof['cheek_bearing_MPa'],proof['heel_peak_bearing_MPa'])<brief_screen,
- 'brief_cheek_shear_under_assumed_5MPa':proof['cheek_shear_out_MPa']<brief_screen/2,
- 'stock_pin_all_cases_under_half_published_tensile':max(q['crosspin_bending_MPa']for q in cases)<(140000*.006894757293)/2,
+ 'max_roof_central_bound_under_assumed_6MPa':maxcase['roof_bridge_bending_MPa']<6,
+ 'max_roof_eccentric_under_assumed_6MPa':maxcase['roof_actual_eccentric_bending_MPa']<6,
+ 'front_jaw_max_under_assumed_6MPa':maxcase['front_jaw_combined_screen_MPa']<6,
+ 'rear_hinge_max_under_assumed_6MPa':maxcase['rear_hinge_pad_bending_MPa']<6,
+ '313N_local_screen_under_assumed_10MPa':max(proof['roof_bridge_bending_MPa'],proof['front_jaw_combined_screen_MPa'],proof['rear_hinge_pad_bending_MPa'])<10,
+ 'contact_centroids_within_yoke':all(q['contact_centroid_offset_x_mm']<half_strip for q in cases),
+ 'heel_bearing_under_assumed_6_10MPa':maxcase['heel_peak_bearing_MPa']<6 and proof['heel_peak_bearing_MPa']<10,
+ 'eye_washer_bearing_under_assumed_6_10MPa':maxcase['eye_washer_ASA_bearing_MPa']<6 and proof['eye_washer_ASA_bearing_MPa']<10,
+ 'eye_washer_punch_under_assumed_3_5MPa':maxcase['eye_washer_ASA_punch_shear_MPa']<3 and proof['eye_washer_ASA_punch_shear_MPa']<5,
+ 'steel_eye_nominal_sections_under_assumed_150MPa':max(proof['stock_eye_net_tension_MPa'],proof['stock_eye_bearing_MPa'],proof['stock_eye_M5_thread_tension_MPa'])<150,
+ 'stock_pin_all_cases_under_half_published_tensile':max(q['crosspin_bending_MPa']for q in cases)<140000*.006894757293/2,
  'roof_deflection_max_under_1mm_assumed_E':maxcase['roof_bridge_simple_beam_deflection_mm']<1,
+ 'box150N_under_assumed_6MPa':boxstress<6,
+ 'floor_washer_300N_bearing_under_6MPa':300/(math.pi*(6**2-2.2**2))<6,
 }
-report=dict(revision='T14',passed=all(checks.values()),checks=checks,
- method='Simple beam/net-section and bearing screens; no FEA,stress concentrations,joint slip or creep-life prediction.',
- assumptions=dict(temperature_target_C=60,ASA_effective_E_MPa=E,ASA_sustained_screen_MPa=sustained_screen,ASA_brief_screen_MPa=brief_screen,hot_values_are_designer_assumptions=True,solid_infill_required=True,cheek_whole_pin_reaction_on_one_side=True,heel_patch_depth_mm=14.5,heel_patch_centroid_z_mm=-30.06,cheek_casting_relief_in_shear_area=True,jaw_cross_support_bound_x_mm=[-25,25],jaw_cross_contact_centroid_samples=2001,jaw_cross_slot_section_samples=101,jaw_combination='Sum of separate absolute bending maxima;conservative scalar screen,not a stress tensor or single-point FEA.',pin_smooth_diameter_mm=5,pin_tensile_psi=140000,pin_bending_screen_fraction_of_tensile=.5,pin_strength_source='https://www.mcmaster.com/products/metric-steel-shoulder-screws/',roof_net_depth_mm=net_bridge_depth,roof_loaded_thickness_mm=seat_t,physical_proof=False),
- spring_cases=cases,box_sidewall_only_bending_MPa=boxstress,floor_spreader_300N_bearing_MPa=300/(math.pi*(6**2-2.2**2)),floor_spreader_note='Four recessed12OD steel washers under stock spacers;300N per-seat sensitivity includes assumed bolt preload,not a published tightening torque.',closed_box_4Nm_torsion_shear_MPa=torsion,
- clamp_preload_note='Front clevis is seated by the spring load;cross-pin nut is retention only,not vertical jaw preload. Use flat washers and captive nuts elsewhere. Snug without crushing; published metal bolt torques are unsuitable for ASA. Actual grip/retightening/creep require hot-cycle check.',
- actual_motor_thermal_qualification=False,
- source='https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf',
- source_scope='ASA supplier room-temperature data/HDT and print dependence only; not a source for the assumed hot allowables.')
+report=dict(revision='T14 metal-eye update',native_sha256=J['native_sha256'],passed=all(checks.values()),checks=checks,
+ method='Net planar CAD section integration and simple beam/contact screens;no FEA,stress concentrations,joint slip or creep-life prediction.',
+ assumptions=dict(temperature_target_C=60,ASA_effective_E_MPa=E,ASA_sustained_screen_MPa=6,ASA_brief_screen_MPa=10,hot_values_are_designer_assumptions=True,solid_infill_required=True,whole_pin_reaction_on_one_eye_and_washer=True,heel_patch_depth_mm=14.5,heel_patch_centroid_z_mm=-30.06,jaw_cross_support_bound_x_mm=[-a,a],jaw_cross_contact_centroid_samples=2001,jaw_combination='Sum of separate absolute bending maxima;conservative scalar screen,not stress tensor.',pin_minimum_diameter_mm=pin_d,pin_outside_face_span_mm=pin_span,pin_tensile_psi=140000,pin_bending_screen_fraction_of_tensile=.5,pin_strength_source='https://www.mcmaster.com/products/metric-steel-shoulder-screws/',eye_source='https://www.wdscomponents.com/en-us/m5-x-25-x-5-swing-bolt-steel',steel_eye_stress_screen_MPa=150,eye_screen_scope='Nominal net/bearing/thread stresses only;curved-eye/neck peak stresses not calculated.',steel_eye_screen_is_assumed_not_published_WLL=True,roof_minimum_section_modulus_mm3=min(r['section_modulus_mm3']for r in roof),roof_rib_mm=8,physical_proof=False),
+ spring_cases=cases,box_sidewall_only_bending_MPa=boxstress,closed_box_4Nm_torsion_shear_MPa=torsion,
+ clamp_preload_note='Stock steel eyes transfer pin load through M5stems,plain nuts and15ODwashers into thick ASA plate. Adjust both nuts to seat the jaw squarely;spring load seats pin/heel. Metal-only threadlocker on all three clamp nuts;no metal tightening torque on ASA.',
+ actual_motor_thermal_qualification=False,source='https://storage.googleapis.com/prusa3d-content-prod-14e8-wordpress-prusament-prod/2024/05/bc8551ef-tds_prusament-asa_2024_en.pdf',source_scope='ASA supplier room-temperature data/HDT and print dependence only;not assumed hot allowables.')
 (R/'output/load_screen.json').write_text(json.dumps(report,indent=2)+'\n')
-print(json.dumps(report,indent=2));assert report['passed']
+print('LOAD_PASS',report['passed'],'FAILED',[k for k,v in checks.items()if not v]);print(json.dumps(maxcase,indent=2));assert report['passed']

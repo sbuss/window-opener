@@ -81,6 +81,20 @@
       "exposed_threads": 2.571
     },
     {
+      "screw": "ASA_metal_eye_-14.0",
+      "nut": "ASA_eye_nut_-14.0",
+      "projection_mm": 2.02,
+      "pitch_mm": 0.8,
+      "exposed_threads": 2.525
+    },
+    {
+      "screw": "ASA_metal_eye_14.0",
+      "nut": "ASA_eye_nut_14.0",
+      "projection_mm": 2.02,
+      "pitch_mm": 0.8,
+      "exposed_threads": 2.525
+    },
+    {
       "screw": "ASA_pickup_screw",
       "nut": "ASA_pickup_nut",
       "projection_mm": 4.0,
@@ -98,7 +112,7 @@
   "notes": [
     "Countersunk length includes head;socket-cap length excludes head.",
     "Motor and bearing female-thread insertion remains4mm nominal.",
-    "Front clamp uses a smooth5mm shoulder pin with an M4 retaining nut;spring tail provides preload adjustment.",
+    "Front clamp uses two stock M5 stainless eye bolts and a smooth5mmx35mm shoulder pin with an M4 retaining nut;spring tail provides preload adjustment.",
     "Wheel guard and its two screws,two nuts and four washers removed."
   ]
 }

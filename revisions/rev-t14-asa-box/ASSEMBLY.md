@@ -30,21 +30,25 @@ screws or its two tapped-cover joints on this variant.
    using the existing U-bolt. Place18OD×1.6mm M6 washers under the ASA saddle,
    then the original U-bolt nuts. Snug gradually and check witness marks for
    movement. Do not use a metal-clamp torque specification on ASA.
-7. Put the printed front clevis under the steel C-yoke's bottom leg. The cheeks
-   straddle its16.51mm width with0.30mm nominal clearance on each side. Pass the
-   stock5mm-diameter shoulder pin through the left cheek,over the leg and through
-   the right cheek. Its smooth shoulder is50mm long;use McMaster92981A779,
-   not an ordinary fully threaded M5 screw. The pin axis is atZ=-45.31mm.
-   The5mm pin leaves0.34mm nominal total clearance in the measured5.34mm gap.
-   Check insertion by hand before spring loading;do not force it past the casting.
-8. Fit one M4 plain nut on the cross-pin's5mm-long threaded end. It seats on the
-   metal shoulder;it retains the pin and does not tighten the jaws vertically.
-   Use a small amount of medium-strength threadlocker on these metal threads
-   only,kept off ASA. About1.8mm of thread projects beyond the3.2mm nut. Do not
-   substitute a taller5mm locknut. If printing leaves the cheeks wider than the
-   shoulder,clean the outer faces until the nut can reach its metal stop without
-   crushing ASA. The spring load seats the pin on the yoke and the front heel
-   beneath the leg. The rear mount locates the complete mechanism.
+7. With the spring unloaded and roof removed,pass both WDS611-2005 steel-eye
+   stems through the5.6mm holes in the printed lower jaw. Fit a15OD×1.2mm M5
+   washer in each underside recess and an M5 plain4mm-thick nut below it. Their
+   tip projection is2.02mm nominal. Use the exact10OD×5mm-eye WDS part;the larger
+   generic DIN444 eye is not a substitute. The enlarged neck recesses must be
+   clear of print support. No printed pin bore remains.
+8. Hold this assembly under the existing steel C-yoke leg. Slide the stock
+   McMaster92981A9115mm×35mm shoulder pin through both metal eyes and over the
+   leg. It has0.34mm nominal gap clearance and2mm total axial freedom. Test
+   insertion by hand;do not drive it against the actual casting. Fit one M4
+   plain3.2mm nut on its5mm threaded end;1.8mm of thread remains exposed. Seat
+   this nut against the metal shoulder without squeezing the eyes together.
+   Adjust both M5 eye nuts until the jaw seats squarely beneath the steel leg
+   with both eyes aligned and the pin at its loaded contact. Use a little
+   medium-strength threadlocker on the three metal retaining nuts,kept off ASA.
+   Snug gently:do not crush the15OD washer seats or apply a metal-bolt torque.
+   Check free pin movement again. These nuts require roof removal and spring
+   unloading for later adjustment. Their blind roof pockets are clearance,
+   not bearing surfaces. The spring seats the pin/heel;rear mount locates it.
    Install the revised Hall bracket on its separate left-side boss using an
    M4x30 socket screw,one washer beneath its head,and one captive M4 locknut
    with a12OD washer above it. Its mounting center isX=-30,Z=-32. Sensor position

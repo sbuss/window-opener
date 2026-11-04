@@ -15,7 +15,7 @@ def render(mode,W,H,dest,title=''):
  for q in D['parts']:
   n=q['name'];g=q['group']
   if g not in('housing','adapter','follower','spring'):continue
-  if mode=='clamp'and n not in ['ASA_Front_jaw','ASA_yoke_crosspin','ASA_crosspin_nut','ASA_pickup_screw','ASA_pickup_screw_washer','ASA_pickup_nut','ASA_pickup_spreader','Hall_carrier_ASA','DRV5033_body_envelope','Existing_cover_flange_-1']:continue
+  if mode=='clamp'and not n.startswith(('ASA_metal_eye_','ASA_eye_nut_','ASA_eye_washer_'))and n not in ['ASA_Front_jaw','ASA_yoke_crosspin','ASA_crosspin_nut','ASA_pickup_screw','ASA_pickup_screw_washer','ASA_pickup_nut','ASA_pickup_spreader','Hall_carrier_ASA','DRV5033_body_envelope','Existing_cover_flange_-1']:continue
   if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
   if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge']:continue
   if mode=='assembled'and n.endswith('_cutaway'):continue
@@ -42,6 +42,6 @@ reports=[]
 reports.append(render('assembled',1200,850,R/'output/assembled.png','T14 · ASA structural box'))
 reports.append(render('cutaway',1200,850,R/'output/cutaway.png','T14 · Cutaway of the actual printed parts'))
 reports.append(render('cutaway',390,420,R/'output/mobile_poster.png'))
-reports.append(render('clamp',1000,750,R/'output/clamp_detail.png','Blue: ASA · Silver cross-pin: stock steel · Casting hidden'))
+reports.append(render('clamp',1000,750,R/'output/clamp_detail.png','Blue: ASA · Dark eyes + silver pin: stock steel · Casting hidden'))
 (R/'output/render_manifest.json').write_text(json.dumps(dict(renderer='Offline depth-tested CAD mesh rasterizer',browser_tested=False,views=reports),indent=2)+'\n')
 for p in[cpp,exe,R/'output/scene_raster_tmp.bin']:p.unlink(missing_ok=True)

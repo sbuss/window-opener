@@ -2,19 +2,23 @@
   "passed": true,
   "printer_STL_count": 8,
   "printer_quantity_total": 15,
-  "zip_bytes": 926854,
-  "zip_sha256": "ced451409aa090f2cf74c7407600c0a8f41ec00eefe6df72b97f84413a92f2d6",
-  "native_sha256": "f18b31166459287e1276b04c7a279933ed3b21e08b6f65d90987bdbf15a736ad",
+  "zip_bytes": 993737,
+  "zip_sha256": "8c873ee9d0673492765b8f671ae3a8d6bcaea8e0d8f1ff87ae8931420529079d",
+  "native_sha256": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
   "self_contained_viewer": true,
   "embedded_binary_and_poster_exact": true,
   "browser_interaction_tested": false,
   "browser_limitation": "Local browser use disabled in Work settings;actual CAD geometry rendered offline and viewer syntax/matrices/camera behavior verified.",
-  "geometry_export_checks": 108,
-  "nominal_exact_pairs": 244,
+  "geometry_export_checks": 120,
+  "nominal_exact_pairs": 273,
   "combined_linkage_release_poses": 90,
   "minimum_clearances_mm": {
     "ASA_Roof_bridge / ASA_Front_jaw": 2.1205588303531493,
-    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167
+    "ASA_Roof_bridge / PM37_motor_envelope": 1.083154900619167,
+    "ASA_Roof_bridge / ASA_eye_nut_-14.0": 3.5351602509036377,
+    "ASA_Roof_bridge / ASA_eye_nut_14.0": 3.5351602509036377,
+    "ASA_Roof_bridge / ASA_metal_eye_-14.0": 1.5204085345577245,
+    "ASA_Roof_bridge / ASA_metal_eye_14.0": 1.5204085345577245
   },
   "physical_validation": false
 }
