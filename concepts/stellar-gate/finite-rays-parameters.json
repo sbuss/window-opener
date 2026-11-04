@@ -1,0 +1,14 @@
+{
+  "width_mm": 900,
+  "height_mm": 1800,
+  "origin_mm": [80, 900],
+  "frame_mm": 40,
+  "shield_radius_mm": 220,
+  "web_mm": 4,
+  "default_count": 1000,
+  "counts": [500, 1000, 2000],
+  "window_bounds_mm": [105, 50, 850, 1750],
+  "maximum_catalog_magnitude": 8.5,
+  "close_record_separation_arcmin": 1,
+  "status": "Visual concept: each retained line ends at its star center. No frame extension or star-to-star link. Thickness, cantilever stiffness and security unproven."
+}

@@ -1,0 +1,27 @@
+<div id="finite-wedding-rays">
+  <style>
+    #finite-wedding-rays {color:var(--foreground);}
+    #finite-wedding-rays .finite-controls {display:flex;flex-wrap:wrap;gap:calc(var(--font-size-base) * 1);margin-top:calc(var(--font-size-base) * .75);}
+    #finite-wedding-rays [data-scene] svg {display:block;width:100%;height:auto;max-height:720px;}
+    #finite-wedding-rays .finite-label {margin-top:calc(var(--font-size-base) * .5);}
+  </style>
+  <h3>Handle → star → stop</h3>
+  <div class="text-small finite-label">27 April 2024 · around 6 p.m. PDT · San Francisco</div>
+  <div class="finite-controls">
+    <label class="form-label">Star count
+      <select class="form-select" data-count><option value="500">500</option><option value="1000" selected>1,000</option><option value="2000">2,000</option></select>
+    </label>
+    <label class="form-label">Highlight one endpoint
+      <select class="form-select" data-example><option value="none">None</option><option value="hip-24436" selected>Rigel</option><option value="hip-27989">Betelgeuse</option><option value="hip-67301">Alkaid</option></select>
+    </label>
+  </div>
+  <div data-scene></div>
+  <div class="text-small" data-detail aria-live="polite"></div>
+  <div class="text-small finite-label">Dark = retained steel · light = cut away · gold = one example ray, ending at its star</div>
+  <div class="text-small finite-label" data-depth></div>
+  <div class="text-small finite-label">Concept · 900 × 1800 mm assumed · finite strips and strength unverified</div>
+  <div class="text-small finite-label">HYG v4.1 · David Nash / Astronomy Nexus · CC BY-SA 4.0</div>
+  <script type="application/json" data-finite>__FINITE_DATA__</script>
+  <script>__RENDERER__
+__CONTROLLER__</script>
+</div>

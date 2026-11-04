@@ -22,5 +22,7 @@ are shared under CC BY-SA 4.0 with this attribution. This notice covers
 `data/sky-study.json`, `wedding-sky-comparison.html`, and the four new
 `*sky-concept.svg/.png` chart pairs. It also covers the concept E
 `punched-wedding-stars.html`, `data/punched-stars.json` and both
-`punched-stars-*.svg/.png` chart pairs. Original prior engineering models keep
+`punched-stars-*.svg/.png` chart pairs. The concept F `data/finite-rays*.json`,
+`finite-wedding-rays.html` and three `finite-rays-*.svg/.png` chart pairs
+also use this HYG attribution and CC BY-SA 4.0 license. Original engineering models keep
 their existing licensing. No endorsement by the catalog author is implied.

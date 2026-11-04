@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through E
+# Solar neighborhood gate — concepts A through F
 
 A front elevation of a single flat steel gate infill. The Sun is at the
 handle. Dark material remains steel; the spaces between the radial beams
@@ -203,6 +203,63 @@ Unresolved: actual gate/site dimensions, steel thickness, full-panel mass,
 stiffness and hinge/support requirements, final aperture sizes and overlapping
 holes, supplier kerf/minimum ligaments, hardware cutouts and fit, finish and
 physical reach-through performance. This is a visual design milestone.
+
+## Concept F: corrected finite rays and a denser star field
+
+The user clarified the original line intent: **a solid retained line starts
+at the handle, runs to its star, and stops there**. Previous ray versions
+incorrectly continued beyond the star to the frame. Their history and the
+separate punched-star idea remain preserved, but the new
+`finite-wedding-rays.html` explicitly implements the corrected finite rule.
+
+Each path has exactly two centerline points: `(80,900)` mm and its star's
+projected `(x,y)` position. There is no subsequent segment, boundary
+intersection, extended guide or frame connection. The small terminal star
+disc is centered at that endpoint. Line caps are butt caps. Overlapping
+rays can merge into common material; a longer ray may share a similar
+direction with a shorter one, but each individual path still stops at its
+own endpoint. The gold review example makes one such finite line visible.
+
+The default is **1,000 catalog stars**, with 500 and 2,000 options. Star
+positions use the same stereographic wedding-sky window, extended slightly
+to bounds x=105–850 mm, y=50–1750 mm. Each center is propagated from HYG to
+April 27, 2024 around 6 p.m. PDT in San Francisco and is above the geometric
+horizon. No filler points are invented and no individual star is shifted.
+The brightest 500/1,000/2,000 selected entries reach catalog V magnitudes
+5.45/6.05/6.68. The deeper sets include stars too faint for unaided vision
+under many conditions; no actual daylight or San Francisco visibility is
+claimed. Entries within one arcminute of a brighter selected record are
+suppressed. The old "100 nearest systems" is not the sampling rule here.
+
+For a reproducible coverage check, split the expanded star window into
+8×18 cells. Endpoint occupancy increases from 134/144 cells at 500 stars
+to 144/144 at both 1,000 and 2,000. This measures catalog point coverage,
+not open-slot dimensions or mechanical/reach-through performance.
+
+Parameters are in `finite-rays-parameters.json`: assumed 900×1800 mm gate,
+4 mm retained strips, 40 mm frame and the prior 220 mm solid handle radius.
+`prepare_finite_rays.py` regenerates catalog data (requires numpy).
+`finite-rays-renderer.js` is shared by the three matching SVG/PNG previews
+and the interactive review. `data/finite-rays-runtime.json` is the derived
+review dataset with its base SVG. Reproduction:
+
+```sh
+python3 concepts/stellar-gate/prepare_finite_rays.py /tmp/gate-hyg-v41.csv
+python3 concepts/stellar-gate/build_finite_rays.py
+python3 research/verify_exports.py --gate-concept concepts/stellar-gate
+```
+
+Verification checks all 2,000 source-projected positions and horizon
+membership, and all 3,500 exported individual line endpoints across the
+500/1,000/2,000 views. It explicitly rejects extension beyond the star.
+Matching terminal nodes, butt caps, SVG/PNG integrity and star-count/example
+controls are checked. The 1,000- and 2,000-star material views were visually
+inspected. No native CAD was regenerated or manufacturing file approved.
+
+Free-ended strips change the mechanics: stiffness, bending/snags, merged
+webs and narrow slits, material thickness, welding/finish, true dimensions,
+mass, hinges and reach-through performance require fabricator/physical
+review. A connected masked illustration is not a proven steel mechanism.
 
 ## Source and limitations
 

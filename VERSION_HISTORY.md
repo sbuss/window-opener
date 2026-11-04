@@ -2013,3 +2013,36 @@ hinges/support, aperture diameters/merging/minimum ligaments and kerf,
 hardware mounting/clearance, finish, exact time/venue and physical
 reach-through checks. No strength or security performance is proven.
 No upload, purchase or remote push.
+
+## Stellar gate concept F — finite rays, 500–2,000 stars — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User corrected the line interpretation:
+retained steel runs from the handle **to the star and stops**, with nothing
+beyond it. Previous studies wrongly extended rays to the frame. Adds an
+explicit finite-ray review with 500, 1,000 (default) and 2,000 real catalog
+stars, plus a gold example line that visibly terminates at its own star.
+Earlier line and punched-star concepts remain preserved.
+
+The source-projected wedding-sky window is expanded to x=105–850 mm and
+y=50–1750 mm on the assumed 900×1800 mm gate. Same reported April 27, 2024,
+around 6 p.m. PDT, San Francisco. Deepest selected catalog magnitudes are
+V 5.45, 6.05 and 6.68. These are catalog star samples rather than a claim of
+literal daytime or unaided visibility. No invented filler stars or
+per-star repositioning. Endpoint grid occupancy is 134/144 cells at 500
+and 144/144 at 1,000 and 2,000. Each retained 4 mm centerline has exactly
+one segment from the handle to its terminal star center; no frame extension.
+
+Saved parameters, normalized source and runtime data, shared renderer,
+interactive review, three matching SVG/PNG material previews, attribution
+and targeted export verification. Checks reconstruct all 2,000 source
+positions and above-horizon membership, and test all 3,500 exported ray
+endpoints across the three densities, terminal-node centers, butt caps,
+absence of continuation, SVG/PNG integrity and count/example/state controls.
+Root targeted checks pass. The 1,000- and 2,000-star renders were visually
+inspected. No native CAD regenerated or production toolpaths released.
+
+Unresolved: actual site dimensions/time/venue, steel thickness, free-tip
+stiffness and snag/bending behavior, merged strips and narrow slits, frame
+and hub joints, finish, hinges/mass and reach-through checks. Finite beams
+are not structurally proven by valid preview geometry. No uploads,
+purchases or remote push.
