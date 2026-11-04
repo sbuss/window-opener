@@ -1,3 +1,18 @@
+## T14 printed/metal material display clarified — 2026-11-04
+
+Presentation-only follow-up on `codex/t14-crosspin-clamp`. The cross-pin in the
+narrow yoke gap is already stock steel,McMaster92981A779. The static renderer
+had incorrectly tinted every `ASA_`-prefixed component as plastic,including
+this stock pin. Uses blue for actual prints and silver for stock fasteners;
+adds a viewer legend explaining that the printed cheeks are outside the gap.
+The5mm metal pin and0.34mm nominal clearance remain unchanged.
+
+All26 native CAD,geometry source/parameters,model meshes,print and STEP files
+are byte-identical to `8131794`. Targeted viewer/material checks pass;updated
+review images and printer ZIP carry the corrected palette. Existing digital
+mechanical checks and unresolved physical commissioning remain unchanged.
+No supplier upload,order or remote push.
+
 ## T14 printed front clevis and stock cross-pin — 2026-11-04
 
 Branch `codex/t14-crosspin-clamp`. Replaces the two oversized nested washer

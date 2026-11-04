@@ -35,7 +35,20 @@ def build(source, data, output):
         '\nreturn {solve,body,spring,limitDep,transformPart};\n}\n')
 
     binary = bytearray()
-    metadata = {'parameters': data['parameters'], 'parts': []}
+    # Display palette is separate from the preserved CAD geometry/part metadata.
+    printed = {'ASA_Main_tray','ASA_Roof_bridge','ASA_Front_jaw','ASA_Rear_hanger',
+               'Hall_carrier_ASA','ASA_Main_tray_cutaway','ASA_Roof_cutaway',
+               'LIMIT_collar_half_A','LIMIT_collar_half_B'}
+    display_colors = {}
+    for part in data['parts']:
+        name = part['name']
+        if name in printed or name.startswith('Magnet_capsule_'):
+            display_colors[name] = [.24,.55,.68]
+        elif name.startswith('ASA_'):
+            display_colors[name] = [.81,.84,.88]
+    display_colors['ASA_yoke_crosspin'] = [.94,.95,.97]
+    metadata = {'parameters': data['parameters'], 'parts': [],
+                'displayColors': display_colors}
     for part in data['parts']:
         entry = {k: v for k, v in part.items() if k not in ('vertices', 'faces')}
         points = array.array('f', (n for v in part['vertices'] for n in v))

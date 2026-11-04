@@ -77,7 +77,7 @@ model and its dry-fit files remain separate and unchanged.
 '''
 (R/'print/DESIGN_OVERVIEW.md').write_text(overview)
 manifest=dict(revision='T14 ASA working prototype',units='mm',scale_percent=100,bed_mm=[200,200],print_rows=J['print_parts'],magnet_capsule_quantity=8,support_profile_validated=False,physical_proven=False,files={})
-files=list((R/'print').glob('*.stl'))+list((R/'print').glob('*.step'))+[R/'print/START_HERE.txt',R/'print/DESIGN_OVERVIEW.md',R/'PRINTING.md',R/'ASSEMBLY.md',R/'FASTENERS.md',R/'CROSSPIN_CLAMP.md',R/'hardware_bom.csv',R/'output/assembled.png',R/'output/cutaway.png',R/'output/clamp_detail.png',R/'output/export_verification.json',R/'output/motion_checks.json',R/'output/load_screen.json',R/'output/fastener_audit.json',R/'output/crosspin_access.json',R/'output/crosspin_review.json',R/'output/crosspin_catalog_evidence.json']
+files=list((R/'print').glob('*.stl'))+list((R/'print').glob('*.step'))+[R/'print/START_HERE.txt',R/'print/DESIGN_OVERVIEW.md',R/'PRINTING.md',R/'ASSEMBLY.md',R/'FASTENERS.md',R/'CROSSPIN_CLAMP.md',R/'hardware_bom.csv',R/'output/assembled.png',R/'output/cutaway.png',R/'output/clamp_detail.png',R/'output/export_verification.json',R/'output/motion_checks.json',R/'output/load_screen.json',R/'output/fastener_audit.json',R/'output/crosspin_access.json',R/'output/crosspin_review.json',R/'output/crosspin_catalog_evidence.json',R/'output/material_verification.json']
 with zipfile.ZipFile(R/'print/T14_ASA_print_package.zip','w',zipfile.ZIP_DEFLATED)as z:
  for p in files:
   if p.parent==R/'print':name=('STL/'if p.suffix=='.stl'else'REFERENCE_STEP/'if p.suffix=='.step'else'')+p.name

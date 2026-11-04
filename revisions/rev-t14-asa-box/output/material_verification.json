@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "presentation_only": true,
+  "preserved_geometry_files": 26,
+  "crosspin_material": "Stock alloy steel McMaster92981A779",
+  "pin_diameter_mm": 5,
+  "measured_gap_mm": 5.34,
+  "nominal_gap_clearance_mm": 0.34,
+  "printed_parts_outside_gap": true,
+  "physical_validation": false
+}

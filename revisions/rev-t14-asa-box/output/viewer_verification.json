@@ -3,6 +3,8 @@
   "checks": {
     "same_parameters": true,
     "all_parts": true,
+    "steel_crosspin_visually_distinct_from_ASA": true,
+    "stock_metal_not_classified_as_printed": true,
     "all_triangle_indices_exact": true,
     "float32_error_under_0_00004mm": true,
     "no_decimation": true,

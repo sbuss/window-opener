@@ -7,6 +7,11 @@ November4 update:the front clamp now uses a printed clevis and one stock smooth
 exposed,and the chassis has no unused guard holes. The hinge screws remain M4×25;
 see the [screw-length audit](FASTENERS.md).
 
+The viewer and review images now show printed ASA in blue and the stock steel
+cross-pin in silver. The pin in the5.34mm gap was already a purchased metal
+part;the printed cheeks sit outside that gap. This material-color correction
+does not change CAD geometry or print files.
+
 This separate variant replaces the fabricated metal base/front jaw/rear hanger
 and outer cover with printed ASA parts. It is intended for a **working powered
 prototype**, unlike the earlier T9 disposable fit copy. T9 metal manufacturing

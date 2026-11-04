@@ -16,6 +16,9 @@ binary = (OUT / 'scene.bin').read_bytes()
 checks = {}
 checks['same_parameters'] = meta['parameters'] == data['parameters']
 checks['all_parts'] = len(meta['parts']) == len(data['parts'])
+colors=meta['displayColors']
+checks['steel_crosspin_visually_distinct_from_ASA']=colors['ASA_yoke_crosspin']!=colors['ASA_Front_jaw'] and colors['ASA_yoke_crosspin'][0]>.9 and colors['ASA_Front_jaw'][2]>colors['ASA_Front_jaw'][0]
+checks['stock_metal_not_classified_as_printed']=colors['ASA_crosspin_nut']!=colors['ASA_Front_jaw']
 max_error = 0
 indices = 0
 for old, new in zip(data['parts'], meta['parts']):

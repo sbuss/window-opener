@@ -212,16 +212,16 @@
       "sha256": "cf90eeb67be1cd191d6ade81ace0bd09cd150d8c9a786d7c038fec67cf73244b"
     },
     "REVIEW/assembled.png": {
-      "bytes": 68743,
-      "sha256": "b8074993676fa7cc696059e491768b85da37d23b4d5b29413933bc2e32d366de"
+      "bytes": 69255,
+      "sha256": "97a9845f55ae339ab89f3eba5e5a7cc4e62e78111baddd48da0c277983d0d779"
     },
     "REVIEW/cutaway.png": {
-      "bytes": 95426,
-      "sha256": "bff57d8035b324db3b3acc0822327a933a1d533cd27a0370ce807a486eeab1f7"
+      "bytes": 96424,
+      "sha256": "23fbabdf667d65e2f4d994e89e5e7c6591c74ecbf2c3d507d3907a85b46601e9"
     },
     "REVIEW/clamp_detail.png": {
-      "bytes": 28912,
-      "sha256": "2b08a0df5839af9163efacca1db05951131e6ad87ab35dedd512d397ec0c6b98"
+      "bytes": 31047,
+      "sha256": "6c324b7d4ca97be96075997e8494dff0db4fe7bebc944c980a2b083eecff3021"
     },
     "REVIEW/export_verification.json": {
       "bytes": 4739,
@@ -250,6 +250,10 @@
     "REVIEW/crosspin_catalog_evidence.json": {
       "bytes": 599,
       "sha256": "0306957539c717efa969df223f9a45041c30a55566e10a9ef25d9fda2d86d38a"
+    },
+    "REVIEW/material_verification.json": {
+      "bytes": 302,
+      "sha256": "be2df9167610baf7ed742b2cd02a7d84797616853532bb59e1657c4cacb66349"
     }
   }
 }

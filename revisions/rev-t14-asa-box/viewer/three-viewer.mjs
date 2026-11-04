@@ -29,7 +29,7 @@ const camera=new THREE.OrthographicCamera(-1,1,1,-1,.1,10000);
 camera.position.z=2000;
 // Flat normals are computed by the GPU; indexed positions stay resident.
 const materialFor=m=>new THREE.MeshLambertMaterial({
-  color:new THREE.Color(...m.color), side:THREE.DoubleSide, flatShading:true,
+  color:new THREE.Color(...(D.displayColors?.[m.name]||m.color)), side:THREE.DoubleSide, flatShading:true,
   transparent:(m.group==='structure'?.24:m.opacity)<1,
   opacity:m.group==='structure'?.24:m.opacity,
   depthWrite:(m.group==='structure'?.24:m.opacity)>=1,
