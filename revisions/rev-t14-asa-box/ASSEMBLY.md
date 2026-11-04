@@ -30,18 +30,25 @@ screws or its two tapped-cover joints on this variant.
    using the existing U-bolt. Place18OD×1.6mm M6 washers under the ASA saddle,
    then the original U-bolt nuts. Snug gradually and check witness marks for
    movement. Do not use a metal-clamp torque specification on ASA.
-7. Put the front jaw below the steel C-yoke's bottom leg. At each clamp screw,
-   stack from the steel leg upward: M12 fender washer13ID×37OD×3mm,
-   M6 washer6.4ID×18OD×1.6mm,M4 washer4.3ID×9OD×0.8mm,M4 plain nut.
-   The two bolts are centered47mm apart and37.31mm behind the pulley datum.
-   The large washers bridge directly to the steel leg. The ASA locating posts
-   only center their holes;their tips remain below the steel stack's load face.
-   Tighten the primary nuts before installing the Hall bracket.
-8. Use the M4x35 screw on the Hall-bracket side and M4x30 on the other side,
-   with12OD washers beneath their heads. Fit the revised Hall bracket above
-   the left primary nut;reuse its secondary M4 washer/nut. The Hall sensing
-   face stays at the prior pickup position. Adjust and hand-turn the pulley
-   through a full rotation to confirm its actual magnet gap/runout.
+7. Put the printed front clevis under the steel C-yoke's bottom leg. The cheeks
+   straddle its16.51mm width with0.30mm nominal clearance on each side. Pass the
+   stock5mm-diameter shoulder pin through the left cheek,over the leg and through
+   the right cheek. Its smooth shoulder is50mm long;use McMaster92981A779,
+   not an ordinary fully threaded M5 screw. The pin axis is atZ=-45.31mm.
+   The5mm pin leaves0.34mm nominal total clearance in the measured5.34mm gap.
+   Check insertion by hand before spring loading;do not force it past the casting.
+8. Fit one M4 plain nut on the cross-pin's5mm-long threaded end. It seats on the
+   metal shoulder;it retains the pin and does not tighten the jaws vertically.
+   Use a small amount of medium-strength threadlocker on these metal threads
+   only,kept off ASA. About1.8mm of thread projects beyond the3.2mm nut. Do not
+   substitute a taller5mm locknut. If printing leaves the cheeks wider than the
+   shoulder,clean the outer faces until the nut can reach its metal stop without
+   crushing ASA. The spring load seats the pin on the yoke and the front heel
+   beneath the leg. The rear mount locates the complete mechanism.
+   Install the revised Hall bracket on its separate left-side boss using an
+   M4x30 socket screw,one washer beneath its head,and one captive M4 locknut
+   with a12OD washer above it. Its mounting center isX=-30,Z=-32. Sensor position
+   is unchanged. Fit this captive nut/washer before closing access to the jaw.
 9. Install the retained M5 drawbolt and its finishing washer in the front jaw
    slot. Its underside washer and jamnut sit below the thicker jaw. Keep the
    original bottom spring washer,adjusting nut and20mm stop sleeve. Use the

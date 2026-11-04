@@ -14,7 +14,7 @@ brim. The structural parts were sized as solid ASA, not sparse infill.
 |---|---:|---|---|
 | 01_chassis.stl | 1 | ASA,0.20mm layers,6walls,100%infill | Floor down as supplied; small internal captive-nut ceilings need bridging or removable supports. Keep screw holes/pockets clear. |
 | 02_roof.stl | 1 | ASA,0.20mm,6walls,100%infill | Flat outer top down; spring bridge grows upward. Shallow head-clearance recesses on bed side may need supports. |
-| 04_front_jaw.stl | 1 | ASA,0.20mm,6walls,100%infill | Large lower face down; locating posts up. No tall free overhang. |
+| 04_front_jaw.stl | 1 | ASA,0.20mm,6walls,100%infill | Large lower face down;clevis cheeks up. Inspect/support the5.3mm cross-pin bores and side nut pocket;clean without enlarging the bores unnecessarily. |
 | 05_rear_hanger.stl | 1 | ASA,0.20mm,6walls,100%infill | Supplied side orientation puts bending in the layer plane. Support the projecting hinge pad/gussets; outside support is accessible for removal. |
 | 06_pickup_bracket.stl | 1 | ASA,0.20mm,5walls,60–100%infill | Supplied side down; support mounting foot/sensor pocket as needed. Do not remove the Hall pocket faces. |
 | 07_collar_A.stl /07_collar_B.stl | 1 each | ASA,0.20mm,5walls,60–100%infill | T13 supplied orientations; support switch arms/seats. |
@@ -27,7 +27,7 @@ actual layer previews and support removal paths before printing. Print structura
 parts together from the same ASA formulation where practical. Light colors
 reduce solar heating; the actual motor temperature still needs checking.
 
-At modeled solid volume the five new custom parts use roughly0.67kg ASA before
+At modeled solid volume the five new custom parts use roughly0.68kg ASA before
 supports/brims. The wheel guard is removed;do not print the obsolete03_nose file.
 Use the slicer's estimate to ensure sufficient filament. No exact print-time or
 filament-cost claim is made.
@@ -51,13 +51,16 @@ Use `hardware_bom.csv` and `ASSEMBLY.md`. Notable changes are M4x25 motor screws
 with one1mm flat washer each; M4x20 bearing screws with **three1mm flat washers
 each**; six M4x25 roof screws with captive nuts and load-spreading washers; four
 M4x25 countersunk screws for the retained stock hinge;
-M4x35 left and M4x30 right front clamp screws. The older short floor screws and
+one stock5mm x50mm shoulder cross-pin with an M4 plain retaining nut,and one
+M4x30 Hall-bracket screw. The older short floor screws and
 top-cover tapping instructions do not apply. Four additional12OD×1mm steel washers sit flush in the floor under the stock spacers. No structural printed threads.
 
-The two37mm steel fender washers at the front are intentional stock hardware,
-not printed substitutes. Their M6 and M4 reducer washers are also required.
-The large washers must sit against the existing steel yoke, not on the ASA
-locating-post tops. Final tightening closes the nominal0.1mm seating clearance.
+The earlier nested M12/M6/M4 front washers are removed. Print the updated
+04_front_jaw and06_pickup_bracket together;the other six STL files are unchanged
+from the exposed-wheel release. The new clevis has a50mm outside width matching
+its shoulder pin. Check actual bore fit and pin/nut seating before loading.
+The pin takes the narrow-gap load;the nut retains it against the metal shoulder.
+See CROSSPIN_CLAMP.md and ASSEMBLY.md for insertion and retention details.
 
 ## First use
 

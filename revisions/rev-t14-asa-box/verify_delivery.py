@@ -2,8 +2,9 @@
 from pathlib import Path
 import json,hashlib,base64,re,tempfile,subprocess,zipfile
 R=Path(__file__).resolve().parent;ROOT=R.parents[1];sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
-reports={n:json.loads((R/'output'/n).read_text())for n in ['export_verification.json','motion_checks.json','load_screen.json','viewer_verification.json','viewer_motion_verification.json','camera_verification.json','fastener_audit.json']}
+reports={n:json.loads((R/'output'/n).read_text())for n in ['export_verification.json','motion_checks.json','load_screen.json','viewer_verification.json','viewer_motion_verification.json','camera_verification.json','fastener_audit.json','crosspin_access.json']}
 assert all(q['passed']for q in reports.values())
+review=json.loads((R/'output/crosspin_review.json').read_text());assert review['reviewed']and not review['critical_or_important_open_issues']
 manifest=json.loads((R/'print/PRINT_MANIFEST.json').read_text());zpath=R/'print/T14_ASA_print_package.zip'
 with zipfile.ZipFile(zpath)as z:
  assert z.testzip()is None

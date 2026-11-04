@@ -74,18 +74,18 @@
       "exposed_threads": 2.857
     },
     {
-      "screw": "ASA_front_clamp_screw_-23.5",
-      "nut": "Pickup_nut_-22",
-      "projection_mm": 1.82,
+      "screw": "ASA_yoke_crosspin",
+      "nut": "ASA_crosspin_nut",
+      "projection_mm": 1.8,
       "pitch_mm": 0.7,
-      "exposed_threads": 2.6
+      "exposed_threads": 2.571
     },
     {
-      "screw": "ASA_front_clamp_screw_23.5",
-      "nut": "ASA_front_primary_nut_23.5",
-      "projection_mm": 3.82,
+      "screw": "ASA_pickup_screw",
+      "nut": "ASA_pickup_nut",
+      "projection_mm": 4.0,
       "pitch_mm": 0.7,
-      "exposed_threads": 5.457
+      "exposed_threads": 5.714
     },
     {
       "screw": "Front_drawbolt",
@@ -98,7 +98,7 @@
   "notes": [
     "Countersunk length includes head;socket-cap length excludes head.",
     "Motor and bearing female-thread insertion remains4mm nominal.",
-    "Front clamps and spring retain existing common lengths;spring tail also provides preload adjustment.",
+    "Front clamp uses a smooth5mm shoulder pin with an M4 retaining nut;spring tail provides preload adjustment.",
     "Wheel guard and its two screws,two nuts and four washers removed."
   ]
 }

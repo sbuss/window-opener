@@ -1,3 +1,37 @@
+## T14 printed front clevis and stock cross-pin — 2026-11-04
+
+Branch `codex/t14-crosspin-clamp`. Replaces the two oversized nested washer
+stacks and vertical clamp screws with thick ASA cheeks and one stock5mm×50mm
+shoulder pin,McMaster92981A779. One M4 plain nut and metal-only threadlocker
+retain its5mm threaded end;the spring seats the capture vertically. No thin
+plastic keeper or custom metal part. The pin fits the measured5.34mm gap with
+0.34mm nominal total clearance. Its stationZ=-45.31 leaves1mm rear margin on
+the existing model's28mm flat face. A casting relief clears the existing gear
+head. Hall sensor location is retained on a separately fastened printed boss.
+
+Only04_front_jaw and06_pickup_bracket STLs change;the other six match `ac0d041`
+byte-for-byte. The exposed wheel remains. Eight fewer modeled stock components;
+eight STL files/15 printed pieces total. Updated source/native CAD,assembly and
+print STEP/STL,parts lists,assembly/printing instructions,load/access reports,
+interactive model,actual-CAD detail images and printer ZIP. Prior washer-clamp
+milestone `ac0d041` remains in Git.
+
+All108 independent native/export/interface checks pass;244 nominal exact-solid
+pairs have no unclassified collision. The straight pin insertion and socket
+corridors clear modeled parts. All90 sampled linkage/release poses pass;spring
+length,drive axes and sensor locations stay unchanged. Viewer packaging,8,190
+point poses and120 fixed-scale camera poses pass. The hand load screen includes
+the spring's fore/aft and transverse offsets and the casting-relieved cheek
+section. At209N spring load,it predicts435N cross-pin reaction,5.29MPa cheek
+bearing,2.58MPa shear-out and298MPa steel-pin bending. Independent review
+corrected the obsolete transverse-support formula;the conservative plate
+envelope is5.76MPa at209N and8.65MPa at313.6N,within stated6/10MPa assumptions.
+The corrected calculation was independently rechecked with no important issue. This is a digital working-prototype release,not physical qualification.
+Actual pin/gap/print fit,hot loaded seating and creep,retaining-nut security,
+real casting shape and retained T13 endpoint/roof measurements still need
+commissioning. Stock catalog dimensions/strength checked;no fresh price or
+shipping quote,no supplier upload,order or remote push.
+
 ## T14 exposed wheel / guard removed — 2026-11-04
 
 On `codex/t14-asa-box`,removes the separate printed wheel guard at the user's

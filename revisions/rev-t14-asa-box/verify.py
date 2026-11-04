@@ -58,8 +58,8 @@ def allowed(n,m):
  for a,b in((n,m),(m,n)):
   for stem in('roof','hinge'):
    if a.startswith('ASA_'+stem+'_screw_')and b=='ASA_'+stem+'_nut_'+a.split('_screw_',1)[1]:return True
-  if a.startswith('ASA_front_clamp_screw_')and b=='ASA_front_primary_nut_'+a.split('_screw_',1)[1]:return True
-  if a=='ASA_front_clamp_screw_-23.5'and b=='Pickup_nut_-22':return True
+  if a=='ASA_yoke_crosspin'and b=='ASA_crosspin_nut':return True
+  if a=='ASA_pickup_screw'and b=='ASA_pickup_nut':return True
  if any('ASA_motor_screw_'in z for z in pair)and'Motor_clamp_37'in pair:return True
  if any('ASA_bearing_screw_'in z for z in pair)and'Stock_bearing_floor_clamp'in pair:return True
  return False
@@ -101,8 +101,28 @@ for stack in P['drive_mount_stacks']:
 checks['spring_length_unchanged']=P['spring_nominal_length_mm']==21
 checks['spring_seat_stack_length_21mm']=abs(P['spring_ledge_under_y_mm']-P['spring_washer_thickness_mm']-P['spring_bottom_y_mm']-21)<1e-6
 checks['spring_top_stock18mm_washer']=abs(neutral['Spring_top_washer'].Volume-(3.141592653589793*(9**2-3.2**2)*1.6))<.001
-checks['front_washer_contact_fits_flat']=math.sqrt(18.5**2-(23.5-16.51/2)**2)*2<28
-checks['front_washer_fits_insertion_gap']=3<5.34
+checks['no_nested_front_washers']=not any(n.startswith(('ASA_front_bridge_','ASA_front_reducer_','ASA_front_M4_','ASA_front_clamp_','ASA_front_primary_nut_'))for n in by)
+checks['crosspin_fits_measured_gap']=5<=P['front_jaw_insertion_gap_mm']-.3
+checks['crosspin_bearing_diameter_5mm']=abs(neutral['ASA_yoke_crosspin'].common(Part.makeCylinder(2.5,16.51,V(-16.51/2,-24.35,-45.31),V(1,0,0))).Volume-math.pi*2.5**2*16.51)<1e-5
+checks['crosspin_vertical_clearance_nominal_034mm']=abs((-26.85+5.34)-(-24.35+2.5)-.34)<1e-5
+checks['crosspin_yoke_contact']=neutral['ASA_yoke_crosspin'].distToShape(neutral['Existing_cover_flange_-1'])[0]<1e-5
+checks['cheek_lateral_clearance_030mm_each']=abs(P['asa_front_cheek_inner_x_mm']-16.51/2-.3)<1e-6
+flat=[f.optimalBoundingBox(False) for f in neutral['Existing_cover_flange_-1'].Faces if f.optimalBoundingBox(False).YLength<1e-6 and abs(f.optimalBoundingBox(False).YMin+26.85)<1e-5]
+checks['crosspin_flat_zone_margin']=bool(flat) and(-45.31-2.5)>min(b.ZMin for b in flat)+.5 and(-45.31+2.5)<max(b.ZMax for b in flat)-.5
+checks['crosspin_smooth_shoulder_covers_cheeks']=P['asa_crosspin_shoulder_mm']==[5,50]and abs(2*P['asa_front_cheek_outer_x_mm']-50)<1e-5
+# Sweep the pin's insertion corridor and a modest socket-access corridor from
+# the left. Treat only intended yoke/pin-bore tangency as contact,not collisions.
+insertion=Part.makeCylinder(2.5,120,V(-90,-24.35,-45.31),V(1,0,0))
+socket=Part.makeCylinder(3,41,V(-70,-24.35,-45.31),V(1,0,0))
+access_hits=[]
+for n,sh in neutral.items():
+ if n in('ASA_yoke_crosspin','ASA_crosspin_nut')or n.startswith('ASA_crosspin_washer_')or by[n].Role in('glazing','axes','rejected'):continue
+ for label,env in [('pin_insertion',insertion),('socket_access',socket)]:
+  if overlaps(sh,env):
+   vol=sh.common(env).Volume
+   if vol>.025:access_hits.append(dict(part=n,corridor=label,volume_mm3=vol))
+checks['crosspin_insertion_and_socket_access']=not access_hits
+(R/'output/crosspin_access.json').write_text(json.dumps(dict(passed=not access_hits,collisions=access_hits,scope='Nominal straight left-side pin insertion and3mm-radius socket corridor;real tool/structure access remains installation check.'),indent=2)+'\n')
 checks['roof_slot_clearance_over_sleeve']=11.5-8>=3
 checks['all_custom_manufactured_parts_ASA']=P['custom_metal_parts']==0
 checks['no_fabricated_keeper']=not any(n in by for n in ['Front_capture_keeper','Front_capture_plate','Rear_bent_hanger','S_metal_base'])
@@ -131,10 +151,10 @@ for fixed in(False,True):
 for x,z in P['asa_roof_posts']:
  stem=str(x)+'_'+str(int(z))
  fastener_tail('ASA_roof_screw_'+stem,'ASA_roof_nut_'+stem,(0,-1,0),.7,2)
-fastener_tail('ASA_front_clamp_screw_-23.5','Pickup_nut_-22',(0,1,0),.7,1.82)
-fastener_tail('ASA_front_clamp_screw_23.5','ASA_front_primary_nut_23.5',(0,1,0),.7,3.82)
+fastener_tail('ASA_yoke_crosspin','ASA_crosspin_nut',(1,0,0),.7,1.8)
+fastener_tail('ASA_pickup_screw','ASA_pickup_nut',(0,-1,0),.7,4)
 fastener_tail('Front_drawbolt','Spring_adjust_locknut',(0,-1,0),.8,8.29620252129864)
-(R/'output/fastener_audit.json').write_text(json.dumps(dict(passed=all(v for k,v in checks.items()if k.startswith(('tail_','hinge_25mm_'))),hinge_length_before_mm=30,hinge_length_now_mm=25,rows=tails,notes=['Countersunk length includes head;socket-cap length excludes head.','Motor and bearing female-thread insertion remains4mm nominal.','Front clamps and spring retain existing common lengths;spring tail also provides preload adjustment.','Wheel guard and its two screws,two nuts and four washers removed.']),indent=2)+'\n')
+(R/'output/fastener_audit.json').write_text(json.dumps(dict(passed=all(v for k,v in checks.items()if k.startswith(('tail_','hinge_25mm_'))),hinge_length_before_mm=30,hinge_length_now_mm=25,rows=tails,notes=['Countersunk length includes head;socket-cap length excludes head.','Motor and bearing female-thread insertion remains4mm nominal.','Front clamp uses a smooth5mm shoulder pin with an M4 retaining nut;spring tail provides preload adjustment.','Wheel guard and its two screws,two nuts and four washers removed.']),indent=2)+'\n')
 report=dict(revision='T14',passed=all(checks.values()),checks=checks,check_count=len(checks),native_sha256=J['native_sha256'],nominal_pair_tests=tested,collisions=hits,intended_thread_contacts=intended,pulley_sweep_collisions=sweep_hits,physical_validation=False)
 (R/'output/export_verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print('T14_VERIFY',report['passed'],'FAIL',[k for k,v in checks.items()if not v],flush=True)

@@ -1,0 +1,16 @@
+{
+  "checked_on": "2026-11-04",
+  "catalog": "McMaster-Carr",
+  "part": "92981A779",
+  "source_url": "https://www.mcmaster.com/products/metric-steel-shoulder-screws/",
+  "item_url": "https://www.mcmaster.com/92981A779/",
+  "shoulder_diameter_mm": 5,
+  "shoulder_length_mm": 50,
+  "thread": "M4 x0.7",
+  "thread_length_mm": 5,
+  "head_diameter_mm": 9,
+  "head_height_mm": 4,
+  "hex_drive_mm": 2.5,
+  "tensile_strength_psi": 140000,
+  "evidence_scope": "Manufacturer indexed table row;exact item page unavailable to web reader. Price,inventory and shipping not quoted. No supplier upload or order."
+}

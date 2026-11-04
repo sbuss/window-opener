@@ -14,15 +14,15 @@ Other selections were checked against the actual installed solid geometry:
 | Structural roof |6|M4×25 socket cap|2mm beyond locknut|
 | Motor floor mount |2|M4×25 socket cap|4mm into purchased female thread|
 | Bearing floor mount |2|M4×20 socket cap|4mm into purchased female thread|
-| Front clamp,Hall side |1|M4×35 socket cap|1.82mm beyond final nut|
-| Front clamp,other side |1|M4×30 socket cap|3.82mm beyond nut|
+| Front clevis |1|5mm×50mm shoulder pin,M4×5mm thread|1.8mm beyond M4 plain nut|
+| Hall bracket |1|M4×30 socket cap|4mm beyond captive locknut|
 | Spring adjuster |1|Retained M5×70 countersunk|8.30mm beyond adjusting locknut|
 
-Socket-cap lengths exclude their heads. The Hall-side screw also carries the
-pickup bracket and its secondary nut. Shortening the other front screw to25mm
-would stop inside its nut. Those existing lengths remain to avoid new recesses
-or less common intermediate lengths. The spring adjuster retains its longer
-tail for spring-preload adjustment and setup. The stock U-bolt is unchanged;
+Socket-cap lengths exclude their heads. The front clevis uses a stock shoulder
+screw with a50mm smooth span and5mm M4 threaded end. Its plain nut is retention
+only and seats on the metal shoulder;use metal-only medium-strength threadlocker.
+The Hall bracket has its own M4 screw and captive nut. The spring adjuster retains
+its longer tail for preload adjustment and setup. The stock U-bolt is unchanged;
 its ends project about4.64mm past the included nuts.
 
 The nominal projections are independently calculated from the native solids in

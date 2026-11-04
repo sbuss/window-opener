@@ -10,7 +10,7 @@
     "all_page_assets_local_and_present": true,
     "javascript_syntax": true
   },
-  "exact_triangles": 680186,
+  "exact_triangles": 675920,
   "max_float32_error_mm": 7.61718749231477e-06,
   "local_links_checked": 14,
   "preserved_files": [

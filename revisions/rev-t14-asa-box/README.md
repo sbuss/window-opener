@@ -2,8 +2,9 @@
 
 [Interactive model](output/motion_review.html) · [Printer ZIP](print/T14_ASA_print_package.zip) · [FreeCAD](cad/transom_asa_t14.FCStd) · [Assembly STEP](cad/transom_asa_t14.step) · [Print instructions](PRINTING.md) · [Assembly](ASSEMBLY.md) · [Hardware BOM](hardware_bom.csv)
 
-November4 update:the wheel guard and its mounting hardware are removed. The
-chassis has no unused guard holes. The four hinge screws remain M4×25 countersunk;
+November4 update:the front clamp now uses a printed clevis and one stock smooth
+5mm cross-pin,with an M4 retaining nut. No nested washer stack. The wheel stays
+exposed,and the chassis has no unused guard holes. The hinge screws remain M4×25;
 see the [screw-length audit](FASTENERS.md).
 
 This separate variant replaces the fabricated metal base/front jaw/rear hanger
@@ -15,8 +16,9 @@ The new housing is a thick-walled box:10mm floor,7mm walls,a12mm structural roof
 with a broad spring bridge. The wheel is exposed. Six roof screws
 and captive steel nuts/washers transfer spring load into the sidewalls. It has
 no long thin bent-sheet overhang. A broad concave rear saddle and gusseted hinge
-pad replace the bent hanger. At the front,ordinary steel fender washers bridge
-onto the existing yoke;there is no custom metal keeper or thin printed keeper.
+pad replace the bent hanger. At the front,two thick printed cheeks support a
+stock shoulder pin across the existing yoke. There is no thin printed keeper,
+custom metal keeper or oversized washer stack. See [the clamp detail](CROSSPIN_CLAMP.md).
 All **custom fabricated parts** are ASA. Purchased working hardware and normal
 steel fasteners/load-spreading washers remain metal.
 
@@ -30,13 +32,13 @@ Motor,bearing,tire,axle,coupler,stock hinge and sensing locations are retained.
 The motor and bearing remain on their purchased clamps and metal spacers;the
 printed housing is not used as a journal bearing. The stock spring remains at
 21mm nominal installed length. A larger18mm top washer and a0.4mm raised seat
-spread force on ASA without changing preload. The Hall bracket has a revised
-mounting foot for the front washer stack;its sensing face and magnets stay put.
+spread force on ASA without changing preload. The Hall bracket has its own
+mounting boss outside the clevis;its sensing face and magnets stay put.
 The T13 switch collars are included unchanged.
 
 The largest print has a90×164.5mm footprint,including enough room for a5mm brim
 on a200×200mm bed. The roof,front jaw,rear hanger and sensing bracket are
-separate jobs. Approximate solid ASA usage for the five new custom parts is0.67kg
+separate jobs. Approximate solid ASA usage for the five new custom parts is0.68kg
 before supports. Structural parts require100%infill;see the handoff rather than
 reusing the sparse-infill T9 fit-copy settings.
 

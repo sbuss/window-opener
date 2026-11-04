@@ -51,13 +51,11 @@ Spring_adjust_locknut,DIN980 M5 A2 AML5SS,adapter,
 Spring_stop_sleeve,McMaster92871A063,adapter,
 Front_compression_spring,McMaster2006N318,spring,
 Spring_top_washer,DIN9021 M6 18OD x1.6,spring,Larger stock spring bearing washer;raised seat retains21mm spring length.
-Hall_carrier_ASA,Hall_carrier_ASA,adapter,Revised mounting foot for ASA front jaw and stock washer bridge; Hall sensor position unchanged.
+Hall_carrier_ASA,Hall_carrier_ASA,adapter,Independent foot on ASA jaw boss outside cross-pin cheek;Hall sensor and magnet positions unchanged.
 Magnet_capsule_ASA,Magnet_capsule_ASA,adapter,M5.2 eight-pulse pickup; see ENCODER.md
 DRV5033_body_envelope,DRV5033_body_envelope,adapter,M5.2 eight-pulse pickup; see ENCODER.md
 N802_magnet,N802_magnet,adapter,M5.2 eight-pulse pickup; see ENCODER.md
 Head_100nF_envelope,Head_100nF_envelope,adapter,M5.2 eight-pulse pickup; see ENCODER.md
-Pickup_washer_-22,Pickup_washer_-22,adapter,M5.2 eight-pulse pickup; see ENCODER.md
-Pickup_nut_-22,Pickup_nut_-22,adapter,M5.2 eight-pulse pickup; see ENCODER.md
 Magnet_capsule_instance_1,Magnet_capsule_instance_1,adapter,M5.2 eight-pulse pickup; see ENCODER.md
 N802_magnet_1,N802_magnet_1,adapter,M5.2 eight-pulse pickup; see ENCODER.md
 Magnet_capsule_instance_2,Magnet_capsule_instance_2,adapter,M5.2 eight-pulse pickup; see ENCODER.md
@@ -155,19 +153,13 @@ ASA_roof_screw_35_-82_washer,M4 washer 12OD x1,follower,Stock flat bearing washe
 ASA_roof_nut_35_-82,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
 ASA_roof_spreader_35_-82,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
 ASA_Roof_bridge,Printed ASA,follower,Structural screw-on roof; wide spring seat supported by both box sidewalls. Remove before motor service.
-ASA_front_clamp_screw_-23.5,M4x35 DIN912 A2,adapter,Stock M4 socket screw; length excludes head.
-ASA_front_clamp_screw_-23.5_washer,M4 washer 12OD x1,adapter,Stock flat bearing washer.
-ASA_front_bridge_-23.5,DIN9021 M12 37OD x3,adapter,Stock washer; no fabricated metal keeper.
-ASA_front_reducer_-23.5,DIN9021 M6 18OD x1.6,adapter,Stock washer; no fabricated metal keeper.
-ASA_front_M4_-23.5,DIN125 M4 9OD x0.8,adapter,Stock washer; no fabricated metal keeper.
-ASA_front_primary_nut_-23.5,DIN934 M4 A2,adapter,Primary steel clamp nut; tighten before pickup bracket.
-ASA_front_clamp_screw_23.5,M4x30 DIN912 A2,adapter,Stock M4 socket screw; length excludes head.
-ASA_front_clamp_screw_23.5_washer,M4 washer 12OD x1,adapter,Stock flat bearing washer.
-ASA_front_bridge_23.5,DIN9021 M12 37OD x3,adapter,Stock washer; no fabricated metal keeper.
-ASA_front_reducer_23.5,DIN9021 M6 18OD x1.6,adapter,Stock washer; no fabricated metal keeper.
-ASA_front_M4_23.5,DIN125 M4 9OD x0.8,adapter,Stock washer; no fabricated metal keeper.
-ASA_front_primary_nut_23.5,DIN934 M4 A2,adapter,Primary steel clamp nut; tighten before pickup bracket.
-ASA_Front_jaw,Printed ASA,adapter,12mm ASA load plate. M12 steel fender washers bridge the yoke; locating posts do not carry preload.
+ASA_yoke_crosspin,McMaster92981A779,adapter,"Stock5mm shoulder x50mm;M4x0.7x5 threaded end;head9ODx4. Smooth shoulder takes yoke contact,not threads."
+ASA_crosspin_nut,DIN934 M4 A2,adapter,M4 plain nut seats on steel shoulder;retain with medium-strength threadlocker.1.8mm thread beyond nut.
+ASA_pickup_screw,M4x30 DIN912 A2,adapter,Stock M4 socket screw; length excludes head.
+ASA_pickup_screw_washer,M4 washer 12OD x1,adapter,Stock flat bearing washer.
+ASA_pickup_nut,M4 locknut DIN985 A2,adapter,Stock M4 locknut; nominal AF7.
+ASA_pickup_spreader,M4 washer 12OD x1,adapter,Steel washer above captive nut spreads Hall-foot fixing load.
+ASA_Front_jaw,Printed ASA,adapter,12mm ASA jaw with two thick cheeks and one stock smooth5mm cross-pin over the yoke leg. No metal keeper plate or large bridge washers.
 ASA_U_washer_-17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
 ASA_U_washer_17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
 ASA_Rear_hanger,Printed ASA,adapter,"12mm ASA saddle with27.4mm concave tube seat and11mm hinge pad,with side gussets; stock U-bolt and hinge retained."

@@ -28,16 +28,13 @@ Construction chosen by the designer:
   the wheel. Its two former guard-mounting holes are filled.
 - Rear ASA hanger:12mm saddle plate with27.4mm concave seat and thick gusseted hinge web,using the
   existing stock U-bolt. Longer/relocated stock fasteners as necessary.
-- Front ASA jaw:12mm load plate with substantial material under the drawbolt.
-  Two stock DIN9021 M12 washers(37OD,13ID,3mm) replace the thin metal keeper.
-  They contact the steel yoke directly and bridge to the M4 clamp screws using
-  stock M6/18OD washers plus ordinary M4 washers. ASA locating bosses center
-  the large washers but end below their top faces, carrying no clamp bypass.
-  Center front clamp screws atX=+-23.5,Z=-37.31 to center the contact patch on
-  the measured28mm flat. Check exact solid contacts and tool access; change the
-  washer layout if it cannot fit. No fabricated metal strap.
-- Revise the printed Hall bracket's mounting foot for this washer/nut stack
-  and shifted bolt station,while preserving actual Hall element/magnet positions.
+- Front ASA jaw:12mm load plate with two16.445mm-thick cheeks outside the
+ 16.51mm yoke strip. One stock5mm x50mm shoulder pin atY=-24.35,Z=-45.31 spans
+ the measured5.34mm gap. M4 plain nut retains its threaded end;the spring seats
+ this capture vertically. No thin plastic lip,bridge washers or custom metal
+ keeper. Clear the worm casting with a22mm-radius relief ahead of the pin.
+- The Hall bracket has a separate M4x30/captive-nut boss atX=-30,Z=-32;keep the
+ sensor pocket and magnets fixed. Details and load path are in CROSSPIN_CLAMP.md.
 - Retain T13's two ASA switch collar halves and eight magnetic capsule prints.
 
 All print masters fit a200x200mm bed including5mm brim. Prefer flat primary

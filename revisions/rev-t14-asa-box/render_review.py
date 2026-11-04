@@ -10,10 +10,11 @@ source=(ROOT/'research/design_history/render.cpp').read_text().replace('int y0=s
 cpp=R/'output/raster_tmp.cpp';exe=R/'output/raster_tmp';cpp.write_text(source)
 subprocess.run(['clang++','-O3','-std=c++17',str(cpp),'-o',str(exe)],check=True)
 def render(mode,W,H,dest,title=''):
- out=[];points=[];selected=[];yaw=1.05;pitch=.56
+ out=[];points=[];selected=[];yaw=-.75 if mode=='clamp'else 1.05;pitch=.56
  for q in D['parts']:
   n=q['name'];g=q['group']
   if g not in('housing','adapter','follower','spring'):continue
+  if mode=='clamp'and n not in ['ASA_Front_jaw','ASA_yoke_crosspin','ASA_crosspin_nut','ASA_pickup_screw','ASA_pickup_screw_washer','ASA_pickup_nut','ASA_pickup_spreader','Hall_carrier_ASA','DRV5033_body_envelope','Existing_cover_flange_-1']:continue
   if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
   if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge']:continue
   if mode=='assembled'and n.endswith('_cutaway'):continue
@@ -25,6 +26,8 @@ def render(mode,W,H,dest,title=''):
   f=np.array(q['faces'],dtype=np.int32);coords=v[f].reshape(-1,9);out.append(np.c_[coords,np.tile(rgb,(len(f),1))]);points.append(v);selected.append(n)
  pts=np.concatenate(points);center=(pts.min(0)+pts.max(0))/2
  centered=pts-center;u=np.cos(yaw)*centered[:,0]+np.sin(yaw)*centered[:,2];dep=-np.sin(yaw)*centered[:,0]+np.cos(yaw)*centered[:,2];vv=np.cos(pitch)*centered[:,1]-np.sin(pitch)*dep
+ if mode=='clamp':
+  center+=np.array([np.cos(yaw),0,np.sin(yaw)])*(u.max()+u.min())/2+np.array([np.sin(pitch)*np.sin(yaw),np.cos(pitch),-np.sin(pitch)*np.cos(yaw)])*(vv.max()+vv.min())/2
  scale=min((W-32)/(u.max()-u.min()),(H-70)/(vv.max()-vv.min()))*.94
  tri=np.concatenate(out).astype('<f4');mesh=R/'output/scene_raster_tmp.bin';mesh.write_bytes(struct.pack('<I',len(tri))+tri.tobytes())
  raw=subprocess.check_output([str(exe),str(mesh),str(W),str(H),'1',str(yaw),str(pitch),str(scale),*[str(x)for x in center]])
@@ -38,5 +41,6 @@ reports=[]
 reports.append(render('assembled',1200,850,R/'output/assembled.png','T14 · ASA structural box'))
 reports.append(render('cutaway',1200,850,R/'output/cutaway.png','T14 · Cutaway of the actual printed parts'))
 reports.append(render('cutaway',390,420,R/'output/mobile_poster.png'))
+reports.append(render('clamp',1000,750,R/'output/clamp_detail.png','Printed front clamp · gear casting hidden'))
 (R/'output/render_manifest.json').write_text(json.dumps(dict(renderer='Offline depth-tested CAD mesh rasterizer',browser_tested=False,views=reports),indent=2)+'\n')
 for p in[cpp,exe,R/'output/scene_raster_tmp.bin']:p.unlink(missing_ok=True)

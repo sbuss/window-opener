@@ -1,6 +1,6 @@
 {
   "revision": "T14",
-  "native_sha256": "ef131e285565fd91bf9b210e5163f03f2023b408300f30383138012a76686080",
+  "native_sha256": "f18b31166459287e1276b04c7a279933ed3b21e08b6f65d90987bdbf15a736ad",
   "source_hashes": {
     "revisions/rev-t13-rotating-limits/cad/transom_endpoint_t13.FCStd": "00073851095ab013b90864263f705b182e2fffeac46add353b82b7416d102233",
     "revisions/rev-t13-rotating-limits/output/model_data.json": "fad052c42f4f5e0e8814216d06a50e5d36d88118daab59e6f49e91753063d910",
@@ -48,9 +48,9 @@
       "dimensions_mm": [
         78.0,
         53.19,
-        19.080000000000023
+        27.030000000000037
       ],
-      "volume_mm3": 50015.74581084188,
+      "volume_mm3": 63102.93952369489,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -72,11 +72,11 @@
       "file": "06_pickup_bracket",
       "quantity": 1,
       "dimensions_mm": [
-        25.690000000000005,
-        26.470000000000002,
-        38.00000000000001
+        28.690000000000005,
+        26.47,
+        28.700000000000006
       ],
-      "volume_mm3": 4104.659803187985,
+      "volume_mm3": 3123.557544197409,
       "rotation_axis": "y",
       "rotation_deg": 90
     },
@@ -221,14 +221,14 @@
       "part": "M4 locknut DIN985 A2"
     },
     {
-      "name": "ASA_front_clamp_screw_-23.5",
-      "quantity": 1,
-      "part": "M4x35 DIN912 A2"
-    },
-    {
-      "name": "ASA_front_clamp_screw_23.5",
+      "name": "ASA_pickup_screw",
       "quantity": 1,
       "part": "M4x30 DIN912 A2"
+    },
+    {
+      "name": "ASA_pickup_nut",
+      "quantity": 1,
+      "part": "M4 locknut DIN985 A2"
     }
   ],
   "physical_validation": false,
@@ -241,6 +241,7 @@
     "viewer_verification.json",
     "viewer_motion_verification.json",
     "camera_verification.json",
-    "fastener_audit.json"
+    "fastener_audit.json",
+    "crosspin_access.json"
   ]
 }
