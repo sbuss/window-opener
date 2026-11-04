@@ -1,0 +1,31 @@
+{
+  "status": "PASS: visual solid-panel study only",
+  "checks": [
+    {
+      "scope": "window",
+      "stellar_positions": 100,
+      "round_apertures": 100,
+      "overlapping_pairs": 4,
+      "solid_mask_background": true,
+      "support_rays": 0
+    },
+    {
+      "scope": "full",
+      "stellar_positions": 101,
+      "round_apertures": 101,
+      "overlapping_pairs": 2,
+      "solid_mask_background": true,
+      "support_rays": 0
+    }
+  ],
+  "limitations": "Overlapping apertures explicitly recorded. No closed laser toolpath release, material thickness, strength or reach-through approval.",
+  "hashes": {
+    "punched-stars-full.png": "a2a1a25650d70c8d92405720b75d1682d37dea05beac06d0244e84ed6d169d61",
+    "punched-stars.js": "aa1293cbd2faa039a27456cefbc380b65d3223b0ac058e29154b65aa7f45cbc0",
+    "punched-stars-full.svg": "8b12a7873c0b4afbfa674cbc5d9223acf187c1d7d4d693de0b38becb48f00a8a",
+    "punched-stars-window.png": "e98ffbc4af60dbb704ed139cbd7a2b4b06111f9fd5a17c5b4ec8ac9fdbacc58e",
+    "punched-wedding-stars.html": "e1af262234fb8c30c5e4dbde9470dc906c98557873a6245086795f120776ebe3",
+    "punched-stars-template.html": "81ee665f349e7ac0794d0e36006082e4535471948b6d6d2df0c317dbb1428585",
+    "punched-stars-window.svg": "94c14659d74994c28fce3d9eb40497aec41d082f11c429b40dfc0b346fedda2b"
+  }
+}

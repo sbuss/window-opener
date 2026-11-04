@@ -1,0 +1,33 @@
+<div id="punched-wedding-stars">
+  <style>
+    #punched-wedding-stars {color:var(--foreground);}
+    #punched-wedding-stars .punch-controls {display:flex;flex-wrap:wrap;gap:calc(var(--font-size-base) * 1);margin-top:calc(var(--font-size-base) * .75);}
+    #punched-wedding-stars .punch-drawing svg {display:block;width:100%;height:auto;max-height:720px;}
+    #punched-wedding-stars .punch-label {margin-top:calc(var(--font-size-base) * .5);}
+  </style>
+  <h3>Wedding stars cut through solid steel</h3>
+  <div class="text-small punch-label">27 April 2024 · around 6 p.m. PDT · San Francisco</div>
+  <div class="punch-controls">
+    <label class="form-label">Sky framing
+      <select class="form-select" data-scope>
+        <option value="window" selected>Constellation window · 100 stars</option>
+        <option value="full">Full overhead sky · 101 stars</option>
+      </select>
+    </label>
+    <label class="form-label">Review highlight
+      <select class="form-select" data-group>
+        <option value="none" selected>None</option>
+        <option value="Orion">Orion</option>
+        <option value="Big Dipper">Big Dipper</option>
+      </select>
+    </label>
+  </div>
+  <div class="punch-drawing" data-view="window">__WINDOW__</div>
+  <div class="punch-drawing" data-view="full" hidden>__FULL__</div>
+  <div data-detail class="text-small" aria-live="polite">100 star positions · round cutouts · solid steel background</div>
+  <div class="text-small punch-label">Dark = steel · light points = holes · larger holes = brighter stars</div>
+  <div class="text-small punch-label">Concept · assumed 900 × 1800 mm · close pairs may share an opening</div>
+  <div class="text-small punch-label">HYG v4.1 · David Nash / Astronomy Nexus · CC BY-SA 4.0</div>
+  <script type="application/json" data-punch>__PUNCH_DATA__</script>
+  <script>__PUNCH_SCRIPT__</script>
+</div>

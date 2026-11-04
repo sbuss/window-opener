@@ -1979,3 +1979,37 @@ supplier preflight, corrosion finish and reach-through checks. Catalog
 brightness selects potentially unaided stars in darkness; the ceremony was
 in daylight, and actual visibility is not claimed. No security performance
 is proven. No upload, purchase or remote push.
+
+## Stellar gate concept E — punched bright stars in solid steel — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User explicitly removed the ray idea
+for the bright-star version and asked for stars punched out at their sky
+positions. Adds a solid-panel gate preview with round star apertures,
+brightness-dependent hole sizes, no spokes or constellation connections,
+and ordinary handle hardware. The default enlarged window keeps the 100
+previous star centers unchanged. The full-hemisphere option keeps the
+same 101-star selection but uses a conventional circular stereographic
+chart, north up/east left, now that the handle-origin constraint is gone.
+All earlier nearby-system and bright-star ray concepts remain preserved.
+
+Saved generator, derived aperture metadata, interactive review, two matching
+SVG/PNG material previews, attribution and targeted checks. Four overlapping
+aperture pairs in the enlarged window and two in the full sky are recorded;
+close stars can share an opening. No claim of 100/101 disjoint apertures.
+The date/location remain April 27, 2024, San Francisco around 6 p.m. PDT,
+with geometric sky selection rather than a daylight-visibility claim.
+
+Validation: 100 unchanged window centers, inverse full-sky projection for
+101 centers, solid white retained-panel mask and black circular voids,
+absence of all support rays/retained star discs, aperture boundaries,
+overlap records, SVG/PNG integrity, unhighlighted default and local
+framing/highlight/state controls. Root targeted export checks pass for all
+prior studies and this version. Both new material previews visually
+inspected. No native FreeCAD model regenerated; the SVGs remain masked
+illustrations rather than manufacturing toolpaths.
+
+Unresolved: actual dimensions, steel thickness, panel mass/stiffness and
+hinges/support, aperture diameters/merging/minimum ligaments and kerf,
+hardware mounting/clearance, finish, exact time/venue and physical
+reach-through checks. No strength or security performance is proven.
+No upload, purchase or remote push.

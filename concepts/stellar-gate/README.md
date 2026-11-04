@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A, B, C and D
+# Solar neighborhood gate — concepts A through E
 
 A front elevation of a single flat steel gate infill. The Sun is at the
 handle. Dark material remains steel; the spaces between the radial beams
@@ -156,6 +156,53 @@ show unhighlighted steel; the review adds optional gold highlights.
 landmark inclusion, handle-only beam topology, marker/export counts and
 local framing/highlight/ray/state interactions. Static material renders
 were visually inspected. Live browser use remains disabled in Work settings.
+
+## Concept E: bright stars punched through a solid panel
+
+The user removed the ray requirement for the bright-star version.
+`punched-wedding-stars.html` now previews an otherwise solid steel infill
+with round star apertures. There are no structural spokes, no constellation
+connections, no handle-centered fan or special semicircular shield, and the
+handle is ordinary hardware rather than the Sun/chart origin. The nearby
+system ray designs and every earlier review remain unchanged.
+
+The default constellation window keeps **all 100 previous star centers
+exactly unchanged**. Cutout radii are 85% of concept D's marker radii;
+brighter stars have larger openings. Close apertures overlap at four pairs,
+so some stars share a merged opening. These are recorded in
+`data/punched-stars.json`, not hidden by a claim of 100 disjoint holes.
+All star locations in the earlier shield area now appear as holes through
+the panel, subject to the illustrated hardware covering any nearby view.
+
+With the radial restriction removed, the full-sky option uses a
+**conventional circular stereographic chart**, north up and east left,
+centered at the zenith. The same 101-star above-horizon selection is kept.
+The horizon circle is 740 mm in diameter, centered at (465,900) mm on the
+assumed 900×1800 mm panel; this makes the full sky a compact circular field
+rather than stretching the constellations over the portrait gate. Hole
+radii are `max(2.5, 4.8 - 1.15*V)` mm. Two close pairs overlap. The larger
+window remains the initial design because it spreads the star patterns
+over more of the gate.
+
+The wedding date, city and approximate 6 p.m. PDT time remain the same.
+The stars are potentially visible in darkness; actual daylight visibility
+at the ceremony is not claimed. Gold constellation rings are optional
+review overlays, initially off. They are not cut or engraved lines.
+
+Source: `build_punched_stars.py`, `punched-stars-template.html` and
+`punched-stars.js`. Exports: `punched-stars-window.svg/.png` and
+`punched-stars-full.svg/.png`; both are material illustrations, not closed
+laser toolpaths. Rebuild with `python3 concepts/stellar-gate/build_punched_stars.py`
+and run the same root `--gate-concept` export verifier. New checks verify
+the retained full-panel mask, 100/101 negative circular apertures, unchanged
+window positions/inverse full-sky projection, recorded overlaps, absence of
+all support rays, SVG/PNG integrity and framing/highlight/state interactions.
+Both material previews were visually inspected.
+
+Unresolved: actual gate/site dimensions, steel thickness, full-panel mass,
+stiffness and hinge/support requirements, final aperture sizes and overlapping
+holes, supplier kerf/minimum ligaments, hardware cutouts and fit, finish and
+physical reach-through performance. This is a visual design milestone.
 
 ## Source and limitations
 

@@ -20,5 +20,7 @@ the separately attributed historical RECONS sample.
 The new HYG-derived bright-star chart graphics and comparison visualization
 are shared under CC BY-SA 4.0 with this attribution. This notice covers
 `data/sky-study.json`, `wedding-sky-comparison.html`, and the four new
-`*sky-concept.svg/.png` chart pairs. Original prior engineering models keep
+`*sky-concept.svg/.png` chart pairs. It also covers the concept E
+`punched-wedding-stars.html`, `data/punched-stars.json` and both
+`punched-stars-*.svg/.png` chart pairs. Original prior engineering models keep
 their existing licensing. No endorsement by the catalog author is implied.

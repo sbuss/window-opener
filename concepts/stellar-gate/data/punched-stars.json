@@ -1,0 +1,2147 @@
+{
+  "event": {
+    "date": "2024-04-27",
+    "location": "San Francisco",
+    "latitude_deg": 37.7749,
+    "longitude_deg": -122.4194,
+    "time_zone": "America/Los_Angeles",
+    "default_time": "18:00",
+    "time_status": "User supplied approximately 6 p.m. local time; modeled at 18:00 PDT.",
+    "coordinate_status": "Approximate city center, not a measured venue location."
+  },
+  "concept": "E: solid panel with star apertures",
+  "width_mm": 900,
+  "height_mm": 1800,
+  "layout": {
+    "window": {
+      "stars": [
+        {
+          "key": "hip-32349",
+          "name": "Sirius",
+          "hip": 32349,
+          "x_mm": 793.355815,
+          "y_mm": 1518.705966,
+          "radius_mm": 11.186,
+          "groups": [],
+          "magnitude": -1.44
+        },
+        {
+          "key": "hip-24608",
+          "name": "Capella",
+          "hip": 24608,
+          "x_mm": 161.491186,
+          "y_mm": 986.931072,
+          "radius_mm": 9.248,
+          "groups": [],
+          "magnitude": 0.08
+        },
+        {
+          "key": "hip-24436",
+          "name": "Rigel",
+          "hip": 24436,
+          "x_mm": 461.625613,
+          "y_mm": 1615.016461,
+          "radius_mm": 9.12,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 0.18
+        },
+        {
+          "key": "hip-37279",
+          "name": "Procyon",
+          "hip": 37279,
+          "x_mm": 731.520294,
+          "y_mm": 1182.080552,
+          "radius_mm": 8.84,
+          "groups": [],
+          "magnitude": 0.4
+        },
+        {
+          "key": "hip-27989",
+          "name": "Betelgeuse",
+          "hip": 27989,
+          "x_mm": 462.27191,
+          "y_mm": 1360.559098,
+          "radius_mm": 8.772,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 0.45
+        },
+        {
+          "key": "hip-21421",
+          "name": "Aldebaran",
+          "hip": 21421,
+          "x_mm": 184.516481,
+          "y_mm": 1371.034819,
+          "radius_mm": 8.245,
+          "groups": [],
+          "magnitude": 0.87
+        },
+        {
+          "key": "hip-37826",
+          "name": "Pollux",
+          "hip": 37826,
+          "x_mm": 556.98363,
+          "y_mm": 976.548267,
+          "radius_mm": 7.871,
+          "groups": [],
+          "magnitude": 1.16
+        },
+        {
+          "key": "hip-36850",
+          "name": "Castor",
+          "hip": 36850,
+          "x_mm": 507.467839,
+          "y_mm": 962.89524,
+          "radius_mm": 7.336,
+          "groups": [],
+          "magnitude": 1.58
+        },
+        {
+          "key": "hip-25336",
+          "name": "Bellatrix",
+          "hip": 25336,
+          "x_mm": 386.889127,
+          "y_mm": 1422.861258,
+          "radius_mm": 7.259,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 1.64
+        },
+        {
+          "key": "hip-25428",
+          "name": "Elnath",
+          "hip": 25428,
+          "x_mm": 261.010552,
+          "y_mm": 1172.491818,
+          "radius_mm": 7.25,
+          "groups": [],
+          "magnitude": 1.65
+        },
+        {
+          "key": "hip-26311",
+          "name": "Alnilam",
+          "hip": 26311,
+          "x_mm": 471.698357,
+          "y_mm": 1489.873096,
+          "radius_mm": 7.191,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 1.69
+        },
+        {
+          "key": "hip-26727",
+          "name": "Alnitak",
+          "hip": 26727,
+          "x_mm": 490.250066,
+          "y_mm": 1489.801657,
+          "radius_mm": 7.131,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 1.74
+        },
+        {
+          "key": "hip-62956",
+          "name": "Alioth",
+          "hip": 62956,
+          "x_mm": 464.761514,
+          "y_mm": 252.624512,
+          "radius_mm": 7.106,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 1.76
+        },
+        {
+          "key": "hip-54061",
+          "name": "Dubhe",
+          "hip": 54061,
+          "x_mm": 406.528375,
+          "y_mm": 448.344071,
+          "radius_mm": 7.046,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 1.81
+        },
+        {
+          "key": "hip-67301",
+          "name": "Alkaid",
+          "hip": 67301,
+          "x_mm": 514.798659,
+          "y_mm": 105.6991,
+          "radius_mm": 6.987,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 1.85
+        },
+        {
+          "key": "hip-28360",
+          "name": "Menkalinan",
+          "hip": 28360,
+          "x_mm": 248.284643,
+          "y_mm": 963.719266,
+          "radius_mm": 6.928,
+          "groups": [],
+          "magnitude": 1.9
+        },
+        {
+          "key": "hip-31681",
+          "name": "Alhena",
+          "hip": 31681,
+          "x_mm": 505.014019,
+          "y_mm": 1196.728971,
+          "radius_mm": 6.893,
+          "groups": [],
+          "magnitude": 1.93
+        },
+        {
+          "key": "hip-30324",
+          "name": "Mirzam",
+          "hip": 30324,
+          "x_mm": 744.780584,
+          "y_mm": 1583.873305,
+          "radius_mm": 6.825,
+          "groups": [],
+          "magnitude": 1.98
+        },
+        {
+          "key": "hip-27366",
+          "name": "Saiph",
+          "hip": 27366,
+          "x_mm": 572.121073,
+          "y_mm": 1564.777282,
+          "radius_mm": 6.715,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 2.07
+        },
+        {
+          "key": "hip-72607",
+          "name": "Kochab",
+          "hip": 72607,
+          "x_mm": 155.569841,
+          "y_mm": 252.558056,
+          "radius_mm": 6.715,
+          "groups": [],
+          "magnitude": 2.07
+        },
+        {
+          "key": "hip-65378",
+          "name": "Mizar",
+          "hip": 65378,
+          "x_mm": 458.870984,
+          "y_mm": 189.928438,
+          "radius_mm": 6.511,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 2.23
+        },
+        {
+          "key": "hip-25930",
+          "name": "Mintaka",
+          "hip": 25930,
+          "x_mm": 452.931384,
+          "y_mm": 1487.263089,
+          "radius_mm": 6.477,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 2.25
+        },
+        {
+          "key": "hip-53910",
+          "name": "Merak",
+          "hip": 53910,
+          "x_mm": 473.820634,
+          "y_mm": 459.366596,
+          "radius_mm": 6.367,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 2.34
+        },
+        {
+          "key": "hip-58001",
+          "name": "Phecda",
+          "hip": 58001,
+          "x_mm": 513.427213,
+          "y_mm": 364.998029,
+          "radius_mm": 6.273,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 2.41
+        },
+        {
+          "key": "hip-25985",
+          "name": "Arneb",
+          "hip": 25985,
+          "x_mm": 601.079218,
+          "y_mm": 1695.712413,
+          "radius_mm": 6.06,
+          "groups": [],
+          "magnitude": 2.58
+        },
+        {
+          "key": "hip-28380",
+          "name": "Mahasim",
+          "hip": 28380,
+          "x_mm": 290.312366,
+          "y_mm": 1043.80519,
+          "radius_mm": 5.976,
+          "groups": [],
+          "magnitude": 2.65
+        },
+        {
+          "key": "hip-23015",
+          "name": "Hassaleh",
+          "hip": 23015,
+          "x_mm": 168.781745,
+          "y_mm": 1149.558473,
+          "radius_mm": 5.916,
+          "groups": [],
+          "magnitude": 2.69
+        },
+        {
+          "key": "hip-26241",
+          "name": "Hatysa",
+          "hip": 26241,
+          "x_mm": 505.675633,
+          "y_mm": 1545.929386,
+          "radius_mm": 5.848,
+          "groups": [],
+          "magnitude": 2.75
+        },
+        {
+          "key": "hip-23875",
+          "name": "Cursa",
+          "hip": 23875,
+          "x_mm": 416.587996,
+          "y_mm": 1589.504694,
+          "radius_mm": 5.806,
+          "groups": [],
+          "magnitude": 2.78
+        },
+        {
+          "key": "hip-30343",
+          "name": "Tejat",
+          "hip": 30343,
+          "x_mm": 429.55113,
+          "y_mm": 1161.032753,
+          "radius_mm": 5.695,
+          "groups": [],
+          "magnitude": 2.87
+        },
+        {
+          "key": "hip-36188",
+          "name": "Gomeisa",
+          "hip": 36188,
+          "x_mm": 678.892032,
+          "y_mm": 1179.726419,
+          "radius_mm": 5.67,
+          "groups": [],
+          "magnitude": 2.89
+        },
+        {
+          "key": "hip-63125",
+          "name": "Cor Caroli",
+          "hip": 63125,
+          "x_mm": 715.124125,
+          "y_mm": 195.533001,
+          "radius_mm": 5.67,
+          "groups": [],
+          "magnitude": 2.89
+        },
+        {
+          "key": "hip-26451",
+          "name": "Tianguan",
+          "hip": 26451,
+          "x_mm": 329.56878,
+          "y_mm": 1239.966097,
+          "radius_mm": 5.559,
+          "groups": [],
+          "magnitude": 2.97
+        },
+        {
+          "key": "hip-47908",
+          "name": "Ras Elased Australis",
+          "hip": 47908,
+          "x_mm": 788.592953,
+          "y_mm": 756.077714,
+          "radius_mm": 5.559,
+          "groups": [],
+          "magnitude": 2.97
+        },
+        {
+          "key": "hip-54539",
+          "name": "52Psi UMa",
+          "hip": 54539,
+          "x_mm": 625.116865,
+          "y_mm": 467.598976,
+          "radius_mm": 5.525,
+          "groups": [],
+          "magnitude": 3.0
+        },
+        {
+          "key": "hip-75097",
+          "name": "Pherkad",
+          "hip": 75097,
+          "x_mm": 146.907003,
+          "y_mm": 205.328028,
+          "radius_mm": 5.525,
+          "groups": [],
+          "magnitude": 3.0
+        },
+        {
+          "key": "hip-23416",
+          "name": "Almaaz",
+          "hip": 23416,
+          "x_mm": 139.626715,
+          "y_mm": 1021.684288,
+          "radius_mm": 5.491,
+          "groups": [],
+          "magnitude": 3.03
+        },
+        {
+          "key": "hip-32246",
+          "name": "Mebsuta",
+          "hip": 32246,
+          "x_mm": 458.027202,
+          "y_mm": 1103.723264,
+          "radius_mm": 5.449,
+          "groups": [],
+          "magnitude": 3.06
+        },
+        {
+          "key": "hip-50801",
+          "name": "Tania Australis",
+          "hip": 50801,
+          "x_mm": 633.015933,
+          "y_mm": 581.38579,
+          "radius_mm": 5.449,
+          "groups": [],
+          "magnitude": 3.06
+        },
+        {
+          "key": "hip-44127",
+          "name": "Talitha",
+          "hip": 44127,
+          "x_mm": 487.096252,
+          "y_mm": 704.101933,
+          "radius_mm": 5.372,
+          "groups": [],
+          "magnitude": 3.12
+        },
+        {
+          "key": "hip-45860",
+          "name": "40Alp Lyn",
+          "hip": 45860,
+          "x_mm": 646.900767,
+          "y_mm": 747.590325,
+          "radius_mm": 5.346,
+          "groups": [],
+          "magnitude": 3.14
+        },
+        {
+          "key": "hip-46853",
+          "name": "25The UMa",
+          "hip": 46853,
+          "x_mm": 481.371705,
+          "y_mm": 627.937248,
+          "radius_mm": 5.312,
+          "groups": [],
+          "magnitude": 3.17
+        },
+        {
+          "key": "hip-23767",
+          "name": "Haedus",
+          "hip": 23767,
+          "x_mm": 158.928519,
+          "y_mm": 1048.558035,
+          "radius_mm": 5.296,
+          "groups": [],
+          "magnitude": 3.18
+        },
+        {
+          "key": "hip-22449",
+          "name": "Tabit",
+          "hip": 22449,
+          "x_mm": 278.734643,
+          "y_mm": 1471.118797,
+          "radius_mm": 5.279,
+          "groups": [],
+          "magnitude": 3.19
+        },
+        {
+          "key": "hip-24305",
+          "name": "5Mu  Lep",
+          "hip": 24305,
+          "x_mm": 525.8037,
+          "y_mm": 1719.514376,
+          "radius_mm": 5.151,
+          "groups": [],
+          "magnitude": 3.29
+        },
+        {
+          "key": "hip-29655",
+          "name": "Propus",
+          "hip": 29655,
+          "x_mm": 411.090199,
+          "y_mm": 1173.20462,
+          "radius_mm": 5.134,
+          "groups": [],
+          "magnitude": 3.31
+        },
+        {
+          "key": "hip-59774",
+          "name": "Megrez",
+          "hip": 59774,
+          "x_mm": 465.418928,
+          "y_mm": 327.772993,
+          "radius_mm": 5.117,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 3.32
+        },
+        {
+          "key": "hip-25281",
+          "name": "28Eta Ori",
+          "hip": 25281,
+          "x_mm": 446.479585,
+          "y_mm": 1525.665263,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.35
+        },
+        {
+          "key": "hip-32362",
+          "name": "Alzirr",
+          "hip": 32362,
+          "x_mm": 547.867355,
+          "y_mm": 1217.104413,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.35
+        },
+        {
+          "key": "hip-41704",
+          "name": "Muscida",
+          "hip": 41704,
+          "x_mm": 337.310806,
+          "y_mm": 660.283215,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.35
+        },
+        {
+          "key": "hip-26207",
+          "name": "Meissa",
+          "hip": 26207,
+          "x_mm": 391.339515,
+          "y_mm": 1366.263419,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.39
+        },
+        {
+          "key": "hip-20894",
+          "name": "Chamukuy",
+          "hip": 20894,
+          "x_mm": 165.620503,
+          "y_mm": 1387.388587,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.4
+        },
+        {
+          "key": "hip-50335",
+          "name": "Adhafera",
+          "hip": 50335,
+          "x_mm": 832.989995,
+          "y_mm": 680.84831,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.43
+        },
+        {
+          "key": "hip-50372",
+          "name": "Tania Borealis",
+          "hip": 50372,
+          "x_mm": 612.800278,
+          "y_mm": 586.576631,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.45
+        },
+        {
+          "key": "hip-55219",
+          "name": "Alula Borealis",
+          "hip": 55219,
+          "x_mm": 774.17099,
+          "y_mm": 475.568265,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.49
+        },
+        {
+          "key": "hip-35550",
+          "name": "Wasat",
+          "hip": 35550,
+          "x_mm": 555.89214,
+          "y_mm": 1072.100242,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.5
+        },
+        {
+          "key": "hip-20889",
+          "name": "Ain",
+          "hip": 20889,
+          "x_mm": 150.369586,
+          "y_mm": 1345.535426,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.53
+        },
+        {
+          "key": "hip-40526",
+          "name": "Tarf",
+          "hip": 40526,
+          "x_mm": 776.110605,
+          "y_mm": 1067.51779,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.53
+        },
+        {
+          "key": "hip-27288",
+          "name": "14Zet Lep",
+          "hip": 27288,
+          "x_mm": 614.980133,
+          "y_mm": 1627.291587,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.55
+        },
+        {
+          "key": "hip-37740",
+          "name": "77Kap Gem",
+          "hip": 37740,
+          "x_mm": 584.472306,
+          "y_mm": 1007.87406,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.57
+        },
+        {
+          "key": "hip-44471",
+          "name": "Alkaphrah",
+          "hip": 44471,
+          "x_mm": 500.412064,
+          "y_mm": 702.291541,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.57
+        },
+        {
+          "key": "hip-35350",
+          "name": "54Lam Gem",
+          "hip": 35350,
+          "x_mm": 593.467561,
+          "y_mm": 1123.694558,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.58
+        },
+        {
+          "key": "hip-24674",
+          "name": "20Tau Ori",
+          "hip": 24674,
+          "x_mm": 460.114423,
+          "y_mm": 1592.246662,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.59
+        },
+        {
+          "key": "hip-27072",
+          "name": "13Gam Lep",
+          "hip": 27072,
+          "x_mm": 681.260891,
+          "y_mm": 1726.66905,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.59
+        },
+        {
+          "key": "hip-33018",
+          "name": "34The Gem",
+          "hip": 33018,
+          "x_mm": 415.523436,
+          "y_mm": 1008.674815,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.6
+        },
+        {
+          "key": "hip-20205",
+          "name": "Prima Hyadum",
+          "hip": 20205,
+          "x_mm": 139.334638,
+          "y_mm": 1400.415543,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.65
+        },
+        {
+          "key": "hip-46733",
+          "name": "23    UMa",
+          "hip": 46733,
+          "x_mm": 357.078559,
+          "y_mm": 571.71628,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.65
+        },
+        {
+          "key": "hip-68756",
+          "name": "Thuban",
+          "hip": 68756,
+          "x_mm": 300.424044,
+          "y_mm": 192.862793,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.67
+        },
+        {
+          "key": "hip-22549",
+          "name": "3Pi 4Ori",
+          "hip": 22549,
+          "x_mm": 291.210197,
+          "y_mm": 1485.860804,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.68
+        },
+        {
+          "key": "hip-23453",
+          "name": "Saclateni",
+          "hip": 23453,
+          "x_mm": 150.745464,
+          "y_mm": 1053.271059,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.69
+        },
+        {
+          "key": "hip-57399",
+          "name": "Taiyangshou",
+          "hip": 57399,
+          "x_mm": 591.788643,
+          "y_mm": 381.578514,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.69
+        },
+        {
+          "key": "hip-22797",
+          "name": "8Pi 5Ori",
+          "hip": 22797,
+          "x_mm": 320.901731,
+          "y_mm": 1520.27813,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.71
+        },
+        {
+          "key": "hip-28103",
+          "name": "16Eta Lep",
+          "hip": 28103,
+          "x_mm": 636.141742,
+          "y_mm": 1598.794507,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.71
+        },
+        {
+          "key": "hip-28358",
+          "name": "33Del Aur",
+          "hip": 28358,
+          "x_mm": 200.323457,
+          "y_mm": 864.971532,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.72
+        },
+        {
+          "key": "hip-27654",
+          "name": "15Del Lep",
+          "hip": 27654,
+          "x_mm": 685.332903,
+          "y_mm": 1691.006918,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.76
+        },
+        {
+          "key": "hip-30867",
+          "name": "11Bet Mon",
+          "hip": 30867,
+          "x_mm": 662.874313,
+          "y_mm": 1449.589654,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.76
+        },
+        {
+          "key": "hip-20455",
+          "name": "Secunda Hyadum",
+          "hip": 20455,
+          "x_mm": 140.454054,
+          "y_mm": 1372.324364,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.77
+        },
+        {
+          "key": "hip-26549",
+          "name": "48Sig Ori",
+          "hip": 26549,
+          "x_mm": 489.497979,
+          "y_mm": 1501.139106,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.77
+        },
+        {
+          "key": "hip-36046",
+          "name": "60Iot Gem",
+          "hip": 36046,
+          "x_mm": 522.594857,
+          "y_mm": 1012.193555,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.78
+        },
+        {
+          "key": "hip-48319",
+          "name": "29Ups UMa",
+          "hip": 48319,
+          "x_mm": 413.114718,
+          "y_mm": 564.228105,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.78
+        },
+        {
+          "key": "hip-53229",
+          "name": "Praecipua",
+          "hip": 53229,
+          "x_mm": 742.860721,
+          "y_mm": 537.391793,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.79
+        },
+        {
+          "key": "hip-45688",
+          "name": "38    Lyn",
+          "hip": 45688,
+          "x_mm": 620.104012,
+          "y_mm": 737.458789,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.82
+        },
+        {
+          "key": "hip-56211",
+          "name": "Giausar",
+          "hip": 56211,
+          "x_mm": 309.542672,
+          "y_mm": 409.197431,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.82
+        },
+        {
+          "key": "hip-20885",
+          "name": "77The1Tau",
+          "hip": 20885,
+          "x_mm": 164.921405,
+          "y_mm": 1386.326652,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.84
+        },
+        {
+          "key": "hip-61281",
+          "name": "5Kap Dra",
+          "hip": 61281,
+          "x_mm": 290.53228,
+          "y_mm": 339.06368,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.85
+        },
+        {
+          "key": "hip-48455",
+          "name": "Rasalas",
+          "hip": 48455,
+          "x_mm": 774.093314,
+          "y_mm": 726.238303,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.88
+        },
+        {
+          "key": "hip-18907",
+          "name": "38Nu  Tau",
+          "hip": 18907,
+          "x_mm": 131.863978,
+          "y_mm": 1550.133529,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.91
+        },
+        {
+          "key": "hip-21444",
+          "name": "48Nu  Eri",
+          "hip": 21444,
+          "x_mm": 303.016354,
+          "y_mm": 1625.344055,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.93
+        },
+        {
+          "key": "hip-42911",
+          "name": "Asellus Australis",
+          "hip": 42911,
+          "x_mm": 747.905146,
+          "y_mm": 935.22902,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.94
+        },
+        {
+          "key": "hip-31592",
+          "name": "7Nu 2CMa",
+          "hip": 31592,
+          "x_mm": 795.339751,
+          "y_mm": 1566.57201,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.95
+        },
+        {
+          "key": "hip-44248",
+          "name": "hip-44248",
+          "hip": 44248,
+          "x_mm": 549.398007,
+          "y_mm": 741.185224,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.96
+        },
+        {
+          "key": "hip-27673",
+          "name": "32Nu  Aur",
+          "hip": 27673,
+          "x_mm": 263.052081,
+          "y_mm": 1032.320737,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.97
+        },
+        {
+          "key": "hip-29651",
+          "name": "5Gam Mon",
+          "hip": 29651,
+          "x_mm": 619.183239,
+          "y_mm": 1470.499402,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.99
+        },
+        {
+          "key": "hip-65477",
+          "name": "Alcor",
+          "hip": 65477,
+          "x_mm": 456.969179,
+          "y_mm": 187.737179,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 3.99
+        },
+        {
+          "key": "hip-22109",
+          "name": "57Mu  Eri",
+          "hip": 22109,
+          "x_mm": 332.383886,
+          "y_mm": 1607.638537,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 4.01
+        },
+        {
+          "key": "hip-34088",
+          "name": "Mekbuda",
+          "hip": 34088,
+          "x_mm": 533.307446,
+          "y_mm": 1112.62586,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 4.01
+        },
+        {
+          "key": "hip-43103",
+          "name": "48Iot Cnc",
+          "hip": 43103,
+          "x_mm": 653.138247,
+          "y_mm": 854.761968,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 4.03
+        },
+        {
+          "key": "hip-19587",
+          "name": "Beid",
+          "hip": 19587,
+          "x_mm": 244.372021,
+          "y_mm": 1717.731977,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 4.04
+        },
+        {
+          "key": "hip-22957",
+          "name": "9Omi2Ori",
+          "hip": 22957,
+          "x_mm": 260.41558,
+          "y_mm": 1382.058395,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 4.06
+        },
+        {
+          "key": "hip-36962",
+          "name": "69Ups Gem",
+          "hip": 36962,
+          "x_mm": 548.717829,
+          "y_mm": 1002.35135,
+          "radius_mm": 5.1,
+          "groups": [],
+          "magnitude": 4.06
+        }
+      ],
+      "overlapping_aperture_pairs": [
+        {
+          "stars": [
+            "Alnitak",
+            "48Sig Ori"
+          ],
+          "overlap_mm": 0.8686
+        },
+        {
+          "stars": [
+            "Mizar",
+            "Alcor"
+          ],
+          "overlap_mm": 8.7095
+        },
+        {
+          "stars": [
+            "Haedus",
+            "Saclateni"
+          ],
+          "overlap_mm": 0.9527
+        },
+        {
+          "stars": [
+            "Chamukuy",
+            "77The1Tau"
+          ],
+          "overlap_mm": 8.9286
+        }
+      ]
+    },
+    "full": {
+      "stars": [
+        {
+          "key": "hip-32349",
+          "name": "Sirius",
+          "hip": 32349,
+          "x_mm": 494.483926,
+          "y_mm": 1090.271136,
+          "radius_mm": 6.456,
+          "groups": [],
+          "magnitude": -1.44
+        },
+        {
+          "key": "hip-69673",
+          "name": "Arcturus",
+          "hip": 69673,
+          "x_mm": 129.126786,
+          "y_mm": 749.44688,
+          "radius_mm": 4.857,
+          "groups": [],
+          "magnitude": -0.05
+        },
+        {
+          "key": "hip-24608",
+          "name": "Capella",
+          "hip": 24608,
+          "x_mm": 530.854654,
+          "y_mm": 861.740436,
+          "radius_mm": 4.708,
+          "groups": [],
+          "magnitude": 0.08
+        },
+        {
+          "key": "hip-24436",
+          "name": "Rigel",
+          "hip": 24436,
+          "x_mm": 580.747222,
+          "y_mm": 1048.214791,
+          "radius_mm": 4.593,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 0.18
+        },
+        {
+          "key": "hip-37279",
+          "name": "Procyon",
+          "hip": 37279,
+          "x_mm": 443.823814,
+          "y_mm": 1007.817313,
+          "radius_mm": 4.34,
+          "groups": [],
+          "magnitude": 0.4
+        },
+        {
+          "key": "hip-27989",
+          "name": "Betelgeuse",
+          "hip": 27989,
+          "x_mm": 533.974361,
+          "y_mm": 995.575497,
+          "radius_mm": 4.282,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 0.45
+        },
+        {
+          "key": "hip-21421",
+          "name": "Aldebaran",
+          "hip": 21421,
+          "x_mm": 594.072172,
+          "y_mm": 947.631942,
+          "radius_mm": 3.8,
+          "groups": [],
+          "magnitude": 0.87
+        },
+        {
+          "key": "hip-37826",
+          "name": "Pollux",
+          "hip": 37826,
+          "x_mm": 443.106274,
+          "y_mm": 930.956742,
+          "radius_mm": 3.466,
+          "groups": [],
+          "magnitude": 1.16
+        },
+        {
+          "key": "hip-49669",
+          "name": "Regulus",
+          "hip": 49669,
+          "x_mm": 317.815381,
+          "y_mm": 959.994709,
+          "radius_mm": 3.236,
+          "groups": [],
+          "magnitude": 1.36
+        },
+        {
+          "key": "hip-33579",
+          "name": "Adhara",
+          "hip": 33579,
+          "x_mm": 481.960074,
+          "y_mm": 1143.827628,
+          "radius_mm": 3.075,
+          "groups": [],
+          "magnitude": 1.5
+        },
+        {
+          "key": "hip-36850",
+          "name": "Castor",
+          "hip": 36850,
+          "x_mm": 451.368364,
+          "y_mm": 918.867106,
+          "radius_mm": 2.983,
+          "groups": [],
+          "magnitude": 1.58
+        },
+        {
+          "key": "hip-25336",
+          "name": "Bellatrix",
+          "hip": 25336,
+          "x_mm": 561.11133,
+          "y_mm": 994.849928,
+          "radius_mm": 2.914,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 1.64
+        },
+        {
+          "key": "hip-25428",
+          "name": "Elnath",
+          "hip": 25428,
+          "x_mm": 542.480741,
+          "y_mm": 919.338165,
+          "radius_mm": 2.902,
+          "groups": [],
+          "magnitude": 1.65
+        },
+        {
+          "key": "hip-26311",
+          "name": "Alnilam",
+          "hip": 26311,
+          "x_mm": 555.717224,
+          "y_mm": 1024.271847,
+          "radius_mm": 2.857,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 1.69
+        },
+        {
+          "key": "hip-26727",
+          "name": "Alnitak",
+          "hip": 26727,
+          "x_mm": 551.858267,
+          "y_mm": 1027.664259,
+          "radius_mm": 2.799,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 1.74
+        },
+        {
+          "key": "hip-39953",
+          "name": "Gam2Vel",
+          "hip": 39953,
+          "x_mm": 410.368256,
+          "y_mm": 1240.874896,
+          "radius_mm": 2.788,
+          "groups": [],
+          "magnitude": 1.75
+        },
+        {
+          "key": "hip-62956",
+          "name": "Alioth",
+          "hip": 62956,
+          "x_mm": 331.314011,
+          "y_mm": 751.28657,
+          "radius_mm": 2.776,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 1.76
+        },
+        {
+          "key": "hip-15863",
+          "name": "Mirfak",
+          "hip": 15863,
+          "x_mm": 580.376306,
+          "y_mm": 816.389115,
+          "radius_mm": 2.741,
+          "groups": [],
+          "magnitude": 1.79
+        },
+        {
+          "key": "hip-54061",
+          "name": "Dubhe",
+          "hip": 54061,
+          "x_mm": 380.133027,
+          "y_mm": 785.796781,
+          "radius_mm": 2.719,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 1.81
+        },
+        {
+          "key": "hip-34444",
+          "name": "Wezen",
+          "hip": 34444,
+          "x_mm": 471.993271,
+          "y_mm": 1132.124953,
+          "radius_mm": 2.696,
+          "groups": [],
+          "magnitude": 1.83
+        },
+        {
+          "key": "hip-67301",
+          "name": "Alkaid",
+          "hip": 67301,
+          "x_mm": 292.92296,
+          "y_mm": 726.006943,
+          "radius_mm": 2.672,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 1.85
+        },
+        {
+          "key": "hip-28360",
+          "name": "Menkalinan",
+          "hip": 28360,
+          "x_mm": 507.897254,
+          "y_mm": 872.121658,
+          "radius_mm": 2.615,
+          "groups": [],
+          "magnitude": 1.9
+        },
+        {
+          "key": "hip-31681",
+          "name": "Alhena",
+          "hip": 31681,
+          "x_mm": 494.867946,
+          "y_mm": 968.782295,
+          "radius_mm": 2.581,
+          "groups": [],
+          "magnitude": 1.93
+        },
+        {
+          "key": "hip-11767",
+          "name": "Polaris",
+          "hip": 11767,
+          "x_mm": 467.264881,
+          "y_mm": 719.787603,
+          "radius_mm": 2.534,
+          "groups": [],
+          "magnitude": 1.97
+        },
+        {
+          "key": "hip-30324",
+          "name": "Mirzam",
+          "hip": 30324,
+          "x_mm": 516.837826,
+          "y_mm": 1094.51435,
+          "radius_mm": 2.523,
+          "groups": [],
+          "magnitude": 1.98
+        },
+        {
+          "key": "hip-46390",
+          "name": "Alphard",
+          "hip": 46390,
+          "x_mm": 337.016259,
+          "y_mm": 1048.743698,
+          "radius_mm": 2.511,
+          "groups": [],
+          "magnitude": 1.99
+        },
+        {
+          "key": "hip-9884",
+          "name": "Hamal",
+          "hip": 9884,
+          "x_mm": 699.510301,
+          "y_mm": 850.276453,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.01
+        },
+        {
+          "key": "hip-50583",
+          "name": "Algieba",
+          "hip": 50583,
+          "x_mm": 318.832082,
+          "y_mm": 928.397411,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.01
+        },
+        {
+          "key": "hip-677",
+          "name": "Alpheratz",
+          "hip": 677,
+          "x_mm": 745.903816,
+          "y_mm": 718.817063,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.07
+        },
+        {
+          "key": "hip-5447",
+          "name": "Mirach",
+          "hip": 5447,
+          "x_mm": 688.491664,
+          "y_mm": 769.681011,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.07
+        },
+        {
+          "key": "hip-27366",
+          "name": "Saiph",
+          "hip": 27366,
+          "x_mm": 548.787678,
+          "y_mm": 1058.272627,
+          "radius_mm": 2.5,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 2.07
+        },
+        {
+          "key": "hip-72607",
+          "name": "Kochab",
+          "hip": 72607,
+          "x_mm": 402.988913,
+          "y_mm": 696.211095,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.07
+        },
+        {
+          "key": "hip-14576",
+          "name": "Algol",
+          "hip": 14576,
+          "x_mm": 610.692006,
+          "y_mm": 834.224046,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.09
+        },
+        {
+          "key": "hip-9640",
+          "name": "Almach",
+          "hip": 9640,
+          "x_mm": 638.54005,
+          "y_mm": 794.734764,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.1
+        },
+        {
+          "key": "hip-57632",
+          "name": "Denebola",
+          "hip": 57632,
+          "x_mm": 232.41468,
+          "y_mm": 905.271754,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.14
+        },
+        {
+          "key": "hip-4427",
+          "name": "Cih",
+          "hip": 4427,
+          "x_mm": 584.421117,
+          "y_mm": 724.442864,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.15
+        },
+        {
+          "key": "hip-39429",
+          "name": "Naos",
+          "hip": 39429,
+          "x_mm": 415.712733,
+          "y_mm": 1198.940476,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.21
+        },
+        {
+          "key": "hip-44816",
+          "name": "Suhail",
+          "hip": 44816,
+          "x_mm": 348.216928,
+          "y_mm": 1219.663376,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.23
+        },
+        {
+          "key": "hip-65378",
+          "name": "Mizar",
+          "hip": 65378,
+          "x_mm": 321.328216,
+          "y_mm": 735.614794,
+          "radius_mm": 2.5,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 2.23
+        },
+        {
+          "key": "hip-3179",
+          "name": "Schedar",
+          "hip": 3179,
+          "x_mm": 603.931568,
+          "y_mm": 718.232056,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.24
+        },
+        {
+          "key": "hip-87833",
+          "name": "Eltanin",
+          "hip": 87833,
+          "x_mm": 388.244234,
+          "y_mm": 544.121679,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.24
+        },
+        {
+          "key": "hip-25930",
+          "name": "Mintaka",
+          "hip": 25930,
+          "x_mm": 559.129499,
+          "y_mm": 1020.290784,
+          "radius_mm": 2.5,
+          "groups": [
+            "Orion"
+          ],
+          "magnitude": 2.25
+        },
+        {
+          "key": "hip-746",
+          "name": "Caph",
+          "hip": 746,
+          "x_mm": 593.340184,
+          "y_mm": 698.7385,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.28
+        },
+        {
+          "key": "hip-53910",
+          "name": "Merak",
+          "hip": 53910,
+          "x_mm": 366.787528,
+          "y_mm": 800.51039,
+          "radius_mm": 2.5,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 2.34
+        },
+        {
+          "key": "hip-72105",
+          "name": "Izar",
+          "hip": 72105,
+          "x_mm": 162.927552,
+          "y_mm": 692.152274,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.35
+        },
+        {
+          "key": "hip-58001",
+          "name": "Phecda",
+          "hip": 58001,
+          "x_mm": 340.512053,
+          "y_mm": 786.119519,
+          "radius_mm": 2.5,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 2.41
+        },
+        {
+          "key": "hip-35904",
+          "name": "Aludra",
+          "hip": 35904,
+          "x_mm": 456.147693,
+          "y_mm": 1145.472011,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.45
+        },
+        {
+          "key": "hip-105199",
+          "name": "Alderamin",
+          "hip": 105199,
+          "x_mm": 535.340292,
+          "y_mm": 616.614601,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.45
+        },
+        {
+          "key": "hip-14135",
+          "name": "Menkar",
+          "hip": 14135,
+          "x_mm": 700.216091,
+          "y_mm": 957.568995,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.54
+        },
+        {
+          "key": "hip-54872",
+          "name": "Zosma",
+          "hip": 54872,
+          "x_mm": 276.119469,
+          "y_mm": 903.195477,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.56
+        },
+        {
+          "key": "hip-25985",
+          "name": "Arneb",
+          "hip": 25985,
+          "x_mm": 567.185199,
+          "y_mm": 1090.446864,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.58
+        },
+        {
+          "key": "hip-59803",
+          "name": "Gienah",
+          "hip": 59803,
+          "x_mm": 126.415007,
+          "y_mm": 1043.082707,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.58
+        },
+        {
+          "key": "hip-8903",
+          "name": "Sheratan",
+          "hip": 8903,
+          "x_mm": 717.935482,
+          "y_mm": 849.479732,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.64
+        },
+        {
+          "key": "hip-26634",
+          "name": "Phact",
+          "hip": 26634,
+          "x_mm": 564.110547,
+          "y_mm": 1167.178817,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.65
+        },
+        {
+          "key": "hip-28380",
+          "name": "Mahasim",
+          "hip": 28380,
+          "x_mm": 513.12807,
+          "y_mm": 896.985564,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.65
+        },
+        {
+          "key": "hip-6686",
+          "name": "Ruchbah",
+          "hip": 6686,
+          "x_mm": 582.810187,
+          "y_mm": 739.646874,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.66
+        },
+        {
+          "key": "hip-67927",
+          "name": "Muphrid",
+          "hip": 67927,
+          "x_mm": 139.486902,
+          "y_mm": 779.016648,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.68
+        },
+        {
+          "key": "hip-23015",
+          "name": "Hassaleh",
+          "hip": 23015,
+          "x_mm": 558.075773,
+          "y_mm": 898.014238,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.69
+        },
+        {
+          "key": "hip-35264",
+          "name": "Pi  Pup",
+          "hip": 35264,
+          "x_mm": 463.284894,
+          "y_mm": 1183.486843,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.71
+        },
+        {
+          "key": "hip-80331",
+          "name": "Athebyne",
+          "hip": 80331,
+          "x_mm": 369.463177,
+          "y_mm": 633.649172,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.73
+        },
+        {
+          "key": "hip-61941",
+          "name": "Porrima",
+          "hip": 61941,
+          "x_mm": 131.707866,
+          "y_mm": 937.346988,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.74
+        },
+        {
+          "key": "hip-26241",
+          "name": "Hatysa",
+          "hip": 26241,
+          "x_mm": 558.996558,
+          "y_mm": 1042.108314,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.75
+        },
+        {
+          "key": "hip-23875",
+          "name": "Cursa",
+          "hip": 23875,
+          "x_mm": 585.318418,
+          "y_mm": 1034.743524,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.78
+        },
+        {
+          "key": "hip-85670",
+          "name": "Rastaban",
+          "hip": 85670,
+          "x_mm": 369.481659,
+          "y_mm": 561.714697,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.79
+        },
+        {
+          "key": "hip-25606",
+          "name": "Nihal",
+          "hip": 25606,
+          "x_mm": 572.954771,
+          "y_mm": 1102.921281,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.81
+        },
+        {
+          "key": "hip-39757",
+          "name": "Tureis",
+          "hip": 39757,
+          "x_mm": 412.406816,
+          "y_mm": 1122.160906,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.83
+        },
+        {
+          "key": "hip-18246",
+          "name": "44Zet Per",
+          "hip": 18246,
+          "x_mm": 602.452424,
+          "y_mm": 881.98798,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.84
+        },
+        {
+          "key": "hip-17702",
+          "name": "Alcyone",
+          "hip": 17702,
+          "x_mm": 621.470731,
+          "y_mm": 904.685115,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.85
+        },
+        {
+          "key": "hip-63608",
+          "name": "Vindemiatrix",
+          "hip": 63608,
+          "x_mm": 151.911156,
+          "y_mm": 863.423062,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.85
+        },
+        {
+          "key": "hip-30343",
+          "name": "Tejat",
+          "hip": 30343,
+          "x_mm": 504.433255,
+          "y_mm": 947.347314,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.87
+        },
+        {
+          "key": "hip-36188",
+          "name": "Gomeisa",
+          "hip": 36188,
+          "x_mm": 454.621039,
+          "y_mm": 997.427588,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.89
+        },
+        {
+          "key": "hip-63125",
+          "name": "Cor Caroli",
+          "hip": 63125,
+          "x_mm": 262.424651,
+          "y_mm": 784.011461,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.89
+        },
+        {
+          "key": "hip-18532",
+          "name": "45Eps Per",
+          "hip": 18532,
+          "x_mm": 584.773213,
+          "y_mm": 858.093362,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.9
+        },
+        {
+          "key": "hip-14328",
+          "name": "23Gam Per",
+          "hip": 14328,
+          "x_mm": 578.822391,
+          "y_mm": 798.741585,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.91
+        },
+        {
+          "key": "hip-32768",
+          "name": "Tau Pup",
+          "hip": 32768,
+          "x_mm": 490.712175,
+          "y_mm": 1260.157229,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.94
+        },
+        {
+          "key": "hip-18543",
+          "name": "Zaurak",
+          "hip": 18543,
+          "x_mm": 665.716999,
+          "y_mm": 1055.814829,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.97
+        },
+        {
+          "key": "hip-26451",
+          "name": "Tianguan",
+          "hip": 26451,
+          "x_mm": 540.033664,
+          "y_mm": 946.009736,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.97
+        },
+        {
+          "key": "hip-47908",
+          "name": "Ras Elased Australis",
+          "hip": 47908,
+          "x_mm": 350.965976,
+          "y_mm": 925.749865,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 2.97
+        },
+        {
+          "key": "hip-10064",
+          "name": "4Bet Tri",
+          "hip": 10064,
+          "x_mm": 660.432867,
+          "y_mm": 817.379016,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.0
+        },
+        {
+          "key": "hip-54539",
+          "name": "52Psi UMa",
+          "hip": 54539,
+          "x_mm": 333.793357,
+          "y_mm": 830.166479,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.0
+        },
+        {
+          "key": "hip-75097",
+          "name": "Pherkad",
+          "hip": 75097,
+          "x_mm": 396.745779,
+          "y_mm": 683.74665,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.0
+        },
+        {
+          "key": "hip-17358",
+          "name": "39Del Per",
+          "hip": 17358,
+          "x_mm": 576.624366,
+          "y_mm": 829.439713,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.01
+        },
+        {
+          "key": "hip-30122",
+          "name": "Furud",
+          "hip": 30122,
+          "x_mm": 521.141863,
+          "y_mm": 1148.317991,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.02
+        },
+        {
+          "key": "hip-33977",
+          "name": "24Omi2CMa",
+          "hip": 33977,
+          "x_mm": 477.296456,
+          "y_mm": 1120.715753,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.02
+        },
+        {
+          "key": "hip-23416",
+          "name": "Almaaz",
+          "hip": 23416,
+          "x_mm": 541.723096,
+          "y_mm": 865.396712,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.03
+        },
+        {
+          "key": "hip-71075",
+          "name": "Seginus",
+          "hip": 71075,
+          "x_mm": 231.235964,
+          "y_mm": 696.214524,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.04
+        },
+        {
+          "key": "hip-32246",
+          "name": "Mebsuta",
+          "hip": 32246,
+          "x_mm": 487.867394,
+          "y_mm": 940.26735,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.06
+        },
+        {
+          "key": "hip-50801",
+          "name": "Tania Australis",
+          "hip": 50801,
+          "x_mm": 353.096303,
+          "y_mm": 857.455634,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.06
+        },
+        {
+          "key": "hip-94376",
+          "name": "Altais",
+          "hip": 94376,
+          "x_mm": 463.17756,
+          "y_mm": 618.557748,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.07
+        },
+        {
+          "key": "hip-43813",
+          "name": "16Zet Hya",
+          "hip": 43813,
+          "x_mm": 377.051491,
+          "y_mm": 998.2647,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.11
+        },
+        {
+          "key": "hip-52943",
+          "name": "Nu  Hya",
+          "hip": 52943,
+          "x_mm": 241.239794,
+          "y_mm": 1065.282143,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.11
+        },
+        {
+          "key": "hip-27628",
+          "name": "Wazn",
+          "hip": 27628,
+          "x_mm": 552.247248,
+          "y_mm": 1176.113118,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.12
+        },
+        {
+          "key": "hip-44127",
+          "name": "Talitha",
+          "hip": 44127,
+          "x_mm": 408.438172,
+          "y_mm": 858.111472,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.12
+        },
+        {
+          "key": "hip-45860",
+          "name": "40Alp Lyn",
+          "hip": 45860,
+          "x_mm": 380.879748,
+          "y_mm": 897.275258,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.14
+        },
+        {
+          "key": "hip-31685",
+          "name": "Nu  Pup",
+          "hip": 31685,
+          "x_mm": 503.555951,
+          "y_mm": 1216.171457,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.17
+        },
+        {
+          "key": "hip-46853",
+          "name": "25The UMa",
+          "hip": 46853,
+          "x_mm": 395.806049,
+          "y_mm": 840.025046,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.17
+        },
+        {
+          "key": "hip-83895",
+          "name": "Aldhibah",
+          "hip": 83895,
+          "x_mm": 402.253957,
+          "y_mm": 630.246467,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.17
+        },
+        {
+          "key": "hip-23767",
+          "name": "Haedus",
+          "hip": 23767,
+          "x_mm": 542.306713,
+          "y_mm": 874.604015,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.18
+        },
+        {
+          "key": "hip-22449",
+          "name": "Tabit",
+          "hip": 22449,
+          "x_mm": 592.332415,
+          "y_mm": 985.33675,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.19
+        },
+        {
+          "key": "hip-23685",
+          "name": "2Eps Lep",
+          "hip": 23685,
+          "x_mm": 597.702003,
+          "y_mm": 1108.121148,
+          "radius_mm": 2.5,
+          "groups": [],
+          "magnitude": 3.19
+        },
+        {
+          "key": "hip-59774",
+          "name": "Megrez",
+          "hip": 59774,
+          "x_mm": 344.794767,
+          "y_mm": 768.802739,
+          "radius_mm": 2.5,
+          "groups": [
+            "Big Dipper"
+          ],
+          "magnitude": 3.32
+        }
+      ],
+      "overlapping_aperture_pairs": [
+        {
+          "stars": [
+            "Alnilam",
+            "Alnitak"
+          ],
+          "overlap_mm": 0.5179
+        },
+        {
+          "stars": [
+            "Alnilam",
+            "Mintaka"
+          ],
+          "overlap_mm": 0.1137
+        }
+      ]
+    }
+  },
+  "status": "Visual material study; overlapping circles intentionally depict merged openings. No manufacturing toolpaths or strength/security approval.",
+  "source_attribution": {
+    "name": "HYG v4.1, David Nash / Astronomy Nexus",
+    "url": "https://github.com/astronexus/HYG-Database",
+    "download": "https://raw.githubusercontent.com/astronexus/HYG-Database/main/hyg/CURRENT/hygdata_v41.csv",
+    "sha256": "d9f69fd86bbf90a4e4d52b4c5c53eacfa6dfc0bfdef85bfd94f095e0bebe4ebd",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "modifications": "Selected, propagated to wedding date, horizon-filtered and projected; marker sizes derived from magnitude."
+  }
+}
