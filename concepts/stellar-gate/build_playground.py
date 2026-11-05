@@ -1,5 +1,6 @@
 """Build a self-contained offline playground and matching review exports."""
 import copy
+from datetime import datetime, timedelta
 import json
 from pathlib import Path
 import subprocess
@@ -69,6 +70,8 @@ def scene(state,model):
             if child.tag==tag('path') and child.get('stroke')=='#5b6565':parent.remove(child)
     title=doc.find(tag('title'));title.set('id','pg-chart-title')
     title.text=f"{dict(rays='Retained rays',holes='Star cutouts',rayholes='Ray cutouts')[state['mode']]}, {model['n']} stars, zoom {model['zoom']:.2f}, spread {model['spread']:.1f}°, rotation {model['rotation']:.1f}°"
+    if model.get('timeOffset'):
+        title.text+='; '+str(model['timeOffset'])+' minutes from 27 April 2024, 6 p.m. PDT'
     doc.set('aria-labelledby','pg-chart-title sg-desc')
     doc.find(tag('desc')).text=('Interactive gate material study. Dark is retained steel and light areas are cut away. '+
         'Zoom scales star positions about the handle, while physical ray widths and marker sizes are independent. '+
@@ -76,10 +79,32 @@ def scene(state,model):
         'Fan spread remaps the selected angular range, changing angular spacing while preserving distances from the handle. '+
         'Punched wedding-sky star holes use a compressed apparent visual magnitude scale: brighter stars have larger apertures. '+
         'Optional Milky Way background uses fainter catalog stars near the Galactic plane, projected with the foreground sky; its density is a decorative emphasis. '+
+        'The wedding clock advances the local sky with mean sidereal time and filters the geometric horizon. '+
         'Sheet support mode adds ribs and tabs, widens undersized retained rays and removes fragile slivers; its polygon connectivity is checked. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
     return ET.tostring(doc,encoding='unicode')
+
+
+def build_clock_reviews():
+    data=json.loads((ROOT/'data/gate-playground.json').read_text())
+    base=copy.deepcopy(data['defaults']);base.update(mode='holes',count=2000,zoom=1.1,spread=180,size=.7,bridgeWidth=7,supportSpacing=60)
+    before=copy.deepcopy(base);before.update(timeOffset=-240,supports=False)
+    after=copy.deepcopy(base);after.update(timeOffset=360)
+    rows=[]
+    for name,state,model in zip(['playground-clock-before','playground-clock-midnight'],[before,after],evaluate([before,after])):
+        (ROOT/(name+'.svg')).write_text(scene(state,model)+'\n')
+        subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/(name+'.png')),str(ROOT/(name+'.svg'))],check=True)
+        sheet=model.get('sheet')
+        if sheet:
+            out=ET.Element(tag('svg'),width='900mm',height='1800mm',viewBox='0 0 900 1800')
+            ET.SubElement(out,tag('title')).text='Wedding clock gate cut-outline — midnight PDT, 28 April 2024'
+            ET.SubElement(out,tag('desc')).text='Assumed dimensions and 3 mm steel; no kerf or hardware holes; fabrication review required. '+json.dumps(state)
+            ET.SubElement(out,tag('path'),d=sheet['materialPath'],fill='none',stroke='black',**{'stroke-width':'.2'})
+            (ROOT/(name+'-cut-outline.svg')).write_text(ET.tostring(out,encoding='unicode')+'\n')
+        rows.append(dict(file=name,state=state,utc=(datetime.fromisoformat(data['timeSky']['utc'])+timedelta(minutes=state['timeOffset'])).isoformat(),stars=model['n'],background_stars=model['milkyWayCount'],sheet={k:v for k,v in sheet.items() if k not in ('materialPath','supportPath','links')} if sheet else None))
+    (ROOT/'data/gate-clock-review.json').write_text(json.dumps(rows,indent=2)+'\n')
+    print('Built before-wedding and supported midnight clock reviews.')
 
 
 def build():
@@ -140,6 +165,10 @@ def build():
         (ROOT/(name+'-cut-outline.svg')).write_text(ET.tostring(out,encoding='unicode')+'\n')
     print(json.dumps([(name,m['frameHits'],m['free']) for name,m in zip(names,models)]))
     print('Built standalone playground, current-URL alias and twelve material review exports.')
+    build_clock_reviews()
 
 
-if __name__=='__main__':build()
+if __name__=='__main__':
+    import sys
+    if '--clock-only' in sys.argv:build_clock_reviews()
+    else:build()

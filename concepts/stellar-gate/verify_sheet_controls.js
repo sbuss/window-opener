@@ -77,4 +77,25 @@ assert(el('pg-milkyWay-geometry').attrs.d);assert.equal(el('pg-node-geometry').a
 assert.equal(timers.size,0);windowEvents.pointerup();assert.equal(saved.milkyWayDensity,100);
 el('pg-milkyWay').checked=false;el('pg-milkyWay').events.change();
 assert.equal(el('pg-milkyWay-geometry').attrs.d,'');assert.equal(saved.milkyWay,false);
+// Dial gestures must commit through the same release-only boundary. The
+// midnight crossing advances the date without jumping backwards twelve hours.
+el('pg-reset').events.click();
+const weddingPath=el('pg-node-geometry').attrs.d;
+const dial=el('pg-clock-dial');dial.getBoundingClientRect=()=>({left:0,top:0,width:180,height:180});dial.setPointerCapture=()=>{};
+const pointer=(x,y)=>({button:0,pointerId:7,clientX:x,clientY:y,preventDefault(){}});
+dial.events.pointerdown(pointer(17,90));assert.equal(timers.size,0);
+dial.events.pointermove(pointer(90,17));
+assert.equal(el('pg-timeOffset').value,'360');assert(el('pg-clock-date').textContent.includes('Apr 28'));
+assert.notEqual(el('pg-node-geometry').attrs.d,weddingPath);
+assert.equal(el('pg-base-material').style.display,'');assert.equal(timers.size,0);
+dial.events.pointermove(pointer(163,90));assert.equal(el('pg-timeOffset').value,'720');
+dial.events.pointerup(pointer(163,90));assert.equal(timers.size,1);assert.equal(saved.timeOffset,720);
+windowEvents.pointerup();assert.equal(timers.size,1,'bubbled release cannot schedule twice');
+el('pg-clock-return').events.click();assert.equal(saved.timeOffset,0);assert.equal(el('pg-node-geometry').attrs.d,weddingPath);assert.equal(timers.size,0);
+el('pg-clock-back').events.click();assert.equal(saved.timeOffset,-15);
+el('pg-clock-forward').events.click();assert.equal(saved.timeOffset,0);
+el('pg-timeOffset').events.pointerdown();el('pg-timeOffset').value='240';el('pg-timeOffset').events.input();
+assert.equal(timers.size,0);el('pg-timeOffset').events.change();assert.equal(timers.size,0);
+windowEvents.pointerup();assert.equal(saved.timeOffset,240);assert.equal(timers.size,1);
+el('pg-clock-return').events.click();
 console.log('PASS: immediate raw preview, no filtering while held, one calculation on release, accessibility commit, stale worker cancellation and export gating.');

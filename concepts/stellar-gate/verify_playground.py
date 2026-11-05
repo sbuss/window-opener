@@ -21,7 +21,7 @@ class Inspect(HTMLParser):
         if 'id'in d:self.ids.append(d['id'])
         if t=='svg':self.svgs+=1
 p=Inspect();p.feed(page)
-assert len(p.ids)==len(set(p.ids)) and p.svgs==1
+assert len(p.ids)==len(set(p.ids)) and p.svgs==2
 ns={'s':'http://www.w3.org/2000/svg'}
 for name,style in [('playground-rays','rays'),('playground-punched','holes'),('playground-rays-unclipped','rays'),('playground-ray-cutouts','rayholes'),('playground-rays-vertical','rays'),('playground-rays-spread','rays')]:
     svg=ET.parse(ROOT/(name+'.svg')).getroot()
@@ -65,10 +65,11 @@ subprocess.run(['node','--check',str(ROOT/'gate-playground.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_playground.js')],check=True)
 subprocess.run(['node','--check',str(ROOT/'gate-sheet.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_sheet_controls.js')],check=True)
+subprocess.run(['node',str(ROOT/'verify_gate_time.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_gate_sheet.js')],check=True)
 import runpy
 runpy.run_path(str(ROOT/'verify_milky_way.py'),run_name='__main__')
-for name in ('playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes','playground-milky-way'):
+for name in ('playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes','playground-milky-way','playground-clock-midnight'):
     doc=ET.parse(ROOT/(name+'.svg')).getroot()
     assert doc.find('.//*[@id="pg-base-material"]').get('style')=='display:none'
     assert doc.find('.//*[@id="pg-sheet-material"]').get('d')
@@ -89,6 +90,7 @@ report=dict(status='PASS: unified local appearance playground',offline=True,maps
     sheet_supports='Polygon bridges and curved ribs; one connected steel piece and one minimum-web core. Sub-tolerance numerical core specks removed; actual steel islands always counted. No physical strength or kerf validation.',
     brightness_apertures='Wedding-sky punched stars use catalog apparent visual magnitude, square-root-compressed flux area above a radius floor, and independent global size scaling. No event-specific brightness reconstruction.',
     milky_way='Fainter HYG stars near the Galactic plane, propagated to the wedding date and projected with foreground maps. Fixed 3 mm background holes, adjustable decorative density, clearance checks and shared release-only sheet processing.',
+    wedding_clock='24-hour local dial with ±12 hours from 6 p.m. PDT, minute resolution, geometric horizon filtering and fixed local projection reference. Original wedding-time selection restored exactly. Supports deferred until release; export states retain time offset.',
     worker_sha256=hashlib.sha256(worker.encode()).hexdigest(),
     polygon_library_sha256=hashlib.sha256((ROOT/'vendor/clipper.js').read_bytes()).hexdigest(),
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})

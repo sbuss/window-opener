@@ -1,0 +1,82 @@
+[
+  {
+    "file": "playground-clock-before",
+    "state": {
+      "mode": "holes",
+      "subject": "wedding",
+      "mapId": "wedding-window",
+      "count": 2000,
+      "zoom": 1.1,
+      "rotation": 0,
+      "spread": 180,
+      "width": 4,
+      "size": 0.7,
+      "guards": {
+        "rays": 220,
+        "holes": 0,
+        "rayholes": 220
+      },
+      "highlight": "none",
+      "supports": false,
+      "bridgeWidth": 7,
+      "minWeb": 3,
+      "supportSpacing": 60,
+      "showSupports": false,
+      "milkyWay": true,
+      "milkyWayDensity": 60,
+      "timeOffset": -240
+    },
+    "utc": "2024-04-27T21:00:00+00:00",
+    "stars": 2000,
+    "background_stars": 1200,
+    "sheet": null
+  },
+  {
+    "file": "playground-clock-midnight",
+    "state": {
+      "mode": "holes",
+      "subject": "wedding",
+      "mapId": "wedding-window",
+      "count": 2000,
+      "zoom": 1.1,
+      "rotation": 0,
+      "spread": 180,
+      "width": 4,
+      "size": 0.7,
+      "guards": {
+        "rays": 220,
+        "holes": 0,
+        "rayholes": 220
+      },
+      "highlight": "none",
+      "supports": true,
+      "bridgeWidth": 7,
+      "minWeb": 3,
+      "supportSpacing": 60,
+      "showSupports": false,
+      "milkyWay": true,
+      "milkyWayDensity": 60,
+      "timeOffset": 360
+    },
+    "utc": "2024-04-28T07:00:00+00:00",
+    "stars": 2000,
+    "background_stars": 49,
+    "sheet": {
+      "piecesBefore": 1,
+      "pieces": 1,
+      "corePieces": 1,
+      "initialCorePieces": 1,
+      "tabs": 0,
+      "rings": 19,
+      "bridgeWidth": 7,
+      "minWeb": 3,
+      "spacing": 60,
+      "cleanupArea": 106.88144999998622,
+      "steelArea": 1604592.6927,
+      "ok": true,
+      "tolerance": 0.12,
+      "coreSpeckAreaThreshold": 0.0144,
+      "thicknessAssumed": 3
+    }
+  }
+]

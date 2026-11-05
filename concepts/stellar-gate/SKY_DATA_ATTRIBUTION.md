@@ -48,3 +48,10 @@ above the geometric horizon, projected and sampled with a midplane weight.
 The normalized subset, embedded playground data, Milky Way perforation
 charts, cut outlines and browser reviews retain CC BY-SA 4.0 attribution.
 Density selection is decorative; no observed diffuse-emission image is used.
+
+Concept O adds `data/gate-time.json`, an expanded HYG subset covering
+stars that can rise during the wedding-clock interval. Equatorial vectors
+are propagated to the wedding date, close foreground companions removed,
+and local sidereal rotation changes horizon selection and projection.
+The normalized subset and clock chart/export/review artifacts retain
+the HYG attribution and CC BY-SA 4.0 license above.

@@ -50,3 +50,9 @@ foreground projection and transformations. Keep nominal 3 mm holes smaller
 than prominent foreground stars, with aperture clearances. Density is a
 decorative emphasis, not photographic brightness. Include these apertures
 in the same release-only sheet pass and exports.
+
+Add a 24-hour Wedding clock with ±12 hours around 6 p.m. PDT. Show local
+date/time, a gold wedding-time marker, precise range and ±15-minute buttons.
+Advance the local sky by sidereal time, filter rising/setting stars and
+move the background in the same projection. Preserve the exact zero-offset
+chart. Both dial and range use live preview and release-only supports.

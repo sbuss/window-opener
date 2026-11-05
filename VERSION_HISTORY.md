@@ -2357,3 +2357,46 @@ The nominal 3 mm background holes and all earlier thickness, kerf,
 dimensions, mounting, strength and reach-through assumptions remain
 unresolved pending fabrication review. Connected 2D geometry is not a
 physically proven gate.
+
+## Stellar gate concept O — wedding clock dial — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. Added a draggable 24-hour clock,
+minute-resolution range, ±15-minute buttons and an exact return to wedding
+time. The interval is 6 a.m. PDT on April 27 through 6 a.m. on April 28,
+2024, centered on the user's approximately 6 p.m. wedding time. Local
+date/time rolls over midnight correctly and persists with other settings.
+Time offsets appear in export filenames and cut-outline source metadata.
+
+All four Wedding sky projections use a fixed local viewing direction
+with mean sidereal rotation and geometric horizon filtering. Stars rise
+and set; the fainter Galactic-plane layer moves in the same projection.
+An expanded HYG catalog retains 53,449 foreground candidates through V 8.5
+and 20,683 background candidates, including records below the original
+horizon. Foreground close companions are removed at one arcminute. The
+brightest available records refill each map up to its original count
+limit. Original coordinates and selections are restored exactly at zero
+offset. Nearby-system comparisons retain their historical fixed maps.
+
+Wedding-date proper motion and precession are held fixed over the single
+day; local mean sidereal time follows the existing USNO calculation.
+No refraction, nutation, aberration, skyline, weather or daylight-visibility
+simulation is added. The clock changes sky position, not material widths.
+Dial and range drags update raw geometry live, cancel stale workers and
+wait for release before support filtering. The support cache includes time.
+
+Validation: the new regression first failed because four hours produced
+the same sky, then passed. Analytic zenith/westward/rising/setting fixtures,
+all three projection round trips against saved Python charts, both ends
+of the time interval across all Wedding maps, exact return, midnight dial
+crossing, persistence, one release job and export gating are checked.
+Root targeted checks include 35 sheet cases and the supported midnight
+export. Browser dial dragging reaches midnight April 28 and survives a
+refresh with the user's 2,000-star, 1.1×, 180°, 0.7× aperture settings.
+
+Matching before-wedding and midnight SVG/PNG reviews, midnight cut outline,
+source catalog, generator, offline pages and validation artifacts are kept
+together. The midnight review has one steel piece and one 3 mm web core
+with 7 mm bridges and 60 mm rib spacing. No native CAD regeneration or
+remote push. All previously unresolved measurements, thickness, minimum
+apertures, kerf, mounting, stiffness and security review remain unresolved;
+the connected 2D study is not a physically proven gate.

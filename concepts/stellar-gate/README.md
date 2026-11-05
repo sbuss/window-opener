@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through N
+# Solar neighborhood gate — concepts A through O
 
 ## Current playground
 
@@ -48,6 +48,41 @@ Frame counts describe the underlying chart's centerline intersections;
 merged rays may share the same connection. With reinforcement off, interior
 tips can remain unsupported at every zoom. Supports change the actual cut
 outline and interrupt openings as necessary.
+
+## Wedding clock
+
+Drag the **Wedding clock** dial forward or backward from 6 p.m. PDT on
+27 April 2024. One turn is 24 hours, covering 6 a.m. that day through
+6 a.m. on April 28. The gold marker is wedding time. A minute-resolution
+slider, ±15-minute buttons and **Back to wedding time** provide precise
+and keyboard-accessible control. The date readout follows San Francisco
+time across midnight. The time offset persists with the design and is
+included in export filenames and cut-outline state metadata.
+
+All four Wedding sky maps recalculate projected positions and filter the
+geometric horizon. The fixed local viewing direction advances relative
+to the stars using [USNO mean sidereal time](https://aa.usno.navy.mil/faq/GAST).
+Stars rise/set and the Milky Way moves with the same sky, rather than
+rotating the finished gate drawing. At nonzero offsets, the brightest
+available catalog records refill the selected window/hemisphere, up to
+the map's original count limit. Background density remains decorative.
+Nearby-system comparison maps retain their historical fixed selections.
+
+`data/gate-time.json` contains 53,449 foreground candidates through V 8.5
+and 20,683 faint Galactic-plane candidates, including stars below the
+original horizon. Mean equatorial directions include wedding-date proper
+motion and precession, held fixed over the 24-hour span. The model omits
+refraction, nutation, aberration, venue skyline and weather. Daylight does
+not hide chart stars. Returning to offset zero restores the exact earlier
+wedding-time selections and coordinates.
+
+The raw pattern changes live while dragging either time control. Support
+work waits for release, stale results are cancelled, and cut export waits
+for the new outline. Saved comparisons are `playground-clock-before.svg/.png`
+and `playground-clock-midnight.svg/.png`, with a matching midnight cut
+outline. These use 2,000 foreground stars, 1.1× zoom, 180° spread, 0.7×
+foreground size and 60% background; the supported midnight study uses
+7 mm bridges and 60 mm rib spacing.
 
 ## Brightness-sized punched stars
 
@@ -157,6 +192,7 @@ Rebuild:
 
 ```sh
 python3 concepts/stellar-gate/prepare_milky_way.py /tmp/gate-hyg-v41.csv
+python3 concepts/stellar-gate/prepare_gate_time.py /tmp/gate-hyg-v41.csv
 python3 concepts/stellar-gate/prepare_playground.py /tmp/gate-hyg-v41.csv
 python3 concepts/stellar-gate/build_playground.py
 python3 research/verify_exports.py --gate-concept concepts/stellar-gate

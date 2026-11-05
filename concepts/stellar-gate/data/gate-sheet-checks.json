@@ -83,6 +83,45 @@
       "cleanupArea": 620.7985999998637
     },
     {
+      "mode": "holes",
+      "count": 2000,
+      "zoom": 1.1,
+      "spread": 180,
+      "timeOffset": 360,
+      "piecesBefore": 1,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 2,
+      "rings": 9,
+      "cleanupArea": 406.0804000000935
+    },
+    {
+      "mode": "rays",
+      "count": 1000,
+      "zoom": 1.45,
+      "spread": 180,
+      "timeOffset": -360,
+      "piecesBefore": 1,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 0,
+      "rings": 8,
+      "cleanupArea": 0
+    },
+    {
+      "mode": "rayholes",
+      "count": 1000,
+      "zoom": 1.1,
+      "spread": 180,
+      "timeOffset": 720,
+      "piecesBefore": 49,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 16,
+      "rings": 8,
+      "cleanupArea": 69708.01840000006
+    },
+    {
       "mode": "rayholes",
       "count": 2000,
       "zoom": 3,

@@ -245,5 +245,32 @@
     "curvedRibs": 19,
     "cutExportEnabled": true,
     "screenshot": "playground-browser-milky-way.jpg"
+  },
+  "weddingClock": {
+    "date": "2026-11-05",
+    "dialDragObserved": true,
+    "dialReachedMinutes": 360,
+    "midnightReadout": "12:00 AM PDT, Sun, Apr 28, 2024",
+    "timeRestoredAfterRefresh": true,
+    "returnButtonObserved": true,
+    "userContinuedScrubbing": true,
+    "screenshotMinutes": -22,
+    "screenshotReadout": "5:38 PM PDT",
+    "screenshot": "playground-browser-clock.jpg",
+    "supportedResultObserved": {
+      "piecesBefore": 2,
+      "pieces": 1,
+      "tabs": 5,
+      "ribs": 19,
+      "minimumWeb": 3,
+      "bridgeWidth": 7
+    },
+    "userSettingsPreserved": {
+      "count": 2000,
+      "zoom": 1.1,
+      "spread": 180,
+      "size": 0.7,
+      "supportSpacing": 60
+    }
   }
 }

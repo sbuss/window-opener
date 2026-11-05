@@ -21,6 +21,11 @@
     output{font-variant-numeric:tabular-nums;color:#35607c;font-size:14px;white-space:nowrap}
     input[type=range]{width:100%;margin:10px 0 3px;accent-color:var(--accent)}
     .help{color:#61727d;font-size:12px;line-height:1.5;margin:4px 0 0}
+    .clock-field{border-top:1px solid #d8e0e6;padding-top:14px}.clock-wrap{display:flex;justify-content:center}
+    .clock-dial{width:176px;height:176px;touch-action:none;cursor:grab;user-select:none}.clock-dial:active{cursor:grabbing}
+    .clock-readout{display:block;text-align:center;font-size:20px;font-weight:600;color:#243341;margin:2px 0 3px}
+    .clock-date{text-align:center;color:#61727d;font-size:12px}.clock-actions{display:flex;justify-content:space-between;gap:6px;margin-top:9px}.clock-actions button{padding:6px 9px;font-size:13px}
+    .clock-return{width:100%;margin-top:9px;font-size:13px}.clock-offset{text-align:center;margin-top:8px}
     details{border-top:1px solid #d8e0e6;padding-top:14px;margin-top:18px}summary{font-size:14px;font-weight:500;margin-bottom:17px}
     .preview{min-width:0}.drawing svg{display:block;width:100%;height:min(76vh,850px);min-height:460px}
     .result{font-size:17px;font-weight:500;line-height:1.5;padding-top:8px}.result-note{font-size:13px;color:#61727d;line-height:1.55;margin:5px 0}
@@ -45,6 +50,24 @@
         <div class="field"><label for="pg-mode">Steel pattern</label><select id="pg-mode"><option value="rays" selected>Retained rays</option><option value="holes">Stars punched out of solid steel</option><option value="rayholes">Rays punched out of solid steel</option></select></div>
         <div class="field"><label for="pg-subject">Star selection</label><select id="pg-subject"><option value="wedding" selected>Wedding sky</option><option value="nearby">Nearby star systems</option></select></div>
         <div class="field wide"><label for="pg-map">Map / projection</label><select id="pg-map">__MAP_OPTIONS__</select></div>
+        <div class="field wide clock-field" id="pg-clock-field">
+          <span class="field-title">Wedding clock</span>
+          <div class="clock-wrap"><svg id="pg-clock-dial" class="clock-dial" viewBox="0 0 180 180" aria-hidden="true">
+            <circle cx="90" cy="90" r="73" fill="#f4f7f9" stroke="#bdc9d1"/>
+            <g stroke="#aebec9" stroke-width="2"><path d="M90 20v7M90 153v7M20 90h7M153 90h7"/></g>
+            <g fill="#61727d" font-size="11" text-anchor="middle" font-family="inherit"><text x="90" y="45">midnight</text><text x="137" y="94">6 am</text><text x="90" y="140">noon</text><text x="43" y="94">6 pm</text></g>
+            <circle cx="17" cy="90" r="5" fill="#c9984d"><title>Wedding time: 6 p.m.</title></circle>
+            <g id="pg-clock-hand" transform="rotate(270 90 90)"><path d="M90 90V34" stroke="#35607c" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="27" r="6" fill="#35607c"/></g>
+            <circle cx="90" cy="90" r="5" fill="#35607c"/>
+          </svg></div>
+          <output id="pg-clock-time" class="clock-readout" for="pg-timeOffset">6:00 PM PDT</output>
+          <div id="pg-clock-date" class="clock-date">Sat, Apr 27, 2024 · San Francisco</div>
+          <label for="pg-timeOffset" class="help clock-offset" id="pg-clock-offset">Wedding time</label>
+          <input id="pg-timeOffset" type="range" min="-720" max="720" step="1" value="0" aria-label="Minutes from wedding time" aria-describedby="pg-clock-date pg-clock-help">
+          <div class="clock-actions"><button id="pg-clock-back" type="button">−15 min</button><button id="pg-clock-forward" type="button">+15 min</button></div>
+          <button id="pg-clock-return" class="clock-return" type="button">Back to wedding time</button>
+          <p class="help" id="pg-clock-help">Drag the 24-hour dial or scrub below. 12 hours before or after 6 p.m.; stars rise and set. Gold marks your wedding time.</p>
+        </div>
         <div class="field wide"><div class="range-title"><label for="pg-count">Star count</label><output id="pg-count-value" for="pg-count">1,000 / 2,000</output></div><input id="pg-count" type="range" min="1" max="2000" step="1" value="1000"></div>
         <div class="field wide"><div class="range-title"><label for="pg-zoom">Pattern zoom</label><output id="pg-zoom-value" for="pg-zoom">1.45×</output></div><input id="pg-zoom" type="range" min="0.5" max="3" step="0.05" value="1.45"><p class="help" id="pg-zoom-help">Scales positions from the handle. Rays clip at the frame.</p></div>
         <div class="field wide"><div class="range-title"><label for="pg-spread">Fan spread</label><output id="pg-spread-value" for="pg-spread">180.0°</output></div><input id="pg-spread" type="range" min="90" max="210" step="0.1" value="180" aria-describedby="pg-spread-help"><button id="pg-fit-spread" type="button">Fit both ends vertically</button><p class="help" id="pg-spread-help">Spreads the angles while keeping distances from the handle fixed.</p><button id="pg-original-spread" type="button" style="margin-top:8px">Original spacing</button></div>

@@ -15,15 +15,78 @@ function gateBrightnessHoleRadius(magnitude){
   // radius floor to that value. Overall hole scale is applied later.
   return Math.sqrt(1.5**2+8**2*10**(-.2*magnitude));
 }
+function gateTimeOffset(value){return Number.isFinite(value)?Math.max(-720,Math.min(720,Math.round(value))):0;}
+function gateSkyProjector(sky,minutes,kind){
+  const rad=Math.PI/180,delta=minutes/60*15*1.0027379*rad;
+  const c=Math.cos(delta),s=Math.sin(delta),lst=sky.lmst_hours*15*rad,phi=sky.latitude_deg*rad;
+  const cl=Math.cos(lst),sl=Math.sin(lst),cp=Math.cos(phi),sp=Math.sin(phi);
+  const w=sky.window,cr=w?Math.cos(w.rotation_rad):0,sr=w?Math.sin(w.rotation_rad):0;
+  const roll=sky.fan_roll_deg*rad,rc=Math.cos(roll),rs=Math.sin(roll);
+  return row=>{
+  const [key,name,vx,vy,vz,mag]=row;
+  // Express today's direction in the wedding-time equatorial reference:
+  // rotating around the pole keeps the projection fixed to the local sky.
+  const x=vx*c+vy*s,y=vy*c-vx*s,z=vz;
+  const meridian=x*cl+y*sl;
+  const east=-x*sl+y*cl;
+  const north=z*cp-meridian*sp;
+  const up=z*sp+meridian*cp;
+  if(up<=0)return null;
+  let px,py;
+  if(kind==='window'){
+    const dot=a=>a[0]*x+a[1]*y+a[2]*z;
+    const denominator=1+dot(w.center_equatorial_of_date);
+    if(denominator<1e-8)return null;
+    const a=dot(w.east)/denominator,b=dot(w.north)/denominator;
+    px=w.center_mm[0]+w.scale_mm*(a*cr-b*sr);py=w.center_mm[1]-w.scale_mm*(a*sr+b*cr);
+  }else{
+    // Stereographic zenith disk; tan(zenith_distance/2) components.
+    const wx=-east/(1+up),wy=north/(1+up);
+    if(kind==='full'){px=465+370*wx;py=900-370*wy;}
+    else{
+      // Existing conformal disk -> half-disk fan, with its original roll.
+      const wr=wx*rc-wy*rs,wi=wx*rs+wy*rc;
+      const den=(1-wr)**2+wi**2;
+      if(den<1e-16)return null;
+      const tr=2*wi/den,ti=-(1-wr*wr-wi*wi)/den,tabs=Math.hypot(tr,ti);
+      const mr=Math.sqrt(Math.max(0,(tabs+tr)/2)),mi=-Math.sqrt(Math.max(0,(tabs-tr)/2));
+      const md=(mr+1)**2+mi*mi;
+      px=80+760*(-2*mi/md);py=900-760*((mr*mr+mi*mi-1)/md);
+    }
+  }
+  return {key,name,x:px,y:py,mag,altitude:Math.asin(Math.max(-1,Math.min(1,up)))/rad};
+  };
+}
+function gateSkyProject(row,sky,minutes,kind){return gateSkyProjector(sky,minutes,kind)(row);}
+function gateTimeRows(data,map,minutes){
+  const sky=data.timeSky,kind=map.milkyWayLayer;
+  const project=gateSkyProjector(sky,minutes,kind);
+  const rows=[],bright=map.id.includes('bright'),limit=map.points.length;
+  for(const row of sky.foreground){
+    if(bright&&row[5]>4.5)break;
+    const p=project(row);if(!p)continue;
+    if(map.id==='wedding-window'){
+      const [left,top,right,bottom]=sky.window_bounds_mm;
+      if(p.x<=left||p.x>=right||p.y<=top||p.y>=bottom)continue;
+    }
+    const radius=bright?Math.max(3,5.4-1.25*p.mag):Math.max(2.4,Math.min(8,7-1.2*p.mag));
+    rows.push([p.key,p.name,p.x,p.y,radius,p.mag]);if(rows.length>=limit)break;
+  }
+  return rows;
+}
 function computeGatePlayground(data,state){
   const map=data.maps.find(m=>m.id===state.mapId)||data.maps[0];
-  const n=Math.max(1,Math.min(map.points.length,Math.round(Number(state.count)||map.defaultCount)));
+  const timeEligible=map.subject==='wedding'&&Boolean(data.timeSky)&&Boolean(map.milkyWayLayer);
+  const timeOffset=timeEligible?gateTimeOffset(state.timeOffset):0;
+  const timePoints=timeOffset!==0?gateTimeRows(data,map,timeOffset):map.points;
+  const requestedCount=Math.max(1,Math.min(map.points.length,Math.round(Number(state.count)||map.defaultCount)));
+  const n=Math.min(timePoints.length,requestedCount);
   const zoom=Math.max(.5,Math.min(3,Number(state.zoom)||1));
   const size=Math.max(.5,Math.min(2.5,Number(state.size)||1));
   const d=data.dimensions,[ox,oy]=d.origin;
   const rotation=Math.max(-180,Math.min(180,Number(state.rotation)||0));
   const angle=rotation*Math.PI/180,c=Math.cos(angle),s=Math.sin(angle);
-  const rows=map.points.slice(0,n);
+  const rows=timePoints.slice(0,n);
   const brightnessSizing=state.mode==='holes'&&map.subject==='wedding';
   const directions=rows.filter(p=>p[2]!==ox||p[3]!==oy).map(p=>Math.atan2(p[2]-ox,oy-p[3])*180/Math.PI);
   const startAngle=directions.length?Math.min(...directions):0;
@@ -63,7 +126,18 @@ function computeGatePlayground(data,state){
     }
     points.push({key,name,x,y,r,tip,frameContact:contact,inside:inside(x,y)});
   }
-  const background=data.milkyWay,layer=background&&background.layers[map.milkyWayLayer];
+  const background=data.milkyWay;
+  let layer=background&&background.layers[map.milkyWayLayer];
+  if(timeOffset!==0&&layer&&brightnessSizing&&state.milkyWay!==false){
+    // Keep the original candidate order where possible for smooth scrubbing;
+    // add stars that were below the wedding-time horizon as they rise.
+    const byKey=new Map(data.timeSky.background.map(p=>[p[0],p]));
+    const ordered=layer.map(p=>byKey.get(p[0])).filter(Boolean),seen=new Set(ordered.map(p=>p[0]));
+    for(const row of data.timeSky.background)if(!seen.has(row[0]))ordered.push(row);
+    layer=[];
+    const project=gateSkyProjector(data.timeSky,timeOffset,map.milkyWayLayer);
+    for(const row of ordered){const p=project(row);if(p)layer.push([p.key,p.x,p.y]);}
+  }
   const milkyWayEligible=Boolean(brightnessSizing&&layer);
   const milkyWayEnabled=milkyWayEligible&&state.milkyWay!==false;
   const milkyWayDensity=Number.isFinite(state.milkyWayDensity)?Math.max(0,Math.min(100,state.milkyWayDensity)):60;
@@ -90,7 +164,7 @@ function computeGatePlayground(data,state){
       if(milkyWayPoints.length>=target)break;
     }
   }
-  return {map,n,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,
+  return {map,n,requestedCount,timeEligible,timeOffset,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,
     milkyWayEligible,milkyWayEnabled,milkyWayDensity,milkyWayPoints,milkyWayPath,milkyWayCount:milkyWayPoints.length,
     guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
     visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};
