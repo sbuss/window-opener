@@ -22,6 +22,7 @@ const cases=[
   {mode:'rays',count:1000,zoom:1.45,spread:180,width:4},
   {mode:'rayholes',count:818,zoom:1.15,spread:184.8,width:2,size:1.5},
   {mode:'holes',count:1000,zoom:1.45,size:2.5},
+  {mode:'holes',count:2000,zoom:1.1,spread:180,milkyWay:true,milkyWayDensity:100},
   {mode:'rayholes',count:2000,zoom:3,spread:180},
   {mode:'rayholes',count:1,zoom:.5,guards:{rays:0,holes:0,rayholes:0}}
 ];
@@ -37,7 +38,7 @@ for(const test of cases){
   results.push({...test,piecesBefore:r.piecesBefore,pieces:r.pieces,corePieces:r.corePieces,tabs:r.tabs,rings:r.rings,cleanupArea:r.cleanupArea});
 }
 function parseOutline(d){return d.split('Z').filter(Boolean).map(p=>{const n=p.match(/-?[\d.]+/g).map(Number),out=[];for(let i=0;i<n.length;i+=2)out.push({X:Math.round(n[i]*100),Y:Math.round(n[i+1]*100)});return out;});}
-for(const name of ['playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes']){
+for(const name of ['playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes','playground-milky-way']){
   const review=fs.readFileSync(path.join(root,name+'.svg'),'utf8');
   const tag=review.match(/<path[^>]*id="pg-sheet-material"[^>]*>/)[0];
   const outline=fs.readFileSync(path.join(root,name+'-cut-outline.svg'),'utf8');
@@ -57,4 +58,4 @@ if(fs.existsSync(actual)){
 }
 assert.equal(G.reinforce(data,compute(data,data.defaults),{...data.defaults,supports:false}),null);
 fs.writeFileSync(path.join(root,'data/gate-sheet-checks.json'),JSON.stringify({status:'PASS',coordinateQuantum_mm:.01,circleSagitta_mm:.12,cases:results,limitations:'2D polygon connectivity and minimum-width core only. Thickness, kerf, unsupported spans, deflection, impact and security require physical design review.'},null,2)+'\n');
-console.log('PASS: nested islands, thin necks, 31 supported cases and exported outlines have one steel piece and one minimum-width core.');
+console.log('PASS: nested islands, thin necks, 32 supported cases and exported outlines have one steel piece and one minimum-width core.');

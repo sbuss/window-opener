@@ -189,7 +189,7 @@
     "result": "43 of 484 ray cutouts meet the frame boundary"
   },
   "sheetSupport": {
-    "result": "430 original steel pieces → 1 connected piece · 46 local tabs · 8 curved ribs",
+    "result": "430 original steel pieces \u2192 1 connected piece \u00b7 46 local tabs \u00b7 8 curved ribs",
     "restoredAfterRefresh": true,
     "highlightChecked": true,
     "currentControls": {
@@ -210,13 +210,40 @@
     "savedControlsRetained": true,
     "releaseOnlyVerifiedBy": "verify_sheet_controls.js",
     "pendingPreviewCopyObserved": "The live pattern stays visible until its supported outline is ready.",
-    "finalStatus": "647 original steel pieces → 1 connected piece · 73 local tabs · 8 curved ribs"
+    "finalStatus": "647 original steel pieces \u2192 1 connected piece \u00b7 73 local tabs \u00b7 8 curved ribs"
   },
   "brightnessHoles": {
     "mode": "holes",
     "subject": "wedding",
-    "legend": "Brighter stars → larger holes. Apparent-brightness scaling is compressed so faint stars stay visible. Current hole diameters: 4.6–22.5 mm before sheet-support cleanup.",
-    "supportStatus": "1 original steel pieces → 1 connected piece · 1 local tabs · 19 curved ribs",
+    "legend": "Brighter stars \u2192 larger holes. Apparent-brightness scaling is compressed so faint stars stay visible. Current hole diameters: 4.6\u201322.5 mm before sheet-support cleanup.",
+    "supportStatus": "1 original steel pieces \u2192 1 connected piece \u00b7 1 local tabs \u00b7 19 curved ribs",
     "sizeHelpObserved": true
+  },
+  "milkyWay": {
+    "date": "2026-11-05",
+    "mode": "holes",
+    "map": "wedding-window",
+    "count": 2000,
+    "zoom": 1.1,
+    "spread": 180,
+    "foregroundSize": 0.7,
+    "densityObserved": [
+      30,
+      60
+    ],
+    "backgroundCountsObserved": [
+      600,
+      1200
+    ],
+    "enabled": true,
+    "bridgeWidth": 7,
+    "supportSpacing": 60,
+    "minimumWeb": 3,
+    "finalSteelPieces": 1,
+    "minimumWebCoreChecked": true,
+    "localTabs": 2,
+    "curvedRibs": 19,
+    "cutExportEnabled": true,
+    "screenshot": "playground-browser-milky-way.jpg"
   }
 }

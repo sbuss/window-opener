@@ -64,11 +64,15 @@ def prepare(source):
     a=nearby['systems']
     add('nearby-compressed','nearby','All 100 systems · compressed fan',spatial(a,[s['angle_rad']/2 for s in a]),distance=True)
     add('nearby-window','nearby','Constellation window · 23 systems',[pack(s) for s in study['window']['nearby']])
+    for m in maps:
+        if m['subject']=='wedding':m['milkyWayLayer']='full' if m['id']=='wedding-full' else 'fan' if m['id']=='wedding-bright-fan' else 'window'
     data=dict(event=study['event'],maps=maps,groups=study['groups'],
+        milkyWay=json.loads((ROOT/'data/milky-way.json').read_text()),
         dimensions=dict(width=900,height=1800,frame=40,origin=[80,900]),
         defaults=dict(mode='rays',subject='wedding',mapId='wedding-window',count=1000,zoom=1.45,rotation=0,spread=None,width=4,size=1,
                       guards=dict(rays=220,holes=0,rayholes=220),highlight='none',
-                      supports=True,bridgeWidth=10,minWeb=3,supportSpacing=120,showSupports=False),
+                      supports=True,bridgeWidth=10,minWeb=3,supportSpacing=120,showSupports=False,
+                      milkyWay=True,milkyWayDensity=60),
         source=study['source'])
     (ROOT/'data/gate-playground.json').write_text(json.dumps(data,indent=2)+'\n')
     print('Prepared',len(maps),'map options:',[(m['id'],len(m['points'])) for m in maps])

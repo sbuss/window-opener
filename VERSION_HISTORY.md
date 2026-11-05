@@ -2322,3 +2322,38 @@ Actual dimensions, final thickness, minimum cut apertures/slots, kerf,
 hardware holes, stiffness, hinges and reach-through protection still
 require fabricator review. The nominal floor also scales with the size
 slider; it is not a guaranteed minimum manufacturable hole diameter.
+
+## Stellar gate concept N — Milky Way background perforations — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. All four Wedding sky punched-star
+maps now offer a Milky Way background toggle and 0–100% density control.
+The default 60% targets 1,200 additional nominal 3 mm apertures; maximum
+is 2,000, subject to clipping and clearances. Foreground stars retain
+their own count and apparent-brightness sizing. Both layers share map
+projection, spread, rotation and zoom. Background hole sizes stay fixed.
+
+The source is 6,557 unique HYG records, apparent magnitude 7–10.5,
+within 12° of the Galactic plane and above the geometric horizon at
+6 p.m. PDT in San Francisco on 27 April 2024. Three projection layers
+have 4,000 candidates each. Existing proper-motion/precession routines
+propagate coordinates to the event. Weighted selection emphasizes the
+midplane but does not invent star positions. This is stylized density,
+not measured diffuse emission, dust structure or daylight visibility.
+
+Background apertures avoid the solid frame, handle guard and neighboring
+holes, then enter the same polygon support pass and cut export. Live
+preview updates during density adjustments; filtering waits for release.
+The supported review at 2,000 foreground stars, 1.1× zoom, 180° spread
+and 60% background has one steel component and one minimum-web core.
+Source data, generator, offline pages and matching SVG/PNG/cut outlines
+are retained together. No native CAD regeneration or remote push.
+
+Validation includes independent Galactic latitude/horizon/projection
+checks, source digest and embedded-data agreement, density and toggle
+behavior, fixed background diameter under zoom, foreground independence,
+release-only processing, and 32 sheet-geometry cases. Browser review
+preserves the user's 0.7× foreground size and 7 mm/60 mm support settings.
+The nominal 3 mm background holes and all earlier thickness, kerf,
+dimensions, mounting, strength and reach-through assumptions remain
+unresolved pending fabrication review. Connected 2D geometry is not a
+physically proven gate.

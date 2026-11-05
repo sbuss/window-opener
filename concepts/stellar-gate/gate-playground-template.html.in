@@ -49,6 +49,10 @@
         <div class="field wide"><div class="range-title"><label for="pg-zoom">Pattern zoom</label><output id="pg-zoom-value" for="pg-zoom">1.45×</output></div><input id="pg-zoom" type="range" min="0.5" max="3" step="0.05" value="1.45"><p class="help" id="pg-zoom-help">Scales positions from the handle. Rays clip at the frame.</p></div>
         <div class="field wide"><div class="range-title"><label for="pg-spread">Fan spread</label><output id="pg-spread-value" for="pg-spread">180.0°</output></div><input id="pg-spread" type="range" min="90" max="210" step="0.1" value="180" aria-describedby="pg-spread-help"><button id="pg-fit-spread" type="button">Fit both ends vertically</button><p class="help" id="pg-spread-help">Spreads the angles while keeping distances from the handle fixed.</p><button id="pg-original-spread" type="button" style="margin-top:8px">Original spacing</button></div>
       </div>
+      <details id="pg-milkyWay-field" open hidden><summary>Milky Way background</summary>
+        <div class="field"><label><input id="pg-milkyWay" type="checkbox" checked> Show Milky Way background</label><p class="help">Fainter catalog stars form a subtle ribbon along the Galactic plane. Nominal 3 mm perforations keep the constellations prominent.</p></div>
+        <div class="field"><div class="range-title"><label for="pg-milkyWayDensity">Background density</label><output id="pg-milkyWayDensity-value">60%</output></div><input id="pg-milkyWayDensity" type="range" min="0" max="100" step="5" value="60"></div>
+      </details>
       <details open><summary>Sheet supports</summary>
         <div class="field"><label><input id="pg-supports" type="checkbox" checked> Reinforce for sheet cutting</label><p class="help">Curved ribs and local tabs join surviving steel. Fragile slivers are opened up; undersized retained rays are widened.</p></div>
         <div class="field"><div class="range-title"><label for="pg-bridgeWidth">Bridge width</label><output id="pg-bridgeWidth-value">10 mm</output></div><input id="pg-bridgeWidth" type="range" min="6" max="24" step="1" value="10"></div>
@@ -73,6 +77,7 @@
       <p class="result-note" id="pg-sheet-note">Support geometry is being checked.</p>
       <p class="legend"><i></i>Retained steel &nbsp; <i class="open"></i>Cut away &nbsp; <i class="gold"></i>Review highlight</p>
       <p class="result-note" id="pg-brightness-note" hidden></p>
+      <p class="result-note" id="pg-milkyWay-note" hidden></p>
     </section>
   </main>
   <footer>Assumed gate 900 × 1800 mm, 40 mm perimeter frame. Preview only; final thickness, joints, slot sizes and strength require fabrication review.<br>

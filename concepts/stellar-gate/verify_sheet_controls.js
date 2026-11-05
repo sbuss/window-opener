@@ -66,4 +66,15 @@ assert.equal(el('pg-export-cut').disabled,true);assert.equal(saved.supports,fals
 el('pg-bridgeWidth').value='6';el('pg-bridgeWidth').events.input();
 el('pg-minWeb').value='8';el('pg-minWeb').events.input();el('pg-minWeb').events.change();
 assert.equal(saved.minWeb,3);assert.equal(el('pg-minWeb').max,'3');
+el('pg-mode').value='holes';el('pg-mode').events.change();
+assert.equal(el('pg-milkyWay-field').hidden,false);
+const foregroundPath=el('pg-node-geometry').attrs.d;
+el('pg-milkyWayDensity').events.pointerdown();
+el('pg-milkyWayDensity').value='0';el('pg-milkyWayDensity').events.input();
+assert.equal(el('pg-milkyWay-geometry').attrs.d,'');assert.equal(timers.size,0);
+el('pg-milkyWayDensity').value='100';el('pg-milkyWayDensity').events.input();
+assert(el('pg-milkyWay-geometry').attrs.d);assert.equal(el('pg-node-geometry').attrs.d,foregroundPath);
+assert.equal(timers.size,0);windowEvents.pointerup();assert.equal(saved.milkyWayDensity,100);
+el('pg-milkyWay').checked=false;el('pg-milkyWay').events.change();
+assert.equal(el('pg-milkyWay-geometry').attrs.d,'');assert.equal(saved.milkyWay,false);
 console.log('PASS: immediate raw preview, no filtering while held, one calculation on release, accessibility commit, stale worker cancellation and export gating.');

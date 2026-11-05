@@ -1,13 +1,13 @@
 const data=JSON.parse(document.getElementById('pg-data').textContent);
 const byId=id=>document.getElementById(id);
 const ui={};
-for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports'])ui[name]=byId('pg-'+name);
+for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports','milkyWay','milkyWayDensity'])ui[name]=byId('pg-'+name);
 let state=JSON.parse(JSON.stringify(data.defaults));
 let counts={};
 let sheetWorker=null,sheetTimer=null,sheetJob=0,sheetActiveKey='',lastSheet=null;
 let rangeDragging=false,rangePreview=false;
 const sheetCache=new Map();
-const sheetKey=s=>JSON.stringify([s.mode,s.mapId,s.count,s.zoom,s.spread,s.rotation,s.width,s.size,s.guards[s.mode],s.bridgeWidth,s.minWeb,s.supportSpacing]);
+const sheetKey=s=>JSON.stringify([s.mode,s.mapId,s.count,s.zoom,s.spread,s.rotation,s.width,s.size,s.guards[s.mode],s.bridgeWidth,s.minWeb,s.supportSpacing,s.milkyWay,s.milkyWayDensity]);
 try{
   const initial=JSON.parse(byId('pg-initial-sheet').textContent);
   sheetCache.set(sheetKey(data.defaults),{...initial.stats,materialPath:byId('pg-sheet-material').getAttribute('d'),supportPath:initial.supportPath});
@@ -16,14 +16,14 @@ function normalize(value){
   if(!value||typeof value!=='object')return;
   if(['rays','holes','rayholes'].includes(value.mode))state.mode=value.mode;
   if(data.maps.some(m=>m.id===value.mapId)){state.mapId=value.mapId;state.subject=data.maps.find(m=>m.id===value.mapId).subject;}
-  for(const [key,min,max] of [['count',1,2000],['zoom',.5,3],['rotation',-180,180],['width',2,12],['size',.5,2.5],['bridgeWidth',6,24],['minWeb',2,8],['supportSpacing',60,240]]){
+  for(const [key,min,max] of [['count',1,2000],['zoom',.5,3],['rotation',-180,180],['width',2,12],['size',.5,2.5],['bridgeWidth',6,24],['minWeb',2,8],['supportSpacing',60,240],['milkyWayDensity',0,100]]){
     if(Number.isFinite(value[key]))state[key]=Math.max(min,Math.min(max,value[key]));
   }
   // Older saved rotations came from the mistaken one-edge alignment control.
   if(!Object.prototype.hasOwnProperty.call(value,'spread'))state.rotation=0;
   if(value.spread===null)state.spread=null;
   else if(Number.isFinite(value.spread))state.spread=Math.max(90,Math.min(210,value.spread));
-  for(const key of ['supports','showSupports'])if(typeof value[key]==='boolean')state[key]=value[key];
+  for(const key of ['supports','showSupports','milkyWay'])if(typeof value[key]==='boolean')state[key]=value[key];
   if(value.guards)for(const mode of ['rays','holes','rayholes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
   if(['none','Rigel','Orion','Big Dipper'].includes(value.highlight))state.highlight=value.highlight;
 }
@@ -122,6 +122,11 @@ function render(){
   byId('pg-guard-value').textContent=model.guard+' mm';
   for(const key of ['bridgeWidth','minWeb','supportSpacing']){ui[key].value=String(state[key]);byId('pg-'+key+'-value').textContent=state[key]+' mm';ui[key].disabled=!state.supports;}
   ui.supports.checked=state.supports;ui.showSupports.checked=state.showSupports;ui.showSupports.disabled=!state.supports;
+  byId('pg-milkyWay-field').hidden=!model.milkyWayEligible;
+  ui.milkyWay.checked=state.milkyWay;ui.milkyWayDensity.value=String(state.milkyWayDensity);ui.milkyWayDensity.disabled=!state.milkyWay;
+  byId('pg-milkyWayDensity-value').textContent=state.milkyWayDensity+'%';
+  byId('pg-milkyWay-note').hidden=!model.milkyWayEnabled;
+  byId('pg-milkyWay-note').textContent='Milky Way background: '+model.milkyWayCount.toLocaleString()+' additional faint catalog stars near the Galactic plane, shown as 3 mm perforations before support cleanup. Density is stylized; this is not a daylight visibility or photographic brightness map.';
   const rays=state.mode==='rays';
   const rayholes=state.mode==='rayholes';
   byId('pg-width-field').hidden=state.mode==='holes';
@@ -134,6 +139,7 @@ function render(){
   }
   byId('pg-zoom-help').textContent=model.map.distanceBased?(30*model.zoom).toFixed(1)+' mm per light-year. Positions scale from the handle.':'Scales sky positions from the handle. Metal widths stay fixed.';
   setAttribute('pg-ray-geometry','d',model.rayPath);setAttribute('pg-node-geometry','d',model.nodePath);
+  setAttribute('pg-milkyWay-geometry','d',model.milkyWayPath);
   setAttribute('pg-retained-bg','fill',rays?'black':'white');
   byId('pg-ray-material').style.display=rays?'':'none';byId('pg-hole-material').style.display=rays?'none':'';
   byId('pg-cut-rays-use').style.display=rayholes?'':'none';
@@ -170,7 +176,7 @@ function finishRange(){
   if(!rangeDragging&&!rangePreview)return;
   rangeDragging=false;rangePreview=false;render();save();
 }
-const ranges=['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing','spread','guard'];
+const ranges=['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing','spread','guard','milkyWayDensity'];
 for(const key of ranges){
   ui[key].addEventListener('pointerdown',()=>{rangeDragging=true;rangePreview=true;render();});
   ui[key].addEventListener('input',()=>{
@@ -185,7 +191,7 @@ for(const key of ranges){
 window.addEventListener('pointerup',finishRange);
 window.addEventListener('pointercancel',finishRange);
 window.addEventListener('blur',finishRange);
-for(const key of ['supports','showSupports'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
+for(const key of ['supports','showSupports','milkyWay'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
 byId('pg-fit-spread').addEventListener('click',()=>{
   state.spread=180;state.rotation=0;render();save();
 });

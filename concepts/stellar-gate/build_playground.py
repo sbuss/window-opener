@@ -18,7 +18,7 @@ const data=JSON.parse(fs.readFileSync(root+'/data/gate-playground.json','utf8'))
 const model=vm.runInNewContext(fs.readFileSync(root+'/gate-playground-model.js','utf8')+fs.readFileSync(root+'/gate-sheet.js','utf8')+'\n({computeGatePlayground,GateSheet})',{SheetClipper:require(root+'/vendor/clipper.js')});
 const states=JSON.parse(fs.readFileSync(0,'utf8'));
 process.stdout.write(JSON.stringify(states.map(s=>{
- const m=model.computeGatePlayground(data,s);m.sheet=model.GateSheet.reinforce(data,m,s);delete m.points;delete m.map;return m;
+ const m=model.computeGatePlayground(data,s);m.sheet=model.GateSheet.reinforce(data,m,s);delete m.points;delete m.map;delete m.milkyWayPoints;return m;
 })));
 '''
     p=subprocess.run(['node','-e',code,str(ROOT)],input=json.dumps(states),text=True,capture_output=True,check=True)
@@ -30,6 +30,7 @@ def scene(state,model):
     defs=doc.find(tag('defs'))
     ET.SubElement(defs,tag('path'),id='pg-ray-geometry',d=model['rayPath'])
     ET.SubElement(defs,tag('path'),id='pg-node-geometry',d=model['nodePath'])
+    ET.SubElement(defs,tag('path'),id='pg-milkyWay-geometry',d=model['milkyWayPath'])
     clip=ET.SubElement(defs,tag('clipPath'),id='pg-interior-clip')
     ET.SubElement(clip,tag('rect'),x='40',y='40',width='820',height='1720')
     mask=doc.find('.//'+tag('mask'))
@@ -51,6 +52,7 @@ def scene(state,model):
     cut_rays=ET.SubElement(holes,tag('use'),id='pg-cut-rays-use',href='#pg-ray-geometry',fill='none',stroke='black',**{'stroke-width':str(model['width']),'stroke-linecap':'butt'})
     if state['mode']!='rayholes':cut_rays.set('style','display:none')
     ET.SubElement(holes,tag('use'),href='#pg-node-geometry',fill='black')
+    ET.SubElement(holes,tag('use'),href='#pg-milkyWay-geometry',fill='black')
     ET.SubElement(mask,tag('circle'),id='pg-handle-guard',cx='80',cy='900',r=str(model['guard']),fill='white')
     sheet_group=ET.SubElement(doc.find('.//'+tag('mask')),tag('g'),id='pg-sheet-mask')
     if not model.get('sheet'):sheet_group.set('style','display:none')
@@ -73,6 +75,7 @@ def scene(state,model):
         'Fan rotation turns the whole pattern around the handle without changing its shape. '+
         'Fan spread remaps the selected angular range, changing angular spacing while preserving distances from the handle. '+
         'Punched wedding-sky star holes use a compressed apparent visual magnitude scale: brighter stars have larger apertures. '+
+        'Optional Milky Way background uses fainter catalog stars near the Galactic plane, projected with the foreground sky; its density is a decorative emphasis. '+
         'Sheet support mode adds ribs and tabs, widens undersized retained rays and removes fragile slivers; its polygon connectivity is checked. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
@@ -84,6 +87,7 @@ def build():
     default=copy.deepcopy(data['defaults'])
     # Preserve earlier named material studies as unsupported comparisons.
     default['supports']=False
+    default['milkyWay']=False
     holes=copy.deepcopy(default);holes['mode']='holes'
     unzoomed=copy.deepcopy(default);unzoomed['zoom']=1
     rayholes=copy.deepcopy(default);rayholes['mode']='rayholes'
@@ -93,9 +97,12 @@ def build():
     supported_holes=copy.deepcopy(supported);supported_holes['mode']='rayholes';supported_holes.update(count=484,zoom=1.1,width=2,size=2.5)
     user_view=json.loads((ROOT/'data/gate-sheet-user-view.json').read_text())['state']
     bright_holes=copy.deepcopy(data['defaults']);bright_holes['mode']='holes'
-    states=[default,holes,unzoomed,rayholes,aligned,spread,supported,supported_holes,user_view,bright_holes]
+    bright_holes['milkyWay']=False
+    milky=copy.deepcopy(bright_holes);milky.update(milkyWay=True,count=2000,zoom=1.1,spread=180)
+    milky_raw=copy.deepcopy(milky);milky_raw['supports']=False
+    states=[default,holes,unzoomed,rayholes,aligned,spread,supported,supported_holes,user_view,bright_holes,milky,milky_raw]
     models=evaluate(states)
-    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical','playground-rays-spread','playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes']
+    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical','playground-rays-spread','playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes','playground-milky-way','playground-milky-way-raw']
     for name,s,m in zip(names,states,models):
         svg=scene(s,m)
         (ROOT/(name+'.svg')).write_text(svg+'\n')
@@ -120,7 +127,7 @@ def build():
     (ROOT/'gate-playground.html').write_text(page)
     # Keep the local-file URL already open in the user's browser functional.
     (ROOT/'finite-wedding-rays-fixed.html').write_text(page)
-    report=dict(default=data['defaults'],examples=[dict(file=name,state=s,stars=m['n'],frame_intersections=m['frameHits'],internal_endpoints=m['free'],visible_star_centers=m['visible'],sheet={k:v for k,v in m['sheet'].items() if k not in ('materialPath','supportPath','links')} if m['sheet'] else None) for name,s,m in zip(names,states,models)])
+    report=dict(default=data['defaults'],examples=[dict(file=name,state=s,stars=m['n'],background_stars=m['milkyWayCount'],frame_intersections=m['frameHits'],internal_endpoints=m['free'],visible_star_centers=m['visible'],sheet={k:v for k,v in m['sheet'].items() if k not in ('materialPath','supportPath','links')} if m['sheet'] else None) for name,s,m in zip(names,states,models)])
     (ROOT/'data/gate-playground-review.json').write_text(json.dumps(report,indent=2)+'\n')
     # Flat millimetre boundary contours for the supported review states. These
     # are design studies, with no kerf compensation or hardware mounting holes.
@@ -132,7 +139,7 @@ def build():
         ET.SubElement(out,tag('path'),d=m['sheet']['materialPath'],fill='none',stroke='black',**{'stroke-width':'.2'})
         (ROOT/(name+'-cut-outline.svg')).write_text(ET.tostring(out,encoding='unicode')+'\n')
     print(json.dumps([(name,m['frameHits'],m['free']) for name,m in zip(names,models)]))
-    print('Built standalone playground, current-URL alias and ten material review exports.')
+    print('Built standalone playground, current-URL alias and twelve material review exports.')
 
 
 if __name__=='__main__':build()

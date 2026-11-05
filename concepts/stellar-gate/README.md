@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through M
+# Solar neighborhood gate — concepts A through N
 
 ## Current playground
 
@@ -74,6 +74,35 @@ nearby-system maps retain their existing sizing. Live-drag behavior stays
 unchanged. Matching supported review: `playground-brightness-holes.svg/.png`
 and `playground-brightness-holes-cut-outline.svg`.
 
+## Milky Way background
+
+All four Wedding sky maps offer **Show Milky Way background** in the
+punched-star style. **Background density** adjusts smaller perforations
+behind the brightness-sized foreground stars. It starts at 60%, targeting
+1,200 additional holes, with up to 2,000 at 100%. Fewer may fit after
+zooming, clipping and clearance checks. Foreground count and sizing are
+independent. Background holes have a fixed nominal 3 mm diameter;
+zoom changes their positions, not their size.
+
+These are HYG catalog positions, apparent magnitude 7–10.5, within 12°
+of the Galactic plane and above San Francisco's geometric horizon at
+6 p.m. PDT on 27 April 2024. Proper motion and precession use the existing
+wedding-date pipeline. Both layers share the same projection, spread,
+rotation and zoom. Weighted selection emphasizes the midplane; this is
+decorative density, not a photographic dust or surface-brightness model
+or a claim of daylight visibility. The J2000 Galactic pole follows the
+[Astropy Galactic frame definition](https://github.com/astropy/astropy/blob/main/astropy/coordinates/builtin_frames/galactic.py).
+
+The normalized source has 6,557 unique stars across three projection
+layers of 4,000 candidates each. Background holes skip the frame, handle
+guard and neighboring apertures, with at least the selected minimum-web
+gap (and a 2 mm floor). They enter the same sheet-support cleanup and
+cut-outline export as foreground holes. Dragging updates the raw preview
+immediately; support processing still starts only on release. Reviews:
+`playground-milky-way.svg/.png`, `playground-milky-way-raw.svg/.png`, and
+`playground-milky-way-cut-outline.svg`. The 3 mm hole size remains a
+fabrication assumption.
+
 ## Sheet supports
 
 **Reinforce for sheet cutting** is enabled by default. Editable starting
@@ -127,6 +156,7 @@ per light-year; for sky maps it scales the projection uniformly.
 Rebuild:
 
 ```sh
+python3 concepts/stellar-gate/prepare_milky_way.py /tmp/gate-hyg-v41.csv
 python3 concepts/stellar-gate/prepare_playground.py /tmp/gate-hyg-v41.csv
 python3 concepts/stellar-gate/build_playground.py
 python3 research/verify_exports.py --gate-concept concepts/stellar-gate

@@ -41,3 +41,10 @@ Concept M uses HYG apparent visual magnitudes to size punched wedding-sky
 apertures with a compressed flux scale and a radius floor. The source
 catalog values and star positions are unchanged. The resulting aperture
 graphics and brightness-hole review exports retain the same attribution.
+
+Concept N adds `data/milky-way.json`: HYG stars of apparent magnitude
+7–10.5 near the Galactic plane, propagated to the wedding date, filtered
+above the geometric horizon, projected and sampled with a midplane weight.
+The normalized subset, embedded playground data, Milky Way perforation
+charts, cut outlines and browser reviews retain CC BY-SA 4.0 attribution.
+Density selection is decorative; no observed diffuse-emission image is used.

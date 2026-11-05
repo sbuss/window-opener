@@ -22,6 +22,21 @@ assert.equal(doubleHoles.points[0].r,2*measured.points[0].r);
 const zoomHoles=model.computeGatePlayground(photometry,{...photometryState,zoom:2});
 assert.equal(zoomHoles.points[0].r,measured.points[0].r);
 assert.equal(model.computeGatePlayground(photometry,{...photometryState,count:1}).points[0].r,measured.points[0].r);
+const bandData=clone(photometry);bandData.maps[0].milkyWayLayer='test';
+bandData.milkyWay={selection:{max_visible_background:2000,hole_diameter_mm:3},layers:{test:[
+  ['a',600,450],['b',600,700],['c',600,1000],['overlap',400,401],['outside',10,900]
+]}};
+const bandState={...photometryState,milkyWay:true,milkyWayDensity:100};
+const band=model.computeGatePlayground(bandData,bandState);
+assert(Array.isArray(band.milkyWayPoints),'Milky Way must add a separate background layer');
+assert.deepEqual(Array.from(band.milkyWayPoints,p=>p.key),['a','b','c']);
+assert.equal(band.nodePath,measured.nodePath,'background must not move or resize foreground stars');
+assert(band.milkyWayPath&&band.milkyWayPoints.every(p=>p.r===1.5));
+assert.equal(model.computeGatePlayground(bandData,{...bandState,milkyWayDensity:0}).milkyWayPoints.length,0);
+assert.equal(model.computeGatePlayground(bandData,{...bandState,milkyWay:false}).milkyWayPoints.length,0);
+assert.equal(model.computeGatePlayground(bandData,{...bandState,mode:'rays'}).milkyWayPoints.length,0);
+const zoomBand=model.computeGatePlayground(bandData,{...bandState,zoom:.5}).milkyWayPoints.find(p=>p.key==='a');
+assert.equal(zoomBand.x,340);assert.equal(zoomBand.y,675);assert.equal(zoomBand.r,1.5);
 assert.equal(data.maps.length,8);
 const geometry=[];
 for(const map of data.maps){

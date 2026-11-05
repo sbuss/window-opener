@@ -43,3 +43,10 @@ radial spacing and 3 mm minimum web. These require fabricator review.
 Verification: exact endpoints and clipping, monotonic frame contact with zoom,
 all source/style options, independent hole/ray masks, persistence, exports,
 offline loading and responsive browser inspection where permitted.
+
+Wedding punched-star maps offer a Milky Way background toggle and density
+slider. Use fainter catalog stars near the Galactic plane, sharing the
+foreground projection and transformations. Keep nominal 3 mm holes smaller
+than prominent foreground stars, with aperture clearances. Density is a
+decorative emphasis, not photographic brightness. Include these apertures
+in the same release-only sheet pass and exports.

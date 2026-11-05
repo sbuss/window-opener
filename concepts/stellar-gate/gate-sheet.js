@@ -64,6 +64,7 @@ const GateSheet=(()=>{
       }
       if(p.x+p.r>=0&&p.x-p.r<=W&&p.y+p.r>=0&&p.y-p.r<=H&&Math.hypot(p.x-ox,p.y-oy)+p.r>model.guard)shapes.push(circle(p.x,p.y,p.r));
     }
+    for(const p of model.milkyWayPoints||[])shapes.push(circle(p.x,p.y,p.r));
     let material;
     if(state.mode==='rays')material=union([...shapes,...frame,...guard,rect(0,0,80,H)]);
     else{

@@ -19,7 +19,9 @@
     "bridgeWidth": 10,
     "minWeb": 3,
     "supportSpacing": 120,
-    "showSupports": false
+    "showSupports": false,
+    "milkyWay": true,
+    "milkyWayDensity": 60
   },
   "examples": [
     {
@@ -44,9 +46,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 449,
       "internal_endpoints": 551,
       "visible_star_centers": 551,
@@ -74,9 +79,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 449,
       "internal_endpoints": 551,
       "visible_star_centers": 551,
@@ -104,9 +112,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 0,
       "internal_endpoints": 1000,
       "visible_star_centers": 1000,
@@ -134,9 +145,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 449,
       "internal_endpoints": 551,
       "visible_star_centers": 551,
@@ -164,9 +178,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 449,
       "internal_endpoints": 551,
       "visible_star_centers": 551,
@@ -194,9 +211,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 453,
       "internal_endpoints": 547,
       "visible_star_centers": 547,
@@ -224,9 +244,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": true,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 453,
       "internal_endpoints": 547,
       "visible_star_centers": 547,
@@ -270,9 +293,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": true,
+        "milkyWayDensity": 60
       },
       "stars": 484,
+      "background_stars": 0,
       "frame_intersections": 43,
       "internal_endpoints": 441,
       "visible_star_centers": 441,
@@ -319,6 +345,7 @@
         "highlight": "none"
       },
       "stars": 818,
+      "background_stars": 0,
       "frame_intersections": 135,
       "internal_endpoints": 683,
       "visible_star_centers": 683,
@@ -362,9 +389,12 @@
         "bridgeWidth": 10,
         "minWeb": 3,
         "supportSpacing": 120,
-        "showSupports": false
+        "showSupports": false,
+        "milkyWay": false,
+        "milkyWayDensity": 60
       },
       "stars": 1000,
+      "background_stars": 0,
       "frame_intersections": 449,
       "internal_endpoints": 551,
       "visible_star_centers": 551,
@@ -385,6 +415,88 @@
         "coreSpeckAreaThreshold": 0.0144,
         "thicknessAssumed": 3
       }
+    },
+    {
+      "file": "playground-milky-way",
+      "state": {
+        "mode": "holes",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 2000,
+        "zoom": 1.1,
+        "rotation": 0,
+        "spread": 180,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0,
+          "rayholes": 220
+        },
+        "highlight": "none",
+        "supports": true,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false,
+        "milkyWay": true,
+        "milkyWayDensity": 60
+      },
+      "stars": 2000,
+      "background_stars": 1200,
+      "frame_intersections": 198,
+      "internal_endpoints": 1802,
+      "visible_star_centers": 1802,
+      "sheet": {
+        "piecesBefore": 1,
+        "pieces": 1,
+        "corePieces": 1,
+        "initialCorePieces": 4,
+        "tabs": 3,
+        "rings": 9,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "spacing": 120,
+        "cleanupArea": 613.0445499999914,
+        "steelArea": 1575777.73005,
+        "ok": true,
+        "tolerance": 0.12,
+        "coreSpeckAreaThreshold": 0.0144,
+        "thicknessAssumed": 3
+      }
+    },
+    {
+      "file": "playground-milky-way-raw",
+      "state": {
+        "mode": "holes",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 2000,
+        "zoom": 1.1,
+        "rotation": 0,
+        "spread": 180,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0,
+          "rayholes": 220
+        },
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false,
+        "milkyWay": true,
+        "milkyWayDensity": 60
+      },
+      "stars": 2000,
+      "background_stars": 1200,
+      "frame_intersections": 198,
+      "internal_endpoints": 1802,
+      "visible_star_centers": 1802,
+      "sheet": null
     }
   ]
 }

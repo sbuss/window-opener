@@ -31,19 +31,22 @@ function computeGatePlayground(data,state){
   const nativeSpan=endAngle-startAngle;
   const fitted=Number.isFinite(state.spread)&&nativeSpan>1e-8;
   const spread=fitted?Math.max(90,Math.min(210,state.spread)):nativeSpan;
-  const guard=Math.max(0,Math.min(300,Number(state.guards[state.mode])||0));
-  const inside=(x,y)=>x>=d.frame&&x<=d.width-d.frame&&y>=d.frame&&y<=d.height-d.frame;
-  let rayPath='',nodePath='',reviewLine='',reviewDots='',frameHits=0,visible=0,guarded=0,faintest=null;
-  const points=[];
-  for(const row of rows){
-    const [key,name,sx,sy,sr,mag]=row;
+  function transform(sx,sy){
     let dx=sx-ox,dy=sy-oy;
     if(fitted){
       const radius=Math.hypot(dx,dy);
       const theta=((180-spread)/2+(Math.atan2(dx,-dy)*180/Math.PI-startAngle)*spread/nativeSpan)*Math.PI/180;
       dx=radius*Math.sin(theta);dy=-radius*Math.cos(theta);
     }
-    const x=ox+zoom*(dx*c-dy*s),y=oy+zoom*(dx*s+dy*c);
+    return [ox+zoom*(dx*c-dy*s),oy+zoom*(dx*s+dy*c)];
+  }
+  const guard=Math.max(0,Math.min(300,Number(state.guards[state.mode])||0));
+  const inside=(x,y)=>x>=d.frame&&x<=d.width-d.frame&&y>=d.frame&&y<=d.height-d.frame;
+  let rayPath='',nodePath='',reviewLine='',reviewDots='',frameHits=0,visible=0,guarded=0,faintest=null;
+  const points=[];
+  for(const row of rows){
+    const [key,name,sx,sy,sr,mag]=row;
+    const [x,y]=transform(sx,sy);
     const r=(brightnessSizing&&Number.isFinite(mag)?gateBrightnessHoleRadius(mag):sr)*size;
     const tip=clipGateRay(ox,oy,x,y,d.width,d.height);
     const contact=x<=d.frame||x>=d.width-d.frame||y<=d.frame||y>=d.height-d.frame;
@@ -60,6 +63,35 @@ function computeGatePlayground(data,state){
     }
     points.push({key,name,x,y,r,tip,frameContact:contact,inside:inside(x,y)});
   }
-  return {map,n,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
+  const background=data.milkyWay,layer=background&&background.layers[map.milkyWayLayer];
+  const milkyWayEligible=Boolean(brightnessSizing&&layer);
+  const milkyWayEnabled=milkyWayEligible&&state.milkyWay!==false;
+  const milkyWayDensity=Number.isFinite(state.milkyWayDensity)?Math.max(0,Math.min(100,state.milkyWayDensity)):60;
+  const milkyWayPoints=[];let milkyWayPath='';
+  if(milkyWayEnabled&&milkyWayDensity>0){
+    const target=Math.round(background.selection.max_visible_background*milkyWayDensity/100);
+    const r=background.selection.hole_diameter_mm/2,gap=Math.max(2,Number(state.minWeb)||3);
+    const grid=new Map(),cell=24;let maxRadius=r;
+    function add(p){
+      const key=Math.floor(p.x/cell)+','+Math.floor(p.y/cell);
+      if(!grid.has(key))grid.set(key,[]);grid.get(key).push(p);maxRadius=Math.max(maxRadius,p.r);
+    }
+    points.forEach(add);
+    for(const [key,sx,sy] of layer){
+      const [x,y]=transform(sx,sy);
+      if(x-r<d.frame||x+r>d.width-d.frame||y-r<d.frame||y+r>d.height-d.frame||Math.hypot(x-ox,y-oy)<guard+r)continue;
+      const gx=Math.floor(x/cell),gy=Math.floor(y/cell),reach=Math.ceil((r+maxRadius+gap)/cell);
+      let clear=true;
+      for(let a=gx-reach;a<=gx+reach&&clear;a++)for(let b=gy-reach;b<=gy+reach&&clear;b++){
+        for(const p of grid.get(a+','+b)||[])if(Math.hypot(x-p.x,y-p.y)<r+p.r+gap){clear=false;break;}
+      }
+      if(!clear)continue;
+      const p={key,x,y,r};milkyWayPoints.push(p);add(p);milkyWayPath+=gateCirclePath(x,y,r);
+      if(milkyWayPoints.length>=target)break;
+    }
+  }
+  return {map,n,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,
+    milkyWayEligible,milkyWayEnabled,milkyWayDensity,milkyWayPoints,milkyWayPath,milkyWayCount:milkyWayPoints.length,
+    guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
     visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};
 }
