@@ -66,14 +66,18 @@ def prepare(source):
     add('nearby-window','nearby','Constellation window · 23 systems',[pack(s) for s in study['window']['nearby']])
     for m in maps:
         if m['subject']=='wedding':m['milkyWayLayer']='full' if m['id']=='wedding-full' else 'fan' if m['id']=='wedding-bright-fan' else 'window'
-    data=dict(event=study['event'],maps=maps,groups=study['groups'],
+    event={**study['event'], 'default_time':'17:38',
+           'time_status':'User confirmed official marriage at 17:38 PDT on 27 April 2024.'}
+    data=dict(event=event,maps=maps,groups=study['groups'],
+        wedding=dict(local_time='17:38',utc='2024-04-28T00:38:00+00:00',reference_offset_minutes=-22),
         timeSky=json.loads((ROOT/'data/gate-time.json').read_text()),
         milkyWay=json.loads((ROOT/'data/milky-way.json').read_text()),
         dimensions=dict(width=900,height=1800,frame=40,origin=[80,900]),
         defaults=dict(mode='rays',subject='wedding',mapId='wedding-window',count=1000,zoom=1.45,rotation=0,spread=None,width=4,size=1,
                       guards=dict(rays=220,holes=0,rayholes=220),highlight='none',
                       supports=True,bridgeWidth=10,minWeb=3,supportSpacing=120,showSupports=False,
-                      milkyWay=True,milkyWayDensity=60,timeOffset=0),
+                      milkyWay=True,milkyWayDensity=60,timeOffset=-22,
+                      weddingTimeUtc='2024-04-28T00:38:00+00:00',timeReferenceUtc=frame['utc']),
         source=study['source'])
     (ROOT/'data/gate-playground.json').write_text(json.dumps(data,indent=2)+'\n')
     print('Prepared',len(maps),'map options:',[(m['id'],len(m['points'])) for m in maps])

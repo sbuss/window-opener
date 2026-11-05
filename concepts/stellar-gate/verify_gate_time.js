@@ -3,11 +3,14 @@ const fs=require('fs'),vm=require('vm'),assert=require('assert');
 const root=__dirname,data=JSON.parse(fs.readFileSync(root+'/data/gate-playground.json','utf8'));
 const api=vm.runInNewContext(fs.readFileSync(root+'/gate-playground-model.js','utf8')+'\n({computeGatePlayground,gateSkyProject})');
 const state={...data.defaults,mode:'holes',count:2000,spread:null,zoom:1.1};
-const base=api.computeGatePlayground(data,{...state,timeOffset:0});
-const later=api.computeGatePlayground(data,{...state,timeOffset:240});
+assert.equal(data.defaults.timeOffset,-22,'official wedding time is 22 minutes before the retained 6 p.m. coordinate reference');
+const base=api.computeGatePlayground(data,state);
+const later=api.computeGatePlayground(data,{...state,timeOffset:218});
+assert.equal(new Date(Date.parse(data.timeSky.utc)+base.timeOffset*60000).toISOString(),'2024-04-28T00:38:00.000Z');
+assert.notEqual(base.nodePath,api.computeGatePlayground(data,{...state,timeOffset:0}).nodePath,'official time must update the sky, not just the label');
 assert.notEqual(later.nodePath,base.nodePath,'four hours later must show a different sky');
 assert.notEqual(later.milkyWayPath,base.milkyWayPath,'Milky Way must move with the sky');
-assert.equal(api.computeGatePlayground(data,{...state,timeOffset:0}).nodePath,base.nodePath,'returning to wedding time restores the exact original');
+assert.equal(api.computeGatePlayground(data,{...state,timeOffset:-22}).nodePath,base.nodePath,'returning to wedding time restores the official sky');
 // Hand-derived equatorial observer: a zenith star moves west after three
 // sidereal hours, and a star 30 degrees below the eastern horizon rises.
 const equator={latitude_deg:0,lmst_hours:0};
@@ -32,7 +35,7 @@ for(const map of data.maps.filter(m=>m.subject==='wedding')){
     if(++checked===20)break;
   }
   assert.equal(checked,20);
-  for(const timeOffset of [-720,-240,240,720]){
+  for(const timeOffset of [-742,-262,218,698]){
     const moved=api.computeGatePlayground(data,{...state,mapId:map.id,timeOffset});
     assert(moved.points.length&&moved.points.every(p=>Number.isFinite(p.x)&&Number.isFinite(p.y)));
     assert.equal(moved.timeOffset,timeOffset);

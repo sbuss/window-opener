@@ -2400,3 +2400,31 @@ with 7 mm bridges and 60 mm rib spacing. No native CAD regeneration or
 remote push. All previously unresolved measurements, thickness, minimum
 apertures, kerf, mounting, stiffness and security review remain unresolved;
 the connected 2D study is not a physically proven gate.
+
+## Stellar gate concept P — confirmed marriage time — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. The user checked their notes and
+confirmed the official marriage at **5:38 p.m. PDT on 27 April 2024**
+in San Francisco (2024-04-28 00:38 UTC). This supersedes the approximate
+6 p.m. event time for the current playground. Default sky, clock zero,
+gold marker, return button, header, accessible labels and ±12-hour bounds
+now use 5:38 p.m. Export filenames report minutes relative to that moment.
+
+The existing catalog vectors and fixed projection basis retain their
+6 p.m. astrometry reference. Source `timeOffset=-22` computes the actual
+5:38 p.m. sky through the existing sidereal/horizon calculation. Explicit
+`weddingTimeUtc` and `timeReferenceUtc` distinguish the official event
+from that coordinate reference in exported states. Existing saved
+selections retain their absolute time; a saved 5:38 p.m. view now reads
+zero minutes from wedding time. Earlier 6 p.m. comparison geometries
+remain explicit reference studies rather than being silently reinterpreted.
+
+Validation checks the official UTC instant, changes to the actual sky,
+return button, gold marker angle, relative slider values, 15-minute
+steps, midnight rollover, both ends of the new interval, and release-only
+filtering. Root gate checks cover 35 supported cases and matching exports.
+The browser shows 5:38 PM PDT at zero wedding offset with the user's
+2,000 stars, 1.1× zoom, 180° spread, 1× holes, 65% background and supports
+off preserved. Sources, offline pages and matching review artifacts are
+saved together. No native CAD regeneration or remote push. All unresolved
+physical dimensions and fabricator validation from prior concepts remain.

@@ -90,7 +90,7 @@ report=dict(status='PASS: unified local appearance playground',offline=True,maps
     sheet_supports='Polygon bridges and curved ribs; one connected steel piece and one minimum-web core. Sub-tolerance numerical core specks removed; actual steel islands always counted. No physical strength or kerf validation.',
     brightness_apertures='Wedding-sky punched stars use catalog apparent visual magnitude, square-root-compressed flux area above a radius floor, and independent global size scaling. No event-specific brightness reconstruction.',
     milky_way='Fainter HYG stars near the Galactic plane, propagated to the wedding date and projected with foreground maps. Fixed 3 mm background holes, adjustable decorative density, clearance checks and shared release-only sheet processing.',
-    wedding_clock='24-hour local dial with ±12 hours from 6 p.m. PDT, minute resolution, geometric horizon filtering and fixed local projection reference. Original wedding-time selection restored exactly. Supports deferred until release; export states retain time offset.',
+    wedding_clock='24-hour local dial with ±12 hours from confirmed 5:38 p.m. PDT, minute resolution, geometric horizon filtering and fixed local projection reference. Gold marker and return button use official time. Source offsets retain the 6 p.m. reference with explicit epoch metadata. Supports deferred until release.',
     worker_sha256=hashlib.sha256(worker.encode()).hexdigest(),
     polygon_library_sha256=hashlib.sha256((ROOT/'vendor/clipper.js').read_bytes()).hexdigest(),
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})

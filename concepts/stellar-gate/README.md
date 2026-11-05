@@ -1,4 +1,9 @@
-# Solar neighborhood gate — concepts A through O
+# Solar neighborhood gate — concepts A through P
+
+The user confirmed the official marriage time as **5:38 p.m. PDT on
+27 April 2024 in San Francisco**. The current playground, clock anchor
+and return button use that time. Earlier named studies below retain their
+original approximately 6 p.m. reference and remain in the design history.
 
 ## Current playground
 
@@ -21,9 +26,10 @@ three steel patterns and is saved with the other controls. **Original spacing**
 restores the catalog projection. An optional rotation offset remains under
 Metal and star details; the fit button resets it to zero. Old saved rotations
 from the superseded one-edge alignment control are cleared on migration.
-The initial view is 1,000 wedding-window stars at 1.45× zoom. 449 centerlines
-reach the 40 mm frame and 551 end inside. At 1× none reach the frame; at 3×,
-881 do. The page reports the changing geometric count as the slider moves.
+The initial view is 1,000 wedding-window stars at 1.45× zoom and 5:38 p.m.
+432 centerlines reach the 40 mm frame and 568 end inside. At 1× none reach
+the frame; at 3×, 882 do. The page reports the changing geometric count as
+the slider moves. Named 6 p.m. comparisons retain their earlier counts.
 
 In the original chart geometry, a ray ends at its transformed star when that point is in the panel. When
 zoom moves its star outside, the same finite segment is clipped to the
@@ -51,9 +57,9 @@ outline and interrupt openings as necessary.
 
 ## Wedding clock
 
-Drag the **Wedding clock** dial forward or backward from 6 p.m. PDT on
-27 April 2024. One turn is 24 hours, covering 6 a.m. that day through
-6 a.m. on April 28. The gold marker is wedding time. A minute-resolution
+Drag the **Wedding clock** dial forward or backward from 5:38 p.m. PDT on
+27 April 2024. One turn is 24 hours, covering 5:38 a.m. that day through
+5:38 a.m. on April 28. The gold marker is wedding time. A minute-resolution
 slider, ±15-minute buttons and **Back to wedding time** provide precise
 and keyboard-accessible control. The date readout follows San Francisco
 time across midnight. The time offset persists with the design and is
@@ -73,8 +79,11 @@ and 20,683 faint Galactic-plane candidates, including stars below the
 original horizon. Mean equatorial directions include wedding-date proper
 motion and precession, held fixed over the 24-hour span. The model omits
 refraction, nutation, aberration, venue skyline and weather. Daylight does
-not hide chart stars. Returning to offset zero restores the exact earlier
-wedding-time selections and coordinates.
+not hide chart stars. Returning to zero on the visible slider restores
+the official 5:38 p.m. sky. For compatibility, source `timeOffset` remains
+minutes from the retained 6 p.m. astrometry reference: wedding time is −22.
+`weddingTimeUtc` and `timeReferenceUtc` identify both epochs in saved/exported
+states. Existing saved selections keep their absolute time when reloaded.
 
 The raw pattern changes live while dragging either time control. Support
 work waits for release, stale results are cancelled, and cut export waits

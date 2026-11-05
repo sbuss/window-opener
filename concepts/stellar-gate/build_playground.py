@@ -70,8 +70,8 @@ def scene(state,model):
             if child.tag==tag('path') and child.get('stroke')=='#5b6565':parent.remove(child)
     title=doc.find(tag('title'));title.set('id','pg-chart-title')
     title.text=f"{dict(rays='Retained rays',holes='Star cutouts',rayholes='Ray cutouts')[state['mode']]}, {model['n']} stars, zoom {model['zoom']:.2f}, spread {model['spread']:.1f}°, rotation {model['rotation']:.1f}°"
-    if model.get('timeOffset'):
-        title.text+='; '+str(model['timeOffset'])+' minutes from 27 April 2024, 6 p.m. PDT'
+    anchor=-22
+    title.text+='; '+str(model.get('timeOffset',0)-anchor)+' minutes from 27 April 2024, 5:38 p.m. PDT'
     doc.set('aria-labelledby','pg-chart-title sg-desc')
     doc.find(tag('desc')).text=('Interactive gate material study. Dark is retained steel and light areas are cut away. '+
         'Zoom scales star positions about the handle, while physical ray widths and marker sizes are independent. '+
@@ -89,7 +89,7 @@ def scene(state,model):
 def build_clock_reviews():
     data=json.loads((ROOT/'data/gate-playground.json').read_text())
     base=copy.deepcopy(data['defaults']);base.update(mode='holes',count=2000,zoom=1.1,spread=180,size=.7,bridgeWidth=7,supportSpacing=60)
-    before=copy.deepcopy(base);before.update(timeOffset=-240,supports=False)
+    before=copy.deepcopy(base);before.update(timeOffset=data['wedding']['reference_offset_minutes']-240,supports=False)
     after=copy.deepcopy(base);after.update(timeOffset=360)
     rows=[]
     for name,state,model in zip(['playground-clock-before','playground-clock-midnight'],[before,after],evaluate([before,after])):
@@ -110,6 +110,7 @@ def build_clock_reviews():
 def build():
     data=json.loads((ROOT/'data/gate-playground.json').read_text())
     default=copy.deepcopy(data['defaults'])
+    default['timeOffset']=0 # Preserve the original 6 p.m. comparison studies.
     # Preserve earlier named material studies as unsupported comparisons.
     default['supports']=False
     default['milkyWay']=False
@@ -118,10 +119,12 @@ def build():
     rayholes=copy.deepcopy(default);rayholes['mode']='rayholes'
     aligned=copy.deepcopy(default);aligned['rotation']=-evaluate([default])[0]['startAngle']
     spread=copy.deepcopy(default);spread['spread']=180
-    supported=copy.deepcopy(data['defaults']);supported['spread']=180
+    supported=copy.deepcopy(data['defaults']);supported.update(spread=180,timeOffset=0)
     supported_holes=copy.deepcopy(supported);supported_holes['mode']='rayholes';supported_holes.update(count=484,zoom=1.1,width=2,size=2.5)
     user_view=json.loads((ROOT/'data/gate-sheet-user-view.json').read_text())['state']
+    user_view={**user_view,'timeOffset':0}
     bright_holes=copy.deepcopy(data['defaults']);bright_holes['mode']='holes'
+    bright_holes['timeOffset']=0
     bright_holes['milkyWay']=False
     milky=copy.deepcopy(bright_holes);milky.update(milkyWay=True,count=2000,zoom=1.1,spread=180)
     milky_raw=copy.deepcopy(milky);milky_raw['supports']=False
@@ -136,7 +139,7 @@ def build():
     page=(ROOT/'gate-playground-template.html.in').read_text()
     initial=evaluate([data['defaults']])[0]
     page=page.replace('__MAP_OPTIONS__',options).replace('__SCENE__',scene(data['defaults'],initial))
-    page=page.replace('__INITIAL_RESULT__',f"{models[0]['frameHits']:,} of {models[0]['n']:,} rays reach the frame")
+    page=page.replace('__INITIAL_RESULT__',f"{initial['frameHits']:,} of {initial['n']:,} rays reach the frame")
     page=page.replace('__DATA__',json.dumps(data,separators=(',',':')).replace('<','\\u003c'))
     page=page.replace('__MODEL__',(ROOT/'gate-playground-model.js').read_text()).replace('__CONTROLLER__',(ROOT/'gate-playground.js').read_text())
     licenses='\n'.join((ROOT/'vendor'/n).read_text() for n in ('LICENSE-BOOST.txt','LICENSE-JSBN.txt'))

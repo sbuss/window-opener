@@ -15,7 +15,7 @@ function gateBrightnessHoleRadius(magnitude){
   // radius floor to that value. Overall hole scale is applied later.
   return Math.sqrt(1.5**2+8**2*10**(-.2*magnitude));
 }
-function gateTimeOffset(value){return Number.isFinite(value)?Math.max(-720,Math.min(720,Math.round(value))):0;}
+function gateTimeOffset(value,anchor=0){return Number.isFinite(value)?Math.max(anchor-720,Math.min(anchor+720,Math.round(value))):anchor;}
 function gateSkyProjector(sky,minutes,kind){
   const rad=Math.PI/180,delta=minutes/60*15*1.0027379*rad;
   const c=Math.cos(delta),s=Math.sin(delta),lst=sky.lmst_hours*15*rad,phi=sky.latitude_deg*rad;
@@ -77,7 +77,7 @@ function gateTimeRows(data,map,minutes){
 function computeGatePlayground(data,state){
   const map=data.maps.find(m=>m.id===state.mapId)||data.maps[0];
   const timeEligible=map.subject==='wedding'&&Boolean(data.timeSky)&&Boolean(map.milkyWayLayer);
-  const timeOffset=timeEligible?gateTimeOffset(state.timeOffset):0;
+  const timeOffset=timeEligible?gateTimeOffset(state.timeOffset,data.wedding?data.wedding.reference_offset_minutes:0):0;
   const timePoints=timeOffset!==0?gateTimeRows(data,map,timeOffset):map.points;
   const requestedCount=Math.max(1,Math.min(map.points.length,Math.round(Number(state.count)||map.defaultCount)));
   const n=Math.min(timePoints.length,requestedCount);

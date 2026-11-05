@@ -11,7 +11,7 @@ photometry.maps=[{id:'photometry',subject:'wedding',defaultCount:6,points:[
   ['five','five',400,800,2.4,5],['six','six',400,1000,2.4,6],
   ['seven','seven',400,1200,2.4,7],['missing','missing',400,1400,4,null]
 ]}];
-const photometryState={...data.defaults,mapId:'photometry',mode:'holes',count:6,zoom:1,size:1};
+const photometryState={...data.defaults,mapId:'photometry',mode:'holes',count:6,zoom:1,size:1,timeOffset:0};
 const measured=model.computeGatePlayground(photometry,photometryState);
 assert.equal(measured.points[0].r,measured.points[1].r,'same sky brightness must produce equal hole sizes');
 assert(measured.points[2].r>measured.points[3].r&&measured.points[3].r>measured.points[4].r,'faint-star hole sizes must keep decreasing with magnitude');
@@ -71,7 +71,7 @@ for(const [end,expected] of [[[1000,900],[900,900]],[[-100,900],[0,900]],[[80,20
 const a=model.computeGatePlayground(data,data.defaults);
 // Rotation must preserve the map and distances, while aligning the first
 // selected direction exactly to the upward vertical when requested.
-const view={...data.defaults,count:484,zoom:1,rotation:0};
+const view={...data.defaults,count:484,zoom:1,rotation:0,timeOffset:0};
 const original=model.computeGatePlayground(data,view);
 const spread=model.computeGatePlayground(data,{...view,spread:180});
 const up=spread.points.reduce((a,b)=>Math.atan2(a.x-80,900-a.y)<Math.atan2(b.x-80,900-b.y)?a:b);
@@ -107,7 +107,9 @@ assert(Math.abs(fan.points[1].x-180)<1e-7&&Math.abs(fan.points[1].y-900)<1e-7);
 assert(Math.abs(fan.points[2].x-80)<1e-7&&Math.abs(fan.points[2].y-1041.42135623731)<1e-7);
 for(const map of data.maps)for(const count of [2,map.points.length])for(const mode of ['rays','holes','rayholes']){
   const m=model.computeGatePlayground(data,{...data.defaults,mapId:map.id,count,mode,spread:180,zoom:3});
-  const angles=m.points.map(p=>Math.atan2(p.x-80,900-p.y)*180/Math.PI);
+  // A downward vertical may be reported as -180 when its x coordinate
+  // differs from the origin by negative floating-point roundoff.
+  const angles=m.points.map(p=>{const a=Math.atan2(p.x-80,900-p.y)*180/Math.PI;return Math.abs(a+180)<1e-6?180:a;});
   assert(Math.abs(Math.min(...angles))<1e-6&&Math.abs(Math.max(...angles)-180)<1e-6);
   for(const p of m.points){
     assert(p.tip[0]>=-1e-7&&p.tip[0]<=900+1e-7&&p.tip[1]>=-1e-7&&p.tip[1]<=1800+1e-7);
@@ -117,9 +119,9 @@ for(const map of data.maps)for(const count of [2,map.points.length])for(const mo
 }
 const single=model.computeGatePlayground(data,{...data.defaults,count:1,spread:180});
 assert(!single.fitted&&single.points.every(p=>Number.isFinite(p.x)&&Number.isFinite(p.y)));
-assert.equal(a.frameHits,449);assert.equal(a.n,1000);
+assert.equal(a.frameHits,432);assert.equal(a.n,1000);
 assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:1}).frameHits,0);
-assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:3}).frameHits,881);
+assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:3}).frameHits,882);
 const sized=model.computeGatePlayground(data,{...data.defaults,size:2,width:12});
 assert.equal(sized.rayPath,a.rayPath);assert.equal(sized.width,12);
 assert.equal(sized.points[0].r,a.points[0].r*2);
@@ -151,7 +153,7 @@ const sandbox={console,JSON,Math,Number,String,Array,Set,Promise,Blob,URL,setTim
   localStorage:{getItem(){return null;},setItem(k,v){stored=v;}},
   window:{addEventListener(){},openai:{setWidgetState(v){saved=v;return Promise.resolve();}}}};
 vm.runInNewContext(script,sandbox);
-assert.equal(el('pg-count').value,'1000');assert(el('pg-result').textContent.startsWith('449 '));
+assert.equal(el('pg-count').value,'1000');assert(el('pg-result').textContent.startsWith('432 '));
 el('pg-subject').value='nearby';el('pg-subject').events.change();
 assert.equal(el('pg-count').value,'61');assert.equal(el('pg-count').max,'61');
 el('pg-subject').value='wedding';el('pg-subject').events.change();
@@ -166,7 +168,7 @@ assert.equal(el('pg-brightness-note').hidden,true);
 assert.equal(el('pg-retained-bg').attrs.fill,'white');assert.equal(el('pg-cut-rays-use').style.display,'');
 assert.equal(el('pg-hole-material').style.display,'');assert.equal(el('pg-ray-material').style.display,'none');
 assert.equal(el('pg-width-field').hidden,false);assert.equal(el('pg-guard').value,'220');
-assert(el('pg-result').textContent.startsWith('449 of 1,000 ray cutouts'));
+assert(el('pg-result').textContent.startsWith('432 of 1,000 ray cutouts'));
 el('pg-width').value='8';el('pg-width').events.input();
 assert.equal(el('pg-cut-rays-use').attrs['stroke-width'],'8');
 el('pg-guard').value='150';el('pg-guard').events.input();el('pg-guard').events.change();
@@ -176,7 +178,7 @@ assert.equal(el('pg-guard').value,'220');assert.equal(el('pg-retained-bg').attrs
 assert.equal(el('pg-cut-rays-use').style.display,'none');
 el('pg-width').value='4';el('pg-width').events.input();
 el('pg-zoom').value='3';el('pg-zoom').events.input();
-assert(el('pg-result').textContent.startsWith('881 '));assert.equal(el('pg-rays-use').attrs['stroke-width'],'4');
+assert(el('pg-result').textContent.startsWith('882 '));assert.equal(el('pg-rays-use').attrs['stroke-width'],'4');
 el('pg-zoom').events.change();assert(stored&&saved.modelContent.zoom===3);
 el('pg-reset').events.click();assert.equal(el('pg-count').value,'1000');
 assert.equal(el('pg-zoom').value,'1.45');
@@ -192,7 +194,7 @@ el('pg-spread').value='170';el('pg-spread').events.input();el('pg-spread').event
 assert.equal(saved.modelContent.spread,170);assert.equal(saved.modelContent.rotation,0);
 el('pg-original-spread').events.click();assert.equal(JSON.parse(stored).spread,null);
 el('pg-reset').events.click();assert.equal(el('pg-rotation').value,'0');
-fs.writeFileSync(path.join(root,'data/gate-playground-checks.json'),JSON.stringify({status:'PASS',geometryCases:geometry,defaultFrameHits:449,unzoomedFrameHits:0,zoom3FrameHits:881,
+fs.writeFileSync(path.join(root,'data/gate-playground-checks.json'),JSON.stringify({status:'PASS',geometryCases:geometry,defaultFrameHits:432,unzoomedFrameHits:0,zoom3FrameHits:882,
   clipping:'All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.',
   rotation:'First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.',
   spread:'Both ends vertical across eight maps, three styles, two/full counts; known symmetric fixture, radial distances, single-point handling, count changes, persistence, original spacing and reset pass.',

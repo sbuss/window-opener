@@ -1,5 +1,6 @@
 const data=JSON.parse(document.getElementById('pg-data').textContent);
 const byId=id=>document.getElementById(id);
+const weddingAnchor=data.wedding.reference_offset_minutes;
 const ui={};
 for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports','milkyWay','milkyWayDensity','timeOffset'])ui[name]=byId('pg-'+name);
 let state=JSON.parse(JSON.stringify(data.defaults));
@@ -24,7 +25,7 @@ function normalize(value){
   if(value.spread===null)state.spread=null;
   else if(Number.isFinite(value.spread))state.spread=Math.max(90,Math.min(210,value.spread));
   for(const key of ['supports','showSupports','milkyWay'])if(typeof value[key]==='boolean')state[key]=value[key];
-  if(Number.isFinite(value.timeOffset))state.timeOffset=gateTimeOffset(value.timeOffset);
+  if(Number.isFinite(value.timeOffset))state.timeOffset=gateTimeOffset(value.timeOffset,weddingAnchor);
   if(value.guards)for(const mode of ['rays','holes','rayholes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
   if(['none','Rigel','Orion','Big Dipper'].includes(value.highlight))state.highlight=value.highlight;
 }
@@ -107,16 +108,18 @@ function render(){
   const model=computeGatePlayground(data,state);
   state.count=model.requestedCount;
   byId('pg-clock-field').hidden=!model.timeEligible;
-  ui.timeOffset.value=String(state.timeOffset);
+  const weddingOffset=state.timeOffset-weddingAnchor;
+  ui.timeOffset.value=String(weddingOffset);
   const clockDate=new Date(Date.parse(data.timeSky.utc)+state.timeOffset*60000);
   const clockTime=new Intl.DateTimeFormat('en-US',{timeZone:data.event.time_zone,hour:'numeric',minute:'2-digit',timeZoneName:'short'}).format(clockDate);
   byId('pg-clock-time').textContent=clockTime;
   byId('pg-clock-date').textContent=new Intl.DateTimeFormat('en-US',{timeZone:data.event.time_zone,weekday:'short',month:'short',day:'numeric',year:'numeric'}).format(clockDate)+' · San Francisco';
-  const minutes=Math.abs(state.timeOffset),hours=Math.floor(minutes/60),remainder=minutes%60;
-  byId('pg-clock-offset').textContent=minutes?(hours?hours+'h ':'')+(remainder?remainder+'m ':'')+(state.timeOffset<0?'before':'after')+' wedding time':'Wedding time · 6 p.m.';
+  const minutes=Math.abs(weddingOffset),hours=Math.floor(minutes/60),remainder=minutes%60;
+  byId('pg-clock-offset').textContent=minutes?(hours?hours+'h ':'')+(remainder?remainder+'m ':'')+(weddingOffset<0?'before':'after')+' wedding time':'Wedding time · 5:38 p.m.';
   ui.timeOffset.setAttribute('aria-valuetext',clockTime+', '+byId('pg-clock-offset').textContent);
   setAttribute('pg-clock-hand','transform','rotate('+((1080+state.timeOffset)/4)+' 90 90)');
-  byId('pg-clock-back').disabled=state.timeOffset<=-720;byId('pg-clock-forward').disabled=state.timeOffset>=720;
+  setAttribute('pg-clock-wedding-marker','transform','rotate('+(weddingAnchor/4)+' 90 90)');
+  byId('pg-clock-back').disabled=weddingOffset<=-720;byId('pg-clock-forward').disabled=weddingOffset>=720;
   state.minWeb=Math.min(state.minWeb,state.bridgeWidth-3);
   ui.minWeb.max=String(Math.min(8,state.bridgeWidth-3));
   ui.count.max=String(model.map.points.length);
@@ -193,7 +196,7 @@ for(const key of ranges){
   ui[key].addEventListener('pointerdown',()=>{rangeDragging=true;rangePreview=true;render();});
   ui[key].addEventListener('input',()=>{
     if(key==='guard')state.guards[state.mode]=Number(ui.guard.value);
-    else{state[key]=key==='timeOffset'?gateTimeOffset(Number(ui[key].value)):Number(ui[key].value);if(key==='spread')state.rotation=0;}
+    else{state[key]=key==='timeOffset'?gateTimeOffset(Number(ui[key].value)+weddingAnchor,weddingAnchor):Number(ui[key].value);if(key==='spread')state.rotation=0;}
     rangePreview=true;render();
   });
   // Native range change commits keyboard/accessibility edits. During a
@@ -210,21 +213,21 @@ dial.addEventListener('pointerdown',event=>{
   dialLastAngle=dialAngle(event);
   const offset=dialLastAngle/(Math.PI*2)*1440-1080;
   dialMinutes=offset+1440*Math.round((state.timeOffset-offset)/1440);
-  state.timeOffset=gateTimeOffset(dialMinutes);rangeDragging=true;rangePreview=true;render();
+  state.timeOffset=gateTimeOffset(dialMinutes,weddingAnchor);rangeDragging=true;rangePreview=true;render();
 });
 dial.addEventListener('pointermove',event=>{
   if(event.pointerId!==dialPointer)return;
   const angle=dialAngle(event);let delta=angle-dialLastAngle;
   if(delta>Math.PI)delta-=2*Math.PI;if(delta<-Math.PI)delta+=2*Math.PI;
-  dialLastAngle=angle;dialMinutes=Math.max(-720,Math.min(720,dialMinutes+delta/(2*Math.PI)*1440));
-  const next=gateTimeOffset(dialMinutes);if(next===state.timeOffset)return;
+  dialLastAngle=angle;dialMinutes=Math.max(weddingAnchor-720,Math.min(weddingAnchor+720,dialMinutes+delta/(2*Math.PI)*1440));
+  const next=gateTimeOffset(dialMinutes,weddingAnchor);if(next===state.timeOffset)return;
   state.timeOffset=next;rangePreview=true;render();
 });
 for(const name of ['pointerup','pointercancel','lostpointercapture'])dial.addEventListener(name,event=>{
   if(event.pointerId!==dialPointer)return;dialPointer=null;finishRange();
 });
 for(const [id,step] of [['back',-15],['forward',15],['return',null]])byId('pg-clock-'+id).addEventListener('click',()=>{
-  rangeDragging=false;rangePreview=false;state.timeOffset=step===null?0:gateTimeOffset(state.timeOffset+step);render();save();
+  rangeDragging=false;rangePreview=false;state.timeOffset=step===null?weddingAnchor:gateTimeOffset(state.timeOffset+step,weddingAnchor);render();save();
 });
 for(const key of ['supports','showSupports','milkyWay'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
 byId('pg-fit-spread').addEventListener('click',()=>{
@@ -237,7 +240,7 @@ byId('pg-export').addEventListener('click',()=>{
   const svg=byId('pg-scene').querySelector('svg').cloneNode(true);svg.querySelector('[data-review]').remove();
   const blob=new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml'});
   const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;
-  a.download='gate-'+state.mode+'-'+state.count+'-zoom-'+state.zoom.toFixed(2)+'-spread-'+(state.spread===null?'original':state.spread.toFixed(1))+'-rotation-'+state.rotation.toFixed(2)+'-time-'+state.timeOffset+'min.svg';a.click();
+  a.download='gate-'+state.mode+'-'+state.count+'-zoom-'+state.zoom.toFixed(2)+'-spread-'+(state.spread===null?'original':state.spread.toFixed(1))+'-rotation-'+state.rotation.toFixed(2)+'-wedding-offset-'+(state.timeOffset-weddingAnchor)+'min.svg';a.click();
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 byId('pg-export-cut').addEventListener('click',()=>{
@@ -249,7 +252,7 @@ byId('pg-export-cut').addEventListener('click',()=>{
   const desc=document.createElementNS(ns,'desc');desc.textContent='3 mm steel assumed. 2D connectivity checked; no kerf compensation, hardware holes or strength validation. '+JSON.stringify(state);svg.appendChild(desc);
   const outline=document.createElementNS(ns,'path');outline.setAttribute('d',lastSheet.materialPath);outline.setAttribute('fill','none');outline.setAttribute('stroke','black');outline.setAttribute('stroke-width','0.2');svg.appendChild(outline);
   const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml'}));
-  const a=document.createElement('a');a.href=url;a.download='gate-cut-outline-'+state.mode+'-'+state.count+'-time-'+state.timeOffset+'min.svg';a.click();
+  const a=document.createElement('a');a.href=url;a.download='gate-cut-outline-'+state.mode+'-'+state.count+'-wedding-offset-'+(state.timeOffset-weddingAnchor)+'min.svg';a.click();
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 window.addEventListener('openai:set_globals',event=>{

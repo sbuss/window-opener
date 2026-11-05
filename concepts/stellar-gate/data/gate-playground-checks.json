@@ -17,19 +17,19 @@
       "map": "wedding-window",
       "zoom": 1.45,
       "count": 2000,
-      "frameHits": 879
+      "frameHits": 859
     },
     {
       "map": "wedding-window",
       "zoom": 2,
       "count": 2000,
-      "frameHits": 1402
+      "frameHits": 1411
     },
     {
       "map": "wedding-window",
       "zoom": 3,
       "count": 2000,
-      "frameHits": 1734
+      "frameHits": 1738
     },
     {
       "map": "wedding-full",
@@ -47,49 +47,49 @@
       "map": "wedding-full",
       "zoom": 1.45,
       "count": 2000,
-      "frameHits": 344
+      "frameHits": 322
     },
     {
       "map": "wedding-full",
       "zoom": 2,
       "count": 2000,
-      "frameHits": 1116
+      "frameHits": 1085
     },
     {
       "map": "wedding-full",
       "zoom": 3,
       "count": 2000,
-      "frameHits": 1688
+      "frameHits": 1679
     },
     {
       "map": "wedding-bright-window",
       "zoom": 0.5,
       "count": 100,
-      "frameHits": 0
+      "frameHits": 22
     },
     {
       "map": "wedding-bright-window",
       "zoom": 1,
       "count": 100,
-      "frameHits": 0
+      "frameHits": 52
     },
     {
       "map": "wedding-bright-window",
       "zoom": 1.45,
       "count": 100,
-      "frameHits": 45
+      "frameHits": 72
     },
     {
       "map": "wedding-bright-window",
       "zoom": 2,
       "count": 100,
-      "frameHits": 82
+      "frameHits": 90
     },
     {
       "map": "wedding-bright-window",
       "zoom": 3,
       "count": 100,
-      "frameHits": 89
+      "frameHits": 93
     },
     {
       "map": "wedding-bright-fan",
@@ -107,19 +107,19 @@
       "map": "wedding-bright-fan",
       "zoom": 1.45,
       "count": 101,
-      "frameHits": 16
+      "frameHits": 14
     },
     {
       "map": "wedding-bright-fan",
       "zoom": 2,
       "count": 101,
-      "frameHits": 35
+      "frameHits": 33
     },
     {
       "map": "wedding-bright-fan",
       "zoom": 3,
       "count": 101,
-      "frameHits": 66
+      "frameHits": 65
     },
     {
       "map": "nearby-dense",
@@ -242,9 +242,9 @@
       "frameHits": 23
     }
   ],
-  "defaultFrameHits": 449,
+  "defaultFrameHits": 432,
   "unzoomedFrameHits": 0,
-  "zoom3FrameHits": 881,
+  "zoom3FrameHits": 882,
   "clipping": "All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.",
   "rotation": "First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.",
   "spread": "Both ends vertical across eight maps, three styles, two/full counts; known symmetric fixture, radial distances, single-point handling, count changes, persistence, original spacing and reset pass.",

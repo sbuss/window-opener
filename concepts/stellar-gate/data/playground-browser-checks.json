@@ -272,5 +272,23 @@
       "size": 0.7,
       "supportSpacing": 60
     }
+  },
+  "officialWeddingTime": {
+    "date": "2026-11-05",
+    "local": "2024-04-27 17:38 PDT",
+    "utc": "2024-04-28T00:38:00+00:00",
+    "visibleOffsetMinutes": 0,
+    "sourceReferenceOffsetMinutes": -22,
+    "headerObserved": true,
+    "returnLabelObserved": true,
+    "settingsPreserved": {
+      "count": 2000,
+      "zoom": 1.1,
+      "spread": 180,
+      "size": 1,
+      "milkyWayDensity": 65,
+      "supports": false
+    },
+    "screenshot": "playground-browser-official-time.jpg"
   }
 }

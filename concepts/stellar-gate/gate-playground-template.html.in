@@ -41,7 +41,7 @@
 </head>
 <body>
   <header>
-    <div><h1>Star gate playground</h1><p>San Francisco · 27 April 2024 · around 6 p.m. PDT</p></div>
+    <div><h1>Star gate playground</h1><p>San Francisco · 27 April 2024 · married at 5:38 p.m. PDT</p></div>
     <div class="actions"><button id="pg-reset" type="button">Reset</button><button id="pg-export" type="button">Save preview SVG</button><button id="pg-export-cut" class="primary" type="button">Save cut-outline SVG</button></div>
   </header>
   <main>
@@ -56,17 +56,17 @@
             <circle cx="90" cy="90" r="73" fill="#f4f7f9" stroke="#bdc9d1"/>
             <g stroke="#aebec9" stroke-width="2"><path d="M90 20v7M90 153v7M20 90h7M153 90h7"/></g>
             <g fill="#61727d" font-size="11" text-anchor="middle" font-family="inherit"><text x="90" y="45">midnight</text><text x="137" y="94">6 am</text><text x="90" y="140">noon</text><text x="43" y="94">6 pm</text></g>
-            <circle cx="17" cy="90" r="5" fill="#c9984d"><title>Wedding time: 6 p.m.</title></circle>
-            <g id="pg-clock-hand" transform="rotate(270 90 90)"><path d="M90 90V34" stroke="#35607c" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="27" r="6" fill="#35607c"/></g>
+            <g id="pg-clock-wedding-marker" transform="rotate(-5.5 90 90)"><circle cx="17" cy="90" r="5" fill="#c9984d"><title>Wedding time: 5:38 p.m.</title></circle></g>
+            <g id="pg-clock-hand" transform="rotate(264.5 90 90)"><path d="M90 90V34" stroke="#35607c" stroke-width="4" stroke-linecap="round"/><circle cx="90" cy="27" r="6" fill="#35607c"/></g>
             <circle cx="90" cy="90" r="5" fill="#35607c"/>
           </svg></div>
-          <output id="pg-clock-time" class="clock-readout" for="pg-timeOffset">6:00 PM PDT</output>
+          <output id="pg-clock-time" class="clock-readout" for="pg-timeOffset">5:38 PM PDT</output>
           <div id="pg-clock-date" class="clock-date">Sat, Apr 27, 2024 · San Francisco</div>
           <label for="pg-timeOffset" class="help clock-offset" id="pg-clock-offset">Wedding time</label>
           <input id="pg-timeOffset" type="range" min="-720" max="720" step="1" value="0" aria-label="Minutes from wedding time" aria-describedby="pg-clock-date pg-clock-help">
           <div class="clock-actions"><button id="pg-clock-back" type="button">−15 min</button><button id="pg-clock-forward" type="button">+15 min</button></div>
           <button id="pg-clock-return" class="clock-return" type="button">Back to wedding time</button>
-          <p class="help" id="pg-clock-help">Drag the 24-hour dial or scrub below. 12 hours before or after 6 p.m.; stars rise and set. Gold marks your wedding time.</p>
+          <p class="help" id="pg-clock-help">Drag the 24-hour dial or scrub below. 12 hours before or after 5:38 p.m.; stars rise and set. Gold marks your wedding time.</p>
         </div>
         <div class="field wide"><div class="range-title"><label for="pg-count">Star count</label><output id="pg-count-value" for="pg-count">1,000 / 2,000</output></div><input id="pg-count" type="range" min="1" max="2000" step="1" value="1000"></div>
         <div class="field wide"><div class="range-title"><label for="pg-zoom">Pattern zoom</label><output id="pg-zoom-value" for="pg-zoom">1.45×</output></div><input id="pg-zoom" type="range" min="0.5" max="3" step="0.05" value="1.45"><p class="help" id="pg-zoom-help">Scales positions from the handle. Rays clip at the frame.</p></div>

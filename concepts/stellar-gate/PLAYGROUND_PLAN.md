@@ -51,8 +51,10 @@ than prominent foreground stars, with aperture clearances. Density is a
 decorative emphasis, not photographic brightness. Include these apertures
 in the same release-only sheet pass and exports.
 
-Add a 24-hour Wedding clock with ±12 hours around 6 p.m. PDT. Show local
+Add a 24-hour Wedding clock with ±12 hours around the confirmed 5:38 p.m. PDT. Show local
 date/time, a gold wedding-time marker, precise range and ±15-minute buttons.
 Advance the local sky by sidereal time, filter rising/setting stars and
-move the background in the same projection. Preserve the exact zero-offset
-chart. Both dial and range use live preview and release-only supports.
+move the background in the same projection. The visible zero and gold marker
+use the official marriage time; retain the 6 p.m. astrometry reference in
+source metadata for existing studies. Both dial and range use live preview
+and release-only supports.
