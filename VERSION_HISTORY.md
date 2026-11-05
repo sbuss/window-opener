@@ -2160,3 +2160,29 @@ Unresolved: actual gate/hardware measurements, steel thickness, minimum
 remaining webs, isolated pieces created by intersecting cuts, stiffness,
 kerf, joints and reach-through protection. This remains a visual concept,
 not a validated laser toolpath or physically proven gate. No remote push.
+
+## Stellar gate concept I — fan rotation and vertical start — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. Adds a fan-rotation slider (0.1°
+increments) and “Start vertically” action to the unified playground.
+The action uses the first angular direction among the selected stars and
+rotates the entire map about the handle. Relative star positions, radial
+distances and physical ray/hole widths are preserved. All three steel
+patterns, finite-star/frame clipping, highlights, persistence, reset and
+SVG preview export use the rotated geometry. Existing saved settings
+without an angle retain 0°. Native CAD was not regenerated.
+
+The user's 484-star wedding-window selection starts 3.76618° clockwise
+from up. A −3.76618° rotation aligns its first ray vertically. Browser
+review confirms alignment and persistence after refresh while retaining
+the selected count, 1.10× zoom, 2 mm slots and 2.50× star-hole size.
+An aligned SVG/PNG review for the default 1,000-star selection and a
+browser screenshot are saved with sources and matching generated pages.
+
+Validation: a new regression first failed on missing rotation, then passed.
+Checks cover rigid star/handle and star/star distances, a known 90° turn,
+vertical alignment for all eight maps at single/full counts, finite clipping
+after rotation, slider state, alignment persistence and reset. The root
+targeted export checks pass. Physical dimensions, minimum webs, islands,
+thickness, joints, stiffness and reach-through protection remain unverified.
+No supplier upload, remote repository or Git push.

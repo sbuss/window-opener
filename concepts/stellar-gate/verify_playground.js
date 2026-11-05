@@ -33,6 +33,31 @@ for(const [end,expected] of [[[1000,900],[900,900]],[[-100,900],[0,900]],[[80,20
   assert.deepEqual(Array.from(model.clipGateRay(80,900,...end,900,1800)),expected);
 }
 const a=model.computeGatePlayground(data,data.defaults);
+// Rotation must preserve the map and distances, while aligning the first
+// selected direction exactly to the upward vertical when requested.
+const view={...data.defaults,count:484,zoom:1,rotation:0};
+const original=model.computeGatePlayground(data,view);
+const aligned=model.computeGatePlayground(data,{...view,rotation:-3.7661808640326346});
+const first=aligned.points.reduce((a,b)=>Math.atan2(a.x-80,900-a.y)<Math.atan2(b.x-80,900-b.y)?a:b);
+assert(Math.abs(first.x-80)<1e-7&&first.y<900,'first selected ray should point vertically up');
+assert(Math.abs(original.startAngle-3.7661808640326346)<1e-8);
+for(let i=0;i<original.n;i++){
+  assert(Math.abs(Math.hypot(original.points[i].x-80,original.points[i].y-900)-Math.hypot(aligned.points[i].x-80,aligned.points[i].y-900))<1e-7);
+  assert(Math.abs(Math.hypot(original.points[i].x-original.points[0].x,original.points[i].y-original.points[0].y)-Math.hypot(aligned.points[i].x-aligned.points[0].x,aligned.points[i].y-aligned.points[0].y))<1e-7);
+}
+const spinData=clone(data);spinData.maps=[{id:'spin',points:[['up','up',80,800,3,null]],defaultCount:1}];
+const spun=model.computeGatePlayground(spinData,{...data.defaults,mapId:'spin',count:1,zoom:1,rotation:90});
+assert(Math.abs(spun.points[0].x-180)<1e-7&&Math.abs(spun.points[0].y-900)<1e-7);
+for(const map of data.maps)for(const count of [1,map.points.length]){
+  const s={...data.defaults,mapId:map.id,count,zoom:3};
+  const unrotated=model.computeGatePlayground(data,s);
+  const m=model.computeGatePlayground(data,{...s,rotation:-unrotated.startAngle});
+  assert(Math.min(...m.points.map(p=>Math.abs(p.x-80)))<1e-6);
+  for(const p of m.points){
+    assert(Math.abs((p.tip[0]-80)*(p.y-900)-(p.tip[1]-900)*(p.x-80))<1e-6);
+    assert(Math.hypot(p.tip[0]-80,p.tip[1]-900)<=Math.hypot(p.x-80,p.y-900)+1e-7);
+  }
+}
 assert.equal(a.frameHits,449);assert.equal(a.n,1000);
 assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:1}).frameHits,0);
 assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:3}).frameHits,881);
@@ -94,7 +119,15 @@ assert(el('pg-result').textContent.startsWith('881 '));assert.equal(el('pg-rays-
 el('pg-zoom').events.change();assert(stored&&saved.modelContent.zoom===3);
 el('pg-reset').events.click();assert.equal(el('pg-count').value,'1000');
 assert.equal(el('pg-zoom').value,'1.45');
+el('pg-count').value='484';el('pg-count').events.input();
+el('pg-align-vertical').events.click();
+assert(el('pg-rotation-help').textContent.includes('points vertically up'));
+assert(Math.abs(JSON.parse(stored).rotation+3.7661808640326346)<1e-8);
+el('pg-rotation').value='10';el('pg-rotation').events.input();el('pg-rotation').events.change();
+assert.equal(saved.modelContent.rotation,10);assert(el('pg-rotation-help').textContent.includes('13.8° right'));
+el('pg-reset').events.click();assert.equal(el('pg-rotation').value,'0');
 fs.writeFileSync(path.join(root,'data/gate-playground-checks.json'),JSON.stringify({status:'PASS',geometryCases:geometry,defaultFrameHits:449,unzoomedFrameHits:0,zoom3FrameHits:881,
   clipping:'All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.',
+  rotation:'First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.',
   controls:'Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass.'},null,2)+'\n');
 console.log('PASS: 8 maps × 5 zooms × 3 styles; exact star/frame clipping, fixed material sizes and unified controls.');

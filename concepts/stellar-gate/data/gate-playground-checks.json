@@ -246,5 +246,6 @@
   "unzoomedFrameHits": 0,
   "zoom3FrameHits": 881,
   "clipping": "All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.",
+  "rotation": "First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.",
   "controls": "Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass."
 }

@@ -58,10 +58,11 @@ def scene(state,model):
         for child in list(parent):
             if child.tag==tag('path') and child.get('stroke')=='#5b6565':parent.remove(child)
     title=doc.find(tag('title'));title.set('id','pg-chart-title')
-    title.text=f"{dict(rays='Retained rays',holes='Star cutouts',rayholes='Ray cutouts')[state['mode']]}, {model['n']} stars, zoom {model['zoom']:.2f}"
+    title.text=f"{dict(rays='Retained rays',holes='Star cutouts',rayholes='Ray cutouts')[state['mode']]}, {model['n']} stars, zoom {model['zoom']:.2f}, rotation {model['rotation']:.1f}°"
     doc.set('aria-labelledby','pg-chart-title sg-desc')
     doc.find(tag('desc')).text=('Interactive gate material study. Dark is retained steel and light areas are cut away. '+
         'Zoom scales star positions about the handle, while physical ray widths and marker sizes are independent. '+
+        'Fan rotation turns the whole pattern around the handle without changing its shape. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
     return ET.tostring(doc,encoding='unicode')
@@ -73,9 +74,10 @@ def build():
     holes=copy.deepcopy(default);holes['mode']='holes'
     unzoomed=copy.deepcopy(default);unzoomed['zoom']=1
     rayholes=copy.deepcopy(default);rayholes['mode']='rayholes'
-    states=[default,holes,unzoomed,rayholes]
+    aligned=copy.deepcopy(default);aligned['rotation']=-evaluate([default])[0]['startAngle']
+    states=[default,holes,unzoomed,rayholes,aligned]
     models=evaluate(states)
-    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts']
+    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical']
     for name,s,m in zip(names,states,models):
         svg=scene(s,m)
         (ROOT/(name+'.svg')).write_text(svg+'\n')
@@ -92,7 +94,7 @@ def build():
     report=dict(default=default,examples=[dict(file=name,state=s,stars=m['n'],frame_intersections=m['frameHits'],internal_endpoints=m['free'],visible_star_centers=m['visible']) for name,s,m in zip(names,states,models)])
     (ROOT/'data/gate-playground-review.json').write_text(json.dumps(report,indent=2)+'\n')
     print(json.dumps([(name,m['frameHits'],m['free']) for name,m in zip(names,models)]))
-    print('Built standalone playground, current-URL alias and four material review exports.')
+    print('Built standalone playground, current-URL alias and five material review exports.')
 
 
 if __name__=='__main__':build()

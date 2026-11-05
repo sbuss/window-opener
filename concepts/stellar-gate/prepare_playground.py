@@ -66,7 +66,7 @@ def prepare(source):
     add('nearby-window','nearby','Constellation window · 23 systems',[pack(s) for s in study['window']['nearby']])
     data=dict(event=study['event'],maps=maps,groups=study['groups'],
         dimensions=dict(width=900,height=1800,frame=40,origin=[80,900]),
-        defaults=dict(mode='rays',subject='wedding',mapId='wedding-window',count=1000,zoom=1.45,width=4,size=1,
+        defaults=dict(mode='rays',subject='wedding',mapId='wedding-window',count=1000,zoom=1.45,rotation=0,width=4,size=1,
                       guards=dict(rays=220,holes=0,rayholes=220),highlight='none'),
         source=study['source'])
     (ROOT/'data/gate-playground.json').write_text(json.dumps(data,indent=2)+'\n')

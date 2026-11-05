@@ -35590,6 +35590,7 @@
     "mapId": "wedding-window",
     "count": 1000,
     "zoom": 1.45,
+    "rotation": 0,
     "width": 4,
     "size": 1,
     "guards": {

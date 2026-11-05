@@ -47,6 +47,7 @@
         <div class="field wide"><label for="pg-map">Map / projection</label><select id="pg-map">__MAP_OPTIONS__</select></div>
         <div class="field wide"><div class="range-title"><label for="pg-count">Star count</label><output id="pg-count-value" for="pg-count">1,000 / 2,000</output></div><input id="pg-count" type="range" min="1" max="2000" step="1" value="1000"></div>
         <div class="field wide"><div class="range-title"><label for="pg-zoom">Pattern zoom</label><output id="pg-zoom-value" for="pg-zoom">1.45×</output></div><input id="pg-zoom" type="range" min="0.5" max="3" step="0.05" value="1.45"><p class="help" id="pg-zoom-help">Scales positions from the handle. Rays clip at the frame.</p></div>
+        <div class="field wide"><div class="range-title"><label for="pg-rotation">Fan rotation</label><output id="pg-rotation-value" for="pg-rotation">0.0°</output></div><input id="pg-rotation" type="range" min="-180" max="180" step="0.1" value="0" aria-describedby="pg-rotation-help"><button id="pg-align-vertical" type="button">Start vertically</button><p class="help" id="pg-rotation-help">Rotates the pattern around the handle, preserving star positions relative to each other.</p></div>
       </div>
       <details open><summary>Metal and star details</summary>
         <div class="field" id="pg-width-field"><div class="range-title"><label for="pg-width">Ray width</label><output id="pg-width-value" for="pg-width">4 mm</output></div><input id="pg-width" type="range" min="2" max="12" step="0.5" value="4"></div>

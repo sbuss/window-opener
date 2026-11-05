@@ -15,13 +15,18 @@ function computeGatePlayground(data,state){
   const zoom=Math.max(.5,Math.min(3,Number(state.zoom)||1));
   const size=Math.max(.5,Math.min(2.5,Number(state.size)||1));
   const d=data.dimensions,[ox,oy]=d.origin;
+  const rotation=Math.max(-180,Math.min(180,Number(state.rotation)||0));
+  const angle=rotation*Math.PI/180,c=Math.cos(angle),s=Math.sin(angle);
+  let startAngle=Infinity;
   const guard=Math.max(0,Math.min(300,Number(state.guards[state.mode])||0));
   const inside=(x,y)=>x>=d.frame&&x<=d.width-d.frame&&y>=d.frame&&y<=d.height-d.frame;
   let rayPath='',nodePath='',reviewLine='',reviewDots='',frameHits=0,visible=0,guarded=0,faintest=null;
   const points=[];
   for(const row of map.points.slice(0,n)){
     const [key,name,sx,sy,sr,mag]=row;
-    const x=ox+zoom*(sx-ox),y=oy+zoom*(sy-oy),r=sr*size;
+    const dx=sx-ox,dy=sy-oy;
+    if(dx||dy)startAngle=Math.min(startAngle,Math.atan2(dx,-dy)*180/Math.PI);
+    const x=ox+zoom*(dx*c-dy*s),y=oy+zoom*(dx*s+dy*c),r=sr*size;
     const tip=clipGateRay(ox,oy,x,y,d.width,d.height);
     const contact=x<=d.frame||x>=d.width-d.frame||y<=d.frame||y>=d.height-d.frame;
     if(contact)frameHits++;
@@ -37,6 +42,6 @@ function computeGatePlayground(data,state){
     }
     points.push({key,name,x,y,r,tip,frameContact:contact,inside:inside(x,y)});
   }
-  return {map,n,zoom,guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
+  return {map,n,zoom,rotation,startAngle:Number.isFinite(startAngle)?startAngle:0,guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
     visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};
 }
