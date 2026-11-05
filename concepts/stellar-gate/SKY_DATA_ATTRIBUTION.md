@@ -32,3 +32,8 @@ The concept G `data/gate-playground.json`, `gate-playground.html`, current
 views and browser review screenshots/export also carry the HYG attribution
 and CC BY-SA 4.0 license. Changes include expanded full-hemisphere selection,
 map zoom, frame clipping, style reversal for apertures and material sizing.
+Concept K adds ribs, local tabs, widened retained rays, opened fragile
+slivers and flattened cut-outline chart exports. Chart attribution remains
+as above. The separately vendored polygon code retains its Boost/JSBN
+licenses, documented in `vendor/README.md`; those licenses are not replaced
+by the chart-graphics license.

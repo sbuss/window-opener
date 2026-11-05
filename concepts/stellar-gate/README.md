@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through J
+# Solar neighborhood gate — concepts A through K
 
 ## Current playground
 
@@ -25,7 +25,7 @@ The initial view is 1,000 wedding-window stars at 1.45× zoom. 449 centerlines
 reach the 40 mm frame and 551 end inside. At 1× none reach the frame; at 3×,
 881 do. The page reports the changing geometric count as the slider moves.
 
-A ray ends at its transformed star when that point is in the panel. When
+In the original chart geometry, a ray ends at its transformed star when that point is in the panel. When
 zoom moves its star outside, the same finite segment is clipped to the
 outer gate rectangle, joining the perimeter band on its way there. It is
 never lengthened past an in-panel star. Clipping is computed explicitly;
@@ -44,9 +44,48 @@ spreading, with zero rotation. Other named reviews retain original spacing.
 
 "Save preview SVG" downloads the current material illustration, with review
 highlights removed. It is not a laser toolpath or structural approval.
-Frame counts count individual centerline intersections; merged rays may
-share the same steel connection. Some interior tips remain unsupported at
-every zoom and require a real stiffness/slot/joint review before fabrication.
+Frame counts describe the underlying chart's centerline intersections;
+merged rays may share the same connection. With reinforcement off, interior
+tips can remain unsupported at every zoom. Supports change the actual cut
+outline and interrupt openings as necessary.
+
+## Sheet supports
+
+**Reinforce for sheet cutting** is enabled by default. Editable starting
+guesses are 3 mm sheet, 10 mm bridges, 120 mm radial rib spacing and a
+3 mm minimum steel web. Thickness is an assumption, not a strength input.
+Curved ribs and local stencil tabs join the surviving material. Fragile
+slivers are opened up, and retained rays narrower than the minimum web
+plus a 2 mm allowance are widened. Some fine star apertures merge or
+disappear. Toggle supports off to compare with the original chart.
+
+The polygon pass adds ribs, erodes by half the minimum web plus a 0.5 mm
+allowance, joins core islands with tabs, and reconstructs the sheet. Both
+the final steel and its minimum-width core must be connected. All actual
+steel islands count, including solids nested inside holes. Coordinates
+are quantized to 0.01 mm and circle sagitta is at most 0.12 mm. Only the
+width-core audit simplifies numerical specks below 0.0144 mm²; actual
+steel-piece counting does not ignore small islands. These are design
+tolerances, not kerf allowances or structural validation.
+
+The current 818-star view (1.15× zoom, 184.8° fan, 2 mm ray cuts, 1.5×
+star holes) has 430 original steel components. The supported outline has
+one component and one minimum-web core, with 46 local tabs and eight ribs.
+Source state: `data/gate-sheet-user-view.json`. Matching reviews:
+`playground-supported-current.svg/.png` and
+`playground-supported-current-cut-outline.svg`. The 1,000-star retained-ray
+and 484-star punched-ray supported comparisons are also saved.
+
+**Save cut-outline SVG** exports closed boundaries at 900 × 1800 mm,
+without review colors. Export is enabled only after the current support
+check passes. The background worker cancels stale work when controls
+change. Support highlights are amber; they are removed from exports.
+
+These contours require actual dimensions, lock/hinge mounting details,
+kerf, minimum cut slots, final thickness, mass, stiffness, deflection,
+impact and reach-through review before cutting. Rib spacing is radial
+spacing, not a verified maximum unsupported span. The offline polygon
+library and its licenses are documented in `vendor/README.md`.
 
 The two dense wedding maps each support up to 2,000 stars. Other views keep
 their original sample sizes: 100/101 bright-star alternatives and 23/49/61/100

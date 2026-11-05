@@ -30,6 +30,14 @@ preserving radial distances. Fit to 180° makes both boundary rays vertical
 and recomputes when the selected stars change. Preserve original projection
 as a reset option. Keep optional rotation separate under material details.
 
+For sheet cutting, add curved ribs and local stencil tabs. Check final
+polygon connectivity, including nested islands, plus a minimum-width core.
+Opening fragile slivers and widening undersized retained rays are explicit
+material edits. Keep an unsupported comparison toggle and support highlight.
+Use a background worker, cancel stale jobs and gate cut-outline export on
+the current result. Default guesses: 3 mm sheet, 10 mm bridges, 120 mm
+radial spacing and 3 mm minimum web. These require fabricator review.
+
 Verification: exact endpoints and clipping, monotonic frame contact with zoom,
 all source/style options, independent hole/ray masks, persistence, exports,
 offline loading and responsive browser inspection where permitted.

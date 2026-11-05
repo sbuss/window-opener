@@ -187,5 +187,22 @@
     "bothVerticalBefore": true,
     "bothVerticalAfterReload": true,
     "result": "43 of 484 ray cutouts meet the frame boundary"
+  },
+  "sheetSupport": {
+    "result": "430 original steel pieces → 1 connected piece · 46 local tabs · 8 curved ribs",
+    "restoredAfterRefresh": true,
+    "highlightChecked": true,
+    "currentControls": {
+      "mode": "rayholes",
+      "count": 818,
+      "zoom": 1.15,
+      "spread": 184.8,
+      "width": 2,
+      "size": 1.5,
+      "bridgeWidth": 10,
+      "minWeb": 3,
+      "supportSpacing": 120
+    },
+    "outlineReviewFile": "playground-supported-current-cut-outline.svg"
   }
 }

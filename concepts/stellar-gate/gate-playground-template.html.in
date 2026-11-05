@@ -10,7 +10,7 @@
     button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #4c87ac;outline-offset:3px}
     header{max-width:1220px;margin:auto;padding:25px 28px 18px;display:flex;justify-content:space-between;align-items:center;gap:20px}
     h1{font-size:25px;font-weight:600;margin:0 0 4px}header p{margin:0;color:#61727d;font-size:14px}
-    .actions{display:flex;gap:9px;flex-shrink:0}button{border:1px solid #aebec9;border-radius:5px;background:#fff;padding:9px 13px;color:#243341}
+    .actions{display:flex;flex-wrap:wrap;gap:9px;flex-shrink:0}button{border:1px solid #aebec9;border-radius:5px;background:#fff;padding:9px 13px;color:#243341}
     .primary{background:var(--accent);border-color:var(--accent);color:#fff}
     main{display:grid;grid-template-columns:280px minmax(0,1fr);max-width:1220px;margin:0 auto;padding:0 28px 22px;gap:28px;align-items:start}
     aside{background:#fff;border:1px solid #bdc9d1;border-radius:7px;padding:19px}
@@ -37,7 +37,7 @@
 <body>
   <header>
     <div><h1>Star gate playground</h1><p>San Francisco · 27 April 2024 · around 6 p.m. PDT</p></div>
-    <div class="actions"><button id="pg-reset" type="button">Reset</button><button id="pg-export" class="primary" type="button">Save preview SVG</button></div>
+    <div class="actions"><button id="pg-reset" type="button">Reset</button><button id="pg-export" type="button">Save preview SVG</button><button id="pg-export-cut" class="primary" type="button">Save cut-outline SVG</button></div>
   </header>
   <main>
     <aside aria-label="Gate design controls">
@@ -49,7 +49,14 @@
         <div class="field wide"><div class="range-title"><label for="pg-zoom">Pattern zoom</label><output id="pg-zoom-value" for="pg-zoom">1.45×</output></div><input id="pg-zoom" type="range" min="0.5" max="3" step="0.05" value="1.45"><p class="help" id="pg-zoom-help">Scales positions from the handle. Rays clip at the frame.</p></div>
         <div class="field wide"><div class="range-title"><label for="pg-spread">Fan spread</label><output id="pg-spread-value" for="pg-spread">180.0°</output></div><input id="pg-spread" type="range" min="90" max="210" step="0.1" value="180" aria-describedby="pg-spread-help"><button id="pg-fit-spread" type="button">Fit both ends vertically</button><p class="help" id="pg-spread-help">Spreads the angles while keeping distances from the handle fixed.</p><button id="pg-original-spread" type="button" style="margin-top:8px">Original spacing</button></div>
       </div>
-      <details open><summary>Metal and star details</summary>
+      <details open><summary>Sheet supports</summary>
+        <div class="field"><label><input id="pg-supports" type="checkbox" checked> Reinforce for sheet cutting</label><p class="help">Curved ribs and local tabs join surviving steel. Fragile slivers are opened up; undersized retained rays are widened.</p></div>
+        <div class="field"><div class="range-title"><label for="pg-bridgeWidth">Bridge width</label><output id="pg-bridgeWidth-value">10 mm</output></div><input id="pg-bridgeWidth" type="range" min="6" max="24" step="1" value="10"></div>
+        <div class="field"><div class="range-title"><label for="pg-supportSpacing">Support rib spacing</label><output id="pg-supportSpacing-value">120 mm</output></div><input id="pg-supportSpacing" type="range" min="60" max="240" step="10" value="120"></div>
+        <div class="field"><div class="range-title"><label for="pg-minWeb">Minimum steel web</label><output id="pg-minWeb-value">3 mm</output></div><input id="pg-minWeb" type="range" min="2" max="8" step="0.5" value="3"><p class="help">3 mm sheet assumed. Widths are editable design guesses, pending fabricator review.</p></div>
+        <label><input id="pg-showSupports" type="checkbox"> Highlight support ribs and tabs</label>
+      </details>
+      <details><summary>Metal and star details</summary>
         <div class="field"><div class="range-title"><label for="pg-rotation">Rotation offset</label><output id="pg-rotation-value" for="pg-rotation">0.0°</output></div><input id="pg-rotation" type="range" min="-180" max="180" step="0.1" value="0"><p class="help">Optional rotation after spreading. Fit both ends vertically resets this to zero.</p></div>
         <div class="field" id="pg-width-field"><div class="range-title"><label for="pg-width">Ray width</label><output id="pg-width-value" for="pg-width">4 mm</output></div><input id="pg-width" type="range" min="2" max="12" step="0.5" value="4"></div>
         <div class="field"><div class="range-title"><label for="pg-size" id="pg-size-label">Star marker size</label><output id="pg-size-value" for="pg-size">1.00×</output></div><input id="pg-size" type="range" min="0.5" max="2.5" step="0.05" value="1"><p class="help">Zoom changes positions; this changes marker or hole size.</p></div>
@@ -62,12 +69,16 @@
       <div class="drawing" id="pg-scene">__SCENE__</div>
       <div class="result" id="pg-result" role="status" aria-live="polite">__INITIAL_RESULT__</div>
       <p class="result-note" id="pg-result-note">Rays stop at their stars or clip at the frame. Frame counts describe geometry, not strength.</p>
+      <p class="result" id="pg-sheet-result" role="status" aria-live="polite">__SHEET_RESULT__</p>
+      <p class="result-note" id="pg-sheet-note">Support geometry is being checked.</p>
       <p class="legend"><i></i>Retained steel &nbsp; <i class="open"></i>Cut away &nbsp; <i class="gold"></i>Review highlight</p>
     </section>
   </main>
   <footer>Assumed gate 900 × 1800 mm, 40 mm perimeter frame. Preview only; final thickness, joints, slot sizes and strength require fabrication review.<br>
   Wedding views use the geometric horizon, not a claim of visibility in daylight. Bright-star data: <a href="https://github.com/astronexus/HYG-Database">HYG v4.1, David Nash / Astronomy Nexus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Nearby-system sample: RECONS 2012.</footer>
   <script type="application/json" id="pg-data">__DATA__</script>
+  <script type="application/json" id="pg-sheet-code">__SHEET_CODE__</script>
+  <script type="application/json" id="pg-initial-sheet">__INITIAL_SHEET__</script>
   <script>(function(){
 __MODEL__
 __CONTROLLER__

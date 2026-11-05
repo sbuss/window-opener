@@ -35599,7 +35599,12 @@
       "holes": 0,
       "rayholes": 220
     },
-    "highlight": "none"
+    "highlight": "none",
+    "supports": true,
+    "bridgeWidth": 10,
+    "minWeb": 3,
+    "supportSpacing": 120,
+    "showSupports": false
   },
   "source": {
     "name": "HYG v4.1, David Nash / Astronomy Nexus",

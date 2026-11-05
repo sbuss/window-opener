@@ -2214,3 +2214,47 @@ degeneracy, clipping, count changes, persistence, original spacing and reset
 pass. Root targeted export checks pass. Native CAD was not regenerated.
 Actual dimensions, material thickness, islands/minimum webs, stiffness,
 joints and reach-through protection remain unverified. No remote push.
+
+## Stellar gate concept K — sheet supports and connected cut outlines — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. User requires thin and free-floating
+steel pieces to be supported and explicitly authorizes reasonable initial
+dimensional guesses. Adds default-on sheet reinforcement with editable
+10 mm bridges, 120 mm radial rib spacing and 3 mm minimum web. Assumed
+sheet thickness is 3 mm; it is not a structural calculation input.
+
+The shared polygon pass adds curved ribs, opens fragile slivers, widens
+undersized retained rays, joins inward-offset core islands with local tabs
+and checks the final outline. It counts every actual steel component,
+including nested islands, and audits minimum-width core connectivity.
+Circle sagitta is at most 0.12 mm, coordinates are quantized to 0.01 mm,
+and the core audit alone simplifies numerical specks below 0.0144 mm².
+Actual steel-piece counts do not ignore small components.
+
+The current user view is preserved: 818 stars, 1.15× zoom, 184.8° spread,
+2 mm ray cuts, 1.5× star-hole scale and 220 mm handle guard. Its 430
+original pieces become one steel piece and one 3 mm web core, with 46
+local tabs and eight ribs. The earlier 484-star view is also saved as a
+supported comparison. The before/after toggle and amber support highlight
+make material edits reviewable. Unreinforced named studies remain.
+
+The offline page embeds the polygon library, licenses and background
+worker. Stale calculations are cancelled; cached results cannot overwrite
+a different view. Cut-outline export is disabled until the current check
+passes. Millimetre-scale closed SVG boundaries, material SVG/PNG reviews,
+source parameters and browser evidence are saved together. Native FreeCAD
+models were not regenerated. No remote push or supplier upload.
+
+Validation: nested islands and a thin-neck fixture; 31 support cases across
+eight maps and all three patterns, including 1/484/818/1000/2000-star cases;
+one steel component and one minimum-width core in exported outlines;
+worker cancellation, cached restoration, export gating, support persistence
+and bridge/web clamping. Root targeted export checks pass. Live browser
+review confirms the current outline and support highlights render.
+
+Unresolved: measured gate/lock/hinge dimensions, final thickness, minimum
+cut slots and kerf, hardware holes, steel mass/hinge capacity, unsupported
+span stiffness, deflection/impact, finish and reach-through protection.
+The support pass alters fine chart details. One connected 2D outline is
+not a physically proven or fabrication-approved gate; fabricator preflight
+is required before cutting.

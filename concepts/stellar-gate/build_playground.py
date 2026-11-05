@@ -15,10 +15,10 @@ def evaluate(states):
     code=r'''
 const fs=require('fs'),vm=require('vm'),root=process.argv[1];
 const data=JSON.parse(fs.readFileSync(root+'/data/gate-playground.json','utf8'));
-const model=vm.runInNewContext(fs.readFileSync(root+'/gate-playground-model.js','utf8')+'\n({computeGatePlayground})');
+const model=vm.runInNewContext(fs.readFileSync(root+'/gate-playground-model.js','utf8')+fs.readFileSync(root+'/gate-sheet.js','utf8')+'\n({computeGatePlayground,GateSheet})',{SheetClipper:require(root+'/vendor/clipper.js')});
 const states=JSON.parse(fs.readFileSync(0,'utf8'));
 process.stdout.write(JSON.stringify(states.map(s=>{
- const m=model.computeGatePlayground(data,s);delete m.points;delete m.map;return m;
+ const m=model.computeGatePlayground(data,s);m.sheet=model.GateSheet.reinforce(data,m,s);delete m.points;delete m.map;return m;
 })));
 '''
     p=subprocess.run(['node','-e',code,str(ROOT)],input=json.dumps(states),text=True,capture_output=True,check=True)
@@ -34,6 +34,9 @@ def scene(state,model):
     ET.SubElement(clip,tag('rect'),x='40',y='40',width='820',height='1720')
     mask=doc.find('.//'+tag('mask'))
     for e in list(mask):mask.remove(e)
+    base=ET.SubElement(mask,tag('g'),id='pg-base-material')
+    if model.get('sheet'):base.set('style','display:none')
+    mask=base
     rays=state['mode']=='rays'
     ET.SubElement(mask,tag('rect'),id='pg-retained-bg',width='900',height='1800',fill='black' if rays else 'white')
     stile=ET.SubElement(mask,tag('rect'),id='pg-latch-stile',width='80',height='1800',fill='white')
@@ -49,11 +52,16 @@ def scene(state,model):
     if state['mode']!='rayholes':cut_rays.set('style','display:none')
     ET.SubElement(holes,tag('use'),href='#pg-node-geometry',fill='black')
     ET.SubElement(mask,tag('circle'),id='pg-handle-guard',cx='80',cy='900',r=str(model['guard']),fill='white')
+    sheet_group=ET.SubElement(doc.find('.//'+tag('mask')),tag('g'),id='pg-sheet-mask')
+    if not model.get('sheet'):sheet_group.set('style','display:none')
+    ET.SubElement(sheet_group,tag('rect'),width='900',height='1800',fill='black')
+    ET.SubElement(sheet_group,tag('path'),id='pg-sheet-material',d=(model.get('sheet') or {}).get('materialPath',''),fill='white',**{'fill-rule':'evenodd'})
     overlay=next(e for e in doc.iter(tag('g')) if e.get('clip-path')=='url(#sg-door-clip)')
     for e in list(overlay):overlay.remove(e)
     review=ET.SubElement(overlay,tag('g'),{'data-review':''})
     ET.SubElement(review,tag('path'),id='pg-review-line',d=model['reviewLine'],fill='none',stroke='#e7b35b',**{'stroke-width':str(model['width']+1),'stroke-linecap':'butt'})
     ET.SubElement(review,tag('path'),id='pg-review-dots',d=model['reviewDots'],fill='#e7b35b')
+    ET.SubElement(review,tag('path'),id='pg-review-supports',d=(model.get('sheet') or {}).get('supportPath','') if state.get('showSupports') else '',fill='#d8a158',opacity='.85',mask='url(#sg-steel)')
     for parent in doc.iter():
         for child in list(parent):
             if child.tag==tag('path') and child.get('stroke')=='#5b6565':parent.remove(child)
@@ -64,6 +72,7 @@ def scene(state,model):
         'Zoom scales star positions about the handle, while physical ray widths and marker sizes are independent. '+
         'Fan rotation turns the whole pattern around the handle without changing its shape. '+
         'Fan spread remaps the selected angular range, changing angular spacing while preserving distances from the handle. '+
+        'Sheet support mode adds ribs and tabs, widens undersized retained rays and removes fragile slivers; its polygon connectivity is checked. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
     return ET.tostring(doc,encoding='unicode')
@@ -72,31 +81,56 @@ def scene(state,model):
 def build():
     data=json.loads((ROOT/'data/gate-playground.json').read_text())
     default=copy.deepcopy(data['defaults'])
+    # Preserve earlier named material studies as unsupported comparisons.
+    default['supports']=False
     holes=copy.deepcopy(default);holes['mode']='holes'
     unzoomed=copy.deepcopy(default);unzoomed['zoom']=1
     rayholes=copy.deepcopy(default);rayholes['mode']='rayholes'
     aligned=copy.deepcopy(default);aligned['rotation']=-evaluate([default])[0]['startAngle']
     spread=copy.deepcopy(default);spread['spread']=180
-    states=[default,holes,unzoomed,rayholes,aligned,spread]
+    supported=copy.deepcopy(data['defaults']);supported['spread']=180
+    supported_holes=copy.deepcopy(supported);supported_holes['mode']='rayholes';supported_holes.update(count=484,zoom=1.1,width=2,size=2.5)
+    user_view=json.loads((ROOT/'data/gate-sheet-user-view.json').read_text())['state']
+    states=[default,holes,unzoomed,rayholes,aligned,spread,supported,supported_holes,user_view]
     models=evaluate(states)
-    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical','playground-rays-spread']
+    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical','playground-rays-spread','playground-supported-rays','playground-supported-cutouts','playground-supported-current']
     for name,s,m in zip(names,states,models):
         svg=scene(s,m)
         (ROOT/(name+'.svg')).write_text(svg+'\n')
         subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/(name+'.png')),str(ROOT/(name+'.svg'))],check=True)
     options=''.join('<option value="'+m['id']+'"'+(' selected' if m['id']==default['mapId'] else '')+(' hidden disabled' if m['subject']!='wedding' else '')+'>'+m['label']+'</option>' for m in data['maps'])
     page=(ROOT/'gate-playground-template.html.in').read_text()
-    page=page.replace('__MAP_OPTIONS__',options).replace('__SCENE__',scene(default,models[0]))
+    initial=evaluate([data['defaults']])[0]
+    page=page.replace('__MAP_OPTIONS__',options).replace('__SCENE__',scene(data['defaults'],initial))
     page=page.replace('__INITIAL_RESULT__',f"{models[0]['frameHits']:,} of {models[0]['n']:,} rays reach the frame")
     page=page.replace('__DATA__',json.dumps(data,separators=(',',':')).replace('<','\\u003c'))
     page=page.replace('__MODEL__',(ROOT/'gate-playground-model.js').read_text()).replace('__CONTROLLER__',(ROOT/'gate-playground.js').read_text())
+    licenses='\n'.join((ROOT/'vendor'/n).read_text() for n in ('LICENSE-BOOST.txt','LICENSE-JSBN.txt'))
+    worker=('/*\n'+licenses.replace('*/','* /')+'\n*/\nconst SheetClipper=(()=>{const module={exports:{}};'+(ROOT/'vendor/clipper.js').read_text()+';return module.exports;})();\n'+
+            (ROOT/'gate-playground-model.js').read_text()+(ROOT/'gate-sheet.js').read_text()+
+            '\nonmessage=e=>{try{const {data,state}=e.data;const model=computeGatePlayground(data,state);postMessage({sheet:GateSheet.reinforce(data,model,state)});}catch(error){postMessage({error:String(error)});}};')
+    page=page.replace('__SHEET_CODE__',json.dumps(worker).replace('<','\\u003c'))
+    initial_stats={k:v for k,v in initial['sheet'].items() if k not in ('materialPath','supportPath','links')}
+    # The initial outline is already in the SVG; reuse it until controls change.
+    support_path=initial['sheet']['supportPath']
+    page=page.replace('__INITIAL_SHEET__',json.dumps(dict(stats=initial_stats,supportPath=support_path)).replace('<','\\u003c'))
+    page=page.replace('__SHEET_RESULT__','One connected steel piece' if initial['sheet']['ok'] else 'Support geometry needs review')
     (ROOT/'gate-playground.html').write_text(page)
     # Keep the local-file URL already open in the user's browser functional.
     (ROOT/'finite-wedding-rays-fixed.html').write_text(page)
-    report=dict(default=default,examples=[dict(file=name,state=s,stars=m['n'],frame_intersections=m['frameHits'],internal_endpoints=m['free'],visible_star_centers=m['visible']) for name,s,m in zip(names,states,models)])
+    report=dict(default=data['defaults'],examples=[dict(file=name,state=s,stars=m['n'],frame_intersections=m['frameHits'],internal_endpoints=m['free'],visible_star_centers=m['visible'],sheet={k:v for k,v in m['sheet'].items() if k not in ('materialPath','supportPath','links')} if m['sheet'] else None) for name,s,m in zip(names,states,models)])
     (ROOT/'data/gate-playground-review.json').write_text(json.dumps(report,indent=2)+'\n')
+    # Flat millimetre boundary contours for the supported review states. These
+    # are design studies, with no kerf compensation or hardware mounting holes.
+    for name,s,m in zip(names,states,models):
+        if not m['sheet']:continue
+        out=ET.Element(tag('svg'),width='900mm',height='1800mm',viewBox='0 0 900 1800')
+        ET.SubElement(out,tag('title')).text='Gate cut-outline design study — fabricator preflight required'
+        ET.SubElement(out,tag('desc')).text='Assumed 3 mm steel. No kerf compensation or hardware holes. '+json.dumps(s)
+        ET.SubElement(out,tag('path'),d=m['sheet']['materialPath'],fill='none',stroke='black',**{'stroke-width':'.2'})
+        (ROOT/(name+'-cut-outline.svg')).write_text(ET.tostring(out,encoding='unicode')+'\n')
     print(json.dumps([(name,m['frameHits'],m['free']) for name,m in zip(names,models)]))
-    print('Built standalone playground, current-URL alias and six material review exports.')
+    print('Built standalone playground, current-URL alias and nine material review exports.')
 
 
 if __name__=='__main__':build()

@@ -1,0 +1,22 @@
+{
+  "review_date": "2026-11-05",
+  "source": "Current browser controls observed during sheet-support review",
+  "state": {
+    "mode": "rayholes",
+    "subject": "wedding",
+    "mapId": "wedding-window",
+    "count": 818,
+    "zoom": 1.15,
+    "spread": 184.8,
+    "rotation": 0,
+    "width": 2,
+    "size": 1.5,
+    "guards": {"rays": 220, "holes": 0, "rayholes": 220},
+    "supports": true,
+    "bridgeWidth": 10,
+    "minWeb": 3,
+    "supportSpacing": 120,
+    "showSupports": false,
+    "highlight": "none"
+  }
+}

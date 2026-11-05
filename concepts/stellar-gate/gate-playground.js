@@ -1,20 +1,28 @@
 const data=JSON.parse(document.getElementById('pg-data').textContent);
 const byId=id=>document.getElementById(id);
 const ui={};
-for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight'])ui[name]=byId('pg-'+name);
+for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports'])ui[name]=byId('pg-'+name);
 let state=JSON.parse(JSON.stringify(data.defaults));
 let counts={};
+let sheetWorker=null,sheetTimer=null,sheetJob=0,sheetActiveKey='',lastSheet=null;
+const sheetCache=new Map();
+const sheetKey=s=>JSON.stringify([s.mode,s.mapId,s.count,s.zoom,s.spread,s.rotation,s.width,s.size,s.guards[s.mode],s.bridgeWidth,s.minWeb,s.supportSpacing]);
+try{
+  const initial=JSON.parse(byId('pg-initial-sheet').textContent);
+  sheetCache.set(sheetKey(data.defaults),{...initial.stats,materialPath:byId('pg-sheet-material').getAttribute('d'),supportPath:initial.supportPath});
+}catch(e){/* Initial material is optional in non-browser control checks. */}
 function normalize(value){
   if(!value||typeof value!=='object')return;
   if(['rays','holes','rayholes'].includes(value.mode))state.mode=value.mode;
   if(data.maps.some(m=>m.id===value.mapId)){state.mapId=value.mapId;state.subject=data.maps.find(m=>m.id===value.mapId).subject;}
-  for(const [key,min,max] of [['count',1,2000],['zoom',.5,3],['rotation',-180,180],['width',2,12],['size',.5,2.5]]){
+  for(const [key,min,max] of [['count',1,2000],['zoom',.5,3],['rotation',-180,180],['width',2,12],['size',.5,2.5],['bridgeWidth',6,24],['minWeb',2,8],['supportSpacing',60,240]]){
     if(Number.isFinite(value[key]))state[key]=Math.max(min,Math.min(max,value[key]));
   }
   // Older saved rotations came from the mistaken one-edge alignment control.
   if(!Object.prototype.hasOwnProperty.call(value,'spread'))state.rotation=0;
   if(value.spread===null)state.spread=null;
   else if(Number.isFinite(value.spread))state.spread=Math.max(90,Math.min(210,value.spread));
+  for(const key of ['supports','showSupports'])if(typeof value[key]==='boolean')state[key]=value[key];
   if(value.guards)for(const mode of ['rays','holes','rayholes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
   if(['none','Rigel','Orion','Big Dipper'].includes(value.highlight))state.highlight=value.highlight;
 }
@@ -26,6 +34,55 @@ try{
   if(saved&&saved.modelContent&&saved.modelContent.concept==='stellar-gate-g')normalize(saved.modelContent);
 }catch(e){/* Optional host state. */}
 function setAttribute(id,name,value){byId(id).setAttribute(name,String(value));}
+function paintSheet(sheet){
+  lastSheet=sheet;
+  setAttribute('pg-sheet-material','d',sheet.materialPath);
+  byId('pg-base-material').style.display='none';byId('pg-sheet-mask').style.display='';
+  setAttribute('pg-review-supports','d',state.showSupports?sheet.supportPath:'');
+  byId('pg-scene').style.opacity='1';byId('pg-export').disabled=!sheet.ok;byId('pg-export-cut').disabled=!sheet.ok;
+  byId('pg-sheet-result').textContent=sheet.ok?sheet.piecesBefore+' original steel pieces → 1 connected piece · '+sheet.tabs+' local tabs · '+sheet.rings+' curved ribs':'Support repair needs review: '+sheet.pieces+' steel pieces; '+sheet.corePieces+' width cores';
+  byId('pg-sheet-note').textContent=sheet.minWeb+' mm minimum-web core checked in the 2D outline; '+sheet.bridgeWidth+' mm bridges. Fragile slivers are opened up and undersized retained rays widened. Assumed 3 mm sheet; strength, kerf and final dimensions require fabricator review.';
+}
+function updateSheet(model){
+  if(!state.supports){
+    if(sheetTimer)clearTimeout(sheetTimer);sheetTimer=null;
+    if(sheetWorker)sheetWorker.terminate();sheetWorker=null;sheetActiveKey='';sheetJob++;
+    byId('pg-base-material').style.display='';byId('pg-sheet-mask').style.display='none';
+    setAttribute('pg-review-supports','d','');byId('pg-scene').style.opacity='1';byId('pg-export').disabled=false;
+    lastSheet=null;byId('pg-export-cut').disabled=true;
+    byId('pg-sheet-result').textContent='Supports off — original geometry';
+    byId('pg-sheet-note').textContent='Original view can contain floating pieces, narrow webs and unsupported tips.';return;
+  }
+  const key=sheetKey(state),cached=sheetCache.get(key);
+  if(cached){
+    if(sheetTimer)clearTimeout(sheetTimer);sheetTimer=null;
+    if(sheetWorker)sheetWorker.terminate();sheetWorker=null;sheetActiveKey='';sheetJob++;
+    paintSheet(cached);return;
+  }
+  if(key===sheetActiveKey)return;
+  if(sheetTimer)clearTimeout(sheetTimer);
+  if(sheetWorker)sheetWorker.terminate();sheetWorker=null;
+  const job=++sheetJob;sheetActiveKey=key;
+  byId('pg-scene').style.opacity='.5';byId('pg-export').disabled=true;byId('pg-export-cut').disabled=true;lastSheet=null;
+  byId('pg-sheet-result').textContent='Updating supports and checking steel connectivity…';
+  byId('pg-sheet-note').textContent='Preview export will be available when the support check finishes.';
+  if(typeof Worker==='undefined'){byId('pg-sheet-result').textContent='Support checking requires browser worker support.';sheetActiveKey='';return;}
+  sheetTimer=setTimeout(()=>{
+    sheetTimer=null;
+    const source=JSON.parse(byId('pg-sheet-code').textContent),url=URL.createObjectURL(new Blob([source],{type:'text/javascript'}));
+    sheetWorker=new Worker(url);URL.revokeObjectURL(url);
+    sheetWorker.onmessage=event=>{
+      if(job!==sheetJob)return;
+      sheetWorker.terminate();sheetWorker=null;sheetActiveKey='';
+      if(event.data.error){byId('pg-sheet-result').textContent='Support check failed. Adjust the pattern or switch supports off to compare.';return;}
+      const result=event.data.sheet;sheetCache.set(key,result);
+      if(sheetCache.size>4)sheetCache.delete(sheetCache.keys().next().value);
+      paintSheet(result);
+    };
+    sheetWorker.onerror=()=>{if(job===sheetJob){sheetActiveKey='';byId('pg-sheet-result').textContent='Support check could not finish. Adjust the pattern or switch supports off to compare.';}};
+    sheetWorker.postMessage({data,state:JSON.parse(JSON.stringify(state))});
+  },180);
+}
 function updateMapOptions(){
   const options=Array.from(ui.map.options);
   for(const option of options){
@@ -39,6 +96,8 @@ function render(){
   updateMapOptions();
   const model=computeGatePlayground(data,state);
   state.count=model.n;
+  state.minWeb=Math.min(state.minWeb,state.bridgeWidth-3);
+  ui.minWeb.max=String(Math.min(8,state.bridgeWidth-3));
   ui.count.max=String(model.map.points.length);
   for(const key of ['mode','subject','count','zoom','rotation','width','size','highlight'])ui[key].value=String(state[key]);
   ui.map.value=state.mapId;ui.guard.value=String(model.guard);
@@ -52,6 +111,8 @@ function render(){
   byId('pg-spread-help').textContent=model.nativeSpan<1e-8?'Choose at least two distinct ray directions.':!model.fitted?'Original angular spacing. Fit to 180° to make both end rays vertical.':Math.abs(model.spread-180)<1e-7&&Math.abs(model.rotation)<1e-7?'First ray straight up; last ray straight down. Distances from the handle stay fixed.':'Angles are spread evenly across the fan. Distances from the handle stay fixed.';
   byId('pg-width-value').textContent=model.width+' mm';byId('pg-size-value').textContent=Number(state.size).toFixed(2)+'×';
   byId('pg-guard-value').textContent=model.guard+' mm';
+  for(const key of ['bridgeWidth','minWeb','supportSpacing']){ui[key].value=String(state[key]);byId('pg-'+key+'-value').textContent=state[key]+' mm';ui[key].disabled=!state.supports;}
+  ui.supports.checked=state.supports;ui.showSupports.checked=state.showSupports;ui.showSupports.disabled=!state.supports;
   const rays=state.mode==='rays';
   const rayholes=state.mode==='rayholes';
   byId('pg-width-field').hidden=state.mode==='holes';
@@ -72,6 +133,7 @@ function render(){
   byId('pg-chart-title').textContent=(rays?'Retained rays':rayholes?'Ray cutouts':'Star cutouts')+', '+model.n+' stars, zoom '+model.zoom.toFixed(2)+', spread '+model.spread.toFixed(1)+'°, rotation '+model.rotation.toFixed(1)+'°';
   // Exposed only as local DOM values for inspection/export, not an external API.
   byId('pg-scene').dataset.frameHits=String(model.frameHits);byId('pg-scene').dataset.count=String(model.n);
+  updateSheet(model);
 }
 function save(){
   try{localStorage.setItem('stellar-gate-playground-v1',JSON.stringify(state));}catch(e){}
@@ -89,10 +151,11 @@ ui.subject.addEventListener('change',()=>{
   const map=data.maps.find(m=>m.id===state.mapId);state.count=counts[state.mapId]||map.defaultCount;render();save();
 });
 ui.mode.addEventListener('change',()=>{state.mode=ui.mode.value;render();save();});
-for(const key of ['count','zoom','rotation','width','size']){
+for(const key of ['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing']){
   ui[key].addEventListener('input',()=>{state[key]=Number(ui[key].value);render();});
   ui[key].addEventListener('change',save);
 }
+for(const key of ['supports','showSupports'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
 ui.spread.addEventListener('input',()=>{state.spread=Number(ui.spread.value);state.rotation=0;render();});
 ui.spread.addEventListener('change',save);
 byId('pg-fit-spread').addEventListener('click',()=>{
@@ -107,6 +170,18 @@ byId('pg-export').addEventListener('click',()=>{
   const blob=new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml'});
   const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;
   a.download='gate-'+state.mode+'-'+state.count+'-zoom-'+state.zoom.toFixed(2)+'-spread-'+(state.spread===null?'original':state.spread.toFixed(1))+'-rotation-'+state.rotation.toFixed(2)+'.svg';a.click();
+  setTimeout(()=>URL.revokeObjectURL(url),1000);
+});
+byId('pg-export-cut').addEventListener('click',()=>{
+  if(!state.supports||!lastSheet||!lastSheet.ok)return;
+  const ns='http://www.w3.org/2000/svg',svg=document.createElementNS(ns,'svg');
+  svg.setAttribute('xmlns',ns);svg.setAttribute('width',data.dimensions.width+'mm');svg.setAttribute('height',data.dimensions.height+'mm');
+  svg.setAttribute('viewBox','0 0 '+data.dimensions.width+' '+data.dimensions.height);
+  const title=document.createElementNS(ns,'title');title.textContent='Gate cut-outline design study — assumed dimensions; fabricator preflight required';svg.appendChild(title);
+  const desc=document.createElementNS(ns,'desc');desc.textContent='3 mm steel assumed. 2D connectivity checked; no kerf compensation, hardware holes or strength validation. '+JSON.stringify(state);svg.appendChild(desc);
+  const outline=document.createElementNS(ns,'path');outline.setAttribute('d',lastSheet.materialPath);outline.setAttribute('fill','none');outline.setAttribute('stroke','black');outline.setAttribute('stroke-width','0.2');svg.appendChild(outline);
+  const url=URL.createObjectURL(new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml'}));
+  const a=document.createElement('a');a.href=url;a.download='gate-cut-outline-'+state.mode+'-'+state.count+'.svg';a.click();
   setTimeout(()=>URL.revokeObjectURL(url),1000);
 });
 window.addEventListener('openai:set_globals',event=>{

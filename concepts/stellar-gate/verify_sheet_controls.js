@@ -1,0 +1,48 @@
+// Exercise the real bundled controller at its worker/message boundary.
+// The geometry engine itself is tested separately with actual polygons.
+const fs=require('fs'),vm=require('vm'),assert=require('assert'),path=require('path');
+const root=__dirname,html=fs.readFileSync(path.join(root,'gate-playground.html'),'utf8');
+const data=JSON.parse(fs.readFileSync(path.join(root,'data/gate-playground.json'),'utf8'));
+const script=html.match(/<script>\(function\(\)\{([\s\S]*?)\}\)\(\);<\/script>/)[1];
+const initial=JSON.parse(html.match(/id="pg-initial-sheet">([\s\S]*?)<\/script>/)[1]);
+const els={},workers=[],timers=new Map();let timer=0,saved=null;
+function el(id){
+  if(els[id])return els[id];
+  return els[id]={value:'',max:'2000',textContent:'',style:{},dataset:{},attrs:{},options:[],
+    setAttribute(k,v){this.attrs[k]=v;},getAttribute(k){return this.attrs[k];},
+    addEventListener(t,f){(this.events||(this.events={}))[t]=f;}};
+}
+el('pg-data').textContent=JSON.stringify(data);
+el('pg-initial-sheet').textContent=JSON.stringify(initial);
+el('pg-sheet-code').textContent=JSON.stringify('self.onmessage=()=>{};');
+el('pg-sheet-material').attrs.d=html.match(/<path[^>]*id="pg-sheet-material"[^>]*\bd="([^"]+)"/)[1];
+el('pg-map').options=data.maps.map(m=>({value:m.id}));
+class WorkerBoundary{
+  constructor(){workers.push(this);}
+  postMessage(value){this.request=value;}
+  terminate(){}
+}
+vm.runInNewContext(script,{document:{getElementById:el},window:{addEventListener(){}},
+  localStorage:{getItem(){return null;},setItem(k,v){saved=JSON.parse(v);}},
+  Worker:WorkerBoundary,Blob,URL,
+  setTimeout(fn){const id=++timer;timers.set(id,fn);return id;},clearTimeout(id){timers.delete(id);}});
+const initialText=el('pg-sheet-result').textContent;
+assert(initialText.includes('1 connected piece'));assert.equal(el('pg-export-cut').disabled,false);
+el('pg-count').value='818';el('pg-count').events.input();
+assert.equal(el('pg-export-cut').disabled,true);
+for(const [id,fn] of timers){timers.delete(id);fn();}
+const staleWorker=workers[0];
+// Returning to the cached default while another job is in flight must
+// invalidate that job. A late completion must never replace this view.
+el('pg-reset').events.click();
+assert.equal(el('pg-sheet-result').textContent,initialText);
+staleWorker.onmessage({data:{sheet:{...initial.stats,materialPath:'stale',supportPath:'',piecesBefore:999}}});
+assert.equal(el('pg-sheet-result').textContent,initialText);
+assert.notEqual(el('pg-sheet-material').attrs.d,'stale');
+el('pg-supports').checked=false;el('pg-supports').events.change();
+assert.equal(el('pg-base-material').style.display,'');assert.equal(el('pg-sheet-mask').style.display,'none');
+assert.equal(el('pg-export-cut').disabled,true);assert.equal(saved.supports,false);
+el('pg-bridgeWidth').value='6';el('pg-bridgeWidth').events.input();
+el('pg-minWeb').value='8';el('pg-minWeb').events.input();el('pg-minWeb').events.change();
+assert.equal(saved.minWeb,3);assert.equal(el('pg-minWeb').max,'3');
+console.log('PASS: cached outlines, stale worker cancellation, export gating, support toggle and bridge/web clamping.');

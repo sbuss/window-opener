@@ -14,7 +14,12 @@
       "holes": 0,
       "rayholes": 220
     },
-    "highlight": "none"
+    "highlight": "none",
+    "supports": true,
+    "bridgeWidth": 10,
+    "minWeb": 3,
+    "supportSpacing": 120,
+    "showSupports": false
   },
   "examples": [
     {
@@ -34,12 +39,18 @@
           "holes": 0,
           "rayholes": 220
         },
-        "highlight": "none"
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
       },
       "stars": 1000,
       "frame_intersections": 449,
       "internal_endpoints": 551,
-      "visible_star_centers": 551
+      "visible_star_centers": 551,
+      "sheet": null
     },
     {
       "file": "playground-punched",
@@ -58,12 +69,18 @@
           "holes": 0,
           "rayholes": 220
         },
-        "highlight": "none"
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
       },
       "stars": 1000,
       "frame_intersections": 449,
       "internal_endpoints": 551,
-      "visible_star_centers": 551
+      "visible_star_centers": 551,
+      "sheet": null
     },
     {
       "file": "playground-rays-unclipped",
@@ -82,12 +99,18 @@
           "holes": 0,
           "rayholes": 220
         },
-        "highlight": "none"
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
       },
       "stars": 1000,
       "frame_intersections": 0,
       "internal_endpoints": 1000,
-      "visible_star_centers": 1000
+      "visible_star_centers": 1000,
+      "sheet": null
     },
     {
       "file": "playground-ray-cutouts",
@@ -106,12 +129,18 @@
           "holes": 0,
           "rayholes": 220
         },
-        "highlight": "none"
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
       },
       "stars": 1000,
       "frame_intersections": 449,
       "internal_endpoints": 551,
-      "visible_star_centers": 551
+      "visible_star_centers": 551,
+      "sheet": null
     },
     {
       "file": "playground-rays-vertical",
@@ -130,12 +159,18 @@
           "holes": 0,
           "rayholes": 220
         },
-        "highlight": "none"
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
       },
       "stars": 1000,
       "frame_intersections": 449,
       "internal_endpoints": 551,
-      "visible_star_centers": 551
+      "visible_star_centers": 551,
+      "sheet": null
     },
     {
       "file": "playground-rays-spread",
@@ -154,12 +189,156 @@
           "holes": 0,
           "rayholes": 220
         },
-        "highlight": "none"
+        "highlight": "none",
+        "supports": false,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
       },
       "stars": 1000,
       "frame_intersections": 453,
       "internal_endpoints": 547,
-      "visible_star_centers": 547
+      "visible_star_centers": 547,
+      "sheet": null
+    },
+    {
+      "file": "playground-supported-rays",
+      "state": {
+        "mode": "rays",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 1000,
+        "zoom": 1.45,
+        "rotation": 0,
+        "spread": 180,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0,
+          "rayholes": 220
+        },
+        "highlight": "none",
+        "supports": true,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
+      },
+      "stars": 1000,
+      "frame_intersections": 453,
+      "internal_endpoints": 547,
+      "visible_star_centers": 547,
+      "sheet": {
+        "piecesBefore": 1,
+        "pieces": 1,
+        "corePieces": 1,
+        "initialCorePieces": 1,
+        "tabs": 0,
+        "rings": 8,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "spacing": 120,
+        "cleanupArea": 0,
+        "steelArea": 1374046.7829,
+        "ok": true,
+        "tolerance": 0.12,
+        "coreSpeckAreaThreshold": 0.0144,
+        "thicknessAssumed": 3
+      }
+    },
+    {
+      "file": "playground-supported-cutouts",
+      "state": {
+        "mode": "rayholes",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 484,
+        "zoom": 1.1,
+        "rotation": 0,
+        "spread": 180,
+        "width": 2,
+        "size": 2.5,
+        "guards": {
+          "rays": 220,
+          "holes": 0,
+          "rayholes": 220
+        },
+        "highlight": "none",
+        "supports": true,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false
+      },
+      "stars": 484,
+      "frame_intersections": 43,
+      "internal_endpoints": 441,
+      "visible_star_centers": 441,
+      "sheet": {
+        "piecesBefore": 353,
+        "pieces": 1,
+        "corePieces": 1,
+        "initialCorePieces": 61,
+        "tabs": 60,
+        "rings": 8,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "spacing": 120,
+        "cleanupArea": 87754.55740000005,
+        "steelArea": 1215250.48245,
+        "ok": true,
+        "tolerance": 0.12,
+        "coreSpeckAreaThreshold": 0.0144,
+        "thicknessAssumed": 3
+      }
+    },
+    {
+      "file": "playground-supported-current",
+      "state": {
+        "mode": "rayholes",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 818,
+        "zoom": 1.15,
+        "spread": 184.8,
+        "rotation": 0,
+        "width": 2,
+        "size": 1.5,
+        "guards": {
+          "rays": 220,
+          "holes": 0,
+          "rayholes": 220
+        },
+        "supports": true,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "supportSpacing": 120,
+        "showSupports": false,
+        "highlight": "none"
+      },
+      "stars": 818,
+      "frame_intersections": 135,
+      "internal_endpoints": 683,
+      "visible_star_centers": 683,
+      "sheet": {
+        "piecesBefore": 430,
+        "pieces": 1,
+        "corePieces": 1,
+        "initialCorePieces": 47,
+        "tabs": 46,
+        "rings": 8,
+        "bridgeWidth": 10,
+        "minWeb": 3,
+        "spacing": 120,
+        "cleanupArea": 133214.50454999995,
+        "steelArea": 1028454.90785,
+        "ok": true,
+        "tolerance": 0.12,
+        "coreSpeckAreaThreshold": 0.0144,
+        "thicknessAssumed": 3
+      }
     }
   ]
 }
