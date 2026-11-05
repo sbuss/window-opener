@@ -3,6 +3,25 @@ const root=__dirname;
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/gate-playground.json'),'utf8'));
 const model=vm.runInNewContext(fs.readFileSync(path.join(root,'gate-playground-model.js'),'utf8')+'\n({computeGatePlayground,clipGateRay})');
 const clone=x=>JSON.parse(JSON.stringify(x));
+// Equal apparent magnitudes get equal apertures regardless of legacy
+// marker size; faint magnitudes must remain distinct rather than plateau.
+const photometry=clone(data);
+photometry.maps=[{id:'photometry',subject:'wedding',defaultCount:6,points:[
+  ['zero','zero',400,400,2,0],['same','same',400,600,20,0],
+  ['five','five',400,800,2.4,5],['six','six',400,1000,2.4,6],
+  ['seven','seven',400,1200,2.4,7],['missing','missing',400,1400,4,null]
+]}];
+const photometryState={...data.defaults,mapId:'photometry',mode:'holes',count:6,zoom:1,size:1};
+const measured=model.computeGatePlayground(photometry,photometryState);
+assert.equal(measured.points[0].r,measured.points[1].r,'same sky brightness must produce equal hole sizes');
+assert(measured.points[2].r>measured.points[3].r&&measured.points[3].r>measured.points[4].r,'faint-star hole sizes must keep decreasing with magnitude');
+assert(Math.abs((measured.points[0].r**2-2.25)/(measured.points[2].r**2-2.25)-10)<1e-8,'five magnitudes should give ten times the area above the floor on the compressed scale');
+assert.equal(measured.points[5].r,4,'missing magnitude must preserve its source marker');
+const doubleHoles=model.computeGatePlayground(photometry,{...photometryState,size:2});
+assert.equal(doubleHoles.points[0].r,2*measured.points[0].r);
+const zoomHoles=model.computeGatePlayground(photometry,{...photometryState,zoom:2});
+assert.equal(zoomHoles.points[0].r,measured.points[0].r);
+assert.equal(model.computeGatePlayground(photometry,{...photometryState,count:1}).points[0].r,measured.points[0].r);
 assert.equal(data.maps.length,8);
 const geometry=[];
 for(const map of data.maps){
@@ -24,7 +43,9 @@ for(const map of data.maps){
     }
     for(const mode of ['holes','rayholes']){
       const holes=model.computeGatePlayground(data,{...s,mode});
-      assert.equal(holes.rayPath,m.rayPath);assert.equal(holes.nodePath,m.nodePath);
+      assert.equal(holes.rayPath,m.rayPath);
+      if(mode!=='holes'||map.subject!=='wedding')assert.equal(holes.nodePath,m.nodePath);
+      assert.equal(holes.points[0].x,m.points[0].x);assert.equal(holes.points[0].y,m.points[0].y);
     }
     geometry.push({map:map.id,zoom,count:m.n,frameHits:m.frameHits});
   }
@@ -121,10 +142,12 @@ assert.equal(el('pg-count').value,'61');assert.equal(el('pg-count').max,'61');
 el('pg-subject').value='wedding';el('pg-subject').events.change();
 assert.equal(el('pg-count').value,'1000');assert.equal(el('pg-count').max,'2000');
 el('pg-mode').value='holes';el('pg-mode').events.change();
+assert.equal(el('pg-brightness-note').hidden,false);assert(el('pg-size-help').textContent.includes('apparent sky brightness'));
 assert.equal(el('pg-retained-bg').attrs.fill,'white');assert.equal(el('pg-hole-material').style.display,'');
 assert.equal(el('pg-ray-material').style.display,'none');assert.equal(el('pg-guard').value,'0');
 assert.equal(el('pg-cut-rays-use').style.display,'none');assert.equal(el('pg-width-field').hidden,true);
 el('pg-mode').value='rayholes';el('pg-mode').events.change();
+assert.equal(el('pg-brightness-note').hidden,true);
 assert.equal(el('pg-retained-bg').attrs.fill,'white');assert.equal(el('pg-cut-rays-use').style.display,'');
 assert.equal(el('pg-hole-material').style.display,'');assert.equal(el('pg-ray-material').style.display,'none');
 assert.equal(el('pg-width-field').hidden,false);assert.equal(el('pg-guard').value,'220');
@@ -158,5 +181,6 @@ fs.writeFileSync(path.join(root,'data/gate-playground-checks.json'),JSON.stringi
   clipping:'All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.',
   rotation:'First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.',
   spread:'Both ends vertical across eight maps, three styles, two/full counts; known symmetric fixture, radial distances, single-point handling, count changes, persistence, original spacing and reset pass.',
+  brightness:'Wedding star holes use apparent visual magnitude; equal magnitudes match, faint magnitudes stay distinct, compressed area ratio and missing-data fallback pass. Overall scale remains independent of count and zoom.',
   controls:'Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass.'},null,2)+'\n');
 console.log('PASS: 8 maps × 5 zooms × 3 styles; exact star/frame clipping, fixed material sizes and unified controls.');

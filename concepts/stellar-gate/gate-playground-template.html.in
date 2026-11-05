@@ -59,7 +59,7 @@
       <details><summary>Metal and star details</summary>
         <div class="field"><div class="range-title"><label for="pg-rotation">Rotation offset</label><output id="pg-rotation-value" for="pg-rotation">0.0°</output></div><input id="pg-rotation" type="range" min="-180" max="180" step="0.1" value="0"><p class="help">Optional rotation after spreading. Fit both ends vertically resets this to zero.</p></div>
         <div class="field" id="pg-width-field"><div class="range-title"><label for="pg-width">Ray width</label><output id="pg-width-value" for="pg-width">4 mm</output></div><input id="pg-width" type="range" min="2" max="12" step="0.5" value="4"></div>
-        <div class="field"><div class="range-title"><label for="pg-size" id="pg-size-label">Star marker size</label><output id="pg-size-value" for="pg-size">1.00×</output></div><input id="pg-size" type="range" min="0.5" max="2.5" step="0.05" value="1"><p class="help">Zoom changes positions; this changes marker or hole size.</p></div>
+        <div class="field"><div class="range-title"><label for="pg-size" id="pg-size-label">Star marker size</label><output id="pg-size-value" for="pg-size">1.00×</output></div><input id="pg-size" type="range" min="0.5" max="2.5" step="0.05" value="1"><p class="help" id="pg-size-help">Zoom changes positions; this changes marker or hole size.</p></div>
         <div class="field"><div class="range-title"><label for="pg-guard">Solid handle radius</label><output id="pg-guard-value" for="pg-guard">220 mm</output></div><input id="pg-guard" type="range" min="0" max="300" step="10" value="220"></div>
         <div class="field"><label for="pg-highlight">Review highlight</label><select id="pg-highlight"><option value="none" selected>None</option><option value="Rigel">One ray: Rigel</option><option value="Orion">Orion stars</option><option value="Big Dipper">Big Dipper stars</option></select></div>
       </details>
@@ -72,6 +72,7 @@
       <p class="result" id="pg-sheet-result" role="status" aria-live="polite">__SHEET_RESULT__</p>
       <p class="result-note" id="pg-sheet-note">Support geometry is being checked.</p>
       <p class="legend"><i></i>Retained steel &nbsp; <i class="open"></i>Cut away &nbsp; <i class="gold"></i>Review highlight</p>
+      <p class="result-note" id="pg-brightness-note" hidden></p>
     </section>
   </main>
   <footer>Assumed gate 900 × 1800 mm, 40 mm perimeter frame. Preview only; final thickness, joints, slot sizes and strength require fabrication review.<br>

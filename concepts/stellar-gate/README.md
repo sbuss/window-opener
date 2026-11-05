@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through K
+# Solar neighborhood gate — concepts A through M
 
 ## Current playground
 
@@ -48,6 +48,31 @@ Frame counts describe the underlying chart's centerline intersections;
 merged rays may share the same connection. With reinforcement off, interior
 tips can remain unsupported at every zoom. Supports change the actual cut
 outline and interrupt openings as necessary.
+
+## Brightness-sized punched stars
+
+In **Stars punched out of solid steel**, all four Wedding sky maps size
+apertures from the HYG `mag` field: apparent visual magnitude, as documented
+in the [catalog schema](https://github.com/astronexus/HYG-Database/blob/main/hyg/README.md).
+Brighter stars get larger holes. Unlike the earlier capped marker sizes,
+fainter stars continue to vary instead of reaching one common size.
+
+At 1×, radius in mm is `sqrt(1.5² + 8² × 10^(-0.2 × magnitude))`.
+Area above the 1.5 mm radius floor is proportional to the square root of
+apparent flux, compressing the dynamic range for a readable/cuttable design.
+The standard [magnitude/flux relation](https://www.astronomy.ohio-state.edu/ryden.1/ast292_1.html)
+is `flux ∝ 10^(-0.4 × magnitude)`. This is a visual size mapping, not a
+calibrated light-transmission reproduction. It uses catalog magnitudes,
+without ceremony-specific atmospheric, daylight or variability corrections.
+
+**Star-hole size** scales every radius, including the floor. At 1×,
+magnitudes 0, 3 and 6 give diameters of approximately 16.3, 8.6 and 5.0 mm.
+Zoom changes positions, not diameters. The preview reports on-panel sizes
+before support cleanup; fabrication can further alter apertures. Entries
+without a magnitude retain their original marker size. Ray styles and
+nearby-system maps retain their existing sizing. Live-drag behavior stays
+unchanged. Matching supported review: `playground-brightness-holes.svg/.png`
+and `playground-brightness-holes-cut-outline.svg`.
 
 ## Sheet supports
 

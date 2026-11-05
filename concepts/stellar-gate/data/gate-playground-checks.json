@@ -248,5 +248,6 @@
   "clipping": "All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.",
   "rotation": "First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.",
   "spread": "Both ends vertical across eight maps, three styles, two/full counts; known symmetric fixture, radial distances, single-point handling, count changes, persistence, original spacing and reset pass.",
+  "brightness": "Wedding star holes use apparent visual magnitude; equal magnitudes match, faint magnitudes stay distinct, compressed area ratio and missing-data fallback pass. Overall scale remains independent of count and zoom.",
   "controls": "Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass."
 }

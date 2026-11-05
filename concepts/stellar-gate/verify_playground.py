@@ -58,7 +58,7 @@ assert len(browser['options'])==24
 assert len({(v['map'],v['mode']) for v in browser['options']})==24
 assert browser['spreadFit']['bothVerticalBefore'] and browser['spreadFit']['bothVerticalAfterReload']
 assert all(v['viewport']==v['content'] for v in browser['mobileWidths'])
-for name in ('desktop','mobile','punched','ray-cutouts','vertical','spread','supports','supports-highlight'):
+for name in ('desktop','mobile','punched','ray-cutouts','vertical','spread','supports','supports-highlight','brightness-holes'):
     assert (ROOT/f'playground-browser-{name}.jpg').read_bytes()[:3]==b'\xff\xd8\xff'
 subprocess.run(['node','--check',str(ROOT/'gate-playground-model.js')],check=True)
 subprocess.run(['node','--check',str(ROOT/'gate-playground.js')],check=True)
@@ -66,7 +66,7 @@ subprocess.run(['node',str(ROOT/'verify_playground.js')],check=True)
 subprocess.run(['node','--check',str(ROOT/'gate-sheet.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_sheet_controls.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_gate_sheet.js')],check=True)
-for name in ('playground-supported-rays','playground-supported-cutouts','playground-supported-current'):
+for name in ('playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes'):
     doc=ET.parse(ROOT/(name+'.svg')).getroot()
     assert doc.find('.//*[@id="pg-base-material"]').get('style')=='display:none'
     assert doc.find('.//*[@id="pg-sheet-material"]').get('d')
@@ -76,12 +76,14 @@ worker=json.loads(re.search(r'<script type="application/json" id="pg-sheet-code"
 assert 'module.exports' in worker and 'GateSheet.reinforce' in worker
 assert (ROOT/'gate-sheet.js').read_text() in worker
 assert browser['sheetSupport']['restoredAfterRefresh'] and browser['sheetSupport']['highlightChecked']
+assert browser['brightnessHoles']['sizeHelpObserved']
 report=dict(status='PASS: unified local appearance playground',offline=True,maps=8,styles=['rays','holes','rayholes'],
     rotation_review='Legacy rigid rotation remains optional; current primary alignment uses fan spread.',
     spread_review='Angular fan spread aligns both boundary rays vertically; radial distances preserved, count changes recomputed, original spacing recoverable.',
     browser_review='Original 16 browser map/style cases retained; all eight new ray-cutout maps and zoom clipping checked. Prior console and responsive review at 390px and 320px retained.',
     limitations='Frame contact counts are centerline intersections, not stiffness, joint or security approval.',
     sheet_supports='Polygon bridges and curved ribs; one connected steel piece and one minimum-web core. Sub-tolerance numerical core specks removed; actual steel islands always counted. No physical strength or kerf validation.',
+    brightness_apertures='Wedding-sky punched stars use catalog apparent visual magnitude, square-root-compressed flux area above a radius floor, and independent global size scaling. No event-specific brightness reconstruction.',
     worker_sha256=hashlib.sha256(worker.encode()).hexdigest(),
     polygon_library_sha256=hashlib.sha256((ROOT/'vendor/clipper.js').read_bytes()).hexdigest(),
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})

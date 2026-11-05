@@ -37,7 +37,7 @@ for(const test of cases){
   results.push({...test,piecesBefore:r.piecesBefore,pieces:r.pieces,corePieces:r.corePieces,tabs:r.tabs,rings:r.rings,cleanupArea:r.cleanupArea});
 }
 function parseOutline(d){return d.split('Z').filter(Boolean).map(p=>{const n=p.match(/-?[\d.]+/g).map(Number),out=[];for(let i=0;i<n.length;i+=2)out.push({X:Math.round(n[i]*100),Y:Math.round(n[i+1]*100)});return out;});}
-for(const name of ['playground-supported-rays','playground-supported-cutouts','playground-supported-current']){
+for(const name of ['playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes']){
   const review=fs.readFileSync(path.join(root,name+'.svg'),'utf8');
   const tag=review.match(/<path[^>]*id="pg-sheet-material"[^>]*>/)[0];
   const outline=fs.readFileSync(path.join(root,name+'-cut-outline.svg'),'utf8');

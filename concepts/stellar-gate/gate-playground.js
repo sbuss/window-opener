@@ -126,6 +126,12 @@ function render(){
   const rayholes=state.mode==='rayholes';
   byId('pg-width-field').hidden=state.mode==='holes';
   byId('pg-size-label').textContent=rays?'Star marker size':'Star-hole size';
+  byId('pg-size-help').textContent=model.brightnessSizing?'Overall scale; individual hole sizes follow apparent sky brightness.':'Zoom changes positions; this changes marker or hole size.';
+  byId('pg-brightness-note').hidden=!model.brightnessSizing;
+  if(model.brightnessSizing){
+    const diameters=model.points.filter(p=>p.inside).map(p=>2*p.r);
+    byId('pg-brightness-note').textContent='Brighter stars → larger holes. Apparent-brightness scaling is compressed so faint stars stay visible.'+(diameters.length?' Current hole diameters: '+Math.min(...diameters).toFixed(1)+'–'+Math.max(...diameters).toFixed(1)+' mm before sheet-support cleanup.':'');
+  }
   byId('pg-zoom-help').textContent=model.map.distanceBased?(30*model.zoom).toFixed(1)+' mm per light-year. Positions scale from the handle.':'Scales sky positions from the handle. Metal widths stay fixed.';
   setAttribute('pg-ray-geometry','d',model.rayPath);setAttribute('pg-node-geometry','d',model.nodePath);
   setAttribute('pg-retained-bg','fill',rays?'black':'white');

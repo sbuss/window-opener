@@ -211,5 +211,12 @@
     "releaseOnlyVerifiedBy": "verify_sheet_controls.js",
     "pendingPreviewCopyObserved": "The live pattern stays visible until its supported outline is ready.",
     "finalStatus": "647 original steel pieces → 1 connected piece · 73 local tabs · 8 curved ribs"
+  },
+  "brightnessHoles": {
+    "mode": "holes",
+    "subject": "wedding",
+    "legend": "Brighter stars → larger holes. Apparent-brightness scaling is compressed so faint stars stay visible. Current hole diameters: 4.6–22.5 mm before sheet-support cleanup.",
+    "supportStatus": "1 original steel pieces → 1 connected piece · 1 local tabs · 19 curved ribs",
+    "sizeHelpObserved": true
   }
 }

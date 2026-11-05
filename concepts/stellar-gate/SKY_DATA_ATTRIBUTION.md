@@ -37,3 +37,7 @@ slivers and flattened cut-outline chart exports. Chart attribution remains
 as above. The separately vendored polygon code retains its Boost/JSBN
 licenses, documented in `vendor/README.md`; those licenses are not replaced
 by the chart-graphics license.
+Concept M uses HYG apparent visual magnitudes to size punched wedding-sky
+apertures with a compressed flux scale and a radius floor. The source
+catalog values and star positions are unchanged. The resulting aperture
+graphics and brightness-hole review exports retain the same attribution.

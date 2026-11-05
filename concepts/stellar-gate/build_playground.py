@@ -72,6 +72,7 @@ def scene(state,model):
         'Zoom scales star positions about the handle, while physical ray widths and marker sizes are independent. '+
         'Fan rotation turns the whole pattern around the handle without changing its shape. '+
         'Fan spread remaps the selected angular range, changing angular spacing while preserving distances from the handle. '+
+        'Punched wedding-sky star holes use a compressed apparent visual magnitude scale: brighter stars have larger apertures. '+
         'Sheet support mode adds ribs and tabs, widens undersized retained rays and removes fragile slivers; its polygon connectivity is checked. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
@@ -91,9 +92,10 @@ def build():
     supported=copy.deepcopy(data['defaults']);supported['spread']=180
     supported_holes=copy.deepcopy(supported);supported_holes['mode']='rayholes';supported_holes.update(count=484,zoom=1.1,width=2,size=2.5)
     user_view=json.loads((ROOT/'data/gate-sheet-user-view.json').read_text())['state']
-    states=[default,holes,unzoomed,rayholes,aligned,spread,supported,supported_holes,user_view]
+    bright_holes=copy.deepcopy(data['defaults']);bright_holes['mode']='holes'
+    states=[default,holes,unzoomed,rayholes,aligned,spread,supported,supported_holes,user_view,bright_holes]
     models=evaluate(states)
-    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical','playground-rays-spread','playground-supported-rays','playground-supported-cutouts','playground-supported-current']
+    names=['playground-rays','playground-punched','playground-rays-unclipped','playground-ray-cutouts','playground-rays-vertical','playground-rays-spread','playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes']
     for name,s,m in zip(names,states,models):
         svg=scene(s,m)
         (ROOT/(name+'.svg')).write_text(svg+'\n')
@@ -130,7 +132,7 @@ def build():
         ET.SubElement(out,tag('path'),d=m['sheet']['materialPath'],fill='none',stroke='black',**{'stroke-width':'.2'})
         (ROOT/(name+'-cut-outline.svg')).write_text(ET.tostring(out,encoding='unicode')+'\n')
     print(json.dumps([(name,m['frameHits'],m['free']) for name,m in zip(names,models)]))
-    print('Built standalone playground, current-URL alias and nine material review exports.')
+    print('Built standalone playground, current-URL alias and ten material review exports.')
 
 
 if __name__=='__main__':build()

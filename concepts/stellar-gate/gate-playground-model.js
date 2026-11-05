@@ -9,6 +9,12 @@ function gateCirclePath(x,y,r){
   const f=v=>Number(v.toFixed(4));
   return `M${f(x+r)} ${f(y)}a${f(r)} ${f(r)} 0 1 0 ${f(-2*r)} 0a${f(r)} ${f(r)} 0 1 0 ${f(2*r)} 0`;
 }
+function gateBrightnessHoleRadius(magnitude){
+  // Apparent flux relative to V=0 is 10^(-0.4*m). Compress its
+  // dynamic range by a square root, then map area above a 1.5 mm
+  // radius floor to that value. Overall hole scale is applied later.
+  return Math.sqrt(1.5**2+8**2*10**(-.2*magnitude));
+}
 function computeGatePlayground(data,state){
   const map=data.maps.find(m=>m.id===state.mapId)||data.maps[0];
   const n=Math.max(1,Math.min(map.points.length,Math.round(Number(state.count)||map.defaultCount)));
@@ -18,6 +24,7 @@ function computeGatePlayground(data,state){
   const rotation=Math.max(-180,Math.min(180,Number(state.rotation)||0));
   const angle=rotation*Math.PI/180,c=Math.cos(angle),s=Math.sin(angle);
   const rows=map.points.slice(0,n);
+  const brightnessSizing=state.mode==='holes'&&map.subject==='wedding';
   const directions=rows.filter(p=>p[2]!==ox||p[3]!==oy).map(p=>Math.atan2(p[2]-ox,oy-p[3])*180/Math.PI);
   const startAngle=directions.length?Math.min(...directions):0;
   const endAngle=directions.length?Math.max(...directions):0;
@@ -36,7 +43,8 @@ function computeGatePlayground(data,state){
       const theta=((180-spread)/2+(Math.atan2(dx,-dy)*180/Math.PI-startAngle)*spread/nativeSpan)*Math.PI/180;
       dx=radius*Math.sin(theta);dy=-radius*Math.cos(theta);
     }
-    const x=ox+zoom*(dx*c-dy*s),y=oy+zoom*(dx*s+dy*c),r=sr*size;
+    const x=ox+zoom*(dx*c-dy*s),y=oy+zoom*(dx*s+dy*c);
+    const r=(brightnessSizing&&Number.isFinite(mag)?gateBrightnessHoleRadius(mag):sr)*size;
     const tip=clipGateRay(ox,oy,x,y,d.width,d.height);
     const contact=x<=d.frame||x>=d.width-d.frame||y<=d.frame||y>=d.height-d.frame;
     if(contact)frameHits++;
@@ -52,6 +60,6 @@ function computeGatePlayground(data,state){
     }
     points.push({key,name,x,y,r,tip,frameContact:contact,inside:inside(x,y)});
   }
-  return {map,n,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
+  return {map,n,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
     visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};
 }

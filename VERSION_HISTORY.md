@@ -2286,3 +2286,39 @@ No star coordinates, support geometry, cut contours, assumed dimensions
 or native CAD changed. Physical validation and unresolved measurements
 remain as documented for concept K. Source/controller and matching offline
 pages are saved together; no remote push.
+
+## Stellar gate concept M — apparent-brightness star holes — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. User requested holes sized by observed
+sky brightness for punched stars in the Wedding sky constellation view.
+All four wedding-sky maps in the punched-star style now use HYG apparent
+visual magnitude. The previous capped marker formula made many faint
+stars the same size. The new continuous mapping is radius in mm =
+sqrt(1.5² + 8² × 10^(-0.2 × magnitude)), before overall size scaling.
+Area above the radius floor follows the square root of apparent flux,
+compressing the physical brightness range to keep faint apertures visible.
+It is a visual encoding of catalog magnitudes, not exact photometry at
+the wedding's time, location or atmospheric conditions.
+
+The Star-hole size slider still scales all apertures. Zoom, projected
+positions, fan spread and release-only sheet support processing retain
+their behavior. Missing magnitudes retain source radii; ray styles and
+nearby-system sizing remain unchanged. The page now explains the sizing
+and reports current on-panel diameters before support cleanup. The user's
+open 2,000-star constellation window, 1.10× zoom, 180° spread and 1× hole
+scale were preserved; observed on-panel diameters are about 4.6–22.5 mm.
+
+Validation: regression first failed against legacy radius behavior, then
+passed. Equal apparent magnitudes produce equal holes; faint magnitudes
+remain distinct; the compressed area ratio, missing-data fallback,
+independent overall scaling, fixed sizes under zoom, UI mode help and
+release-only processing pass. Root export checks include 31 supported
+geometry cases and the new supported brightness-hole SVG/PNG/cut outline.
+The current browser view renders the revised apertures and still passes
+its sheet connectivity check. Sources and matching outputs are saved
+together. No native CAD regeneration or remote push.
+
+Actual dimensions, final thickness, minimum cut apertures/slots, kerf,
+hardware holes, stiffness, hinges and reach-through protection still
+require fabricator review. The nominal floor also scales with the size
+slider; it is not a guaranteed minimum manufacturable hole diameter.
