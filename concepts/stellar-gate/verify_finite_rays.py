@@ -79,7 +79,6 @@ for layer in layers:
     previous=n
 assert visible==1000
 assert len(fragment.encode())<256*1024
-assert (ROOT/'finite-wedding-rays-fixed.html').read_text()==fragment
 from html.parser import HTMLParser
 class Scripts(HTMLParser):
     def __init__(self):super().__init__();self.blocks=[];self.active=False
@@ -99,7 +98,7 @@ for filename in ('finite-rays-renderer.js','finite-rays.js'):
     subprocess.run(['node','--check',str(ROOT/filename)],check=True)
 harness=r'''
 const fs=require('fs'),assert=require('assert'),root=process.argv[1];
-const html=fs.readFileSync(root+'/finite-wedding-rays-fixed.html','utf8');
+const html=fs.readFileSync(root+'/finite-wedding-rays.html','utf8');
 const data=JSON.parse(html.match(/<script type="application\/json" data-options>([\s\S]*?)<\/script>/)[1]);
 const script=html.match(/<script>([\s\S]*?)<\/script>/)[1];
 for(const hostThrows of [false,true]){

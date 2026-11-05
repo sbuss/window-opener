@@ -2090,3 +2090,48 @@ absent. The generated preview remains `finite-wedding-rays-fixed.html`.
 Requested the Codex right panel open that finished file; the UI tool
 reported the request queued. Root targeted checks pass. No star positions,
 material geometry, native CAD or physical validation status changed.
+
+## Stellar gate concept G — unified playground and zoom-to-frame clipping — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. User requested one page containing all
+options, both punched stars and retained rays, with distance/zoom control
+so rays can meet the frame instead of all ending as free tips. Adds an
+offline standalone playground and replaces the currently open
+`finite-wedding-rays-fixed.html` with an identical alias. The canonical
+entry is `gate-playground.html`. The legacy finite-ray fragment remains
+preserved under `finite-wedding-rays.html`; its generator no longer owns
+the current-page alias. No native CAD was regenerated.
+
+Includes eight map options across wedding-sky and historical nearby-system
+subjects, both steel patterns, variable count, 0.5–3× zoom about the handle,
+independent 2–12 mm ray width and marker/hole scale, per-style solid handle
+radius, review highlights, reset/persistence and current-preview SVG export.
+Dense wedding window and whole-sky samples each contain up to 2,000 HYG
+catalog entries. Earlier bright-star and nearby-system maps retain their
+original sample sizes and geometry before zoom. Source, normalized data,
+shared model/controller, standalone page, matching SVG/PNG reviews and
+browser review evidence are versioned together.
+
+Rays terminate at in-panel stars. When a transformed star lies beyond the
+gate, the segment clips at the outer panel rectangle and overlaps the
+40 mm perimeter frame. Punched-star voids clip to the interior to preserve
+the frame. The model reports individual centerline/frame intersections,
+not a structural rating. At the initial 1,000-star/1.45× view, 449 reach the
+frame and 551 end inside; at 1×, zero reach the frame; at 3×, 881 do.
+
+Validation: eight maps × five zooms × two styles; exact star or boundary
+termination, collinearity and no overextension, monotonic frame contact,
+boundary-touch cases, fixed sizes versus zoom, catalog-switch range-clamp
+regression, positive/negative masks, guards, persistence and reset. Actual
+browser tests cover all 16 map/style combinations, zoom, SVG download,
+zero console errors and no overflow at 390 px/320 px. Default ray, punched
+and unzoomed material renders plus desktop/mobile/punched screenshots
+saved for review. The actual downloaded SVG is included and checked.
+Root targeted export checks pass. Browser verification used a loopback-only
+server; delivered pages have no external asset or data dependency.
+
+Unresolved: true dimensions, exact venue/time, final material thickness,
+free-tip and frame-joint stiffness, merged strips and minimum slots,
+hardware, mass/hinges, finish and reach-through/security performance. More
+frame contacts do not prove all remaining tips are adequately supported.
+No supplier upload, purchase, remote repository or Git push.

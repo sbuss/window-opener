@@ -1,0 +1,42 @@
+function clipGateRay(ox,oy,x,y,width,height){
+  const dx=x-ox,dy=y-oy;
+  let t=1;
+  if(dx>0)t=Math.min(t,(width-ox)/dx);else if(dx<0)t=Math.min(t,-ox/dx);
+  if(dy>0)t=Math.min(t,(height-oy)/dy);else if(dy<0)t=Math.min(t,-oy/dy);
+  return [ox+t*dx,oy+t*dy];
+}
+function gateCirclePath(x,y,r){
+  const f=v=>Number(v.toFixed(4));
+  return `M${f(x+r)} ${f(y)}a${f(r)} ${f(r)} 0 1 0 ${f(-2*r)} 0a${f(r)} ${f(r)} 0 1 0 ${f(2*r)} 0`;
+}
+function computeGatePlayground(data,state){
+  const map=data.maps.find(m=>m.id===state.mapId)||data.maps[0];
+  const n=Math.max(1,Math.min(map.points.length,Math.round(Number(state.count)||map.defaultCount)));
+  const zoom=Math.max(.5,Math.min(3,Number(state.zoom)||1));
+  const size=Math.max(.5,Math.min(2.5,Number(state.size)||1));
+  const d=data.dimensions,[ox,oy]=d.origin;
+  const guard=Math.max(0,Math.min(300,Number(state.guards[state.mode])||0));
+  const inside=(x,y)=>x>=d.frame&&x<=d.width-d.frame&&y>=d.frame&&y<=d.height-d.frame;
+  let rayPath='',nodePath='',reviewLine='',reviewDots='',frameHits=0,visible=0,guarded=0,faintest=null;
+  const points=[];
+  for(const row of map.points.slice(0,n)){
+    const [key,name,sx,sy,sr,mag]=row;
+    const x=ox+zoom*(sx-ox),y=oy+zoom*(sy-oy),r=sr*size;
+    const tip=clipGateRay(ox,oy,x,y,d.width,d.height);
+    const contact=x<=d.frame||x>=d.width-d.frame||y<=d.frame||y>=d.height-d.frame;
+    if(contact)frameHits++;
+    if(inside(x,y)){visible++;if(Math.hypot(x-ox,y-oy)<guard)guarded++;}
+    if(mag!==null)faintest=faintest===null?mag:Math.max(faintest,mag);
+    rayPath+=`M${ox} ${oy}L${Number(tip[0].toFixed(4))} ${Number(tip[1].toFixed(4))}`;
+    if(x+r>=0&&x-r<=d.width&&y+r>=0&&y-r<=d.height)nodePath+=gateCirclePath(x,y,r);
+    const hip=key.startsWith('hip-')?Number(key.slice(4)):null;
+    const selected=state.highlight==='Rigel'?key==='hip-24436':(data.groups[state.highlight]||[]).includes(hip);
+    if(selected){
+      if(state.mode==='rays'&&state.highlight==='Rigel')reviewLine+=`M${ox} ${oy}L${Number(tip[0].toFixed(4))} ${Number(tip[1].toFixed(4))}`;
+      if(inside(x,y))reviewDots+=gateCirclePath(x,y,r+2);
+    }
+    points.push({key,name,x,y,r,tip,frameContact:contact,inside:inside(x,y)});
+  }
+  return {map,n,zoom,guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
+    visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};
+}

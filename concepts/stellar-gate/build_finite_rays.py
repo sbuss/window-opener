@@ -77,7 +77,6 @@ for(const n of data.parameters.counts){
     fragment=(ROOT/'finite-rays-template.html.in').read_text().replace('__OPTIONS__',json.dumps(options,separators=(',',':')))
     fragment=fragment.replace('__PRERENDERED_SCENE__',literal).replace('__CONTROLLER__',(ROOT/'finite-rays.js').read_text())
     (ROOT/'finite-wedding-rays.html').write_text(fragment)
-    (ROOT/'finite-wedding-rays-fixed.html').write_text(fragment)
     print('Built 500 / 1000 / 2000 previews and pre-rendered interactive review; initial geometry needs no JavaScript.')
 
 

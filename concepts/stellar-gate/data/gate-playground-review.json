@@ -1,0 +1,81 @@
+{
+  "default": {
+    "mode": "rays",
+    "subject": "wedding",
+    "mapId": "wedding-window",
+    "count": 1000,
+    "zoom": 1.45,
+    "width": 4,
+    "size": 1,
+    "guards": {
+      "rays": 220,
+      "holes": 0
+    },
+    "highlight": "none"
+  },
+  "examples": [
+    {
+      "file": "playground-rays",
+      "state": {
+        "mode": "rays",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 1000,
+        "zoom": 1.45,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0
+        },
+        "highlight": "none"
+      },
+      "stars": 1000,
+      "frame_intersections": 449,
+      "internal_endpoints": 551,
+      "visible_star_centers": 551
+    },
+    {
+      "file": "playground-punched",
+      "state": {
+        "mode": "holes",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 1000,
+        "zoom": 1.45,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0
+        },
+        "highlight": "none"
+      },
+      "stars": 1000,
+      "frame_intersections": 449,
+      "internal_endpoints": 551,
+      "visible_star_centers": 551
+    },
+    {
+      "file": "playground-rays-unclipped",
+      "state": {
+        "mode": "rays",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 1000,
+        "zoom": 1,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0
+        },
+        "highlight": "none"
+      },
+      "stars": 1000,
+      "frame_intersections": 0,
+      "internal_endpoints": 1000,
+      "visible_star_centers": 1000
+    }
+  ]
+}

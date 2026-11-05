@@ -1,0 +1,56 @@
+"""Targeted standalone page, export and source-selection verification."""
+import hashlib
+import json
+from pathlib import Path
+import re
+import struct
+import subprocess
+import xml.etree.ElementTree as ET
+
+ROOT=Path(__file__).resolve().parent
+page=(ROOT/'gate-playground.html').read_text()
+assert page.startswith('<!doctype html>')
+assert page==(ROOT/'finite-wedding-rays-fixed.html').read_text()
+assert not re.search(r'__[A-Z_]+__',page)
+assert '<script src=' not in page and '<link rel="stylesheet"' not in page
+from html.parser import HTMLParser
+class Inspect(HTMLParser):
+    def __init__(self):super().__init__();self.ids=[];self.svgs=0
+    def handle_starttag(self,t,attrs):
+        d=dict(attrs)
+        if 'id'in d:self.ids.append(d['id'])
+        if t=='svg':self.svgs+=1
+p=Inspect();p.feed(page)
+assert len(p.ids)==len(set(p.ids)) and p.svgs==1
+ns={'s':'http://www.w3.org/2000/svg'}
+for name,style in [('playground-rays','rays'),('playground-punched','holes'),('playground-rays-unclipped','rays')]:
+    svg=ET.parse(ROOT/(name+'.svg')).getroot()
+    bg=svg.find('.//*[@id="pg-retained-bg"]')
+    assert bg.get('fill')==('black' if style=='rays' else 'white')
+    holes=svg.find('.//*[@id="pg-hole-material"]')
+    assert holes.get('clip-path')=='url(#pg-interior-clip)'
+    for ident in ('pg-ray-geometry','pg-node-geometry'):
+        assert svg.find('.//*[@id="'+ident+'"]').get('d')
+    png=(ROOT/(name+'.png')).read_bytes()
+    assert png[:8]==b'\x89PNG\r\n\x1a\n' and struct.unpack('>II',png[16:24])==(1080,1380)
+download=ET.parse(ROOT/'playground-browser-export.svg').getroot()
+reference=ET.parse(ROOT/'playground-rays.svg').getroot()
+assert download.find('.//*[@data-review]') is None
+for ident in ('pg-ray-geometry','pg-node-geometry'):
+    assert download.find('.//*[@id="'+ident+'"]').get('d')==reference.find('.//*[@id="'+ident+'"]').get('d')
+assert download.find('.//*[@id="pg-rays-use"]').get('stroke-width')=='4'
+browser=json.loads((ROOT/'data/playground-browser-checks.json').read_text())
+assert len(browser['options'])==16
+assert len({(v['map'],v['mode']) for v in browser['options']})==16
+assert all(v['viewport']==v['content'] for v in browser['mobileWidths'])
+for name in ('desktop','mobile','punched'):
+    assert (ROOT/f'playground-browser-{name}.jpg').read_bytes()[:3]==b'\xff\xd8\xff'
+subprocess.run(['node','--check',str(ROOT/'gate-playground-model.js')],check=True)
+subprocess.run(['node','--check',str(ROOT/'gate-playground.js')],check=True)
+subprocess.run(['node',str(ROOT/'verify_playground.js')],check=True)
+report=dict(status='PASS: unified local appearance playground',offline=True,maps=8,styles=['rays','holes'],
+    browser_review='16 map/style combinations checked in browser; no console errors; no horizontal overflow at 390px and 320px.',
+    limitations='Frame contact counts are centerline intersections, not stiffness, joint or security approval.',
+    hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})
+(ROOT/'playground-validation.json').write_text(json.dumps(report,indent=2)+'\n')
+print('PASS: standalone offline page, current-file alias, ray/void exports, clipping and all controls.')

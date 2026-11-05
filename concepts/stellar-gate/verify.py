@@ -126,3 +126,4 @@ print('PASS: 100 directions; 61/100/49-ray SVG/PNG reviews; 14 wedding horizon c
 runpy.run_path(str(ROOT/'verify_sky_study.py'),run_name='__main__')
 runpy.run_path(str(ROOT/'verify_punched_stars.py'),run_name='__main__')
 runpy.run_path(str(ROOT/'verify_finite_rays.py'),run_name='__main__')
+runpy.run_path(str(ROOT/'verify_playground.py'),run_name='__main__')

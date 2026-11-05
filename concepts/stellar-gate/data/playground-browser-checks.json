@@ -1,0 +1,132 @@
+{
+  "options": [
+    {
+      "count": "1000",
+      "map": "wedding-window",
+      "max": "2000",
+      "mode": "rays",
+      "result": "449 of 1,000 rays reach the frame"
+    },
+    {
+      "count": "1000",
+      "map": "wedding-window",
+      "max": "2000",
+      "mode": "holes",
+      "result": "551 star centers on the panel; 449 clipped outside"
+    },
+    {
+      "count": "1000",
+      "map": "wedding-full",
+      "max": "2000",
+      "mode": "rays",
+      "result": "172 of 1,000 rays reach the frame"
+    },
+    {
+      "count": "1000",
+      "map": "wedding-full",
+      "max": "2000",
+      "mode": "holes",
+      "result": "828 star centers on the panel; 172 clipped outside"
+    },
+    {
+      "count": "100",
+      "map": "wedding-bright-window",
+      "max": "100",
+      "mode": "rays",
+      "result": "45 of 100 rays reach the frame"
+    },
+    {
+      "count": "100",
+      "map": "wedding-bright-window",
+      "max": "100",
+      "mode": "holes",
+      "result": "55 star centers on the panel; 45 clipped outside"
+    },
+    {
+      "count": "101",
+      "map": "wedding-bright-fan",
+      "max": "101",
+      "mode": "rays",
+      "result": "16 of 101 rays reach the frame"
+    },
+    {
+      "count": "101",
+      "map": "wedding-bright-fan",
+      "max": "101",
+      "mode": "holes",
+      "result": "85 star centers on the panel; 16 clipped outside"
+    },
+    {
+      "count": "61",
+      "map": "nearby-dense",
+      "max": "61",
+      "mode": "rays",
+      "result": "10 of 61 rays reach the frame"
+    },
+    {
+      "count": "61",
+      "map": "nearby-dense",
+      "max": "61",
+      "mode": "holes",
+      "result": "51 star centers on the panel; 10 clipped outside"
+    },
+    {
+      "count": "49",
+      "map": "nearby-wedding",
+      "max": "49",
+      "mode": "rays",
+      "result": "8 of 49 rays reach the frame"
+    },
+    {
+      "count": "49",
+      "map": "nearby-wedding",
+      "max": "49",
+      "mode": "holes",
+      "result": "41 star centers on the panel; 8 clipped outside"
+    },
+    {
+      "count": "100",
+      "map": "nearby-compressed",
+      "max": "100",
+      "mode": "rays",
+      "result": "13 of 100 rays reach the frame"
+    },
+    {
+      "count": "100",
+      "map": "nearby-compressed",
+      "max": "100",
+      "mode": "holes",
+      "result": "87 star centers on the panel; 13 clipped outside"
+    },
+    {
+      "count": "23",
+      "map": "nearby-window",
+      "max": "23",
+      "mode": "rays",
+      "result": "15 of 23 rays reach the frame"
+    },
+    {
+      "count": "23",
+      "map": "nearby-window",
+      "max": "23",
+      "mode": "holes",
+      "result": "8 star centers on the panel; 15 clipped outside"
+    }
+  ],
+  "mobileWidths": [
+    {
+      "viewport": 390,
+      "content": 390
+    },
+    {
+      "viewport": 320,
+      "content": 320
+    }
+  ],
+  "defaultFrameIntersections": 449,
+  "zoom3FrameIntersections": 881,
+  "starCountCatalogSwitchRegression": "1000 -> 61 -> 1000 passed",
+  "consoleErrors": [],
+  "downloadVerified": "playground-browser-export.svg",
+  "pageSha256": "4ea51ea343d27f79e016ddbff3924f139b225b162f822fba6d08c55ebdb4c32a"
+}

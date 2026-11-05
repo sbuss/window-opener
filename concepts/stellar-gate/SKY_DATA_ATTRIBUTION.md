@@ -26,3 +26,9 @@ are shared under CC BY-SA 4.0 with this attribution. This notice covers
 `finite-wedding-rays.html` and three `finite-rays-*.svg/.png` chart pairs
 also use this HYG attribution and CC BY-SA 4.0 license. Original engineering models keep
 their existing licensing. No endorsement by the catalog author is implied.
+
+The concept G `data/gate-playground.json`, `gate-playground.html`, current
+`finite-wedding-rays-fixed.html` alias, `playground-*.svg/.png` material
+views and browser review screenshots/export also carry the HYG attribution
+and CC BY-SA 4.0 license. Changes include expanded full-hemisphere selection,
+map zoom, frame clipping, style reversal for apertures and material sizing.

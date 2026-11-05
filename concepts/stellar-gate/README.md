@@ -1,4 +1,68 @@
-# Solar neighborhood gate — concepts A through F
+# Solar neighborhood gate — concepts A through G
+
+## Current playground
+
+Open **`gate-playground.html`**. The already-open
+`finite-wedding-rays-fixed.html` is an identical alias, so refreshing that
+local-file URL now loads the unified playground. Both are complete offline
+HTML pages, with no external script, font or data requests.
+
+The controls include retained rays or stars punched out of solid steel;
+wedding-sky or historical nearby-system data; all eight framing/projection
+options; star count; pattern zoom from the handle; independent ray width
+and marker/hole size; separate per-style handle guards; and review highlights.
+The initial view is 1,000 wedding-window stars at 1.45× zoom. 449 centerlines
+reach the 40 mm frame and 551 end inside. At 1× none reach the frame; at 3×,
+881 do. The page reports the changing geometric count as the slider moves.
+
+A ray ends at its transformed star when that point is in the panel. When
+zoom moves its star outside, the same finite segment is clipped to the
+outer gate rectangle, joining the perimeter band on its way there. It is
+never lengthened past an in-panel star. Clipping is computed explicitly;
+stars are not moved independently. Ray widths and physical marker sizes do
+not scale with zoom. Punched stars use the same positions but negative
+openings, clipped to the interior to preserve the outer frame.
+
+"Save preview SVG" downloads the current material illustration, with review
+highlights removed. It is not a laser toolpath or structural approval.
+Frame counts count individual centerline intersections; merged rays may
+share the same steel connection. Some interior tips remain unsupported at
+every zoom and require a real stiffness/slot/joint review before fabrication.
+
+The two dense wedding maps each support up to 2,000 stars. Other views keep
+their original sample sizes: 100/101 bright-star alternatives and 23/49/61/100
+nearby-system alternatives. Bright and faint catalog samples are not a claim
+of actual visibility in daylight or from a particular San Francisco venue.
+For distance-based nearby fans, the zoom control also reports millimeters
+per light-year; for sky maps it scales the projection uniformly.
+
+Rebuild:
+
+```sh
+python3 concepts/stellar-gate/prepare_playground.py /tmp/gate-hyg-v41.csv
+python3 concepts/stellar-gate/build_playground.py
+python3 research/verify_exports.py --gate-concept concepts/stellar-gate
+```
+
+The prior `build_finite_rays.py` now owns only the legacy
+`finite-wedding-rays.html`; it does not overwrite the current-page alias.
+Sources: `gate-playground-template.html.in`, `gate-playground-model.js`,
+`gate-playground.js`, and normalized `data/gate-playground.json`. Review
+exports: `playground-rays.svg/.png`, `playground-punched.svg/.png` and
+`playground-rays-unclipped.svg/.png`. The browser's downloaded SVG is
+retained as `playground-browser-export.svg`; desktop, punched and mobile
+browser screenshots are saved as final review artifacts.
+
+Validation includes eight maps × five zooms × two styles, exact source-star
+or frame-boundary line termination, monotonic frame contact as zoom grows,
+boundary-touch cases, fixed metal dimensions, native range-clamping when
+switching catalog sizes, guards, masks, state and reset. Browser checks cover
+all 16 map/style pairs, actual zoom and mode interaction, SVG download,
+zero console errors, and no horizontal overflow at 390 px or 320 px.
+Browser testing uses a loopback-only local server because automated browser
+navigation does not support the local `file:` URL. The delivered HTML works
+without that server. Site dimensions, thickness, joints, stiffness, finish,
+hinges/mass and security performance remain unresolved.
 
 A front elevation of a single flat steel gate infill. The Sun is at the
 handle. Dark material remains steel; the spaces between the radial beams

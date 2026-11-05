@@ -1,0 +1,250 @@
+{
+  "status": "PASS",
+  "geometryCases": [
+    {
+      "map": "wedding-window",
+      "zoom": 0.5,
+      "count": 2000,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-window",
+      "zoom": 1,
+      "count": 2000,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-window",
+      "zoom": 1.45,
+      "count": 2000,
+      "frameHits": 879
+    },
+    {
+      "map": "wedding-window",
+      "zoom": 2,
+      "count": 2000,
+      "frameHits": 1402
+    },
+    {
+      "map": "wedding-window",
+      "zoom": 3,
+      "count": 2000,
+      "frameHits": 1734
+    },
+    {
+      "map": "wedding-full",
+      "zoom": 0.5,
+      "count": 2000,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-full",
+      "zoom": 1,
+      "count": 2000,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-full",
+      "zoom": 1.45,
+      "count": 2000,
+      "frameHits": 344
+    },
+    {
+      "map": "wedding-full",
+      "zoom": 2,
+      "count": 2000,
+      "frameHits": 1116
+    },
+    {
+      "map": "wedding-full",
+      "zoom": 3,
+      "count": 2000,
+      "frameHits": 1688
+    },
+    {
+      "map": "wedding-bright-window",
+      "zoom": 0.5,
+      "count": 100,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-bright-window",
+      "zoom": 1,
+      "count": 100,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-bright-window",
+      "zoom": 1.45,
+      "count": 100,
+      "frameHits": 45
+    },
+    {
+      "map": "wedding-bright-window",
+      "zoom": 2,
+      "count": 100,
+      "frameHits": 82
+    },
+    {
+      "map": "wedding-bright-window",
+      "zoom": 3,
+      "count": 100,
+      "frameHits": 89
+    },
+    {
+      "map": "wedding-bright-fan",
+      "zoom": 0.5,
+      "count": 101,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-bright-fan",
+      "zoom": 1,
+      "count": 101,
+      "frameHits": 0
+    },
+    {
+      "map": "wedding-bright-fan",
+      "zoom": 1.45,
+      "count": 101,
+      "frameHits": 16
+    },
+    {
+      "map": "wedding-bright-fan",
+      "zoom": 2,
+      "count": 101,
+      "frameHits": 35
+    },
+    {
+      "map": "wedding-bright-fan",
+      "zoom": 3,
+      "count": 101,
+      "frameHits": 66
+    },
+    {
+      "map": "nearby-dense",
+      "zoom": 0.5,
+      "count": 61,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-dense",
+      "zoom": 1,
+      "count": 61,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-dense",
+      "zoom": 1.45,
+      "count": 61,
+      "frameHits": 10
+    },
+    {
+      "map": "nearby-dense",
+      "zoom": 2,
+      "count": 61,
+      "frameHits": 37
+    },
+    {
+      "map": "nearby-dense",
+      "zoom": 3,
+      "count": 61,
+      "frameHits": 55
+    },
+    {
+      "map": "nearby-wedding",
+      "zoom": 0.5,
+      "count": 49,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-wedding",
+      "zoom": 1,
+      "count": 49,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-wedding",
+      "zoom": 1.45,
+      "count": 49,
+      "frameHits": 8
+    },
+    {
+      "map": "nearby-wedding",
+      "zoom": 2,
+      "count": 49,
+      "frameHits": 29
+    },
+    {
+      "map": "nearby-wedding",
+      "zoom": 3,
+      "count": 49,
+      "frameHits": 45
+    },
+    {
+      "map": "nearby-compressed",
+      "zoom": 0.5,
+      "count": 100,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-compressed",
+      "zoom": 1,
+      "count": 100,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-compressed",
+      "zoom": 1.45,
+      "count": 100,
+      "frameHits": 13
+    },
+    {
+      "map": "nearby-compressed",
+      "zoom": 2,
+      "count": 100,
+      "frameHits": 60
+    },
+    {
+      "map": "nearby-compressed",
+      "zoom": 3,
+      "count": 100,
+      "frameHits": 90
+    },
+    {
+      "map": "nearby-window",
+      "zoom": 0.5,
+      "count": 23,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-window",
+      "zoom": 1,
+      "count": 23,
+      "frameHits": 0
+    },
+    {
+      "map": "nearby-window",
+      "zoom": 1.45,
+      "count": 23,
+      "frameHits": 15
+    },
+    {
+      "map": "nearby-window",
+      "zoom": 2,
+      "count": 23,
+      "frameHits": 19
+    },
+    {
+      "map": "nearby-window",
+      "zoom": 3,
+      "count": 23,
+      "frameHits": 23
+    }
+  ],
+  "defaultFrameHits": 449,
+  "unzoomedFrameHits": 0,
+  "zoom3FrameHits": 881,
+  "clipping": "All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.",
+  "controls": "Catalog-count clamping regression, both masks, independent material sizes, zoom, persistence and reset pass."
+}
