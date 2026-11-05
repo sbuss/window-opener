@@ -37,6 +37,12 @@ const a=model.computeGatePlayground(data,data.defaults);
 // selected direction exactly to the upward vertical when requested.
 const view={...data.defaults,count:484,zoom:1,rotation:0};
 const original=model.computeGatePlayground(data,view);
+const spread=model.computeGatePlayground(data,{...view,spread:180});
+const up=spread.points.reduce((a,b)=>Math.atan2(a.x-80,900-a.y)<Math.atan2(b.x-80,900-b.y)?a:b);
+const down=spread.points.reduce((a,b)=>Math.atan2(a.x-80,900-a.y)>Math.atan2(b.x-80,900-b.y)?a:b);
+assert(Math.abs(up.x-80)<1e-7&&up.y<900,'spread must put the first ray vertically up');
+assert(Math.abs(down.x-80)<1e-7&&down.y>900,'spread must put the last ray vertically down');
+for(let i=0;i<original.n;i++)assert(Math.abs(Math.hypot(original.points[i].x-80,original.points[i].y-900)-Math.hypot(spread.points[i].x-80,spread.points[i].y-900))<1e-7);
 const aligned=model.computeGatePlayground(data,{...view,rotation:-3.7661808640326346});
 const first=aligned.points.reduce((a,b)=>Math.atan2(a.x-80,900-a.y)<Math.atan2(b.x-80,900-b.y)?a:b);
 assert(Math.abs(first.x-80)<1e-7&&first.y<900,'first selected ray should point vertically up');
@@ -58,6 +64,23 @@ for(const map of data.maps)for(const count of [1,map.points.length]){
     assert(Math.hypot(p.tip[0]-80,p.tip[1]-900)<=Math.hypot(p.x-80,p.y-900)+1e-7);
   }
 }
+const fanData=clone(data);fanData.maps=[{id:'fan',points:[['a','a',180,800,3,null],['b','b',180,900,3,null],['c','c',180,1000,3,null]],defaultCount:3}];
+const fan=model.computeGatePlayground(fanData,{...data.defaults,mapId:'fan',count:3,zoom:1,spread:180});
+assert(Math.abs(fan.points[0].x-80)<1e-7&&Math.abs(fan.points[0].y-758.57864376269)<1e-7);
+assert(Math.abs(fan.points[1].x-180)<1e-7&&Math.abs(fan.points[1].y-900)<1e-7);
+assert(Math.abs(fan.points[2].x-80)<1e-7&&Math.abs(fan.points[2].y-1041.42135623731)<1e-7);
+for(const map of data.maps)for(const count of [2,map.points.length])for(const mode of ['rays','holes','rayholes']){
+  const m=model.computeGatePlayground(data,{...data.defaults,mapId:map.id,count,mode,spread:180,zoom:3});
+  const angles=m.points.map(p=>Math.atan2(p.x-80,900-p.y)*180/Math.PI);
+  assert(Math.abs(Math.min(...angles))<1e-6&&Math.abs(Math.max(...angles)-180)<1e-6);
+  for(const p of m.points){
+    assert(p.tip[0]>=-1e-7&&p.tip[0]<=900+1e-7&&p.tip[1]>=-1e-7&&p.tip[1]<=1800+1e-7);
+    assert(Math.abs((p.tip[0]-80)*(p.y-900)-(p.tip[1]-900)*(p.x-80))<1e-6);
+    assert(Math.hypot(p.tip[0]-80,p.tip[1]-900)<=Math.hypot(p.x-80,p.y-900)+1e-7);
+  }
+}
+const single=model.computeGatePlayground(data,{...data.defaults,count:1,spread:180});
+assert(!single.fitted&&single.points.every(p=>Number.isFinite(p.x)&&Number.isFinite(p.y)));
 assert.equal(a.frameHits,449);assert.equal(a.n,1000);
 assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:1}).frameHits,0);
 assert.equal(model.computeGatePlayground(data,{...data.defaults,zoom:3}).frameHits,881);
@@ -120,14 +143,20 @@ el('pg-zoom').events.change();assert(stored&&saved.modelContent.zoom===3);
 el('pg-reset').events.click();assert.equal(el('pg-count').value,'1000');
 assert.equal(el('pg-zoom').value,'1.45');
 el('pg-count').value='484';el('pg-count').events.input();
-el('pg-align-vertical').events.click();
-assert(el('pg-rotation-help').textContent.includes('points vertically up'));
-assert(Math.abs(JSON.parse(stored).rotation+3.7661808640326346)<1e-8);
+el('pg-fit-spread').events.click();
+assert(el('pg-spread-help').textContent.includes('First ray straight up; last ray straight down'));
+assert.equal(JSON.parse(stored).spread,180);assert.equal(JSON.parse(stored).rotation,0);
+el('pg-count').value='800';el('pg-count').events.input();
+assert(el('pg-spread-help').textContent.includes('First ray straight up; last ray straight down'));
 el('pg-rotation').value='10';el('pg-rotation').events.input();el('pg-rotation').events.change();
-assert.equal(saved.modelContent.rotation,10);assert(el('pg-rotation-help').textContent.includes('13.8° right'));
+assert.equal(saved.modelContent.rotation,10);
+el('pg-spread').value='170';el('pg-spread').events.input();el('pg-spread').events.change();
+assert.equal(saved.modelContent.spread,170);assert.equal(saved.modelContent.rotation,0);
+el('pg-original-spread').events.click();assert.equal(JSON.parse(stored).spread,null);
 el('pg-reset').events.click();assert.equal(el('pg-rotation').value,'0');
 fs.writeFileSync(path.join(root,'data/gate-playground-checks.json'),JSON.stringify({status:'PASS',geometryCases:geometry,defaultFrameHits:449,unzoomedFrameHits:0,zoom3FrameHits:881,
   clipping:'All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.',
   rotation:'First selected ray aligns vertically for all eight maps at minimum/full counts; rigid distances, clipping, slider, persistence and reset pass.',
+  spread:'Both ends vertical across eight maps, three styles, two/full counts; known symmetric fixture, radial distances, single-point handling, count changes, persistence, original spacing and reset pass.',
   controls:'Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass.'},null,2)+'\n');
 console.log('PASS: 8 maps × 5 zooms × 3 styles; exact star/frame clipping, fixed material sizes and unified controls.');

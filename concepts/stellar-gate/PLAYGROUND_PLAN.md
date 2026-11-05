@@ -25,9 +25,10 @@ The drawing is the main event. Zoom changes star positions, not metal widths.
 Rays stop at in-panel stars, or at the outer panel boundary if their stars
 are beyond it. Count geometric frame intersections without claiming strength.
 Punched stars cut only the interior; keep the perimeter steel intact.
-Rotate the entire pattern about the handle, preserving map shape and radial
-distances. Provide a fine rotation control and an exact first-ray-to-vertical
-action based on the currently selected stars, shared by all steel patterns.
+Spread the selected angular interval across a user-chosen fan angle while
+preserving radial distances. Fit to 180° makes both boundary rays vertical
+and recomputes when the selected stars change. Preserve original projection
+as a reset option. Keep optional rotation separate under material details.
 
 Verification: exact endpoints and clipping, monotonic frame contact with zoom,
 all source/style options, independent hole/ray masks, persistence, exports,

@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through I
+# Solar neighborhood gate — concepts A through J
 
 ## Current playground
 
@@ -12,12 +12,15 @@ rays and their terminal stars punched out of solid steel;
 wedding-sky or historical nearby-system data; all eight framing/projection
 options; star count; pattern zoom from the handle; independent ray width
 and marker/hole size; separate per-style handle guards; and review highlights.
-**Fan rotation** adjusts the whole pattern around the handle in 0.1° steps.
-**Start vertically** calculates the exact rotation that puts the first
-selected ray straight up. It preserves distances and constellation shapes,
-applies to all three steel patterns, and is saved with the other controls.
-Changing the selected stars may change the first direction; press the button
-again to realign that selection. Reset restores the original 0° orientation.
+**Fan spread** adjusts the selected angular range in 0.1° steps.
+**Fit both ends vertically** spreads it over exactly 180°: first ray up,
+last ray down. This remaps angular spacing and changes constellation shapes
+slightly, while preserving each star's distance from the handle. The fit
+recalculates when the selected map or star count changes. It applies to all
+three steel patterns and is saved with the other controls. **Original spacing**
+restores the catalog projection. An optional rotation offset remains under
+Metal and star details; the fit button resets it to zero. Old saved rotations
+from the superseded one-edge alignment control are cleared on migration.
 The initial view is 1,000 wedding-window stars at 1.45× zoom. 449 centerlines
 reach the 40 mm frame and 551 end inside. At 1× none reach the frame; at 3×,
 881 do. The page reports the changing geometric count as the slider moves.
@@ -35,7 +38,9 @@ boundary count describes cutouts meeting the frame, not steel connections.
 This style can leave narrow webs or isolated pieces that require fabrication
 review. Its matching material export is `playground-ray-cutouts.svg/.png`.
 `playground-rays-vertical.svg/.png` shows the default star selection with
-its first ray aligned vertically; the other named reviews retain 0° rotation.
+its first ray aligned by rotation (the earlier concept I study).
+`playground-rays-spread.svg/.png` shows both ends aligned vertically by
+spreading, with zero rotation. Other named reviews retain original spacing.
 
 "Save preview SVG" downloads the current material illustration, with review
 highlights removed. It is not a laser toolpath or structural approval.

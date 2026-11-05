@@ -2186,3 +2186,31 @@ after rotation, slider state, alignment persistence and reset. The root
 targeted export checks pass. Physical dimensions, minimum webs, islands,
 thickness, joints, stiffness and reach-through protection remain unverified.
 No supplier upload, remote repository or Git push.
+
+## Stellar gate concept J — spread both boundary rays to vertical — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. Corrects concept I's interpretation:
+the requested adjustment is angular spread, making both first and last
+rays vertical. Adds “Fan spread” (90–210°, 0.1° steps), “Fit both ends
+vertically” and “Original spacing”. The fit linearly maps the selected
+angular interval to 0–180° about the handle. It preserves radial distances
+and physical widths, while changing angular spacing and constellation
+shapes. It automatically recomputes for a changed star count or map and
+applies to retained rays, punched rays and punched stars. Optional rotation
+moves under details; the fit action sets rotation to zero. Old saved states
+without a spread field clear the prior mistaken one-edge rotation.
+
+The user's 484-star fan expands from 174.38524° to 180°, with both end rays
+vertical. Browser review confirms the 180° fit persists after refresh,
+retaining 1.10× zoom, 2 mm ray slots and 2.50× star-hole scale; 43 cutouts
+meet the inner frame boundary. A new default-selection spread SVG/PNG,
+browser screenshot, generators, normalized defaults and page outputs are
+versioned together. The earlier rotation-only review remains as history.
+
+Validation: regression failed before spread was implemented, then passed.
+Known symmetric fixture, preserved handle/star distances, both boundary
+directions across eight maps × three styles at two/full counts, single-ray
+degeneracy, clipping, count changes, persistence, original spacing and reset
+pass. Root targeted export checks pass. Native CAD was not regenerated.
+Actual dimensions, material thickness, islands/minimum webs, stiffness,
+joints and reach-through protection remain unverified. No remote push.

@@ -23,7 +23,7 @@ class Inspect(HTMLParser):
 p=Inspect();p.feed(page)
 assert len(p.ids)==len(set(p.ids)) and p.svgs==1
 ns={'s':'http://www.w3.org/2000/svg'}
-for name,style in [('playground-rays','rays'),('playground-punched','holes'),('playground-rays-unclipped','rays'),('playground-ray-cutouts','rayholes'),('playground-rays-vertical','rays')]:
+for name,style in [('playground-rays','rays'),('playground-punched','holes'),('playground-rays-unclipped','rays'),('playground-ray-cutouts','rayholes'),('playground-rays-vertical','rays'),('playground-rays-spread','rays')]:
     svg=ET.parse(ROOT/(name+'.svg')).getroot()
     bg=svg.find('.//*[@id="pg-retained-bg"]')
     assert bg.get('fill')==('black' if style=='rays' else 'white')
@@ -42,6 +42,11 @@ vertical=ET.parse(ROOT/'playground-rays-vertical.svg').getroot()
 tips=[tuple(map(float,p)) for p in re.findall(r'M80 900L(-?[\d.]+) (-?[\d.]+)',vertical.find('.//*[@id="pg-ray-geometry"]').get('d'))]
 assert len(tips)==1000 and any(abs(x-80)<1e-7 and y<900 for x,y in tips)
 assert all(x>=80-1e-7 for x,y in tips)
+spread=ET.parse(ROOT/'playground-rays-spread.svg').getroot()
+tips=[tuple(map(float,p)) for p in re.findall(r'M80 900L(-?[\d.]+) (-?[\d.]+)',spread.find('.//*[@id="pg-ray-geometry"]').get('d'))]
+assert len(tips)==1000
+assert any(abs(x-80)<1e-7 and y<900 for x,y in tips)
+assert any(abs(x-80)<1e-7 and y>900 for x,y in tips)
 download=ET.parse(ROOT/'playground-browser-export.svg').getroot()
 reference=ET.parse(ROOT/'playground-rays.svg').getroot()
 assert download.find('.//*[@data-review]') is None
@@ -51,14 +56,16 @@ assert download.find('.//*[@id="pg-rays-use"]').get('stroke-width')=='4'
 browser=json.loads((ROOT/'data/playground-browser-checks.json').read_text())
 assert len(browser['options'])==24
 assert len({(v['map'],v['mode']) for v in browser['options']})==24
+assert browser['spreadFit']['bothVerticalBefore'] and browser['spreadFit']['bothVerticalAfterReload']
 assert all(v['viewport']==v['content'] for v in browser['mobileWidths'])
-for name in ('desktop','mobile','punched','ray-cutouts','vertical'):
+for name in ('desktop','mobile','punched','ray-cutouts','vertical','spread'):
     assert (ROOT/f'playground-browser-{name}.jpg').read_bytes()[:3]==b'\xff\xd8\xff'
 subprocess.run(['node','--check',str(ROOT/'gate-playground-model.js')],check=True)
 subprocess.run(['node','--check',str(ROOT/'gate-playground.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_playground.js')],check=True)
 report=dict(status='PASS: unified local appearance playground',offline=True,maps=8,styles=['rays','holes','rayholes'],
-    rotation_review='Rigid rotation and exact first-ray vertical alignment verified across eight maps; browser alignment persists after refresh.',
+    rotation_review='Legacy rigid rotation remains optional; current primary alignment uses fan spread.',
+    spread_review='Angular fan spread aligns both boundary rays vertically; radial distances preserved, count changes recomputed, original spacing recoverable.',
     browser_review='Original 16 browser map/style cases retained; all eight new ray-cutout maps and zoom clipping checked. Prior console and responsive review at 390px and 320px retained.',
     limitations='Frame contact counts are centerline intersections, not stiffness, joint or security approval.',
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})

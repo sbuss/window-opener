@@ -175,5 +175,17 @@
     "boundaryIntersections": 427,
     "restoredZoom": 1
   },
-  "review": "Original 16 map/style cases retained; all eight new ray-cutout maps and zoom clipping checked in the browser."
+  "review": "Original 16 map/style cases retained; all eight new ray-cutout maps and zoom clipping checked in the browser.",
+  "spreadFit": {
+    "originalSpanDegrees": 174.4,
+    "targetSpanDegrees": 180,
+    "count": 484,
+    "zoom": 1.1,
+    "width": 2,
+    "size": 2.5,
+    "rotation": 0,
+    "bothVerticalBefore": true,
+    "bothVerticalAfterReload": true,
+    "result": "43 of 484 ray cutouts meet the frame boundary"
+  }
 }

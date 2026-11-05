@@ -35591,6 +35591,7 @@
     "count": 1000,
     "zoom": 1.45,
     "rotation": 0,
+    "spread": null,
     "width": 4,
     "size": 1,
     "guards": {
