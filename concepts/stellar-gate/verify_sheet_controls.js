@@ -28,6 +28,16 @@ vm.runInNewContext(script,{document:{getElementById:el},window:{addEventListener
   setTimeout(fn){const id=++timer;timers.set(id,fn);return id;},clearTimeout(id){timers.delete(id);}});
 const initialText=el('pg-sheet-result').textContent;
 assert(initialText.includes('1 connected piece'));assert.equal(el('pg-export-cut').disabled,false);
+const originalMaterial=el('pg-sheet-material').attrs.d,allGuides=el('pg-constellation-lines').attrs.d;
+assert(allGuides);
+el('pg-showConstellations').checked=false;el('pg-showConstellations').events.change();
+assert.equal(el('pg-constellation-lines').attrs.d,'');assert.equal(timers.size,0);
+assert.equal(el('pg-sheet-material').attrs.d,originalMaterial);assert.equal(saved.showConstellations,false);
+el('pg-showConstellations').checked=true;el('pg-showConstellations').events.change();
+el('pg-constellationFilter').value='Ori';el('pg-constellationFilter').events.change();
+assert(el('pg-constellation-lines').attrs.d&&el('pg-constellation-lines').attrs.d!==allGuides);
+assert.equal(saved.constellationFilter,'Ori');assert.equal(timers.size,0);
+el('pg-reset').events.click();assert.equal(el('pg-constellation-lines').attrs.d,allGuides);
 el('pg-count').events.pointerdown();
 el('pg-count').value='818';el('pg-count').events.input();
 assert.equal(el('pg-export-cut').disabled,true);

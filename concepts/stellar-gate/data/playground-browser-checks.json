@@ -290,5 +290,24 @@
       "supports": false
     },
     "screenshot": "playground-browser-official-time.jpg"
+  },
+  "constellationGuides": {
+    "date": "2026-11-05",
+    "toggleEnabled": true,
+    "allFiguresObserved": 15,
+    "singleSelection": "Ori",
+    "singleFigureObserved": 1,
+    "selectionRestoredAfterRefresh": true,
+    "finalSelection": "all",
+    "unchangedStarCentersOnPanel": 1795,
+    "screenshot": "playground-browser-constellations.jpg",
+    "steelPattern": "holes",
+    "supports": false,
+    "time": "2024-04-27 17:38 PDT",
+    "count": 2000,
+    "zoom": 1.1,
+    "spread": 180,
+    "size": 1,
+    "milkyWayDensity": 65
   }
 }

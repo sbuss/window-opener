@@ -55,3 +55,17 @@ are propagated to the wedding date, close foreground companions removed,
 and local sidereal rotation changes horizon selection and projection.
 The normalized subset and clock chart/export/review artifacts retain
 the HYG attribution and CC BY-SA 4.0 license above.
+
+Concept Q adds dotted constellation figure guides from the Stellarium team,
+Modern sky culture, commit `daace2add6a1bf886e8ee1934f51e9c69f818d18`:
+https://github.com/Stellarium/stellarium/blob/daace2add6a1bf886e8ee1934f51e9c69f818d18/skycultures/modern/index.json
+
+Author/license declaration:
+https://github.com/Stellarium/stellarium/blob/daace2add6a1bf886e8ee1934f51e9c69f818d18/skycultures/modern/description.md
+
+Stellarium team text and data are CC BY-SA 4.0. We retain Latin names,
+constellation identifiers and HIP line pairs, deduplicate repeated edges,
+join only selected chart stars, trim around apertures and clip to the panel.
+The normalized subset, dotted guide review charts and browser review retain
+that license and attribution. No constellation illustrations are included.
+These connections are conventional figures, not official IAU boundaries.

@@ -74,6 +74,34 @@ function gateTimeRows(data,map,minutes){
   }
   return rows;
 }
+function gateConstellationGuides(data,state,points,map){
+  const figures=[];let path='';
+  if(!state.showConstellations||map.subject!=='wedding'||!data.constellations)return {path,figures};
+  const stars=new Map(points.map(p=>[p.key,p])),d=data.dimensions;
+  const f=v=>Number(v.toFixed(4));
+  for(const group of data.constellations.groups){
+    if(state.constellationFilter&&state.constellationFilter!=='all'&&state.constellationFilter!==group.id)continue;
+    const segments=[];let figurePath='';
+    for(const [hipA,hipB] of group.segments){
+      const a=stars.get('hip-'+hipA),b=stars.get('hip-'+hipB);if(!a||!b)continue;
+      const dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);
+      let lo=(a.r+3)/length,hi=1-(b.r+3)/length;if(!Number.isFinite(lo)||lo>=hi)continue;
+      // Liang-Barsky clipping: annotate only inside the steel perimeter.
+      let valid=true;
+      for(const [p,q] of [[-dx,a.x-d.frame],[dx,d.width-d.frame-a.x],[-dy,a.y-d.frame],[dy,d.height-d.frame-a.y]]){
+        if(Math.abs(p)<1e-12){if(q<0){valid=false;break;}continue;}
+        const t=q/p;if(p<0)lo=Math.max(lo,t);else hi=Math.min(hi,t);
+        if(lo>=hi){valid=false;break;}
+      }
+      if(!valid)continue;
+      const start=[a.x+lo*dx,a.y+lo*dy],end=[a.x+hi*dx,a.y+hi*dy];
+      figurePath+=`M${f(start[0])} ${f(start[1])}L${f(end[0])} ${f(end[1])}`;
+      segments.push({from:a.key,to:b.key,a:start,b:end});
+    }
+    if(segments.length){figures.push({id:group.id,name:group.name,path:figurePath,segments});path+=figurePath;}
+  }
+  return {path,figures};
+}
 function computeGatePlayground(data,state){
   const map=data.maps.find(m=>m.id===state.mapId)||data.maps[0];
   const timeEligible=map.subject==='wedding'&&Boolean(data.timeSky)&&Boolean(map.milkyWayLayer);
@@ -164,7 +192,9 @@ function computeGatePlayground(data,state){
       if(milkyWayPoints.length>=target)break;
     }
   }
+  const guides=gateConstellationGuides(data,state,points,map);
   return {map,n,requestedCount,timeEligible,timeOffset,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,
+    constellationPath:guides.path,constellationFigures:guides.figures,
     milkyWayEligible,milkyWayEnabled,milkyWayDensity,milkyWayPoints,milkyWayPath,milkyWayCount:milkyWayPoints.length,
     guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
     visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};

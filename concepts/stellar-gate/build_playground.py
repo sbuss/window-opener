@@ -1,6 +1,7 @@
 """Build a self-contained offline playground and matching review exports."""
 import copy
 from datetime import datetime, timedelta
+import html
 import json
 from pathlib import Path
 import subprocess
@@ -65,6 +66,8 @@ def scene(state,model):
     ET.SubElement(review,tag('path'),id='pg-review-line',d=model['reviewLine'],fill='none',stroke='#e7b35b',**{'stroke-width':str(model['width']+1),'stroke-linecap':'butt'})
     ET.SubElement(review,tag('path'),id='pg-review-dots',d=model['reviewDots'],fill='#e7b35b')
     ET.SubElement(review,tag('path'),id='pg-review-supports',d=(model.get('sheet') or {}).get('supportPath','') if state.get('showSupports') else '',fill='#d8a158',opacity='.85',mask='url(#sg-steel)')
+    ET.SubElement(review,tag('path'),id='pg-constellation-lines',d=model.get('constellationPath',''),fill='none',stroke='#f1cb85',opacity='.85',
+        **{'stroke-width':'3.5','stroke-dasharray':'0 12','stroke-linecap':'round','clip-path':'url(#pg-interior-clip)','pointer-events':'none'})
     for parent in doc.iter():
         for child in list(parent):
             if child.tag==tag('path') and child.get('stroke')=='#5b6565':parent.remove(child)
@@ -80,6 +83,7 @@ def scene(state,model):
         'Punched wedding-sky star holes use a compressed apparent visual magnitude scale: brighter stars have larger apertures. '+
         'Optional Milky Way background uses fainter catalog stars near the Galactic plane, projected with the foreground sky; its density is a decorative emphasis. '+
         'The wedding clock advances the local sky with mean sidereal time and filters the geometric horizon. '+
+        'Optional dotted constellation figures are preview guides only, using Stellarium team Modern sky culture HIP connections under CC BY-SA 4.0. They do not alter steel geometry. '+
         'Sheet support mode adds ribs and tabs, widens undersized retained rays and removes fragile slivers; its polygon connectivity is checked. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
@@ -88,7 +92,7 @@ def scene(state,model):
 
 def build_clock_reviews():
     data=json.loads((ROOT/'data/gate-playground.json').read_text())
-    base=copy.deepcopy(data['defaults']);base.update(mode='holes',count=2000,zoom=1.1,spread=180,size=.7,bridgeWidth=7,supportSpacing=60)
+    base=copy.deepcopy(data['defaults']);base.update(mode='holes',count=2000,zoom=1.1,spread=180,size=.7,bridgeWidth=7,supportSpacing=60,showConstellations=False)
     before=copy.deepcopy(base);before.update(timeOffset=data['wedding']['reference_offset_minutes']-240,supports=False)
     after=copy.deepcopy(base);after.update(timeOffset=360)
     rows=[]
@@ -107,10 +111,23 @@ def build_clock_reviews():
     print('Built before-wedding and supported midnight clock reviews.')
 
 
+def build_constellation_reviews():
+    data=json.loads((ROOT/'data/gate-playground.json').read_text())
+    states=[]
+    for selection in ('all','Ori'):
+        state=copy.deepcopy(data['defaults']);state.update(mode='holes',count=2000,zoom=1.1,spread=180,size=1,supports=False,milkyWayDensity=65,showConstellations=True,constellationFilter=selection)
+        states.append(state)
+    for name,state,model in zip(('playground-constellations-all','playground-constellations-orion'),states,evaluate(states)):
+        (ROOT/(name+'.svg')).write_text(scene(state,model)+'\n')
+        subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/(name+'.png')),str(ROOT/(name+'.svg'))],check=True)
+    print('Built dotted constellation guide reviews (all figures and Orion).')
+
+
 def build():
     data=json.loads((ROOT/'data/gate-playground.json').read_text())
     default=copy.deepcopy(data['defaults'])
     default['timeOffset']=0 # Preserve the original 6 p.m. comparison studies.
+    default['showConstellations']=False
     # Preserve earlier named material studies as unsupported comparisons.
     default['supports']=False
     default['milkyWay']=False
@@ -119,12 +136,13 @@ def build():
     rayholes=copy.deepcopy(default);rayholes['mode']='rayholes'
     aligned=copy.deepcopy(default);aligned['rotation']=-evaluate([default])[0]['startAngle']
     spread=copy.deepcopy(default);spread['spread']=180
-    supported=copy.deepcopy(data['defaults']);supported.update(spread=180,timeOffset=0)
+    supported=copy.deepcopy(data['defaults']);supported.update(spread=180,timeOffset=0,showConstellations=False)
     supported_holes=copy.deepcopy(supported);supported_holes['mode']='rayholes';supported_holes.update(count=484,zoom=1.1,width=2,size=2.5)
     user_view=json.loads((ROOT/'data/gate-sheet-user-view.json').read_text())['state']
-    user_view={**user_view,'timeOffset':0}
+    user_view={**user_view,'timeOffset':0,'showConstellations':False}
     bright_holes=copy.deepcopy(data['defaults']);bright_holes['mode']='holes'
     bright_holes['timeOffset']=0
+    bright_holes['showConstellations']=False
     bright_holes['milkyWay']=False
     milky=copy.deepcopy(bright_holes);milky.update(milkyWay=True,count=2000,zoom=1.1,spread=180)
     milky_raw=copy.deepcopy(milky);milky_raw['supports']=False
@@ -139,6 +157,8 @@ def build():
     page=(ROOT/'gate-playground-template.html.in').read_text()
     initial=evaluate([data['defaults']])[0]
     page=page.replace('__MAP_OPTIONS__',options).replace('__SCENE__',scene(data['defaults'],initial))
+    constellation_options='<option value="all">All visible constellations</option>'+''.join('<option value="'+g['id']+'">'+html.escape(g['name'])+'</option>' for g in data['constellations']['groups'])
+    page=page.replace('__CONSTELLATION_OPTIONS__',constellation_options)
     page=page.replace('__INITIAL_RESULT__',f"{initial['frameHits']:,} of {initial['n']:,} rays reach the frame")
     page=page.replace('__DATA__',json.dumps(data,separators=(',',':')).replace('<','\\u003c'))
     page=page.replace('__MODEL__',(ROOT/'gate-playground-model.js').read_text()).replace('__CONTROLLER__',(ROOT/'gate-playground.js').read_text())
@@ -169,6 +189,7 @@ def build():
     print(json.dumps([(name,m['frameHits'],m['free']) for name,m in zip(names,models)]))
     print('Built standalone playground, current-URL alias and twelve material review exports.')
     build_clock_reviews()
+    build_constellation_reviews()
 
 
 if __name__=='__main__':

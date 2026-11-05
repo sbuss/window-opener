@@ -2,7 +2,7 @@ const data=JSON.parse(document.getElementById('pg-data').textContent);
 const byId=id=>document.getElementById(id);
 const weddingAnchor=data.wedding.reference_offset_minutes;
 const ui={};
-for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports','milkyWay','milkyWayDensity','timeOffset'])ui[name]=byId('pg-'+name);
+for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports','milkyWay','milkyWayDensity','timeOffset','showConstellations','constellationFilter'])ui[name]=byId('pg-'+name);
 let state=JSON.parse(JSON.stringify(data.defaults));
 let counts={};
 let sheetWorker=null,sheetTimer=null,sheetJob=0,sheetActiveKey='',lastSheet=null;
@@ -24,7 +24,8 @@ function normalize(value){
   if(!Object.prototype.hasOwnProperty.call(value,'spread'))state.rotation=0;
   if(value.spread===null)state.spread=null;
   else if(Number.isFinite(value.spread))state.spread=Math.max(90,Math.min(210,value.spread));
-  for(const key of ['supports','showSupports','milkyWay'])if(typeof value[key]==='boolean')state[key]=value[key];
+  for(const key of ['supports','showSupports','milkyWay','showConstellations'])if(typeof value[key]==='boolean')state[key]=value[key];
+  if(value.constellationFilter==='all'||data.constellations.groups.some(g=>g.id===value.constellationFilter))state.constellationFilter=value.constellationFilter;
   if(Number.isFinite(value.timeOffset))state.timeOffset=gateTimeOffset(value.timeOffset,weddingAnchor);
   if(value.guards)for(const mode of ['rays','holes','rayholes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
   if(['none','Rigel','Orion','Big Dipper'].includes(value.highlight))state.highlight=value.highlight;
@@ -155,6 +156,12 @@ function render(){
   byId('pg-zoom-help').textContent=model.map.distanceBased?(30*model.zoom).toFixed(1)+' mm per light-year. Positions scale from the handle.':'Scales sky positions from the handle. Metal widths stay fixed.';
   setAttribute('pg-ray-geometry','d',model.rayPath);setAttribute('pg-node-geometry','d',model.nodePath);
   setAttribute('pg-milkyWay-geometry','d',model.milkyWayPath);
+  byId('pg-constellation-field').hidden=model.map.subject!=='wedding';
+  ui.showConstellations.checked=state.showConstellations;
+  ui.constellationFilter.value=state.constellationFilter;ui.constellationFilter.disabled=!state.showConstellations;
+  setAttribute('pg-constellation-lines','d',model.constellationPath);
+  byId('pg-constellation-note').hidden=!state.showConstellations||model.map.subject!=='wedding';
+  byId('pg-constellation-note').textContent=model.constellationFigures.length+' constellation '+(model.constellationFigures.length===1?'figure':'figures')+' shown with dotted guides. Only selected stars are connected; figures may be cropped. Guides are excluded from steel and SVG exports.';
   setAttribute('pg-retained-bg','fill',rays?'black':'white');
   byId('pg-ray-material').style.display=rays?'':'none';byId('pg-hole-material').style.display=rays?'none':'';
   byId('pg-cut-rays-use').style.display=rayholes?'':'none';
@@ -229,7 +236,8 @@ for(const name of ['pointerup','pointercancel','lostpointercapture'])dial.addEve
 for(const [id,step] of [['back',-15],['forward',15],['return',null]])byId('pg-clock-'+id).addEventListener('click',()=>{
   rangeDragging=false;rangePreview=false;state.timeOffset=step===null?weddingAnchor:gateTimeOffset(state.timeOffset+step,weddingAnchor);render();save();
 });
-for(const key of ['supports','showSupports','milkyWay'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
+for(const key of ['supports','showSupports','milkyWay','showConstellations'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
+ui.constellationFilter.addEventListener('change',()=>{state.constellationFilter=ui.constellationFilter.value;render();save();});
 byId('pg-fit-spread').addEventListener('click',()=>{
   state.spread=180;state.rotation=0;render();save();
 });

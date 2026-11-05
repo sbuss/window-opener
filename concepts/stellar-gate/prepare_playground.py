@@ -69,6 +69,7 @@ def prepare(source):
     event={**study['event'], 'default_time':'17:38',
            'time_status':'User confirmed official marriage at 17:38 PDT on 27 April 2024.'}
     data=dict(event=event,maps=maps,groups=study['groups'],
+        constellations=json.loads((ROOT/'data/constellation-guides.json').read_text()),
         wedding=dict(local_time='17:38',utc='2024-04-28T00:38:00+00:00',reference_offset_minutes=-22),
         timeSky=json.loads((ROOT/'data/gate-time.json').read_text()),
         milkyWay=json.loads((ROOT/'data/milky-way.json').read_text()),
@@ -77,6 +78,7 @@ def prepare(source):
                       guards=dict(rays=220,holes=0,rayholes=220),highlight='none',
                       supports=True,bridgeWidth=10,minWeb=3,supportSpacing=120,showSupports=False,
                       milkyWay=True,milkyWayDensity=60,timeOffset=-22,
+                      showConstellations=True,constellationFilter='all',
                       weddingTimeUtc='2024-04-28T00:38:00+00:00',timeReferenceUtc=frame['utc']),
         source=study['source'])
     (ROOT/'data/gate-playground.json').write_text(json.dumps(data,indent=2)+'\n')

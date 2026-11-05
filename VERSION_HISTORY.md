@@ -2428,3 +2428,35 @@ The browser shows 5:38 PM PDT at zero wedding offset with the user's
 off preserved. Sources, offline pages and matching review artifacts are
 saved together. No native CAD regeneration or remote push. All unresolved
 physical dimensions and fabricator validation from prior concepts remain.
+
+## Stellar gate concept Q — dotted constellation guides — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. User requested dotted constellation
+lines. Added an enabled-by-default guide overlay with an all/single
+constellation selector, while preserving current wedding time and design
+controls. The lines connect actual selected stars after time, map zoom,
+spread and rotation, leave a gap around star apertures and clip inside
+the perimeter frame. Missing/cropped endpoints are omitted. The current
+2,000-star wedding-time view has 15 figures with drawable connections,
+versus 20 catalog constellations represented by individual stars.
+
+Source: Stellarium team Modern sky culture, pinned commit
+`daace2add6a1bf886e8ee1934f51e9c69f818d18`, text/data CC BY-SA 4.0.
+The normalized source retains 88 named figures and 695 HIP segments,
+with repeated edges removed and no illustrations or region boundaries.
+Generator, source digest, attribution, offline pages, all/Orion SVG/PNG
+reviews and browser evidence are retained in Git.
+
+Guides are review annotations, excluded from downloaded preview and cut
+SVGs. They never enter material masks, the polygon pass or support-cache
+keys. Star holes, retained rays and steel topology remain unchanged.
+Validation first failed for missing guide paths, then passed: real selected
+endpoints, interior clipping, time/zoom movement, individual selection,
+nearby-map suppression, unchanged star/ray/background paths and identical
+steel base polygons with guides on/off. Controller tests cover persistence
+and switching guides without scheduling a support calculation. Root gate
+checks include the existing 35 supported cases and matching export checks.
+Browser review confirms all 15 figures, Orion alone and saved selection
+after refresh, with the user's 5:38 p.m., 2,000-star, 1.1×, 180°, 1× hole,
+65% background and supports-off settings retained. No native CAD rebuild
+or remote push. All prior unresolved physical fabrication requirements remain.

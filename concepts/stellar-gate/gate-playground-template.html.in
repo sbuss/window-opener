@@ -50,6 +50,7 @@
         <div class="field"><label for="pg-mode">Steel pattern</label><select id="pg-mode"><option value="rays" selected>Retained rays</option><option value="holes">Stars punched out of solid steel</option><option value="rayholes">Rays punched out of solid steel</option></select></div>
         <div class="field"><label for="pg-subject">Star selection</label><select id="pg-subject"><option value="wedding" selected>Wedding sky</option><option value="nearby">Nearby star systems</option></select></div>
         <div class="field wide"><label for="pg-map">Map / projection</label><select id="pg-map">__MAP_OPTIONS__</select></div>
+        <div class="field wide" id="pg-constellation-field"><label><input id="pg-showConstellations" type="checkbox" checked> Dotted constellation lines</label><label for="pg-constellationFilter" class="help">Constellation to show</label><select id="pg-constellationFilter">__CONSTELLATION_OPTIONS__</select><p class="help">Preview guides only. Star holes and steel cutouts stay the same.</p></div>
         <div class="field wide clock-field" id="pg-clock-field">
           <span class="field-title">Wedding clock</span>
           <div class="clock-wrap"><svg id="pg-clock-dial" class="clock-dial" viewBox="0 0 180 180" aria-hidden="true">
@@ -101,10 +102,11 @@
       <p class="legend"><i></i>Retained steel &nbsp; <i class="open"></i>Cut away &nbsp; <i class="gold"></i>Review highlight</p>
       <p class="result-note" id="pg-brightness-note" hidden></p>
       <p class="result-note" id="pg-milkyWay-note" hidden></p>
+      <p class="result-note" id="pg-constellation-note" hidden></p>
     </section>
   </main>
   <footer>Assumed gate 900 × 1800 mm, 40 mm perimeter frame. Preview only; final thickness, joints, slot sizes and strength require fabrication review.<br>
-  Wedding views use the geometric horizon, not a claim of visibility in daylight. Bright-star data: <a href="https://github.com/astronexus/HYG-Database">HYG v4.1, David Nash / Astronomy Nexus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Nearby-system sample: RECONS 2012.</footer>
+  Wedding views use the geometric horizon, not a claim of visibility in daylight. Bright-star data: <a href="https://github.com/astronexus/HYG-Database">HYG v4.1, David Nash / Astronomy Nexus</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Constellation figures: <a href="https://github.com/Stellarium/stellarium/blob/daace2add6a1bf886e8ee1934f51e9c69f818d18/skycultures/modern/description.md">Stellarium team</a>, CC BY-SA 4.0. Nearby-system sample: RECONS 2012.</footer>
   <script type="application/json" id="pg-data">__DATA__</script>
   <script type="application/json" id="pg-sheet-code">__SHEET_CODE__</script>
   <script type="application/json" id="pg-initial-sheet">__INITIAL_SHEET__</script>

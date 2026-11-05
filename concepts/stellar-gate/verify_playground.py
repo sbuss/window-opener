@@ -66,6 +66,7 @@ subprocess.run(['node',str(ROOT/'verify_playground.js')],check=True)
 subprocess.run(['node','--check',str(ROOT/'gate-sheet.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_sheet_controls.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_gate_time.js')],check=True)
+subprocess.run(['node',str(ROOT/'verify_constellation_guides.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_gate_sheet.js')],check=True)
 import runpy
 runpy.run_path(str(ROOT/'verify_milky_way.py'),run_name='__main__')
@@ -82,6 +83,15 @@ assert browser['sheetSupport']['restoredAfterRefresh'] and browser['sheetSupport
 assert browser['brightnessHoles']['sizeHelpObserved']
 assert browser['milkyWay']['enabled'] and browser['milkyWay']['cutExportEnabled']
 assert browser['milkyWay']['backgroundCountsObserved']==[600,1200]
+guides=json.loads((ROOT/'data/constellation-guides.json').read_text())
+assert len(guides['groups'])==88 and len({g['id'] for g in guides['groups']})==88
+for name in ('playground-constellations-all','playground-constellations-orion'):
+    doc=ET.parse(ROOT/(name+'.svg')).getroot()
+    path=doc.find('.//*[@id="pg-constellation-lines"]')
+    assert path.get('d') and path.get('stroke-dasharray')=='0 12' and path.get('stroke-linecap')=='round'
+    review=doc.find('.//*[@data-review]');assert path in list(review.iter())
+    assert not any(e.get('id')=='pg-constellation-lines' for mask in doc.iter('{'+ns['s']+'}mask') for e in mask.iter())
+    png=(ROOT/(name+'.png')).read_bytes();assert png[:8]==b'\x89PNG\r\n\x1a\n'
 report=dict(status='PASS: unified local appearance playground',offline=True,maps=8,styles=['rays','holes','rayholes'],
     rotation_review='Legacy rigid rotation remains optional; current primary alignment uses fan spread.',
     spread_review='Angular fan spread aligns both boundary rays vertically; radial distances preserved, count changes recomputed, original spacing recoverable.',
@@ -91,6 +101,7 @@ report=dict(status='PASS: unified local appearance playground',offline=True,maps
     brightness_apertures='Wedding-sky punched stars use catalog apparent visual magnitude, square-root-compressed flux area above a radius floor, and independent global size scaling. No event-specific brightness reconstruction.',
     milky_way='Fainter HYG stars near the Galactic plane, propagated to the wedding date and projected with foreground maps. Fixed 3 mm background holes, adjustable decorative density, clearance checks and shared release-only sheet processing.',
     wedding_clock='24-hour local dial with ±12 hours from confirmed 5:38 p.m. PDT, minute resolution, geometric horizon filtering and fixed local projection reference. Gold marker and return button use official time. Source offsets retain the 6 p.m. reference with explicit epoch metadata. Supports deferred until release.',
+    constellation_guides='Optional dotted Stellarium Modern figure connections between selected HIP stars. All/single filter, transformed endpoints and interior clipping. Review-only; material polygons and cut exports unchanged.',
     worker_sha256=hashlib.sha256(worker.encode()).hexdigest(),
     polygon_library_sha256=hashlib.sha256((ROOT/'vendor/clipper.js').read_bytes()).hexdigest(),
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})

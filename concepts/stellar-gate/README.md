@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through P
+# Solar neighborhood gate — concepts A through Q
 
 The user confirmed the official marriage time as **5:38 p.m. PDT on
 27 April 2024 in San Francisco**. The current playground, clock anchor
@@ -54,6 +54,34 @@ Frame counts describe the underlying chart's centerline intersections;
 merged rays may share the same connection. With reinforcement off, interior
 tips can remain unsupported at every zoom. Supports change the actual cut
 outline and interrupt openings as necessary.
+
+## Dotted constellation guides
+
+**Dotted constellation lines** shows conventional figures in a pale gold
+preview overlay. **Constellation to show** selects all visible figures or
+one named constellation. This applies to all four Wedding sky maps and
+all three steel patterns; it is hidden for nearby-system comparisons.
+Connections use the actual selected stars after time, zoom, spread and
+rotation, with a small gap around each star and clipping inside the frame.
+Missing endpoints are omitted, so cropped or sparse figures stay partial.
+
+At the current wedding-time crop (2,000 stars, 1.1× zoom, 180° spread),
+15 figures have drawable connections. This differs from the 20 catalog
+constellations represented by stars: a single star is not a drawable figure.
+The guide toggle and selection persist. They do not change star holes,
+steel polygons, supports or the support cache. Downloaded preview and cut
+SVGs omit guides with the other review annotations. Separate guide review
+artifacts are `playground-constellations-all.svg/.png` and
+`playground-constellations-orion.svg/.png`.
+
+`data/constellation-guides.json` contains 88 figures and 695 HIP-to-HIP
+segments from the [Stellarium team's Modern sky culture](https://github.com/Stellarium/stellarium/blob/daace2add6a1bf886e8ee1934f51e9c69f818d18/skycultures/modern/index.json),
+pinned to the recorded commit and source digest. These are conventional
+figure connections, not IAU region boundaries. Only identifiers, names
+and segments are retained; no illustrations. Text/data license: CC BY-SA 4.0.
+To regenerate the normalized subset, download that pinned JSON and run
+`python3 concepts/stellar-gate/prepare_constellations.py /path/to/index.json`
+before rebuilding the playground data and HTML.
 
 ## Wedding clock
 
