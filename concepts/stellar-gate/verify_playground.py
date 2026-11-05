@@ -23,12 +23,17 @@ class Inspect(HTMLParser):
 p=Inspect();p.feed(page)
 assert len(p.ids)==len(set(p.ids)) and p.svgs==1
 ns={'s':'http://www.w3.org/2000/svg'}
-for name,style in [('playground-rays','rays'),('playground-punched','holes'),('playground-rays-unclipped','rays')]:
+for name,style in [('playground-rays','rays'),('playground-punched','holes'),('playground-rays-unclipped','rays'),('playground-ray-cutouts','rayholes')]:
     svg=ET.parse(ROOT/(name+'.svg')).getroot()
     bg=svg.find('.//*[@id="pg-retained-bg"]')
     assert bg.get('fill')==('black' if style=='rays' else 'white')
     holes=svg.find('.//*[@id="pg-hole-material"]')
     assert holes.get('clip-path')=='url(#pg-interior-clip)'
+    cut_rays=holes.find('s:use[@id="pg-cut-rays-use"]',ns)
+    assert cut_rays.get('stroke')=='black'
+    assert (cut_rays.get('style')!='display:none')==(style=='rayholes')
+    assert cut_rays.get('stroke-width')=='4'
+    assert svg.find('.//*[@id="pg-handle-guard"]').get('fill')=='white'
     for ident in ('pg-ray-geometry','pg-node-geometry'):
         assert svg.find('.//*[@id="'+ident+'"]').get('d')
     png=(ROOT/(name+'.png')).read_bytes()
@@ -40,16 +45,16 @@ for ident in ('pg-ray-geometry','pg-node-geometry'):
     assert download.find('.//*[@id="'+ident+'"]').get('d')==reference.find('.//*[@id="'+ident+'"]').get('d')
 assert download.find('.//*[@id="pg-rays-use"]').get('stroke-width')=='4'
 browser=json.loads((ROOT/'data/playground-browser-checks.json').read_text())
-assert len(browser['options'])==16
-assert len({(v['map'],v['mode']) for v in browser['options']})==16
+assert len(browser['options'])==24
+assert len({(v['map'],v['mode']) for v in browser['options']})==24
 assert all(v['viewport']==v['content'] for v in browser['mobileWidths'])
-for name in ('desktop','mobile','punched'):
+for name in ('desktop','mobile','punched','ray-cutouts'):
     assert (ROOT/f'playground-browser-{name}.jpg').read_bytes()[:3]==b'\xff\xd8\xff'
 subprocess.run(['node','--check',str(ROOT/'gate-playground-model.js')],check=True)
 subprocess.run(['node','--check',str(ROOT/'gate-playground.js')],check=True)
 subprocess.run(['node',str(ROOT/'verify_playground.js')],check=True)
-report=dict(status='PASS: unified local appearance playground',offline=True,maps=8,styles=['rays','holes'],
-    browser_review='16 map/style combinations checked in browser; no console errors; no horizontal overflow at 390px and 320px.',
+report=dict(status='PASS: unified local appearance playground',offline=True,maps=8,styles=['rays','holes','rayholes'],
+    browser_review='Original 16 browser map/style cases retained; all eight new ray-cutout maps and zoom clipping checked. Prior console and responsive review at 390px and 320px retained.',
     limitations='Frame contact counts are centerline intersections, not stiffness, joint or security approval.',
     hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in ROOT.iterdir() if 'playground' in p.name and p.name!='playground-validation.json' and p.suffix in ('.html','.svg','.png','.jpg','.js')})
 (ROOT/'playground-validation.json').write_text(json.dumps(report,indent=2)+'\n')

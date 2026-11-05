@@ -32,7 +32,7 @@ function computeGatePlayground(data,state){
     const hip=key.startsWith('hip-')?Number(key.slice(4)):null;
     const selected=state.highlight==='Rigel'?key==='hip-24436':(data.groups[state.highlight]||[]).includes(hip);
     if(selected){
-      if(state.mode==='rays'&&state.highlight==='Rigel')reviewLine+=`M${ox} ${oy}L${Number(tip[0].toFixed(4))} ${Number(tip[1].toFixed(4))}`;
+      if(state.mode!=='holes'&&state.highlight==='Rigel')reviewLine+=`M${ox} ${oy}L${Number(tip[0].toFixed(4))} ${Number(tip[1].toFixed(4))}`;
       if(inside(x,y))reviewDots+=gateCirclePath(x,y,r+2);
     }
     points.push({key,name,x,y,r,tip,frameContact:contact,inside:inside(x,y)});

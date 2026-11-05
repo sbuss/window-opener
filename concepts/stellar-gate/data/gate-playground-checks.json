@@ -246,5 +246,5 @@
   "unzoomedFrameHits": 0,
   "zoom3FrameHits": 881,
   "clipping": "All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.",
-  "controls": "Catalog-count clamping regression, both masks, independent material sizes, zoom, persistence and reset pass."
+  "controls": "Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass."
 }

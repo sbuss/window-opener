@@ -2135,3 +2135,28 @@ free-tip and frame-joint stiffness, merged strips and minimum slots,
 hardware, mass/hinges, finish and reach-through/security performance. More
 frame contacts do not prove all remaining tips are adequately supported.
 No supplier upload, purchase, remote repository or Git push.
+
+## Stellar gate concept H — punched-ray option — 2026-11-04
+
+Branch: `codex/stellar-gate-concept`. Adds “Rays punched out of solid steel”
+to the unified playground. Ray slots and terminal star holes share the
+existing star positions, finite endpoints, zoom, width and star-size controls.
+Negative openings clip to the interior, preserving the 40 mm perimeter
+frame and per-style handle guard (initial radius 220 mm). Style restoration,
+SVG preview export, review highlights and reset include the new option.
+Matching sources, normalized defaults, generated pages, SVG/PNG material
+review and a browser screenshot are saved together. No native CAD changed.
+
+Validation: eight maps × five zooms × three styles pass model checks;
+mask polarity, clipped cutouts, independent width and per-style guard
+persistence pass targeted control/export checks. Browser review covers all
+eight maps in the new style, preserving the prior 16 style/map checks.
+For the user's 484-star selection, zoom 3× gives 427 cutouts meeting the
+frame boundary; the original 1× zoom and sizing were restored for handoff.
+Root targeted export checks pass. Boundary counts for this style describe
+cutouts reaching the solid frame, not structural steel connections.
+
+Unresolved: actual gate/hardware measurements, steel thickness, minimum
+remaining webs, isolated pieces created by intersecting cuts, stiffness,
+kerf, joints and reach-through protection. This remains a visual concept,
+not a validated laser toolpath or physically proven gate. No remote push.

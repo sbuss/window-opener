@@ -22,8 +22,10 @@ for(const map of data.maps){
       assert(Math.hypot(x-80,y-900)<=Math.hypot(dx,dy)+1e-7);
       assert.equal(p.frameContact,p.x<=40||p.x>=860||p.y<=40||p.y>=1760);
     }
-    const holes=model.computeGatePlayground(data,{...s,mode:'holes'});
-    assert.equal(holes.rayPath,m.rayPath);assert.equal(holes.nodePath,m.nodePath);
+    for(const mode of ['holes','rayholes']){
+      const holes=model.computeGatePlayground(data,{...s,mode});
+      assert.equal(holes.rayPath,m.rayPath);assert.equal(holes.nodePath,m.nodePath);
+    }
     geometry.push({map:map.id,zoom,count:m.n,frameHits:m.frameHits});
   }
 }
@@ -73,8 +75,20 @@ assert.equal(el('pg-count').value,'1000');assert.equal(el('pg-count').max,'2000'
 el('pg-mode').value='holes';el('pg-mode').events.change();
 assert.equal(el('pg-retained-bg').attrs.fill,'white');assert.equal(el('pg-hole-material').style.display,'');
 assert.equal(el('pg-ray-material').style.display,'none');assert.equal(el('pg-guard').value,'0');
+assert.equal(el('pg-cut-rays-use').style.display,'none');assert.equal(el('pg-width-field').hidden,true);
+el('pg-mode').value='rayholes';el('pg-mode').events.change();
+assert.equal(el('pg-retained-bg').attrs.fill,'white');assert.equal(el('pg-cut-rays-use').style.display,'');
+assert.equal(el('pg-hole-material').style.display,'');assert.equal(el('pg-ray-material').style.display,'none');
+assert.equal(el('pg-width-field').hidden,false);assert.equal(el('pg-guard').value,'220');
+assert(el('pg-result').textContent.startsWith('449 of 1,000 ray cutouts'));
+el('pg-width').value='8';el('pg-width').events.input();
+assert.equal(el('pg-cut-rays-use').attrs['stroke-width'],'8');
+el('pg-guard').value='150';el('pg-guard').events.input();el('pg-guard').events.change();
+assert.equal(JSON.parse(stored).guards.rayholes,150);
 el('pg-mode').value='rays';el('pg-mode').events.change();
 assert.equal(el('pg-guard').value,'220');assert.equal(el('pg-retained-bg').attrs.fill,'black');
+assert.equal(el('pg-cut-rays-use').style.display,'none');
+el('pg-width').value='4';el('pg-width').events.input();
 el('pg-zoom').value='3';el('pg-zoom').events.input();
 assert(el('pg-result').textContent.startsWith('881 '));assert.equal(el('pg-rays-use').attrs['stroke-width'],'4');
 el('pg-zoom').events.change();assert(stored&&saved.modelContent.zoom===3);
@@ -82,5 +96,5 @@ el('pg-reset').events.click();assert.equal(el('pg-count').value,'1000');
 assert.equal(el('pg-zoom').value,'1.45');
 fs.writeFileSync(path.join(root,'data/gate-playground-checks.json'),JSON.stringify({status:'PASS',geometryCases:geometry,defaultFrameHits:449,unzoomedFrameHits:0,zoom3FrameHits:881,
   clipping:'All endpoints stop at the source star or outer gate boundary; frame-touch boundary included.',
-  controls:'Catalog-count clamping regression, both masks, independent material sizes, zoom, persistence and reset pass.'},null,2)+'\n');
-console.log('PASS: 8 maps × 5 zooms × 2 styles; exact star/frame clipping, fixed material sizes and unified controls.');
+  controls:'Catalog-count clamping regression, all three styles, independent material sizes, zoom, per-style guards, persistence and reset pass.'},null,2)+'\n');
+console.log('PASS: 8 maps × 5 zooms × 3 styles; exact star/frame clipping, fixed material sizes and unified controls.');

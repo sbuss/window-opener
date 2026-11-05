@@ -42,7 +42,7 @@
   <main>
     <aside aria-label="Gate design controls">
       <div class="controls-grid">
-        <div class="field"><label for="pg-mode">Steel pattern</label><select id="pg-mode"><option value="rays" selected>Retained rays</option><option value="holes">Stars punched out of solid steel</option></select></div>
+        <div class="field"><label for="pg-mode">Steel pattern</label><select id="pg-mode"><option value="rays" selected>Retained rays</option><option value="holes">Stars punched out of solid steel</option><option value="rayholes">Rays punched out of solid steel</option></select></div>
         <div class="field"><label for="pg-subject">Star selection</label><select id="pg-subject"><option value="wedding" selected>Wedding sky</option><option value="nearby">Nearby star systems</option></select></div>
         <div class="field wide"><label for="pg-map">Map / projection</label><select id="pg-map">__MAP_OPTIONS__</select></div>
         <div class="field wide"><div class="range-title"><label for="pg-count">Star count</label><output id="pg-count-value" for="pg-count">1,000 / 2,000</output></div><input id="pg-count" type="range" min="1" max="2000" step="1" value="1000"></div>

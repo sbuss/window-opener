@@ -4,25 +4,29 @@
   "maps": 8,
   "styles": [
     "rays",
-    "holes"
+    "holes",
+    "rayholes"
   ],
-  "browser_review": "16 map/style combinations checked in browser; no console errors; no horizontal overflow at 390px and 320px.",
+  "browser_review": "Original 16 browser map/style cases retained; all eight new ray-cutout maps and zoom clipping checked. Prior console and responsive review at 390px and 320px retained.",
   "limitations": "Frame contact counts are centerline intersections, not stiffness, joint or security approval.",
   "hashes": {
-    "playground-rays-unclipped.svg": "7cc0a8ebdaebdff9a29e4b81cbe9520586d05da69c8a0b18d3f696c110f40aab",
-    "playground-rays.svg": "c16ed687c838f20603585a22061b9a49933d7897f6b5a4451872d114daf0af2b",
-    "gate-playground-model.js": "59aa18c66584dc6a07f462f6ba7bb6dac0cca4a0bda0f80093774e8bb0227291",
+    "playground-rays-unclipped.svg": "8736beae0a2c9e48ca5d12e0a42b84688e0bb21cdd646d0b3a2fa1d4497153c5",
+    "playground-ray-cutouts.svg": "3b5e4027ba4de6844b4c5f030581b92c2055f348b064ad5621fa25b26ab2d195",
+    "playground-rays.svg": "0bf077327f60e4ff804fc3b4a048fbf6b62ba23786b0846967eca44518389d77",
+    "playground-browser-ray-cutouts.jpg": "72bba9501cbac25f4ec921573c97a50ebb4e4a9abe97729132ae20235c13ee81",
+    "gate-playground-model.js": "bed4419e0ef0b30a8823dbebf626ada2c1c9fe2ce3f8384324b3e3b406a0c087",
     "playground-rays.png": "8f35f5fc623ab8aa37dbc47606f87ef57d190eb574b0923e6001042f8e4aecc5",
     "playground-browser-punched.jpg": "658a90e2a488ae1f72bf31bffac5e49df20ce5ab9c3b08c63bdf8e785009c8a9",
-    "gate-playground.html": "4ea51ea343d27f79e016ddbff3924f139b225b162f822fba6d08c55ebdb4c32a",
+    "gate-playground.html": "c0a2ad8d9141cc514a614e17fb298b589af3d40138a2836e3a477b811fd83225",
+    "playground-ray-cutouts.png": "b7584c93e8f83a9a7015e4dd57e1ca835250e79b33e563baf0ccdae17bc4ddc5",
     "playground-rays-unclipped.png": "2c16cf9660cb68f4dc028b38d2c16f300d883fcce1f1f69f01c760c8655d9889",
     "playground-browser-mobile.jpg": "82898096ae262bf52eacb9c0513112b1b63452f01912b6538ff66cf64a6c4d39",
-    "verify_playground.js": "339ae4645dafc8ac33f92ad308b0e4f78389c65e0a3de3eeab5c76787a6bc389",
+    "verify_playground.js": "89c751d861054e6e8bb58f157be2475c7c59de6b336593a8b800cf9f4f6ca60e",
     "playground-browser-desktop.jpg": "af216ee2088722478aea4e7814fdbd510dd8283e78fcfdc3c3a0a910846adb5c",
     "playground-browser-export.png": "8f35f5fc623ab8aa37dbc47606f87ef57d190eb574b0923e6001042f8e4aecc5",
-    "playground-punched.svg": "8f6db2163f977cc75618983d74d6a4af4ee96e61e90c15c0187e1da810764646",
+    "playground-punched.svg": "6935f1286fc9f24b5a8974df256aeebd35df5587fbbfb0a12a0b6ca15f714757",
     "playground-punched.png": "6f39106ba2b1456caa6d26e8c337749ade622fdc4e76ed36460dfe2a5237d5cd",
     "playground-browser-export.svg": "fd7801c0b2d1a30cf394ecdfa6c3d6b71742af75778098be2283fffea447b2d1",
-    "gate-playground.js": "e9e4523b6ccad874e2d79612e27d7009ad89e3943d549d8991ef8a8e2b270c93"
+    "gate-playground.js": "4521a226be0bd4b6efae58e59e5da918e7ff360e000760c829bfb5d9c34157ac"
   }
 }

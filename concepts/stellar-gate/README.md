@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through G
+# Solar neighborhood gate — concepts A through H
 
 ## Current playground
 
@@ -7,7 +7,8 @@ Open **`gate-playground.html`**. The already-open
 local-file URL now loads the unified playground. Both are complete offline
 HTML pages, with no external script, font or data requests.
 
-The controls include retained rays or stars punched out of solid steel;
+The controls include retained rays, stars punched out of solid steel, or
+rays and their terminal stars punched out of solid steel;
 wedding-sky or historical nearby-system data; all eight framing/projection
 options; star count; pattern zoom from the handle; independent ray width
 and marker/hole size; separate per-style handle guards; and review highlights.
@@ -22,6 +23,11 @@ never lengthened past an in-panel star. Clipping is computed explicitly;
 stars are not moved independently. Ray widths and physical marker sizes do
 not scale with zoom. Punched stars use the same positions but negative
 openings, clipped to the interior to preserve the outer frame.
+Punched rays use the same finite segments and width control, with negative
+openings clipped at the solid frame and adjustable handle guard. Their
+boundary count describes cutouts meeting the frame, not steel connections.
+This style can leave narrow webs or isolated pieces that require fabrication
+review. Its matching material export is `playground-ray-cutouts.svg/.png`.
 
 "Save preview SVG" downloads the current material illustration, with review
 highlights removed. It is not a laser toolpath or structural approval.

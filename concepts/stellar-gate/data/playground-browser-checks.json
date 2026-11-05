@@ -111,6 +111,46 @@
       "max": "23",
       "mode": "holes",
       "result": "8 star centers on the panel; 15 clipped outside"
+    },
+    {
+      "map": "wedding-window",
+      "mode": "rayholes",
+      "result": "0 of 484 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "wedding-full",
+      "mode": "rayholes",
+      "result": "0 of 1,000 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "wedding-bright-window",
+      "mode": "rayholes",
+      "result": "0 of 100 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "wedding-bright-fan",
+      "mode": "rayholes",
+      "result": "0 of 101 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "nearby-dense",
+      "mode": "rayholes",
+      "result": "0 of 61 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "nearby-wedding",
+      "mode": "rayholes",
+      "result": "0 of 49 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "nearby-compressed",
+      "mode": "rayholes",
+      "result": "0 of 100 ray cutouts meet the frame boundary"
+    },
+    {
+      "map": "nearby-window",
+      "mode": "rayholes",
+      "result": "0 of 23 ray cutouts meet the frame boundary"
     }
   ],
   "mobileWidths": [
@@ -128,5 +168,12 @@
   "starCountCatalogSwitchRegression": "1000 -> 61 -> 1000 passed",
   "consoleErrors": [],
   "downloadVerified": "playground-browser-export.svg",
-  "pageSha256": "4ea51ea343d27f79e016ddbff3924f139b225b162f822fba6d08c55ebdb4c32a"
+  "pageSha256": "4ea51ea343d27f79e016ddbff3924f139b225b162f822fba6d08c55ebdb4c32a",
+  "rayCutoutZoom": {
+    "count": 484,
+    "zoom": 3,
+    "boundaryIntersections": 427,
+    "restoredZoom": 1
+  },
+  "review": "Original 16 map/style cases retained; all eight new ray-cutout maps and zoom clipping checked in the browser."
 }

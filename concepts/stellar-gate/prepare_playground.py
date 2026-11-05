@@ -67,7 +67,7 @@ def prepare(source):
     data=dict(event=study['event'],maps=maps,groups=study['groups'],
         dimensions=dict(width=900,height=1800,frame=40,origin=[80,900]),
         defaults=dict(mode='rays',subject='wedding',mapId='wedding-window',count=1000,zoom=1.45,width=4,size=1,
-                      guards=dict(rays=220,holes=0),highlight='none'),
+                      guards=dict(rays=220,holes=0,rayholes=220),highlight='none'),
         source=study['source'])
     (ROOT/'data/gate-playground.json').write_text(json.dumps(data,indent=2)+'\n')
     print('Prepared',len(maps),'map options:',[(m['id'],len(m['points'])) for m in maps])

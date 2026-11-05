@@ -9,7 +9,8 @@
     "size": 1,
     "guards": {
       "rays": 220,
-      "holes": 0
+      "holes": 0,
+      "rayholes": 220
     },
     "highlight": "none"
   },
@@ -26,7 +27,8 @@
         "size": 1,
         "guards": {
           "rays": 220,
-          "holes": 0
+          "holes": 0,
+          "rayholes": 220
         },
         "highlight": "none"
       },
@@ -47,7 +49,8 @@
         "size": 1,
         "guards": {
           "rays": 220,
-          "holes": 0
+          "holes": 0,
+          "rayholes": 220
         },
         "highlight": "none"
       },
@@ -68,7 +71,8 @@
         "size": 1,
         "guards": {
           "rays": 220,
-          "holes": 0
+          "holes": 0,
+          "rayholes": 220
         },
         "highlight": "none"
       },
@@ -76,6 +80,28 @@
       "frame_intersections": 0,
       "internal_endpoints": 1000,
       "visible_star_centers": 1000
+    },
+    {
+      "file": "playground-ray-cutouts",
+      "state": {
+        "mode": "rayholes",
+        "subject": "wedding",
+        "mapId": "wedding-window",
+        "count": 1000,
+        "zoom": 1.45,
+        "width": 4,
+        "size": 1,
+        "guards": {
+          "rays": 220,
+          "holes": 0,
+          "rayholes": 220
+        },
+        "highlight": "none"
+      },
+      "stars": 1000,
+      "frame_intersections": 449,
+      "internal_endpoints": 551,
+      "visible_star_centers": 551
     }
   ]
 }

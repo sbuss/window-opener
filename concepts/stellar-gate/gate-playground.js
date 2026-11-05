@@ -6,12 +6,12 @@ let state=JSON.parse(JSON.stringify(data.defaults));
 let counts={};
 function normalize(value){
   if(!value||typeof value!=='object')return;
-  if(['rays','holes'].includes(value.mode))state.mode=value.mode;
+  if(['rays','holes','rayholes'].includes(value.mode))state.mode=value.mode;
   if(data.maps.some(m=>m.id===value.mapId)){state.mapId=value.mapId;state.subject=data.maps.find(m=>m.id===value.mapId).subject;}
   for(const [key,min,max] of [['count',1,2000],['zoom',.5,3],['width',2,12],['size',.5,2.5]]){
     if(Number.isFinite(value[key]))state[key]=Math.max(min,Math.min(max,value[key]));
   }
-  if(value.guards)for(const mode of ['rays','holes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
+  if(value.guards)for(const mode of ['rays','holes','rayholes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
   if(['none','Rigel','Orion','Big Dipper'].includes(value.highlight))state.highlight=value.highlight;
 }
 try{
@@ -43,20 +43,23 @@ function render(){
   byId('pg-width-value').textContent=model.width+' mm';byId('pg-size-value').textContent=Number(state.size).toFixed(2)+'×';
   byId('pg-guard-value').textContent=model.guard+' mm';
   const rays=state.mode==='rays';
-  byId('pg-width-field').hidden=!rays;
+  const rayholes=state.mode==='rayholes';
+  byId('pg-width-field').hidden=state.mode==='holes';
   byId('pg-size-label').textContent=rays?'Star marker size':'Star-hole size';
   byId('pg-zoom-help').textContent=model.map.distanceBased?(30*model.zoom).toFixed(1)+' mm per light-year. Positions scale from the handle.':'Scales sky positions from the handle. Metal widths stay fixed.';
   setAttribute('pg-ray-geometry','d',model.rayPath);setAttribute('pg-node-geometry','d',model.nodePath);
   setAttribute('pg-retained-bg','fill',rays?'black':'white');
   byId('pg-ray-material').style.display=rays?'':'none';byId('pg-hole-material').style.display=rays?'none':'';
+  byId('pg-cut-rays-use').style.display=rayholes?'':'none';
   byId('pg-latch-stile').style.display=rays?'':'none';setAttribute('pg-handle-guard','r',model.guard);
   setAttribute('pg-rays-use','stroke-width',model.width);
+  setAttribute('pg-cut-rays-use','stroke-width',model.width);
   setAttribute('pg-review-line','d',model.reviewLine);setAttribute('pg-review-line','stroke-width',model.width+1);
   setAttribute('pg-review-dots','d',model.reviewDots);
-  byId('pg-result').textContent=rays?model.frameHits.toLocaleString()+' of '+model.n.toLocaleString()+' rays reach the frame':model.visible.toLocaleString()+' star centers on the panel; '+(model.n-model.visible).toLocaleString()+' clipped outside';
-  byId('pg-result-note').textContent=rays?model.free.toLocaleString()+' rays end inside the panel. Frame contacts count centerline intersections, including merged rays; this is not a strength check.':(model.guarded?model.guarded+' centers fall within the solid handle area. ':'')+'Round openings are clipped to keep the perimeter frame solid.';
+  byId('pg-result').textContent=rays?model.frameHits.toLocaleString()+' of '+model.n.toLocaleString()+' rays reach the frame':rayholes?model.frameHits.toLocaleString()+' of '+model.n.toLocaleString()+' ray cutouts meet the frame boundary':model.visible.toLocaleString()+' star centers on the panel; '+(model.n-model.visible).toLocaleString()+' clipped outside';
+  byId('pg-result-note').textContent=rays?model.free.toLocaleString()+' rays end inside the panel. Frame contacts count centerline intersections, including merged rays; this is not a strength check.':rayholes?'Ray and star openings stop at the solid perimeter frame and handle guard. Remaining steel webs and isolated pieces need fabrication review.':(model.guarded?model.guarded+' centers fall within the solid handle area. ':'')+'Round openings are clipped to keep the perimeter frame solid.';
   byId('pg-source-note').textContent=model.faintest!==null?'Faintest selected star: V '+model.faintest.toFixed(2)+'. Catalog brightness does not imply actual visibility at the ceremony.':'Nearby-system sample from RECONS 2012. This is a historical catalog selection.';
-  byId('pg-chart-title').textContent=(rays?'Retained rays':'Star cutouts')+', '+model.n+' stars, zoom '+model.zoom.toFixed(2);
+  byId('pg-chart-title').textContent=(rays?'Retained rays':rayholes?'Ray cutouts':'Star cutouts')+', '+model.n+' stars, zoom '+model.zoom.toFixed(2);
   // Exposed only as local DOM values for inspection/export, not an external API.
   byId('pg-scene').dataset.frameHits=String(model.frameHits);byId('pg-scene').dataset.count=String(model.n);
 }

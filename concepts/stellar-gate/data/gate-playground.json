@@ -35594,7 +35594,8 @@
     "size": 1,
     "guards": {
       "rays": 220,
-      "holes": 0
+      "holes": 0,
+      "rayholes": 220
     },
     "highlight": "none"
   },
