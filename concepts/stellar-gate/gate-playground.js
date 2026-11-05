@@ -5,6 +5,7 @@ for(const name of ['mode','subject','map','count','zoom','spread','rotation','wi
 let state=JSON.parse(JSON.stringify(data.defaults));
 let counts={};
 let sheetWorker=null,sheetTimer=null,sheetJob=0,sheetActiveKey='',lastSheet=null;
+let rangeDragging=false,rangePreview=false;
 const sheetCache=new Map();
 const sheetKey=s=>JSON.stringify([s.mode,s.mapId,s.count,s.zoom,s.spread,s.rotation,s.width,s.size,s.guards[s.mode],s.bridgeWidth,s.minWeb,s.supportSpacing]);
 try{
@@ -34,6 +35,15 @@ try{
   if(saved&&saved.modelContent&&saved.modelContent.concept==='stellar-gate-g')normalize(saved.modelContent);
 }catch(e){/* Optional host state. */}
 function setAttribute(id,name,value){byId(id).setAttribute(name,String(value));}
+function cancelSheet(){
+  if(sheetTimer!==null)clearTimeout(sheetTimer);sheetTimer=null;
+  if(sheetWorker)sheetWorker.terminate();sheetWorker=null;sheetActiveKey='';sheetJob++;
+}
+function showRawSheet(){
+  byId('pg-base-material').style.display='';byId('pg-sheet-mask').style.display='none';
+  setAttribute('pg-review-supports','d','');byId('pg-scene').style.opacity='1';lastSheet=null;
+  byId('pg-export-cut').disabled=true;
+}
 function paintSheet(sheet){
   lastSheet=sheet;
   setAttribute('pg-sheet-material','d',sheet.materialPath);
@@ -43,29 +53,28 @@ function paintSheet(sheet){
   byId('pg-sheet-result').textContent=sheet.ok?sheet.piecesBefore+' original steel pieces → 1 connected piece · '+sheet.tabs+' local tabs · '+sheet.rings+' curved ribs':'Support repair needs review: '+sheet.pieces+' steel pieces; '+sheet.corePieces+' width cores';
   byId('pg-sheet-note').textContent=sheet.minWeb+' mm minimum-web core checked in the 2D outline; '+sheet.bridgeWidth+' mm bridges. Fragile slivers are opened up and undersized retained rays widened. Assumed 3 mm sheet; strength, kerf and final dimensions require fabricator review.';
 }
-function updateSheet(model){
+function updateSheet(model,previewOnly=false){
   if(!state.supports){
-    if(sheetTimer)clearTimeout(sheetTimer);sheetTimer=null;
-    if(sheetWorker)sheetWorker.terminate();sheetWorker=null;sheetActiveKey='';sheetJob++;
-    byId('pg-base-material').style.display='';byId('pg-sheet-mask').style.display='none';
-    setAttribute('pg-review-supports','d','');byId('pg-scene').style.opacity='1';byId('pg-export').disabled=false;
-    lastSheet=null;byId('pg-export-cut').disabled=true;
+    cancelSheet();showRawSheet();byId('pg-export').disabled=false;
     byId('pg-sheet-result').textContent='Supports off — original geometry';
     byId('pg-sheet-note').textContent='Original view can contain floating pieces, narrow webs and unsupported tips.';return;
   }
+  if(previewOnly){
+    cancelSheet();showRawSheet();byId('pg-export').disabled=true;
+    byId('pg-sheet-result').textContent='Live preview — release the slider to apply sheet supports';
+    byId('pg-sheet-note').textContent='Showing the original star pattern while you adjust it.';return;
+  }
   const key=sheetKey(state),cached=sheetCache.get(key);
   if(cached){
-    if(sheetTimer)clearTimeout(sheetTimer);sheetTimer=null;
-    if(sheetWorker)sheetWorker.terminate();sheetWorker=null;sheetActiveKey='';sheetJob++;
+    cancelSheet();
     paintSheet(cached);return;
   }
   if(key===sheetActiveKey)return;
-  if(sheetTimer)clearTimeout(sheetTimer);
-  if(sheetWorker)sheetWorker.terminate();sheetWorker=null;
-  const job=++sheetJob;sheetActiveKey=key;
-  byId('pg-scene').style.opacity='.5';byId('pg-export').disabled=true;byId('pg-export-cut').disabled=true;lastSheet=null;
+  cancelSheet();
+  const job=sheetJob;sheetActiveKey=key;
+  showRawSheet();byId('pg-export').disabled=true;
   byId('pg-sheet-result').textContent='Updating supports and checking steel connectivity…';
-  byId('pg-sheet-note').textContent='Preview export will be available when the support check finishes.';
+  byId('pg-sheet-note').textContent='The live pattern stays visible until its supported outline is ready.';
   if(typeof Worker==='undefined'){byId('pg-sheet-result').textContent='Support checking requires browser worker support.';sheetActiveKey='';return;}
   sheetTimer=setTimeout(()=>{
     sheetTimer=null;
@@ -81,7 +90,7 @@ function updateSheet(model){
     };
     sheetWorker.onerror=()=>{if(job===sheetJob){sheetActiveKey='';byId('pg-sheet-result').textContent='Support check could not finish. Adjust the pattern or switch supports off to compare.';}};
     sheetWorker.postMessage({data,state:JSON.parse(JSON.stringify(state))});
-  },180);
+  },0);
 }
 function updateMapOptions(){
   const options=Array.from(ui.map.options);
@@ -133,7 +142,7 @@ function render(){
   byId('pg-chart-title').textContent=(rays?'Retained rays':rayholes?'Ray cutouts':'Star cutouts')+', '+model.n+' stars, zoom '+model.zoom.toFixed(2)+', spread '+model.spread.toFixed(1)+'°, rotation '+model.rotation.toFixed(1)+'°';
   // Exposed only as local DOM values for inspection/export, not an external API.
   byId('pg-scene').dataset.frameHits=String(model.frameHits);byId('pg-scene').dataset.count=String(model.n);
-  updateSheet(model);
+  updateSheet(model,rangeDragging||rangePreview);
 }
 function save(){
   try{localStorage.setItem('stellar-gate-playground-v1',JSON.stringify(state));}catch(e){}
@@ -151,20 +160,32 @@ ui.subject.addEventListener('change',()=>{
   const map=data.maps.find(m=>m.id===state.mapId);state.count=counts[state.mapId]||map.defaultCount;render();save();
 });
 ui.mode.addEventListener('change',()=>{state.mode=ui.mode.value;render();save();});
-for(const key of ['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing']){
-  ui[key].addEventListener('input',()=>{state[key]=Number(ui[key].value);render();});
-  ui[key].addEventListener('change',save);
+function finishRange(){
+  if(!rangeDragging&&!rangePreview)return;
+  rangeDragging=false;rangePreview=false;render();save();
 }
+const ranges=['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing','spread','guard'];
+for(const key of ranges){
+  ui[key].addEventListener('pointerdown',()=>{rangeDragging=true;rangePreview=true;render();});
+  ui[key].addEventListener('input',()=>{
+    if(key==='guard')state.guards[state.mode]=Number(ui.guard.value);
+    else{state[key]=Number(ui[key].value);if(key==='spread')state.rotation=0;}
+    rangePreview=true;render();
+  });
+  // Native range change commits keyboard/accessibility edits. During a
+  // pointer drag, wait for pointerup even if change fires first.
+  ui[key].addEventListener('change',()=>{if(!rangeDragging)finishRange();});
+}
+window.addEventListener('pointerup',finishRange);
+window.addEventListener('pointercancel',finishRange);
+window.addEventListener('blur',finishRange);
 for(const key of ['supports','showSupports'])ui[key].addEventListener('change',()=>{state[key]=ui[key].checked;render();save();});
-ui.spread.addEventListener('input',()=>{state.spread=Number(ui.spread.value);state.rotation=0;render();});
-ui.spread.addEventListener('change',save);
 byId('pg-fit-spread').addEventListener('click',()=>{
   state.spread=180;state.rotation=0;render();save();
 });
 byId('pg-original-spread').addEventListener('click',()=>{state.spread=null;state.rotation=0;render();save();});
-ui.guard.addEventListener('input',()=>{state.guards[state.mode]=Number(ui.guard.value);render();});ui.guard.addEventListener('change',save);
 ui.highlight.addEventListener('change',()=>{state.highlight=ui.highlight.value;render();save();});
-byId('pg-reset').addEventListener('click',()=>{state=JSON.parse(JSON.stringify(data.defaults));counts={};render();save();});
+byId('pg-reset').addEventListener('click',()=>{rangeDragging=false;rangePreview=false;state=JSON.parse(JSON.stringify(data.defaults));counts={};render();save();});
 byId('pg-export').addEventListener('click',()=>{
   const svg=byId('pg-scene').querySelector('svg').cloneNode(true);svg.querySelector('[data-review]').remove();
   const blob=new Blob([new XMLSerializer().serializeToString(svg)],{type:'image/svg+xml'});

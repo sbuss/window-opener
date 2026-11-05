@@ -35,7 +35,9 @@ polygon connectivity, including nested islands, plus a minimum-width core.
 Opening fragile slivers and widening undersized retained rays are explicit
 material edits. Keep an unsupported comparison toggle and support highlight.
 Use a background worker, cancel stale jobs and gate cut-outline export on
-the current result. Default guesses: 3 mm sheet, 10 mm bridges, 120 mm
+the current result. Show live raw geometry while a range is held; run no
+filtering until release. Keep that raw preview visible while computing.
+Default guesses: 3 mm sheet, 10 mm bridges, 120 mm
 radial spacing and 3 mm minimum web. These require fabricator review.
 
 Verification: exact endpoints and clipping, monotonic frame contact with zoom,

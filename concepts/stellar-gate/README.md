@@ -78,8 +78,13 @@ and 484-star punched-ray supported comparisons are also saved.
 
 **Save cut-outline SVG** exports closed boundaries at 900 × 1800 mm,
 without review colors. Export is enabled only after the current support
-check passes. The background worker cancels stale work when controls
-change. Support highlights are amber; they are removed from exports.
+check passes. While a slider is held, the unfiltered star/ray pattern
+updates immediately at full opacity. No support work is scheduled during
+the drag, including pauses with the mouse still held. Release starts one
+background calculation for the final value; the live pattern remains
+visible until its supported outline is ready. Keyboard/accessibility range
+changes also commit. Starting another drag cancels stale work immediately.
+Support highlights are amber; they are removed from exports.
 
 These contours require actual dimensions, lock/hinge mounting details,
 kerf, minimum cut slots, final thickness, mass, stiffness, deflection,

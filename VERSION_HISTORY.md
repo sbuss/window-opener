@@ -2258,3 +2258,31 @@ span stiffness, deflection/impact, finish and reach-through protection.
 The support pass alters fine chart details. One connected 2D outline is
 not a physically proven or fabrication-approved gate; fabricator preflight
 is required before cutting.
+
+## Stellar gate concept L — live preview while dragging — 2026-11-05
+
+Branch: `codex/stellar-gate-concept`. User requested immediate visual
+updates while dragging and sheet filtering only after mouse release.
+The original geometry had been updated behind the previous filtered
+mask, while an input debounce scheduled repeated support calculations.
+
+Range input now immediately displays the raw star/ray mask at full
+opacity, hides the previous supported outline and cancels active support
+work. No timer or worker is scheduled while dragging, including pauses.
+Pointer release commits once; keyboard/accessibility change events also
+commit. Pointer cancellation or window blur finishes the adjustment.
+The raw pattern stays visible during the ensuing background calculation,
+and current cut-outline export remains gated until the result is ready.
+
+Validation: regression failed against the previous hidden-raw-preview
+behavior, then passed. Tests check immediate raw path changes, no work
+scheduled while held, change-before-pointerup ordering, exactly one job
+after release, no duplicate after native change, accessibility commits,
+stale-worker cancellation, cache restoration and export gating. The live
+page was refreshed with the user's saved controls retained. Root targeted
+export checks pass, including the existing 31 sheet-geometry cases.
+
+No star coordinates, support geometry, cut contours, assumed dimensions
+or native CAD changed. Physical validation and unresolved measurements
+remain as documented for concept K. Source/controller and matching offline
+pages are saved together; no remote push.

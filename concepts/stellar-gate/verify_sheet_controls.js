@@ -5,7 +5,7 @@ const root=__dirname,html=fs.readFileSync(path.join(root,'gate-playground.html')
 const data=JSON.parse(fs.readFileSync(path.join(root,'data/gate-playground.json'),'utf8'));
 const script=html.match(/<script>\(function\(\)\{([\s\S]*?)\}\)\(\);<\/script>/)[1];
 const initial=JSON.parse(html.match(/id="pg-initial-sheet">([\s\S]*?)<\/script>/)[1]);
-const els={},workers=[],timers=new Map();let timer=0,saved=null;
+const els={},workers=[],timers=new Map(),windowEvents={};let timer=0,saved=null;
 function el(id){
   if(els[id])return els[id];
   return els[id]={value:'',max:'2000',textContent:'',style:{},dataset:{},attrs:{},options:[],
@@ -22,16 +22,32 @@ class WorkerBoundary{
   postMessage(value){this.request=value;}
   terminate(){}
 }
-vm.runInNewContext(script,{document:{getElementById:el},window:{addEventListener(){}},
+vm.runInNewContext(script,{document:{getElementById:el},window:{addEventListener(type,fn){windowEvents[type]=fn;}},
   localStorage:{getItem(){return null;},setItem(k,v){saved=JSON.parse(v);}},
   Worker:WorkerBoundary,Blob,URL,
   setTimeout(fn){const id=++timer;timers.set(id,fn);return id;},clearTimeout(id){timers.delete(id);}});
 const initialText=el('pg-sheet-result').textContent;
 assert(initialText.includes('1 connected piece'));assert.equal(el('pg-export-cut').disabled,false);
+el('pg-count').events.pointerdown();
 el('pg-count').value='818';el('pg-count').events.input();
 assert.equal(el('pg-export-cut').disabled,true);
+assert.equal(el('pg-base-material').style.display,'','dragging must show the live raw geometry');
+assert.equal(el('pg-sheet-mask').style.display,'none','stale filtered geometry must not cover the live view');
+assert.equal(el('pg-scene').style.opacity,'1');
+assert.equal(timers.size,0,'input events must not schedule sheet filtering');
+el('pg-count').events.change();
+assert.equal(timers.size,0,'a change event before pointer release must not start filtering');
+const livePath=el('pg-ray-geometry').attrs.d;
+el('pg-count').value='820';el('pg-count').events.input();
+assert.notEqual(el('pg-ray-geometry').attrs.d,livePath,'raw geometry must change immediately during dragging');
+assert.equal(workers.length,0);
+windowEvents.pointerup();
+assert.equal(timers.size,1,'release schedules one support calculation');
+el('pg-count').events.change();
+assert.equal(timers.size,1,'native change after pointerup must not duplicate the job');
 for(const [id,fn] of timers){timers.delete(id);fn();}
 const staleWorker=workers[0];
+assert.equal(staleWorker.request.state.count,820);
 // Returning to the cached default while another job is in flight must
 // invalidate that job. A late completion must never replace this view.
 el('pg-reset').events.click();
@@ -39,10 +55,15 @@ assert.equal(el('pg-sheet-result').textContent,initialText);
 staleWorker.onmessage({data:{sheet:{...initial.stats,materialPath:'stale',supportPath:'',piecesBefore:999}}});
 assert.equal(el('pg-sheet-result').textContent,initialText);
 assert.notEqual(el('pg-sheet-material').attrs.d,'stale');
+el('pg-zoom').value='2';el('pg-zoom').events.input();
+assert.equal(timers.size,0);
+el('pg-zoom').events.change();
+assert.equal(timers.size,1,'keyboard/accessibility changes must also commit');
+el('pg-reset').events.click();assert.equal(timers.size,0);
 el('pg-supports').checked=false;el('pg-supports').events.change();
 assert.equal(el('pg-base-material').style.display,'');assert.equal(el('pg-sheet-mask').style.display,'none');
 assert.equal(el('pg-export-cut').disabled,true);assert.equal(saved.supports,false);
 el('pg-bridgeWidth').value='6';el('pg-bridgeWidth').events.input();
 el('pg-minWeb').value='8';el('pg-minWeb').events.input();el('pg-minWeb').events.change();
 assert.equal(saved.minWeb,3);assert.equal(el('pg-minWeb').max,'3');
-console.log('PASS: cached outlines, stale worker cancellation, export gating, support toggle and bridge/web clamping.');
+console.log('PASS: immediate raw preview, no filtering while held, one calculation on release, accessibility commit, stale worker cancellation and export gating.');

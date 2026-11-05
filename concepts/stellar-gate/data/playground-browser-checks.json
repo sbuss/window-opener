@@ -204,5 +204,12 @@
       "supportSpacing": 120
     },
     "outlineReviewFile": "playground-supported-current-cut-outline.svg"
+  },
+  "liveDragging": {
+    "pageRefreshed": true,
+    "savedControlsRetained": true,
+    "releaseOnlyVerifiedBy": "verify_sheet_controls.js",
+    "pendingPreviewCopyObserved": "The live pattern stays visible until its supported outline is ready.",
+    "finalStatus": "647 original steel pieces → 1 connected piece · 73 local tabs · 8 curved ribs"
   }
 }
