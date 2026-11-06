@@ -55,6 +55,7 @@ def scene(state,model):
     if state['mode']!='rayholes':cut_rays.set('style','display:none')
     ET.SubElement(holes,tag('use'),href='#pg-node-geometry',fill='black')
     ET.SubElement(holes,tag('use'),href='#pg-milkyWay-geometry',fill='black')
+    ET.SubElement(mask,tag('path'),id='pg-constellation-lines',d=model.get('constellationCutPath',''),fill='black',**{'clip-path':'url(#pg-interior-clip)'})
     ET.SubElement(mask,tag('circle'),id='pg-handle-guard',cx='80',cy='900',r=str(model['guard']),fill='white')
     sheet_group=ET.SubElement(doc.find('.//'+tag('mask')),tag('g'),id='pg-sheet-mask')
     if not model.get('sheet'):sheet_group.set('style','display:none')
@@ -66,8 +67,6 @@ def scene(state,model):
     ET.SubElement(review,tag('path'),id='pg-review-line',d=model['reviewLine'],fill='none',stroke='#e7b35b',**{'stroke-width':str(model['width']+1),'stroke-linecap':'butt'})
     ET.SubElement(review,tag('path'),id='pg-review-dots',d=model['reviewDots'],fill='#e7b35b')
     ET.SubElement(review,tag('path'),id='pg-review-supports',d=(model.get('sheet') or {}).get('supportPath','') if state.get('showSupports') else '',fill='#d8a158',opacity='.85',mask='url(#sg-steel)')
-    ET.SubElement(review,tag('path'),id='pg-constellation-lines',d=model.get('constellationPath',''),fill='none',stroke='#f1cb85',opacity='.85',
-        **{'stroke-width':'3.5','stroke-dasharray':'0 12','stroke-linecap':'round','clip-path':'url(#pg-interior-clip)','pointer-events':'none'})
     for parent in doc.iter():
         for child in list(parent):
             if child.tag==tag('path') and child.get('stroke')=='#5b6565':parent.remove(child)
@@ -83,7 +82,7 @@ def scene(state,model):
         'Punched wedding-sky star holes use a compressed apparent visual magnitude scale: brighter stars have larger apertures. '+
         'Optional Milky Way background uses fainter catalog stars near the Galactic plane, projected with the foreground sky; its density is a decorative emphasis. '+
         'The wedding clock advances the local sky with mean sidereal time and filters the geometric horizon. '+
-        'Optional dotted constellation figures are preview guides only, using Stellarium team Modern sky culture HIP connections under CC BY-SA 4.0. They do not alter steel geometry. '+
+        'Optional constellation connections are actual round holes or rounded dash cutouts using Stellarium team Modern sky culture HIP connections under CC BY-SA 4.0. Their width, length and gaps are physical dimensions; sheet supports process them with the stars. '+
         'Sheet support mode adds ribs and tabs, widens undersized retained rays and removes fragile slivers; its polygon connectivity is checked. '+
         'Rays stop at in-panel stars or clip at the outside of the gate when their stars lie beyond it. '+
         'Star and ray cutouts are clipped to preserve the perimeter frame and solid handle guard. Frame-contact counts are geometric and do not demonstrate strength.')
@@ -114,13 +113,23 @@ def build_clock_reviews():
 def build_constellation_reviews():
     data=json.loads((ROOT/'data/gate-playground.json').read_text())
     states=[]
-    for selection in ('all','Ori'):
-        state=copy.deepcopy(data['defaults']);state.update(mode='holes',count=2000,zoom=1.1,spread=180,size=1,supports=False,milkyWayDensity=65,showConstellations=True,constellationFilter=selection)
+    for selection in ('all','Ori','all'):
+        state=copy.deepcopy(data['defaults']);state.update(mode='holes',count=2000,zoom=1.1,spread=180,size=1,supports=len(states)==2,bridgeWidth=7,supportSpacing=60,milkyWayDensity=65,showConstellations=True,constellationFilter=selection)
         states.append(state)
-    for name,state,model in zip(('playground-constellations-all','playground-constellations-orion'),states,evaluate(states)):
+    rows=[]
+    for name,state,model in zip(('playground-constellations-all','playground-constellations-orion','playground-constellations-supported'),states,evaluate(states)):
         (ROOT/(name+'.svg')).write_text(scene(state,model)+'\n')
         subprocess.run(['rsvg-convert','-w','1080','-o',str(ROOT/(name+'.png')),str(ROOT/(name+'.svg'))],check=True)
-    print('Built dotted constellation guide reviews (all figures and Orion).')
+        sheet=model.get('sheet')
+        if sheet:
+            out=ET.Element(tag('svg'),width='900mm',height='1800mm',viewBox='0 0 900 1800')
+            ET.SubElement(out,tag('title')).text='Constellation dash cutouts — fabricator preflight required'
+            ET.SubElement(out,tag('desc')).text='Assumed 3 mm steel; no kerf compensation or hardware holes. '+json.dumps(state)
+            ET.SubElement(out,tag('path'),d=sheet['materialPath'],fill='none',stroke='black',**{'stroke-width':'.2'})
+            (ROOT/(name+'-cut-outline.svg')).write_text(ET.tostring(out,encoding='unicode')+'\n')
+        rows.append(dict(file=name,state=state,connections=len(model['constellationCuts']),sheet={k:v for k,v in sheet.items() if k not in ('materialPath','supportPath','links')} if sheet else None))
+    (ROOT/'data/constellation-cut-review.json').write_text(json.dumps(rows,indent=2)+'\n')
+    print('Built physical constellation cutout reviews and supported cut outline.')
 
 
 def build():

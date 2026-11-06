@@ -2,13 +2,13 @@ const data=JSON.parse(document.getElementById('pg-data').textContent);
 const byId=id=>document.getElementById(id);
 const weddingAnchor=data.wedding.reference_offset_minutes;
 const ui={};
-for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports','milkyWay','milkyWayDensity','timeOffset','showConstellations','constellationFilter'])ui[name]=byId('pg-'+name);
+for(const name of ['mode','subject','map','count','zoom','spread','rotation','width','size','guard','highlight','supports','bridgeWidth','minWeb','supportSpacing','showSupports','milkyWay','milkyWayDensity','timeOffset','showConstellations','constellationFilter','constellationWidth','constellationLength','constellationGap'])ui[name]=byId('pg-'+name);
 let state=JSON.parse(JSON.stringify(data.defaults));
 let counts={};
 let sheetWorker=null,sheetTimer=null,sheetJob=0,sheetActiveKey='',lastSheet=null;
 let rangeDragging=false,rangePreview=false;
 const sheetCache=new Map();
-const sheetKey=s=>JSON.stringify([s.mode,s.mapId,s.count,s.zoom,s.spread,s.rotation,s.width,s.size,s.guards[s.mode],s.bridgeWidth,s.minWeb,s.supportSpacing,s.milkyWay,s.milkyWayDensity,s.timeOffset]);
+const sheetKey=s=>JSON.stringify([s.mode,s.mapId,s.count,s.zoom,s.spread,s.rotation,s.width,s.size,s.guards[s.mode],s.bridgeWidth,s.minWeb,s.supportSpacing,s.milkyWay,s.milkyWayDensity,s.timeOffset,s.showConstellations,s.constellationFilter,s.constellationWidth,s.constellationLength,s.constellationGap]);
 try{
   const initial=JSON.parse(byId('pg-initial-sheet').textContent);
   sheetCache.set(sheetKey(data.defaults),{...initial.stats,materialPath:byId('pg-sheet-material').getAttribute('d'),supportPath:initial.supportPath});
@@ -26,6 +26,7 @@ function normalize(value){
   else if(Number.isFinite(value.spread))state.spread=Math.max(90,Math.min(210,value.spread));
   for(const key of ['supports','showSupports','milkyWay','showConstellations'])if(typeof value[key]==='boolean')state[key]=value[key];
   if(value.constellationFilter==='all'||data.constellations.groups.some(g=>g.id===value.constellationFilter))state.constellationFilter=value.constellationFilter;
+  for(const [key,min,max] of [['constellationWidth',2.5,10],['constellationLength',0,24],['constellationGap',4,30]])if(Number.isFinite(value[key]))state[key]=Math.max(min,Math.min(max,value[key]));
   if(Number.isFinite(value.timeOffset))state.timeOffset=gateTimeOffset(value.timeOffset,weddingAnchor);
   if(value.guards)for(const mode of ['rays','holes','rayholes'])if(Number.isFinite(value.guards[mode]))state.guards[mode]=Math.max(0,Math.min(300,value.guards[mode]));
   if(['none','Rigel','Orion','Big Dipper'].includes(value.highlight))state.highlight=value.highlight;
@@ -159,9 +160,10 @@ function render(){
   byId('pg-constellation-field').hidden=model.map.subject!=='wedding';
   ui.showConstellations.checked=state.showConstellations;
   ui.constellationFilter.value=state.constellationFilter;ui.constellationFilter.disabled=!state.showConstellations;
-  setAttribute('pg-constellation-lines','d',model.constellationPath);
+  for(const key of ['constellationWidth','constellationLength','constellationGap']){ui[key].value=String(state[key]);ui[key].disabled=!state.showConstellations;byId('pg-'+key+'-value').textContent=state[key]+' mm';}
+  setAttribute('pg-constellation-lines','d',model.constellationCutPath);
   byId('pg-constellation-note').hidden=!state.showConstellations||model.map.subject!=='wedding';
-  byId('pg-constellation-note').textContent=model.constellationFigures.length+' constellation '+(model.constellationFigures.length===1?'figure':'figures')+' shown with dotted guides. Only selected stars are connected; figures may be cropped. Guides are excluded from steel and SVG exports.';
+  byId('pg-constellation-note').textContent=model.constellationFigures.length+' constellation '+(model.constellationFigures.length===1?'figure':'figures')+' · '+model.constellationCuts.length.toLocaleString()+' connection '+(model.constellationLength===0?'holes':'dashes')+' before support cleanup. Connections are cut through the steel and included in SVG exports. Supports may alter small details.';
   setAttribute('pg-retained-bg','fill',rays?'black':'white');
   byId('pg-ray-material').style.display=rays?'':'none';byId('pg-hole-material').style.display=rays?'none':'';
   byId('pg-cut-rays-use').style.display=rayholes?'':'none';
@@ -198,7 +200,7 @@ function finishRange(){
   if(!rangeDragging&&!rangePreview)return;
   rangeDragging=false;rangePreview=false;render();save();
 }
-const ranges=['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing','spread','guard','milkyWayDensity','timeOffset'];
+const ranges=['count','zoom','rotation','width','size','bridgeWidth','minWeb','supportSpacing','spread','guard','milkyWayDensity','timeOffset','constellationWidth','constellationLength','constellationGap'];
 for(const key of ranges){
   ui[key].addEventListener('pointerdown',()=>{rangeDragging=true;rangePreview=true;render();});
   ui[key].addEventListener('input',()=>{

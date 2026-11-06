@@ -10,24 +10,24 @@
       "spread": 180,
       "width": 2,
       "size": 2.5,
-      "piecesBefore": 353,
+      "piecesBefore": 441,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 57,
+      "tabs": 88,
       "rings": 8,
-      "cleanupArea": 88745.98805000004
+      "cleanupArea": 89090.88559999992
     },
     {
       "mode": "rays",
       "count": 1000,
       "zoom": 1.45,
       "width": 2,
-      "piecesBefore": 1,
+      "piecesBefore": 45,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 0,
+      "tabs": 12,
       "rings": 8,
-      "cleanupArea": 0
+      "cleanupArea": 1351.4416499999352
     },
     {
       "mode": "rays",
@@ -35,12 +35,12 @@
       "zoom": 1.45,
       "spread": 180,
       "width": 4,
-      "piecesBefore": 1,
+      "piecesBefore": 9,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 0,
+      "tabs": 10,
       "rings": 8,
-      "cleanupArea": 0
+      "cleanupArea": 1405.660050000064
     },
     {
       "mode": "rayholes",
@@ -49,12 +49,12 @@
       "spread": 184.8,
       "width": 2,
       "size": 1.5,
-      "piecesBefore": 421,
+      "piecesBefore": 554,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 56,
+      "tabs": 107,
       "rings": 8,
-      "cleanupArea": 129726.46680000005
+      "cleanupArea": 130100.41395000007
     },
     {
       "mode": "holes",
@@ -64,9 +64,9 @@
       "piecesBefore": 3,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 2,
+      "tabs": 4,
       "rings": 9,
-      "cleanupArea": 477.5286499999929
+      "cleanupArea": 745.7927500000224
     },
     {
       "mode": "holes",
@@ -80,7 +80,21 @@
       "corePieces": 1,
       "tabs": 6,
       "rings": 9,
-      "cleanupArea": 631.5304999998771
+      "cleanupArea": 1206.377600000007
+    },
+    {
+      "mode": "holes",
+      "count": 2000,
+      "zoom": 1.1,
+      "spread": 180,
+      "showConstellations": true,
+      "constellationLength": 0,
+      "piecesBefore": 1,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 6,
+      "rings": 9,
+      "cleanupArea": 1040.2594000000972
     },
     {
       "mode": "holes",
@@ -91,9 +105,9 @@
       "piecesBefore": 1,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 2,
+      "tabs": 4,
       "rings": 9,
-      "cleanupArea": 406.0804000000935
+      "cleanupArea": 598.8197499997914
     },
     {
       "mode": "rays",
@@ -101,12 +115,12 @@
       "zoom": 1.45,
       "spread": 180,
       "timeOffset": -360,
-      "piecesBefore": 1,
+      "piecesBefore": 13,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 0,
+      "tabs": 4,
       "rings": 8,
-      "cleanupArea": 0
+      "cleanupArea": 1001.162700000219
     },
     {
       "mode": "rayholes",
@@ -114,24 +128,24 @@
       "zoom": 1.1,
       "spread": 180,
       "timeOffset": 720,
-      "piecesBefore": 47,
+      "piecesBefore": 102,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 8,
+      "tabs": 19,
       "rings": 8,
-      "cleanupArea": 67934.8896
+      "cleanupArea": 68255.39009999996
     },
     {
       "mode": "rayholes",
       "count": 2000,
       "zoom": 3,
       "spread": 180,
-      "piecesBefore": 6,
+      "piecesBefore": 13,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 0,
+      "tabs": 1,
       "rings": 8,
-      "cleanupArea": 41560.84710000001
+      "cleanupArea": 41548.16995000001
     },
     {
       "mode": "rayholes",
@@ -155,17 +169,95 @@
       "count": 1000,
       "zoom": 1.45,
       "spread": 180,
-      "piecesBefore": 1,
+      "piecesBefore": 9,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 0,
+      "tabs": 10,
       "rings": 8,
-      "cleanupArea": 0
+      "cleanupArea": 1405.660050000064
     },
     {
       "mapId": "wedding-window",
       "mode": "holes",
       "count": 1000,
+      "zoom": 1.45,
+      "spread": 180,
+      "piecesBefore": 1,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 4,
+      "rings": 9,
+      "cleanupArea": 202.74754999997094
+    },
+    {
+      "mapId": "wedding-window",
+      "mode": "rayholes",
+      "count": 1000,
+      "zoom": 1.45,
+      "spread": 180,
+      "piecesBefore": 114,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 21,
+      "rings": 8,
+      "cleanupArea": 85260.88034999999
+    },
+    {
+      "mapId": "wedding-full",
+      "mode": "rays",
+      "count": 1000,
+      "zoom": 1.45,
+      "spread": 180,
+      "piecesBefore": 9,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 23,
+      "rings": 8,
+      "cleanupArea": 914.1966499999398
+    },
+    {
+      "mapId": "wedding-full",
+      "mode": "holes",
+      "count": 1000,
+      "zoom": 1.45,
+      "spread": 180,
+      "piecesBefore": 1,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 18,
+      "rings": 9,
+      "cleanupArea": 1027.8700999999419
+    },
+    {
+      "mapId": "wedding-full",
+      "mode": "rayholes",
+      "count": 1000,
+      "zoom": 1.45,
+      "spread": 180,
+      "piecesBefore": 117,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 18,
+      "rings": 8,
+      "cleanupArea": 37357.166949999984
+    },
+    {
+      "mapId": "wedding-bright-window",
+      "mode": "rays",
+      "count": 100,
+      "zoom": 1.45,
+      "spread": 180,
+      "piecesBefore": 3,
+      "pieces": 1,
+      "corePieces": 1,
+      "tabs": 4,
+      "rings": 8,
+      "cleanupArea": 172.3989499999443
+    },
+    {
+      "mapId": "wedding-bright-window",
+      "mode": "holes",
+      "count": 100,
       "zoom": 1.45,
       "spread": 180,
       "piecesBefore": 1,
@@ -173,111 +265,33 @@
       "corePieces": 1,
       "tabs": 2,
       "rings": 9,
-      "cleanupArea": 0
+      "cleanupArea": 6.389949999982491
     },
     {
-      "mapId": "wedding-window",
+      "mapId": "wedding-bright-window",
       "mode": "rayholes",
-      "count": 1000,
+      "count": 100,
       "zoom": 1.45,
       "spread": 180,
-      "piecesBefore": 40,
+      "piecesBefore": 11,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 5,
+      "tabs": 3,
       "rings": 8,
-      "cleanupArea": 85125.37655000004
+      "cleanupArea": 14428.68060000008
     },
     {
-      "mapId": "wedding-full",
+      "mapId": "wedding-bright-fan",
       "mode": "rays",
-      "count": 1000,
-      "zoom": 1.45,
-      "spread": 180,
-      "piecesBefore": 1,
-      "pieces": 1,
-      "corePieces": 1,
-      "tabs": 1,
-      "rings": 8,
-      "cleanupArea": 0
-    },
-    {
-      "mapId": "wedding-full",
-      "mode": "holes",
-      "count": 1000,
-      "zoom": 1.45,
-      "spread": 180,
-      "piecesBefore": 1,
-      "pieces": 1,
-      "corePieces": 1,
-      "tabs": 11,
-      "rings": 9,
-      "cleanupArea": 506.60859999991953
-    },
-    {
-      "mapId": "wedding-full",
-      "mode": "rayholes",
-      "count": 1000,
-      "zoom": 1.45,
-      "spread": 180,
-      "piecesBefore": 60,
-      "pieces": 1,
-      "corePieces": 1,
-      "tabs": 5,
-      "rings": 8,
-      "cleanupArea": 37271.730449999915
-    },
-    {
-      "mapId": "wedding-bright-window",
-      "mode": "rays",
-      "count": 100,
-      "zoom": 1.45,
-      "spread": 180,
-      "piecesBefore": 1,
-      "pieces": 1,
-      "corePieces": 1,
-      "tabs": 0,
-      "rings": 8,
-      "cleanupArea": 0
-    },
-    {
-      "mapId": "wedding-bright-window",
-      "mode": "holes",
-      "count": 100,
-      "zoom": 1.45,
-      "spread": 180,
-      "piecesBefore": 1,
-      "pieces": 1,
-      "corePieces": 1,
-      "tabs": 1,
-      "rings": 9,
-      "cleanupArea": 0
-    },
-    {
-      "mapId": "wedding-bright-window",
-      "mode": "rayholes",
-      "count": 100,
+      "count": 101,
       "zoom": 1.45,
       "spread": 180,
       "piecesBefore": 5,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 3,
+      "tabs": 5,
       "rings": 8,
-      "cleanupArea": 14335.414799999911
-    },
-    {
-      "mapId": "wedding-bright-fan",
-      "mode": "rays",
-      "count": 101,
-      "zoom": 1.45,
-      "spread": 180,
-      "piecesBefore": 1,
-      "pieces": 1,
-      "corePieces": 1,
-      "tabs": 0,
-      "rings": 8,
-      "cleanupArea": 0
+      "cleanupArea": 262.89295000000857
     },
     {
       "mapId": "wedding-bright-fan",
@@ -290,7 +304,7 @@
       "corePieces": 1,
       "tabs": 11,
       "rings": 9,
-      "cleanupArea": 18.11769999982789
+      "cleanupArea": 58.46129999984987
     },
     {
       "mapId": "wedding-bright-fan",
@@ -298,12 +312,12 @@
       "count": 101,
       "zoom": 1.45,
       "spread": 180,
-      "piecesBefore": 12,
+      "piecesBefore": 19,
       "pieces": 1,
       "corePieces": 1,
-      "tabs": 1,
+      "tabs": 4,
       "rings": 8,
-      "cleanupArea": 8067.598250000039
+      "cleanupArea": 8102.558450000128
     },
     {
       "mapId": "nearby-dense",

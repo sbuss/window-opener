@@ -23,6 +23,7 @@ const cases=[
   {mode:'rayholes',count:818,zoom:1.15,spread:184.8,width:2,size:1.5},
   {mode:'holes',count:1000,zoom:1.45,size:2.5},
   {mode:'holes',count:2000,zoom:1.1,spread:180,milkyWay:true,milkyWayDensity:100},
+  {mode:'holes',count:2000,zoom:1.1,spread:180,showConstellations:true,constellationLength:0},
   {mode:'holes',count:2000,zoom:1.1,spread:180,timeOffset:360},
   {mode:'rays',count:1000,zoom:1.45,spread:180,timeOffset:-360},
   {mode:'rayholes',count:1000,zoom:1.1,spread:180,timeOffset:720},
@@ -41,7 +42,7 @@ for(const test of cases){
   results.push({...test,piecesBefore:r.piecesBefore,pieces:r.pieces,corePieces:r.corePieces,tabs:r.tabs,rings:r.rings,cleanupArea:r.cleanupArea});
 }
 function parseOutline(d){return d.split('Z').filter(Boolean).map(p=>{const n=p.match(/-?[\d.]+/g).map(Number),out=[];for(let i=0;i<n.length;i+=2)out.push({X:Math.round(n[i]*100),Y:Math.round(n[i+1]*100)});return out;});}
-for(const name of ['playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes','playground-milky-way','playground-clock-midnight']){
+for(const name of ['playground-supported-rays','playground-supported-cutouts','playground-supported-current','playground-brightness-holes','playground-milky-way','playground-clock-midnight','playground-constellations-supported']){
   const review=fs.readFileSync(path.join(root,name+'.svg'),'utf8');
   const tag=review.match(/<path[^>]*id="pg-sheet-material"[^>]*>/)[0];
   const outline=fs.readFileSync(path.join(root,name+'-cut-outline.svg'),'utf8');

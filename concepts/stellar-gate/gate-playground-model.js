@@ -9,6 +9,12 @@ function gateCirclePath(x,y,r){
   const f=v=>Number(v.toFixed(4));
   return `M${f(x+r)} ${f(y)}a${f(r)} ${f(r)} 0 1 0 ${f(-2*r)} 0a${f(r)} ${f(r)} 0 1 0 ${f(2*r)} 0`;
 }
+function gateSlotPath(a,b,width){
+  const dx=b[0]-a[0],dy=b[1]-a[1],length=Math.hypot(dx,dy),r=width/2;
+  if(length<1e-8)return gateCirclePath(a[0],a[1],r);
+  const nx=-dy/length*r,ny=dx/length*r,f=v=>Number(v.toFixed(4));
+  return `M${f(a[0]+nx)} ${f(a[1]+ny)}L${f(b[0]+nx)} ${f(b[1]+ny)}a${f(r)} ${f(r)} 0 0 0 ${f(-2*nx)} ${f(-2*ny)}L${f(a[0]-nx)} ${f(a[1]-ny)}a${f(r)} ${f(r)} 0 0 0 ${f(2*nx)} ${f(2*ny)}Z`;
+}
 function gateBrightnessHoleRadius(magnitude){
   // Apparent flux relative to V=0 is 10^(-0.4*m). Compress its
   // dynamic range by a square root, then map area above a 1.5 mm
@@ -75,8 +81,11 @@ function gateTimeRows(data,map,minutes){
   return rows;
 }
 function gateConstellationGuides(data,state,points,map){
-  const figures=[];let path='';
-  if(!state.showConstellations||map.subject!=='wedding'||!data.constellations)return {path,figures};
+  const figures=[],cuts=[];let path='',cutPath='';
+  const width=Math.max(2.5,Math.min(10,Number(state.constellationWidth)||4));
+  const dashLength=Number.isFinite(state.constellationLength)?Math.max(0,Math.min(24,state.constellationLength)):8;
+  const gap=Math.max(4,Math.min(30,Number(state.constellationGap)||12));
+  if(!state.showConstellations||map.subject!=='wedding'||!data.constellations)return {path,figures,cuts,cutPath,width,dashLength,gap};
   const stars=new Map(points.map(p=>[p.key,p])),d=data.dimensions;
   const f=v=>Number(v.toFixed(4));
   for(const group of data.constellations.groups){
@@ -85,7 +94,8 @@ function gateConstellationGuides(data,state,points,map){
     for(const [hipA,hipB] of group.segments){
       const a=stars.get('hip-'+hipA),b=stars.get('hip-'+hipB);if(!a||!b)continue;
       const dx=b.x-a.x,dy=b.y-a.y,length=Math.hypot(dx,dy);
-      let lo=(a.r+3)/length,hi=1-(b.r+3)/length;if(!Number.isFinite(lo)||lo>=hi)continue;
+      const clearance=Math.max(3,Number(state.minWeb)||3)+width/2;
+      let lo=(a.r+clearance)/length,hi=1-(b.r+clearance)/length;if(!Number.isFinite(lo)||lo>=hi)continue;
       // Liang-Barsky clipping: annotate only inside the steel perimeter.
       let valid=true;
       for(const [p,q] of [[-dx,a.x-d.frame],[dx,d.width-d.frame-a.x],[-dy,a.y-d.frame],[dy,d.height-d.frame-a.y]]){
@@ -97,10 +107,19 @@ function gateConstellationGuides(data,state,points,map){
       const start=[a.x+lo*dx,a.y+lo*dy],end=[a.x+hi*dx,a.y+hi*dy];
       figurePath+=`M${f(start[0])} ${f(start[1])}L${f(end[0])} ${f(end[1])}`;
       segments.push({from:a.key,to:b.key,a:start,b:end});
+      const span=(hi-lo)*length,total=Math.max(width,dashLength),count=Math.floor((span+gap)/(total+gap));
+      if(count>0){
+        const occupied=count*total+(count-1)*gap,padding=(span-occupied)/2,ux=dx/length,uy=dy/length;
+        for(let i=0;i<count;i++){
+          const offset=padding+i*(total+gap)+width/2,centerLength=total-width;
+          const ca=[start[0]+ux*offset,start[1]+uy*offset],cb=[ca[0]+ux*centerLength,ca[1]+uy*centerLength];
+          cuts.push({a:ca,b:cb,width,from:a.key,to:b.key});cutPath+=gateSlotPath(ca,cb,width);
+        }
+      }
     }
     if(segments.length){figures.push({id:group.id,name:group.name,path:figurePath,segments});path+=figurePath;}
   }
-  return {path,figures};
+  return {path,figures,cuts,cutPath,width,dashLength,gap};
 }
 function computeGatePlayground(data,state){
   const map=data.maps.find(m=>m.id===state.mapId)||data.maps[0];
@@ -195,6 +214,7 @@ function computeGatePlayground(data,state){
   const guides=gateConstellationGuides(data,state,points,map);
   return {map,n,requestedCount,timeEligible,timeOffset,zoom,rotation,startAngle,endAngle,nativeSpan,spread,fitted,brightnessSizing,
     constellationPath:guides.path,constellationFigures:guides.figures,
+    constellationCuts:guides.cuts,constellationCutPath:guides.cutPath,constellationWidth:guides.width,constellationLength:guides.dashLength,constellationGap:guides.gap,
     milkyWayEligible,milkyWayEnabled,milkyWayDensity,milkyWayPoints,milkyWayPath,milkyWayCount:milkyWayPoints.length,
     guard,rayPath,nodePath,reviewLine,reviewDots,frameHits,free:n-frameHits,
     visible,guarded,faintest,points,width:Math.max(2,Math.min(12,Number(state.width)||4))};

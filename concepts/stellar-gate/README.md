@@ -1,4 +1,4 @@
-# Solar neighborhood gate — concepts A through Q
+# Solar neighborhood gate — concepts A through R
 
 The user confirmed the official marriage time as **5:38 p.m. PDT on
 27 April 2024 in San Francisco**. The current playground, clock anchor
@@ -55,24 +55,30 @@ merged rays may share the same connection. With reinforcement off, interior
 tips can remain unsupported at every zoom. Supports change the actual cut
 outline and interrupt openings as necessary.
 
-## Dotted constellation guides
+## Constellation connection cutouts
 
-**Dotted constellation lines** shows conventional figures in a pale gold
-preview overlay. **Constellation to show** selects all visible figures or
+**Constellation connection cutouts** makes conventional figures from actual
+holes or rounded dash apertures. They have the same open appearance as the
+star holes, with no colored overlay. **Constellation to show** selects all visible figures or
 one named constellation. This applies to all four Wedding sky maps and
 all three steel patterns; it is hidden for nearby-system comparisons.
 Connections use the actual selected stars after time, zoom, spread and
-rotation, with a small gap around each star and clipping inside the frame.
+rotation, with clearance around each star and clipping inside the frame.
 Missing endpoints are omitted, so cropped or sparse figures stay partial.
 
 At the current wedding-time crop (2,000 stars, 1.1× zoom, 180° spread),
 15 figures have drawable connections. This differs from the 20 catalog
 constellations represented by stars: a single star is not a drawable figure.
-The guide toggle and selection persist. They do not change star holes,
-steel polygons, supports or the support cache. Downloaded preview and cut
-SVGs omit guides with the other review annotations. Separate guide review
-artifacts are `playground-constellations-all.svg/.png` and
-`playground-constellations-orion.svg/.png`.
+The toggle and selection persist. Under **Connection size**, starting
+dimensions are 4 mm cut width, 8 mm total dash length and 12 mm steel gap.
+Set dash length to zero for round holes; effective cut length is at least
+the width. Width, length and gap stay fixed in millimetres as the sky zooms.
+The cutouts enter the steel polygon pass, support cache and both SVG exports.
+The live mask updates during dragging; support cleanup waits for release
+and may alter fine connections. The frame and solid handle guard remain.
+Reviews: `playground-constellations-all.svg/.png`,
+`playground-constellations-orion.svg/.png`, and
+`playground-constellations-supported.svg/.png` with a matching cut outline.
 
 `data/constellation-guides.json` contains 88 figures and 695 HIP-to-HIP
 segments from the [Stellarium team's Modern sky culture](https://github.com/Stellarium/stellarium/blob/daace2add6a1bf886e8ee1934f51e9c69f818d18/skycultures/modern/index.json),

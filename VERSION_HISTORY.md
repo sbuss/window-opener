@@ -2460,3 +2460,35 @@ Browser review confirms all 15 figures, Orion alone and saved selection
 after refresh, with the user's 5:38 p.m., 2,000-star, 1.1×, 180°, 1× hole,
 65% background and supports-off settings retained. No native CAD rebuild
 or remote push. All prior unresolved physical fabrication requirements remain.
+
+## Stellar gate concept R — physical constellation connection cutouts — 2026-11-06
+
+Branch: `codex/stellar-gate-concept`. User clarified that constellation
+connections should be holes or dashes rather than colored lines. Removed
+the gold annotation and converted the figure connections into physical
+negative apertures in the same material mask as the stars. Each opening
+is a rounded slot, or a round hole when dash length is zero. Editable
+starting dimensions: 4 mm width, 8 mm total length, 12 mm steel gap.
+Effective length is at least the width. These millimetre dimensions stay
+fixed under zoom; positions follow sky time, projection, spread and rotation.
+
+Connection apertures leave clearance from their endpoint stars, clip at
+the inner frame and respect the solid handle guard. They subtract from
+all steel patterns, enter support processing and survive preview/cut SVG
+exports. Toggle, figure selection and all three dimensions now participate
+in support-cache keys. Range dragging remains immediate; filtering starts
+only on release. Support repair can change small connection details.
+
+Validation first failed because no physical connection shapes existed,
+then passed after polygon subtraction. Checks cover reduced steel area,
+round-hole mode, fixed slot dimensions under zoom, source-star alignment,
+cache invalidation, one calculation after release, monochrome mask geometry
+and export retention. Root geometry checks include 36 supported cases,
+including round connection holes, with the supported all-constellation
+SVG/PNG and matching cut outline checked for one steel piece and one web
+core. Browser review confirms monochrome cutouts, 360 dashes, switching to
+457 round holes and restoring 8 mm dashes, with the user's sky settings
+retained. Sources, data, offline pages and matching outputs are saved together.
+No native CAD rebuild or remote push. Final gate dimensions, sheet thickness,
+kerf, minimum apertures, stiffness, hardware and reach-through protection
+remain unverified physical requirements for the fabricator.

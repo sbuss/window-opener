@@ -69,3 +69,9 @@ join only selected chart stars, trim around apertures and clip to the panel.
 The normalized subset, dotted guide review charts and browser review retain
 that license and attribution. No constellation illustrations are included.
 These connections are conventional figures, not official IAU boundaries.
+
+Concept R converts those connections from colored guide annotations to
+physical round or rounded-dash apertures. Changes include fixed physical
+width/length/gap, clearance from endpoint stars, frame clipping, handle
+guard protection, polygon subtraction and sheet-support cleanup. The
+connection cutout charts and cut outlines retain the same attribution.

@@ -309,5 +309,28 @@
     "spread": 180,
     "size": 1,
     "milkyWayDensity": 65
+  },
+  "constellationCutouts": {
+    "date": "2026-11-06",
+    "toggleEnabled": true,
+    "filter": "all",
+    "figuresObserved": 15,
+    "dashesObserved": 360,
+    "roundHolesObserved": 457,
+    "widthMm": 4,
+    "dashLengthMm": 8,
+    "steelGapMm": 12,
+    "roundHoleControlObserved": true,
+    "restoredDashLengthMm": 8,
+    "connectionsAppearance": "Same cut-away background as star holes; no colored overlay",
+    "steelPattern": "holes",
+    "supports": false,
+    "count": 2000,
+    "zoom": 1.1,
+    "spread": 180,
+    "size": 1,
+    "milkyWayDensity": 65,
+    "time": "2024-04-27 17:38 PDT",
+    "screenshot": "playground-browser-constellation-cutouts.jpg"
   }
 }

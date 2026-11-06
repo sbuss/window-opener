@@ -25,7 +25,7 @@ def prepare(source):
         attribution_url=f'https://github.com/Stellarium/stellarium/blob/{COMMIT}/skycultures/modern/description.md',
         commit=COMMIT,sha256=hashlib.sha256(raw).hexdigest(),license='CC BY-SA 4.0',
         license_url='https://creativecommons.org/licenses/by-sa/4.0/'),
-        note='Conventional figure connections, not IAU constellation boundaries. HIP segments only; repeated edges removed; unsupported non-HIP endpoints omitted. Guide overlay only.',groups=groups)
+        note='Conventional figure connections, not IAU constellation boundaries. HIP segments only; repeated edges removed; unsupported non-HIP endpoints omitted. Application converts connections to physical holes or dashes.',groups=groups)
     (ROOT/'data/constellation-guides.json').write_text(json.dumps(data,indent=2)+'\n')
     print('Prepared',len(groups),'figures with',sum(len(g['segments']) for g in groups),'HIP segments.')
 

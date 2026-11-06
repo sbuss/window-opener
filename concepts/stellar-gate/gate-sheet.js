@@ -71,6 +71,16 @@ const GateSheet=(()=>{
       const cuts=intersect(union(shapes),[rect(f,f,W-2*f,H-2*f)]);
       material=union([...diff(outer,cuts),...guard]);
     }
+    const connectionCuts=[];
+    for(const c of model.constellationCuts||[]){
+      const r=c.width/2;
+      connectionCuts.push(circle(...c.a,r),circle(...c.b,r));
+      if(Math.hypot(c.a[0]-c.b[0],c.a[1]-c.b[1])>1e-8)connectionCuts.push(segment(c.a,c.b,c.width));
+    }
+    if(connectionCuts.length){
+      const cuts=intersect(union(connectionCuts),[rect(f,f,W-2*f,H-2*f)]);
+      material=union([...diff(material,cuts),...guard]);
+    }
     return {material:intersect(material,outer),outer,frame,guard};
   }
   // Join each eroded-core island to the growing connected component by a short

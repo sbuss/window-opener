@@ -35589,7 +35589,7 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     },
-    "note": "Conventional figure connections, not IAU constellation boundaries. HIP segments only; repeated edges removed; unsupported non-HIP endpoints omitted. Guide overlay only.",
+    "note": "Conventional figure connections, not IAU constellation boundaries. HIP segments only; repeated edges removed; unsupported non-HIP endpoints omitted. Application converts connections to physical holes or dashes.",
     "groups": [
       {
         "id": "And",
@@ -757683,6 +757683,9 @@
     "timeOffset": -22,
     "showConstellations": true,
     "constellationFilter": "all",
+    "constellationWidth": 4,
+    "constellationLength": 8,
+    "constellationGap": 12,
     "weddingTimeUtc": "2024-04-28T00:38:00+00:00",
     "timeReferenceUtc": "2024-04-28T01:00:00+00:00"
   },

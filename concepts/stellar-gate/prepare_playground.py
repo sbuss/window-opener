@@ -79,6 +79,7 @@ def prepare(source):
                       supports=True,bridgeWidth=10,minWeb=3,supportSpacing=120,showSupports=False,
                       milkyWay=True,milkyWayDensity=60,timeOffset=-22,
                       showConstellations=True,constellationFilter='all',
+                      constellationWidth=4,constellationLength=8,constellationGap=12,
                       weddingTimeUtc='2024-04-28T00:38:00+00:00',timeReferenceUtc=frame['utc']),
         source=study['source'])
     (ROOT/'data/gate-playground.json').write_text(json.dumps(data,indent=2)+'\n')

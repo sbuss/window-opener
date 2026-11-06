@@ -59,8 +59,11 @@ use the official marriage time; retain the 6 p.m. astrometry reference in
 source metadata for existing studies. Both dial and range use live preview
 and release-only supports.
 
-Offer optional dotted constellation figure guides with an all/single
-selector. Join only plotted HIP stars after the existing transformations;
-trim around star circles and clip inside the frame. Keep the guides in
-the removable review layer, outside all material masks and support work.
-Persist the toggle/selection, with no additional filtering calculation.
+Offer constellation figure connections as actual round holes or rounded
+dash cutouts, with an all/single selector. Join only plotted HIP stars
+after existing transformations; leave clearance around star apertures,
+clip inside the frame and preserve the handle guard. Width, total length
+and steel gap are adjustable physical dimensions and do not scale with zoom.
+Persist all controls and include them in support-cache keys. Show the live
+cutouts during dragging; run sheet supports only after release. Both SVG
+exports retain the connection openings.

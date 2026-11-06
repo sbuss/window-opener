@@ -50,7 +50,13 @@
         <div class="field"><label for="pg-mode">Steel pattern</label><select id="pg-mode"><option value="rays" selected>Retained rays</option><option value="holes">Stars punched out of solid steel</option><option value="rayholes">Rays punched out of solid steel</option></select></div>
         <div class="field"><label for="pg-subject">Star selection</label><select id="pg-subject"><option value="wedding" selected>Wedding sky</option><option value="nearby">Nearby star systems</option></select></div>
         <div class="field wide"><label for="pg-map">Map / projection</label><select id="pg-map">__MAP_OPTIONS__</select></div>
-        <div class="field wide" id="pg-constellation-field"><label><input id="pg-showConstellations" type="checkbox" checked> Dotted constellation lines</label><label for="pg-constellationFilter" class="help">Constellation to show</label><select id="pg-constellationFilter">__CONSTELLATION_OPTIONS__</select><p class="help">Preview guides only. Star holes and steel cutouts stay the same.</p></div>
+        <div class="field wide" id="pg-constellation-field"><label><input id="pg-showConstellations" type="checkbox" checked> Constellation connection cutouts</label><label for="pg-constellationFilter" class="help">Constellation to show</label><select id="pg-constellationFilter">__CONSTELLATION_OPTIONS__</select><p class="help">Holes or rounded dashes cut through the steel, like the stars.</p>
+          <details><summary>Connection size</summary>
+            <div class="field"><div class="range-title"><label for="pg-constellationWidth">Cut width</label><output id="pg-constellationWidth-value">4 mm</output></div><input id="pg-constellationWidth" type="range" min="2.5" max="10" step="0.5" value="4"></div>
+            <div class="field"><div class="range-title"><label for="pg-constellationLength">Dash length</label><output id="pg-constellationLength-value">8 mm</output></div><input id="pg-constellationLength" type="range" min="0" max="24" step="1" value="8"><p class="help">Set to zero for round holes. Dimensions stay fixed as you zoom.</p></div>
+            <div class="field"><div class="range-title"><label for="pg-constellationGap">Steel gap</label><output id="pg-constellationGap-value">12 mm</output></div><input id="pg-constellationGap" type="range" min="4" max="30" step="1" value="12"></div>
+          </details>
+        </div>
         <div class="field wide clock-field" id="pg-clock-field">
           <span class="field-title">Wedding clock</span>
           <div class="clock-wrap"><svg id="pg-clock-dial" class="clock-dial" viewBox="0 0 180 180" aria-hidden="true">
