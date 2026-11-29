@@ -1,3 +1,14 @@
+## T14 front collar mount multi-angle close-ups — 2026-11-29
+
+Presentation-only follow-up to`35427be`. Adds four actual-CAD-mesh images:
+front quarter,opposite side,underside fasteners and unobstructed pin contact.
+The first three retain the existing collar/yoke;the fourth hides collar/upper
+yoke. Housing and Hall bracket are omitted for visibility,without exploded
+part offsets. Images are camera crops of intact geometry,not new CAD sections.
+All four1100×900images were visually inspected. Hash checks preserve native CAD,
+assembly STEP,model meshes and all eight printable STLs. Existing prototype
+fit/load/motion checks and unresolved physical commissioning remain unchanged.
+
 ## T14 stock steel pin holders — 2026-11-04
 
 Branch `codex/t14-crosspin-clamp`,follow-up to `c51a6d4`. Replaces both ASA

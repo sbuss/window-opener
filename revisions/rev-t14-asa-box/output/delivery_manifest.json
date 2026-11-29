@@ -1,5 +1,5 @@
 {
-  "revision": "T14 ASA prototype \u2014 stock steel pin holders 2026-11-04",
+  "revision": "T14 ASA prototype \u2014 front mount multi-angle close-ups 2026-11-29",
   "physical_verified": false,
   "files": {
     "ASSEMBLY.md": {
@@ -133,6 +133,30 @@
     "output/motion_review.html": {
       "bytes": 12671142,
       "sha256": "92648480daac2f51fb56ed9d0286ed61ab455c5c14c180cf3c9c0cc5f95ac280"
+    },
+    "output/mount_closeups/01_front_quarter.png": {
+      "bytes": 39254,
+      "sha256": "6c6aa8b48f510cc288a790d4f5e1846df5c3adb8496f5c46ec045d6682202871"
+    },
+    "output/mount_closeups/02_opposite_side.png": {
+      "bytes": 40812,
+      "sha256": "205c0c2d1b5e16a8fdf7b04f0b9548d3d2275ea7cafe1a0c9e513497490158d1"
+    },
+    "output/mount_closeups/03_underside.png": {
+      "bytes": 43103,
+      "sha256": "ba2e94c4c22d3c2de57c82e997a1d5e15af9887491c9834cdebbc153130e6980"
+    },
+    "output/mount_closeups/04_pin_contact.png": {
+      "bytes": 35207,
+      "sha256": "088089acf4f544ac876c96916f619fe5c9cd01759b6506ee1c99e02082d93c2f"
+    },
+    "output/mount_closeups/README.md": {
+      "bytes": 789,
+      "sha256": "2911cd733e414542b8f9e1e651f112934c545d41a50fb8ffccd7001d038c4b07"
+    },
+    "output/mount_closeups/render_manifest.json": {
+      "bytes": 4924,
+      "sha256": "b5bbe492a9fddc4deb984e4dfb3f31dc57fe77c31ad530aca1065d1938ea86f0"
     },
     "output/print_change_audit.json": {
       "bytes": 1295,
@@ -273,6 +297,10 @@
     "print/T14_ASA_print_package.zip": {
       "bytes": 993737,
       "sha256": "8c873ee9d0673492765b8f671ae3a8d6bcaea8e0d8f1ff87ae8931420529079d"
+    },
+    "render_mount_angles.py": {
+      "bytes": 4904,
+      "sha256": "242f493d7c6908f4218e1e4201ba806beaa992473e7bc17ffe9a32708f86f4c4"
     },
     "render_review.py": {
       "bytes": 4073,
