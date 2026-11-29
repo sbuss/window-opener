@@ -1,11 +1,11 @@
 {
   "passed": true,
-  "file_count": 9,
-  "STL_count": 8,
-  "total_printed_pieces": 15,
+  "file_count": 8,
+  "STL_count": 7,
+  "total_printed_pieces": 7,
   "archive": "window_opener_ASA_for_printer.zip",
-  "bytes": 510647,
-  "sha256": "37addbbfdc9126b41e656161af4262e10a81a0279098a0d0b634156612f2dd99",
+  "bytes": 500006,
+  "sha256": "e0f91b2b6a16f713b7ac4a2892d54b7a40ac858a87fd477ecbf45a3a098dceaf",
   "geometry_changed": false,
   "entries": [
     {
@@ -56,15 +56,12 @@
       "sha256": "5715229c1ba9e581a2d5eae2c38a3760d3ae838695664a370d1beff1b5197ea4",
       "walls": 5,
       "infill_percent": 100
-    },
-    {
-      "file": "08_magnet_capsule.stl",
-      "quantity": 8,
-      "sha256": "219cbaa966ac664d681a49bb6daa93958ccb89c7f551fe82f3bf706094bfe0c7",
-      "walls": 4,
-      "infill_percent": 100
     }
   ],
   "instructions": "README.txt",
+  "omitted_prints": [
+    "08_magnet_capsule.stl"
+  ],
+  "pickup_note": "Capsules omitted at user request. Retained CAD/full archive shows prior encapsulated pickup;bare-magnet retention and sensor gap require installation check. No bare-magnet sensing qualification claimed.",
   "settings_note": "100% infill selected for small brackets/collars within existing60-100% guidance;structural settings unchanged."
 }

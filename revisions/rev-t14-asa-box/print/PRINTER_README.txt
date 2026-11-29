@@ -13,7 +13,6 @@ FILE                         COPIES    WALLS    INFILL
 06_pickup_bracket.stl            1        5       100%
 07_collar_A.stl                  1        5       100%
 07_collar_B.stl                  1        5       100%
-08_magnet_capsule.stl            8        4       100%
 
 Print front jaw and rear hanger first so I can check their fit.
 Please keep the structural pieces at 100% infill.

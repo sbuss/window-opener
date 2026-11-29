@@ -1,5 +1,5 @@
 {
-  "revision": "T14 ASA prototype \u2014 minimal printer handoff 2026-11-29",
+  "revision": "T14 ASA prototype \u2014 printer handoff without magnet capsules 2026-11-29",
   "physical_verified": false,
   "files": {
     "ASSEMBLY.md": {
@@ -367,20 +367,20 @@
       "sha256": "94804a14490fb2095de6fc43580fa3f8d6906b447514cadffcc9cf7c6fb0f1b1"
     },
     "package_printer_only.py": {
-      "bytes": 3073,
-      "sha256": "1af65c89735dea06577cb3d221618598fd340ccdce780807bf67f22e45bac9d3"
+      "bytes": 3259,
+      "sha256": "4633a4000fc4d691af148abd718dadfd2a9f6ed790ca46b71c36f31bc7bbf99c"
     },
     "print/PRINTER_README.txt": {
-      "bytes": 1104,
-      "sha256": "3fbf217a88d9d23e978ffbffc9daac2bf5833b244b31fd74d82880aff0f1b005"
+      "bytes": 1049,
+      "sha256": "d541558e74c338a667c711dd3978bc1f71a656d8576f3986562d5a7416c88573"
     },
     "print/PRINTER_ONLY_MANIFEST.json": {
-      "bytes": 2037,
-      "sha256": "a0b25c35be780cc438cdb17f8b3abdc45b326bb18f270e681c185b696ea10c66"
+      "bytes": 2111,
+      "sha256": "3581d4fabc7c8a75ba21541b614d4190c2315e58adb5c8f337b32c42a5feee87"
     },
     "print/window_opener_ASA_for_printer.zip": {
-      "bytes": 510647,
-      "sha256": "37addbbfdc9126b41e656161af4262e10a81a0279098a0d0b634156612f2dd99"
+      "bytes": 500006,
+      "sha256": "e0f91b2b6a16f713b7ac4a2892d54b7a40ac858a87fd477ecbf45a3a098dceaf"
     }
   }
 }

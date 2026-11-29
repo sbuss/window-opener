@@ -1,3 +1,14 @@
+## T14 printer handoff without magnet capsules — 2026-11-29
+
+Omits`08_magnet_capsule.stl`and its eight copies from the active printer-only
+ZIP at the user's request. It now contains seven unchanged STL files (one copy
+each) and one short instruction sheet. ZIP integrity,exact contents and retained
+STL byte identity pass. The original full reference archive/native CAD remains
+preserved with the prior encapsulated pickup;this is a print-selection change,
+not a newly qualified bare-magnet encoder. Bare-magnet retention and actual Hall
+sensor gap must be checked during installation. Housing/limit-mount geometry
+and existing physical commissioning status remain unchanged.
+
 ## T14 minimal printer handoff — 2026-11-29
 
 Adds`print/window_opener_ASA_for_printer.zip`containing only eight current STL
