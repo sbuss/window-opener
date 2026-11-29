@@ -1,3 +1,14 @@
+## T14 minimal printer handoff — 2026-11-29
+
+Adds`print/window_opener_ASA_for_printer.zip`containing only eight current STL
+files and one22-line plain-text print guide. Nine archive entries,15 printed
+pieces;no CAD references,BOM,render images,design history or validation reports.
+All eight STL hashes match the existing full handoff. Existing100% structural
+infill/orientations remain;small brackets/collars select100%within their prior
+60–100%range. ZIP integrity,contents and byte identity verified. Source generator,
+concise guide and external audit manifest are retained in Git;the original full
+package is preserved. No geometry or physical-validation status changes.
+
 ## T14 front collar mount multi-angle close-ups — 2026-11-29
 
 Presentation-only follow-up to`35427be`. Adds four actual-CAD-mesh images:

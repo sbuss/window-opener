@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "file_count": 9,
+  "STL_count": 8,
+  "total_printed_pieces": 15,
+  "archive": "window_opener_ASA_for_printer.zip",
+  "bytes": 510647,
+  "sha256": "37addbbfdc9126b41e656161af4262e10a81a0279098a0d0b634156612f2dd99",
+  "geometry_changed": false,
+  "entries": [
+    {
+      "file": "01_chassis.stl",
+      "quantity": 1,
+      "sha256": "ed9fd6bd7400c35e99e2cec29c004937a6a016344bb4555263f31e586cead218",
+      "walls": 6,
+      "infill_percent": 100
+    },
+    {
+      "file": "02_roof.stl",
+      "quantity": 1,
+      "sha256": "ebb8e2f95d25fc3b9b8002a47e58b9e183f177a1def187f8fd1291c0869b8a3f",
+      "walls": 6,
+      "infill_percent": 100
+    },
+    {
+      "file": "04_front_jaw.stl",
+      "quantity": 1,
+      "sha256": "8521c0de5001699a9d82a1960a9b7193a71289ee4cb2c2d778b7f906a5ba4f55",
+      "walls": 6,
+      "infill_percent": 100
+    },
+    {
+      "file": "05_rear_hanger.stl",
+      "quantity": 1,
+      "sha256": "78cfd50b08b5a0842cf3dd7e143ba66e547916dc72330460eda65166793cbbed",
+      "walls": 6,
+      "infill_percent": 100
+    },
+    {
+      "file": "06_pickup_bracket.stl",
+      "quantity": 1,
+      "sha256": "5b7d94c4bf81e479b62c43f0aa0231e47268ef6e3ee1bbfcb8d91677df7a8a2e",
+      "walls": 5,
+      "infill_percent": 100
+    },
+    {
+      "file": "07_collar_A.stl",
+      "quantity": 1,
+      "sha256": "7759fc05152e1f839260d6dbc8481392160b17d174461fbc30417f9ae0a204e1",
+      "walls": 5,
+      "infill_percent": 100
+    },
+    {
+      "file": "07_collar_B.stl",
+      "quantity": 1,
+      "sha256": "5715229c1ba9e581a2d5eae2c38a3760d3ae838695664a370d1beff1b5197ea4",
+      "walls": 5,
+      "infill_percent": 100
+    },
+    {
+      "file": "08_magnet_capsule.stl",
+      "quantity": 8,
+      "sha256": "219cbaa966ac664d681a49bb6daa93958ccb89c7f551fe82f3bf706094bfe0c7",
+      "walls": 4,
+      "infill_percent": 100
+    }
+  ],
+  "instructions": "README.txt",
+  "settings_note": "100% infill selected for small brackets/collars within existing60-100% guidance;structural settings unchanged."
+}

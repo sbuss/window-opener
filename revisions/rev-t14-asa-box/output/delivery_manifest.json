@@ -1,5 +1,5 @@
 {
-  "revision": "T14 ASA prototype \u2014 front mount multi-angle close-ups 2026-11-29",
+  "revision": "T14 ASA prototype \u2014 minimal printer handoff 2026-11-29",
   "physical_verified": false,
   "files": {
     "ASSEMBLY.md": {
@@ -365,6 +365,22 @@
     "viewer/verify_viewer.py": {
       "bytes": 3498,
       "sha256": "94804a14490fb2095de6fc43580fa3f8d6906b447514cadffcc9cf7c6fb0f1b1"
+    },
+    "package_printer_only.py": {
+      "bytes": 3073,
+      "sha256": "1af65c89735dea06577cb3d221618598fd340ccdce780807bf67f22e45bac9d3"
+    },
+    "print/PRINTER_README.txt": {
+      "bytes": 1104,
+      "sha256": "3fbf217a88d9d23e978ffbffc9daac2bf5833b244b31fd74d82880aff0f1b005"
+    },
+    "print/PRINTER_ONLY_MANIFEST.json": {
+      "bytes": 2037,
+      "sha256": "a0b25c35be780cc438cdb17f8b3abdc45b326bb18f270e681c185b696ea10c66"
+    },
+    "print/window_opener_ASA_for_printer.zip": {
+      "bytes": 510647,
+      "sha256": "37addbbfdc9126b41e656161af4262e10a81a0279098a0d0b634156612f2dd99"
     }
   }
 }
