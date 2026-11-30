@@ -2793,3 +2793,11 @@ input and physical mechanism commissioning remain unverified.
 Automatic approval review blocked uploading the expanded mesh payload to the
 existing private Site pending additional user authorization. The corrected
 page is complete locally; the published Site is unchanged until approval.
+
+The user subsequently explicitly approved that upload (“You may”). The same
+owner-private Site was updated successfully, with one authorized owner and no
+other users, groups or external visitors. Sites source commit:
+`99704f4d908427c62f20adaa19d50d66f283f8e3`; deployment
+`appgdep_6b0d1f37f4108191b4810871949d898f` returned `succeeded`.
+Fresh full-surface and interaction checks pass. Native/manufacturing files
+remain unchanged; access and physical validation limitations are unchanged.
