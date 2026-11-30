@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "revision": "T16.1 mobile display",
+  "html_bytes": 797175,
+  "html_sha256": "e7f7bbcdb248faf2245e6da4981cbbb34236a0e2f7c1a4e78429b185cb1e6d59",
+  "native_sha256": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
+  "self_contained": true,
+  "HTML_fragment": true,
+  "network_requests_required": false,
+  "inline_limit_bytes": 1000000,
+  "native_and_print_files_unchanged": true,
+  "browser_interaction_tested": false
+}

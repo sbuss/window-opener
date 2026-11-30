@@ -1,0 +1,13 @@
+{
+  "initial_browser_render_observed": true,
+  "viewport_css_pixels": [
+    390,
+    844
+  ],
+  "canvas_data_ready": "true",
+  "actual_touch_gestures_tested": false,
+  "screenshot_sha256": "62505e421e9c61f7838dcf03f9256ba4a8feb09c3cda381384b83c463bf6905a",
+  "fragment_sha256": "e7f7bbcdb248faf2245e6da4981cbbb34236a0e2f7c1a4e78429b185cb1e6d59",
+  "durable_chat_copy_matches": true,
+  "manufacturing_files_unchanged": true
+}

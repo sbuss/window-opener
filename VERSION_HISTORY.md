@@ -2729,3 +2729,24 @@ cutaway observed and saved;phone-friendly mount image shows factory holes
 occupied by their fasteners. Physical stock receipt fit,print warp/creep,
 spring/washer seating,clamp slip,real pulse/runout and roof/endpoint geometry
 remain commissioning checks. No purchase,external upload or remote push.
+
+## T16.1 — in-chat phone renderer — 2026-11-29
+
+Display-only milestone on `codex/t16-factory-holes`, following `0305563`.
+Adds a self-contained interactive phone view of the current factory-hole
+assembly, with touch orbit/pinch/pan, fixed orbit scale, framing presets and
+independent cutaway/lid controls. No localhost access or external hosting is
+needed. Canonical fragment and display generator are retained with the model.
+
+The 797,175-byte fragment contains 111,018 display triangles. Printed-part
+and factory-hole plate topology is retained; other hardware uses display LOD.
+Coordinate quantization error is at most 0.005 mm per component. Manufacturing
+geometry is unaffected: native, STEP, print STLs and model-data hashes match.
+Native SHA-256 remains
+`884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f`.
+
+Fresh display checks pass: mesh indices, 800 motion poses, 120 camera bases,
+simulated touch gestures, scale preservation and independent display controls.
+Initial WebGL render was observed at 390 × 844 CSS pixels, with canvas ready.
+Actual phone gestures and all mobile browser/GPU combinations are not proven.
+The physical commissioning checks recorded for T16.1 remain unresolved.

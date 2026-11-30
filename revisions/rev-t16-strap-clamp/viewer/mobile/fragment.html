@@ -1,0 +1,39 @@
+<div id="transom-t161-mobile">
+  <style>
+    #transom-t161-mobile { display:grid; gap:calc(var(--font-size-base)*.5); color:var(--foreground); }
+    #transom-t161-mobile .model-stage { position:relative; width:100%; aspect-ratio:1.15; min-height:320px; max-height:580px; overflow:hidden; }
+    #transom-t161-mobile canvas { display:block; position:absolute; inset:0; width:100%; height:100%; touch-action:none; }
+    #transom-t161-mobile .model-zoom { position:absolute; bottom:0; right:0; display:flex; gap:calc(var(--font-size-base)*.5); }
+    #transom-t161-mobile details { color:var(--foreground); }
+    #transom-t161-mobile [data-error="true"] { color:var(--destructive); }
+  </style>
+  <div class="model-stage">
+    <canvas id="model" class="cursor-interaction" aria-label="T16.1 window opener CAD. Drag to rotate, pinch to zoom, two fingers to pan.">Interactive three-dimensional model of the current window opener.</canvas>
+    <div class="model-zoom">
+      <button id="plus" class="btn" type="button" aria-label="Zoom in" disabled>+</button>
+      <button id="minus" class="btn" type="button" aria-label="Zoom out" disabled>−</button>
+    </div>
+  </div>
+  <div class="viz-controls" aria-label="Camera views">
+    <button class="btn" data-view="device" type="button" disabled>Device</button>
+    <button class="btn" data-view="front" type="button" disabled>Front mount</button>
+    <button class="btn" data-view="rear" type="button" disabled>Rear mount</button>
+    <button class="btn" data-view="limits" type="button" disabled>Limits</button>
+    <button class="btn" data-view="place" type="button" disabled>In place</button>
+  </div>
+  <div class="viz-controls">
+    <label class="form-check"><input class="form-check-input" id="cutaway" type="checkbox" checked disabled><span class="form-check-label">Cutaway</span></label>
+    <label class="form-check"><input class="form-check-input" id="lid" type="checkbox" disabled><span class="form-check-label">Lid</span></label>
+    <label class="form-check"><input class="form-check-input" id="context" type="checkbox" disabled><span class="form-check-label">Surroundings</span></label>
+  </div>
+  <p id="status" class="text-small" role="status" aria-live="polite">Loading model…</p>
+  <details>
+    <summary class="cursor-interaction">Motion preview</summary>
+    <label class="form-label" for="travel">Linkage angle <span id="angle" class="tabular-nums">18°</span></label>
+    <input class="form-range" id="travel" type="range" min="-68" max="48" value="18" step="1" disabled aria-describedby="motion-note">
+    <span id="motion-note" class="text-small">Illustrative travel; installed endpoints are not calibrated.</span>
+  </details>
+  <script>
+/* MOBILE_BUNDLE */
+  </script>
+</div>
