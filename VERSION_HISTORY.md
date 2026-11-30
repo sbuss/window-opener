@@ -2750,3 +2750,19 @@ simulated touch gestures, scale preservation and independent display controls.
 Initial WebGL render was observed at 390 × 844 CSS pixels, with canvas ready.
 Actual phone gestures and all mobile browser/GPU combinations are not proven.
 The physical commissioning checks recorded for T16.1 remain unresolved.
+
+## T16.1 — private phone browser link — 2026-11-29
+
+The phone app displayed the inline visualization directive as literal text.
+With explicit user authorization, published a standalone viewer to owner-only
+OpenAI Sites: https://transom-cad-phone.cheerydrift32.chatgpt.site .
+No additional users, groups or external viewers have access. Only the viewer
+was uploaded; manufacturing geometry remains unchanged. Site source is in a
+separate local/remote Git repository, commit
+`b384b1093d75e06a1e5939008706ccffb223bbe1`.
+
+Removed the chat-only host shim from the standalone wrapper. At 390 × 844 CSS
+pixels the model rendered, the front framing button worked and console errors
+were absent. Sites returned successful deployment; unauthenticated browser
+access showed the expected sign-in gate. Actual phone input is not yet tested.
+Existing physical fit and commissioning limitations are unchanged.
