@@ -2814,3 +2814,11 @@ load or a hot-life rating. Recommend braced posts/rounded roots and review of
 the nut ceilings before service. No geometry, print or hosted-page change was
 made; manufacturing hashes remain unchanged. A reinforced revision is not yet
 designed or released by this audit.
+
+Stock alternatives researched after the user's bearing-mounted anchor idea:
+the existing 1614 cartridge has face mounting holes; the compatible $8.99
+1401-0043-0032 clamp offers additional side threads for an opposite-side metal
+anchor. Supplier STEP and qualified notes are saved under the same audit.
+The alternate clamp needs a different floor spacer height and an anchor
+bracket layout; no drop-in fit or strength approval is claimed. CAD, BOM and
+print files remain unchanged pending a designed and checked revision.
