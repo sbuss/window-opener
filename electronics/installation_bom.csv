@@ -6,7 +6,7 @@ Installed quantity,Part,Vendor/source,Action,Notes
 1,M5 PCB and module set,manufacturing/BOM-JLCPCB.csv,Retain unchanged circuit and fabrication files,49SMT factory placements unchanged;J4 local jumper installed;J3unused;M5.4 wireless firmware
 1,FHAC0001ZXJ,https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062,Retain and move into head,Closed50x21.2mm holder envelope checked;16AWG leads;105C maximum per drawing
 1,0287005.U,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/ato-287/0287005.aspx,Retain5A main fuse,Install in FHAC holder; retain purchased spare
-1,EEU-FM1V471,https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FM1V471/613776,Retain and move into head,470uF35V105C;12.5x25mm; stripe toGND; direct loop within20mm of driver
+1,EEU-FM1V471,https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FM1V471/613776,Retain and move into head,470uF35V105C;actual10diax20mm nominal;CAD reserves12.5diax25mm;stripe toGND;direct loop within20mm of driver
 1,1.5KE18CA-E3/54,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1-5KE18CA-E3-54/2142788,Retain and move into head,Insulated bidirectional TVS across driver VIN/GND
 2,M3x16 DIN912 A2,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Add to existing hardware order,PCB mounts; reuse same screw size as switch collar; inspect after hot commissioning
 2,M3 DIN985 A2,https://www.mcmaster.com/nuts/thread-size~m3/,Add to existing hardware order,Captured nylocs; first mount snug and second retained with0.15mm axial play; no heat-set inserts
