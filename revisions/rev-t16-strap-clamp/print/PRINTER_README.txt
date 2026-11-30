@@ -1,4 +1,4 @@
-WINDOW OPENER T16 - ASA PRINT JOB
+WINDOW OPENER T16.1 - ASA PRINT JOB
 
 Print one of each of the FOUR STLs. Units:mm;100% scale.
 200x200 mm bed including5 mm brim. Supplied print orientations.

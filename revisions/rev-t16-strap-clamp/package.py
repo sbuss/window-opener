@@ -5,7 +5,7 @@ import json,csv,hashlib,zipfile
 R=Path(__file__).resolve().parent;D=json.loads((R/'output/model_data.json').read_text());J=json.loads((R/'output/build_report.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 files=['01_chassis.stl','02_roof.stl','07_collar_A.stl','07_collar_B.stl']
-guide='''WINDOW OPENER T16 - ASA PRINT JOB
+guide='''WINDOW OPENER T16.1 - ASA PRINT JOB
 
 Print one of each of the FOUR STLs. Units:mm;100% scale.
 200x200 mm bed including5 mm brim. Supplied print orientations.
@@ -35,17 +35,18 @@ manifest=dict(passed=True,native_sha256=J['native_sha256'],STL_count=4,file_coun
 (R/'print/PRINTER_ONLY_MANIFEST.json').write_text(json.dumps(manifest,indent=2)+'\n')
 links={'AMPG ZSUM4.5X7-3-188':'https://accu-components.com/pl/cylindryczne-dystansowe/765412-ZSUM4-5X7-3-188',
 'Eclipse N801 4x2mm':'https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803',
-'Maker PLATE-STRIP-2 modified':'https://makerstore.cc/product/2-hole-joining-plate/',
+'Maker PLATE-STRIP-3':'https://makerstore.cc/product/3-hole-joining-plate/',
 'Maker PLATE-T-5 modified':'https://makerstore.cc/product/5-hole-t-joining-plate/',
 'Lee LCM125DA01M':'https://www.leespring.com/compression-specific-new/425281',
-'OnlineMetals7462 cut88.9mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/0-25-x-0-5-carbon-steel-rectangle-bar-1018-cold-finish/pid/7462',
+'Maker PLATE-STRIP-3 edge-trimmed':'https://makerstore.cc/product/3-hole-joining-plate/',
 'OnlineMetals9911 cut50.8mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911',
 'goBILDA1522-0010-0080':'https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/'}
 rows=[q for q in D['parts']if(q['name'].startswith(('ASA_','Stock_front','Stock_rear_spacer','Bridge_','Strap_','Spring_'))or q['name']in('Front_compression_spring','Stock_rear_angle','Stock_spring_crossbar')or q['name'].startswith('N801_'))and q['sku']not in('Printed ASA','Display-only section')]
 with(R/'hardware_bom.csv').open('w',newline='')as f:
  w=csv.writer(f);w.writerow(['Specification','Installed quantity in changed assemblies','Buy/source link','Notes'])
- for sku,count in sorted(Counter(q['sku']for q in rows).items()):
-  notes='; '.join(dict.fromkeys(q['note']for q in rows if q['sku']==sku and q['note']))
+ buy_sku=lambda q:q['sku'].replace(' edge-trimmed','')
+ for sku,count in sorted(Counter(buy_sku(q)for q in rows).items()):
+  notes='; '.join(dict.fromkeys(q['note']for q in rows if buy_sku(q)==sku and q['note']))
   url=links.get(sku,'https://www.mcmaster.com/washers/'if'washer'in sku.lower()else'https://www.mcmaster.com/nuts/'if'nut'in sku.lower()or'DIN934'in sku else'https://www.mcmaster.com/screws/')
   w.writerow([sku,count,url,notes])
 with(R/'assembly_bom.csv').open('w',newline='')as f:
@@ -58,25 +59,21 @@ def label(x,y,s):svg.append(f'<text x="{x}" y="{y}">{s}</text>')
 def hole(x,y,r,cl='s'):
  svg.append(f'<circle class="{cl}" cx="{x}" cy="{y}" r="{r}"/><path class="{cl}" d="M{x-1.5},{y}h3 M{x},{y-1.5}v3"/>')
 def rect(x,y,w,h):svg.append(f'<rect class="s" x="{x}" y="{y}" width="{w}" height="{h}"/>')
-label(12,13,'T16 STOCK PLATE MODIFICATIONS - mm - PRINT100%')
-label(12,22,'Upper:Maker PLATE-STRIP-2,40x18x4;file each factory hole0.5mm OUTWARD.')
-x,y=15,29;rect(x,y,40,18)
-for xx in(-10,10):
- hole(x+20+xx,y+9,2.65);hole(x+20+xx+(.5 if xx>0 else -.5),y+9,2.65,'new')
-label(65,36,'Factory M5 holes on20mm pitch.')
-label(65,43,'M4 screw axes21.2mm apart when assembled.')
-label(12,61,'Lower:Maker PLATE-T-5,stock60x60x4 T plate;stem points toward pulley.')
+label(12,13,'T16.1 STOCK PLATES - USE FACTORY HOLES - mm - PRINT100%')
+label(12,22,'Upper:Maker PLATE-STRIP-3,60x18x4;NO modifications.')
+x,y=15,29;rect(x,y,60,18)
+for xx in(10,30,50):hole(x+xx,y+9,2.65)
+label(85,36,'Clamp screws use OUTER factory holes.')
+label(85,43,'40mm between screws;center hole remains unused.')
+label(12,61,'Lower clamp:Maker PLATE-T-5,60x60x4;trim STEM TIP only.')
 x,y=15,70
-svg.append(f'<path class="s" d="M{x},{y}h60 v18 h-21 v15 h-18 v-15 h-21Z"/>')
+svg.append(f'<path class="s" d="M{x},{y}h60 v18 h-21 v14.5 h-18 v-14.5 h-21Z"/>')
 for xx,yy in [(10,9),(30,9),(50,9),(30,29)]:hole(x+xx,y+yy,2.65)
-for xx in(30-10.6,30+10.6):hole(x+xx,y+9,2.25,'new')
-hole(x+30,y+29.5,2.65,'new')
-label(85,78,'Drill TWO D4.5 clamp holes,21.2mm centers.')
-label(85,85,'New holes align with factory crossbar row.')
-label(85,92,'File stem factory hole0.5mm toward its tip.')
-label(85,99,'Trim tip24mm beyond factory crossbar row.')
-label(85,106,'Deburr;minimum remaining tip ligament0.85mm.')
-label(12,119,'Confirm actual stock outline/hole diameter before transfer;18mm stem is nominal.')
+label(85,78,'Outer factory holes take clamp screws.')
+label(85,85,'Existing stem hole takes spring bolt.')
+label(85,92,'Trim tip23.5mm beyond factory crossbar row.')
+label(85,99,'Do not drill or elongate any hole.')
+label(12,116,'Factory bores nominal5.3mm;confirm stock dimensions before trimming.')
 label(12,130,'Rear stock angle unchanged:38.1x38.1x3.175,cut50.8 long.')
 label(12,137,'Top leg:two D7.3 holes,34.925mm centers,17mm from rear outside face.')
 x,y=15,144;rect(x,y,50.8,38.1)
@@ -88,15 +85,16 @@ for xx in(25.4-9,25.4+9):hole(x+xx,y+28.6338,2.4)
 svg.append('<path class="s" d="M15,264h50 M15,261v6 M65,261v6"/>');label(15,276,'50mm scale check. Red=new/extended hole. No tapping.')
 svg.append('</svg>');(R/'templates/drilling_templates.svg').write_text('\n'.join(svg))
 svg=['<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148">','<style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}</style>']
-label(12,15,'T16 FORWARD STEEL ANCHOR - mm - PRINT100%')
-label(12,24,'Stock1/4 x1/2 inch1018 bar,cut3-1/2 inch(88.9mm) long.')
-x,y=15,38;rect(x,y,88.9,12.7)
-for xx in(8.45,80.45):hole(x+xx,y+6.35,2.3)
-hole(x+44.45,y+9.54,2.25);hole(x+50.45,y+6.75,1.75)
-label(12,64,'End holes:D4.6,72mm centers,8.45mm from ends,6.35mm from rear edge.')
-label(12,73,'Spring hole:D4.5,44.45mm from left end,9.54mm from rear edge.')
-label(12,82,'Hall lead hole:D3.5,50.45mm from left end,6.75mm from rear edge.')
-label(12,91,'Deburr all holes;insulate/strain-relieve wires;coat bare steel. No taps.')
+label(12,15,'T16.1 SPRING ANCHOR - SECOND STOCK3-HOLE STRIP')
+label(12,24,'Maker PLATE-STRIP-3,60x18x4mm;trim FRONT EDGE only.')
+x,y=15,38;rect(x,y,60,18)
+for xx in(10,30,50):hole(x+xx,y+9,2.65)
+svg.append(f'<path class="s" d="M{x},{y+12.5}h60"/>')
+label(85,43,'Factory outer holes:ASA mounting screws.')
+label(85,50,'Factory center hole:spring bolt.')
+label(12,70,'Keep12.5mm strip depth;cut5.5mm from the front edge.')
+label(12,79,'Finished edge is3.5mm forward of the hole-center row.')
+label(12,88,'Deburr;do not drill/elongate any hole. Route Hall wires around one end.')
 svg.append('<path class="s" d="M15,115h50 M15,112v6 M65,112v6"/>');label(15,128,'50mm scale check');svg.append('</svg>')
 (R/'templates/spring_crossbar_template.svg').write_text('\n'.join(svg))
 print(json.dumps(manifest,indent=2))

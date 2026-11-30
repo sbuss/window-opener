@@ -1,6 +1,6 @@
 {
   "revision": "T16",
-  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "native_sha256": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
   "source_hashes": {
     "revisions/rev-t14-asa-box/cad/transom_asa_t14.FCStd": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
     "revisions/rev-t14-asa-box/cad/transom_asa_t14.step": "6e82e040028d979c6f00560c18b7b0d48e0b9cfe0477c80bff6689990cfa6c17",
@@ -26,12 +26,12 @@
     "Hall_lead_-1",
     "Hall_lead_0",
     "Hall_lead_1",
-    "Strap_bolt_-10.6",
-    "Strap_washer_-10.6",
-    "Strap_nut_-10.6",
-    "Strap_bolt_10.6",
-    "Strap_washer_10.6",
-    "Strap_nut_10.6",
+    "Strap_bolt_-20.0",
+    "Strap_washer_-20.0",
+    "Strap_nut_-20.0",
+    "Strap_bolt_20.0",
+    "Strap_washer_20.0",
+    "Strap_nut_20.0",
     "Front_compression_spring",
     "Spring_guide_sleeve",
     "Spring_base_washer",
@@ -39,14 +39,14 @@
     "Spring_bolt",
     "Spring_anchor_washer",
     "Spring_anchor_nut",
-    "Bridge_cap_screw_-36.0",
-    "Bridge_head_washer_-36.0",
-    "Bridge_captive_nut_-36.0",
-    "Bridge_post_washer_-36.0",
-    "Bridge_cap_screw_36.0",
-    "Bridge_head_washer_36.0",
-    "Bridge_captive_nut_36.0",
-    "Bridge_post_washer_36.0"
+    "Bridge_cap_screw_-20.0",
+    "Bridge_head_washer_-20.0",
+    "Bridge_captive_nut_-20.0",
+    "Bridge_post_washer_-20.0",
+    "Bridge_cap_screw_20.0",
+    "Bridge_head_washer_20.0",
+    "Bridge_captive_nut_20.0",
+    "Bridge_post_washer_20.0"
   ],
   "print_parts": [
     {
@@ -55,10 +55,10 @@
       "quantity": 1,
       "dimensions_mm": [
         90.0,
-        162.00000000000003,
+        166.8,
         76.45000000000007
       ],
-      "volume_mm3": 345737.5144880695,
+      "volume_mm3": 350874.6578852162,
       "rotation_axis": "x",
       "rotation_deg": 90
     },

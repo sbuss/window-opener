@@ -2687,3 +2687,45 @@ Unresolved physical checks:receipt-fit of stock clamp pieces and fasteners,
 real roof/endpoint geometry,spring/washer seating and clamp slip,actual hot
 ASA creep,magnet bond/runout/pulses and machine-specific slicing. No purchase,
 external upload,remote repository or push was made.
+
+## T16.1 — factory-hole clamp and anchor — 2026-11-29
+
+Branch `codex/t16-factory-holes`, following `21790b5`; original T16 remains
+recoverable in Git. Revises the current T16 folder/native filename rather than
+presenting another comparison model. Matching native/STEP/STL,source/parameters,
+BOM,templates,assembly/print instructions,review images and printer ZIP updated.
+
+Uses TWO stock Maker PLATE-STRIP-3 straight straps and one PLATE-T-5. Clamp
+screws move to the outer factory holes atX=±20mm. T row moves forward0.5mm so
+its existing stem bore is exactly on the spring axis. A second three-hole
+straight strap replaces the drilled steel anchor:its outer holes mount to
+new printed posts and its center hole takes the spring. No new or elongated
+clamp/anchor holes. Only T-tip and lower-strap front-edge cuts remain. Hall
+leads route around the strip end,separated in3D;the fourth cable hole is gone.
+All three plates are4mm6105-T5;$10.81 item subtotal before shipping/tax.
+
+Lower anchor shrinks from88.9×12.7×6.35mm steel to60×12.5×4mm aluminum.
+End screws shorten toM4×16 with8ODwashers;printed posts are relieved from the
+bearing and tire. The existing yoke needs no drilling. Spring,preload,M3tie,
+guide,motor/bearing/tire,rear hinge and pickup remain. Lid and both collar
+STLs are byte-identical toT16;only the chassis print changes.
+
+All64 export/interface checks and234 nominal exact-solid pairs pass without
+unclassified collision. Actual cylindrical bore patterns match three upper,
+four remaining T and three anchor factory holes;both spring holes align.
+All90 sampled linkage/release poses,full magnet-annulus clearance,303-pose
+lid removal (3168 exact pairs) and four print support/bed screens pass.
+Net-section load/washer/post screens and encoder/GPU checks pass. At140.36N
+approximate catalog solid-load bound:T combined121.0MPa,upper point-contact
+bending133.5MPa and lower aluminum strap73.1MPa. T/lower strap retain125MPa
+screens. The upper point-contact bound now explicitly uses240MPa minimum
+6105-T5 yield reference,assumed10%derating at60°C,and1.5factor=144MPa;
+brief case stays below216MPa. This replaces T16's generic125MPa upper screen,
+not a supplier certificate or measured hot performance. Relieved-post contact
+area/perimeter subtract both unsupported washer caps conservatively.
+
+Printer ZIP:four STLs and one short README,227,958bytes. Fresh actual browser
+cutaway observed and saved;phone-friendly mount image shows factory holes
+occupied by their fasteners. Physical stock receipt fit,print warp/creep,
+spring/washer seating,clamp slip,real pulse/runout and roof/endpoint geometry
+remain commissioning checks. No purchase,external upload or remote push.

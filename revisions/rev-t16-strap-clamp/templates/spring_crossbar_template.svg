@@ -1,16 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148">
 <style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}</style>
-<text x="12" y="15">T16 FORWARD STEEL ANCHOR - mm - PRINT100%</text>
-<text x="12" y="24">Stock1/4 x1/2 inch1018 bar,cut3-1/2 inch(88.9mm) long.</text>
-<rect class="s" x="15" y="38" width="88.9" height="12.7"/>
-<circle class="s" cx="23.45" cy="44.35" r="2.3"/><path class="s" d="M21.95,44.35h3 M23.45,42.85v3"/>
-<circle class="s" cx="95.45" cy="44.35" r="2.3"/><path class="s" d="M93.95,44.35h3 M95.45,42.85v3"/>
-<circle class="s" cx="59.45" cy="47.54" r="2.25"/><path class="s" d="M57.95,47.54h3 M59.45,46.04v3"/>
-<circle class="s" cx="65.45" cy="44.75" r="1.75"/><path class="s" d="M63.95,44.75h3 M65.45,43.25v3"/>
-<text x="12" y="64">End holes:D4.6,72mm centers,8.45mm from ends,6.35mm from rear edge.</text>
-<text x="12" y="73">Spring hole:D4.5,44.45mm from left end,9.54mm from rear edge.</text>
-<text x="12" y="82">Hall lead hole:D3.5,50.45mm from left end,6.75mm from rear edge.</text>
-<text x="12" y="91">Deburr all holes;insulate/strain-relieve wires;coat bare steel. No taps.</text>
+<text x="12" y="15">T16.1 SPRING ANCHOR - SECOND STOCK3-HOLE STRIP</text>
+<text x="12" y="24">Maker PLATE-STRIP-3,60x18x4mm;trim FRONT EDGE only.</text>
+<rect class="s" x="15" y="38" width="60" height="18"/>
+<circle class="s" cx="25" cy="47" r="2.65"/><path class="s" d="M23.5,47h3 M25,45.5v3"/>
+<circle class="s" cx="45" cy="47" r="2.65"/><path class="s" d="M43.5,47h3 M45,45.5v3"/>
+<circle class="s" cx="65" cy="47" r="2.65"/><path class="s" d="M63.5,47h3 M65,45.5v3"/>
+<path class="s" d="M15,50.5h60"/>
+<text x="85" y="43">Factory outer holes:ASA mounting screws.</text>
+<text x="85" y="50">Factory center hole:spring bolt.</text>
+<text x="12" y="70">Keep12.5mm strip depth;cut5.5mm from the front edge.</text>
+<text x="12" y="79">Finished edge is3.5mm forward of the hole-center row.</text>
+<text x="12" y="88">Deburr;do not drill/elongate any hole. Route Hall wires around one end.</text>
 <path class="s" d="M15,115h50 M15,112v6 M65,112v6"/>
 <text x="15" y="128">50mm scale check</text>
 </svg>

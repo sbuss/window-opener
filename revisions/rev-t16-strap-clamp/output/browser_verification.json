@@ -1,10 +1,9 @@
 {
   "passed": true,
-  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "native_sha256": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
   "url": "http://127.0.0.1:8790/revisions/rev-t16-strap-clamp/output/motion_review.html",
-  "observed": "Actual final-native WebGL view;cutaway and full-wall/lid controls both rendered;single current model;left open in cutaway",
+  "observed": "Fresh T16.1 single-model WebGL cutaway;factory-hole straps,smaller anchor and revised posts visible;read-only review",
   "images": {
-    "browser_review.jpg": "c283f15e0d9189b8d2b640cd844e0970d908233ed8c05c36d806bb384f07cc11",
-    "browser_assembled.jpg": "1aaa80e2077557d1d23d4d8a1caef7fb434e1cbbdb2cf77c34ab54439d73a877"
+    "browser_review.jpg": "4540015e7ca42f0b14aa3cdd04a9e5d0878dc0555fafcc620a44ef391959c4a2"
   }
 }

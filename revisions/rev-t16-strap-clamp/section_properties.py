@@ -4,7 +4,7 @@ import json
 def write_sections(neutral,destination,native_sha256):
  import FreeCAD as A,Part
  V=A.Vector;result={}
- for name,key,lo,hi,count,axis in [('Spring_crossbar','Stock_spring_crossbar',-35.9,35.9,145,'x'),('T_cross','Stock_front_plate',-10.59,10.59,201,'x'),('T_fore','Stock_front_plate',-45.8,-12.82,215,'z'),('Upper_strip','Stock_front_straight',-19.9,19.9,201,'x')]:
+ for name,key,lo,hi,count,axis in [('Spring_crossbar','Stock_spring_crossbar',-19.9,19.9,145,'x'),('T_cross','Stock_front_plate',-19.99,19.99,201,'x'),('T_fore','Stock_front_plate',-45.3,-12.82,215,'z'),('Upper_strip','Stock_front_straight',-29.9,29.9,201,'x')]:
   sh=neutral[key];rows=[]
   for i in range(count):
    x=lo+(hi-lo)*i/(count-1);normal=V(1,0,0)if axis=='x'else V(0,0,1);wires=sh.slice(normal,x)

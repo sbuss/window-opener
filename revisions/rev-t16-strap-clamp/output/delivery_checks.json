@@ -1,9 +1,9 @@
 {
   "passed": true,
-  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "native_sha256": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
   "print_STLs": 4,
   "ZIP_entries": 5,
-  "nominal_pair_tests": 202,
+  "nominal_pair_tests": 234,
   "motion_poses": 90,
   "minimum_sensor_gap_mm": 4.289573882276413,
   "lid_removal_positions": 101,

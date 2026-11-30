@@ -63,6 +63,18 @@ checks['upper_strap_fits_534_gap']=P['front_strap_gap_mm']-upper.BoundBox.YLengt
 checks['upper_strap_fits_28_land']=upper.BoundBox.ZLength<=18.001 and P['front_strap_flat_length_mm']-upper.BoundBox.ZLength>=9.99
 checks['two_4mm_straps']=abs(upper.BoundBox.YLength-4)<1e-5 and abs(front.BoundBox.YLength-4)<1e-5
 checks['no_front_eye_pin_or_spacers']=not any(n.startswith(('ASA_metal_eye_','ASA_eye_','Stock_front_spacer_'))or n in('ASA_yoke_crosspin','ASA_crosspin_nut')for n in by)
+# Count actual through-bore surfaces:all metal bores must match stock pattern.
+def holes(name):
+ out=[]
+ for f in neutral[name].Faces:
+  surf=f.Surface
+  if isinstance(surf,Part.Cylinder)and abs(surf.Radius-2.65)<1e-5 and abs(abs(surf.Axis.y)-1)<1e-5:out.append([round(surf.Center.x,4),round(surf.Center.z,4)])
+ return sorted(out)
+C=P['front_plate_clamp_center_z_mm'];SZ=P['drawbolt_xz_mm'][1]
+checks['upper_strip_only_three_factory_holes']=holes('Stock_front_straight')==sorted([[x,round(C,4)]for x in(-20.,0.,20.)])
+checks['T_only_four_remaining_factory_holes']=holes('Stock_front_plate')==sorted([[x,round(C,4)]for x in(-20.,0.,20.)]+[[0.,round(C+20,4)]])
+checks['anchor_only_three_factory_holes']=holes('Stock_spring_crossbar')==sorted([[x,round(SZ,4)]for x in(-20.,0.,20.)])
+checks['spring_axis_matches_both_factory_holes']=abs(C+20-SZ)<1e-5 and abs(P['spring_crossbar_center_z_mm']-SZ)<1e-5
 checks['centered_spring_no_lateral_moment']=abs(P['drawbolt_xz_mm'][0])<1e-6
 checks['sensor_adhesive_gap_02']=abs(neutral['ASA_Main_tray'].distToShape(neutral['DRV5033_body_envelope'])[0]-.2)<.001
 checks['no_sensor_arm_or_pickup_hardware']=not any(n in by for n in ['Hall_carrier_ASA','Pickup_screw','ASA_pickup_screw'])
@@ -73,7 +85,7 @@ tails=[]
 def tail(s,n,axis,min_tail=1.4):
  u=V(*axis);extent=lambda sh:max(v.Point.dot(u)for v in sh.Vertexes)
  t=extent(neutral[s])-extent(neutral[n]);tails.append(dict(screw=s,nut=n,tail_mm=t));checks['tail_'+s]=min_tail<=t<=6
-for x in(-36.,36.):tail('Bridge_cap_screw_'+str(x),'Bridge_captive_nut_'+str(x),(0,-1,0))
+for x in(-20.,20.):tail('Bridge_cap_screw_'+str(x),'Bridge_captive_nut_'+str(x),(0,-1,0))
 checks['two_internal_bridge_fasteners']=len([n for n in by if n.startswith('Bridge_cap_screw_')])==2
 checks['no_lid_fasteners_or_sleeves']=not P['cover_fasteners_xz_mm'] and not any(n.startswith(('ASA_roof_screw_','Bridge_cover_sleeve_'))for n in by)
 checks['thin_lid_3mm']=P['box_roof_thickness_mm']==3
@@ -122,7 +134,7 @@ for n,other in neutral.items():
 checks['expanded_panel_no_installed_collision']=not hot_hits
 service=dict(native_sha256=J['native_sha256'],passed=not removal_hits and not hot_hits and all(v for k,v in checks.items()if k.startswith(('heat_','no_plastic'))),thermal_budget=thermal,removal_positions=len(path),release_samples_deg=service_releases,removal_poses=len(path)*3,extraction_lift_mm=5,extraction_direction='+Y then +X',extraction_travel_mm=90,exact_pair_tests=removal_tests,collisions=removal_hits,expanded_panel_collisions=hot_hits,scope='Plain open-top pocket;CAD projection excludes retaining overhangs;303 lift/withdrawal poses. Filament/print warp and physical site access require trial fit.',physical_validation=False)
 (R/'output/lid_service_checks.json').write_text(json.dumps(service,indent=2)+'\n')
-for x in(-10.6,10.6):tail('Strap_bolt_'+str(x),'Strap_nut_'+str(x),(0,-1,0),1.0)
+for x in(-20.,20.):tail('Strap_bolt_'+str(x),'Strap_nut_'+str(x),(0,-1,0),1.0)
 tail('Spring_bolt','Spring_anchor_nut',(0,-1,0),1.0)
 for x in(-9,9):tail('ASA_hinge_screw_True_'+str(x),'ASA_hinge_nut_True_'+str(x),(0,0,1))
 # Full pulley and inherited magnet swept envelopes.

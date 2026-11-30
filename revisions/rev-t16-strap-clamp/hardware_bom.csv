@@ -6,18 +6,17 @@ Lee LCM125DA01M,1,https://www.leespring.com/compression-specific-new/425281,"Sto
 M3 DIN125 washer7ODx0.5,3,https://www.mcmaster.com/washers/,Small7mm OD clears the yoke/pulley gap.; Small upper spring seat attached to moving bolt.
 M3 locknut DIN985 A2,1,https://www.mcmaster.com/nuts/,
 M3x45 DIN912 A2,1,https://www.mcmaster.com/screws/,Threaded lower anchor adjusts preload;stock bolt ends above axle.
+M4 DIN433 washer8ODx0.5,4,https://www.mcmaster.com/washers/,
 M4 locknut DIN985 A2,8,https://www.mcmaster.com/nuts/,M4 locknut.
 M4 washer 12OD x1,16,https://www.mcmaster.com/washers/,Recessed steel load spreader under stock spacer;top remains at original floor datum.; Stock flat bearing washer.; Additional standard washer limits female thread insertion to4mm.; 12OD load spreader.
-M4 washer12ODx1,4,https://www.mcmaster.com/washers/,
 M4 washer9ODx1,2,https://www.mcmaster.com/washers/,
 M4x16 DIN7991 A2,2,https://www.mcmaster.com/screws/,Shortened fixed-leaf screw for3.175mm steel angle;16mm overall.
+M4x16 ISO7380-1 A2,2,https://www.mcmaster.com/screws/,Factory outer hole in stock lower strip;3mm tail;does not secure lid.
 M4x20 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock M4 socket screw; length excludes head.
 M4x20 ISO7380-1 A2,2,https://www.mcmaster.com/screws/,Direct metal head bearing on4mm upper plate;1.52mm nominal tail beyond locknut.
 M4x25 DIN7991 A2,2,https://www.mcmaster.com/screws/,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
 M4x25 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock M4 socket screw; length excludes head.
-M4x25 ISO7380-1 A2,2,https://www.mcmaster.com/screws/,Forward steel bridge only;3mm tail;outside lid footprint.
-Maker PLATE-STRIP-2 modified,1,https://makerstore.cc/product/2-hole-joining-plate/,Stock40x18x4mm6105-T5 straight plate;elongate each5.3mm hole0.5mm outward with a file for yoke clearance.
-Maker PLATE-T-5 modified,1,https://makerstore.cc/product/5-hole-t-joining-plate/,Stock60x60x4mm6105-T5 T plate;trim stem to drawing and drill two4.5mm clamp holes;elongate factory stem hole0.5mm forward for spring bolt. No precision machining.
-OnlineMetals7462 cut88.9mm and drill,1,https://www.onlinemetals.com/en/buy/carbon-steel/0-25-x-0-5-carbon-steel-rectangle-bar-1018-cold-finish/pid/7462,Stock6.35x12.7mm steel bar cut88.9mm;drill two4.6mm end holes one4.5mm forward spring anchor hole and one3.5mm Hall-wire hole.
+Maker PLATE-STRIP-3,2,https://makerstore.cc/product/3-hole-joining-plate/,"Stock60x18x4mm6105-T5 straight plate;factory outer holes carry clamp screws. No drilling or filing.; Second stock60x18x4mm strip;outer factory holes mount it,center factory hole anchors spring. Trim front edge only;no drilled/elongated holes. Route sensor leads around end."
+Maker PLATE-T-5 modified,1,https://makerstore.cc/product/5-hole-t-joining-plate/,Stock60x60x4mm6105-T5 T plate;trim stem only;factory outer holes take clamp screws and factory stem hole takes spring bolt. No new or elongated holes.
 OnlineMetals9911 cut50.8mm and drill,1,https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
 goBILDA1522-0010-0080,2,https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.

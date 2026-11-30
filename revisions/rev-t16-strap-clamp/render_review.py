@@ -17,7 +17,7 @@ def render(mode,W,H,dest,title=''):
   n=q['name'];g=q['group']
   if g not in('housing','adapter','follower','spring'):continue
   if mode=='sensor'and n not in ['ASA_Main_tray','DRV5033_body_envelope','N801_magnet','N801_magnet_1','N801_magnet_2','N801_magnet_3','N801_magnet_4','N801_magnet_5','N801_magnet_6','N801_magnet_7']:continue
-  if mode=='clamp'and not n.startswith(('Strap_','Spring_'))and n not in ['Stock_front_plate','Stock_front_straight','Front_compression_spring','Stock_spring_crossbar','Existing_cover_flange_-1','Existing_yoke_front_return']:continue
+  if mode=='clamp'and not n.startswith(('Strap_','Spring_','Bridge_'))and n not in ['Stock_front_plate','Stock_front_straight','Front_compression_spring','Stock_spring_crossbar','Existing_cover_flange_-1','Existing_yoke_front_return']:continue
   if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
   if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge','ASA_Roof_cutaway']:continue
   if mode in('assembled','lid_service')and n.endswith('_cutaway'):continue
@@ -43,11 +43,11 @@ def render(mode,W,H,dest,title=''):
  image.save(dest)
  return dict(mode=mode,width=W,height=H,triangles=len(tri),parts=selected)
 reports=[]
-reports.append(render('lid_service',1200,850,R/'output/lid_service.png','T16 · Plain recessed lid · Lift, then withdraw'))
-reports.append(render('assembled',1200,850,R/'output/assembled.png','T16 · ASA structural box'))
-reports.append(render('cutaway',1200,850,R/'output/cutaway.png','T16 · Cutaway of the actual printed parts'))
+reports.append(render('lid_service',1200,850,R/'output/lid_service.png','T16.1 · Plain recessed lid · Lift, then withdraw'))
+reports.append(render('assembled',1200,850,R/'output/assembled.png','T16.1 · ASA structural box'))
+reports.append(render('cutaway',1200,850,R/'output/cutaway.png','T16.1 · Cutaway of the actual printed parts'))
 reports.append(render('cutaway',390,420,R/'output/mobile_poster.png'))
-reports.append(render('clamp',1000,750,R/'output/clamp_detail.png','T16 · Stock straight + T plates · Centered spring · Collar hidden'))
-reports.append(render('sensor',1100,800,R/'output/sensor_detail.png','T16 · Hall sensor on housing edge · Pulley hidden to expose magnet path'))
+reports.append(render('clamp',1000,750,R/'output/clamp_detail.png','T16.1 · Factory holes used · Collar and housing hidden'))
+reports.append(render('sensor',1100,800,R/'output/sensor_detail.png','T16.1 · Hall sensor on housing edge · Pulley hidden to expose magnet path'))
 (R/'output/render_manifest.json').write_text(json.dumps(dict(renderer='Offline depth-tested CAD mesh rasterizer',browser_tested=False,views=reports),indent=2)+'\n')
 for p in[cpp,exe,R/'output/scene_raster_tmp.bin']:p.unlink(missing_ok=True)

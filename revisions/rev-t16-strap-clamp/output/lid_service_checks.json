@@ -1,5 +1,5 @@
 {
-  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "native_sha256": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
   "passed": true,
   "thermal_budget": {
     "lid_length_mm": 142.0,
@@ -25,7 +25,7 @@
   "extraction_lift_mm": 5,
   "extraction_direction": "+Y then +X",
   "extraction_travel_mm": 90,
-  "exact_pair_tests": 3166,
+  "exact_pair_tests": 3168,
   "collisions": [],
   "expanded_panel_collisions": [],
   "scope": "Plain open-top pocket;CAD projection excludes retaining overhangs;303 lift/withdrawal poses. Filament/print warp and physical site access require trial fit.",

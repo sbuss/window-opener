@@ -88,18 +88,18 @@ ASA_hinge_nut_True_-9,M4 locknut DIN985 A2,adapter,M4 locknut.
 ASA_hinge_screw_True_9,M4x16 DIN7991 A2,adapter,Shortened fixed-leaf screw for3.175mm steel angle;16mm overall.
 ASA_hinge_washer_True_9,M4 washer 12OD x1,adapter,12OD load spreader.
 ASA_hinge_nut_True_9,M4 locknut DIN985 A2,adapter,M4 locknut.
-ASA_Main_tray,Printed ASA,follower,ASA chassis with plain open-top3mm lid depression;no retaining lips or upper grooves;fixed front Hall face and forward steel spring anchor.
-ASA_Roof_bridge,Printed ASA,follower,"Drop-in3mm ASA lid;no spring opening,screws,nubs or capture features. Lift5mm then remove sideways."
+ASA_Main_tray,Printed ASA,follower,ASA chassis with plain lid recess and factory20mm-pitch anchor posts. Posts clear bearing and tire. No retaining lips or spring opening.
+ASA_Roof_bridge,Printed ASA,follower,Unchanged drop-in3mm ASA lid;no spring opening or fasteners. Lift5mm then remove sideways.
 ASA_U_washer_-17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
 ASA_U_washer_17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
-Stock_front_straight,Maker PLATE-STRIP-2 modified,adapter,Stock40x18x4mm6105-T5 straight plate;elongate each5.3mm hole0.5mm outward with a file for yoke clearance.
-Stock_front_plate,Maker PLATE-T-5 modified,adapter,Stock60x60x4mm6105-T5 T plate;trim stem to drawing and drill two4.5mm clamp holes;elongate factory stem hole0.5mm forward for spring bolt. No precision machining.
-Strap_bolt_-10.6,M4x20 ISO7380-1 A2,adapter,Direct metal head bearing on4mm upper plate;1.52mm nominal tail beyond locknut.
-Strap_washer_-10.6,M4 washer9ODx1,adapter,
-Strap_nut_-10.6,M4 locknut DIN985 A2,adapter,
-Strap_bolt_10.6,M4x20 ISO7380-1 A2,adapter,Direct metal head bearing on4mm upper plate;1.52mm nominal tail beyond locknut.
-Strap_washer_10.6,M4 washer9ODx1,adapter,
-Strap_nut_10.6,M4 locknut DIN985 A2,adapter,
+Stock_front_straight,Maker PLATE-STRIP-3,adapter,Stock60x18x4mm6105-T5 straight plate;factory outer holes carry clamp screws. No drilling or filing.
+Stock_front_plate,Maker PLATE-T-5 modified,adapter,Stock60x60x4mm6105-T5 T plate;trim stem only;factory outer holes take clamp screws and factory stem hole takes spring bolt. No new or elongated holes.
+Strap_bolt_-20.0,M4x20 ISO7380-1 A2,adapter,Direct metal head bearing on4mm upper plate;1.52mm nominal tail beyond locknut.
+Strap_washer_-20.0,M4 washer9ODx1,adapter,
+Strap_nut_-20.0,M4 locknut DIN985 A2,adapter,
+Strap_bolt_20.0,M4x20 ISO7380-1 A2,adapter,Direct metal head bearing on4mm upper plate;1.52mm nominal tail beyond locknut.
+Strap_washer_20.0,M4 washer9ODx1,adapter,
+Strap_nut_20.0,M4 locknut DIN985 A2,adapter,
 Front_compression_spring,Lee LCM125DA01M,spring,"Stock12mm free,7.55OD,1.25wire,28.852N/mm. Nominal preload preserves prior hinge moment. Coil detail illustrative;clearance uses full envelope."
 Spring_guide_sleeve,AMPG ZSUM4.5X7-3-188,adapter,"Stock4.5ODx3.2IDx7mm stainless guide,free sliding on M3 bolt inside short spring;keeps coil centered. No cutting or axial preload."
 Spring_base_washer,M3 DIN125 washer7ODx0.5,adapter,Small7mm OD clears the yoke/pulley gap.
@@ -107,15 +107,15 @@ Spring_head_washer,M3 DIN125 washer7ODx0.5,adapter,Small upper spring seat attac
 Spring_bolt,M3x45 DIN912 A2,adapter,Threaded lower anchor adjusts preload;stock bolt ends above axle.
 Spring_anchor_washer,M3 DIN125 washer7ODx0.5,adapter,
 Spring_anchor_nut,M3 locknut DIN985 A2,adapter,
-Bridge_cap_screw_-36.0,M4x25 ISO7380-1 A2,follower,Forward steel bridge only;3mm tail;outside lid footprint.
-Bridge_head_washer_-36.0,M4 washer12ODx1,follower,
-Bridge_captive_nut_-36.0,M4 locknut DIN985 A2,follower,
-Bridge_post_washer_-36.0,M4 washer12ODx1,follower,
-Bridge_cap_screw_36.0,M4x25 ISO7380-1 A2,follower,Forward steel bridge only;3mm tail;outside lid footprint.
-Bridge_head_washer_36.0,M4 washer12ODx1,follower,
-Bridge_captive_nut_36.0,M4 locknut DIN985 A2,follower,
-Bridge_post_washer_36.0,M4 washer12ODx1,follower,
-Stock_spring_crossbar,OnlineMetals7462 cut88.9mm and drill,follower,Stock6.35x12.7mm steel bar cut88.9mm;drill two4.6mm end holes one4.5mm forward spring anchor hole and one3.5mm Hall-wire hole.
+Bridge_cap_screw_-20.0,M4x16 ISO7380-1 A2,follower,Factory outer hole in stock lower strip;3mm tail;does not secure lid.
+Bridge_head_washer_-20.0,M4 DIN433 washer8ODx0.5,follower,
+Bridge_captive_nut_-20.0,M4 locknut DIN985 A2,follower,
+Bridge_post_washer_-20.0,M4 DIN433 washer8ODx0.5,follower,
+Bridge_cap_screw_20.0,M4x16 ISO7380-1 A2,follower,Factory outer hole in stock lower strip;3mm tail;does not secure lid.
+Bridge_head_washer_20.0,M4 DIN433 washer8ODx0.5,follower,
+Bridge_captive_nut_20.0,M4 locknut DIN985 A2,follower,
+Bridge_post_washer_20.0,M4 DIN433 washer8ODx0.5,follower,
+Stock_spring_crossbar,Maker PLATE-STRIP-3 edge-trimmed,follower,"Second stock60x18x4mm strip;outer factory holes mount it,center factory hole anchors spring. Trim front edge only;no drilled/elongated holes. Route sensor leads around end."
 N801_magnet,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
 N801_magnet_1,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
 N801_magnet_2,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
@@ -124,9 +124,9 @@ N801_magnet_4,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets
 N801_magnet_5,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
 N801_magnet_6,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
 N801_magnet_7,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-Hall_lead_-1,Sleeved Hall lead,follower,0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.
-Hall_lead_0,Sleeved Hall lead,follower,0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.
-Hall_lead_1,Sleeved Hall lead,follower,0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.
+Hall_lead_-1,Sleeved Hall lead,follower,0.7mm lead envelope around lower strip end to interior decoupling capacitor;no wire hole;strain relief required.
+Hall_lead_0,Sleeved Hall lead,follower,0.7mm lead envelope around lower strip end to interior decoupling capacitor;no wire hole;strain relief required.
+Hall_lead_1,Sleeved Hall lead,follower,0.7mm lead envelope around lower strip end to interior decoupling capacitor;no wire hole;strain relief required.
 Stock_rear_angle,OnlineMetals9911 cut50.8mm and drill,adapter,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
 Stock_rear_spacer_-17.4625,goBILDA1522-0010-0080,adapter,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.
 Stock_rear_spacer_17.4625,goBILDA1522-0010-0080,adapter,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.

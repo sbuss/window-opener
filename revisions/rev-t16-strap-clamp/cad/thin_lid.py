@@ -10,7 +10,7 @@ def apply(A,Part,P,items,add,change,box,cyl,washer,nut,xzface,rounded):
  for x in(-9,9):tray=tray.cut(cyl(2.4,14,(x,H.y-9,BACK-1),(0,0,1)))
  for n in list(items):
   if n.startswith('ASA_roof_'):items.pop(n)
- LID_BACK=-170.;LID_FRONT=-28.;BT=6.35
+ LID_BACK=-170.;LID_FRONT=-28.;BT=4.
  roof=xzface(rounded(-42,LID_BACK,84,LID_FRONT-LID_BACK,3),TOP).extrude(V(0,3,0))
  # Raise only walls outside the panel footprint. Cut the pocket fully open
  # upward;there is no plastic above any part of the installed lid.
@@ -25,26 +25,29 @@ def apply(A,Part,P,items,add,change,box,cyl,washer,nut,xzface,rounded):
  # Small solid upright bond pad follows the sensor's retained magnet radius.
  beam=beam.fuse(box(2,TOP,-22,8,3.6,1.87))
  tray=tray.fuse(beam)
- bar=box(-44.45,SEAT,BZ-6.35,88.9,BT,12.7)
- bar=bar.cut(cyl(2.25,BT+2,(SX,SEAT-1,SZ))).cut(cyl(1.75,BT+2,(6,SEAT-1,-19.1)))
- HEAD=SEAT+BT+1;NUT=HEAD-25+3;WY=NUT+5
- for x in(-36.,36.):
-  tray=tray.fuse(cyl(8,TOP-F,(x,F,BZ)))
-  tray=tray.cut(cyl(2.3,36,(x,NUT-6,BZ)))
-  pocket=nut(x,NUT-.4,BZ,7.4,5.4,hole=0).fuse(cyl(6.3,2.4,(x,WY-1.4,BZ)))
-  entry=box(x-9 if x>0 else x,NUT-.4,BZ-14,9,6.6,20.3)
-  tray=tray.cut(pocket.fuse(entry));bar=bar.cut(cyl(2.3,BT+2,(x,SEAT-1,BZ)))
-  # Accessible open-front clearances for the separate bridge fasteners.
-  tray=tray.cut(cyl(6.3,12,(x,SEAT+BT-.01,BZ)))
-  add('Bridge_cap_screw_'+str(x),cyl(2,25,(x,HEAD,BZ),(0,-1,0)).fuse(cyl(3.8,2.2,(x,HEAD,BZ))),'follower','M4x25 ISO7380-1 A2',note='Forward steel bridge only;3mm tail;outside lid footprint.',moving=True)
-  add('Bridge_head_washer_'+str(x),washer(6,2.2,1,(x,HEAD-1,BZ)),'follower','M4 washer12ODx1',moving=True)
-  add('Bridge_captive_nut_'+str(x),nut(x,NUT,BZ,7,5,hole=2),'follower','M4 locknut DIN985 A2',moving=True)
-  add('Bridge_post_washer_'+str(x),washer(6,2.2,1,(x,WY,BZ)),'follower','M4 washer12ODx1',moving=True)
- # Full beam pocket is open at the front for stock bar insertion/support removal.
- tray=tray.cut(box(-44.6,SEAT,BZ-6.55,89.2,BT+.05,13.1))
+ # Trim only the FRONT EDGE of a stock three-hole strip. All bores stay factory.
+ bar=xzface(rounded(-30,BZ-9,60,18,1),SEAT).extrude(V(0,BT,0))
+ bar=bar.cut(box(-31,SEAT-1,-12.81,62,BT+2,20))
+ for x in(-20.,0.,20.):bar=bar.cut(cyl(2.65,BT+2,(x,SEAT-1,BZ)))
+ HEAD=SEAT+BT+.5;NUT=HEAD-16+3;WY=NUT+5
+ # Original upper walls end behind the pulley;new posts are low enough to
+ # sit beneath that rim and are relieved from the tire/bearing envelopes.
  tray=tray.cut(box(-50,F-11,-18.5,100,100,20))
- change('ASA_Main_tray',tray.removeSplitter(),note='ASA chassis with plain open-top3mm lid depression;no retaining lips or upper grooves;fixed front Hall face and forward steel spring anchor.')
- change('ASA_Roof_bridge',roof.removeSplitter(),note='Drop-in3mm ASA lid;no spring opening,screws,nubs or capture features. Lift5mm then remove sideways.')
- add('Stock_spring_crossbar',bar,'follower','OnlineMetals7462 cut88.9mm and drill',note='Stock6.35x12.7mm steel bar cut88.9mm;drill two4.6mm end holes one4.5mm forward spring anchor hole and one3.5mm Hall-wire hole.',moving=True)
+ for x in(-20.,20.):
+  post=cyl(8,SEAT-F,(x,F,BZ))
+  post=post.common(box(17 if x>0 else -29,F-1,BZ-9,12,SEAT-F+2,18))
+  post=post.cut(box(-50,F-1,-13.7,100,SEAT-F+2,20))
+  tray=tray.fuse(post)
+  tray=tray.cut(cyl(2.3,28,(x,NUT-6,BZ)))
+  pocket=nut(x,NUT-.4,BZ,7.4,5.4,hole=0).fuse(cyl(4.3,1.9,(x,WY-1.4,BZ)))
+  entry=box(x-5 if x>0 else x,NUT-.4,BZ-14,5,6.6,18.3)
+  tray=tray.cut(pocket.fuse(entry))
+  add('Bridge_cap_screw_'+str(x),cyl(2,16,(x,HEAD,BZ),(0,-1,0)).fuse(cyl(3.8,2.2,(x,HEAD,BZ))),'follower','M4x16 ISO7380-1 A2',note='Factory outer hole in stock lower strip;3mm tail;does not secure lid.',moving=True)
+  add('Bridge_head_washer_'+str(x),washer(4,2.2,.5,(x,HEAD-.5,BZ)),'follower','M4 DIN433 washer8ODx0.5',moving=True)
+  add('Bridge_captive_nut_'+str(x),nut(x,NUT,BZ,7,5,hole=2),'follower','M4 locknut DIN985 A2',moving=True)
+  add('Bridge_post_washer_'+str(x),washer(4,2.2,.5,(x,WY,BZ)),'follower','M4 DIN433 washer8ODx0.5',moving=True)
+ change('ASA_Main_tray',tray.removeSplitter(),note='ASA chassis with plain lid recess and factory20mm-pitch anchor posts. Posts clear bearing and tire. No retaining lips or spring opening.')
+ change('ASA_Roof_bridge',roof.removeSplitter(),note='Unchanged drop-in3mm ASA lid;no spring opening or fasteners. Lift5mm then remove sideways.')
+ add('Stock_spring_crossbar',bar,'follower','Maker PLATE-STRIP-3 edge-trimmed',note='Second stock60x18x4mm strip;outer factory holes mount it,center factory hole anchors spring. Trim front edge only;no drilled/elongated holes. Route sensor leads around end.',moving=True)
  for key in('lid_channel_height_mm','lid_channel_stops_z_mm','lid_channel_overlap_mm','bridge_head_to_lid_clearance_mm','spring_bottom_y_mm'):P.pop(key,None)
- P.update(asa_roof_posts=[[-36.,BZ],[36.,BZ]],cover_fasteners_xz_mm=[],box_roof_thickness_mm=3,cover_architecture='Plain open-top depression;3mm drop-in lid;no lips or spring opening',lid_plan_bounds_xz_mm=[-42,42,LID_BACK,LID_FRONT],lid_pocket_bounds_xz_mm=[-42.8,42.8,-170.8,-27.2],lid_pocket_depth_mm=3,lid_side_ledge_overlap_mm=4,lid_extraction_lift_mm=5,lid_extraction_direction=[1,0,0],lid_extraction_travel_mm=90,lid_CTE_assumption_per_K=.00012,lid_temperature_difference_screen_K=50,lid_combined_print_error_allowance_mm=.4,body_roof_seat_y_mm=TOP,bridge_captive_nut_y_mm=NUT,bridge_post_ceiling_mm=SEAT-(WY+1))
+ P.update(asa_roof_posts=[[-20.,BZ],[20.,BZ]],cover_fasteners_xz_mm=[],box_roof_thickness_mm=3,cover_architecture='Plain open-top depression;3mm drop-in lid;no lips or spring opening',lid_plan_bounds_xz_mm=[-42,42,LID_BACK,LID_FRONT],lid_pocket_bounds_xz_mm=[-42.8,42.8,-170.8,-27.2],lid_pocket_depth_mm=3,lid_side_ledge_overlap_mm=4,lid_extraction_lift_mm=5,lid_extraction_direction=[1,0,0],lid_extraction_travel_mm=90,lid_CTE_assumption_per_K=.00012,lid_temperature_difference_screen_K=50,lid_combined_print_error_allowance_mm=.4,body_roof_seat_y_mm=TOP,bridge_captive_nut_y_mm=NUT,bridge_post_ceiling_mm=SEAT-(WY+.5),anchor_factory_hole_centres_x_mm=[-20.,0.,20.],anchor_new_holes=0)

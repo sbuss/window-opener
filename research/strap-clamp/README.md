@@ -46,3 +46,22 @@ https://newpim.ampg.com/public/assets/imgs/uploads/AMPG-Metrics-catalog.pdf
 The guide floats rather than taking spring preload. It avoids machining a
 spacer or relying on a freely wandering coil. Nominal spring length and maximum
 sleeve length clear the moving seats in the sampled geometry.
+
+## T16.1:use the factory pattern — 2026-11-29
+
+Corrects the avoidable extra holes in T16. Use TWO identical Maker
+PLATE-STRIP-3 straight straps60×18×4mm,$2.53each,plus the existing T plate$5.75.
+All3plates=$10.81before shipping/tax. Upper strip is unmodified;the T stem
+and lower strip's front edge receive only clearance cuts. Clamp and lower
+anchor screws use their outside factory holes40mm apart;spring uses the T's
+existing stem hole and lower strip center hole. No drilling/elongation or
+extra Hall-wire hole. The drilled steel crossbar and its stock order disappear.
+https://makerstore.cc/product/3-hole-joining-plate/
+
+The upper's center factory hole and wider screw span are included in the new
+net-section model. Its point-load bound uses a documented240MPa minimum
+6105-T5 yield reference,assumed10%derating at60°C,and1.5design factor=144MPa.
+The earlier125MPa generic upper-strip screen was not a manufacturer limit.
+The other plate screens remain125MPa. No purchased assembly certificate or
+actual hot material test is claimed.
+https://catalogs.8020.net/data/uni19flx/011/html/export/80-20%20Inc.%20University%20Booklet.pdf

@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T16 \u2014 stock strap clamp and drop-in lid",
+  "revision": "T16.1 \u2014 factory-hole straps",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -96,7 +96,7 @@
   "keeper_length_mm": 22.0,
   "keeper_bolt_x_mm": 22.0,
   "keeper_bolt_length_mm": 20.0,
-  "front_capture_note": "Stock4mm straight and T plates;two M4 clamp screws;centered forward spring",
+  "front_capture_note": "Stock4mm straight and T plates;two M4 clamp screws in factory holes;centered forward spring",
   "clear_tube_mount_zone_estimate_z_mm": [
     -406.61,
     -101.81
@@ -137,7 +137,7 @@
   "shaft_profile": "Constant full-length stock D profile;no custom round journals or runouts",
   "shaft_retention": "Front Nub and stock spacer;rear coupling and spacer;0.10-0.30mm cold axial clearance;no bearing adhesive",
   "pivot_architecture": "One stock external transverse hinge; no internal ears,drops,pins,shims or arc stops",
-  "spring_architecture": "Compression spring above T stem;bolt pulls front steel anchor upward;no spring hole in lid",
+  "spring_architecture": "Compression spring above T stem;bolt pulls lower aluminum strap upward;no spring hole in lid",
   "spring_nominal_length_mm": 8.124280822503158,
   "base_thickness_mm": 10,
   "base_inside_radius_mm": 6.35,
@@ -477,16 +477,16 @@
   "custom_metal_parts": 0,
   "asa_wheel_guard": false,
   "box_roof_thickness_mm": 3,
-  "front_keeper_architecture": "Straight plate above yoke,T plate below;two M4x20 screws;no eyes,cross-pin or spacers",
+  "front_keeper_architecture": "Straight plate above yoke,T plate below;two M4x20 screws through factory40mm-span holes;no eyes,cross-pin or spacers",
   "asa_floor_inside_y_mm": -115.05000000000001,
   "asa_roof_posts": [
     [
-      -36.0,
-      -19.5
+      -20.0,
+      -16.31
     ],
     [
-      36.0,
-      -19.5
+      20.0,
+      -16.31
     ]
   ],
   "asa_print_bed_mm": [
@@ -504,10 +504,10 @@
       "quantity": 1,
       "dimensions_mm": [
         90.0,
-        162.00000000000003,
+        166.8,
         76.45000000000007
       ],
-      "volume_mm3": 345737.5144880695,
+      "volume_mm3": 350874.6578852162,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -555,13 +555,13 @@
   "compression_spring_load_at_solid_N": 140.36,
   "spring_reference_force_N": 111.82224970913889,
   "spring_reference_moment_Nmm": 18326.54850483077,
-  "spring_crossbar_center_z_mm": -19.5,
+  "spring_crossbar_center_z_mm": -16.31,
   "spring_crossbar_stock_mm": [
-    88.9,
-    12.7,
-    6.35
+    60,
+    12.5,
+    4
   ],
-  "front_plate_clamp_center_z_mm": -36.81,
+  "front_plate_clamp_center_z_mm": -36.31,
   "front_strap_gap_mm": 5.34,
   "front_strap_thickness_mm": 4,
   "front_strap_width_mm": 18,
@@ -570,7 +570,12 @@
   "spring_guide_od_mm": 4.5,
   "spring_guide_id_mm": 3.2,
   "front_spring_trim_z_mm": -12.81,
-  "front_spring_factory_hole_z_mm": -16.810000000000002,
+  "front_spring_factory_hole_z_mm": -16.310000000000002,
+  "front_factory_clamp_x_mm": [
+    -20.0,
+    20.0
+  ],
+  "front_new_holes": 0,
   "lid_plan_bounds_xz_mm": [
     -42,
     42,
@@ -596,9 +601,15 @@
   "lid_temperature_difference_screen_K": 50,
   "lid_combined_print_error_allowance_mm": 0.4,
   "body_roof_seat_y_mm": -52.2,
-  "bridge_captive_nut_y_mm": -75.88,
-  "bridge_post_ceiling_mm": 8.649999999999999,
-  "modified_stock_metal_parts": 4,
+  "bridge_captive_nut_y_mm": -69.72999999999999,
+  "bridge_post_ceiling_mm": 2.999999999999993,
+  "anchor_factory_hole_centres_x_mm": [
+    -20.0,
+    0.0,
+    20.0
+  ],
+  "anchor_new_holes": 0,
+  "modified_stock_metal_parts": 3,
   "front_mount_material": "6105-T5 aluminum4mm",
   "front_mount_stock_size_mm": [
     60,

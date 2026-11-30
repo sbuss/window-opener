@@ -1,58 +1,49 @@
-# T16 geometry and load path
+# T16.1 factory-hole load path
 
-The existing yoke remains vertical. Its measured lower leg has a 16.51 mm
-transverse width, 4.48 mm thickness and 28 mm straight land; the gap above it is
-5.34 mm. A 40 × 18 × 4 mm upper strip leaves 1.34 mm nominal vertical clearance.
-The clamp row is Z = −36.81 mm, with M4 axes X = ±10.6 mm. These coordinates use
-the tube axis at X/Y = 0 and the pulley center at Z = 0. The plate position
-stays within the measured flat land, avoiding the inherited yoke-step proxy.
+Two stock Maker PLATE-STRIP-3 straps and one PLATE-T-5 use their original
+20 mm pitch bores. Upper/lower clamp screws are X = ±20 mm, 40 mm apart.
+The T row is Z = −36.31 mm; its first stem hole and the lower anchor's center
+hole are exactly on the spring axis Z = −16.31 mm. No hole is drilled/filed.
+The T stem is shortened and the lower strip's front edge loses 5.5 mm for
+wheel clearance. Both remaining tip-to-hole ligaments are approximately
+0.85 mm. Axial force is carried through washers into the surrounding plate;
+these thin edge ligaments are not hook seats or in-plane lifting eyes.
 
-The lower T extends toward the pulley to Z = −12.81 mm. The centered spring/bolt
-axis is Z = −16.31 mm, ahead of the bearing and coupler. A 7.55 OD short spring
-is above the T. Compression pushes the bolt head upward and the T downward;
-the bolt pulls the steel anchor upward into the ASA posts. Tire contact and
-rear hinge reactions close that load path. The lid carries no spring load.
+The measured 4.48 mm yoke leg is clamped between 4 mm plates. The upper
+18 mm depth fits the 28 mm flat land and leaves 1.34 mm of the measured
+5.34 mm insertion gap. Its outer factory holes now put the screw heads farther
+from the casting. Supplier T outline/bores remain nominal for receipt checking.
 
-With the rear hinge at Z = −180.2 mm, the previous 154.798 N force at Z = −61.81
-produced 18,326 N·mm. The new spring at Z = −16.31 needs 111.822 N for that moment.
-Zero X offset removes the old spring's lateral roll moment. The T still bends
-and twists locally: its fore/aft moment is not zero. The screen includes a
-rectangular-strip torsion bound and worst-sign biaxial bending using actual net
-CAD sections, including factory/new holes. This is not a contact/fastener FEA.
+The lower strap is 60 × 12.5 × 4 mm 6105-T5, replacing the drilled 88.9 mm
+steel bar. Its outside holes mount to printed posts at X = ±20 mm; its center
+hole takes the spring tie bolt. Post reliefs clear the bearing and tire.
+Eight-OD steel washers spread load into the posts; the load screen subtracts
+both unsupported circular caps from washer contact area/perimeter. The
+conservative cap subtraction does not add their overlapping area back.
 
-At the catalog's approximate 140.36 N solid-load bound, the combined T stress
-screen is about 95.2 MPa, upper strip bending 50.8 MPa and anchor-bar bending
-46.4 MPa. The aluminum 125 MPa screen, steel 150 MPa screen and ASA hot-post
-allowables are explicit design assumptions, not published assembly ratings.
-The brief 1.5× case is only a static arithmetic screen, not a proof test.
-The spring rate/free length are nominal; actual force and coil-bind margin
-must be set/check-measured during commissioning.
+Spring, guide, M3 tie, preload, hinge moment and magnet/Hall positions stay
+unchanged. The upper T remains fixed to the yoke; the lower strip moves with
+the ASA chassis. The lid carries no spring force. Hall leads pass around the
+right end of the lower strip, separated in three dimensions; no cable hole.
 
-The lid is an 84 × 142 × 3 mm panel, with R3 plan corners. Its open pocket is
-85.6 × 143.6 mm. There is no plastic above the lid silhouette, no captured
-channel and no spring hole. A 303-pose digital path lifts it 5 mm then moves it
-90 mm sideways, with the spring installed. Expansion uses an assumed
-120 µm/m/K, 50 K lid/frame differential and 0.4 mm combined print error:
-remaining width clearance 0.696 mm and length clearance 0.348 mm. This budget
-does not predict a particular printer's distortion.
+The net-section screen includes the new center hole in the upper strap and
+the wider 40 mm screw span. At 140.36 N approximate catalog solid load, T
+combined bending/torsion is 121.0 MPa, upper point-contact bending 133.5 MPa,
+and lower aluminum strap bending 73.1 MPa. T/lower strap retain the assumed
+125 MPa screen. For the upper point-contact bound, the explicit basis is a
+240 MPa minimum 6105-T5 yield reference, 10% assumed derating at 60°C and
+1.5 design factor: 144 MPa. The brief case stays below the derated 216 MPa
+reference. This is a change from T16's generic 125 MPa upper-strip screen,
+not a supplier load certificate or measured thermal qualification.
+Reference: https://catalogs.8020.net/data/uni19flx/011/html/export/80-20%20Inc.%20University%20Booklet.pdf
 
-Motor, shaft, bearing, tire, rear hinge and limit collars retain their source
-geometry. The Hall pickup moves 6 mm across the front face while retaining
-its 50.7 mm radius and 4.3 mm nominal case-to-magnet gap. Magnet phase rotates
-accordingly; eight pulses/revolution remain. Magnet sweeps use an annulus,
-not a filled disk. Spring clearance uses its full OD envelope with flexible
-end seating planes. Finite samples do not prove every possible site motion.
+All load values are simple net-section/washer/contact screens, not FEA,
+fastener-preload qualification, fatigue or hot ASA creep-life predictions.
+Stock receipt fit and physical commissioning remain required.
 
-The final tie bolt is M3 × 45 with 7 OD washers. Eight stock Eclipse N801 4 × 2 mm
-magnets replace the old 3 mm N802 discs. This is necessary for the full rotating
-magnet sweep to clear the centered tie bolt. The sensor stays in the housing;
-its case gap becomes 4.3 mm. The same eight pulses/revolution and controller
-remain. A conservative free-air centerline field screen gives 14.7 mT at 60°C,
-using 1 mm die recess and 0.2 mm added gap, against the AJ sensor's 12 mT maximum
-operate threshold. This excludes the steel/bolt magnetic circuit and must be
-confirmed by an installed pulse test. See [encoder screen](output/encoder_screen.json).
-
-A stock AMPG 4.5 OD × 3.2 ID × 7 mm steel guide sleeve floats on the M3 tie bolt
-inside the short coil. It limits lateral coil displacement in the narrow gap.
-Motion models axial sliding of the sleeve along the bolt, and a +0.13 mm guide
-length allowance clears the upper spring seat at the shortest sampled stroke.
+The solid 84 × 142 × 3 mm lid and limit-collar halves retain T16 geometry.
+Open-pocket allowances remain 0.348 mm total length and 0.696 mm width after
+the assumed 50 K differential expansion/print-error budget. No retaining lips,
+cover screws or spring opening. Lift 5 mm then withdraw sideways.
+Eight Eclipse N801 4 × 2 mm magnets and the housing-edge DRV5033AJ remain;
+its 60°C free-air field screen and eight-pulse commissioning checks still apply.

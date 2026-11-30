@@ -54,10 +54,10 @@ for n in list(items):
 # Three sleeved Hall leads follow the exposed front edge, then turn into
 # the existing open interior. No roof hole or separate cable gland.
 for i in(-1,0,1):
- pts=[V(i+6,-52.1,-19.1),V(i+6,-56,-19.1),V(i+6,-67,-19.1),V(i+6,-67,-32.9)]
+ pts=[V(i+6,-52.5,-19.1),V(i+6,-53.5,-18.7+i*.9),V(i+33,-53.5,-18.7+i*.9),V(i+33,-67-i*.9,-18.7+i*.9),V(i+33,-67-i*.9,-32.2+i*.9),V(i+6,-67-i*.9,-32.2+i*.9)]
  wire=rod(pts[0],pts[1],.35)
  for a,b in zip(pts[1:-1],pts[2:]):wire=wire.fuse(rod(a,b,.35))
- add('Hall_lead_'+str(i),wire,'follower','Sleeved Hall lead',note='0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.',moving=True)
+ add('Hall_lead_'+str(i),wire,'follower','Sleeved Hall lead',note='0.7mm lead envelope around lower strip end to interior decoupling capacitor;no wire hole;strain relief required.',moving=True)
 # Rear L-angle. Its two legs are in stock 90 degree relationship. Square the
 # fixed hinge leaf, leaving the pin and moving leaf exactly unchanged.
 H=V(*P['rear_hinge_axis_mm']);Z=H.z-.3;Y=-13.5;LEG=38.1
@@ -85,11 +85,11 @@ for x in(-17.4625,17.4625):
  change('ASA_U_washer_'+str(x),washer(9,3.4,1.6,(x,Y-T-9.6,-163.5)))
  sh=items['Rear_U_nut_'+str(x)]['shape'].copy();sh.translate(V(0,.625,0));change('Rear_U_nut_'+str(x),sh)
 P.pop('asa_pickup_mount_xz_mm',None);P.pop('asa_rear_saddle_radius_mm',None)
-P.update(revision='T16 — stock strap clamp and drop-in lid',status='T16 digital prototype;physical commissioning required',front_capture_note='Stock4mm straight and T plates;two M4 clamp screws;centered forward spring',custom_metal_parts=0,modified_stock_metal_parts=4,
+P.update(revision='T16.1 — factory-hole straps',status='T16 digital prototype;physical commissioning required',front_capture_note='Stock4mm straight and T plates;two M4 clamp screws in factory holes;centered forward spring',custom_metal_parts=0,modified_stock_metal_parts=3,
  front_mount_material='6105-T5 aluminum4mm',front_mount_stock_size_mm=[60,60,4],
  rear_mount_material='A36 steel3.175mm',rear_mount_stock_size_mm=[38.1,38.1,50.8,T],
  rear_hinge_fixed_tilt_deg=0,hinge_nominal_open_deg=180,
- front_keeper_architecture='Straight plate above yoke,T plate below;two M4x20 screws;no eyes,cross-pin or spacers',
+ front_keeper_architecture='Straight plate above yoke,T plate below;two M4x20 screws through factory40mm-span holes;no eyes,cross-pin or spacers',
  pickup_mount='Fixed housing front face',pickup_center_xy_mm=[6,-math.sqrt(50.7**2-6**2)],magnet_phase_deg=math.degrees(math.asin(6/50.7)),pickup_radius_mm=50.7,pickup_bond_gap_mm=.2,pickup_bare_magnet_case_gap_mm=4.3,pickup_magnet_diameter_mm=4,pickup_magnet_thickness_mm=2,pickup_magnet_sku='Eclipse N801',pickup_pulse_count=8,
  print_architecture='Four ASA prints;housing-edge Hall sensor;stock aluminum strap clamp and rear steel L-angle',
  physical_validation=False)

@@ -1,8 +1,8 @@
-# T16 printer handoff
+# T16.1 printer handoff
 
 Send [this ZIP](print/window_opener_ASA_for_printer.zip). It contains four STLs
 and one short README: chassis, solid lid and two unchanged limit-collar halves.
-No front/rear printed jaws, pickup arm or magnet enclosures.
+Only the chassis changes from T16 to place its mounting posts under the factory holes. The lid and collars keep their prior geometry. No front/rear printed jaws, pickup arm or magnet enclosures.
 
 Use ASA, supplied orientation, 100% scale, 0.4 mm nozzle, 0.20 mm layers and a
 5 mm brim on a 200 × 200 mm bed. Chassis/lid: six walls and 100% infill. Collar
