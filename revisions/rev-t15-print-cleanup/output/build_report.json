@@ -1,6 +1,6 @@
 {
-  "revision": "T15",
-  "native_sha256": "d1758ebf72e657561ed3cdb8c0650d17c600debec0f356f278b762d4ffdda23c",
+  "revision": "T15.1",
+  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
   "source_hashes": {
     "revisions/rev-t14-asa-box/cad/transom_asa_t14.FCStd": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
     "revisions/rev-t14-asa-box/cad/transom_asa_t14.step": "6e82e040028d979c6f00560c18b7b0d48e0b9cfe0477c80bff6689990cfa6c17",
@@ -19,11 +19,22 @@
     "ASA_Roof_bridge",
     "Stock_front_plate",
     "Stock_rear_angle",
+    "Stock_spring_crossbar",
     "DRV5033_body_envelope",
     "Head_100nF_envelope",
     "Hall_lead_-1",
     "Hall_lead_0",
-    "Hall_lead_1"
+    "Hall_lead_1",
+    "Bridge_cap_screw_-36.0",
+    "Bridge_head_washer_-36.0",
+    "Bridge_cover_sleeve_-36.0",
+    "Bridge_captive_nut_-36.0",
+    "Bridge_post_washer_-36.0",
+    "Bridge_cap_screw_36.0",
+    "Bridge_head_washer_36.0",
+    "Bridge_cover_sleeve_36.0",
+    "Bridge_captive_nut_36.0",
+    "Bridge_post_washer_36.0"
   ],
   "print_parts": [
     {
@@ -33,9 +44,9 @@
       "dimensions_mm": [
         90.0,
         164.5,
-        69.91620252129869
+        72.85000000000008
       ],
-      "volume_mm3": 376703.16148171533,
+      "volume_mm3": 343379.06354231876,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -45,10 +56,10 @@
       "quantity": 1,
       "dimensions_mm": [
         90.0,
-        149.07000000000005,
-        24.23379747870137
+        154.87,
+        6.999999999999988
       ],
-      "volume_mm3": 165167.00986591613,
+      "volume_mm3": 39417.10816896107,
       "rotation_axis": "x",
       "rotation_deg": -90
     },
@@ -104,6 +115,7 @@
     "viewer_verification.json",
     "viewer_motion_verification.json",
     "camera_verification.json",
-    "visibility_verification.json"
+    "visibility_verification.json",
+    "browser_verification.json"
   ]
 }

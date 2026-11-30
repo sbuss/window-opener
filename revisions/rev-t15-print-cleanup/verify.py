@@ -31,7 +31,7 @@ for row in J['print_parts']:
  if not row.get('inherited'):
   master=Part.read(str(R/'print'/(f+'_installed.step')));checks[f+'_native_identity']=master.cut(neutral[row['name']]).Volume+neutral[row['name']].cut(master).Volume<.001
 old=A.openDocument(str(ROOT/'revisions/rev-t14-asa-box/cad/transom_asa_t14.FCStd'));oldby={o.Label.replace(' ','_'):o for o in old.Objects if hasattr(o,'Role')}
-for n in ['ASA_Main_tray','Stealth_tire','Motor_clamp_37','PM37_motor_envelope','Stock_bearing_cartridge','Stock_6mm_D_shaft','ASA_yoke_crosspin','Stock_rear_hinge_moving_leaf','LIMIT_collar_half_A','LIMIT_collar_half_B']:
+for n in ['Stealth_tire','Motor_clamp_37','PM37_motor_envelope','Stock_bearing_cartridge','Stock_6mm_D_shaft','ASA_yoke_crosspin','Stock_rear_hinge_moving_leaf','LIMIT_collar_half_A','LIMIT_collar_half_B']:
  checks['retained_'+n]=abs(by[n].Shape.Volume-oldby[n].Shape.Volume)<.001 and(center(by[n].Shape)-center(oldby[n].Shape)).Length<1e-4
 changed=set(J['custom_parts'])|{n for n in by if n not in oldby or abs(by[n].Shape.Volume-oldby[n].Shape.Volume)>.001 or(center(by[n].Shape)-center(oldby[n].Shape)).Length>.001}
 def overlap(a,b):
@@ -39,6 +39,7 @@ def overlap(a,b):
  return all(min(getattr(x,k+'Max'),getattr(y,k+'Max'))-max(getattr(x,k+'Min'),getattr(y,k+'Min'))>1e-6 for k in('X','Y','Z'))
 def allowed(n,m):
  for x,y in((n,m),(m,n)):
+  if x.startswith('Bridge_cap_screw_')and y=='Bridge_captive_nut_'+x.split('Bridge_cap_screw_')[1]:return True
   if x.startswith('ASA_roof_screw_')and y=='ASA_roof_nut_'+x.split('_screw_')[1]:return True
   if x.startswith('ASA_hinge_screw_')and y=='ASA_hinge_nut_'+x.split('_screw_')[1]:return True
   if x.startswith('ASA_metal_eye_')and y=='ASA_eye_nut_'+x.split('ASA_metal_eye_')[1]:return True
@@ -62,16 +63,20 @@ checks['front_plate_thickness_3175']=abs(front.BoundBox.YLength-3.175)<1e-5
 checks['front_stock_outline']=abs(front.BoundBox.XLength-50.8)<1e-5 and abs(front.BoundBox.ZLength-53.975)<1e-5
 checks['sensor_adhesive_gap_02']=abs(neutral['ASA_Roof_bridge'].distToShape(neutral['DRV5033_body_envelope'])[0]-.2)<.001
 checks['no_sensor_arm_or_pickup_hardware']=not any(n in by for n in ['Hall_carrier_ASA','Pickup_screw','ASA_pickup_screw'])
-checks['sensor_centered_on_magnet_circle']=abs(neutral['DRV5033_body_envelope'].CenterOfMass.x)<.001 and abs(neutral['DRV5033_body_envelope'].CenterOfMass.y+48)<.001
+checks['sensor_centered_on_magnet_circle']=abs(neutral['DRV5033_body_envelope'].CenterOfMass.x)<.001 and abs(neutral['DRV5033_body_envelope'].CenterOfMass.y+50.7)<.001
 checks['no_capsules']=not any(n.startswith('Magnet_capsule')for n in by)
 tails=[]
 def tail(s,n,axis,min_tail=1.4):
  u=V(*axis);extent=lambda sh:max(v.Point.dot(u)for v in sh.Vertexes)
  t=extent(neutral[s])-extent(neutral[n]);tails.append(dict(screw=s,nut=n,tail_mm=t));checks['tail_'+s]=min_tail<=t<=5
+for x in(-36.,36.):tail('Bridge_cap_screw_'+str(x),'Bridge_captive_nut_'+str(x),(0,-1,0))
+checks['two_top_fasteners']=len([n for n in by if n.startswith('Bridge_cap_screw_')])==2 and not any(n.startswith('ASA_roof_screw_')for n in by)
+checks['thin_lid_3mm']=P['box_roof_thickness_mm']==3
+checks['lid_has_metal_load_bypass']=.13<P['bridge_cover_capture_gap_mm']<.15
 for x in(-14.,14.):tail('ASA_metal_eye_'+str(x),'ASA_eye_nut_'+str(x),(0,-1,0),1.6)
 for x in(-9,9):tail('ASA_hinge_screw_True_'+str(x),'ASA_hinge_nut_True_'+str(x),(0,0,1))
 # Full pulley and inherited magnet swept envelopes.
-env=[Part.makeCylinder(63,P['pulley_width'],V(0,0,-P['pulley_width']/2),V(0,0,1)),Part.makeCylinder(52.25,4.8,V(0,0,-16.81),V(0,0,1))]
+env=[Part.makeCylinder(63,P['pulley_width'],V(0,0,-P['pulley_width']/2),V(0,0,1)),Part.makeCylinder(52.7,4.8,V(0,0,-16.81),V(0,0,1))]
 sweep=[]
 for n in J['custom_parts']:
  if n=='DRV5033_body_envelope':continue

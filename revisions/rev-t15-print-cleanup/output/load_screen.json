@@ -1,28 +1,31 @@
 {
-  "revision": "T15 thin steel mount screen",
-  "native_sha256": "d1758ebf72e657561ed3cdb8c0650d17c600debec0f356f278b762d4ffdda23c",
+  "revision": "T15.1 separate steel spring bridge",
+  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
   "passed": true,
   "checks": {
     "max_spring_within_catalog": true,
-    "max_roof_central_bound_under_assumed_6MPa": true,
-    "max_roof_eccentric_under_assumed_6MPa": true,
+    "steel_crossbar_central_bound_under_assumed_150MPa": true,
+    "steel_crossbar_eccentric_under_assumed_150MPa": true,
     "steel_front_max_under_assumed_150MPa": true,
-    "rear_hinge_max_under_assumed_6MPa": true,
+    "steel_rear_angle_under_assumed_125MPa": true,
     "313N_local_screen_under_assumed_10MPa": true,
     "contact_centroids_within_yoke": true,
     "heel_bearing_under_assumed_6_10MPa": true,
-    "eye_washer_bearing_under_assumed_6_10MPa": true,
-    "eye_washer_punch_under_assumed_3_5MPa": true,
+    "metal_spacer_bearing_under_assumed_100_150MPa": true,
+    "steel_front_punch_under_assumed_100_150MPa": true,
     "steel_eye_nominal_sections_under_assumed_150MPa": true,
     "stock_pin_all_cases_under_half_published_tensile": true,
     "roof_deflection_max_under_1mm_assumed_E": true,
     "box150N_under_assumed_6MPa": true,
+    "two_posts_bearing_under_assumed_6_10MPa": true,
+    "two_posts_punch_under_assumed_3_5MPa": true,
     "floor_washer_300N_bearing_under_6MPa": true
   },
   "method": "Net planar CAD section integration and simple beam/contact screens;no FEA,stress concentrations,joint slip or creep-life prediction. Rear bracket uses net width after both U-bolt holes.",
   "assumptions": {
     "temperature_target_C": 60,
-    "ASA_effective_E_MPa": 500.0,
+    "steel_crossbar_E_MPa": 200000.0,
+    "ASA_post_sustained_screen_MPa": 6,
     "ASA_sustained_screen_MPa": 6,
     "ASA_brief_screen_MPa": 10,
     "hot_values_are_designer_assumptions": true,
@@ -45,17 +48,19 @@
     "steel_eye_stress_screen_MPa": 150,
     "eye_screen_scope": "Nominal net/bearing/thread stresses only;curved-eye/neck peak stresses not calculated.",
     "steel_eye_screen_is_assumed_not_published_WLL": true,
-    "roof_minimum_section_modulus_mm3": 791.9999999999982,
-    "roof_rib_mm": 8,
+    "roof_minimum_section_modulus_mm3": 34.610876327207926,
+    "roof_rib_mm": 0,
+    "nonstructural_lid_thickness_mm": 3,
+    "top_fasteners": 2,
     "physical_proof": false
   },
   "spring_cases": [
     {
       "force_N": 154.798112,
-      "roof_bridge_bending_MPa": 3.713591070707079,
-      "roof_actual_eccentric_bending_MPa": 2.81267092857159,
-      "roof_bridge_simple_beam_deflection_mm": 0.10605310455660513,
-      "roof_foreaft_bending_MPa": 1.713472522631579,
+      "roof_bridge_bending_MPa": 80.50550323135309,
+      "roof_actual_eccentric_bending_MPa": 60.323220824048605,
+      "roof_bridge_simple_beam_deflection_mm": 0.04221996734777532,
+      "roof_foreaft_bending_MPa": 0,
       "front_jaw_foreaft_MPa": 39.90765748224947,
       "front_jaw_cross_bending_MPa": 13.981060364326726,
       "front_jaw_cross_governing_section": {
@@ -79,15 +84,15 @@
       "eye_washer_metal_punch_shear_MPa": 4.038833558375876,
       "crosspin_bending_MPa": 226.2984097836902,
       "crosspin_deflection_mm": 0.04167325626596973,
-      "roof_spreader_bearing_MPa": 0.3953287019591278,
-      "roof_pocket_punch_shear_MPa": 0.2701412796720707
+      "roof_spreader_bearing_MPa": 1.1859861058773833,
+      "roof_pocket_punch_shear_MPa": 1.090127641862515
     },
     {
       "force_N": 209.066416,
-      "roof_bridge_bending_MPa": 5.015482202020213,
-      "roof_actual_eccentric_bending_MPa": 3.798722237799996,
-      "roof_bridge_simple_beam_deflection_mm": 0.1432326414634999,
-      "roof_foreaft_bending_MPa": 2.3141726639473688,
+      "roof_bridge_bending_MPa": 108.7286970842087,
+      "roof_actual_eccentric_bending_MPa": 81.4710167735147,
+      "roof_bridge_simple_beam_deflection_mm": 0.057021220368866074,
+      "roof_foreaft_bending_MPa": 0,
       "front_jaw_foreaft_MPa": 53.89827313119608,
       "front_jaw_cross_bending_MPa": 18.882466617224896,
       "front_jaw_cross_governing_section": {
@@ -111,15 +116,15 @@
       "eye_washer_metal_punch_shear_MPa": 5.454746482115822,
       "crosspin_bending_MPa": 305.6329103030368,
       "crosspin_deflection_mm": 0.05628284620535833,
-      "roof_spreader_bearing_MPa": 0.5339209489875886,
-      "roof_pocket_punch_shear_MPa": 0.36484598180818556
+      "roof_spreader_bearing_MPa": 1.6017628469627658,
+      "roof_pocket_punch_shear_MPa": 1.4722988292436512
     },
     {
       "force_N": 313.599624,
-      "roof_bridge_bending_MPa": 7.523223303030321,
-      "roof_actual_eccentric_bending_MPa": 5.6980833566999936,
-      "roof_bridge_simple_beam_deflection_mm": 0.21484896219524985,
-      "roof_foreaft_bending_MPa": 3.4712589959210534,
+      "roof_bridge_bending_MPa": 163.09304562631303,
+      "roof_actual_eccentric_bending_MPa": 122.20652516027207,
+      "roof_bridge_simple_beam_deflection_mm": 0.0855318305532991,
+      "roof_foreaft_bending_MPa": 0,
       "front_jaw_foreaft_MPa": 80.8474096967941,
       "front_jaw_cross_bending_MPa": 28.32369992583736,
       "front_jaw_cross_governing_section": {
@@ -143,8 +148,8 @@
       "eye_washer_metal_punch_shear_MPa": 8.182119723173734,
       "crosspin_bending_MPa": 458.4493654545552,
       "crosspin_deflection_mm": 0.08442426930803751,
-      "roof_spreader_bearing_MPa": 0.8008814234813829,
-      "roof_pocket_punch_shear_MPa": 0.5472689727122784
+      "roof_spreader_bearing_MPa": 2.402644270444149,
+      "roof_pocket_punch_shear_MPa": 2.208448243865477
     }
   ],
   "box_sidewall_only_bending_MPa": 3.5552953215934706,

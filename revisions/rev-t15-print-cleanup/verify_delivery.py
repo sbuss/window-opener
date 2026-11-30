@@ -3,7 +3,7 @@ from pathlib import Path
 import json,hashlib,zipfile
 R=Path(__file__).resolve().parent;ROOT=R.parents[1];sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 J=json.loads((R/'output/build_report.json').read_text());h=sha(R/'cad/transom_t15.FCStd');assert h==J['native_sha256']
-names=['export_verification.json','motion_checks.json','load_screen.json','print_constraints.json','viewer_verification.json','viewer_motion_verification.json','camera_verification.json','visibility_verification.json']
+names=['export_verification.json','motion_checks.json','load_screen.json','print_constraints.json','viewer_verification.json','viewer_motion_verification.json','camera_verification.json','visibility_verification.json','browser_verification.json']
 reports={n:json.loads((R/'output'/n).read_text())for n in names};assert all(q['passed']for q in reports.values())
 for n in names[:4]:assert reports[n]['native_sha256']==h,n
 assert all(sha(ROOT/p)==v for p,v in J['source_hashes'].items())

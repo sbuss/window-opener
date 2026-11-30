@@ -7,7 +7,7 @@ for(const walls of [false,true])for(const lid of [false,true])for(const structur
  assert.equal(visible('ASA_Main_tray',opts),walls&&structure);
  assert.equal(visible('ASA_Main_tray_cutaway',opts),!walls&&structure);
  assert.equal(visible('ASA_Roof_bridge',opts),lid&&structure);
- assert.equal(visible('ASA_Roof_cutaway',opts),!lid&&structure);
+ assert.equal(visible('ASA_Roof_cutaway',opts),false);
  assert.equal(visible('Stealth_tire',opts),null);cases++;
 }
 const html=fs.readFileSync(new URL('../output/motion_review.html',import.meta.url),'utf8');

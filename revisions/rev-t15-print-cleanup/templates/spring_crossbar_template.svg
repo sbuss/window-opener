@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148">
+<style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}</style>
+<text x="12" y="15">T15.1 STEEL SPRING CROSSBAR - mm - PRINT100%</text>
+<text x="12" y="23">Stock1/8 x1-1/2 inch1018 flat bar,cut3-1/2 inches long</text>
+<rect class="s" x="15" y="35" width="88.9" height="38.1"/>
+<circle class="s" cx="23.45" cy="54.05" r="2.3"/><path class="s" d="M21.95,54.05h3 M23.45,52.55v3"/>
+<circle class="s" cx="95.45" cy="54.05" r="2.3"/><path class="s" d="M93.95,54.05h3 M95.45,52.55v3"/>
+<rect class="s" x="35.7" y="45.3" width="11.5" height="17.5" rx="5.75"/>
+<text x="12" y="86">Two D4.6 holes,72mm centers;each8.45mm from end,19.05mm from edge.</text>
+<text x="12" y="94">Slot11.5x17.5,center26.45mm from left end,19.05mm from edge.</text>
+<text x="12" y="102">Slot retains6mm center travel;drill/file,deburr and coat.No taps.</text>
+<path class="s" d="M15,120h50 M15,117v6 M65,117v6"/>
+<text x="15" y="132">50mm scale check</text>
+</svg>

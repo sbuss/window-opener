@@ -23,12 +23,12 @@ eyes/pin from T14. Use [hardware_bom.csv](hardware_bom.csv) for modeled quantiti
    leaf remain at the previous datums. Confirm free barrel rotation before
    tightening. The shortened fixed screws leave2.825 mm thread beyond nuts.
 5. Bond the Hall sensor to the exposed housing-edge pad,flat sensing face
-   toward the pulley. Nominal sensor body center X0,Y-48 mm. Use about0.2 mm
+   toward the pulley. Nominal sensor body center X0,Y-50.7 mm. Use about0.2 mm
    adhesive behind its flat back and a small external strain-relief fillet.
    Leave the front sensing face unobstructed. The small capacitor is inside
    the housing; sleeve the soldered leads,then pot/strain-relieve them clear
    of the tire. No separate pickup mount or hardware.
-6. Bond eight bare4x3 mm magnets evenly at48 mm radius on the pulley face.
+6. Bond eight bare4x3 mm magnets evenly at50.7 mm radius on the pulley face.
    The model allows0.2 mm bond thickness and3.3 mm magnet-to-sensor-case gap.
    Real rust/paint,flare geometry,runout and field strength must be checked:
    hand-turn a full revolution and count exactly eight clean pulses,then
@@ -50,3 +50,30 @@ Stock sources checked29 November2026:
 Local hardware-store steel sections to the same dimensions are interchangeable.
 The exact predrilled hole layout is not stock; drilling/filing is required.
 Cut lengths,coating,delivery and tax are not quoted here.
+
+
+## Thin lid and two-fastener bridge
+
+The3mm ASA lid carries no global spring bending load. Buy1018 steel flat bar,
+1/8 x1-1/2 inches,cut3-1/2 inches long (3.175x38.1x88.9mm). Drill two4.6mm
+holes at72mm centers and the11.5x17.5mm spring adjustment slot shown in
+`templates/spring_crossbar_template.svg`. Deburr and coat it. Its underside
+stays at the original spring seat,so spring length and preload are retained.
+
+Put the two captive M4 nuts and12OD washers into the two chassis post pockets.
+Install the steel crossbar into its seats,then put a stock4IDx6ODx10mm metal
+sleeve over each hole. Slide the lid's rear tongues into the rear sockets and
+lower its two6.6mm holes over the sleeves. Retain everything with two M4x25
+socket screws and12OD washers. Their2mm tails are checked in CAD. The sleeves
+stand0.141mm above the nominal cover surface;the washer/head loads pass through
+metal instead of bending or tightly compressing the thin lid. Use the locknuts
+and snug the assembly without crushing the ASA posts.
+
+Spring force goes into steel crossbar -> metal sleeves/head washers -> screws
+-> captive nuts/post washers -> chassis wall posts. The lid is captured by
+those same two screws,located laterally by the sleeves,and held down at the
+rear by its tongues. Six old roof screws and their hardware are removed;there
+are two top fasteners total. Switch collars and motor/bearing mounts remain.
+
+[Crossbar stock,OnlineMetals4807](https://www.onlinemetals.com/en/buy/carbon-steel/0-125-x-1-5-carbon-steel-rectangle-bar-1018-cold-finish/pid/4807)
+· [10mm sleeves,goBILDA1502-0006-0100](https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/)

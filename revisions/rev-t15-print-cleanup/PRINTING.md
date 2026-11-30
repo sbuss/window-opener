@@ -8,7 +8,7 @@ and100% infill for the small collars. Use the printer's ASA profile.
 | File | Placement and support |
 |---|---|
 |01_chassis|Floor down as supplied. Disable support in captive nut/washer channels and4.8 mm hinge holes; bridge their ceilings. Channels open into the tray for nut insertion/cleanup.|
-|02_roof|Outer top down as supplied. Paint removable support only in the exterior-facing recesses on the bed side. All screened overhang regions have a removal corridor. The integral sensor pad grows from the bed; no tiny sensor cavity.|
+|02_roof|Thin3mm lid,flat outer top down as supplied. Paint removable support in exterior eye-tip dimples/rear tongue undercuts if needed. All screened overhang regions have removal corridors. No enclosed sensor cavity.|
 |07_collar_A /07_collar_B|As supplied. Support the projecting arms/seat backs where the slicer calls for it. Keep support out of3.4 mm screw holes; bridge those. Remove exterior supports before fitting switches.|
 
 No04_front_jaw,05_rear_hanger,06_pickup_bracket or08_magnet_capsule is required.

@@ -18,7 +18,7 @@ def render(mode,W,H,dest,title=''):
   if mode=='sensor'and n not in ['ASA_Roof_bridge','DRV5033_body_envelope','N802_magnet','N802_magnet_1','N802_magnet_2','N802_magnet_3','N802_magnet_4','N802_magnet_5','N802_magnet_6','N802_magnet_7']:continue
   if mode=='clamp'and not n.startswith(('ASA_metal_eye_','ASA_eye_nut_','ASA_eye_washer_'))and n not in ['Stock_front_plate','Stock_front_spacer_-14.0','Stock_front_spacer_14.0','ASA_yoke_crosspin','ASA_crosspin_nut','ASA_pickup_screw','ASA_pickup_screw_washer','ASA_pickup_nut','ASA_pickup_spreader','Hall_carrier_ASA','Existing_cover_flange_-1']:continue
   if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
-  if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge']:continue
+  if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge','ASA_Roof_cutaway']:continue
   if mode=='assembled'and n.endswith('_cutaway'):continue
   v=np.array(q['vertices'],dtype=np.float64)
   yy=v[:,1].copy();zz=v[:,2]-P['housing_pivot_z'];v[:,1]=yy*np.cos(phi)-zz*np.sin(phi);v[:,2]=P['housing_pivot_z']+yy*np.sin(phi)+zz*np.cos(phi)

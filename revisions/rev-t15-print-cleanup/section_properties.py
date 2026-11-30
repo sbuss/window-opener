@@ -4,10 +4,9 @@ import json
 def write_sections(neutral, destination, native_sha256):
  import FreeCAD as A,Part
  V=A.Vector;result={}
- for name,lo,hi,count,axis in [('ASA_Roof_bridge',-37.9,37.9,153,'x'),('ASA_Front_jaw',-25.,24.7,201,'x'),('ASA_Front_jaw_foreaft',-75.9,-22.91,215,'z')]:
-  sh=neutral['Stock_front_plate'if name.startswith('ASA_Front_jaw')else name].copy()
-  if name=='ASA_Roof_bridge':sh=sh.common(Part.makeBox(100,30,33,V(-50,-75,-77)))
-  else:sh=sh.common(Part.makeBox(100,12,54,V(-50,-43.33,-76)))
+ for name,lo,hi,count,axis in [('Spring_crossbar',-35.9,35.9,145,'x'),('ASA_Front_jaw',-25.,24.7,201,'x'),('ASA_Front_jaw_foreaft',-75.9,-22.91,215,'z')]:
+  sh=neutral['Stock_front_plate'if name.startswith('ASA_Front_jaw')else 'Stock_spring_crossbar'].copy()
+  if name!='Spring_crossbar':sh=sh.common(Part.makeBox(100,12,54,V(-50,-43.33,-76)))
   rows=[]
   for i in range(count):
    x=lo+(hi-lo)*i/(count-1);normal=V(1,0,0)if axis=='x'else V(0,0,1);wires=sh.slice(normal,x)

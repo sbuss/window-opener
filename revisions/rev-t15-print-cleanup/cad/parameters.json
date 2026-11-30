@@ -1,5 +1,5 @@
 {
-  "status": "T15 digital prototype;physical commissioning required",
+  "status": "T15.1 digital prototype;physical commissioning required",
   "coordinate_system": "Origin at pulley center; Z along screw toward crank, X parallel to cross-shaft, Y toward roof; room is negative Y. All dimensions mm.",
   "pulley_od": 126.0,
   "pulley_width": 23.62,
@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T15 \u2014 print cleanup and slim metal mounts",
+  "revision": "T15.1 \u2014 thin lid and two screws",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -144,7 +144,7 @@
   "shaft_profile": "Constant full-length stock D profile;no custom round journals or runouts",
   "shaft_retention": "Front Nub and stock spacer;rear coupling and spacer;0.10-0.30mm cold axial clearance;no bearing adhesive",
   "pivot_architecture": "One stock external transverse hinge; no internal ears,drops,pins,shims or arc stops",
-  "spring_architecture": "Stock coil bears on local roof pad; bridge carries load to both sidewalls",
+  "spring_architecture": "Separate steel crossbar;two metal sleeve/screw stacks transfer uplift to two ASA wall posts",
   "spring_nominal_length_mm": 21.0,
   "base_thickness_mm": 10,
   "base_inside_radius_mm": 6.35,
@@ -241,31 +241,15 @@
   "base_front_edge_z_mm": -18,
   "cover_fasteners_xz_mm": [
     [
-      -32,
-      -151.0
+      -36.0,
+      -61.81
     ],
     [
-      32,
-      -151.0
-    ],
-    [
-      -32,
-      -111.0
-    ],
-    [
-      32,
-      -111.0
-    ],
-    [
-      -35,
-      -82.0
-    ],
-    [
-      35,
-      -82.0
+      36.0,
+      -61.81
     ]
   ],
-  "cover_architecture": "Structural ASA roof with six M4 screws and captive nuts; exposed wheel, no nose guard",
+  "cover_architecture": "3mm nonstructural lid;two shared fasteners,metal sleeves,rear locating tongues",
   "printed_floor_y_mm": -124.2998,
   "printed_floor_thickness_mm": 3,
   "cover_split_x_mm": -18,
@@ -507,35 +491,19 @@
       17.000000000000014
     ]
   },
-  "custom_metal_parts": 2,
+  "custom_metal_parts": 3,
   "asa_wheel_guard": false,
-  "box_roof_thickness_mm": 12,
+  "box_roof_thickness_mm": 3,
   "front_keeper_architecture": "Stock steel flat bar drilled;stock eyes,pin,8mm metal spacers",
   "asa_floor_inside_y_mm": -115.05000000000001,
   "asa_roof_posts": [
     [
-      -32,
-      -151.0
+      -36.0,
+      -61.81
     ],
     [
-      32,
-      -151.0
-    ],
-    [
-      -32,
-      -111.0
-    ],
-    [
-      32,
-      -111.0
-    ],
-    [
-      -35,
-      -82.0
-    ],
-    [
-      35,
-      -82.0
+      36.0,
+      -61.81
     ]
   ],
   "asa_print_bed_mm": [
@@ -575,9 +543,9 @@
       "dimensions_mm": [
         90.0,
         164.5,
-        69.91620252129869
+        72.85000000000008
       ],
-      "volume_mm3": 376703.16148171533,
+      "volume_mm3": 343379.06354231876,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -587,10 +555,10 @@
       "quantity": 1,
       "dimensions_mm": [
         90.0,
-        149.07000000000005,
-        24.23379747870137
+        154.87,
+        6.999999999999988
       ],
-      "volume_mm3": 165167.00986591613,
+      "volume_mm3": 39417.10816896107,
       "rotation_axis": "x",
       "rotation_deg": -90
     },
@@ -619,6 +587,15 @@
       "inherited": true
     }
   ],
+  "body_roof_seat_y_mm": -52.2,
+  "spring_crossbar_stock_mm": [
+    88.9,
+    38.1,
+    3.175
+  ],
+  "bridge_sleeve_length_mm": 10,
+  "bridge_cover_capture_gap_mm": 0.14120252129864497,
+  "bridge_captive_nut_y_mm": -71.05879747870136,
   "front_mount_material": "1018 steel3.175mm",
   "front_mount_stock_size_mm": [
     50.8,
@@ -633,6 +610,7 @@
     3.175
   ],
   "pickup_mount": "Integral housing edge",
+  "pickup_radius_mm": 50.7,
   "pickup_bond_gap_mm": 0.2,
   "pickup_bare_magnet_case_gap_mm": 3.3,
   "pickup_pulse_count": 8,

@@ -39,15 +39,15 @@ Spring_stop_sleeve,McMaster92871A063,adapter,
 Front_compression_spring,McMaster2006N318,spring,
 Spring_top_washer,DIN9021 M6 18OD x1.6,spring,Larger stock spring bearing washer;raised seat retains21mm spring length.
 DRV5033_body_envelope,DRV5033_body_envelope,follower,Hall pickup bonded to integral roof-edge pad;0.2mm adhesive gap;3.3mm nominal case-to-bare-magnet axial gap.
-N802_magnet,N802_magnet,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
+N802_magnet,N802_magnet,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
 Head_100nF_envelope,Head_100nF_envelope,follower,Decoupling capacitor bonded/potted inside housing;wires enter around the exposed front edge.
-N802_magnet_1,N802_magnet_1,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
-N802_magnet_2,N802_magnet_2,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
-N802_magnet_3,N802_magnet_3,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
-N802_magnet_4,N802_magnet_4,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
-N802_magnet_5,N802_magnet_5,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
-N802_magnet_6,N802_magnet_6,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
-N802_magnet_7,N802_magnet_7,adapter,Bare4x3mm magnet bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule.
+N802_magnet_1,N802_magnet_1,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
+N802_magnet_2,N802_magnet_2,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
+N802_magnet_3,N802_magnet_3,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
+N802_magnet_4,N802_magnet_4,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
+N802_magnet_5,N802_magnet_5,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
+N802_magnet_6,N802_magnet_6,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
+N802_magnet_7,N802_magnet_7,adapter,"Bare4x3mm magnet at50.7mm radius,bonded to existing pulley face with0.2mm adhesive allowance. No printed capsule."
 LIMIT_clamp_121_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
 LIMIT_clamp_121_washer_0,WF3SS,limits,M3 washer.
 LIMIT_clamp_121_washer_1,WF3SS,limits,M3 washer.
@@ -105,32 +105,8 @@ ASA_hinge_nut_True_-9,M4 locknut DIN985 A2,adapter,M4 locknut.
 ASA_hinge_screw_True_9,M4x16 DIN7991 A2,adapter,Shortened fixed-leaf screw for3.175mm steel angle;16mm overall.
 ASA_hinge_washer_True_9,M4 washer 12OD x1,adapter,12OD load spreader.
 ASA_hinge_nut_True_9,M4 locknut DIN985 A2,adapter,M4 locknut.
-ASA_Main_tray,Printed ASA,follower,"10mm floor,7mm walls,integral roof posts and reinforced hinge wall. Structural ASA chassis."
-ASA_roof_screw_-32_-151,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_roof_screw_-32_-151_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_roof_nut_-32_-151,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_roof_spreader_-32_-151,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
-ASA_roof_screw_32_-151,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_roof_screw_32_-151_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_roof_nut_32_-151,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_roof_spreader_32_-151,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
-ASA_roof_screw_-32_-111,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_roof_screw_-32_-111_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_roof_nut_-32_-111,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_roof_spreader_-32_-111,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
-ASA_roof_screw_32_-111,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_roof_screw_32_-111_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_roof_nut_32_-111,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_roof_spreader_32_-111,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
-ASA_roof_screw_-35_-82,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_roof_screw_-35_-82_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_roof_nut_-35_-82,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_roof_spreader_-35_-82,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
-ASA_roof_screw_35_-82,M4x25 DIN912 A2,follower,Stock M4 socket screw; length excludes head.
-ASA_roof_screw_35_-82_washer,M4 washer 12OD x1,follower,Stock flat bearing washer.
-ASA_roof_nut_35_-82,M4 locknut DIN985 A2,follower,Stock M4 locknut; nominal AF7.
-ASA_roof_spreader_35_-82,M4 washer 12OD x1,follower,Steel washer above captive nut spreads load into ASA boss.
-ASA_Roof_bridge,Printed ASA,follower,Structural ASA roof with integral edge Hall bond pad. Sensor on housing;no separate pickup arm.
+ASA_Main_tray,Printed ASA,follower,ASA box with two spring-bridge posts and rear lid sockets;old six roof posts removed.
+ASA_Roof_bridge,Printed ASA,follower,3mm nonstructural lid with integral edge Hall pad;separate stock steel spring crossbar;two shared screws and rear tongues.
 ASA_metal_eye_-14.0,WDS611-2005,adapter,"Stock WDS611-2005 high-tensile black-finished steel swing bolt;5mm eye,10OD,5mm eye thickness,M5;25mm eye-center-to-tip,14mm thread. Simplified catalog envelope with conservative neck allowance."
 ASA_eye_washer_-14.0,DIN9021 M5 15OD x1.2,adapter,Stock15ODx1.2 washer recessed1.2mm into jaw underside;transfers eye-bolt tension into thick plate.
 ASA_eye_nut_-14.0,DIN934 M5 A2,adapter,M5 plain nut with metal-only threadlocker;adjust to seat jaw under yoke;2.02mm nominal thread projection. Not a printed thread.
@@ -144,6 +120,17 @@ ASA_U_washer_17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the
 Stock_front_spacer_-14.0,goBILDA1521-0008-0080,adapter,Stock 6ID x8OD x8mm steel spacer; clears the eye neck.
 Stock_front_spacer_14.0,goBILDA1521-0008-0080,adapter,Stock 6ID x8OD x8mm steel spacer; clears the eye neck.
 Stock_front_plate,OnlineMetals4808 cut53.975mm and drill,adapter,50.8 x53.975 x3.175mm 1018 stock flat bar. Four drilled positions including a hand-filed drawbolt slot. Deburr and coat.
+Bridge_cap_screw_-36.0,M4x25 DIN912 A2,follower,Two shared top fasteners;2mm tail beyond captive nut.
+Bridge_head_washer_-36.0,M4 washer12ODx1,follower,
+Bridge_cover_sleeve_-36.0,goBILDA1502-0006-0100,follower,"Stock4IDx6ODx10mm metal sleeve,bypasses3mm lid;0.141mm nominal capture clearance."
+Bridge_captive_nut_-36.0,M4 locknut DIN985 A2,follower,
+Bridge_post_washer_-36.0,M4 washer12ODx1,follower,
+Bridge_cap_screw_36.0,M4x25 DIN912 A2,follower,Two shared top fasteners;2mm tail beyond captive nut.
+Bridge_head_washer_36.0,M4 washer12ODx1,follower,
+Bridge_cover_sleeve_36.0,goBILDA1502-0006-0100,follower,"Stock4IDx6ODx10mm metal sleeve,bypasses3mm lid;0.141mm nominal capture clearance."
+Bridge_captive_nut_36.0,M4 locknut DIN985 A2,follower,
+Bridge_post_washer_36.0,M4 washer12ODx1,follower,
+Stock_spring_crossbar,OnlineMetals4807 cut88.9mm and drill,follower,Stock1018 steel3.175x38.1mm bar x88.9mm;two M4 holes and11.5mm spring adjustment slot. Separate metal load bridge.
 Hall_lead_-1,Sleeved Hall lead,follower,0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.
 Hall_lead_0,Sleeved Hall lead,follower,0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.
 Hall_lead_1,Sleeved Hall lead,follower,0.7mm lead envelope around front edge to interior decoupling capacitor;strain relief required.

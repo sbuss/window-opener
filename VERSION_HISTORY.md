@@ -2550,3 +2550,36 @@ receipt fit and inherited roof/endpoint measurements remain physical checks.
 Viewer has separate Show lid and Show full walls controls;8 visibility cases
 and8190 affine pose checks pass. In-app browser directly confirmed the full
 lid with cutaway walls. Geometry is physically unproven;no order or remote push.
+
+## T15.1 —3mm lid and two shared top screws — 2026-11-29
+
+On `codex/t15-print-cleanup`,after the preserved `bd23cb4` checkpoint. User
+requested removing the structural lid function and most lid screws. A stock
+1018 steel crossbar (3.175x38.1x88.9mm) now carries the unchanged spring seat.
+Two M4x25 screws and stock4IDx6ODx10mm metal sleeves bypass the3mm ASA lid;
+two captive nut/washer posts replace six roof posts. Rear sliding tongues
+retain the lid without extra screws. Washer pockets have accessible clearance
+below their loaded ceilings. No spring force spans the thin cover panel.
+
+The flat cover sits lower;bare-magnet radius changes48->50.7mm to align the
+housing-edge Hall pickup,with axial gap retained. Three lead envelopes remain
+inside clear paths. Current unique prints remain four;chassis/lid both change.
+Lid volume165.07->39.42cm³;all four prints total394.82cm³ nominal solid material.
+New stock crossbar STEP,buy links and full-size drilling template are included.
+The user's straight-plus-T strut clamp proposal remains a considered alternative,
+not substituted for the verified front mount:listed4-gauge upper strap is
+nominally thicker than the measured5.34mm gap. A centered T reduces sideways
+roll but still requires fore/aft bending and actual-size fit checks.
+
+46 native/export/fit checks,198 nominal exact-solid pairs and90 combined motion
+poses pass without unintended collision. Minimum sampled sensor gap3.291mm;
+steel eye/lid clearance0.870mm. Steel bridge actual eccentric stress81.47MPa,
+central-bound108.73MPa at209.07N,with stated150MPa nominal stress screen.
+Brief313.6N screen and hot-ASA post bearing/punch assumptions pass. These are
+beam/contact screens,not FEA,stress concentration,fatigue or creep-life proof.
+Support-access screen passes all four prints,with small horizontal holes
+bridged and supports disabled there. Actual printer-specific slicing remains
+unvalidated. Native/STEP/STL/ZIP and actual-browser lid/wall toggles checked;
+final browser screenshot saved. Inherited site/endpoint,stock receipt fit,
+magnet bond/runout/pulse and hot-operation commissioning checks still apply.
+No purchase or remote Git push.

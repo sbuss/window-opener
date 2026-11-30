@@ -14,7 +14,8 @@ Chassis/roof:6 walls,100% infill. Collars:5 walls,100% infill.
 
 01 chassis:floor down. Keep supports OUT of nut channels and small screw
 holes;bridge those. Nut channels open into the tray for insertion/cleanup.
-02 roof:outer top down. Support only exterior bed-facing recesses as needed.
+02 lid:flat outer top down. Support only the small exterior dimples if needed.
+Rear locating tongues grow from the supported panel;do not add lid screws.
 07 collars:as supplied;support outside arm/seat overhangs as needed.
 Keep support out of the small screw holes. Remove support before assembly.
 
@@ -35,14 +36,16 @@ manifest=dict(passed=True,native_sha256=J['native_sha256'],STL_count=4,file_coun
 links={'OnlineMetals4808 cut53.975mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/0-125-x-2-carbon-steel-rectangle-bar-1018-cold-finish/pid/4808',
 'OnlineMetals9911 cut50.8mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911',
 'goBILDA1521-0008-0080':'https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/',
+'OnlineMetals4807 cut88.9mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/0-125-x-1-5-carbon-steel-rectangle-bar-1018-cold-finish/pid/4807',
+'goBILDA1502-0006-0100':'https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/',
 'goBILDA1522-0010-0080':'https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/',
 'WDS611-2005':'https://www.wdscomponents.com/en-us/m5-x-25-x-5-swing-bolt-steel',
 'McMaster92981A911':'https://www.mcmaster.com/92981A911/'}
-rows=[q for q in D['parts']if(q['name'].startswith(('ASA_','Stock_front','Stock_rear_spacer'))or q['name']in('Spring_top_washer','Stock_rear_angle'))and q['sku']not in('Printed ASA','Display-only section')]
+rows=[q for q in D['parts']if(q['name'].startswith(('ASA_','Stock_front','Stock_rear_spacer','Bridge_'))or q['name']in('Spring_top_washer','Stock_rear_angle','Stock_spring_crossbar'))and q['sku']not in('Printed ASA','Display-only section')]
 with(R/'hardware_bom.csv').open('w',newline='')as f:
  w=csv.writer(f);w.writerow(['Specification','Installed quantity in changed assemblies','Buy/source link','Notes'])
  for sku,count in sorted(Counter(q['sku']for q in rows).items()):
-  notes='; '.join(dict.fromkeys(q['note']for q in rows if q['sku']==sku))
+  notes='; '.join(dict.fromkeys(q['note']for q in rows if q['sku']==sku and q['note']))
   url=links.get(sku,'https://www.mcmaster.com/washers/'if'washer'in sku.lower()else'https://www.mcmaster.com/nuts/'if'nut'in sku.lower()or'DIN934'in sku else'https://www.mcmaster.com/screws/')
   w.writerow([sku,count,url,notes])
 with(R/'assembly_bom.csv').open('w',newline='')as f:
@@ -80,4 +83,15 @@ label(12,220,'Deburr;coat bare steel. No tapping. Countersinks are in purchased 
 label(12,228,'Verify geometry/fit before transferring holes;stock section radii vary.')
 svg.append('<path class="s" d="M15,245h50 M15,242v6 M65,242v6"/>');label(15,254,'50 mm scale check')
 svg.append('</svg>');(R/'templates/drilling_templates.svg').write_text('\n'.join(svg))
+svg=['<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148">','<style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}</style>']
+label(12,15,'T15.1 STEEL SPRING CROSSBAR - mm - PRINT100%')
+label(12,23,'Stock1/8 x1-1/2 inch1018 flat bar,cut3-1/2 inches long')
+x,y=15,35;rect(x,y,88.9,38.1)
+for xx in(8.45,80.45):hole(x+xx,y+19.05,2.3)
+svg.append(f'<rect class="s" x="{x+26.45-5.75}" y="{y+19.05-8.75}" width="11.5" height="17.5" rx="5.75"/>')
+label(12,86,'Two D4.6 holes,72mm centers;each8.45mm from end,19.05mm from edge.')
+label(12,94,'Slot11.5x17.5,center26.45mm from left end,19.05mm from edge.')
+label(12,102,'Slot retains6mm center travel;drill/file,deburr and coat.No taps.')
+svg.append('<path class="s" d="M15,120h50 M15,117v6 M65,117v6"/>');label(15,132,'50mm scale check');svg.append('</svg>')
+(R/'templates/spring_crossbar_template.svg').write_text('\n'.join(svg))
 print(json.dumps(manifest,indent=2))

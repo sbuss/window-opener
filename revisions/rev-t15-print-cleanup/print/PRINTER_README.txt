@@ -7,7 +7,8 @@ Chassis/roof:6 walls,100% infill. Collars:5 walls,100% infill.
 
 01 chassis:floor down. Keep supports OUT of nut channels and small screw
 holes;bridge those. Nut channels open into the tray for insertion/cleanup.
-02 roof:outer top down. Support only exterior bed-facing recesses as needed.
+02 lid:flat outer top down. Support only the small exterior dimples if needed.
+Rear locating tongues grow from the supported panel;do not add lid screws.
 07 collars:as supplied;support outside arm/seat overhangs as needed.
 Keep support out of the small screw holes. Remove support before assembly.
 

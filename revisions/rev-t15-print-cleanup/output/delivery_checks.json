@@ -1,11 +1,11 @@
 {
   "passed": true,
-  "native_sha256": "d1758ebf72e657561ed3cdb8c0650d17c600debec0f356f278b762d4ffdda23c",
+  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
   "print_STLs": 4,
   "ZIP_entries": 5,
-  "nominal_pair_tests": 212,
+  "nominal_pair_tests": 198,
   "motion_poses": 90,
-  "minimum_sensor_gap_mm": 3.2773022565845444,
+  "minimum_sensor_gap_mm": 3.2914393589293773,
   "support_access_screen_passed": true,
   "slicer_validated": false,
   "physical_validation": false

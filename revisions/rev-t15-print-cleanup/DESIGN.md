@@ -15,7 +15,7 @@ Provide full-scale drilling templates. No precision machining or bending.
 
 User's later correction supersedes the separate holder: remove pickup 06 and
 its fasteners entirely. Mount the Hall sensor on an integral front edge pad
-at X0,Y-48 on the structural housing roof, directly alongside the magnet path.
+at X0,Y-50.7 on the structural housing roof, directly alongside the magnet path.
 The existing eight magnets are bare and bond directly to the pulley, with no
 printed capsules. Their modeled axial bond gap is0.2 mm; the sensor's nominal
 case gap is3.3 mm. Check release-induced misalignment and physical pulse pickup.
@@ -30,6 +30,10 @@ audit is not a slicer or hot-load qualification; state those limits explicitly.
 Alternatives considered: keep thick ASA clamps (continues bulk and support
 problems); buy exact predrilled hardware (current hinge/yoke spacings do not
 match generic hole grids); ordinary drilled stock sections (selected as the
-compact route consistent with the user's request). Main ASA spring bridge
-retains its previous load section until an equivalent load screen supports
-any reduction. No reduction based only on appearance.
+compact route consistent with the user's request). User subsequently authorized a separate stock steel spring crossbar and3mm
+cosmetic lid with only two shared screws. Stock10mm metal sleeves bypass
+the plastic cover. Two new chassis posts carry the captive nuts;rear tongues
+locate the lid without more screws. Magnet circle moves from48 to50.7mm to
+align with the lower flat cover edge;axial sensing gap stays3.3mm. Steel net
+sections and ASA post bearing/punch screens replace the old thick-roof beam
+screen.
