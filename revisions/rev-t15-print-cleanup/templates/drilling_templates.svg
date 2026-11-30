@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}</style>
+<text x="12" y="12">T15 STOCK METAL DRILL TEMPLATES - mm - PRINT100%</text>
+<text x="12" y="23">FRONT:1/8 x2 inch1018 bar,cut2-1/8 inch long</text>
+<rect class="s" x="15" y="30" width="50.8" height="53.975"/>
+<circle class="s" cx="27" cy="60.69" r="3.25"/><path class="s" d="M25.5,60.69h3 M27,59.19v3"/>
+<circle class="s" cx="55" cy="60.69" r="3.25"/><path class="s" d="M53.5,60.69h3 M55,59.19v3"/>
+<rect class="s" x="20.25" y="38.44" width="5.5" height="11.5" rx="2.75"/>
+<text x="75" y="40">Two eye holes:D6.5,28 mm centers</text>
+<text x="75" y="47">Centers:12/40 mm from left,30.69 from top</text>
+<text x="75" y="55">Slot:D5.5,6 mm center travel</text>
+<text x="75" y="62">Slot center:8 mm from left,14.19 from top</text>
+<text x="12" y="97">REAR:1-1/2 x1-1/2 x1/8 steel angle,cut2 inch long</text>
+<text x="12" y="104">Horizontal leg viewed from above;rear outside edge is top</text>
+<rect class="s" x="15" y="110" width="50.8" height="38.1"/>
+<circle class="s" cx="22.9375" cy="127" r="3.65"/><path class="s" d="M21.4375,127h3 M22.9375,125.5v3"/>
+<circle class="s" cx="57.8625" cy="127" r="3.65"/><path class="s" d="M56.3625,127h3 M57.8625,125.5v3"/>
+<text x="75" y="120">D7.3 U-bolt holes,34.925 mm centers</text>
+<text x="75" y="127">Each17 mm from rear OUTSIDE face</text>
+<text x="12" y="161">Vertical leg:hinge mounting face;top is outside bend edge</text>
+<rect class="s" x="15" y="168" width="50.8" height="33.63379747870135"/>
+<circle class="s" cx="31.4" cy="196.63379747870135" r="2.4"/><path class="s" d="M29.9,196.63379747870135h3 M31.4,195.13379747870135v3"/>
+<circle class="s" cx="49.4" cy="196.63379747870135" r="2.4"/><path class="s" d="M47.9,196.63379747870135h3 M49.4,195.13379747870135v3"/>
+<text x="75" y="178">D4.8 hinge holes,18 mm centers</text>
+<text x="75" y="185">Centers28.634 mm below top outside edge</text>
+<text x="75" y="193">Trim free leg edge from38.1 to33.634 mm</text>
+<text x="12" y="220">Deburr;coat bare steel. No tapping. Countersinks are in purchased hinge.</text>
+<text x="12" y="228">Verify geometry/fit before transferring holes;stock section radii vary.</text>
+<path class="s" d="M15,245h50 M15,242v6 M65,242v6"/>
+<text x="15" y="254">50 mm scale check</text>
+</svg>

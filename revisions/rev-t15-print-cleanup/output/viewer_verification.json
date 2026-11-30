@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "checks": {
+    "same_parameters": true,
+    "all_parts": true,
+    "steel_crosspin_visually_distinct_from_ASA": true,
+    "both_pin_holders_stock_steel": true,
+    "stock_metal_not_classified_as_printed": true,
+    "all_triangle_indices_exact": true,
+    "float32_error_under_0_00004mm": true,
+    "no_decimation": true,
+    "source_milestones_unchanged": true,
+    "all_page_assets_local_and_present": true,
+    "javascript_syntax": true
+  },
+  "exact_triangles": 676538,
+  "max_float32_error_mm": 7.61718749231477e-06,
+  "local_links_checked": 14,
+  "preserved_files": [
+    "revisions/rev-t14-asa-box/cad/transom_asa_t14.FCStd",
+    "revisions/rev-t14-asa-box/cad/transom_asa_t14.step",
+    "revisions/rev-t14-asa-box/output/model_data.json",
+    "revisions/rev-t14-asa-box/print/07_collar_A.stl",
+    "revisions/rev-t14-asa-box/print/07_collar_B.stl",
+    "revisions/rev-t14-asa-box/print/04_front_jaw.stl",
+    "revisions/rev-t14-asa-box/print/06_pickup_bracket.stl",
+    "revisions/rev-t14-asa-box/print/05_rear_hanger.stl",
+    "revisions/rev-t14-asa-box/print/08_magnet_capsule.stl",
+    "revisions/rev-t14-asa-box/print/02_roof.stl",
+    "revisions/rev-t14-asa-box/print/01_chassis.stl"
+  ]
+}

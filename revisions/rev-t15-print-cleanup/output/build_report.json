@@ -1,0 +1,109 @@
+{
+  "revision": "T15",
+  "native_sha256": "d1758ebf72e657561ed3cdb8c0650d17c600debec0f356f278b762d4ffdda23c",
+  "source_hashes": {
+    "revisions/rev-t14-asa-box/cad/transom_asa_t14.FCStd": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
+    "revisions/rev-t14-asa-box/cad/transom_asa_t14.step": "6e82e040028d979c6f00560c18b7b0d48e0b9cfe0477c80bff6689990cfa6c17",
+    "revisions/rev-t14-asa-box/output/model_data.json": "476d859d5046aa9f9b35c338fbe7a7b3ad2a206e5576737d340182f99181d15a",
+    "revisions/rev-t14-asa-box/print/07_collar_A.stl": "7759fc05152e1f839260d6dbc8481392160b17d174461fbc30417f9ae0a204e1",
+    "revisions/rev-t14-asa-box/print/07_collar_B.stl": "5715229c1ba9e581a2d5eae2c38a3760d3ae838695664a370d1beff1b5197ea4",
+    "revisions/rev-t14-asa-box/print/04_front_jaw.stl": "8521c0de5001699a9d82a1960a9b7193a71289ee4cb2c2d778b7f906a5ba4f55",
+    "revisions/rev-t14-asa-box/print/06_pickup_bracket.stl": "5b7d94c4bf81e479b62c43f0aa0231e47268ef6e3ee1bbfcb8d91677df7a8a2e",
+    "revisions/rev-t14-asa-box/print/05_rear_hanger.stl": "78cfd50b08b5a0842cf3dd7e143ba66e547916dc72330460eda65166793cbbed",
+    "revisions/rev-t14-asa-box/print/08_magnet_capsule.stl": "219cbaa966ac664d681a49bb6daa93958ccb89c7f551fe82f3bf706094bfe0c7",
+    "revisions/rev-t14-asa-box/print/02_roof.stl": "ebb8e2f95d25fc3b9b8002a47e58b9e183f177a1def187f8fd1291c0869b8a3f",
+    "revisions/rev-t14-asa-box/print/01_chassis.stl": "ed9fd6bd7400c35e99e2cec29c004937a6a016344bb4555263f31e586cead218"
+  },
+  "custom_parts": [
+    "ASA_Main_tray",
+    "ASA_Roof_bridge",
+    "Stock_front_plate",
+    "Stock_rear_angle",
+    "DRV5033_body_envelope",
+    "Head_100nF_envelope",
+    "Hall_lead_-1",
+    "Hall_lead_0",
+    "Hall_lead_1"
+  ],
+  "print_parts": [
+    {
+      "name": "ASA_Main_tray",
+      "file": "01_chassis",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        164.5,
+        69.91620252129869
+      ],
+      "volume_mm3": 376703.16148171533,
+      "rotation_axis": "x",
+      "rotation_deg": 90
+    },
+    {
+      "name": "ASA_Roof_bridge",
+      "file": "02_roof",
+      "quantity": 1,
+      "dimensions_mm": [
+        90.0,
+        149.07000000000005,
+        24.23379747870137
+      ],
+      "volume_mm3": 165167.00986591613,
+      "rotation_axis": "x",
+      "rotation_deg": -90
+    },
+    {
+      "name": "LIMIT_collar_half_A",
+      "file": "07_collar_A",
+      "quantity": 1,
+      "dimensions_mm": [
+        78.69673474865533,
+        32.875988104303005,
+        17.000000200000002
+      ],
+      "volume_mm3": 6347.549346938253,
+      "inherited": true
+    },
+    {
+      "name": "LIMIT_collar_half_B",
+      "file": "07_collar_B",
+      "quantity": 1,
+      "dimensions_mm": [
+        61.363311642620005,
+        32.38651620793492,
+        17.000000200000002
+      ],
+      "volume_mm3": 5655.789025189267,
+      "inherited": true
+    }
+  ],
+  "removed_names": [
+    "ASA_Front_jaw",
+    "ASA_Rear_hanger",
+    "Hall_carrier_ASA",
+    "ASA_pickup_screw",
+    "ASA_pickup_screw_washer",
+    "ASA_pickup_nut",
+    "ASA_pickup_spreader",
+    "Magnet_capsule_ASA",
+    "Magnet_capsule_instance_1",
+    "Magnet_capsule_instance_2",
+    "Magnet_capsule_instance_3",
+    "Magnet_capsule_instance_4",
+    "Magnet_capsule_instance_5",
+    "Magnet_capsule_instance_6",
+    "Magnet_capsule_instance_7"
+  ],
+  "physical_validation": false,
+  "passed": true,
+  "validation_reports": [
+    "export_verification.json",
+    "motion_checks.json",
+    "load_screen.json",
+    "print_constraints.json",
+    "viewer_verification.json",
+    "viewer_motion_verification.json",
+    "camera_verification.json",
+    "visibility_verification.json"
+  ]
+}

@@ -2525,3 +2525,28 @@ retained. Sources, data, offline pages and matching outputs are saved together.
 No native CAD rebuild or remote push. Final gate dimensions, sheet thickness,
 kerf, minimum apertures, stiffness, hardware and reach-through protection
 remain unverified physical requirements for the fabricator.
+
+## T15 — slim stock metal mounts and housing-edge pickup — 2026-11-29
+
+Branch `codex/t15-print-cleanup`. Preserves T14 native/STEP/all STLs by hash.
+Replaces bulky printed front/rear mounts with3.175mm stock steel flat bar and
+L-angle. Ordinary drilled holes,front adjustment slot and rear hinge-clearance
+trim are dimensioned in a1:1 SVG template. Steel eyes/pin and bought hinge
+remain. Sensor06 and its fasteners are removed;Hall sensor bonds directly onto
+the housing roof edge. Bare magnets bond to the pulley;no capsules. Three lead
+envelopes route to the capacitor inside the housing. Four-STL minimal ZIP plus
+README replaces the previous seven-STL handoff. Native,STEP,print masters,BOM,
+review renders and source generators are saved together.
+
+43 native/export/fit checks pass;212 nominal exact pairs have no unintended
+interference;90 linkage/release poses pass. Minimum sampled Hall-case to bare
+magnet gap3.277mm. Net-section beam/contact screens pass for209N spring and
+313.6N brief load under stated assumptions. All four prints have bed contact
+and screened support-removal corridors;small horizontal holes<=5mm use bridges
+with support off. This is a geometric screen,not a printer-specific slice.
+Actual hot ASA creep,print quality,magnet bonds/runout/pulse pickup,stock-part
+receipt fit and inherited roof/endpoint measurements remain physical checks.
+
+Viewer has separate Show lid and Show full walls controls;8 visibility cases
+and8190 affine pose checks pass. In-app browser directly confirmed the full
+lid with cutaway walls. Geometry is physically unproven;no order or remote push.

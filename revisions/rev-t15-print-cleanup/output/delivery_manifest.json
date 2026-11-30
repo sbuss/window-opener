@@ -1,0 +1,304 @@
+{
+  "files": {
+    "package.py": {
+      "bytes": 6233,
+      "sha256": "94257d5abd8f90b70be8410b807ab0048e71021a07b58f4dc36e90b0027b4db9"
+    },
+    "render_mount_angles.py": {
+      "bytes": 4904,
+      "sha256": "242f493d7c6908f4218e1e4201ba806beaa992473e7bc17ffe9a32708f86f4c4"
+    },
+    "calculate_loads.py": {
+      "bytes": 8254,
+      "sha256": "b746d98d9834bc12f3a529f5ac4a3531dd1215751434ce48dae56d55f44f0909"
+    },
+    "ASSEMBLY.md": {
+      "bytes": 3673,
+      "sha256": "da48aac0ef778a79f7996ccfb62a533fcb86aa76c540c938a8dea55a8f2fa2ba"
+    },
+    "audit_prints.py": {
+      "bytes": 3095,
+      "sha256": "ff149b435e40dac56e53cc272cb848e3d814568f427c6e085e8232023746eb24"
+    },
+    "PRINTING.md": {
+      "bytes": 1706,
+      "sha256": "5bf38610850577b427ad21ea7a999b287051852a2ff97c68d05094078b9c40e1"
+    },
+    "render_review.py": {
+      "bytes": 4547,
+      "sha256": "329a5c69f8e0162b47b43bbf8d8705da6725e6acdbcfe4776f7498394498a083"
+    },
+    "hardware_bom.csv": {
+      "bytes": 2985,
+      "sha256": "ab90d61c42e51e340092386103c8f54054e903b69da7c55c224b52932612d875"
+    },
+    "README.md": {
+      "bytes": 2105,
+      "sha256": "5aa600daef4573391fc47fa3a96f1b92d73f546e78f7f27b895e30f23c4b0b0b"
+    },
+    "assembly_bom.csv": {
+      "bytes": 17909,
+      "sha256": "58d8f1772fed9c69130105fe417fe5f17bf9c5679f1c14d4b3788f48c324d709"
+    },
+    "section_properties.py": {
+      "bytes": 1771,
+      "sha256": "ba9f7af03f95330558c60e66e5044b7a79938be39218f1aa810d65df244fdbe9"
+    },
+    "build_viewer.py": {
+      "bytes": 3682,
+      "sha256": "56d64792f85c7980e2907d305cce9304eabe0240c7ff17a7245134855e80e476"
+    },
+    "DESIGN.md": {
+      "bytes": 2218,
+      "sha256": "5cedd25073cf2c4ab474f7537a04523789ff6b2641ba9476a8c452445cca4d2d"
+    },
+    "verify.py": {
+      "bytes": 6660,
+      "sha256": "ab6889f89744155b07565ae8cc7c3786ac7745b89faa2518a03105c9907100ef"
+    },
+    "verify_delivery.py": {
+      "bytes": 2289,
+      "sha256": "7d8de0a951cbdc78784a1f0dbab6341fb6c72256a3b78f399c14f41f1bfe3f80"
+    },
+    "check_motion.py": {
+      "bytes": 4668,
+      "sha256": "6a79cca4308435db7b8c694102e04350bb7efc81d6b82dc946daf18ee8b1dce1"
+    },
+    "output/motion_review.html": {
+      "bytes": 12564992,
+      "sha256": "c72f4a268d47190f9ec1aa180e5f83a0e43e53f3a5a48294ef50399f9b84ca49"
+    },
+    "output/viewer_verification.json": {
+      "bytes": 1225,
+      "sha256": "b4d2ba1e896a6ed33951f4a4afb27ea7cf51f21c160ceb042bc8f342a6904bcf"
+    },
+    "output/visibility_verification.json": {
+      "bytes": 120,
+      "sha256": "22ae1bd5f28d47d6760fcdad93c724fa0c7de9e6b0b77e737a4429ef7f52ac71"
+    },
+    "output/build_report.json": {
+      "bytes": 3668,
+      "sha256": "169aee74c40fb8131fbe3deac785ca350c7a1fcb3918b12043339ee4f756cba3"
+    },
+    "output/cutaway.png": {
+      "bytes": 97221,
+      "sha256": "540e10140538d520e5e7ffe271bd4f45a2201d43e2a25f4a0aab6546ed567014"
+    },
+    "output/render_manifest.json": {
+      "bytes": 14541,
+      "sha256": "9d71ceae78186621c5626c74877a01852a24b388d6bbfe4693a78fddf028ba9f"
+    },
+    "output/print_constraints.json": {
+      "bytes": 21923,
+      "sha256": "e2d45935bfc6f5ff1b6874d1e174d005c5b299fa820bf20a5565f29b57f6cab1"
+    },
+    "output/clamp_detail.png": {
+      "bytes": 28486,
+      "sha256": "f4624f568a11559a7a4efe6d2a1a6b996d8a5b6c8d23307437ebd8f58756d59d"
+    },
+    "output/sensor_detail.png": {
+      "bytes": 35840,
+      "sha256": "315da8c5c87374b3ad62b8ef32f430d45d46297bb05ea2ae4f92bbf4660cf7da"
+    },
+    "output/section_properties.json": {
+      "bytes": 184635,
+      "sha256": "4c24df991d284344394141904d18af77107e5218b9aef2de2066fa64872643a7"
+    },
+    "output/scene.json": {
+      "bytes": 88336,
+      "sha256": "6bb3dcef81f3b9274b960674047ce6e1ad332e4201e4efdd8c5ce30957238498"
+    },
+    "output/load_screen.json": {
+      "bytes": 7683,
+      "sha256": "cdaba408507a99648d0c109001ac6defaefc3c3f119abd2bc22a73c7364860ae"
+    },
+    "output/model_data.json": {
+      "bytes": 21408143,
+      "sha256": "ac01390aa1ae3b06a3eb11f376e716f2eeb39cc4614ec8a3a4f64eda19fef19d"
+    },
+    "output/mobile_poster.png": {
+      "bytes": 30417,
+      "sha256": "a9c9e9e99ce2076148c3b5ede54aad7e970a5035655cba4b4a4b201d6b3531cb"
+    },
+    "output/motion_checks.json": {
+      "bytes": 1399,
+      "sha256": "e31a17eb34fa06c1392de1f2523aa72a5e90cb44304bc87953cf36688ac20fde"
+    },
+    "output/assembled.png": {
+      "bytes": 72839,
+      "sha256": "39d2eb4025cb3e10a9b88e2a07e5c1fb192245ef1a25826833d4077987131c2c"
+    },
+    "output/renderer_manifest.json": {
+      "bytes": 474,
+      "sha256": "7240e1be4d3dc93d9e0afe90c31baca94628e366dcf20e8baf45c5077f309804"
+    },
+    "output/scene.bin": {
+      "bytes": 8917644,
+      "sha256": "0915e98d71228a5a43ff08db742ece99ce9d49e079163772ad1b638ea0a6bb5e"
+    },
+    "output/camera_verification.json": {
+      "bytes": 220,
+      "sha256": "f3b86afa66215a9f7d9f635d8e7efeddafe2c33d37a03fa342176498d7cc8605"
+    },
+    "output/delivery_checks.json": {
+      "bytes": 346,
+      "sha256": "26769bf6b65d6efca4fbf2fab5348ccf845b9ee4c884919f06e4f30ef2633770"
+    },
+    "output/viewer_motion_verification.json": {
+      "bytes": 131,
+      "sha256": "35692bdd7b7cdc7e4dadea118b698f0cfa10f0a8934bbd50d20ebe3a163e0ca3"
+    },
+    "output/render.html": {
+      "bytes": 12565211,
+      "sha256": "18d50a496dbdedf4f395dec1ae991e6bbc0ff1c78ca57641fc0c8738340b6a3c"
+    },
+    "output/export_verification.json": {
+      "bytes": 3498,
+      "sha256": "110b377ebee64cf5697418766456d522c4b0b3a88bc97f338a4c9ee6eb742e94"
+    },
+    "print/01_chassis.step": {
+      "bytes": 203217,
+      "sha256": "0b05fe0b685a0f6a1eef7dbd3fd5855d6c1f40a84dd7f2a13179c26b0074d2cf"
+    },
+    "print/07_collar_A.stl": {
+      "bytes": 174084,
+      "sha256": "78ba4f0a1dfd122b46416d7d27c11339098e06355aef6527efacd624ac62fb94"
+    },
+    "print/07_collar_B.stl": {
+      "bytes": 188384,
+      "sha256": "ee5bfc98219013ffb0bc0a5daa9d1fa61bad1bb237ea6f381acbd517e724e4d3"
+    },
+    "print/07_collar_B_installed.step": {
+      "bytes": 123829,
+      "sha256": "671645f0c294a9572872abe9dd67b7d10fa3b0bb02ff40ab3a422da57c525177"
+    },
+    "print/07_collar_A.step": {
+      "bytes": 108951,
+      "sha256": "0ff2edef55a38625d0d3f0ee2fe87144aea9dc418ed26c5b1540fc5f7e41a99a"
+    },
+    "print/07_collar_A_installed.step": {
+      "bytes": 100372,
+      "sha256": "1d6386c5e21202a0492c12f4fe8be039a1f6252e59a783acb0134abdb53d9469"
+    },
+    "print/window_opener_ASA_for_printer.zip": {
+      "bytes": 367419,
+      "sha256": "a276bc0d6db304abb93b98656cfbc6e76208a4c1524b759be8b57f81869b7804"
+    },
+    "print/PRINTER_README.txt": {
+      "bytes": 845,
+      "sha256": "520e9408a50a53e8c8c353701b9652bf99bebd9402af46a768a3d2f985b6972c"
+    },
+    "print/PRINTER_ONLY_MANIFEST.json": {
+      "bytes": 1146,
+      "sha256": "a669353f43e83a57944b008f98e5aa764fc2aa3b6af7428ee618c26b0d3c0f7b"
+    },
+    "print/02_roof_installed.step": {
+      "bytes": 86649,
+      "sha256": "359a68472469536982fc2885b7312484ff680aecde884dd4d3b3e6d6df9e52f5"
+    },
+    "print/07_collar_B.step": {
+      "bytes": 128801,
+      "sha256": "4448c9c917efcb5c9155901e83facbf4d75146d977a5b33fa02b4d5cdcd03e38"
+    },
+    "print/01_chassis_installed.step": {
+      "bytes": 204527,
+      "sha256": "029bbfad13e432ba729da0848b7c88fbd19e4c7dbb07a5ce14a094b6966aa7ec"
+    },
+    "print/02_roof.step": {
+      "bytes": 87829,
+      "sha256": "35b8a04206327fd6d9ffa6ff8aee94f08a862462fb1547cfe1d1d797394ac5fa"
+    },
+    "print/02_roof.stl": {
+      "bytes": 295984,
+      "sha256": "26450bf2a436184ecffa99ed288349c535ee96ef72532c365a1ebe3751657b69"
+    },
+    "print/01_chassis.stl": {
+      "bytes": 710284,
+      "sha256": "e1cd773dbe3531fcd5cc0c87ae9c1226703e5a6e227f4659d285925327f2cab4"
+    },
+    "cad/build.py": {
+      "bytes": 12354,
+      "sha256": "a950ac0c09f4dbb55fbd3d8d7dcad1ec4183d06944250dac6d02abeefea47647"
+    },
+    "cad/parameters.json": {
+      "bytes": 18535,
+      "sha256": "3ffc116228ca77e0a47380d8dc3171232885e801ba67a67fe89354da3d9495b6"
+    },
+    "cad/transom_t15.FCStd": {
+      "bytes": 4127612,
+      "sha256": "d1758ebf72e657561ed3cdb8c0650d17c600debec0f356f278b762d4ffdda23c"
+    },
+    "cad/transom_t15.step": {
+      "bytes": 15802723,
+      "sha256": "ac24fbb5370825e49dbdc259a87e71101edc6ab982d4a0f102a2b2f9d68cb258"
+    },
+    "viewer/build_three.py": {
+      "bytes": 5899,
+      "sha256": "a5410a3d82df56dc74bd32bc9ff4ffa27591031952700b32bceee1f6f5963bc5"
+    },
+    "viewer/verify_motion.mjs": {
+      "bytes": 1644,
+      "sha256": "2a1909d5cd3df7d9cd636b5c0a8e08ecd44f9281f61e82582b0827ef8ec6b260"
+    },
+    "viewer/camera-framing.mjs": {
+      "bytes": 1217,
+      "sha256": "5f589807a123dbb3836b91042c7f2671880d0334981e317ca13ecdbe35379761"
+    },
+    "viewer/verify_camera.mjs": {
+      "bytes": 1575,
+      "sha256": "0ec4979fc099a6d376e12ee9722c0553afad77d8c6a03ed2aa507f2f33384d5e"
+    },
+    "viewer/three-viewer.mjs": {
+      "bytes": 11525,
+      "sha256": "0743e66c590d4cf84e22a969c30f8cdbc57c3edf2cd24c9b0d4094ae4ec18244"
+    },
+    "viewer/verify_visibility.mjs": {
+      "bytes": 1066,
+      "sha256": "bddc1c83d5454c9f66301ef7295f762b0d2ce3ba0229782affff3f36f926b534"
+    },
+    "viewer/kinematics.mjs": {
+      "bytes": 4311,
+      "sha256": "65cd474ceacb5b2a066eb8b715ea21a2cbd79057a83da55a792cab75439bba94"
+    },
+    "viewer/README.md": {
+      "bytes": 1166,
+      "sha256": "a8ee8c4e2032638a2bf79753baa83745dc0c4e7f14c9ffd5e843504d5fab5ebd"
+    },
+    "viewer/package.json": {
+      "bytes": 33,
+      "sha256": "a90fc33418afa2b9cbf4768524b021135b965ecdf993457505bfae3ac44a8428"
+    },
+    "viewer/visibility.mjs": {
+      "bytes": 404,
+      "sha256": "75c8c7e27b97755f09e61d5e7e08bea98f23e6cabb80a960fabaf294f623cd94"
+    },
+    "viewer/verify_viewer.py": {
+      "bytes": 3498,
+      "sha256": "601758e20105af8b549fc46e2460ec48705633623de0e3b1b1f8acc902c2bfd3"
+    },
+    "templates/drilling_templates.svg": {
+      "bytes": 2409,
+      "sha256": "6dff87a13a6fb1025762b525967ae888413f1939d2b8eb7f8f05188fb19af436"
+    },
+    "templates/Stock_front_plate.step": {
+      "bytes": 16314,
+      "sha256": "6383292472363edc179c5cd027dd28bca39370214160c0f3cc7db66006b0e0a5"
+    },
+    "templates/Stock_rear_angle.step": {
+      "bytes": 17271,
+      "sha256": "55872f4d74256cf070757cdd3dd36db7ceeffc400989870f54459761cec4c439"
+    },
+    "viewer/vendor/three.core.min.js": {
+      "bytes": 381124,
+      "sha256": "61ba0df005b05991361d040d8ff670e1aadfd0ce7aeebd1fdb0725957a8957de"
+    },
+    "viewer/vendor/LICENSE": {
+      "bytes": 1081,
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+    },
+    "viewer/vendor/three.module.min.js": {
+      "bytes": 338908,
+      "sha256": "e2b5ee6bccd38fd6d8a2428546b83c5f2426d84b152ef82be8055556e3b40eb6"
+    }
+  }
+}
