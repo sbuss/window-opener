@@ -27,11 +27,9 @@
       "limitation": null
     },
     {
-      "file": "MisumiMeridian.html",
+      "file": "MisumiMeridian.source.json",
       "url": "https://us.misumi-ec.com/vona2/maker/meridianlab/mech/M0800000000/M0802000000/M0802010000/",
-      "bytes": 24808,
-      "sha256": "b8a53a5c88839222ea5be028d26aa80c31aea8d9357a8db8617b214cdfc4036b",
-      "status": "archived",
+      "status": "source link only; raw webpage removed",
       "limitation": "loading shell only; no stock or price evidence"
     }
   ],

@@ -6,7 +6,10 @@
       "primary": true,
       "retrieval": "web research tool, direct page open",
       "observation": "Live US product table CR3379028: D25-28 mm, G3/8 inch, B2.3 inch, H1.7 inch, h1.00 inch, bxs20x1.25 mm, csM6, Fa,z180 lbf, pack50",
-      "local_source_files": ["walraven_flash_catalog_2025.pdf", "walraven_flash_dimensions.pdf"]
+      "local_source_files": [
+        "walraven_flash_catalog_2025.pdf",
+        "walraven_flash_dimensions.pdf"
+      ]
     },
     {
       "url": "https://www.walraven.com/es/sostenibilidad/environmental-product-declarations/",
@@ -22,9 +25,15 @@
       "url": "https://www.thegranitegroup.com/product/WALCR3379028",
       "primary_for_retailer_ordering_status": true,
       "retrieval": "Live public HTML HTTP200",
-      "local_html": "granite_flash28.html",
       "observation": "Exact supplier part CR3379028, retailer part WALCR3379028, Ships Direct and Add to Cart",
-      "not_established": ["firm public price", "inventory count", "delivery date", "minimum order", "completed checkout"]
+      "not_established": [
+        "firm public price",
+        "inventory count",
+        "delivery date",
+        "minimum order",
+        "completed checkout"
+      ],
+      "source_record": "granite_flash28.source.json"
     },
     {
       "url": "https://bim.walraven.com/538_US/en_GB/library/categories",

@@ -72,7 +72,7 @@
   "electronics/research/jlc-terms-step.png": "c8f6f97fd3141153d8b53de0262eff2dcb0a71a152d3a25e2ef7a766cb972610",
   "electronics/research/review-proof.png": "063fd82e5827b0375325d900593c9c285d5c6085f0bc893bb358ddd211fd30bf",
   "electronics/research/selection.json": "220e0459e4100ac0597c6583c040ca6df1c73e0e80397977bfa7196cdb68a562",
-  "electronics/research/sources.json": "000f2c63d2aaebf4c50c49526b7e1fe16a8f6eb46997cb9a37e5a73f85f8f7e4",
+  "electronics/research/sources.json": "f6df717eafa62cde93a07d7c4ff219b682f17942d72283069351456f5f924019",
   "electronics/research/vendor/driver_dimensions.pdf": "af24ca878b062f657f253de8342abafdcf046a17925e8aa575395e12a3d39939",
   "electronics/research/vendor/drv5033.pdf": "397f1a51908fee1642a3d52e95977d3d05d35fd75fac769554eece78b4d4aabc",
   "electronics/research/vendor/drv8874.pdf": "fa2b0d0bdf49088299ee167675542b4c3b16b7c8e384ce03af93ffafafa6c80a",
@@ -80,7 +80,7 @@
   "electronics/research/vendor/esp32-c6.pdf": "372a5b42b2900c83ef4309149c8835e9ae2d1be19244995bf2fb83af4dc5edf1",
   "electronics/research/vendor/grove-reflective-v1p2.zip": "3df41678ab5172b8d3c764acef0fbca59479206ed33e46c8bacc044255b139c4",
   "electronics/research/vendor/mcp23008.pdf": "573ae3991f57d1291ecddab81fcb249ba8f42e538d5a693d9958417525fea5ad",
-  "electronics/research/vendor/pololu4035.html": "c3ea2d29528cf6a4619eb14dc1a45349121e4605d761cd8cb84331a85094c092",
+  "electronics/research/vendor/pololu4035.source.json": "8a593320c6f8ec1553f9605ca4e094b07fcd73f769d0f5d02e884f14ac378690",
   "electronics/research/vendor/recom.pdf": "d3855b95007832c025518b4ee2073697aabee0b6be311484ea9a1aa7b3c53b96",
   "electronics/research/vendor/sn74hct08.pdf": "51145ae3e1e254c147bdc1d6b062acf2893cd734643276fcb7839541811f5d8c",
   "electronics/research/vendor/sn74hct157.pdf": "d0065a7dd3156de9e65b4416b2e3a9a2e9d558dfa2ba7e979f2ecb8eac409463",
@@ -232,6 +232,8 @@
   "mechanical/viewer/verify_visibility.mjs": "96abe0e0adabc9dbefda52f037f32f8a44a2e8978639295d4848f0698b4248fd",
   "mechanical/viewer/visibility.mjs": "3e8b97a26471d11da7d9823d8b8eb60fe75cd97b6b5a78dd0aa9da39288a822f",
   "scripts/check_layout.py": "b977e3bf670eadc7c43d6c69b1178aeee27753daae80a93d03a646dd9588889b",
+  "scripts/check_secrets.py": "c4eb23d0eefb60db2415470a141b959dba7fbeec3059a2c38e3d65c545254116",
   "scripts/serve.py": "d18190b29f6b485fb42e45ed42f7a54fa8fab433b7deea69e997d623b6396a7a",
+  "scripts/test_check_secrets.py": "03405feaaafdb9ef7cdcb61bd74163578cf64b3c129364bf1e28ca5a05d91b73",
   "scripts/verify_exports.py": "c6a0d590bb47a3be9c9a3a489529e92ed6322774774beff62260d24fd0e62957"
 }

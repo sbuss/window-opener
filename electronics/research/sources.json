@@ -49,6 +49,10 @@
     {
       "url": "https://developers.home.google.com/matter/integration/pair",
       "use": "Private DIY commissioning requirements"
+    },
+    {
+      "url": "https://www.pololu.com/product/4035",
+      "use": "Carrier specifications; raw webpage snapshot removed."
     }
   ],
   "saved_vendor_files": {
@@ -67,10 +71,6 @@
     "research/vendor/mcp23008.pdf": {
       "bytes": 665032,
       "sha256": "573ae3991f57d1291ecddab81fcb249ba8f42e538d5a693d9958417525fea5ad"
-    },
-    "research/vendor/pololu4035.html": {
-      "bytes": 86323,
-      "sha256": "c3ea2d29528cf6a4619eb14dc1a45349121e4605d761cd8cb84331a85094c092"
     },
     "research/vendor/recom.pdf": {
       "bytes": 643924,

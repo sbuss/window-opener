@@ -48,6 +48,6 @@ The catalog/procurement choice is closed. Purchase quantity/minimum and delivery
 
 ## Other downloaded candidates
 
-`nvent_454005.html` records the manufacturer's discontinued status. A live Voomi listing was not accepted as proof of a current manufacturer part. `walraven_dims.pdf` is Bifix 5000 G2, not the selected Flash clamp. `s5_canduit_cut_sheet.pdf` is a rejected alternate whose stud and full geometry were unresolved. They are retained as research provenance; none supersedes CR3379028.
+The nVent source record records the manufacturer's discontinued status. A live Voomi listing was not accepted as proof of a current manufacturer part. `walraven_dims.pdf` is Bifix 5000 G2, not the selected Flash clamp. `s5_canduit_cut_sheet.pdf` is a rejected alternate whose stud and full geometry were unresolved. They are retained as research provenance; none supersedes CR3379028.
 
 No CAD, BOM, native model, or Git history was changed in this subtask.
