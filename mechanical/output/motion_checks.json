@@ -27,8 +27,9 @@
   ],
   "tire_compression_screen_assumption_mm": 1.5,
   "rubber_contact_physical_validation": false,
-  "native_sha256": "791223b1296d9bf08f6c98cd59459712a0c85209d31e7812e65e59fa33bab3e0",
+  "native_sha256": "929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483",
   "passed": true,
+  "sensor_to_magnet_corridor_obstructions": [],
   "release_samples_deg": [
     -0.2,
     -0.1,
@@ -70,7 +71,7 @@
     48
   ],
   "combined_linkage_release_poses": 90,
-  "internal_exact_pair_tests": 58,
+  "internal_exact_pair_tests": 52,
   "site_exact_pair_tests": 0,
   "internal_collisions": [],
   "site_collisions": [],
@@ -80,7 +81,7 @@
     "ASA_Roof_bridge / Stock_front_plate": 13.33873463595895,
     "ASA_Roof_bridge / PM37_motor_envelope": 10.449999999999994,
     "Spring_bolt / Stock_bearing_cartridge": 5.330908908550514,
-    "Spring_bolt / full_magnet_sweep_with_allowance": 0.5768686975306103
+    "Spring_bolt / full_magnet_sweep_with_allowance": 0.5758959728038735
   },
   "scope": "Changed ASA and stock strap/spring hardware;full magnet annulus includes0.1mm radial/0.2mm rearward allowance against retained stock/site shapes; Housing-edge Hall sensor,three lead envelopes and bare-magnet setup included; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured."
 }

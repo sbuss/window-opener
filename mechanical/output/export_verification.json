@@ -101,7 +101,7 @@
     "upper_engagement_45mm": true
   },
   "check_count": 98,
-  "native_sha256": "791223b1296d9bf08f6c98cd59459712a0c85209d31e7812e65e59fa33bab3e0",
+  "native_sha256": "929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483",
   "changed_parts": [
     "ASA_Main_tray",
     "ASA_Roof_bridge",
@@ -274,7 +274,7 @@
     "Wheel_6_32_screw_2",
     "Wheel_6_32_screw_3"
   ],
-  "nominal_pair_tests": 397,
+  "nominal_pair_tests": 404,
   "collisions": [],
   "intended_thread_contacts": [
     {
@@ -363,24 +363,39 @@
       "volume_mm3": 24.781079239672266
     },
     {
+      "a": "Hall_PCB",
+      "b": "Hall_board_lead_-1",
+      "volume_mm3": 0.03953080362754558
+    },
+    {
+      "a": "Hall_PCB",
+      "b": "Hall_board_lead_0",
+      "volume_mm3": 0.038201251447679434
+    },
+    {
+      "a": "Hall_PCB",
+      "b": "Hall_board_lead_1",
+      "volume_mm3": 0.03695228460044589
+    },
+    {
       "a": "Hall_board_lead_-1",
       "b": "Hall_sensor_body",
-      "volume_mm3": 0.03913742531094527
+      "volume_mm3": 0.0395308036275877
     },
     {
       "a": "Hall_board_lead_0",
       "b": "Hall_sensor_body",
-      "volume_mm3": 0.03913742531091607
+      "volume_mm3": 0.03820125144772919
     },
     {
       "a": "Hall_board_lead_1",
       "b": "Hall_sensor_body",
-      "volume_mm3": 0.03913742531088734
+      "volume_mm3": 0.03695228460053404
     },
     {
       "a": "Hall_cable_0",
       "b": "Hall_components_keepout",
-      "volume_mm3": 0.5026548245743669
+      "volume_mm3": 0.48707427785024693
     },
     {
       "a": "Stealth_hub",

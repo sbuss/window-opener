@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "native_sha256": "791223b1296d9bf08f6c98cd59459712a0c85209d31e7812e65e59fa33bab3e0",
+  "native_sha256": "929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483",
   "checks": {
     "Hall_PCB_coaxial_hole": true,
     "Hall_mount_spacer_coaxial_hole": true,
@@ -15,7 +15,8 @@
     "clear_Hall_PCB_Anchor_screw_16": true,
     "four_prints_only": true,
     "supplier_uncertainties_not_hidden": true,
-    "no_glue_support": true
+    "no_glue_support": true,
+    "spring_steel_outside_full_sensor_to_magnet_corridor": true
   },
   "holes": {
     "Hall_PCB": {
@@ -50,15 +51,17 @@
     }
   },
   "clearances_mm": {
-    "Hall_PCB / Stock_spring_crossbar_upper": 1.9999999999999787,
+    "Hall_PCB / Stock_spring_crossbar_upper": 2.000000000000007,
     "Hall_mount_screw / Stock_bearing_cartridge": 3.6947650226548188,
     "Hall_sensor_body / N801_magnet_2": 4.299999999999997,
-    "Hall_components_keepout / ASA_Roof_bridge": 1.249999999999993,
-    "Hall_PCB / Anchor_screw_-16": 2.1999999999999993,
-    "Hall_PCB / Anchor_screw_16": 6.699999999999999
+    "Hall_components_keepout / ASA_Roof_bridge": 1.7712033396719666,
+    "Hall_PCB / Anchor_screw_-16": 3.6884743324125173,
+    "Hall_PCB / Anchor_screw_16": 4.512248891069262
   },
   "board_positions_supplier_certified": false,
   "module_hot_performance_verified": false,
   "physical_pulse_tested": false,
-  "scope": "Native nominal mount/sensor envelope and actual stock steel factory-hole axes;PCB outline/hole-to-element positions are conservative layout estimates,not manufacturer CAD."
+  "scope": "Native nominal mount/sensor envelope and actual stock steel factory-hole axes;PCB outline/hole-to-element positions are conservative layout estimates,not manufacturer CAD.",
+  "sensor_to_magnet_corridor_obstructions": [],
+  "sensor_corridor_side_allowance_mm": 0.5
 }

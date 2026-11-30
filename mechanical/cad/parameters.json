@@ -575,11 +575,11 @@
   ],
   "pickup_mount": "Waveshare9522 board,singleM2 screw on existing steel hole;2mm nylon spacer",
   "pickup_center_xy_mm": [
-    -2.25,
+    -6.0,
     -55.324999999999996
   ],
-  "magnet_phase_deg": -2.3288658132232842,
-  "pickup_radius_mm": 55.370733469947815,
+  "magnet_phase_deg": -6.189540889325602,
+  "pickup_radius_mm": 55.64939914320728,
   "pickup_bond_gap_mm": 0,
   "pickup_bare_magnet_case_gap_mm": 4.3,
   "pickup_magnet_diameter_mm": 4,
@@ -602,6 +602,9 @@
   ],
   "pickup_board_sensing_gap_mm": 4.3,
   "pickup_physical_pulse_test_required": true,
+  "pickup_board_yaw_deg": -12.0,
+  "pickup_sensor_lateral_offset_from_spring_mm": 6.0,
+  "pickup_spring_corridor_side_allowance_mm": 0.5,
   "controller_packaging": {
     "revision": "M5.4 / T18",
     "controller_location": "Inside opener ASA housing, vertical side bay",

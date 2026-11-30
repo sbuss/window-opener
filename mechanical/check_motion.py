@@ -38,10 +38,14 @@ def bbox(a,b):
  x=a.BoundBox;y=b.BoundBox
  return all(min(getattr(x,k+'Max'),getattr(y,k+'Max'))-max(getattr(x,k+'Min'),getattr(y,k+'Min'))>1e-6 for k in('X','Y','Z'))
 new=J['custom_parts'];internal=[n for n in shapes if meta[n]['group']in('housing','adapter','follower','spring')]
-releases=[-.2,-.1,0,.1,.2,.3];hits=[];pairs=0;minimums={}
+releases=[-.2,-.1,0,.1,.2,.3];hits=[];pairs=0;minimums={};sensor_corridor_hits=[]
 for ang in releases:
  print('RELEASE_POSE',ang,flush=True)
  posed={n:release(n,ang)for n in internal}
+ face=posed['Hall_sensor_body'].BoundBox
+ corridor=Part.makeBox(face.XLength+1,face.YLength+1,max(.01,-14.01-face.ZMax),V(face.XMin-.5,face.YMin-.5,face.ZMax))
+ for n in ('Spring_bolt','Spring_guide_sleeve','Spring_base_washer','Spring_head_washer','Spring_anchor_washer','Spring_anchor_nut','Front_compression_spring'):
+  if n in posed and bbox(corridor,posed[n]) and common_volume(corridor,posed[n])>.001:sensor_corridor_hits.append(dict(release_deg=ang,part=n))
  for n in new:
   for m in internal:
    if m==n or m in new and m<n:continue
@@ -90,5 +94,5 @@ for ang in releases:
  t=math.radians(ang);cy=H.y+(-88.05-H.y)*math.cos(t)-(P['wheel_center_z_mm']-H.z)*math.sin(t)
  rubber.append(dict(release_deg=ang,geometric_compression_mm=63+25.4-abs(cy)))
 assert max(q['geometric_compression_mm']for q in rubber)<1.5
-report=dict(rubber_contact= rubber,tire_compression_screen_assumption_mm=1.5,rubber_contact_physical_validation=False,native_sha256=J['native_sha256'],passed=not hits and not sitehits and not sweep_hits,release_samples_deg=releases,linkage_angles_deg=angles,combined_linkage_release_poses=len(angles)*3,internal_exact_pair_tests=pairs,site_exact_pair_tests=site_pairs,internal_collisions=hits,site_collisions=sitehits,magnet_sweep_collisions=sweep_hits,minimum_sampled_distances_mm=minimums,scope='Changed ASA and stock strap/spring hardware;full magnet annulus includes0.1mm radial/0.2mm rearward allowance against retained stock/site shapes; Housing-edge Hall sensor,three lead envelopes and bare-magnet setup included; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured.')
+report=dict(rubber_contact= rubber,tire_compression_screen_assumption_mm=1.5,rubber_contact_physical_validation=False,native_sha256=J['native_sha256'],passed=not hits and not sitehits and not sweep_hits and not sensor_corridor_hits,sensor_to_magnet_corridor_obstructions=sensor_corridor_hits,release_samples_deg=releases,linkage_angles_deg=angles,combined_linkage_release_poses=len(angles)*3,internal_exact_pair_tests=pairs,site_exact_pair_tests=site_pairs,internal_collisions=hits,site_collisions=sitehits,magnet_sweep_collisions=sweep_hits,minimum_sampled_distances_mm=minimums,scope='Changed ASA and stock strap/spring hardware;full magnet annulus includes0.1mm radial/0.2mm rearward allowance against retained stock/site shapes; Housing-edge Hall sensor,three lead envelopes and bare-magnet setup included; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured.')
 (R/'output/motion_checks.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2),flush=True);assert report['passed']

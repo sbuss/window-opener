@@ -22,5 +22,14 @@ for x,y,lim in [('Hall_PCB','Stock_spring_crossbar_upper',1.99),('Hall_mount_scr
 checks['four_prints_only']=len(J['print_parts'])==4
 checks['supplier_uncertainties_not_hidden']=P['pickup_board_hole_drawing_verified']is False and P['pickup_physical_pulse_test_required']is True
 checks['no_glue_support']='Hall_RTV_bond'not in sh
+face=sh['Hall_sensor_body'].BoundBox
+# Sweep the entire sensitive package face to the passing magnet plane, with
+#0.5mm lateral allowance. This is a geometric exclusion, not an RF/field model.
+gap=Part.makeBox(face.XLength+1,face.YLength+1,-14.01-face.ZMax,V(face.XMin-.5,face.YMin-.5,face.ZMax))
+obstructions=[]
+for name in ('Spring_bolt','Spring_guide_sleeve','Spring_base_washer','Spring_head_washer','Spring_anchor_washer','Spring_anchor_nut','Front_compression_spring'):
+ if name in sh and gap.common(sh[name]).Volume>.001:obstructions.append(name)
+checks['spring_steel_outside_full_sensor_to_magnet_corridor']=not obstructions
 out=dict(passed=all(checks.values()),native_sha256=J['native_sha256'],checks=checks,holes=holes,clearances_mm=clearances,board_positions_supplier_certified=False,module_hot_performance_verified=False,physical_pulse_tested=False,scope='Native nominal mount/sensor envelope and actual stock steel factory-hole axes;PCB outline/hole-to-element positions are conservative layout estimates,not manufacturer CAD.')
+out.update(sensor_to_magnet_corridor_obstructions=obstructions,sensor_corridor_side_allowance_mm=.5)
 (R/'output/sensor_mount_checks.json').write_text(json.dumps(out,indent=2)+'\n');print(json.dumps(out,indent=2));assert out['passed']

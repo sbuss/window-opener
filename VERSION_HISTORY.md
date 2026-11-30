@@ -1,3 +1,11 @@
+## T18.2 — Hall element offset from spring pin — 2026-11-30
+
+The former sensing center at X=-2.25 mm left spring steel in front of part of the sensor package face. The new center is X=-6 mm, with the same 4.3 mm sensor-to-magnet gap. The board turns 12 degrees on its existing M2 mounting hole; the TO92 leads receive one controlled form. The eight bare magnets follow the new radius and phase. No additional support, screw, glue or printed part is introduced. All four printable STLs and stock load-bearing parts are unchanged.
+
+A new full-face sensor-to-magnet corridor test, with 0.5 mm side allowance, fails on the old arrangement because it intersects the spring bolt and passes on the revised one. All six spring-rocking samples also exclude the bolt, sleeve, washers, nut and coil from that corridor. Native/export collision checks, 90 combined linkage/release poses, full magnet sweep, independent sensor and controller checks, lid service and digital delivery checks pass. Native SHA: 929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483. Full-mesh desktop/mobile previews and front/oblique pickup review images are regenerated.
+
+This geometric check excludes steel from the direct sensing gap; it does not prove magnetic immunity to nearby steel. Actual board layout, available lead length and forming, installed eight-pulse behavior, maximum-speed operation and hot testing remain commissioning requirements. The firmware and PCB are unchanged.
+
 ## T18.1 / M5.4 — wireless controls and one cable entry — 2026-11-30
 
 User revised the installation to wireless controls and unplugging wall power for physical motor disconnection. Removes the second housing inlet and panel socket. A stock KPJX-CM-4S inline socket mates the unmodified factory adapter outside the housing; its jacket clamp accepts the selected 6 mm four-core cable. Power and local Hall/limit leads share one short rear conduit loom. No control wires run to the wall; J3 is unused and J4 has an insulated service jumper. The factory AC cord covers the long route. Pico control is documented through a Caséta hub and a future Home Assistant installation, with no extra opener radio.

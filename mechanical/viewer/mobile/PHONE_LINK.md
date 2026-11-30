@@ -1,5 +1,5 @@
-# Phone preview
+# Interactive CAD on your phone
 
-The current private viewer is [here](https://transom-cad-phone.cheerydrift32.chatgpt.site). Its deployment receipt in `output/mobile_private/deployment.json` identifies the published native model and viewer hash. The site remains owner-only.
+[Open the private viewer](https://transom-cad-phone.cheerydrift32.chatgpt.site).
 
-Current one-entry wireless model: native `791223b1296d9bf08f6c98cd59459712a0c85209d31e7812e65e59fa33bab3e0`, Sites source `544c64c8246234afa08a86aa5637f8857ee7de98`. Publication succeeded; owner-only access retained.
+Current model: T18.2, Hall element beside the spring pin. Native SHA `929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483`. Sites source `53291dcb716ecaa36a5b404a547c8ae373dd6d48`. Publication succeeded; owner-only access retained. Full mesh is preserved. Drag to rotate and pinch to zoom.

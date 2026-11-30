@@ -102,14 +102,21 @@ P.update(drawbolt_xz_mm=[0,SZ],front_plate_clamp_center_z_mm=-36.31,front_spring
 for n in ('DRV5033_body_envelope','Hall_lead_-1','Hall_lead_0','Hall_lead_1','Head_100nF_envelope'):
  items.pop(n,None);removed.append(n)
 HX,HZ=-8.,-24.31;PCB_BOTTOM=SEAT+5+2;PCB_TOP=PCB_BOTTOM+1.6
-CX=-2.25;CY=PCB_TOP+1+3.25/2;PR=math.hypot(CX,CY)
+PICKUP_YAW=-12.
+def pickup_rot(shape):
+ sh=shape.copy();sh.rotate(V(HX,0,HZ),V(0,1,0),PICKUP_YAW);return sh
+def pickup_point(point):
+ return V(HX,0,HZ)+A.Rotation(V(0,1,0),PICKUP_YAW).multVec(point-V(HX,0,HZ))
+CX=-6.;CY=PCB_TOP+1+3.25/2;PR=math.hypot(CX,CY)
 board=box(-10,PCB_BOTTOM,-50.51,15.5,1.6,29.2)
 board=board.cut(cyl(1,2,(HX,PCB_BOTTOM-.2,HZ))).cut(cyl(1,2,(HX+12,PCB_BOTTOM-.2,HZ)))
 add('Hall_PCB',board,'Waveshare9522',note='Purchased49E+LM393 continuous Hall board. Conservative29.2x15.5mm PCB envelope;published sizes conflict. Used2mm hole is located over existing4mm steel hole atX-8,Z-24.31;second hole unused. Confirm received board layout;not a drilling template.',color=[.08,.22,.48])
 add('Hall_components_keepout',Part.makeCompound([box(-7,PCB_TOP,-33,5.5,1.75,6.5),box(.0,PCB_TOP,-28.5,4.0,4.5,4.5),box(-7,PCB_TOP,-49.5,10,2.5,3),*[box(x,PCB_TOP,z,1.2,.8,2)for x,z in [(-8,-38),(-4,-38),(0,-38),(-8,-43),(-4,-43),(0,-43)]]]),'Included with Waveshare9522',note='Illustrative LM393,trimmer,passives and rear-facing connector envelopes;full4.5mm component height allowance separately checked. Header reoriented rearward or cable soldered to power,ground,DOUT;AOUT unused.',color=[.16,.17,.18])
+for n in ('Hall_PCB','Hall_components_keepout'):change(n,pickup_rot(items[n]['shape']))
 add('Hall_sensor_body',box(CX-2.05,CY-1.625,-19.93,4.1,3.25,1.62),'Included with Waveshare9522',note='Stock49E TO92 element:form leads once,holding them with pliers away from package,to stand sensing face toward pulley. Position/height adjustable before final clamp;not glued.',color=[.12,.13,.14])
 for i in(-1,0,1):
- pts=[V(CX+i,PCB_TOP,-22.1),V(CX+i,PCB_TOP+.5,-21),V(CX+i,CY-1.625,-19.1)]
+ start=pickup_point(V(-2.25+i,PCB_TOP,-22.1));end=V(CX+i,CY-1.625,-19.1)
+ pts=[start,V((start.x+end.x)/2,PCB_TOP+.5,(start.z+end.z)/2),end]
  lead=rod(pts[0],pts[1],.25).fuse(rod(pts[1],pts[2],.25))
  add('Hall_board_lead_'+str(i),lead,'Included with Waveshare9522',note='One-time formed TO92 lead envelope;no pull load on leads.')
 add('Hall_mount_spacer',washer(2.5,1.65,2,(HX,SEAT+5,HZ)),'Pololu1980 nylon spacer5ODx3.3IDx2L',note='Insulates PCB underside from steel. Center screw within4mm factory hole;placement remains adjustable.')
@@ -119,7 +126,7 @@ add('Hall_mount_screw',cyl(1,14,(HX,SEAT-.8,HZ)).fuse(cyl(1.9,2,(HX,SEAT-2.8,HZ)
 add('Hall_mount_nut',nut(HX,PCB_TOP,HZ,4,2.5,hole=1),'M2 nyloc nut',note='Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.')
 # Cable route kept in free space above plate,then down the outside edge.
 for i in(-1,0,1):
- pts=[V(2+i,PCB_TOP+1,-49+i),V(30+i,PCB_TOP+1,-49+i),V(30+i,-98,-49+i)]
+ pts=[pickup_point(V(2+i,PCB_TOP+1,-49+i)),V(30+i,PCB_TOP+1,-49+i),V(30+i,-98,-49+i)]
  add('Hall_cable_'+str(i),rod(pts[0],pts[1],.4).fuse(rod(pts[1],pts[2],.4)),'Retained3-wire Hall cable',note='5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup.')
 phase=math.degrees(math.asin(CX/PR))
 for n in list(items):
@@ -127,6 +134,7 @@ for n in list(items):
   sh=items[n]['shape'];c=sh.CenterOfMass;angle=math.atan2(c.x,-c.y)-math.radians(P['magnet_phase_deg'])+math.radians(phase)
   change(n,cyl(2,2,(PR*math.sin(angle),-PR*math.cos(angle),-14.01),(0,0,1)),note='Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.')
 P.update(pickup_mount='Waveshare9522 board,singleM2 screw on existing steel hole;2mm nylon spacer',pickup_center_xy_mm=[CX,CY],pickup_radius_mm=PR,magnet_phase_deg=phase,pickup_bond_gap_mm=0,wheel_end_rail_removed=True,pickup_board='Waveshare9522',pickup_board_hole_drawing_verified=False,pickup_board_envelope_mm=[29.2,15.5,1.6],pickup_sensor_facing_axis='+Z',pickup_mount_hole_xz_mm=[HX,HZ],pickup_board_sensing_gap_mm=4.3,pickup_physical_pulse_test_required=True)
+P.update(pickup_board_yaw_deg=PICKUP_YAW,pickup_sensor_lateral_offset_from_spring_mm=abs(CX),pickup_spring_corridor_side_allowance_mm=.5)
 
 # Rebuild the plain chassis without front spring posts or their nut pockets.
 BACK=-180.5;FRONT=-16.;ROOF=-52.2;H=V(*P['rear_hinge_axis_mm'])
