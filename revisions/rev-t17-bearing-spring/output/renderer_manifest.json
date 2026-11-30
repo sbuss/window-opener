@@ -1,0 +1,16 @@
+{
+  "renderer": "Three.js r180 WebGLRenderer, retained indexed buffers",
+  "parts": 157,
+  "vertices": 315202,
+  "triangles": 630802,
+  "source_model_sha256": "8181966103a64e540c79fa8b087f0fece5cd0a470eae0600066012ce516b6677",
+  "scene_bytes": 8413404,
+  "geometry_simplified": false,
+  "portable": {
+    "self_contained": true,
+    "embedded_scene_bytes": 8413404,
+    "embedded_poster": true,
+    "build_tool": "esbuild 0.28.2"
+  },
+  "runtime_network_dependencies": []
+}

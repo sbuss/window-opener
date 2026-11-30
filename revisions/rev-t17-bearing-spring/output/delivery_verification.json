@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "checks": {
+    "native_current": true,
+    "export_verification": true,
+    "motion_checks": true,
+    "print_constraints": true,
+    "loads_bound": true,
+    "no_false_capacity_signoff": true,
+    "review_cases_present": true,
+    "print_zip_bound": true,
+    "minimum_zip": true,
+    "viewer_bound": true,
+    "one_spring": true,
+    "two_steel_plies": true,
+    "no_old_posts": true
+  },
+  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "physical_validation": false,
+  "strength_signed_off": false,
+  "prototype_fit_package_ready": true
+}

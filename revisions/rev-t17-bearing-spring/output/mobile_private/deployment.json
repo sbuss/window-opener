@@ -1,0 +1,20 @@
+{
+  "id": "appgdep_6b0d31b3cea48191b182c676173c0905",
+  "project_id": "appgprj_6b0d16dc3928819185353b200263b113",
+  "title": "Transom CAD",
+  "version_id": "appgprj_6b0d16dc3928819185353b200263b113~appgver_c2c1e0bd7e9c8191b10b4bc8bcdccc06",
+  "type": "publish",
+  "status": "succeeded",
+  "url": "https://transom-cad-phone.cheerydrift32.chatgpt.site",
+  "has_mcp": false,
+  "screenshot_asset_pointer": null,
+  "provider_deployment_id": "release---6b0d172ffe3c8191a5f6ea8344d7248b",
+  "failure_message": null,
+  "env_set_revision": 0,
+  "updated_at": "2026-11-30T08:20:12.291103+00:00",
+  "source_commit": "99530cdbeb3b78c05be8f7800e90cc94991b54db",
+  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "audience": "owner-only",
+  "geometry_simplified": false,
+  "triangle_count": 630790
+}

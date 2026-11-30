@@ -1,0 +1,88 @@
+{
+  "checked_date": "2026-11-30",
+  "currency": "USD",
+  "prices_exclude_shipping_and_tax": true,
+  "parts": [
+    {
+      "sku": "1401-0043-0032",
+      "quantity": 1,
+      "price": 8.99,
+      "url": "https://www.gobilda.com/1401-series-2-side-2-post-clamping-mount-43mm-width-32mm-bore/",
+      "verification": "Manufacturer page and STEP;four threaded side holes;included closing screw. Supplier lists compatible1614 cartridge."
+    },
+    {
+      "sku": "1137-0002-0001",
+      "quantity": 2,
+      "buy_pack": 1,
+      "pack_quantity": 2,
+      "pack_price": 4.49,
+      "url": "https://www.gobilda.com/1137-series-steel-flat-grid-bracket-2-1-2-pack/",
+      "verification": "Manufacturer STEP2.5mm thickness,4mm bores on8mm grid,32mm mounting span and16mm centered spring offset. Downloaded internal file named1126-0003-0001.STEP;stock mass30.3g matches catalog30g. Straight tip cut only."
+    },
+    {
+      "sku": "1502-0006-0050",
+      "quantity": 2,
+      "pack_quantity": 4,
+      "pack_price": 1.94,
+      "url": "https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/",
+      "verification": "Stock5mm floor spacers;not upper standoffs."
+    },
+    {
+      "sku": "2807-0609-0250",
+      "quantity": 1,
+      "pack_quantity": 12,
+      "url": "https://www.gobilda.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-25mm-thickness-12-pack/",
+      "verification": "Stock0.25mm front shim;wheel/Nub move forward same0.25mm.",
+      "pack_price": 2.49
+    },
+    {
+      "sku": "1614-0016-0006 retained",
+      "quantity": 1,
+      "price": 9.99,
+      "url": "https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/",
+      "verification": "Supplier explicitly supports cantilevered6mm shafts and lists1401 clamp. No capacity rating published."
+    },
+    {
+      "sku": "2101-0006-0060 retained",
+      "quantity": 1,
+      "price": 3.39,
+      "url": "https://www.gobilda.com/2101-series-stainless-steel-d-shaft-6mm-diameter-60mm-length/",
+      "verification": "Real60mm stainless D shaft. Grade/proof strength not published;retain original length."
+    },
+    {
+      "sku": "M4x10 ISO7380-1 A2",
+      "quantity": 2,
+      "buy_part": "Bolt Depot6623",
+      "unit_price": 0.08,
+      "url": "https://boltdepot.com/Product-Details?product=6623",
+      "verification": "7.24\u20137.60mm head diameter;1.95\u20132.20mm head height match bounding CAD. Buy with other hardware rather than new shipment solely for2screws."
+    },
+    {
+      "sku": "M3x50 DIN912 A2",
+      "quantity": 1,
+      "buy_part": "Bolt Depot6389",
+      "url": "https://boltdepot.com/Product-Details?product=6389",
+      "verification": "Real stock A2 DIN912 screw,5.5mm head x3mm high;50mm underhead length,0.5mm pitch. Prefer adding exact equivalent to existing fastener vendor order.",
+      "unit_price": 0.26
+    },
+    {
+      "sku": "M3 DIN4336ODx0.5 washer",
+      "quantity": 1,
+      "buy_part": "AccuHRDW-M3-A4",
+      "url": "https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4",
+      "verification": "Catalog stock reduced-OD washer;A4 acceptable equivalent to A2. No generic7OD washer substitution at lower anchor."
+    }
+  ],
+  "not_verified": [
+    "Stock shaft proof strength/steel grade",
+    "Bearing static/dynamic load rating",
+    "Clamp frictional torque/axial grip rating",
+    "Long-term hot ASA creep strength",
+    "Vendor shipping for this revised subset"
+  ],
+  "not_an_order": true,
+  "supplier_geometry_notes": [
+    "The manufacturer clamp drawing has no usable tap-depth callout. Actual modeled M4 core depths are checked separately;full tap depth remains a hand-insertion check.",
+    "The supplier clamp\u2019s raw topology becomes invalid in STEP serialization after placement. Native shape.removeSplitter() changes no material volume and produces a valid STEP round trip;no stock dimensions or hole coordinates are redesigned."
+  ]
+}
