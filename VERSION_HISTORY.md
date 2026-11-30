@@ -2822,3 +2822,14 @@ anchor. Supplier STEP and qualified notes are saved under the same audit.
 The alternate clamp needs a different floor spacer height and an anchor
 bracket layout; no drop-in fit or strength approval is claimed. CAD, BOM and
 print files remain unchanged pending a designed and checked revision.
+
+## Bearing-mounted spring-anchor illustration — 2026-11-30
+
+Added assembled/exploded concept views in
+`research/bearing-spring-concept-2026-11-30`. Uses actual supplier 1401 clamp
+geometry reoriented with two upper attachment holes, the retained bearing,
+wheel and spring geometry, and an explicitly proposed gold adapter plate.
+Mounting-core/seat alignment is checked; this is not an approved stock plate,
+load-rated assembly or print release. Clearances and final fasteners/preload
+remain unresolved. Current native, exports, four-STL ZIP and hosted model
+remain unchanged; guarded file hashes match the released model.

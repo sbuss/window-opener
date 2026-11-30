@@ -1,0 +1,36 @@
+{
+  "concept_only": true,
+  "manufacturing_files_unchanged": {
+    "cad/transom_t16.FCStd": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
+    "cad/transom_t16.step": "e12cbcb0a505d57543ef23547e45dd47023c4f2f7405d6cca19185a75eacacb5",
+    "output/model_data.json": "3ac77c6480dfbd45d46326e84438c1918b93858e1f90d6157243073fca2e95e3",
+    "print/01_chassis.stl": "dec11455cc4f347ebd11ac461d78285b138a200606cb7c1990d188db619ce112",
+    "print/02_roof.stl": "1fb1e886d3c2b1eb334c57ea47af380c13e978cd6882d7f6209cedf7e8d5a575",
+    "print/07_collar_A.stl": "78ba4f0a1dfd122b46416d7d27c11339098e06355aef6527efacd624ac62fb94",
+    "print/07_collar_B.stl": "ee5bfc98219013ffb0bc0a5daa9d1fa61bad1bb237ea6f381acbd517e724e4d3"
+  },
+  "stock_clamp": "goBILDA 1401-0043-0032",
+  "source_clamp_geometry": "Unmodified supplier STEP, reoriented only",
+  "upper_hole_x_mm": [
+    -16,
+    16
+  ],
+  "upper_hole_z_mm": -29.7,
+  "upper_seat_y_mm": -66.55,
+  "floor_spacer_height_mm": 5.5,
+  "proposed_plate_dimensions_mm": [
+    44,
+    22.7,
+    3
+  ],
+  "spring_axis_xz_mm": [
+    0,
+    -16.31
+  ],
+  "unresolved": [
+    "Adapter plate has not been matched to an off-the-shelf SKU.",
+    "Plate/washer near-tire clearance requires revision and complete motion/tolerance checks.",
+    "Final floor fastener and spring tie lengths, preload, clamp retention and load rating not released."
+  ],
+  "released_model_changed": false
+}

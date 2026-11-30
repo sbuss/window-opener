@@ -1,0 +1,22 @@
+{
+  "concept_only": true,
+  "released_model_changed": false,
+  "views": [
+    {
+      "view": "assembled",
+      "file": "assembled.png",
+      "sha256": "05d86d72c4a0947fd7cddc36d1c0e88dbb2c143a126622e59d56030b23919957",
+      "width": 1200,
+      "height": 1240,
+      "triangles": 367928
+    },
+    {
+      "view": "exploded",
+      "file": "exploded.png",
+      "sha256": "c9f57f978062ec085408cfd1d4ff1b5d799c04b4a8ccb0ce153e514a23b936c9",
+      "width": 1200,
+      "height": 1240,
+      "triangles": 307354
+    }
+  ]
+}
