@@ -2801,3 +2801,16 @@ other users, groups or external visitors. Sites source commit:
 `appgdep_6b0d1f37f4108191b4810871949d898f` returned `succeeded`.
 Fresh full-surface and interaction checks pass. Native/manufacturing files
 remain unchanged; access and physical validation limitations are unchanged.
+
+## T16.1 — read-only front ASA structure audit — 2026-11-29
+
+User raised the printed front structure near the bearing. Exact-solid section
+audit in `research/front-asa-audit-2026-11-29` confirms a 10 mm bearing floor,
+8.9 mm hole-edge ligament and two 53.82 mm spring-anchor posts with 3 mm nut
+pocket ceilings. Nominal total spring tension is 111.82 N. Equal-share axial
+stress at the smallest sampled post section is 1.22 MPa; transverse root
+sensitivity is about 0.35–0.37 MPa/N per post. This is not a measured transverse
+load or a hot-life rating. Recommend braced posts/rounded roots and review of
+the nut ceilings before service. No geometry, print or hosted-page change was
+made; manufacturing hashes remain unchanged. A reinforced revision is not yet
+designed or released by this audit.
