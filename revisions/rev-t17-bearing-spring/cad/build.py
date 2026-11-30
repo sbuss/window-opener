@@ -95,13 +95,28 @@ hel=Part.makeHelix(L/5,L,rc);profile=Part.Wire([Part.makeCircle(.625,V(rc,0,0),V
 coil.rotate(V(),V(1,0,0),-90);coil.translate(V(0,BASE,SZ));change('Front_compression_spring',coil)
 P.update(drawbolt_xz_mm=[0,SZ],front_plate_clamp_center_z_mm=-36.31,front_spring_trim_z_mm=-12.81,front_spring_factory_hole_z_mm=SZ,spring_slot_z_range_mm=[SZ,SZ],spring_nominal_length_mm=L,spring_upper_y_mm=BASE+L,spring_reference_force_N=force,drawbolt_head_seat_y_mm=head,drawbolt_length_mm=50,spring_screw='M3x50 DIN912 A2')
 
-# Keep the small Hall wiring/capacitor off the new metal bracket and screws.
+# T17.1: remove the wheel-end rail. The pickup is potted directly on the
+# existing upper steel bracket;no new printed or metal support is required.
+old_sensor=items['DRV5033_body_envelope']['shape'];old_c=sum((q.CenterOfMass*q.Volume for q in old_sensor.Solids),V())/old_sensor.Volume
+PR=58.5;PAD=1.6;CY=SEAT+5+PAD+old_sensor.BoundBox.YLength/2;CX=math.sqrt(PR**2-CY**2)
+sensor=old_sensor.copy();sensor.translate(V(CX-old_c.x,CY-old_c.y,0))
+change('DRV5033_body_envelope',sensor,note='Hall pickup upright on small neutral-cure electronics-RTV bed directly on upper steel bracket;lead strain relief on metal. No plastic rail or arm.')
+sb=sensor.BoundBox;pad=box(sb.XMin,SEAT+5,sb.ZMin,sb.XLength,PAD,sb.ZLength)
+phase=math.degrees(math.asin(CX/PR))
+for n in list(items):
+ if n.startswith('N801_magnet'):
+  sh=items[n]['shape'];c=sh.CenterOfMass;angle=math.atan2(c.x,-c.y)-math.radians(P['magnet_phase_deg'])+math.radians(phase)
+  change(n,cyl(2,2,(PR*math.sin(angle),-PR*math.cos(angle),-14.01),(0,0,1)),note='Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged.')
 change('Head_100nF_envelope',box(30,-101,-53,5,7,3.2),note='Potted100nF capacitor on inner right chassis wall;clear of metal anchor and drive.')
 for i in(-1,0,1):
- pts=[V(i+6,-52.5,-19.1),V(i+6,-53.5,-18.7+i*.9),V(i+33,-53.5,-18.7+i*.9),V(i+33,-67-i*.9,-18.7+i*.9),V(i+33,-67-i*.9,-54.5-i*.9),V(i+33,-98,-54.5-i*.9),V(i+33,-98,-53.35)]
+ yy=sb.YMin-.53
+ pts=[V(CX+i,yy,-19.1),V(CX+i,yy,-21.2-(i+1)*.9),V(CX+i,yy+(i+2)*.9,-21.2-(i+1)*.9),V(i+33,yy+(i+2)*.9,-21.2-(i+1)*.9),V(i+33,-67-i*.9,-21.2-(i+1)*.9),V(i+33,-67-i*.9,-54.5-i*.9),V(i+33,-98,-54.5-i*.9),V(i+33,-98,-53.35)]
  wire=rod(pts[0],pts[1],.35)
  for a,b in zip(pts[1:-1],pts[2:]):wire=wire.fuse(rod(a,b,.35))
- change('Hall_lead_'+str(i),wire,note='0.7mm sleeved lead envelope routed around right side of stock metal clamp to inside-wall capacitor;strain relief required.')
+ pad=pad.cut(wire)
+ change('Hall_lead_'+str(i),wire,note='0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket.')
+add('Hall_RTV_bond',pad.removeSplitter(),'Electronics-grade neutral-cure RTV (MG1035 or equivalent)',note='Approximately1.6mm cured bed under Hall body;lead channels represent insulation/strain relief. Bonded directly to stock steel;not a printed support.',color=[.74,.85,.85])
+P.update(pickup_mount='Upper stock steel spring bracket;no wheel-end plastic rail',pickup_center_xy_mm=[CX,CY],pickup_radius_mm=PR,magnet_phase_deg=phase,pickup_bond_gap_mm=PAD,wheel_end_rail_removed=True)
 
 # Rebuild the plain chassis without front spring posts or their nut pockets.
 BACK=-180.5;FRONT=-16.;ROOF=-52.2;H=V(*P['rear_hinge_axis_mm'])
@@ -116,10 +131,10 @@ tray=tray.cut(box(-17,H.y-4,BACK-1,34,12,12))
 for x in(-9,9):tray=tray.cut(cyl(2.4,14,(x,H.y-9,BACK-1),(0,0,1)))
 rim=xzface(rounded(-45,BACK,90,FRONT-BACK,3),ROOF-.2).extrude(V(0,3.2,0))
 rim=rim.cut(box(-38,ROOF-.3,BACK+11,76,5,FRONT-BACK-10)).cut(box(-42.8,ROOF-.01,-170.8,85.6,5,143.6)).cut(box(-17,H.y-4,BACK-1,34,12,12))
-beam=box(-45,ROOF-4,-29.2,90,7,9.07).cut(box(-42.8,ROOF,-29.3,85.6,4,2.1)).fuse(box(2,ROOF,-22,8,3.6,1.87))
-tray=tray.fuse(rim).fuse(beam).cut(box(-50,F-11,-18.5,100,100,20)).removeSplitter()
-change('ASA_Main_tray',tray,note='ASA enclosure;front spring posts/nut pockets removed. Stock clamp and steel plate carry spring. Bearing/motor floor rows updated;M4 underside washer recesses.')
-P.update(revision='T17 — metal bearing-mounted spring anchor',status='Digital verification in progress',stock_bearing_post_centres_z_mm=[BZ],stock_bearing_centres_z_mm=[BC-5.5,BC+5.5],bearing_cartridge_center_z_mm=BC,wheel_overhang_mm=.25-(BC+5.5),wheel_center_z_mm=.25,motor_mount_z_mm=MZ,coupler_front_z_mm=CF,coupling_axle_insertion_mm=10.94,coupling_shaft_gap_mm=1.56,shaft_endpoints_z_mm=[-52.85,7.15],bearing_floor_pad_height_mm=5.5,spring_ledge_under_y_mm=SEAT,spring_crossbar_center_z_mm=BZ,spring_crossbar_stock_mm=[40,31.0,5],drive_mount_stacks={'bearing':'10mm ASA floor with recessed1mm lower washer;5mm spacer+0.5mm top shim;M4x20;4.5mm engagement','motor':'retained10mm spacer+M4x25;row shifted0.06mm rear'},anchor_factory_hole_centres_x_mm=[-16.,16.],anchor_spring_hole_offset_mm=16,anchor_sku='1137-0002-0001',anchor_spacer_height_mm=0,anchor_ply_thickness_mm=2.5,anchor_ply_count=2,anchor_screw_length_mm=10,anchor_thread_engagement_mm=4.5,front_axial_gap_mm=.11,rear_axial_gap_mm=.10,shaft_axial_endplay_mm=.21,asa_roof_posts=[],bridge_post_ceiling_mm=0,print_architecture='Four ASA prints;no printed front spring posts;stock bearing clamp and trimmed stock steel T-grid anchor',bearing_architecture='1401-0043-0032 clamp with upper/lower M4 pairs;5mm spacers and0.5mm lower shims;4.5mm screw engagement',spring_architecture='M3x50 spring tie pulls two stock2.5mm steel T-grid plates on metal bearing clamp',physical_validation=False)
+# The wheel-end transverse rail and sensor pad are deliberately absent.
+tray=tray.fuse(rim).cut(box(-50,F-11,-18.5,100,100,20)).removeSplitter()
+change('ASA_Main_tray',tray,note='ASA enclosure;wheel-end top rail and sensor pad removed;front spring posts/nut pockets removed. Stock clamp and steel plate carry spring. Bearing/motor floor rows updated;M4 underside washer recesses.')
+P.update(revision='T17.1 — open wheel end;pickup on steel',status='Digital verification in progress',stock_bearing_post_centres_z_mm=[BZ],stock_bearing_centres_z_mm=[BC-5.5,BC+5.5],bearing_cartridge_center_z_mm=BC,wheel_overhang_mm=.25-(BC+5.5),wheel_center_z_mm=.25,motor_mount_z_mm=MZ,coupler_front_z_mm=CF,coupling_axle_insertion_mm=10.94,coupling_shaft_gap_mm=1.56,shaft_endpoints_z_mm=[-52.85,7.15],bearing_floor_pad_height_mm=5.5,spring_ledge_under_y_mm=SEAT,spring_crossbar_center_z_mm=BZ,spring_crossbar_stock_mm=[40,31.0,5],drive_mount_stacks={'bearing':'10mm ASA floor with recessed1mm lower washer;5mm spacer+0.5mm top shim;M4x20;4.5mm engagement','motor':'retained10mm spacer+M4x25;row shifted0.06mm rear'},anchor_factory_hole_centres_x_mm=[-16.,16.],anchor_spring_hole_offset_mm=16,anchor_sku='1137-0002-0001',anchor_spacer_height_mm=0,anchor_ply_thickness_mm=2.5,anchor_ply_count=2,anchor_screw_length_mm=10,anchor_thread_engagement_mm=4.5,front_axial_gap_mm=.11,rear_axial_gap_mm=.10,shaft_axial_endplay_mm=.21,asa_roof_posts=[],bridge_post_ceiling_mm=0,print_architecture='Four ASA prints;no printed front spring posts;stock bearing clamp and trimmed stock steel T-grid anchor',bearing_architecture='1401-0043-0032 clamp with upper/lower M4 pairs;5mm spacers and0.5mm lower shims;4.5mm screw engagement',spring_architecture='M3x50 spring tie pulls two stock2.5mm steel T-grid plates on metal bearing clamp',physical_validation=False)
 
 printrows=[]
 for n,file,angle in [('ASA_Main_tray','01_chassis',90),('ASA_Roof_bridge','02_roof',-90)]:
@@ -152,7 +167,7 @@ cut=tray.cut(box(-46,F+3,-169.5,24,ROOF-F+3,154.5));me=MeshPart.meshFromShape(Sh
 parts.append(dict(name='ASA_Main_tray_cutaway',group='follower',sku='Display-only section',note='Current chassis section;not a print part',color=[.24,.55,.68],opacity=1,spring_moving=True,vertices=[[round(c,4)for c in v]for v in vs],faces=[list(f)for f in fs]))
 P['asa_prints']=printrows
 (R/'cad/parameters.json').write_text(json.dumps(P,indent=2)+'\n');(R/'output/model_data.json').write_text(json.dumps(dict(parameters=P,parts=parts),separators=(',',':')))
-report=dict(revision='T17',native_sha256=sha(native),source_hashes=before,custom_parts=sorted(set(changed)),print_parts=printrows,removed_names=removed,physical_validation=False,passed=False)
+report=dict(revision='T17.1',native_sha256=sha(native),source_hashes=before,custom_parts=sorted(set(changed)),print_parts=printrows,removed_names=removed,physical_validation=False,passed=False)
 (R/'output/build_report.json').write_text(json.dumps(report,indent=2)+'\n')
 assert all(sha(ROOT/p)==h for p,h in before.items())
 print('T17_EXPORTED',len(obs),'parts;T16.1 sources preserved',flush=True)

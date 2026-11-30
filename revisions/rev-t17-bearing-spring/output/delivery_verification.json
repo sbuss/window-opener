@@ -13,9 +13,10 @@
     "viewer_bound": true,
     "one_spring": true,
     "two_steel_plies": true,
+    "other_three_prints_unchanged": true,
     "no_old_posts": true
   },
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "physical_validation": false,
   "strength_signed_off": false,
   "prototype_fit_package_ready": true

@@ -55,7 +55,7 @@ for ang in releases:
   key=n+' / '+m;gap=posed[n].distToShape(posed[m])[0];minimums[key]=min(gap,minimums.get(key,1e9))
 # Pulley and magnets turn continuously:check their complete swept volumes
 # at every sampled release,not merely the eight illustrated magnet positions.
-mag_sweep=Part.makeCylinder(52.8,2.3,V(0,0,-14.21),V(0,0,1)).cut(Part.makeCylinder(48.6,2.3,V(0,0,-14.21),V(0,0,1)))
+mag_sweep=Part.makeCylinder(P['pickup_radius_mm']+2.1,2.3,V(0,0,-14.21),V(0,0,1)).cut(Part.makeCylinder(P['pickup_radius_mm']-2.1,2.3,V(0,0,-14.21),V(0,0,1)))
 sweep_hits=[]
 for ang in releases:
  for n in new:

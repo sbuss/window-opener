@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T17 \u2014 metal bearing-mounted spring anchor",
+  "revision": "T17.1 \u2014 open wheel end;pickup on steel",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -450,9 +450,9 @@
       "dimensions_mm": [
         90.0,
         162.00000000000003,
-        76.45000000000007
+        75.85000000000007
       ],
-      "volume_mm3": 340630.751332418
+      "volume_mm3": 336252.53533241793
     },
     {
       "name": "ASA_Roof_bridge",
@@ -563,20 +563,21 @@
     50.8,
     3.175
   ],
-  "pickup_mount": "Fixed housing front face",
+  "pickup_mount": "Upper stock steel spring bracket;no wheel-end plastic rail",
   "pickup_center_xy_mm": [
-    6,
-    -50.34371857540919
+    4.521545642808496,
+    -58.324999999999996
   ],
-  "magnet_phase_deg": 6.796493306181313,
-  "pickup_radius_mm": 50.7,
-  "pickup_bond_gap_mm": 0.2,
+  "magnet_phase_deg": 4.432890925113533,
+  "pickup_radius_mm": 58.5,
+  "pickup_bond_gap_mm": 1.6,
   "pickup_bare_magnet_case_gap_mm": 4.3,
   "pickup_magnet_diameter_mm": 4,
   "pickup_magnet_thickness_mm": 2,
   "pickup_magnet_sku": "Eclipse N801",
   "pickup_pulse_count": 8,
   "print_architecture": "Four ASA prints;no printed front spring posts;stock bearing clamp and trimmed stock steel T-grid anchor",
+  "wheel_end_rail_removed": true,
   "bearing_cartridge_center_z_mm": -29.81,
   "wheel_center_z_mm": 0.25,
   "shaft_endpoints_z_mm": [

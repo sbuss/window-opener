@@ -1,8 +1,8 @@
 {
   "method": "Down-facing tessellated faces steeper than45deg;bed contact and1.6mm straight escape probes. Curved escape routes and slicer extrusion are not modeled.",
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "STL_sha256": {
-    "01_chassis": "d1c903f3cf251a674905d820a16f4aa03bb9f22d413b234e0b4850e4df231f2e",
+    "01_chassis": "ff7ceb67025c255dc524ac13b7ac9ed45652327e961e4e54c012717d443a0b53",
     "02_roof": "f8304b90b4e9b8c869e03bca62e5faa8c9523e70fb810603139c6f9c3b6ee330",
     "07_collar_A": "78ba4f0a1dfd122b46416d7d27c11339098e06355aef6527efacd624ac62fb94",
     "07_collar_B": "ee5bfc98219013ffb0bc0a5daa9d1fa61bad1bb237ea6f381acbd517e724e4d3"
@@ -14,7 +14,7 @@
       "bed_area_mm2": 14297.448243254816,
       "overhang_faces": [
         {
-          "face": 14,
+          "face": 11,
           "area_mm2": 106.055,
           "sample": [
             64.27763315616075,
@@ -34,7 +34,7 @@
           ]
         },
         {
-          "face": 15,
+          "face": 12,
           "area_mm2": 106.055,
           "sample": [
             33.064077322854295,
@@ -54,7 +54,7 @@
           ]
         },
         {
-          "face": 26,
+          "face": 31,
           "area_mm2": 60.57,
           "sample": [
             25.11584138455761,
@@ -79,7 +79,7 @@
           ]
         },
         {
-          "face": 28,
+          "face": 33,
           "area_mm2": 144.914,
           "sample": [
             38.15361637976129,
@@ -99,7 +99,7 @@
           ]
         },
         {
-          "face": 29,
+          "face": 34,
           "area_mm2": 40.807,
           "sample": [
             34.7659629889074,
@@ -113,7 +113,7 @@
           ]
         },
         {
-          "face": 30,
+          "face": 35,
           "area_mm2": 40.807,
           "sample": [
             52.7659629889074,
@@ -125,32 +125,12 @@
             4.799999999999997,
             11.0
           ]
-        },
-        {
-          "face": 38,
-          "area_mm2": 689.32,
-          "sample": [
-            57.666666666666664,
-            7.676666666666666,
-            67.85
-          ],
-          "clear_escape_directions": [
-            [
-              0.0,
-              -1.0,
-              0.0
-            ]
-          ],
-          "span_bounds_mm": [
-            76.0,
-            9.07
-          ]
         }
       ],
-      "overhang_area_mm2": 1188.528,
+      "overhang_area_mm2": 499.208,
       "small_hole_bridges": [
         {
-          "face": 29,
+          "face": 34,
           "area_mm2": 40.807,
           "sample": [
             34.7659629889074,
@@ -164,7 +144,7 @@
           ]
         },
         {
-          "face": 30,
+          "face": 35,
           "area_mm2": 40.807,
           "sample": [
             52.7659629889074,

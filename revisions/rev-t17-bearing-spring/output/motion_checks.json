@@ -27,7 +27,7 @@
   ],
   "tire_compression_screen_assumption_mm": 1.5,
   "rubber_contact_physical_validation": false,
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "passed": true,
   "release_samples_deg": [
     -0.2,
@@ -70,17 +70,17 @@
     48
   ],
   "combined_linkage_release_poses": 90,
-  "internal_exact_pair_tests": 54,
+  "internal_exact_pair_tests": 58,
   "site_exact_pair_tests": 0,
   "internal_collisions": [],
   "site_collisions": [],
   "magnet_sweep_collisions": [],
   "minimum_sampled_distances_mm": {
-    "DRV5033_body_envelope / N801_magnet_2": 4.289573882276413,
     "ASA_Roof_bridge / Stock_front_plate": 13.33873463595895,
     "ASA_Roof_bridge / PM37_motor_envelope": 10.449999999999994,
     "Spring_bolt / Stock_bearing_cartridge": 5.330908908550514,
-    "Spring_bolt / full_magnet_sweep_with_allowance": 0.5844577781957567
+    "Spring_bolt / full_magnet_sweep_with_allowance": 0.5659455188888698,
+    "DRV5033_body_envelope / N801_magnet_2": 4.2702119994724494
   },
   "scope": "Changed ASA and stock strap/spring hardware;full magnet annulus includes0.1mm radial/0.2mm rearward allowance against retained stock/site shapes; Housing-edge Hall sensor,three lead envelopes and bare-magnet setup included; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured."
 }

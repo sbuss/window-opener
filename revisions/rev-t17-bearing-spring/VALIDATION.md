@@ -1,6 +1,6 @@
-# T17 review record
+# T17.1 review record
 
-Digital fit checks pass for native hash4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835. Evidence is in output/export_verification.json,motion_checks.json,print_constraints.json,load_screen.json and delivery_verification.json. The owner-private viewer deployment receipt is in output/mobile_private/deployment.json. No physical test was performed.
+The current native revision is identified by output/build_report.json. T17.1 removes the wheel-end top rail and moves the pickup directly to the existing steel bracket;the magnet circle is58.5mm. Load-bearing stock meshes and every parameter used by the load calculation match preserved T17 exactly,as checked by reuse_load_sections.py. The removed rail had no credited section stiffness in those floor/metal calculations. Evidence is in output/export_verification.json,motion_checks.json,print_constraints.json,load_screen.json and delivery_verification.json. The owner-private viewer deployment receipt is in output/mobile_private/deployment.json. No physical test was performed.
 
 The final independent review identified and closed calculation gaps:full stall traction rather than startup traction;vertical-axis yaw and floor-screw shear/bending;shorter heel/eccentric washer pressure;metal-eye deflection;actual upper/lower bore endpoints;actual cylindrical bracket holes. Regression tests in verify_load_inputs.py first failed on missing stall data,then passed after the expanded calculations. Geometry changes found through checks were corrected:upper spring/yoke interference,wiring clashes/crossings and the supplier-clamp STEP topology defect. Intentional tire compression and retained stock screw/thread contacts are reported separately.
 

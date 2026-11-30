@@ -97,10 +97,13 @@ for i,(x,z)in enumerate(expected):
 
 checks['spring_axis_matches_both_factory_holes']=abs(C+20-SZ)<1e-5 and abs(P['spring_crossbar_center_z_mm']+16-SZ)<1e-5
 checks['centered_spring_no_lateral_moment']=abs(P['drawbolt_xz_mm'][0])<1e-6
-checks['sensor_adhesive_gap_02']=abs(neutral['ASA_Main_tray'].distToShape(neutral['DRV5033_body_envelope'])[0]-.2)<.001
+checks['no_wheel_end_plastic_rail']=neutral['ASA_Main_tray'].common(Part.makeBox(75.8,7,9.07,V(-37.9,-56.2,-29.2))).Volume<.001
+checks['sensor_bonded_to_existing_steel']=neutral['Hall_RTV_bond'].distToShape(neutral['Stock_spring_crossbar_upper'])[0]<1e-5
+checks['sensor_bond_contact']=neutral['Hall_RTV_bond'].distToShape(neutral['DRV5033_body_envelope'])[0]<1e-5
+checks['sensor_clear_of_plastic']=neutral['ASA_Main_tray'].distToShape(neutral['DRV5033_body_envelope'])[0]>1
 checks['no_sensor_arm_or_pickup_hardware']=not any(n in by for n in ['Hall_carrier_ASA','Pickup_screw','ASA_pickup_screw'])
 c=neutral['DRV5033_body_envelope'].CenterOfMass
-checks['sensor_centered_on_magnet_circle']=abs(math.hypot(c.x,c.y)-50.7)<.001
+checks['sensor_centered_on_magnet_circle']=abs(math.hypot(c.x,c.y)-P['pickup_radius_mm'])<.001
 checks['no_capsules']=not any(n.startswith('Magnet_capsule')for n in by)
 tails=[]
 def tail(s,n,axis,min_tail=1.4):
@@ -158,10 +161,10 @@ for x in(-20.,20.):tail('Strap_bolt_'+str(x),'Strap_nut_'+str(x),(0,-1,0),1.0)
 tail('Spring_bolt','Spring_anchor_nut',(0,-1,0),1.0)
 for x in(-9,9):tail('ASA_hinge_screw_True_'+str(x),'ASA_hinge_nut_True_'+str(x),(0,0,1))
 # Full pulley and inherited magnet swept envelopes.
-env=[Part.makeCylinder(63,P['pulley_width'],V(0,0,-P['pulley_width']/2),V(0,0,1)),Part.makeCylinder(52.7,2,V(0,0,-14.01),V(0,0,1)).cut(Part.makeCylinder(48.7,2,V(0,0,-14.01),V(0,0,1)))]
+env=[Part.makeCylinder(63,P['pulley_width'],V(0,0,-P['pulley_width']/2),V(0,0,1)),Part.makeCylinder(P['pickup_radius_mm']+2,2,V(0,0,-14.01),V(0,0,1)).cut(Part.makeCylinder(P['pickup_radius_mm']-2,2,V(0,0,-14.01),V(0,0,1)))]
 sweep=[]
 for n in J['custom_parts']:
- if n in('DRV5033_body_envelope','Stealth_tire'):continue
+ if n in('DRV5033_body_envelope','Stealth_tire')or n.startswith('N801_'):continue
  for i,s in enumerate(env):
   if overlap(neutral[n],s)and neutral[n].common(s).Volume>.025:sweep.append([n,i])
 checks['pulley360_sweep_clear']=not sweep

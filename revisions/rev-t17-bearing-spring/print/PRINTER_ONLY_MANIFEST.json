@@ -1,22 +1,22 @@
 {
   "passed": true,
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "STL_count": 4,
   "file_count": 5,
   "printed_quantity": 4,
   "archive": "window_opener_ASA_for_printer.zip",
-  "bytes": 197569,
-  "sha256": "d9fd852e77da4317aa6638627a68bec8e203ca563b7072cc8b118e93abb03f59",
+  "bytes": 197726,
+  "sha256": "f7f3efd79b28bfa662d80f5cae1b3f30ade1b177f84908af2043743f8cf70bac",
   "entries": [
     {
       "name": "README.txt",
-      "bytes": 840,
-      "sha256": "02ab1fcd7c3b0edb87175087d700277f0ca6d62d44175fd52dc8b69acf2f1831"
+      "bytes": 915,
+      "sha256": "a8471d7b2cc15a944404e4b743dfa124eb67e0459c743586aa2bdb7a698e3288"
     },
     {
       "name": "01_chassis.stl",
-      "bytes": 312684,
-      "sha256": "d1c903f3cf251a674905d820a16f4aa03bb9f22d413b234e0b4850e4df231f2e"
+      "bytes": 311284,
+      "sha256": "ff7ceb67025c255dc524ac13b7ac9ed45652327e961e4e54c012717d443a0b53"
     },
     {
       "name": "02_roof.stl",

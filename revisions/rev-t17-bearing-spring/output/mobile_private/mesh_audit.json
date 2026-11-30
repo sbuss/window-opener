@@ -1,23 +1,23 @@
 {
   "passed": true,
   "display_only": true,
-  "source_mesh_sha256": "8181966103a64e540c79fa8b087f0fece5cd0a470eae0600066012ce516b6677",
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "source_mesh_sha256": "81e38bf65600d83d5149f250c8f51d2e45e82ae0460308fbb5b6f37709202db0",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "protected_files_unchanged": {
-    "cad/transom_t17.FCStd": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
-    "cad/transom_t17.step": "2e4788dde541c8131407de08de2838c65a112707d112ee5699fbe41e276b1b1d",
-    "output/model_data.json": "8181966103a64e540c79fa8b087f0fece5cd0a470eae0600066012ce516b6677",
-    "print/01_chassis.stl": "d1c903f3cf251a674905d820a16f4aa03bb9f22d413b234e0b4850e4df231f2e",
+    "cad/transom_t17.FCStd": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+    "cad/transom_t17.step": "6fd75bf061902b6f3b8c6cfdcf4f3d7df574dc6fb37a4d36db74e1bc4240748a",
+    "output/model_data.json": "81e38bf65600d83d5149f250c8f51d2e45e82ae0460308fbb5b6f37709202db0",
+    "print/01_chassis.stl": "ff7ceb67025c255dc524ac13b7ac9ed45652327e961e4e54c012717d443a0b53",
     "print/02_roof.stl": "f8304b90b4e9b8c869e03bca62e5faa8c9523e70fb810603139c6f9c3b6ee330",
     "print/07_collar_A.stl": "78ba4f0a1dfd122b46416d7d27c11339098e06355aef6527efacd624ac62fb94",
     "print/07_collar_B.stl": "ee5bfc98219013ffb0bc0a5daa9d1fa61bad1bb237ea6f381acbd517e724e4d3"
   },
-  "original_triangle_count": 630802,
-  "display_triangle_count": 630790,
+  "original_triangle_count": 632516,
+  "display_triangle_count": 632504,
   "geometry_simplified": false,
   "coordinate_type": "float32",
   "LOD": [],
-  "compressed_bytes": 4329709,
-  "raw_bytes": 7575540,
+  "compressed_bytes": 4335211,
+  "raw_bytes": 7596156,
   "omitted": "Axes, glazing, rejected reference geometry and unused lid section only; all displayed CAD faces are retained."
 }

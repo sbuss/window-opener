@@ -71,6 +71,12 @@
       "buy_part": "AccuHRDW-M3-A4",
       "url": "https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4",
       "verification": "Catalog stock reduced-OD washer;A4 acceptable equivalent to A2. No generic7OD washer substitution at lower anchor."
+    },
+    {
+      "sku": "Electronics-grade neutral-cure RTV (MG1035 or equivalent)",
+      "quantity": "Small cured bed plus lead strain relief;share electronics adhesive",
+      "url": "https://mgchemicals.com/products/adhesives/silicone-adhesive/rtv-glue/",
+      "verification": "Manufacturer specifies neutral/non-corrosive electronics adhesive retaining elasticity to204C. Geometry uses1.6mm cured bed;adhesion,actual magnetic switching and creep are physical commissioning checks."
     }
   ],
   "not_verified": [

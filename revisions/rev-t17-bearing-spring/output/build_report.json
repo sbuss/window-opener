@@ -1,6 +1,6 @@
 {
-  "revision": "T17",
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "revision": "T17.1",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "source_hashes": {
     "revisions/rev-t16-strap-clamp/cad/transom_t16.FCStd": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
     "revisions/rev-t16-strap-clamp/cad/transom_t16.step": "e12cbcb0a505d57543ef23547e45dd47023c4f2f7405d6cca19185a75eacacb5",
@@ -30,17 +30,27 @@
     "Anchor_screw_16",
     "Bearing_floor_shim_-16",
     "Bearing_floor_shim_16",
+    "DRV5033_body_envelope",
     "Flexible_6_to_6_coupler",
     "Front_compression_spring",
     "Front_inner_race_spacer",
     "Front_race_shim",
     "HD_Nub_0",
     "HD_Nub_1",
+    "Hall_RTV_bond",
     "Hall_lead_-1",
     "Hall_lead_0",
     "Hall_lead_1",
     "Head_100nF_envelope",
     "Motor_clamp_37",
+    "N801_magnet",
+    "N801_magnet_1",
+    "N801_magnet_2",
+    "N801_magnet_3",
+    "N801_magnet_4",
+    "N801_magnet_5",
+    "N801_magnet_6",
+    "N801_magnet_7",
     "PM37_motor_envelope",
     "PM37_output_shaft",
     "Rear_inner_race_spacer",
@@ -71,9 +81,9 @@
       "dimensions_mm": [
         90.0,
         162.00000000000003,
-        76.45000000000007
+        75.85000000000007
       ],
-      "volume_mm3": 340630.751332418
+      "volume_mm3": 336252.53533241793
     },
     {
       "name": "ASA_Roof_bridge",
@@ -128,7 +138,7 @@
   ],
   "physical_validation": false,
   "passed": true,
+  "passed_scope": "Native/STEP/STL and digital fit only",
   "digital_geometry_verified": true,
-  "strength_signed_off": false,
-  "passed_scope": "Native/STEP/STL and digital fit only"
+  "strength_signed_off": false
 }

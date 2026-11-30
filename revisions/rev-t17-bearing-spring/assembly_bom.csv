@@ -29,7 +29,7 @@ Rear_inner_race_spacer,1521-0008-0040,follower,Stock4mm spacer;nominal0.10mm cle
 Stock_rear_hinge_fixed_leaf,GN237-AL-30-30-A-EL,adapter,Catalog-envelope reconstruction;stock casting fillets simplified.
 Stock_rear_hinge_moving_leaf,included hinge,follower,
 Stock_rear_hinge_pin,included hinge pin,adapter,
-DRV5033_body_envelope,DRV5033_body_envelope,follower,Hall pickup bonded to fixed front face;0.2mm adhesive gap;3.3mm nominal case-to-bare-magnet axial gap.
+DRV5033_body_envelope,DRV5033_body_envelope,follower,Hall pickup upright on small neutral-cure electronics-RTV bed directly on upper steel bracket;lead strain relief on metal. No plastic rail or arm.
 Head_100nF_envelope,Head_100nF_envelope,follower,Potted100nF capacitor on inner right chassis wall;clear of metal anchor and drive.
 LIMIT_clamp_121_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
 LIMIT_clamp_121_washer_0,WF3SS,limits,M3 washer.
@@ -84,7 +84,7 @@ ASA_hinge_nut_True_-9,M4 locknut DIN985 A2,adapter,M4 locknut.
 ASA_hinge_screw_True_9,M4x16 DIN7991 A2,adapter,Shortened fixed-leaf screw for3.175mm steel angle;16mm overall.
 ASA_hinge_washer_True_9,M4 washer 12OD x1,adapter,12OD load spreader.
 ASA_hinge_nut_True_9,M4 locknut DIN985 A2,adapter,M4 locknut.
-ASA_Main_tray,Printed ASA,follower,ASA enclosure;front spring posts/nut pockets removed. Stock clamp and steel plate carry spring. Bearing/motor floor rows updated;M4 underside washer recesses.
+ASA_Main_tray,Printed ASA,follower,ASA enclosure;wheel-end top rail and sensor pad removed;front spring posts/nut pockets removed. Stock clamp and steel plate carry spring. Bearing/motor floor rows updated;M4 underside washer recesses.
 ASA_Roof_bridge,Printed ASA,follower,Unchanged drop-in3mm ASA lid;no spring opening or fasteners. Lift5mm then remove sideways.
 ASA_U_washer_-17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
 ASA_U_washer_17.4625,DIN9021 M6 18OD x1.6,adapter,Wide stock M6 washer under the ASA saddle.
@@ -103,17 +103,17 @@ Spring_head_washer,M3 DIN125 washer7ODx0.5,adapter,Small upper spring seat attac
 Spring_bolt,M3x50 DIN912 A2,adapter,Stock50mm bolt;preload adjusted by lower locknut;not a rigid spring stop.
 Spring_anchor_washer,M3 DIN433 washer6ODx0.5,adapter,Stock6mm OD washer beneath two-ply steel anchor;clears tire.
 Spring_anchor_nut,M3 locknut DIN985 A2,adapter,ExistingM3 locknut below metal anchor;adjust to measured loaded spring length.
-N801_magnet,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_1,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_2,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_3,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_4,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_5,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_6,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-N801_magnet_7,Eclipse N801 4x2mm,adapter,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
-Hall_lead_-1,Sleeved Hall lead,follower,0.7mm sleeved lead envelope routed around right side of stock metal clamp to inside-wall capacitor;strain relief required.
-Hall_lead_0,Sleeved Hall lead,follower,0.7mm sleeved lead envelope routed around right side of stock metal clamp to inside-wall capacitor;strain relief required.
-Hall_lead_1,Sleeved Hall lead,follower,0.7mm sleeved lead envelope routed around right side of stock metal clamp to inside-wall capacitor;strain relief required.
+N801_magnet,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_1,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_2,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_3,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_4,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_5,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_6,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+N801_magnet_7,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+Hall_lead_-1,Sleeved Hall lead,follower,"0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket."
+Hall_lead_0,Sleeved Hall lead,follower,"0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket."
+Hall_lead_1,Sleeved Hall lead,follower,"0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket."
 Stock_rear_angle,OnlineMetals9911 cut50.8mm and drill,adapter,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
 Stock_rear_spacer_-17.4625,goBILDA1522-0010-0080,adapter,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.
 Stock_rear_spacer_17.4625,goBILDA1522-0010-0080,adapter,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.
@@ -126,3 +126,4 @@ Bearing_floor_shim_16,M4 DIN433 washer8ODx0.5,follower,Stock thin washer complet
 Anchor_head_washer_16,M4 DIN433 washer8ODx0.5,follower,Reuse remaining two old bridge washers;1mm reserve to modeled thread-core end.
 Anchor_screw_16,M4x10 ISO7380-1 A2,follower,5mm steel plus0.5mm head washer;4.5mm nominal thread engagement;1mm reserve to modeled thread-core end.
 Front_race_shim,2807-0609-0250,follower,Stock0.25mm shim matches0.25mm wheel/Nub shift;front nominal gap stays0.11mm.
+Hall_RTV_bond,Electronics-grade neutral-cure RTV (MG1035 or equivalent),follower,Approximately1.6mm cured bed under Hall body;lead channels represent insulation/strain relief. Bonded directly to stock steel;not a printed support.

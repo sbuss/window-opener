@@ -8,7 +8,8 @@ Specification,Installed quantity in changed assemblies,Buy/source link,Notes
 2807-0609-0250,1,https://www.gobilda.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-25mm-thickness-12-pack/,Stock0.25mm shim matches0.25mm wheel/Nub shift;front nominal gap stays0.11mm.
 AMPG ZSUM4.5X7-3-188,1,https://accu-components.com/pl/cylindryczne-dystansowe/765412-ZSUM4-5X7-3-188,"Stock4.5ODx3.2IDx7mm stainless guide,free sliding on M3 bolt inside short spring;keeps coil centered. No cutting or axial preload."
 DIN9021 M6 18OD x1.6,2,https://www.mcmaster.com/screws/,Wide stock M6 washer under the ASA saddle.
-Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,"Eight thinner stock4x2mm axial magnets at50.7mm radius,0.2mm bond allowance. Replaces3mm N802 to clear the centered M3 spring bolt."
+Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
+Electronics-grade neutral-cure RTV (MG1035 or equivalent),1,https://mgchemicals.com/products/adhesives/silicone-adhesive/rtv-glue/,Approximately1.6mm cured bed under Hall body;lead channels represent insulation/strain relief. Bonded directly to stock steel;not a printed support.
 Lee LCM125DA01M,1,https://www.leespring.com/compression-specific-new/425281,"Stock12mm free,7.55OD,1.25wire,28.852N/mm. Nominal preload preserves prior hinge moment. Coil detail illustrative;clearance uses full envelope."
 M3 DIN125 washer7ODx0.5,2,https://www.mcmaster.com/washers/,Small7mm OD clears the yoke/pulley gap.; Small upper spring seat attached to moving bolt.
 M3 DIN433 washer6ODx0.5,1,https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4,Stock6mm OD washer beneath two-ply steel anchor;clears tire.

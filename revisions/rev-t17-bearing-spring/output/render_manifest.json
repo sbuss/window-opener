@@ -6,7 +6,7 @@
       "mode": "lid_service",
       "width": 1200,
       "height": 850,
-      "triangles": 590646,
+      "triangles": 592392,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -116,14 +116,15 @@
         "Bearing_floor_shim_16",
         "Anchor_head_washer_16",
         "Anchor_screw_16",
-        "Front_race_shim"
+        "Front_race_shim",
+        "Hall_RTV_bond"
       ]
     },
     {
       "mode": "assembled",
       "width": 1200,
       "height": 850,
-      "triangles": 590646,
+      "triangles": 592392,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -233,14 +234,15 @@
         "Bearing_floor_shim_16",
         "Anchor_head_washer_16",
         "Anchor_screw_16",
-        "Front_race_shim"
+        "Front_race_shim",
+        "Hall_RTV_bond"
       ]
     },
     {
       "mode": "cutaway",
       "width": 1200,
       "height": 850,
-      "triangles": 590310,
+      "triangles": 592052,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -349,6 +351,7 @@
         "Anchor_head_washer_16",
         "Anchor_screw_16",
         "Front_race_shim",
+        "Hall_RTV_bond",
         "ASA_Main_tray_cutaway"
       ]
     },
@@ -356,7 +359,7 @@
       "mode": "cutaway",
       "width": 390,
       "height": 420,
-      "triangles": 590310,
+      "triangles": 592052,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -465,6 +468,7 @@
         "Anchor_head_washer_16",
         "Anchor_screw_16",
         "Front_race_shim",
+        "Hall_RTV_bond",
         "ASA_Main_tray_cutaway"
       ]
     },
@@ -510,10 +514,10 @@
       "mode": "sensor",
       "width": 1100,
       "height": 800,
-      "triangles": 7696,
+      "triangles": 82270,
       "parts": [
+        "Stock_bearing_floor_clamp",
         "DRV5033_body_envelope",
-        "ASA_Main_tray",
         "N801_magnet",
         "N801_magnet_1",
         "N801_magnet_2",
@@ -521,7 +525,10 @@
         "N801_magnet_4",
         "N801_magnet_5",
         "N801_magnet_6",
-        "N801_magnet_7"
+        "N801_magnet_7",
+        "Stock_spring_crossbar",
+        "Stock_spring_crossbar_upper",
+        "Hall_RTV_bond"
       ]
     }
   ]

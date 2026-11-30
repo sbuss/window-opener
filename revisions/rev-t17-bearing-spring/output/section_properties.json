@@ -1,5 +1,5 @@
 {
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "method": "Net planar CAD area/inertia including holes;finite grid;not FEA.",
   "sections": {
     "Spring_crossbar": [
@@ -9291,5 +9291,7 @@
         "section_modulus_mm3": 44.99141276988659
       }
     ]
-  }
+  },
+  "inherited_from_native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "inheritance_basis": "Exact retained mesh identity and all load-calculation parameters match preserved T17;removed upper rail was not credited by these net-section/floor calculations."
 }

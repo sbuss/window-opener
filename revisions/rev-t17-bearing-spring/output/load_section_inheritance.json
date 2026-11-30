@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+  "baseline_commit": "07f7eea",
+  "unchanged_mechanical_parts": [
+    "Stock_spring_crossbar",
+    "Stock_spring_crossbar_upper",
+    "Stock_bearing_floor_clamp",
+    "Stock_bearing_cartridge",
+    "Stock_6mm_D_shaft",
+    "Stock_front_plate",
+    "Stock_front_straight",
+    "Motor_clamp_37",
+    "Stock_rear_angle",
+    "Stock_rear_hinge_moving_leaf"
+  ],
+  "unchanged_load_parameters": [
+    "bearing_cartridge_center_z_mm",
+    "compression_spring_load_at_solid_N",
+    "compression_spring_rate_N_per_mm",
+    "compression_spring_solid_height_mm",
+    "drawbolt_xz_mm",
+    "floor_inside_y_mm",
+    "front_plate_clamp_center_z_mm",
+    "rear_hinge_axis_mm",
+    "spring_base_y_mm",
+    "spring_crossbar_center_z_mm",
+    "spring_nominal_length_mm",
+    "spring_reference_force_N",
+    "spring_reference_moment_Nmm",
+    "wheel_center_z_mm",
+    "wheel_overhang_mm"
+  ],
+  "rail_stiffness_credited": false
+}

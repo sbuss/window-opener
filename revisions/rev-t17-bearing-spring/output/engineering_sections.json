@@ -1,5 +1,5 @@
 {
-  "native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
   "shaft": {
     "area_mm2": 27.14894497913797,
     "Ixx_mm4": 59.01474795109243,
@@ -1011,5 +1011,7 @@
       "Zz_mm3": 1037.8307410734617
     }
   ],
-  "anchor_clamp_contact_area_mm2": 63.461904655671006
+  "anchor_clamp_contact_area_mm2": 63.461904655671006,
+  "inherited_from_native_sha256": "4a9a482a7519f6f56217fd72cf275ec9dc810c3f71085533b39eaffb63c03835",
+  "inheritance_basis": "Exact retained mesh identity and all load-calculation parameters match preserved T17;removed upper rail was not credited by these net-section/floor calculations."
 }
