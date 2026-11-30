@@ -1,3 +1,5 @@
+> Current T17.2 mechanical prototype uses a screw-mounted Waveshare9522 continuous49E/LM393 board instead of the bareDRV5033 below.5V/GND/DOUT and8 falling-edge pulses per pulley turn remain intended. No I2C or controller PCB change. Set magnet polarity/comparator threshold and verify current,full-speed pulses and hot operation;assembled-module temperature grade and hole-to-sensor layout are unpublished. See [T17.2 sensor mount](../../revisions/rev-t17-bearing-spring/SENSOR_BOARD.md). The older bare-sensor/capsule instructions below describe the preserved earlier design.
+
 # M5.2 actual-pulley pickup
 
 A **TI DRV5033AJQLPG Hall sensor** watches eight **Eclipse N8024mm×3mm axial disc magnets** on the existing pulley. The pickup is included in the firmware and buying list. It produces eight active-low pulses per pulley revolution,about392 per49-turn stroke. It measures the pulley itself; a motor encoder would miss friction-wheel slip. No additional shaft,coupling,bearing,metal machining or field PCB.

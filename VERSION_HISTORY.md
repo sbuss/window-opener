@@ -1,3 +1,9 @@
+## T17.2 screw-mounted Hall board — 2026-11-30
+
+Replaces the glued bare pickup with purchased Waveshare9522(49E+LM393). OneM2x14 screw enters upward through an unused4mm factory hole in both steel plies;one large lower washer,2mm nylon spacer and upperM2 locknut secure the board. No new bracket holes or printed supports. Form the TO92 leads once to point its sensing face at the magnets. Eight magnets and the3wire digital interface remain;magnet radius follows the revised sensor location. All four ASA STLs match53bb204 byte-for-byte.
+
+Validation:97 native/STEP/STL/fit/lid checks and14 independent sensor-mount checks pass;90 combined linkage/release poses and full magnet sweep pass. Full mobile mesh and825 logic-harness poses pass. Validation evidence is in the T17 output reports and SENSOR_BOARD.md. Supplier board dimensions conflict and a hole-to-sensor drawing is unavailable;CAD uses a conservative29.2x15.5mm adjustable board envelope. The actual module temperature grade,current draw,magnetic switching on steel and full-speed/hot pulse performance require commissioning. This is an implemented prototype layout,not a production-qualified sensor substitution. Existing drivetrain strength limitations remain. Native CAD/STEP,BOM,printer ZIP and preview are maintained together;prior design preserved in53bb204.
+
 ## T17.1 open wheel end — 2026-11-30
 
 Removed the full transverse top rail and its plastic pickup pad at the user's request. Hall pickup now sits on the existing upper stock steel bracket in a small1.6mm neutral-cure electronics-RTV bed;no extra printed support,metal bracket or fastener. The same eight bare4x2mm magnets move outward from50.7mm to58.5mm radius,keeping the4.3mm nominal axial sensing gap and eight pulses/revolution. Leads fan out behind the sensor body and route around the steel edge. Actual adhesive retention and magnetic operation on the steel bracket require physical commissioning.

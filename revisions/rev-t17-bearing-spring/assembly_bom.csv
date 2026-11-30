@@ -29,8 +29,6 @@ Rear_inner_race_spacer,1521-0008-0040,follower,Stock4mm spacer;nominal0.10mm cle
 Stock_rear_hinge_fixed_leaf,GN237-AL-30-30-A-EL,adapter,Catalog-envelope reconstruction;stock casting fillets simplified.
 Stock_rear_hinge_moving_leaf,included hinge,follower,
 Stock_rear_hinge_pin,included hinge pin,adapter,
-DRV5033_body_envelope,DRV5033_body_envelope,follower,Hall pickup upright on small neutral-cure electronics-RTV bed directly on upper steel bracket;lead strain relief on metal. No plastic rail or arm.
-Head_100nF_envelope,Head_100nF_envelope,follower,Potted100nF capacitor on inner right chassis wall;clear of metal anchor and drive.
 LIMIT_clamp_121_screw,BSH3X16SS,limits,Stock M3x16; two washers and locknut.
 LIMIT_clamp_121_washer_0,WF3SS,limits,M3 washer.
 LIMIT_clamp_121_washer_1,WF3SS,limits,M3 washer.
@@ -103,17 +101,14 @@ Spring_head_washer,M3 DIN125 washer7ODx0.5,adapter,Small upper spring seat attac
 Spring_bolt,M3x50 DIN912 A2,adapter,Stock50mm bolt;preload adjusted by lower locknut;not a rigid spring stop.
 Spring_anchor_washer,M3 DIN433 washer6ODx0.5,adapter,Stock6mm OD washer beneath two-ply steel anchor;clears tire.
 Spring_anchor_nut,M3 locknut DIN985 A2,adapter,ExistingM3 locknut below metal anchor;adjust to measured loaded spring length.
-N801_magnet,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_1,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_2,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_3,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_4,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_5,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_6,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-N801_magnet_7,Eclipse N801 4x2mm,adapter,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-Hall_lead_-1,Sleeved Hall lead,follower,"0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket."
-Hall_lead_0,Sleeved Hall lead,follower,"0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket."
-Hall_lead_1,Sleeved Hall lead,follower,"0.7mm insulated leads exit the RTV bed behind the sensor,fan out above the steel,then route around its right end. Strain-relieve to the metal bracket."
+N801_magnet,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_1,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_2,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_3,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_4,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_5,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_6,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+N801_magnet_7,Eclipse N801 4x2mm,adapter,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
 Stock_rear_angle,OnlineMetals9911 cut50.8mm and drill,adapter,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
 Stock_rear_spacer_-17.4625,goBILDA1522-0010-0080,adapter,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.
 Stock_rear_spacer_17.4625,goBILDA1522-0010-0080,adapter,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.
@@ -126,4 +121,16 @@ Bearing_floor_shim_16,M4 DIN433 washer8ODx0.5,follower,Stock thin washer complet
 Anchor_head_washer_16,M4 DIN433 washer8ODx0.5,follower,Reuse remaining two old bridge washers;1mm reserve to modeled thread-core end.
 Anchor_screw_16,M4x10 ISO7380-1 A2,follower,5mm steel plus0.5mm head washer;4.5mm nominal thread engagement;1mm reserve to modeled thread-core end.
 Front_race_shim,2807-0609-0250,follower,Stock0.25mm shim matches0.25mm wheel/Nub shift;front nominal gap stays0.11mm.
-Hall_RTV_bond,Electronics-grade neutral-cure RTV (MG1035 or equivalent),follower,Approximately1.6mm cured bed under Hall body;lead channels represent insulation/strain relief. Bonded directly to stock steel;not a printed support.
+Hall_PCB,Waveshare9522,follower,"Purchased49E+LM393 continuous Hall board. Conservative29.2x15.5mm PCB envelope;published sizes conflict. Used2mm hole is located over existing4mm steel hole atX-8,Z-24.31;second hole unused. Confirm received board layout;not a drilling template."
+Hall_components_keepout,Included with Waveshare9522,follower,"Illustrative LM393,trimmer,passives and rear-facing connector envelopes;full4.5mm component height allowance separately checked. Header reoriented rearward or cable soldered to power,ground,DOUT;AOUT unused."
+Hall_sensor_body,Included with Waveshare9522,follower,"Stock49E TO92 element:form leads once,holding them with pliers away from package,to stand sensing face toward pulley. Position/height adjustable before final clamp;not glued."
+Hall_board_lead_-1,Included with Waveshare9522,follower,One-time formed TO92 lead envelope;no pull load on leads.
+Hall_board_lead_0,Included with Waveshare9522,follower,One-time formed TO92 lead envelope;no pull load on leads.
+Hall_board_lead_1,Included with Waveshare9522,follower,One-time formed TO92 lead envelope;no pull load on leads.
+Hall_mount_spacer,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Insulates PCB underside from steel. Center screw within4mm factory hole;placement remains adjustable.
+Hall_mount_washer_bottom,M2 DIN9021 washer6ODx0.8,follower,Large washer bridges steel4mm factory hole or spreads PCB clamp pressure.
+Hall_mount_screw,M2x14 DIN912 A2,follower,"Screw enters from underside;head below lower washer,locknut above PCB. This keeps the projecting threaded end away from the bearing. Snug only;friction mount for5g sensor,not a structural joint."
+Hall_mount_nut,M2 nyloc nut,follower,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.
+Hall_cable_-1,Retained3-wire Hall cable,follower,"5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
+Hall_cable_0,Retained3-wire Hall cable,follower,"5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
+Hall_cable_1,Retained3-wire Hall cable,follower,"5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."

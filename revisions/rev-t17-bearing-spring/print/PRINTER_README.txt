@@ -1,4 +1,4 @@
-WINDOW OPENER T17.1 - ASA PRINT JOB
+WINDOW OPENER T17.2 - ASA PRINT JOB
 
 Print one of each of the FOUR STLs.
 If you already printed T17,replace only01_chassis;the other three match. Units:mm;100% scale.

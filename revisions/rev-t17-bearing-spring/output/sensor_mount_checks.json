@@ -1,0 +1,64 @@
+{
+  "passed": true,
+  "native_sha256": "b5da5894d6e259d91a2e3d2194e5671f568d5ae271d44848b60037007c06b01a",
+  "checks": {
+    "Hall_PCB_coaxial_hole": true,
+    "Hall_mount_spacer_coaxial_hole": true,
+    "Hall_mount_washer_bottom_coaxial_hole": true,
+    "Stock_spring_crossbar_coaxial_hole": true,
+    "Stock_spring_crossbar_upper_coaxial_hole": true,
+    "clear_Hall_PCB_Stock_spring_crossbar_upper": true,
+    "clear_Hall_mount_screw_Stock_bearing_cartridge": true,
+    "clear_Hall_sensor_body_N801_magnet_2": true,
+    "clear_Hall_components_keepout_ASA_Roof_bridge": true,
+    "clear_Hall_PCB_Anchor_screw_-16": true,
+    "clear_Hall_PCB_Anchor_screw_16": true,
+    "four_prints_only": true,
+    "supplier_uncertainties_not_hidden": true,
+    "no_glue_support": true
+  },
+  "holes": {
+    "Hall_PCB": {
+      "radius_mm": 1,
+      "x_mm": -8.0,
+      "z_mm": -24.31,
+      "wall_length_mm": 1.6000000000000014
+    },
+    "Hall_mount_spacer": {
+      "radius_mm": 1.65,
+      "x_mm": -8.0,
+      "z_mm": -24.31,
+      "wall_length_mm": 2.0
+    },
+    "Hall_mount_washer_bottom": {
+      "radius_mm": 1.1,
+      "x_mm": -8.0,
+      "z_mm": -24.31,
+      "wall_length_mm": 0.7999999999999972
+    },
+    "Stock_spring_crossbar": {
+      "radius_mm": 2,
+      "x_mm": -8.0,
+      "z_mm": -24.31,
+      "wall_length_mm": 2.5
+    },
+    "Stock_spring_crossbar_upper": {
+      "radius_mm": 2,
+      "x_mm": -8.0,
+      "z_mm": -24.31,
+      "wall_length_mm": 2.5
+    }
+  },
+  "clearances_mm": {
+    "Hall_PCB / Stock_spring_crossbar_upper": 1.9999999999999787,
+    "Hall_mount_screw / Stock_bearing_cartridge": 3.6947650226548188,
+    "Hall_sensor_body / N801_magnet_2": 4.299999999999997,
+    "Hall_components_keepout / ASA_Roof_bridge": 1.249999999999993,
+    "Hall_PCB / Anchor_screw_-16": 2.1999999999999993,
+    "Hall_PCB / Anchor_screw_16": 6.699999999999999
+  },
+  "board_positions_supplier_certified": false,
+  "module_hot_performance_verified": false,
+  "physical_pulse_tested": false,
+  "scope": "Native nominal mount/sensor envelope and actual stock steel factory-hole axes;PCB outline/hole-to-element positions are conservative layout estimates,not manufacturer CAD."
+}

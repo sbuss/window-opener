@@ -1,9 +1,9 @@
 {
   "passed": true,
-  "revision": "T17.1 mobile display",
-  "html_bytes": 5855023,
-  "html_sha256": "7ecdbdb415bda4ddfbbfbae66aa5a3c5c8b25212092a2e1d4cbb133ef4d1ab7b",
-  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+  "revision": "T17.2 mobile display",
+  "html_bytes": 5852186,
+  "html_sha256": "08de87a53ac7eb319ced49d4472e6c62ba79968872803d6af3682f2b9e400300",
+  "native_sha256": "b5da5894d6e259d91a2e3d2194e5671f568d5ae271d44848b60037007c06b01a",
   "self_contained": true,
   "HTML_fragment": true,
   "network_requests_required": false,

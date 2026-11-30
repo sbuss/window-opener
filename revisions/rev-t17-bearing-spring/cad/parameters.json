@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T17.1 \u2014 open wheel end;pickup on steel",
+  "revision": "T17.2 \u2014 screw-mounted Hall board",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -563,14 +563,14 @@
     50.8,
     3.175
   ],
-  "pickup_mount": "Upper stock steel spring bracket;no wheel-end plastic rail",
+  "pickup_mount": "Waveshare9522 board,singleM2 screw on existing steel hole;2mm nylon spacer",
   "pickup_center_xy_mm": [
-    4.521545642808496,
-    -58.324999999999996
+    -2.25,
+    -55.324999999999996
   ],
-  "magnet_phase_deg": 4.432890925113533,
-  "pickup_radius_mm": 58.5,
-  "pickup_bond_gap_mm": 1.6,
+  "magnet_phase_deg": -2.3288658132232842,
+  "pickup_radius_mm": 55.370733469947815,
+  "pickup_bond_gap_mm": 0,
   "pickup_bare_magnet_case_gap_mm": 4.3,
   "pickup_magnet_diameter_mm": 4,
   "pickup_magnet_thickness_mm": 2,
@@ -578,6 +578,20 @@
   "pickup_pulse_count": 8,
   "print_architecture": "Four ASA prints;no printed front spring posts;stock bearing clamp and trimmed stock steel T-grid anchor",
   "wheel_end_rail_removed": true,
+  "pickup_board": "Waveshare9522",
+  "pickup_board_hole_drawing_verified": false,
+  "pickup_board_envelope_mm": [
+    29.2,
+    15.5,
+    1.6
+  ],
+  "pickup_sensor_facing_axis": "+Z",
+  "pickup_mount_hole_xz_mm": [
+    -8.0,
+    -24.31
+  ],
+  "pickup_board_sensing_gap_mm": 4.3,
+  "pickup_physical_pulse_test_required": true,
   "bearing_cartridge_center_z_mm": -29.81,
   "wheel_center_z_mm": 0.25,
   "shaft_endpoints_z_mm": [

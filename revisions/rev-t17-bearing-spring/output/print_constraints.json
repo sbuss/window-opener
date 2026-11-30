@@ -1,6 +1,6 @@
 {
   "method": "Down-facing tessellated faces steeper than45deg;bed contact and1.6mm straight escape probes. Curved escape routes and slicer extrusion are not modeled.",
-  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+  "native_sha256": "b5da5894d6e259d91a2e3d2194e5671f568d5ae271d44848b60037007c06b01a",
   "STL_sha256": {
     "01_chassis": "ff7ceb67025c255dc524ac13b7ac9ed45652327e961e4e54c012717d443a0b53",
     "02_roof": "f8304b90b4e9b8c869e03bca62e5faa8c9523e70fb810603139c6f9c3b6ee330",
@@ -698,5 +698,7 @@
   ],
   "passed": true,
   "small_hole_bridge_limit_mm": 5,
-  "slicer_validated": false
+  "slicer_validated": false,
+  "inherited_from_native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+  "inheritance_basis": "All four STL bytes match53bb204 exactly;only purchased sensor/mounting hardware changes."
 }

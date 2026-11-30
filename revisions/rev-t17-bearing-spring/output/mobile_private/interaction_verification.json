@@ -4,14 +4,14 @@
   "actual_browser_or_GPU_test": false,
   "shader_structure_checks": 2,
   "camera_basis_samples": 120,
-  "pose_samples": 790,
+  "pose_samples": 825,
   "max_float32_pose_error_mm": 0.0000072808959430403775,
   "draw_frames": 19,
-  "triangles": 632504,
+  "triangles": 632582,
   "touch_orbit_and_pinch_pass": true,
   "orbit_preserves_scale_and_target": true,
   "resize_preserves_vertical_scale": true,
-  "html_bytes": 5855023,
+  "html_bytes": 5852186,
   "independent_lid_and_cutaway": true,
   "manufacturing_files_unchanged": true
 }

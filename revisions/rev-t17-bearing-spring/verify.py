@@ -39,6 +39,8 @@ def overlap(a,b):
  return all(min(getattr(x,k+'Max'),getattr(y,k+'Max'))-max(getattr(x,k+'Min'),getattr(y,k+'Min'))>1e-6 for k in('X','Y','Z'))
 def allowed(n,m):
  for x,y in((n,m),(m,n)):
+  if x.startswith('Hall_cable_')and y=='Hall_components_keepout':return True
+  if x.startswith('Hall_board_lead_')and y in ('Hall_PCB','Hall_sensor_body'):return True
   if x.startswith('Wheel_6_32_screw_')and y in('HD_Nub_0','Stealth_hub'):return True
   if {x,y}=={'HD_Nub_0','HD_Nub_1'}:return True
   if {x,y}=={'Stealth_tire','Existing_pulley'}:return True
@@ -50,7 +52,7 @@ def allowed(n,m):
   if x.startswith('ASA_metal_eye_')and y=='ASA_eye_nut_'+x.split('ASA_metal_eye_')[1]:return True
   if x.startswith('ASA_motor_screw_')and y=='Motor_clamp_37':return True
   if x.startswith(('ASA_bearing_screw_','Anchor_screw_'))and y=='Stock_bearing_floor_clamp':return True
- return{n,m}=={'Pickup_screw','Pickup_nut'}
+ return{n,m} in ({'Pickup_screw','Pickup_nut'},{'Hall_mount_screw','Hall_mount_nut'})
 catalog_mates=[{'Flexible_6_to_6_coupler','PM37_output_shaft'},{'Flexible_6_to_6_coupler','Stock_6mm_D_shaft'},{'HD_Nub_0','Stock_6mm_D_shaft'},{'Stock_bearing_cartridge','Stock_6mm_D_shaft'}]
 # Precision supplier solids have 10–60nanometer coordinate rounding. For
 #nominally tangent6mm stock interfaces,use measured cylindrical axes/radii
@@ -98,12 +100,15 @@ for i,(x,z)in enumerate(expected):
 checks['spring_axis_matches_both_factory_holes']=abs(C+20-SZ)<1e-5 and abs(P['spring_crossbar_center_z_mm']+16-SZ)<1e-5
 checks['centered_spring_no_lateral_moment']=abs(P['drawbolt_xz_mm'][0])<1e-6
 checks['no_wheel_end_plastic_rail']=neutral['ASA_Main_tray'].common(Part.makeBox(75.8,7,9.07,V(-37.9,-56.2,-29.2))).Volume<.001
-checks['sensor_bonded_to_existing_steel']=neutral['Hall_RTV_bond'].distToShape(neutral['Stock_spring_crossbar_upper'])[0]<1e-5
-checks['sensor_bond_contact']=neutral['Hall_RTV_bond'].distToShape(neutral['DRV5033_body_envelope'])[0]<1e-5
-checks['sensor_clear_of_plastic']=neutral['ASA_Main_tray'].distToShape(neutral['DRV5033_body_envelope'])[0]>1
+checks['no_sensor_glue']=not any(n in by for n in ('Hall_RTV_bond','DRV5033_body_envelope'))
+checks['sensor_board_clear_of_steel']=neutral['Hall_PCB'].distToShape(neutral['Stock_spring_crossbar_upper'])[0]>1.99
+checks['spacer_seats_on_steel']=neutral['Hall_mount_spacer'].distToShape(neutral['Stock_spring_crossbar_upper'])[0]<1e-5
+checks['spacer_seats_on_PCB']=neutral['Hall_mount_spacer'].distToShape(neutral['Hall_PCB'])[0]<1e-5
 checks['no_sensor_arm_or_pickup_hardware']=not any(n in by for n in ['Hall_carrier_ASA','Pickup_screw','ASA_pickup_screw'])
-c=neutral['DRV5033_body_envelope'].CenterOfMass
+c=neutral['Hall_sensor_body'].CenterOfMass
 checks['sensor_centered_on_magnet_circle']=abs(math.hypot(c.x,c.y)-P['pickup_radius_mm'])<.001
+checks['board_mount_uses_factory_hole']=any(isinstance(f.Surface,Part.Cylinder)and abs(f.Surface.Radius-2)<1e-5 and math.hypot(f.Surface.Center.x+8,f.Surface.Center.z+24.31)<1e-5 for f in anchor.Faces)
+checks['board_full_top_keepout_clear_lid']=Part.makeBox(15.5,4.5,29.2,V(-10,-57.95,-50.51)).common(neutral['ASA_Roof_bridge']).Volume<.001
 checks['no_capsules']=not any(n.startswith('Magnet_capsule')for n in by)
 tails=[]
 def tail(s,n,axis,min_tail=1.4):
@@ -157,6 +162,8 @@ for n,other in neutral.items():
 checks['expanded_panel_no_installed_collision']=not hot_hits
 service=dict(native_sha256=J['native_sha256'],passed=not removal_hits and not hot_hits and all(v for k,v in checks.items()if k.startswith(('heat_','no_plastic'))),thermal_budget=thermal,removal_positions=len(path),release_samples_deg=service_releases,removal_poses=len(path)*3,extraction_lift_mm=5,extraction_direction='+Y then +X',extraction_travel_mm=90,exact_pair_tests=removal_tests,collisions=removal_hits,expanded_panel_collisions=hot_hits,scope='Plain open-top pocket;CAD projection excludes retaining overhangs;303 lift/withdrawal poses. Filament/print warp and physical site access require trial fit.',physical_validation=False)
 (R/'output/lid_service_checks.json').write_text(json.dumps(service,indent=2)+'\n')
+checks['Hall_screw_head_bearing_clearance']=neutral['Hall_mount_screw'].distToShape(neutral['Stock_bearing_cartridge'])[0]>1
+tail('Hall_mount_screw','Hall_mount_nut',(0,1,0),1)
 for x in(-20.,20.):tail('Strap_bolt_'+str(x),'Strap_nut_'+str(x),(0,-1,0),1.0)
 tail('Spring_bolt','Spring_anchor_nut',(0,-1,0),1.0)
 for x in(-9,9):tail('ASA_hinge_screw_True_'+str(x),'ASA_hinge_nut_True_'+str(x),(0,0,1))
@@ -164,7 +171,7 @@ for x in(-9,9):tail('ASA_hinge_screw_True_'+str(x),'ASA_hinge_nut_True_'+str(x),
 env=[Part.makeCylinder(63,P['pulley_width'],V(0,0,-P['pulley_width']/2),V(0,0,1)),Part.makeCylinder(P['pickup_radius_mm']+2,2,V(0,0,-14.01),V(0,0,1)).cut(Part.makeCylinder(P['pickup_radius_mm']-2,2,V(0,0,-14.01),V(0,0,1)))]
 sweep=[]
 for n in J['custom_parts']:
- if n in('DRV5033_body_envelope','Stealth_tire')or n.startswith('N801_'):continue
+ if n in('Hall_sensor_body','Stealth_tire')or n.startswith('N801_'):continue
  for i,s in enumerate(env):
   if overlap(neutral[n],s)and neutral[n].common(s).Volume>.025:sweep.append([n,i])
 checks['pulley360_sweep_clear']=not sweep

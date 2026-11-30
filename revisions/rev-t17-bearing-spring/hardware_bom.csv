@@ -8,11 +8,13 @@ Specification,Installed quantity in changed assemblies,Buy/source link,Notes
 2807-0609-0250,1,https://www.gobilda.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-25mm-thickness-12-pack/,Stock0.25mm shim matches0.25mm wheel/Nub shift;front nominal gap stays0.11mm.
 AMPG ZSUM4.5X7-3-188,1,https://accu-components.com/pl/cylindryczne-dystansowe/765412-ZSUM4-5X7-3-188,"Stock4.5ODx3.2IDx7mm stainless guide,free sliding on M3 bolt inside short spring;keeps coil centered. No cutting or axial preload."
 DIN9021 M6 18OD x1.6,2,https://www.mcmaster.com/screws/,Wide stock M6 washer under the ASA saddle.
-Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,"Same bare4x2mm magnet;58.5mm pickup circle,0.2mm axial bond allowance. Eight pulses/rev unchanged."
-Electronics-grade neutral-cure RTV (MG1035 or equivalent),1,https://mgchemicals.com/products/adhesives/silicone-adhesive/rtv-glue/,Approximately1.6mm cured bed under Hall body;lead channels represent insulation/strain relief. Bonded directly to stock steel;not a printed support.
+Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
 Lee LCM125DA01M,1,https://www.leespring.com/compression-specific-new/425281,"Stock12mm free,7.55OD,1.25wire,28.852N/mm. Nominal preload preserves prior hinge moment. Coil detail illustrative;clearance uses full envelope."
+M2 DIN9021 washer6ODx0.8,1,https://www.mcmaster.com/washers/,Large washer bridges steel4mm factory hole or spreads PCB clamp pressure.
+M2 nyloc nut,1,https://www.mcmaster.com/locknuts/,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.
+M2x14 DIN912 A2,1,https://www.mcmaster.com/socket-head-screws/,"Screw enters from underside;head below lower washer,locknut above PCB. This keeps the projecting threaded end away from the bearing. Snug only;friction mount for5g sensor,not a structural joint."
 M3 DIN125 washer7ODx0.5,2,https://www.mcmaster.com/washers/,Small7mm OD clears the yoke/pulley gap.; Small upper spring seat attached to moving bolt.
-M3 DIN433 washer6ODx0.5,1,https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4,Stock6mm OD washer beneath two-ply steel anchor;clears tire.
+M3 DIN433 washer6ODx0.5,1,https://www.mcmaster.com/washers/,Stock6mm OD washer beneath two-ply steel anchor;clears tire.
 M3 locknut DIN985 A2,1,https://www.mcmaster.com/nuts/,ExistingM3 locknut below metal anchor;adjust to measured loaded spring length.
 M3x50 DIN912 A2,1,https://boltdepot.com/Product-Details?product=6389,Stock50mm bolt;preload adjusted by lower locknut;not a rigid spring stop.
 M4 DIN433 washer8ODx0.5,4,https://www.mcmaster.com/washers/,Stock thin washer completes5.5mm clamp-floor standoff.; Reuse remaining two old bridge washers;1mm reserve to modeled thread-core end.
@@ -28,4 +30,6 @@ M4x25 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock M4 socket screw; length
 Maker PLATE-STRIP-3,1,https://makerstore.cc/product/3-hole-joining-plate/,Stock60x18x4mm6105-T5 straight plate;factory outer holes carry clamp screws. No drilling or filing.
 Maker PLATE-T-5 modified,1,https://makerstore.cc/product/5-hole-t-joining-plate/,Stock60x60x4mm6105-T5 T plate;trim stem only;factory outer holes take clamp screws and factory stem hole takes spring bolt. No new or elongated holes.
 OnlineMetals9911 cut50.8mm and drill,1,https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
+Pololu1980 nylon spacer5ODx3.3IDx2L,1,https://www.pololu.com/product/1980,Insulates PCB underside from steel. Center screw within4mm factory hole;placement remains adjustable.
+Waveshare9522,1,https://www.waveshare.com/product/hall-sensor.htm,"Purchased49E+LM393 continuous Hall board. Conservative29.2x15.5mm PCB envelope;published sizes conflict. Used2mm hole is located over existing4mm steel hole atX-8,Z-24.31;second hole unused. Confirm received board layout;not a drilling template."
 goBILDA1522-0010-0080,2,https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.

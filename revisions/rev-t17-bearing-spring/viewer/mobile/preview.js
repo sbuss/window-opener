@@ -131,10 +131,10 @@ new ResizeObserver(request).observe(canvas);
 
 function remember(){
  if(!ready||!window.openai?.setWidgetState)return;
- window.openai.setWidgetState({modelContent:{revision:'T17.1',view:selectedView,cutaway:el('cutaway').checked,lid:el('lid').checked,surroundings:el('context').checked,angle:+el('travel').value},privateContent:{camera:{yaw,pitch,zoom,panX,panY,target:target.slice(),viewHeight}}}).catch(()=>{});
+ window.openai.setWidgetState({modelContent:{revision:'T17.2',view:selectedView,cutaway:el('cutaway').checked,lid:el('lid').checked,surroundings:el('context').checked,angle:+el('travel').value},privateContent:{camera:{yaw,pitch,zoom,panX,panY,target:target.slice(),viewHeight}}}).catch(()=>{});
 }
 function restore(state){
- if(!ready||state?.modelContent?.revision!=='T17.1')return;
+ if(!ready||state?.modelContent?.revision!=='T17.2')return;
  const m=state.modelContent,c=state.privateContent?.camera;
  el('cutaway').checked=m.cutaway!==false;el('lid').checked=!!m.lid;el('context').checked=!!m.surroundings;
  if(Number.isFinite(m.angle))el('travel').value=Math.max(-68,Math.min(48,m.angle));
@@ -180,7 +180,7 @@ async function main(){
  }
  rods=[makeRod(),makeRod()];K=createKinematics(SCENE.parameters);ready=true;
  root.querySelectorAll('button,input').forEach(e=>e.disabled=false);
- status.textContent='T17.1 · Full CAD detail';applyTheme();preset('device');restore(window.openai?.widgetState);
+ status.textContent='T17.2 · Full CAD detail';applyTheme();preset('device');restore(window.openai?.widgetState);
  window.__cadPreview={get frameCount(){return frameCount;},get camera(){return {yaw,pitch,zoom,target:target.slice(),viewHeight,panX,panY};},preset,visible,SCENE,parts,cameraBasis,affine};
 }
 window.__cadReady=main().catch(e=>{status.textContent='The 3D view could not start: '+e.message;status.dataset.error='true';console.error(e);});

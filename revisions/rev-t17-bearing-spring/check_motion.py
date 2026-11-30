@@ -50,7 +50,7 @@ for ang in releases:
    if not bbox(posed[n],posed[m]):continue
    pairs+=1;vol=common_volume(posed[n],posed[m])
    if vol>.025:hits.append(dict(release_deg=ang,a=n,b=m,volume_mm3=vol))
- for n,m in [('DRV5033_body_envelope','N801_magnet_2'),('ASA_Roof_bridge','Stock_front_plate'),('ASA_Roof_bridge','PM37_motor_envelope'),('Spring_bolt','Stock_bearing_cartridge'),('Spring_bolt','Stock_aluminum_coupler'),('Stock_front_straight','Existing_worm_collar')]:
+ for n,m in [('Hall_sensor_body','N801_magnet_2'),('ASA_Roof_bridge','Stock_front_plate'),('ASA_Roof_bridge','PM37_motor_envelope'),('Spring_bolt','Stock_bearing_cartridge'),('Spring_bolt','Stock_aluminum_coupler'),('Stock_front_straight','Existing_worm_collar')]:
   if n not in posed or m not in posed:continue
   key=n+' / '+m;gap=posed[n].distToShape(posed[m])[0];minimums[key]=min(gap,minimums.get(key,1e9))
 # Pulley and magnets turn continuously:check their complete swept volumes

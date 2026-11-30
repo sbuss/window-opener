@@ -3,7 +3,7 @@ from pathlib import Path
 import json,hashlib,zipfile,csv,subprocess
 R=Path(__file__).resolve().parent;sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest();J=json.loads((R/'output/build_report.json').read_text());h=J['native_sha256'];checks={}
 checks['native_current']=sha(R/'cad/transom_t17.FCStd')==h
-for n in ['export_verification','motion_checks','print_constraints']:
+for n in ['export_verification','motion_checks','print_constraints','sensor_mount_checks']:
  q=json.loads((R/'output'/f'{n}.json').read_text());checks[n]=q['native_sha256']==h and q['passed']
 q=json.loads((R/'output/load_screen.json').read_text());checks['loads_bound']=q['native_sha256']==h and q['calculation_complete'];checks['no_false_capacity_signoff']=not q['design_capacity_signoff']and not q['manufacturer_capacity_verified']
 checks['review_cases_present']=any(c['case']=='full_motor_stall_at_solid_load_bound'for c in q['cases'])

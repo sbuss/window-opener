@@ -5,6 +5,7 @@
     "export_verification": true,
     "motion_checks": true,
     "print_constraints": true,
+    "sensor_mount_checks": true,
     "loads_bound": true,
     "no_false_capacity_signoff": true,
     "review_cases_present": true,
@@ -16,7 +17,7 @@
     "other_three_prints_unchanged": true,
     "no_old_posts": true
   },
-  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+  "native_sha256": "b5da5894d6e259d91a2e3d2194e5671f568d5ae271d44848b60037007c06b01a",
   "physical_validation": false,
   "strength_signed_off": false,
   "prototype_fit_package_ready": true

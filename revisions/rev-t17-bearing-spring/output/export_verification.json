@@ -40,11 +40,14 @@
     "spring_axis_matches_both_factory_holes": true,
     "centered_spring_no_lateral_moment": true,
     "no_wheel_end_plastic_rail": true,
-    "sensor_bonded_to_existing_steel": true,
-    "sensor_bond_contact": true,
-    "sensor_clear_of_plastic": true,
+    "no_sensor_glue": true,
+    "sensor_board_clear_of_steel": true,
+    "spacer_seats_on_steel": true,
+    "spacer_seats_on_PCB": true,
     "no_sensor_arm_or_pickup_hardware": true,
     "sensor_centered_on_magnet_circle": true,
+    "board_mount_uses_factory_hole": true,
+    "board_full_top_keepout_clear_lid": true,
     "no_capsules": true,
     "two_metal_anchor_fasteners": true,
     "no_lid_fasteners_or_sleeves": true,
@@ -60,6 +63,8 @@
     "heat_and_print_error_width_budget": true,
     "lid_303_pose_lift_out_path": true,
     "expanded_panel_no_installed_collision": true,
+    "Hall_screw_head_bearing_clearance": true,
+    "tail_Hall_mount_screw": true,
     "tail_Strap_bolt_-20.0": true,
     "tail_Strap_bolt_20.0": true,
     "tail_Spring_bolt": true,
@@ -94,8 +99,8 @@
     "metal_anchor_head_clearance": true,
     "upper_engagement_45mm": true
   },
-  "check_count": 92,
-  "native_sha256": "731456101323531c1c9f8f2ca0be9038d232313a1a2bed22f0021f2e90bb4018",
+  "check_count": 97,
+  "native_sha256": "b5da5894d6e259d91a2e3d2194e5671f568d5ae271d44848b60037007c06b01a",
   "changed_parts": [
     "ASA_Main_tray",
     "ASA_bearing_screw_-16",
@@ -116,18 +121,25 @@
     "Anchor_screw_16",
     "Bearing_floor_shim_-16",
     "Bearing_floor_shim_16",
-    "DRV5033_body_envelope",
     "Flexible_6_to_6_coupler",
     "Front_compression_spring",
     "Front_inner_race_spacer",
     "Front_race_shim",
     "HD_Nub_0",
     "HD_Nub_1",
-    "Hall_RTV_bond",
-    "Hall_lead_-1",
-    "Hall_lead_0",
-    "Hall_lead_1",
-    "Head_100nF_envelope",
+    "Hall_PCB",
+    "Hall_board_lead_-1",
+    "Hall_board_lead_0",
+    "Hall_board_lead_1",
+    "Hall_cable_-1",
+    "Hall_cable_0",
+    "Hall_cable_1",
+    "Hall_components_keepout",
+    "Hall_mount_nut",
+    "Hall_mount_screw",
+    "Hall_mount_spacer",
+    "Hall_mount_washer_bottom",
+    "Hall_sensor_body",
     "Motor_clamp_37",
     "N801_magnet",
     "N801_magnet_1",
@@ -159,7 +171,7 @@
     "Wheel_6_32_screw_2",
     "Wheel_6_32_screw_3"
   ],
-  "nominal_pair_tests": 247,
+  "nominal_pair_tests": 236,
   "collisions": [],
   "intended_thread_contacts": [
     {
@@ -208,6 +220,26 @@
       "volume_mm3": 24.781079239672266
     },
     {
+      "a": "Hall_board_lead_-1",
+      "b": "Hall_sensor_body",
+      "volume_mm3": 0.03913742531094527
+    },
+    {
+      "a": "Hall_board_lead_0",
+      "b": "Hall_sensor_body",
+      "volume_mm3": 0.03913742531091607
+    },
+    {
+      "a": "Hall_board_lead_1",
+      "b": "Hall_sensor_body",
+      "volume_mm3": 0.03913742531088734
+    },
+    {
+      "a": "Hall_cable_0",
+      "b": "Hall_components_keepout",
+      "volume_mm3": 0.5026548245743669
+    },
+    {
       "a": "Stealth_hub",
       "b": "Wheel_6_32_screw_0",
       "volume_mm3": 0.7266871499758416
@@ -234,6 +266,11 @@
     }
   ],
   "tails": [
+    {
+      "screw": "Hall_mount_screw",
+      "nut": "Hall_mount_nut",
+      "tail_mm": 2.099999999999973
+    },
     {
       "screw": "Strap_bolt_-20.0",
       "nut": "Strap_nut_-20.0",

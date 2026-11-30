@@ -1,0 +1,32 @@
+{
+  "revision": "T17.2",
+  "manufacturer": "Waveshare",
+  "part_number": "9522",
+  "url": "https://www.waveshare.com/product/hall-sensor.htm",
+  "unit_price_USD": 2.99,
+  "price_checked": "2026-11-30",
+  "shipping_included": false,
+  "published_PCB_dimensions_mm": [
+    [
+      27,
+      15.5
+    ],
+    [
+      29.2,
+      11.2
+    ]
+  ],
+  "mount_hole_diameter_mm": 2,
+  "hole_to_sensor_drawing_available": false,
+  "conservative_CAD_envelope_mm": [
+    29.2,
+    15.5,
+    1.6
+  ],
+  "mount": "OneM2 screw through board hole and existing4mm steel hole;Pololu1980 2mm insulating spacer;one lower6mmODx0.8mm washer0.8mm thick;M2 locknut",
+  "no_additional_metal_holes": true,
+  "formed_sensor_leads_required": true,
+  "unattended_operation_qualified": false,
+  "thermal_grade_of_complete_module_published": false,
+  "commissioning": "Confirm received board layout and current;calibrate comparator/polarity;8pulses/rev;hot full-speed test."
+}
