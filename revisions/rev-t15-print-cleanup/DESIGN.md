@@ -31,9 +31,24 @@ Alternatives considered: keep thick ASA clamps (continues bulk and support
 problems); buy exact predrilled hardware (current hinge/yoke spacings do not
 match generic hole grids); ordinary drilled stock sections (selected as the
 compact route consistent with the user's request). User subsequently authorized a separate stock steel spring crossbar and3mm
-cosmetic lid with only two shared screws. Stock10mm metal sleeves bypass
-the plastic cover. Two new chassis posts carry the captive nuts;rear tongues
-locate the lid without more screws. Magnet circle moves from48 to50.7mm to
-align with the lower flat cover edge;axial sensing gap stays3.3mm. Steel net
-sections and ASA post bearing/punch screens replace the old thick-roof beam
-screen.
+cosmetic lid. The latest correction removes all lid screws,metal cover sleeves
+and rear nubs. Front/rear grooves retain a panel that slides along X. Its
+trailing-edge spring slot opens fully,allowing sideways removal with the spring
+installed. The Hall sensor moves to the fixed front channel so wires cannot
+tether the lid. Two internal M4x20 screws retain only the steel bridge;their
+heads stay below the panel and captive nuts sit lower in thicker post ceilings.
+
+Thermal fit is checked using an explicit120µm/m/K CTE design assumption and a
+50K differential between lid and frame,plus0.4mm combined print error. The
+147.5mm panel has1.6mm total end clearance. A3.5mm groove fits its3mm thickness.
+The opposite side is open,so across-width growth is unconstrained. Clearances
+screen dimensional fit,not warping or creep life. The filament is unspecified;
+the [Bambu ASA TDS](https://store.bblcdn.com/s6/default/475e2664ff4d428fad1ffd93677c3b20/Bambu_ASA_Technical_Data_Sheet.pdf)
+lists heat-deflection properties and print-dependent limitations but no CLTE;
+the expansion coefficient here is an assumption,not a supplier guarantee.
+
+CAD verification checks installed collisions,channel lip/air geometry,heated
+panel clearance and every1mm of90mm withdrawal travel. It includes the fixed
+sensor,wiring,drawbolt and retained hardware. Existing motion/load/export/support
+checks also run on the final native model. Actual slicer preview,trial-fit,
+physical side access and warm loaded commissioning remain required.

@@ -2583,3 +2583,44 @@ unvalidated. Native/STEP/STL/ZIP and actual-browser lid/wall toggles checked;
 final browser screenshot saved. Inherited site/endpoint,stock receipt fit,
 magnet bond/runout/pulse and hot-operation commissioning checks still apply.
 No purchase or remote Git push.
+
+## T15.3 — screwless side-sliding lid — 2026-11-29
+
+Supersedes T15.1's shared lid/bridge screws and rear tongues. The3mm ASA panel
+slides90mm toward+X in front/rear wall grooves;there are no cover fasteners,
+rear nubs or clips. The spring slot opens to the trailing left edge,so the
+spring drawbolt stays installed during removal. The Hall sensor and wiring
+stay on the fixed front track. Two internal M4x20 ISO7380-1 button-head screws
+retain the stock steel spring bridge,with1.159mm nominal head clearance below
+the panel. Delete both10mm cover sleeves. Lower captive nuts leave6.825mm
+loaded ASA ceilings and3mm thread tails. Spring seat/preload and stock
+front/rear attachment geometry remain unchanged.
+
+The lid is lowered2.5mm to clear the steel eye tips during sliding. A shallow
+continuous rear underside relief clears the existing hinge washers without
+localized hardware-capturing pockets. The left insertion stop ends below the
+upper groove lips to avoid edge-only nonmanifold junctions. Valid native and
+STEP solids and closed manifold STLs are checked;the generator now rejects
+invalid replacement solids or nonmanifold chassis/lid tessellation.
+
+Cold fit:147.5mm panel in149.1mm between stops (1.6mm total clearance),3mm
+thickness in3.5mm grooves. Using an explicit120µm/m/K expansion assumption,
+50K differential lid/frame heating and0.4mm combined print dimensional error
+leaves0.315mm length and0.082mm height clearance. Across-X expansion is free
+at the open side. These are fit-budget assumptions,not a filament certificate
+or hot-warp/creep-life qualification. At least90mm physical side access is
+required;actual ASA shrinkage/warping and hot sliding still need trial fitting.
+
+63 native/export/fit checks and194 nominal exact-solid pairs pass. Lid removal
+passes91 positions at each of3 rocking states (273 poses,3799 exact-solid
+pairs) with spring,wiring,hardware and modeled site context retained. Expanded
+panel installation has no collision. The90 combined travel/release poses,
+net-section load screen and all four print support-access screens pass.
+Minimum sampled Hall gap stays3.291mm. Stock clamp receipt fit,real roof and
+endpoint geometry,magnet bond/runout/pulse pickup,machine-specific slicing
+and warm loaded commissioning remain unverified physically.
+
+Updated FreeCAD/STEP/STLs,hardware and assembly CSVs,review images,interactive
+preview and minimal four-STL-plus-README printer ZIP together. Actual browser
+render with lid/full-wall controls was observed and saved. Original T14 files
+and prior Git milestones are retained;no purchase or remote push.

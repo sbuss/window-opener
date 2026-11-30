@@ -61,7 +61,7 @@ heel=Part.makeBox(16.51,.1,14.5,V(-16.51/2,-31.33,-37.31))
 checks['entire_previous_heel_patch_supported']=front.common(heel.translated(V(0,-.1,0))).Volume>.99*16.51*.1*14.5
 checks['front_plate_thickness_3175']=abs(front.BoundBox.YLength-3.175)<1e-5
 checks['front_stock_outline']=abs(front.BoundBox.XLength-50.8)<1e-5 and abs(front.BoundBox.ZLength-53.975)<1e-5
-checks['sensor_adhesive_gap_02']=abs(neutral['ASA_Roof_bridge'].distToShape(neutral['DRV5033_body_envelope'])[0]-.2)<.001
+checks['sensor_adhesive_gap_02']=abs(neutral['ASA_Main_tray'].distToShape(neutral['DRV5033_body_envelope'])[0]-.2)<.001
 checks['no_sensor_arm_or_pickup_hardware']=not any(n in by for n in ['Hall_carrier_ASA','Pickup_screw','ASA_pickup_screw'])
 checks['sensor_centered_on_magnet_circle']=abs(neutral['DRV5033_body_envelope'].CenterOfMass.x)<.001 and abs(neutral['DRV5033_body_envelope'].CenterOfMass.y+50.7)<.001
 checks['no_capsules']=not any(n.startswith('Magnet_capsule')for n in by)
@@ -70,9 +70,63 @@ def tail(s,n,axis,min_tail=1.4):
  u=V(*axis);extent=lambda sh:max(v.Point.dot(u)for v in sh.Vertexes)
  t=extent(neutral[s])-extent(neutral[n]);tails.append(dict(screw=s,nut=n,tail_mm=t));checks['tail_'+s]=min_tail<=t<=5
 for x in(-36.,36.):tail('Bridge_cap_screw_'+str(x),'Bridge_captive_nut_'+str(x),(0,-1,0))
-checks['two_top_fasteners']=len([n for n in by if n.startswith('Bridge_cap_screw_')])==2 and not any(n.startswith('ASA_roof_screw_')for n in by)
+checks['two_internal_bridge_fasteners']=len([n for n in by if n.startswith('Bridge_cap_screw_')])==2
+checks['no_lid_fasteners_or_sleeves']=not P['cover_fasteners_xz_mm'] and not any(n.startswith(('ASA_roof_screw_','Bridge_cover_sleeve_'))for n in by)
 checks['thin_lid_3mm']=P['box_roof_thickness_mm']==3
-checks['lid_has_metal_load_bypass']=.13<P['bridge_cover_capture_gap_mm']<.15
+lid=neutral['ASA_Roof_bridge'];tray=neutral['ASA_Main_tray'];top=P['body_roof_seat_y_mm']
+checks['internal_heads_clear_lid']=min(top-neutral['Bridge_cap_screw_'+str(x)].BoundBox.YMax for x in(-36.,36.))>1.1
+checks['lid_no_underside_nubs']=lid.common(Part.makeBox(92,6,165,V(-46,top-6.01,-180))).Volume<.001
+checks['lid_flat_3mm_envelope']=abs(lid.BoundBox.YMin-top)<1e-5 and abs(lid.BoundBox.YLength-3)<1e-5
+checks['lid_inset_84mm_width']=abs(lid.BoundBox.XLength-84)<1e-5
+for sign in(-1,1):
+ ledge=Part.makeBox(3.5,.1,20,V(38.25 if sign>0 else -41.75,top-.1,-135))
+ checks['side_seating_ledge_'+str(sign)]=abs(tray.common(ledge).Volume-ledge.Volume)<.001
+for name,z in [('rear',-172.5),('front',-28.2)]:
+ lip=Part.makeBox(70,1,1,V(-35,top+3.6,z))
+ air=Part.makeBox(70,.44,1,V(-35,top+3.03,z))
+ checks[name+'_channel_retaining_lip']=abs(tray.common(lip).Volume-lip.Volume)<.001
+ checks[name+'_channel_vertical_air']=tray.common(air).Volume+lid.common(air).Volume<.001
+# Differential-heat + print-error budget. CTE is a design assumption because
+# the actual filament supplier and print direction are unspecified.
+z0,z1=P['lid_channel_stops_z_mm'];L=lid.BoundBox.ZLength
+alpha=P['lid_CTE_assumption_per_K'];delta=P['lid_temperature_difference_screen_K'];err=P['lid_combined_print_error_allowance_mm']
+thermal=dict(lid_length_mm=L,channel_stop_distance_mm=z1-z0,cold_total_clearance_mm=z1-z0-L,CTE_assumption_per_K=alpha,differential_temperature_K=delta,combined_print_error_allowance_mm=err,length_growth_mm=L*alpha*delta)
+thermal['remaining_length_clearance_mm']=z1-z0-L-thermal['length_growth_mm']-err
+thermal['remaining_height_clearance_mm']=P['lid_channel_height_mm']-3-3*alpha*delta-err
+checks['heat_and_print_error_length_budget']=thermal['remaining_length_clearance_mm']>.3
+checks['heat_and_print_error_height_budget']=thermal['remaining_height_clearance_mm']>.08
+checks['channel_overlap_after_full_cold_float']=P['lid_channel_overlap_mm']-thermal['cold_total_clearance_mm']/2>=2.39
+# Verify every millimetre of the90mm lid withdrawal against the stationary
+# assembly,including drawbolt,internal bridge screws and fixed Hall wiring.
+removal_hits=[];removal_tests=0
+H=V(*P['rear_hinge_axis_mm']);service_releases=[-.2,0,.3]
+def service_pose(s,n,angle):
+ sh=s.copy()
+ if meta[n].get('spring_moving'):sh.rotate(H,V(1,0,0),angle)
+ if by[n].Role in('housing','adapter','follower','spring'):sh.Placement=nom.multiply(sh.Placement)
+ return sh
+for angle in service_releases:
+ posed={n:service_pose(sh,n,angle)for n,sh in neutral.items()}
+ for shift in range(91):
+  sh=service_pose(lid.translated(V(shift,0,0)),'ASA_Roof_bridge',angle)
+  for n,other in posed.items():
+   if n=='ASA_Roof_bridge' or by[n].Role in('axes','glazing','rejected'):continue
+   if not overlap(sh,other):continue
+   removal_tests+=1;vol=sh.common(other).Volume
+   if vol>.025:removal_hits.append(dict(release_deg=angle,shift_x_mm=shift,part=n,volume_mm3=vol))
+checks['lid_273_pose_removal_path']=not removal_hits
+checks['lid_fully_outside_chassis_at_90mm']=lid.BoundBox.XMin+90>tray.BoundBox.XMax
+# Expand panel around its Z centre,from its lower Y surface,free toward +X.
+# Added dimensional error consumes the full stated combined tolerance budget.
+b=lid.BoundBox;mx=A.Matrix();mx.A11=1+alpha*delta;mx.A22=1+alpha*delta+err/3;mx.A33=1+alpha*delta+err/L
+mx.A14=b.XMin*(1-mx.A11);mx.A24=top*(1-mx.A22);mx.A34=(b.ZMin+b.ZMax)/2*(1-mx.A33)
+hot=lid.transformGeometry(mx);hot_hits=[]
+for n,other in neutral.items():
+ if n=='ASA_Roof_bridge' or by[n].Role in('axes','glazing','rejected'):continue
+ if overlap(hot,other)and hot.common(other).Volume>.025:hot_hits.append(n)
+checks['expanded_panel_no_installed_collision']=not hot_hits
+service=dict(native_sha256=J['native_sha256'],passed=not removal_hits and not hot_hits and all(v for k,v in checks.items()if k.startswith(('heat_','channel_overlap'))),thermal_budget=thermal,removal_positions=91,release_samples_deg=service_releases,removal_poses=273,extraction_direction='+X',extraction_travel_mm=90,exact_pair_tests=removal_tests,collisions=removal_hits,expanded_panel_collisions=hot_hits,scope='Actual nominal head placement and1mm-spaced removal samples at3 release states;50K differential heat with assumed CTE and0.4mm combined print error. Actual ASA shrink/warp and site access require trial fit.',physical_validation=False)
+(R/'output/lid_service_checks.json').write_text(json.dumps(service,indent=2)+'\n')
 for x in(-14.,14.):tail('ASA_metal_eye_'+str(x),'ASA_eye_nut_'+str(x),(0,-1,0),1.6)
 for x in(-9,9):tail('ASA_hinge_screw_True_'+str(x),'ASA_hinge_nut_True_'+str(x),(0,0,1))
 # Full pulley and inherited magnet swept envelopes.

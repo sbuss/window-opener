@@ -11,16 +11,18 @@ source=(ROOT/'research/design_history/render.cpp').read_text().replace('int y0=s
 cpp=R/'output/raster_tmp.cpp';exe=R/'output/raster_tmp';cpp.write_text(source)
 subprocess.run(['clang++','-O3','-std=c++17',str(cpp),'-o',str(exe)],check=True)
 def render(mode,W,H,dest,title=''):
- out=[];points=[];selected=[];yaw=-.75 if mode=='clamp'else(-1.0 if mode=='sensor'else 1.05);pitch=.56
+ out=[];points=[];selected=[];yaw=-.75 if mode=='clamp'else(-1.0 if mode=='sensor'else 1.05);pitch=.8 if mode=='lid_service'else .56
+ if mode=='lid_service':yaw=-1.05
  for q in D['parts']:
   n=q['name'];g=q['group']
   if g not in('housing','adapter','follower','spring'):continue
-  if mode=='sensor'and n not in ['ASA_Roof_bridge','DRV5033_body_envelope','N802_magnet','N802_magnet_1','N802_magnet_2','N802_magnet_3','N802_magnet_4','N802_magnet_5','N802_magnet_6','N802_magnet_7']:continue
+  if mode=='sensor'and n not in ['ASA_Main_tray','DRV5033_body_envelope','N802_magnet','N802_magnet_1','N802_magnet_2','N802_magnet_3','N802_magnet_4','N802_magnet_5','N802_magnet_6','N802_magnet_7']:continue
   if mode=='clamp'and not n.startswith(('ASA_metal_eye_','ASA_eye_nut_','ASA_eye_washer_'))and n not in ['Stock_front_plate','Stock_front_spacer_-14.0','Stock_front_spacer_14.0','ASA_yoke_crosspin','ASA_crosspin_nut','ASA_pickup_screw','ASA_pickup_screw_washer','ASA_pickup_nut','ASA_pickup_spreader','Hall_carrier_ASA','Existing_cover_flange_-1']:continue
   if n in ['Housing_trunnion_boss_left','Housing_trunnion_boss_right','Fixed_trunnion_stub_left','Fixed_trunnion_stub_right']:continue
   if mode=='cutaway'and n in['ASA_Main_tray','ASA_Roof_bridge','ASA_Roof_cutaway']:continue
-  if mode=='assembled'and n.endswith('_cutaway'):continue
+  if mode in('assembled','lid_service')and n.endswith('_cutaway'):continue
   v=np.array(q['vertices'],dtype=np.float64)
+  if mode=='lid_service'and n=='ASA_Roof_bridge':v[:,0]+=60
   yy=v[:,1].copy();zz=v[:,2]-P['housing_pivot_z'];v[:,1]=yy*np.cos(phi)-zz*np.sin(phi);v[:,2]=P['housing_pivot_z']+yy*np.sin(phi)+zz*np.cos(phi)
   rgb=q['color']
   if n in display_colors:rgb=display_colors[n]
@@ -41,6 +43,7 @@ def render(mode,W,H,dest,title=''):
  image.save(dest)
  return dict(mode=mode,width=W,height=H,triangles=len(tri),parts=selected)
 reports=[]
+reports.append(render('lid_service',1200,850,R/'output/lid_service.png','T15 · Screwless lid sliding out · Spring stays installed'))
 reports.append(render('assembled',1200,850,R/'output/assembled.png','T15 · ASA structural box'))
 reports.append(render('cutaway',1200,850,R/'output/cutaway.png','T15 · Cutaway of the actual printed parts'))
 reports.append(render('cutaway',390,420,R/'output/mobile_poster.png'))

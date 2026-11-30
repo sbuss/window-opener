@@ -5,7 +5,7 @@ import json,csv,hashlib,zipfile
 R=Path(__file__).resolve().parent;D=json.loads((R/'output/model_data.json').read_text());J=json.loads((R/'output/build_report.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 files=['01_chassis.stl','02_roof.stl','07_collar_A.stl','07_collar_B.stl']
-guide='''WINDOW OPENER T15 - ASA PRINT JOB
+guide='''WINDOW OPENER T15.3 - ASA PRINT JOB
 
 Print one of each of the FOUR STLs. No pickup bracket or magnet enclosures.
 mm,100% scale, supplied orientations;200x200 mm bed with5 mm brim.
@@ -14,8 +14,9 @@ Chassis/roof:6 walls,100% infill. Collars:5 walls,100% infill.
 
 01 chassis:floor down. Keep supports OUT of nut channels and small screw
 holes;bridge those. Nut channels open into the tray for insertion/cleanup.
-02 lid:flat outer top down. Support only the small exterior dimples if needed.
-Rear locating tongues grow from the supported panel;do not add lid screws.
+02 lid:flat face down. Rear underside relief faces up;no support needed.
+Lid slides sideways in front/rear wall channels;no cover screws or nubs.
+Its spring slot is open to the trailing edge. Keep channel support removable.
 07 collars:as supplied;support outside arm/seat overhangs as needed.
 Keep support out of the small screw holes. Remove support before assembly.
 
@@ -37,7 +38,6 @@ links={'OnlineMetals4808 cut53.975mm and drill':'https://www.onlinemetals.com/en
 'OnlineMetals9911 cut50.8mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911',
 'goBILDA1521-0008-0080':'https://www.gobilda.com/1521-series-6mm-id-spacer-8mm-od-8mm-length-4-pack/',
 'OnlineMetals4807 cut88.9mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/0-125-x-1-5-carbon-steel-rectangle-bar-1018-cold-finish/pid/4807',
-'goBILDA1502-0006-0100':'https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/',
 'goBILDA1522-0010-0080':'https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/',
 'WDS611-2005':'https://www.wdscomponents.com/en-us/m5-x-25-x-5-swing-bolt-steel',
 'McMaster92981A911':'https://www.mcmaster.com/92981A911/'}

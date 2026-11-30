@@ -1,5 +1,5 @@
 {
-  "status": "T15.1 digital prototype;physical commissioning required",
+  "status": "T15.3 digital prototype;physical commissioning required",
   "coordinate_system": "Origin at pulley center; Z along screw toward crank, X parallel to cross-shaft, Y toward roof; room is negative Y. All dimensions mm.",
   "pulley_od": 126.0,
   "pulley_width": 23.62,
@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T15.1 \u2014 thin lid and two screws",
+  "revision": "T15.3 \u2014 screwless sliding lid",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -144,7 +144,7 @@
   "shaft_profile": "Constant full-length stock D profile;no custom round journals or runouts",
   "shaft_retention": "Front Nub and stock spacer;rear coupling and spacer;0.10-0.30mm cold axial clearance;no bearing adhesive",
   "pivot_architecture": "One stock external transverse hinge; no internal ears,drops,pins,shims or arc stops",
-  "spring_architecture": "Separate steel crossbar;two metal sleeve/screw stacks transfer uplift to two ASA wall posts",
+  "spring_architecture": "Separate steel crossbar;internal screw/head-washer stacks transfer uplift to two ASA wall posts;lid carries no spring load",
   "spring_nominal_length_mm": 21.0,
   "base_thickness_mm": 10,
   "base_inside_radius_mm": 6.35,
@@ -239,17 +239,8 @@
   ],
   "floor_inside_y_mm": -115.05000000000001,
   "base_front_edge_z_mm": -18,
-  "cover_fasteners_xz_mm": [
-    [
-      -36.0,
-      -61.81
-    ],
-    [
-      36.0,
-      -61.81
-    ]
-  ],
-  "cover_architecture": "3mm nonstructural lid;two shared fasteners,metal sleeves,rear locating tongues",
+  "cover_fasteners_xz_mm": [],
+  "cover_architecture": "Screwless3mm lid in front/rear wall channels;side withdrawal +X;open spring slot;fixed Hall sensor",
   "printed_floor_y_mm": -124.2998,
   "printed_floor_thickness_mm": 3,
   "cover_split_x_mm": -18,
@@ -543,9 +534,9 @@
       "dimensions_mm": [
         90.0,
         164.5,
-        72.85000000000008
+        75.85000000000007
       ],
-      "volume_mm3": 343379.06354231876,
+      "volume_mm3": 346115.9155065134,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -554,11 +545,11 @@
       "file": "02_roof",
       "quantity": 1,
       "dimensions_mm": [
-        90.0,
-        154.87,
-        6.999999999999988
+        84.0,
+        147.5,
+        3.0000000000000173
       ],
-      "volume_mm3": 39417.10816896107,
+      "volume_mm3": 35282.56055425404,
       "rotation_axis": "x",
       "rotation_deg": -90
     },
@@ -587,15 +578,37 @@
       "inherited": true
     }
   ],
-  "body_roof_seat_y_mm": -52.2,
+  "lid_plan_bounds_xz_mm": [
+    -42,
+    42,
+    -173.5,
+    -26.0
+  ],
+  "lid_side_ledge_overlap_mm": 4,
+  "lid_channel_height_mm": 3.5,
+  "lid_channel_stops_z_mm": [
+    -174.3,
+    -25.2
+  ],
+  "lid_channel_overlap_mm": 3.2,
+  "lid_extraction_direction": [
+    1,
+    0,
+    0
+  ],
+  "lid_extraction_travel_mm": 90,
+  "lid_CTE_assumption_per_K": 0.00012,
+  "lid_temperature_difference_screen_K": 50,
+  "lid_combined_print_error_allowance_mm": 0.4,
+  "body_roof_seat_y_mm": -54.7,
   "spring_crossbar_stock_mm": [
     88.9,
     38.1,
     3.175
   ],
-  "bridge_sleeve_length_mm": 10,
-  "bridge_cover_capture_gap_mm": 0.14120252129864497,
-  "bridge_captive_nut_y_mm": -71.05879747870136,
+  "bridge_head_to_lid_clearance_mm": 1.1587974787013522,
+  "bridge_captive_nut_y_mm": -75.05879747870136,
+  "bridge_post_ceiling_mm": 6.82500000000001,
   "front_mount_material": "1018 steel3.175mm",
   "front_mount_stock_size_mm": [
     50.8,

@@ -1,5 +1,5 @@
 {
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "method": "Exact planar CAD section area/inertia with parallel-axis combination;finite transverse sample grid,not FEA.",
   "sections": {
     "Spring_crossbar": [

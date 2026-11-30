@@ -1,13 +1,11 @@
 {
   "passed": true,
   "url": "http://127.0.0.1:8790/revisions/rev-t15-print-cleanup/output/motion_review.html",
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "observed": [
-    "Actual WebGL model rendered in in-app browser",
-    "Show lid checked with walls cut away",
-    "Show full walls checked with lid visible",
-    "Printed ASA uses blue palette;stock bridge is separate metal",
-    "Two top fastener stacks visible"
+    "Final current WebGL model rendered",
+    "Show lid and Show full walls checked",
+    "No cover screws or rear lid nubs;wall channels and open spring slot visible"
   ],
   "screenshot": "browser_review.jpg"
 }

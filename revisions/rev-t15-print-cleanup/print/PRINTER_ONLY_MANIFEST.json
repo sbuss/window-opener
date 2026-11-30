@@ -1,27 +1,27 @@
 {
   "passed": true,
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "STL_count": 4,
   "file_count": 5,
   "printed_quantity": 4,
   "archive": "window_opener_ASA_for_printer.zip",
-  "bytes": 261060,
-  "sha256": "092ab95a3aa2f88f30cb162bb7737b0a22c42241489ed4f1e8ad55058e2baddf",
+  "bytes": 234924,
+  "sha256": "4d8a6ad9045a980686afc7ea64e06a34c0ec4b4d00193a8d4fc8ac60d16104b3",
   "entries": [
     {
       "name": "README.txt",
-      "bytes": 922,
-      "sha256": "64969645c90a57f65c152621dc62b8d283746ab7fb26df651691918aed9fc66b"
+      "bytes": 994,
+      "sha256": "6879afce15b1dc9c312e8442a1e640c41ff17120569feba9e6882532de4aa968"
     },
     {
       "name": "01_chassis.stl",
-      "bytes": 428084,
-      "sha256": "ef8415779b63dfff15e9db33494891dbeeb43fa3b4255c3e70d8134996ce37bf"
+      "bytes": 432484,
+      "sha256": "9cbe14130905d91bc66c2ed545598881b114298407f8540555412f3e89d847ca"
     },
     {
       "name": "02_roof.stl",
-      "bytes": 131884,
-      "sha256": "003dcda805f97b3649f0f816b5b17b0e7a294155488bdaf458dd3934e5b48bf6"
+      "bytes": 23684,
+      "sha256": "3e795bbba96020727f44fa474aba499d500166a82eb4d0f866f2f58758bf65b9"
     },
     {
       "name": "07_collar_A.stl",

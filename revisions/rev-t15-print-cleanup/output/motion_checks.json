@@ -1,5 +1,5 @@
 {
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "passed": true,
   "release_samples_deg": [
     -0.2,
@@ -48,12 +48,12 @@
   "site_collisions": [],
   "minimum_sampled_distances_mm": {
     "DRV5033_body_envelope / N802_magnet_2": 3.2914393589293773,
-    "ASA_Roof_bridge / Stock_front_plate": 14.142764904072218,
-    "ASA_Roof_bridge / PM37_motor_envelope": 10.449999999999985,
-    "ASA_Roof_bridge / ASA_eye_nut_-14.0": 1.0101625355319794,
-    "ASA_Roof_bridge / ASA_eye_nut_14.0": 1.0101625355319794,
-    "ASA_Roof_bridge / ASA_metal_eye_-14.0": 0.8704085345577153,
-    "ASA_Roof_bridge / ASA_metal_eye_14.0": 0.8704085345577153
+    "ASA_Roof_bridge / Stock_front_plate": 16.656738102272982,
+    "ASA_Roof_bridge / PM37_motor_envelope": 7.949999999999993,
+    "ASA_Roof_bridge / ASA_eye_nut_-14.0": 3.5101625355319577,
+    "ASA_Roof_bridge / ASA_eye_nut_14.0": 3.5101625355319577,
+    "ASA_Roof_bridge / ASA_metal_eye_-14.0": 1.8704085345577208,
+    "ASA_Roof_bridge / ASA_metal_eye_14.0": 1.8704085345577208
   },
   "scope": "Changed ASA and front metal pin-support hardware against retained stock/site shapes; Housing-edge Hall sensor,three lead envelopes and bare-magnet setup included; original T13 limit motion/service-loop checks retained. Sampled context endpoints remain unmeasured."
 }

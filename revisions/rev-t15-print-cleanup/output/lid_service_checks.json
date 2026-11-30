@@ -1,0 +1,29 @@
+{
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
+  "passed": true,
+  "thermal_budget": {
+    "lid_length_mm": 147.5,
+    "channel_stop_distance_mm": 149.10000000000002,
+    "cold_total_clearance_mm": 1.6000000000000227,
+    "CTE_assumption_per_K": 0.00012,
+    "differential_temperature_K": 50,
+    "combined_print_error_allowance_mm": 0.4,
+    "length_growth_mm": 0.885,
+    "remaining_length_clearance_mm": 0.3150000000000227,
+    "remaining_height_clearance_mm": 0.08199999999999996
+  },
+  "removal_positions": 91,
+  "release_samples_deg": [
+    -0.2,
+    0,
+    0.3
+  ],
+  "removal_poses": 273,
+  "extraction_direction": "+X",
+  "extraction_travel_mm": 90,
+  "exact_pair_tests": 3799,
+  "collisions": [],
+  "expanded_panel_collisions": [],
+  "scope": "Actual nominal head placement and1mm-spaced removal samples at3 release states;50K differential heat with assumed CTE and0.4mm combined print error. Actual ASA shrink/warp and site access require trial fit.",
+  "physical_validation": false
+}

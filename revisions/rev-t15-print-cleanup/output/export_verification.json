@@ -40,17 +40,33 @@
     "no_capsules": true,
     "tail_Bridge_cap_screw_-36.0": true,
     "tail_Bridge_cap_screw_36.0": true,
-    "two_top_fasteners": true,
+    "two_internal_bridge_fasteners": true,
+    "no_lid_fasteners_or_sleeves": true,
     "thin_lid_3mm": true,
-    "lid_has_metal_load_bypass": true,
+    "internal_heads_clear_lid": true,
+    "lid_no_underside_nubs": true,
+    "lid_flat_3mm_envelope": true,
+    "lid_inset_84mm_width": true,
+    "side_seating_ledge_-1": true,
+    "side_seating_ledge_1": true,
+    "rear_channel_retaining_lip": true,
+    "rear_channel_vertical_air": true,
+    "front_channel_retaining_lip": true,
+    "front_channel_vertical_air": true,
+    "heat_and_print_error_length_budget": true,
+    "heat_and_print_error_height_budget": true,
+    "channel_overlap_after_full_cold_float": true,
+    "lid_273_pose_removal_path": true,
+    "lid_fully_outside_chassis_at_90mm": true,
+    "expanded_panel_no_installed_collision": true,
     "tail_ASA_metal_eye_-14.0": true,
     "tail_ASA_metal_eye_14.0": true,
     "tail_ASA_hinge_screw_True_-9": true,
     "tail_ASA_hinge_screw_True_9": true,
     "pulley360_sweep_clear": true
   },
-  "check_count": 47,
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "check_count": 63,
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "changed_parts": [
     "ASA_Main_tray",
     "ASA_Roof_bridge",
@@ -70,8 +86,6 @@
     "Bridge_cap_screw_36.0",
     "Bridge_captive_nut_-36.0",
     "Bridge_captive_nut_36.0",
-    "Bridge_cover_sleeve_-36.0",
-    "Bridge_cover_sleeve_36.0",
     "Bridge_head_washer_-36.0",
     "Bridge_head_washer_36.0",
     "Bridge_post_washer_-36.0",
@@ -102,19 +116,19 @@
     "Stock_rear_spacer_17.4625",
     "Stock_spring_crossbar"
   ],
-  "nominal_pair_tests": 198,
+  "nominal_pair_tests": 194,
   "collisions": [],
   "intended_thread_contacts": [],
   "tails": [
     {
       "screw": "Bridge_cap_screw_-36.0",
       "nut": "Bridge_captive_nut_-36.0",
-      "tail_mm": 2.000000000000014
+      "tail_mm": 3.000000000000014
     },
     {
       "screw": "Bridge_cap_screw_36.0",
       "nut": "Bridge_captive_nut_36.0",
-      "tail_mm": 2.000000000000014
+      "tail_mm": 3.000000000000014
     },
     {
       "screw": "ASA_metal_eye_-14.0",

@@ -1,6 +1,6 @@
 {
-  "revision": "T15.1 separate steel spring bridge",
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "revision": "T15.3 internal steel spring bridge",
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "passed": true,
   "checks": {
     "max_spring_within_catalog": true,
@@ -51,7 +51,8 @@
     "roof_minimum_section_modulus_mm3": 34.610876327207926,
     "roof_rib_mm": 0,
     "nonstructural_lid_thickness_mm": 3,
-    "top_fasteners": 2,
+    "lid_fasteners": 0,
+    "internal_bridge_fasteners": 2,
     "physical_proof": false
   },
   "spring_cases": [
@@ -85,7 +86,7 @@
       "crosspin_bending_MPa": 226.2984097836902,
       "crosspin_deflection_mm": 0.04167325626596973,
       "roof_spreader_bearing_MPa": 1.1859861058773833,
-      "roof_pocket_punch_shear_MPa": 1.090127641862515
+      "roof_pocket_punch_shear_MPa": 0.4512249946170843
     },
     {
       "force_N": 209.066416,
@@ -117,7 +118,7 @@
       "crosspin_bending_MPa": 305.6329103030368,
       "crosspin_deflection_mm": 0.05628284620535833,
       "roof_spreader_bearing_MPa": 1.6017628469627658,
-      "roof_pocket_punch_shear_MPa": 1.4722988292436512
+      "roof_pocket_punch_shear_MPa": 0.6094130685147705
     },
     {
       "force_N": 313.599624,
@@ -149,7 +150,7 @@
       "crosspin_bending_MPa": 458.4493654545552,
       "crosspin_deflection_mm": 0.08442426930803751,
       "roof_spreader_bearing_MPa": 2.402644270444149,
-      "roof_pocket_punch_shear_MPa": 2.208448243865477
+      "roof_pocket_punch_shear_MPa": 0.9141196027721558
     }
   ],
   "box_sidewall_only_bending_MPa": 3.5552953215934706,

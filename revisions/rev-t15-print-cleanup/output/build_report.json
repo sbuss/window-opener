@@ -1,6 +1,6 @@
 {
-  "revision": "T15.1",
-  "native_sha256": "9536a643063b097dc58bbf5f1611a38108eb534bac4be1a905fe92b44af6ead5",
+  "revision": "T15.3",
+  "native_sha256": "a2ba79457a52c9d058ad644271de1159da0a4e18518803f86c231da63bd5e69b",
   "source_hashes": {
     "revisions/rev-t14-asa-box/cad/transom_asa_t14.FCStd": "80fd7b85da2556cb4bd4d72ab63298918327c29c9719b14cb58f7fda6c899ac4",
     "revisions/rev-t14-asa-box/cad/transom_asa_t14.step": "6e82e040028d979c6f00560c18b7b0d48e0b9cfe0477c80bff6689990cfa6c17",
@@ -27,12 +27,10 @@
     "Hall_lead_1",
     "Bridge_cap_screw_-36.0",
     "Bridge_head_washer_-36.0",
-    "Bridge_cover_sleeve_-36.0",
     "Bridge_captive_nut_-36.0",
     "Bridge_post_washer_-36.0",
     "Bridge_cap_screw_36.0",
     "Bridge_head_washer_36.0",
-    "Bridge_cover_sleeve_36.0",
     "Bridge_captive_nut_36.0",
     "Bridge_post_washer_36.0"
   ],
@@ -44,9 +42,9 @@
       "dimensions_mm": [
         90.0,
         164.5,
-        72.85000000000008
+        75.85000000000007
       ],
-      "volume_mm3": 343379.06354231876,
+      "volume_mm3": 346115.9155065134,
       "rotation_axis": "x",
       "rotation_deg": 90
     },
@@ -55,11 +53,11 @@
       "file": "02_roof",
       "quantity": 1,
       "dimensions_mm": [
-        90.0,
-        154.87,
-        6.999999999999988
+        84.0,
+        147.5,
+        3.0000000000000173
       ],
-      "volume_mm3": 39417.10816896107,
+      "volume_mm3": 35282.56055425404,
       "rotation_axis": "x",
       "rotation_deg": -90
     },
@@ -116,6 +114,7 @@
     "viewer_motion_verification.json",
     "camera_verification.json",
     "visibility_verification.json",
-    "browser_verification.json"
+    "browser_verification.json",
+    "lid_service_checks.json"
   ]
 }

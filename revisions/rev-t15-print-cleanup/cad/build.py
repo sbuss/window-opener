@@ -29,6 +29,7 @@ def add(n,s,group='adapter',sku='Printed ASA',note='',moving=False):
  assert s.isValid()and len(s.Solids)==1,(n,'invalid')
  items[n]=dict(name=n,shape=s.removeSplitter(),group=group,sku=sku,note=note,color=[.24,.55,.68]if sku=='Printed ASA'else[.73,.76,.79],opacity=1,spring_moving=moving)
 def change(n,s,**kw):
+ assert s.isValid()and len(s.Solids)==1,(n,'invalid replacement')
  items[n].update(shape=s,**kw);items[n].pop('native_nominal',None)
 removed=['ASA_Front_jaw','ASA_Rear_hanger','Hall_carrier_ASA','ASA_pickup_screw','ASA_pickup_screw_washer','ASA_pickup_nut','ASA_pickup_spreader']
 for n in removed:items.pop(n)
@@ -50,14 +51,11 @@ for n in ['Front_slot_bottom_washer','Front_slot_jamnut']:
  sh=items[n]['shape'].copy();sh.translate(V(0,12-T,0));change(n,sh)
 from thin_lid import apply as apply_thin_lid
 apply_thin_lid(A,Part,P,items,add,change,box,cyl,washer,nut,xzface,rounded)
-# Put the Hall sensor directly on the structural roof edge at the bottom of
-# the magnet circle. No arm, pickup bracket or attachment screws.
+# The Hall sensor stays on the fixed front channel; the lid has no wiring.
 roof=items['ASA_Roof_bridge']['shape'].copy()
-roof=roof.fuse(box(-4,P['body_roof_seat_y_mm'],-22,8,3,1.87)).removeSplitter()
-change('ASA_Roof_bridge',roof,note='3mm nonstructural lid with integral edge Hall pad;separate stock steel spring crossbar;two shared screws and rear tongues.')
 sensor=items['DRV5033_body_envelope']['shape'].copy()
 sensor.translate(V(48,-51.338,1.8))
-change('DRV5033_body_envelope',sensor,group='follower',spring_moving=True,note='Hall pickup bonded to integral roof-edge pad;0.2mm adhesive gap;3.3mm nominal case-to-bare-magnet axial gap.')
+change('DRV5033_body_envelope',sensor,group='follower',spring_moving=True,note='Hall pickup bonded to fixed front-channel face;0.2mm adhesive gap;3.3mm nominal case-to-bare-magnet axial gap.')
 cap=box(-2.5,-70,-37,5,7,3.2)
 change('Head_100nF_envelope',cap,group='follower',spring_moving=True,note='Decoupling capacitor bonded/potted inside housing;wires enter around the exposed front edge.')
 for n in list(items):
@@ -98,7 +96,7 @@ for x in(-17.4625,17.4625):
  change('ASA_U_washer_'+str(x),washer(9,3.4,1.6,(x,Y-T-9.6,-163.5)))
  sh=items['Rear_U_nut_'+str(x)]['shape'].copy();sh.translate(V(0,.625,0));change('Rear_U_nut_'+str(x),sh)
 P.pop('asa_pickup_mount_xz_mm',None);P.pop('asa_rear_saddle_radius_mm',None)
-P.update(revision='T15.1 — thin lid and two screws',status='T15.1 digital prototype;physical commissioning required',front_capture_note='3.175mm stock drilled steel plate with retained steel eyes and shoulder pin',custom_metal_parts=3,
+P.update(revision='T15.3 — screwless sliding lid',status='T15.3 digital prototype;physical commissioning required',front_capture_note='3.175mm stock drilled steel plate with retained steel eyes and shoulder pin',custom_metal_parts=3,
  front_mount_material='1018 steel3.175mm',front_mount_stock_size_mm=[50.8,53.975,T],
  rear_mount_material='A36 steel3.175mm',rear_mount_stock_size_mm=[38.1,38.1,50.8,T],
  rear_hinge_fixed_tilt_deg=0,hinge_nominal_open_deg=180,
@@ -112,7 +110,10 @@ for f in(R/'print').glob('06_pickup_bracket*'):f.unlink()
 for n,(file,angle,axis)in masters.items():
  sh=items[n]['shape'];sh.exportStep(str(R/'print'/(file+'_installed.step')))
  pr=sh.copy();pr.rotate(V(),V(1,0,0),angle);b=pr.optimalBoundingBox(False);pr.translate(V(-b.XMin,-b.YMin,-b.ZMin))
- pr.exportStep(str(R/'print'/(file+'.step')));MeshPart.meshFromShape(Shape=pr,LinearDeflection=.04,AngularDeflection=.12,Relative=False).write(str(R/'print'/(file+'.stl')))
+ pr.exportStep(str(R/'print'/(file+'.step')))
+ mesh=MeshPart.meshFromShape(Shape=pr,LinearDeflection=.04,AngularDeflection=.12,Relative=False)
+ assert mesh.isSolid()and not mesh.hasNonManifolds(),(file,'nonmanifold print')
+ mesh.write(str(R/'print'/(file+'.stl')))
  b=pr.optimalBoundingBox(False);print_rows.append(dict(name=n,file=file,quantity=1,dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=sh.Volume,rotation_axis=axis,rotation_deg=angle))
 for key in('A','B'):
  n='LIMIT_collar_half_'+key;sh=items[n]['shape'].copy()
@@ -139,7 +140,7 @@ for n,q in items.items():
   part={k:q[k]for k in ['name','group','sku','note','color','opacity','spring_moving']}|dict(vertices=[[round(c,4)for c in v]for v in vs],faces=[list(f)for f in fs])
  parts.append(part)
 doc.recompute();doc.saveAs(str(native));Part.export([o for o in obs if o.Role not in('glazing','axes')],str(R/'cad/transom_t15.step'))
-# Tray section remains valid;roof section retains the load bridge and new pad.
+# Tray section remains valid;roof section is display-only.
 F=P['floor_inside_y_mm'];tray=items['ASA_Main_tray']['shape'];cut=tray.cut(box(-46,F+3,-169.5,24,P['body_roof_seat_y_mm']-F+3,154.5))
 me=MeshPart.meshFromShape(Shape=cut,LinearDeflection=.15,AngularDeflection=.15,Relative=False);vs,fs=me.Topology
 parts.append(dict(name='ASA_Main_tray_cutaway',group='follower',sku='Display-only section',note='Current chassis section;not a print part',color=[.24,.55,.68],opacity=1,spring_moving=True,vertices=[[round(c,4)for c in v]for v in vs],faces=[list(f)for f in fs]))
@@ -148,7 +149,7 @@ me=MeshPart.meshFromShape(Shape=cut,LinearDeflection=.15,AngularDeflection=.15,R
 parts.append(dict(name='ASA_Roof_cutaway',group='follower',sku='Display-only section',note='Section of current roof;not a print part',color=[.24,.55,.68],opacity=1,spring_moving=True,vertices=[[round(c,4)for c in v]for v in vs],faces=[list(f)for f in fs]))
 P['asa_prints']=print_rows
 (R/'cad/parameters.json').write_text(json.dumps(P,indent=2)+'\n');(R/'output/model_data.json').write_text(json.dumps(dict(parameters=P,parts=parts),separators=(',',':')))
-report=dict(revision='T15.1',native_sha256=sha(native),source_hashes=source_hashes,custom_parts=list(masters)+['Stock_front_plate','Stock_rear_angle','Stock_spring_crossbar','DRV5033_body_envelope','Head_100nF_envelope']+['Hall_lead_'+str(i)for i in(-1,0,1)]+[n for n in items if n.startswith('Bridge_')],print_parts=print_rows,removed_names=removed,physical_validation=False,passed=False)
+report=dict(revision='T15.3',native_sha256=sha(native),source_hashes=source_hashes,custom_parts=list(masters)+['Stock_front_plate','Stock_rear_angle','Stock_spring_crossbar','DRV5033_body_envelope','Head_100nF_envelope']+['Hall_lead_'+str(i)for i in(-1,0,1)]+[n for n in items if n.startswith('Bridge_')],print_parts=print_rows,removed_names=removed,physical_validation=False,passed=False)
 (R/'output/build_report.json').write_text(json.dumps(report,indent=2)+'\n')
 assert all(sha(ROOT/p)==h for p,h in source_hashes.items())
 print('T15_EXPORTED',len(obs),'objects',flush=True)

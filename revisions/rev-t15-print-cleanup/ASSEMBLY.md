@@ -52,28 +52,42 @@ The exact predrilled hole layout is not stock; drilling/filing is required.
 Cut lengths,coating,delivery and tax are not quoted here.
 
 
-## Thin lid and two-fastener bridge
+## Screwless sliding lid and internal steel bridge
 
-The3mm ASA lid carries no global spring bending load. Buy1018 steel flat bar,
+The3mm ASA lid carries no spring load. Buy1018 steel flat bar,
 1/8 x1-1/2 inches,cut3-1/2 inches long (3.175x38.1x88.9mm). Drill two4.6mm
 holes at72mm centers and the11.5x17.5mm spring adjustment slot shown in
 `templates/spring_crossbar_template.svg`. Deburr and coat it. Its underside
 stays at the original spring seat,so spring length and preload are retained.
 
-Put the two captive M4 nuts and12OD washers into the two chassis post pockets.
-Install the steel crossbar into its seats,then put a stock4IDx6ODx10mm metal
-sleeve over each hole. Slide the lid's rear tongues into the rear sockets and
-lower its two6.6mm holes over the sleeves. Retain everything with two M4x25
-socket screws and12OD washers. Their2mm tails are checked in CAD. The sleeves
-stand0.141mm above the nominal cover surface;the washer/head loads pass through
-metal instead of bending or tightly compressing the thin lid. Use the locknuts
-and snug the assembly without crushing the ASA posts.
+Insert the two captive M4 nuts and12OD washers into the chassis post pockets.
+Seat the steel crossbar,then fasten it directly with two M4x20 ISO7380-1 button-head screws and
+12ODx1mm head washers. Their nominal thread tails are3mm. The heads are
+1.159mm below the lid underside. No10mm cover sleeves are required. Snug the
+locknuts without crushing the ASA posts. Spring force passes through the
+steel crossbar -> head washers/screws -> captive nuts/post washers -> chassis
+posts. It does not pass through the sliding cover.
 
-Spring force goes into steel crossbar -> metal sleeves/head washers -> screws
--> captive nuts/post washers -> chassis wall posts. The lid is captured by
-those same two screws,located laterally by the sleeves,and held down at the
-rear by its tongues. Six old roof screws and their hardware are removed;there
-are two top fasteners total. Switch collars and motor/bearing mounts remain.
+Slide the lid toward negative X from the right side into the front/rear wall
+grooves. Its open spring slot is on the left edge and passes around the fixed
+drawbolt. The left wall stops insertion;the right side remains open. To remove,
+pull toward positive X for90mm. Leave the spring,bridge screws,sensor and
+wiring in place. Allow at least90mm unobstructed side access at installation.
+A continuous shallow rear underside relief clears the hinge washers during
+sliding;it does not capture any hardware. No cover fasteners,clips or nubs are needed. The open slot is a service cutout,
+not a sealed dust/water barrier.
+
+Grooves are3.5mm high around a3mm panel. Fore/aft end clearance totals1.6mm
+(0.8mm nominal each end). Nominal lip overlap is3.2mm and remains2.4mm after
+full cold fore/aft float. With an assumed120µm/m/K CTE,50K differential heating
+and0.4mm combined printing error,the remaining calculated gaps are0.315mm
+fore/aft and0.082mm vertically. Expansion across X is free toward the open side.
+These assumptions screen fit only;actual filament,shrinkage,warping and hot
+sliding must be checked on the print. Do not wedge or tightly press-fit the lid.
+
+The Hall sensor bonds to the fixed front channel at the retained magnet datum;
+it is not on the lid and does not need unplugging for service. The actual
+channel/lid CAD,91 withdrawal positions at3 rocking states (273 poses) and expanded-panel clearance
+are in `output/lid_service_checks.json`.
 
 [Crossbar stock,OnlineMetals4807](https://www.onlinemetals.com/en/buy/carbon-steel/0-125-x-1-5-carbon-steel-rectangle-bar-1018-cold-finish/pid/4807)
-· [10mm sleeves,goBILDA1502-0006-0100](https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-10mm-length-4-pack/)
