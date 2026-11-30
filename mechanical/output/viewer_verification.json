@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "native_sha256": "dceb808c3f733353be280607f186faea63c07b1f205a6327964e3e68d8bc08be",
+  "checks": {
+    "same_parameters": true,
+    "all_parts": true,
+    "stock_straps_visually_distinct_from_ASA": true,
+    "two_stock_plates": true,
+    "centered_spring": true,
+    "all_triangle_indices_exact": true,
+    "float32_error_under_0_00004mm": true,
+    "no_decimation": true,
+    "source_milestones_unchanged": true,
+    "all_page_assets_local_and_present": true,
+    "javascript_syntax": true
+  },
+  "exact_triangles": 632594,
+  "max_float32_error_mm": 7.61718749231477e-06,
+  "local_links_checked": 16,
+  "preserved_files": [
+    "mechanical/reference/baseline/cad/transom_t16.FCStd",
+    "mechanical/reference/baseline/cad/transom_t16.step",
+    "mechanical/reference/baseline/output/model_data.json",
+    "mechanical/reference/baseline/print/01_chassis.stl",
+    "mechanical/reference/baseline/print/02_roof.stl",
+    "mechanical/reference/baseline/print/07_collar_A.stl",
+    "mechanical/reference/baseline/print/07_collar_B.stl"
+  ]
+}

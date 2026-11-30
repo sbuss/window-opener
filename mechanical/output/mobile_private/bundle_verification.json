@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "revision": "T17.2 mobile display",
+  "html_bytes": 5852186,
+  "html_sha256": "08de87a53ac7eb319ced49d4472e6c62ba79968872803d6af3682f2b9e400300",
+  "native_sha256": "dceb808c3f733353be280607f186faea63c07b1f205a6327964e3e68d8bc08be",
+  "self_contained": true,
+  "HTML_fragment": true,
+  "network_requests_required": false,
+  "geometry_simplified": false,
+  "delivery": "private browser page",
+  "native_and_print_files_unchanged": true,
+  "browser_interaction_tested": false
+}

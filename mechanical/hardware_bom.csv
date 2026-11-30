@@ -1,0 +1,35 @@
+Specification,Installed quantity in changed assemblies,Buy/source link,Notes
+1137-0002-0001 trimmed,2,https://www.gobilda.com/1137-series-steel-flat-grid-bracket-2-1-2-pack/,Purchased2.5mm steel T-grid bracket;one straight tip cut at19mm beyond mounting row. All three used holes are factory holes. Spring is16mm forward of32mm mounting row.; Second independent2.5mm steel ply;flat contact and common bolt/washer clamp. No bonded5mm section credit.
+1401-0043-0032,1,https://www.gobilda.com/1401-series-2-side-2-post-clamping-mount-43mm-width-32mm-bore/,Purchased32mm clamp rotated to provide two M4 holes upward and downward;stock clamp screw included. No drilling.
+1502-0006-0050,2,https://www.gobilda.com/1502-series-4mm-id-spacer-6mm-od-5mm-length-4-pack/,Stock5mm spacer;0.5mm washer above gives5.5mm axle-height offset.
+1521-0008-0020,1,https://www.gobilda.com/6mm-id-x-8mm-od-spacers/,Retained2mm front race spacer;0.11mm nominal front endplay.
+1521-0008-0040,1,https://www.gobilda.com/6mm-id-x-8mm-od-spacers/,Stock4mm spacer;nominal0.10mm clearance to rear inner race.
+1614-0016-0006,1,https://www.gobilda.com/dual-bearing-pillow-block-6mm-bore/,"Stock dual-bearing6mm block,nominal32ODx16wide. Two supplier-installed bearings;11mm centre spacing. No machined enclosure bearing fits. Source CAD nominal only;no manufacturer hot/load capacity published."
+2807-0609-0250,1,https://www.gobilda.com/2807-series-stainless-steel-shim-6mm-id-x-9mm-od-0-25mm-thickness-12-pack/,Stock0.25mm shim matches0.25mm wheel/Nub shift;front nominal gap stays0.11mm.
+AMPG ZSUM4.5X7-3-188,1,https://accu-components.com/pl/cylindryczne-dystansowe/765412-ZSUM4-5X7-3-188,"Stock4.5ODx3.2IDx7mm stainless guide,free sliding on M3 bolt inside short spring;keeps coil centered. No cutting or axial preload."
+DIN9021 M6 18OD x1.6,2,https://www.mcmaster.com/screws/,Wide stock M6 washer under the ASA saddle.
+Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
+Lee LCM125DA01M,1,https://www.leespring.com/compression-specific-new/425281,"Stock12mm free,7.55OD,1.25wire,28.852N/mm. Nominal preload preserves prior hinge moment. Coil detail illustrative;clearance uses full envelope."
+M2 DIN9021 washer6ODx0.8,1,https://www.mcmaster.com/washers/,Large washer bridges steel4mm factory hole or spreads PCB clamp pressure.
+M2 nyloc nut,1,https://www.mcmaster.com/locknuts/,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.
+M2x14 DIN912 A2,1,https://www.mcmaster.com/socket-head-screws/,"Screw enters from underside;head below lower washer,locknut above PCB. This keeps the projecting threaded end away from the bearing. Snug only;friction mount for5g sensor,not a structural joint."
+M3 DIN125 washer7ODx0.5,2,https://www.mcmaster.com/washers/,Small7mm OD clears the yoke/pulley gap.; Small upper spring seat attached to moving bolt.
+M3 DIN433 washer6ODx0.5,1,https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4,Stock6mm OD washer beneath two-ply steel anchor;clears tire.
+M3 locknut DIN985 A2,1,https://www.mcmaster.com/nuts/,ExistingM3 locknut below metal anchor;adjust to measured loaded spring length.
+M3x50 DIN912 A2,1,https://boltdepot.com/Product-Details?product=6389,Stock50mm bolt;preload adjusted by lower locknut;not a rigid spring stop.
+M4 DIN433 washer8ODx0.5,4,https://www.mcmaster.com/washers/,Stock thin washer completes5.5mm clamp-floor standoff.; Reuse remaining two old bridge washers;1mm reserve to modeled thread-core end.
+M4 locknut DIN985 A2,6,https://www.mcmaster.com/nuts/,M4 locknut.
+M4 washer 12OD x1,12,https://www.mcmaster.com/washers/,Recessed steel load spreader under stock spacer;top remains at original floor datum.; Stock flat bearing washer.; Existing12ODwasher moved into1mm underside floor recess.; 12OD load spreader.
+M4 washer9ODx1,2,https://www.mcmaster.com/washers/,
+M4x10 ISO7380-1 A2,2,https://boltdepot.com/Product-Details?product=6623,5mm steel plus0.5mm head washer;4.5mm nominal thread engagement;1mm reserve to modeled thread-core end.
+M4x16 DIN7991 A2,2,https://www.mcmaster.com/screws/,Shortened fixed-leaf screw for3.175mm steel angle;16mm overall.
+M4x20 DIN912 A2,2,https://www.mcmaster.com/screws/,M4x20 socket screw;underside1mm washer recessed in floor;4.5mm thread engagement.
+M4x20 ISO7380-1 A2,2,https://www.mcmaster.com/screws/,Direct metal head bearing on4mm upper plate;1.52mm nominal tail beyond locknut.
+M4x25 DIN7991 A2,2,https://www.mcmaster.com/screws/,"Stock flat-head hinge screw, M4x25 overall;4mm nominal projection beyond locknut."
+M4x25 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock M4 socket screw; length excludes head.
+Maker PLATE-STRIP-3,1,https://makerstore.cc/product/3-hole-joining-plate/,Stock60x18x4mm6105-T5 straight plate;factory outer holes carry clamp screws. No drilling or filing.
+Maker PLATE-T-5 modified,1,https://makerstore.cc/product/5-hole-t-joining-plate/,Stock60x60x4mm6105-T5 T plate;trim stem only;factory outer holes take clamp screws and factory stem hole takes spring bolt. No new or elongated holes.
+OnlineMetals9911 cut50.8mm and drill,1,https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
+Pololu1980 nylon spacer5ODx3.3IDx2L,1,https://www.pololu.com/product/1980,Insulates PCB underside from steel. Center screw within4mm factory hole;placement remains adjustable.
+Waveshare9522,1,https://www.waveshare.com/product/hall-sensor.htm,"Purchased49E+LM393 continuous Hall board. Conservative29.2x15.5mm PCB envelope;published sizes conflict. Used2mm hole is located over existing4mm steel hole atX-8,Z-24.31;second hole unused. Confirm received board layout;not a drilling template."
+goBILDA1522-0010-0080,2,https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.

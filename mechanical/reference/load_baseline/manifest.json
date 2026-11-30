@@ -1,0 +1,8 @@
+{
+  "source_commit": "07f7eea",
+  "sha256": {
+    "model_data.json": "8181966103a64e540c79fa8b087f0fece5cd0a470eae0600066012ce516b6677",
+    "section_properties.json": "e14036192e40d518e9964caaf847437a0c703002fb0ae46237ce5ae6f62e2106",
+    "engineering_sections.json": "ab58063a3c1afffb0eaa4e4d32c16c2694d844df9c30589beb16d54b59bce8c6"
+  }
+}

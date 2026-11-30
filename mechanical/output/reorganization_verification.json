@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "native_sha256": "dceb808c3f733353be280607f186faea63c07b1f205a6327964e3e68d8bc08be",
+  "all_part_meshes_identical": true,
+  "part_mesh_count": 165,
+  "all_four_STLs_identical": true,
+  "hosted_viewer_HTML_identical": true,
+  "checks": {
+    "export_verification": true,
+    "motion_checks": true,
+    "sensor_mount_checks": true,
+    "delivery_verification": true
+  }
+}

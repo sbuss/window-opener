@@ -1,3 +1,9 @@
+## Stable project layout — 2026-11-30
+
+Active mechanical and electronic work now lives in `mechanical/` and `electronics/`; earlier material is under `archive/`. The current CAD uses stable `assembly.FCStd` and `assembly.step` names. The printer handoff is `mechanical/print/opener-print-files.zip`. Active source includes its build inputs and helpers, so regeneration no longer imports archived revision folders.
+
+Validation: native CAD, exports, firmware builds and current documentation links pass checks after relocation. All 165 saved part meshes and all four STLs match the previous geometry exactly. The hosted viewer HTML is byte-identical. Mechanical behavior and thermal settings are unchanged.
+
 ## M5.3 documented thermal protection —2026-11-30
 
 User rejected undocumented thermal thresholds. Withdraws both historical65°C/50°C and proposed75°C/65°C external-NTC settings;no substitute numerical case-temperature cutoff/reset is implemented. ExternalNTC remains diagnostic with electrical fault checks. TI-documentedDRV8874 thermal shutdown/nFAULT remains active;firmware still latches driver faults and requires localSTOP acknowledgement/cooldown/fresh command,never automatic restart. Neither chipTSD nor an externalNTC reading is treated as a complete-enclosure operating rating.

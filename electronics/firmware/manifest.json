@@ -1,0 +1,41 @@
+{
+  "revision": "M5.3",
+  "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app",
+  "core": "esp32:esp32 3.3.12",
+  "toolchain_lock_sha256": "3945538698d19fd6dd6d9b002f5b759ed01fe5cdf7b7e766a3f94e1d449a1544",
+  "transport": "Matter.selectNetwork(MATTER_NETWORK_WIFI); BLE supplies Wi-Fi credentials; Thread not selected",
+  "factory_flash_offset": "0x0",
+  "encoder_enabled_by_default": true,
+  "pulley_pulses_per_revolution": 8,
+  "external_NTC_temperature_trip_C": null,
+  "external_NTC_temperature_reset_C": null,
+  "thermal_protection": "DRV8874 manufacturer hardwareTSD/nFAULT;externalNTC telemetry only",
+  "temperature_measurement": "ExternalNTC at driver package;not ambient temperature",
+  "physical_execution": "not performed",
+  "build_summary": [
+    "Sketch uses 2706420 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
+    "Global variables use 139252 bytes (42%) of dynamic memory, leaving 188428 bytes for local variables. Maximum is 327680 bytes."
+  ],
+  "binaries": {
+    "M5.ino.bin": {
+      "bytes": 2706576,
+      "sha256": "9dcbd43422238fd1b75d07ae072093ae594815b46138fc33a6fb469f199e7960"
+    },
+    "M5.ino.bootloader.bin": {
+      "bytes": 20720,
+      "sha256": "a2ebc2b16ef67609d6bbbe542195b07f449c708943b5cf5307d4bef05e56d200"
+    },
+    "M5.ino.merged.bin": {
+      "bytes": 4194304,
+      "sha256": "a2204ffcd09180e7debe0bf4001d0a81152047ff45b5d78ac65f009c29c6f2ee"
+    },
+    "M5.ino.partitions.bin": {
+      "bytes": 3072,
+      "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd"
+    }
+  },
+  "sources": {
+    "firmware/M5/M5.ino": "90fb22c1b292bb618faeb1d8667d3c7db42c674ebe75f91cea341353c02c6247",
+    "firmware/M5/controller.h": "6d318eccfd1c139c9bbbb8720e9798e4a53988e8a07b48c5785590140509195a"
+  }
+}

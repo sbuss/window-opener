@@ -2,7 +2,7 @@
 
 A retrofit motor drive for a manually operated transom window. A spring-loaded rubber wheel turns the existing pulley. An ESP32 controller provides wall-switch operation and Google Home control through Matter over Wi-Fi.
 
-![Opener assembly with the housing cut away](revisions/rev-t17-bearing-spring/output/cutaway.png)
+![Opener assembly with the housing cut away](mechanical/output/cutaway.png)
 
 ## How it works
 
@@ -19,12 +19,22 @@ The current controller fits a separate wall-switch box. Moving it into the opene
 | What you need | Where to find it |
 |---|---|
 | Interactive CAD | [Private viewer](https://transom-cad-phone.cheerydrift32.chatgpt.site) |
-| Editable mechanical model | [FreeCAD assembly](revisions/rev-t17-bearing-spring/cad/transom_t17.FCStd) |
-| Mechanical exchange model | [STEP assembly](revisions/rev-t17-bearing-spring/cad/transom_t17.step) |
-| Files for your printer | [Four STLs and printing instructions](revisions/rev-t17-bearing-spring/print/window_opener_ASA_for_printer.zip) |
-| Parts | [Parts lists and suppliers](PARTS_TO_BUY.md) |
-| Controller, PCB and firmware | [Electronics guide](controls/thread-m5/README.md) |
-| Firmware build instructions | [Build setup](controls/thread-m5/BUILDING.md) |
+| Editable mechanical model | [FreeCAD assembly](mechanical/cad/assembly.FCStd) |
+| Mechanical exchange model | [STEP assembly](mechanical/cad/assembly.step) |
+| Files for your printer | [Four STLs and printing instructions](mechanical/print/opener-print-files.zip) |
+| Parts | [Parts lists and suppliers](docs/parts.md) |
+| Controller, PCB and firmware | [Electronics guide](electronics/README.md) |
+| Firmware build instructions | [Build setup](electronics/BUILDING.md) |
+
+## Repository layout
+
+```text
+mechanical/    CAD, print files, parts and preview
+electronics/  PCB, firmware, tests and build setup
+docs/         Parts guide
+scripts/      Preview server and export verification
+archive/      Earlier designs
+```
 
 ## Status
 

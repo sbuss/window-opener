@@ -17,3 +17,13 @@ research/clamp-audit-2026-10-15/*_preview.png
 
 # Reproducible compiler downloads;versions/checksums/setup scripts are tracked.
 .toolchains/
+
+# Local viewer dependencies,private hosting checkout and render intermediates.
+mechanical/viewer/runtime/node_modules/
+mechanical/viewer/site/
+mechanical/output/mobile_private/*.tar.gz
+
+archive/output/qa/
+archive/research/*-audit-2026-10-15/*_preview.png
+
+electronics/firmware/build/

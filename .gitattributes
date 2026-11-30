@@ -26,3 +26,11 @@ revisions/rev-t7-measured-fit/research/*.step -text -diff
 
 # Preserve retained manufacturer board files and attribution byte-for-byte.
 controls/manual-m4/research/vendor/* -text -diff whitespace=-trailing-space,-blank-at-eof
+
+# Preserve archived and reference artifacts byte-for-byte after reorganization.
+archive/** -text
+mechanical/reference/** -text
+mechanical/procurement/** -text
+electronics/research/vendor/** -text
+mechanical/output/*.html -diff
+mechanical/output/model_data.json -diff
