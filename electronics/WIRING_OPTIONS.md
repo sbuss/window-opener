@@ -1,47 +1,46 @@
-# Controller placement and wiring — M5.3 decision record
+# Wiring: controller inside the opener
 
-The user established that the opener and wall switch are both in a hot sunroom. A cooler wall-box assumption is withdrawn. No undocumented externalNTC temperature cutoff or reset is implemented. TheNTC remains diagnostic and documentedDRV8874 hardwarethermal faults remain latched. SeeTHERMAL_GUIDANCE.md;no complete60°C assembly rating is claimed.
+The controller, motor driver, main fuse, bulk capacitor and transient suppressor are inside the ASA opener housing. The wall box contains only the OPEN/CLOSE toggle and physical STOP button. The PCB circuit and firmware behavior are unchanged.
 
-## Controller and driver at the opener
+![Power and control wiring](drawings/installation-wiring.svg)
 
-An external12V supply feeds the opener through one long two-conductor low-voltage power cable. The motor uses short local power leads. Hall5V/GND/OUT stay local. Both independentNC limit loops stay wired to the controller over short local runs. The Hall and limit sensors are outside the printed box,so they still need short leads through suitable entries;"one cable" means one long feed,not zero local sensor wiring. No mains voltage is introduced into the printed motor housing.
+## Plug-in power
 
-A wireless wall control sendsOPEN/CLOSE/STOP requests. Google Home/Matter remains another command source. Prefer a direct local radio path for the wall control so manual operation does not require a Google automation or internet. ESP-NOW is one feasible implementation on anESP32;it requires a compatible powered/battery wall transmitter and deliberate pairing/channel/retry design. A random Matter button is not a guaranteed direct-binding replacement. Google explicitly notes its app does not expose MatterBinding configuration for anOn/OffLightSwitch. No specific wireless switch or receiver has been selected,priced or implemented by this change.
+Use a **Mean Well GST160A12-R7B** factory-enclosed 12 V adapter, powered by an **Eaton P006-025** grounded NEMA 5-15P to IEC C13 cord. The 25 ft cord accommodates the approximately 20 ft route. Place the adapter horizontally on a fixed, ventilated support near the opener. Its stock 1 m DC lead plugs into the opener's **Kycon KPJX-PM-4S** receptacle. Leave a flexible service loop for housing movement. The power brick's weight must not hang from the opener, connector or cable.
 
-Keep a directly wiredNC STOP and local recovery controls at the opener. A wirelessSTOP is a radio request,not an electrical interruption of enable. Existing firmware requires physicalSTOP and local acknowledgement after faults,and a local acknowledgement after boot;remote commands cannot perform that recovery. A wireless version must retain reachable local controls or explicitly redesign this interaction before release. Existing endpoint,current,timeout and temperature protections stay local and independent of radio delivery. Loss of a radioSTOP packet must not be described as harmless simply because limits exist.
+Mains wiring stays entirely inside the manufactured cord and adapter. Do not cut their cables, put mains through the signal conduit, or place the adapter inside the printed opener. This design uses no bare mains terminals or custom AC power board.
 
-The wall transmitter needs its own battery or supply and a documented temperature range for its actual placement. Many domestic wall controls have lower temperature limits than theESP32 module;do not assume interchangeability from aMatter logo. These are selection requirements,not a reason to add long sensor wiring.
+Wire the numbered DC contacts, identifying them from the manufacturer's drawing and a continuity check:
 
-The existing100x55mmPCB is still packaged for the wall box. Integrating it into the opener requires a CAD/PCB packaging revision,antenna clearance,NTC placement,connector/service access and hot testing. This document recommends that architecture;it does not claim that those changes have already been made.
+| DC contact | Connect to |
+|---|---|
+| 1 and 4 | Join to +12 V, then the inline **5 A** fuse |
+| 2 and 3 | Join to 0 V / driver power GND |
 
-## Existing architecture: controller in the wall box
+Use short 18 AWG insulated leads on each connector pin, joining each polarity pair to the local 16 AWG power harness. Insulate every solder lug. The 11.5 A adapter rating supplies thermal margin; it does not change the 5 A fuse or the existing approximately 3.87 A nominal driver regulation.
 
-Power supply connects at the wall controller. Nine long conductors go toward the opener/window:
+After the main fuse, split positive to driver VIN and the PCB's low-current J1 pin 1. Split negative to driver GND-power and J1 pin 2. **Motor current bypasses J1 and the PCB signal headers.** Solder OUT1/OUT2 directly to the short local motor leads. Place the 470 µF capacitor and 1.5KE18CA TVS across driver VIN/GND; capacitor stripe goes to GND. Keep the capacitor's direct connections within 20 mm of the power pads and insulate its exposed leads. Secure the capacitor and closed fuse holder to the floor with the provided tie slots; their leads must not carry pulling loads.
 
-| Circuit | Conductors | Purpose |
-|---|---:|---|
-| Motor |2|Reversible motor power;these same wires determine direction. No separate motor-control line.|
-| Hall pickup |3|5V,ground,digitalpulse output.|
-| Two independentNC endpoints |4|Two separate out/return loops.|
+The GST160A was selected because the smaller GST60A loses startup-current capacity when derated for a hot room. The manufacturer GST160A curve still permits at least 50% of 11.5 A across its published horizontal low-line temperature range. That exceeds a conservative 5.3 A input budget. The selected AC cord is rated through 60°C; the jack through 75°C. These component ratings do not qualify the assembled opener's temperature. See [thermal guidance](THERMAL_GUIDANCE.md).
 
-Conduit is a routing/protection choice,not an electronics requirement in itself. The chosen cable,location and physical protection must suit the installation. Current routed design uses conduit and a flexible service loop. Do not connect the low-voltage circuits to mains conductors or assume an arbitrary bundled cable has suitable conductor sizes.
+## Wall controls: five thin wires
 
-This option has no wireless wall transmitter/battery;local buttons and physicalSTOP connect directly to the same controller. The board remains easier to service at the wall. Both locations still need their real temperature checked.
+Retain the selected momentary OPEN–OFF–CLOSE toggle and normally closed STOP pushbutton. Route five 22 AWG conductors approximately 20 ft, allowing installation slack and a loose movement loop. No PCB, motor driver or power jack is installed in the wall box.
 
-## Wired wall control with controller at the opener
+| Wire | Wall terminal | Controller terminal |
+|---|---|---|
+| 1 | Toggle common | J3 pin 1, 3V3 |
+| 2 | OPEN throw | J3 pin 2, CMD_OPEN |
+| 3 | CLOSE throw | J3 pin 3, CMD_CLOSE |
+| 4 | STOP common | J4 pin 1, 3V3 |
+| 5 | STOP NC | J4 pin 2, STOP_OK |
 
-An alternative keeps the controller at the opener but uses a thin5-conductor wall-control cable:OPEN,CLOSE,button common,and the existing separate2-wireNC STOP loop. This preserves the present electricalSTOP behavior. The12V power feed is still two motor-sized conductors. Total long routing would be7conductors instead of9,but only2 carry motor current and no Hall/limit signals run back to the wall. This is the simplest way to retain a directly wired wallSTOP if a cable is already being installed.
+Identify COM/NC and the toggle throws with a meter before wiring. A pressed STOP or broken STOP conductor removes hardware enable. Releasing STOP never resumes travel. OPEN/CLOSE and fault acknowledgement remain available at the wall without Wi-Fi. No wireless wall switch is required or implemented.
 
-## Power-feed sizing
+## Local sensors
 
-For a20ft one-way route,16AWG copper has about0.16ohm roundtrip resistance:approximately0.64V drop at4A,plus connection losses.14AWG reduces this to about0.10ohm/0.40V. Final selection must check startup voltage at the opener and the supply's actual placement/rating. Moving the driver does not remove the need for a motor-sized power cable.
+The Hall pickup connects locally to J6: pin 1 = 5 V, pin 2 = GND, pin 3 = digital OUT, pin 4 unused. The two endpoint switches retain independent COM/NC loops to J2: pins 1/2 = OPEN excitation/return; pins 3/4 = CLOSE excitation/return. Give the rotating switch collar a flexible loop. Put the NTC beside the driver IC, electrically insulated, on J5; it reports driver-area temperature and electrical sensor faults, not interior-air temperature for automation.
 
-## Sources checked2026-11-30
+Use the existing rear conduit entry for the low-voltage control and sensor leads. Keep them separated from the high-current motor pigtails inside the box. Clamp/strain-relieve cables before they reach their PCB terminals, protect them at every metal edge, and keep them out of the linkage and lid seat. No Hall, limit or motor wires run the full distance to the wall station.
 
-- https://docs.espressif.com/projects/esp-idf/en/stable/esp32/api-reference/network/esp_now.html
-- https://developers.home.google.com/matter/supported-devices
-- https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/
-- https://www.pololu.com/product/4035
-- https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf
-
-Status:no inventedNTC cutoff/reset;documenteddriver fault handling retained and host-tested;controller relocation and wireless wall control are proposed,not implemented or included as verified purchasable hardware.
+Before normal use, complete [commissioning](COMMISSIONING.md). Disconnect AC and unplug the DC connector before service; unplug 12 V before attaching USB.

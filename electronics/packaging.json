@@ -1,0 +1,104 @@
+{
+  "revision": "M5.4 / T18",
+  "controller_location": "Inside opener ASA housing, vertical side bay",
+  "pcb_mm": [
+    100,
+    55,
+    1.6
+  ],
+  "pcb_origin_xyz_mm": [
+    -55,
+    -113,
+    -60
+  ],
+  "pcb_u_axis": [
+    0,
+    0,
+    -1
+  ],
+  "pcb_v_axis": [
+    0,
+    1,
+    0
+  ],
+  "pcb_component_axis": [
+    1,
+    0,
+    0
+  ],
+  "mounting_holes_uv_mm": [
+    [
+      32,
+      5
+    ],
+    [
+      95,
+      46
+    ]
+  ],
+  "mounting_hole_diameter_mm": 3.2,
+  "underside_standoff_mm": 5,
+  "underside_solder_allowance_mm": 2,
+  "assembled_depth_from_pcb_underside_mm": 25,
+  "side_wall_outer_x_mm": -67,
+  "side_wall_inner_x_mm": -60,
+  "mount_screws": "M3x16 DIN912 A2",
+  "upper_insulators": "Pololu1980 nylon spacer5ODx3.3IDx2L",
+  "lid_bounds_xz_mm": [
+    -64,
+    42,
+    -170,
+    -28
+  ],
+  "lid_pocket_bounds_xz_mm": [
+    -64.9,
+    42.9,
+    -170.8,
+    -27.2
+  ],
+  "dc_input": "KPJX-PM-4S",
+  "dc_input_center_xy_mm": [
+    18,
+    -90
+  ],
+  "dc_input_contact_assignment": {
+    "1": "+12V",
+    "2": "GND",
+    "3": "GND",
+    "4": "+12V"
+  },
+  "supply": "GST160A12-R7B",
+  "ac_cord": "Eaton P006-025",
+  "long_power_route": "25ft factory AC cord to external adapter; stock1m DC lead to head",
+  "antenna": "Molex1461530100 2.4GHz FPC,MHF1",
+  "antenna_bounds_mm": [
+    [
+      -60,
+      -58.2
+    ],
+    [
+      -102,
+      -66.6
+    ],
+    [
+      -42,
+      -32.5
+    ]
+  ],
+  "antenna_cable_mm": [
+    95,
+    105
+  ],
+  "manual_wall_control": "Wired5-conductor OPEN/CLOSE/common and independent NC STOP loop",
+  "wireless_wall_control": false,
+  "pcb_circuit_changed": false,
+  "firmware_behavior_changed": false,
+  "physical_validation": false,
+  "mount_nuts": "M3 DIN985 A2",
+  "floating_mount_index": 2,
+  "floating_mount_total_slide_mm": 1.8,
+  "floating_mount_axial_play_mm": 0.15,
+  "mount_CTE_screen_K": 50,
+  "mount_ASA_CTE_per_K": 0.00012,
+  "mount_FR4_CTE_per_K": 1.7e-05
+}

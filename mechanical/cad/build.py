@@ -130,8 +130,8 @@ P.update(pickup_mount='Waveshare9522 board,singleM2 screw on existing steel hole
 
 # Rebuild the plain chassis without front spring posts or their nut pockets.
 BACK=-180.5;FRONT=-16.;ROOF=-52.2;H=V(*P['rear_hinge_axis_mm'])
-tray=xzface(rounded(-45,BACK,90,FRONT-BACK,3),F-10).extrude(V(0,ROOF-F+10,0))
-tray=tray.cut(box(-38,F,BACK+11,76,100,FRONT-BACK-10))
+tray=xzface(rounded(-67,BACK,112,FRONT-BACK,3),F-10).extrude(V(0,ROOF-F+10,0))
+tray=tray.cut(box(-60,F,BACK+11,98,100,FRONT-BACK-10))
 MZ=P['motor_mount_z_mm']+SHIFT
 for x in(-16,16):
  for z in(MZ,BZ):tray=tray.cut(cyl(2.3,12,(x,F-11,z))).cut(cyl(6.25,1.1,(x,F-1,z)))
@@ -139,19 +139,23 @@ for x in(-16,16):
 gx,gy=P['gland_center_xy_mm'];tray=tray.cut(cyl(8.25,16,(gx,gy,BACK-1),(0,0,1))).cut(cyl(15,10,(gx,gy,BACK+P['conduit_local_wall_mm']),(0,0,1)))
 tray=tray.cut(box(-17,H.y-4,BACK-1,34,12,12))
 for x in(-9,9):tray=tray.cut(cyl(2.4,14,(x,H.y-9,BACK-1),(0,0,1)))
-rim=xzface(rounded(-45,BACK,90,FRONT-BACK,3),ROOF-.2).extrude(V(0,3.2,0))
-rim=rim.cut(box(-38,ROOF-.3,BACK+11,76,5,FRONT-BACK-10)).cut(box(-42.8,ROOF-.01,-170.8,85.6,5,143.6)).cut(box(-17,H.y-4,BACK-1,34,12,12))
+rim=xzface(rounded(-67,BACK,112,FRONT-BACK,3),ROOF-.2).extrude(V(0,3.2,0))
+rim=rim.cut(box(-60,ROOF-.3,BACK+11,98,5,FRONT-BACK-10)).cut(box(-64.9,ROOF-.01,-170.8,107.8,5,143.6)).cut(box(-17,H.y-4,BACK-1,34,12,12))
 # The wheel-end transverse rail and sensor pad are deliberately absent.
-tray=tray.fuse(rim).cut(box(-50,F-11,-18.5,100,100,20)).removeSplitter()
+tray=tray.fuse(rim).cut(box(-75,F-11,-18.5,125,100,20)).removeSplitter()
+from controller_packaging import integrate
+lid=xzface(rounded(-64,-170,106,142,3),ROOF).extrude(V(0,3,0))
+tray,lid=integrate(R,P,items,add,change,tray,lid)
+change('ASA_Roof_bridge',lid,note='Nonstructural3mm flat drop-in lid;expanded side bay covers controller. No fasteners or spring hole.')
 change('ASA_Main_tray',tray,note='ASA enclosure;wheel-end top rail and sensor pad removed;front spring posts/nut pockets removed. Stock clamp and steel plate carry spring. Bearing/motor floor rows updated;M4 underside washer recesses.')
-P.update(revision='T17.2 — screw-mounted Hall board',status='Digital verification in progress',stock_bearing_post_centres_z_mm=[BZ],stock_bearing_centres_z_mm=[BC-5.5,BC+5.5],bearing_cartridge_center_z_mm=BC,wheel_overhang_mm=.25-(BC+5.5),wheel_center_z_mm=.25,motor_mount_z_mm=MZ,coupler_front_z_mm=CF,coupling_axle_insertion_mm=10.94,coupling_shaft_gap_mm=1.56,shaft_endpoints_z_mm=[-52.85,7.15],bearing_floor_pad_height_mm=5.5,spring_ledge_under_y_mm=SEAT,spring_crossbar_center_z_mm=BZ,spring_crossbar_stock_mm=[40,31.0,5],drive_mount_stacks={'bearing':'10mm ASA floor with recessed1mm lower washer;5mm spacer+0.5mm top shim;M4x20;4.5mm engagement','motor':'retained10mm spacer+M4x25;row shifted0.06mm rear'},anchor_factory_hole_centres_x_mm=[-16.,16.],anchor_spring_hole_offset_mm=16,anchor_sku='1137-0002-0001',anchor_spacer_height_mm=0,anchor_ply_thickness_mm=2.5,anchor_ply_count=2,anchor_screw_length_mm=10,anchor_thread_engagement_mm=4.5,front_axial_gap_mm=.11,rear_axial_gap_mm=.10,shaft_axial_endplay_mm=.21,asa_roof_posts=[],bridge_post_ceiling_mm=0,print_architecture='Four ASA prints;no printed front spring posts;stock bearing clamp and trimmed stock steel T-grid anchor',bearing_architecture='1401-0043-0032 clamp with upper/lower M4 pairs;5mm spacers and0.5mm lower shims;4.5mm screw engagement',spring_architecture='M3x50 spring tie pulls two stock2.5mm steel T-grid plates on metal bearing clamp',physical_validation=False)
+P.update(revision='T18 — controller inside ASA side bay',status='Digital verification in progress',stock_bearing_post_centres_z_mm=[BZ],stock_bearing_centres_z_mm=[BC-5.5,BC+5.5],bearing_cartridge_center_z_mm=BC,wheel_overhang_mm=.25-(BC+5.5),wheel_center_z_mm=.25,motor_mount_z_mm=MZ,coupler_front_z_mm=CF,coupling_axle_insertion_mm=10.94,coupling_shaft_gap_mm=1.56,shaft_endpoints_z_mm=[-52.85,7.15],bearing_floor_pad_height_mm=5.5,spring_ledge_under_y_mm=SEAT,spring_crossbar_center_z_mm=BZ,spring_crossbar_stock_mm=[40,31.0,5],drive_mount_stacks={'bearing':'10mm ASA floor with recessed1mm lower washer;5mm spacer+0.5mm top shim;M4x20;4.5mm engagement','motor':'retained10mm spacer+M4x25;row shifted0.06mm rear'},anchor_factory_hole_centres_x_mm=[-16.,16.],anchor_spring_hole_offset_mm=16,anchor_sku='1137-0002-0001',anchor_spacer_height_mm=0,anchor_ply_thickness_mm=2.5,anchor_ply_count=2,anchor_screw_length_mm=10,anchor_thread_engagement_mm=4.5,front_axial_gap_mm=.11,rear_axial_gap_mm=.10,shaft_axial_endplay_mm=.21,asa_roof_posts=[],bridge_post_ceiling_mm=0,print_architecture='Four ASA prints;no printed front spring posts;stock bearing clamp and trimmed stock steel T-grid anchor',bearing_architecture='1401-0043-0032 clamp with upper/lower M4 pairs;5mm spacers and0.5mm lower shims;4.5mm screw engagement',spring_architecture='M3x50 spring tie pulls two stock2.5mm steel T-grid plates on metal bearing clamp',physical_validation=False)
 
 printrows=[]
 for n,file,angle in [('ASA_Main_tray','01_chassis',90),('ASA_Roof_bridge','02_roof',-90)]:
  sh=items[n]['shape'];sh.exportStep(str(R/'cad/print-masters'/(file+'_installed.step')))
  pr=sh.copy();pr.rotate(V(),V(1,0,0),angle);b=pr.optimalBoundingBox(False);pr.translate(V(-b.XMin,-b.YMin,-b.ZMin))
  pr.exportStep(str(R/'cad/print-masters'/(file+'.step')));me=MeshPart.meshFromShape(Shape=pr,LinearDeflection=.04,AngularDeflection=.12,Relative=False);me.write(str(R/'print'/(file+'.stl')))
- b=pr.optimalBoundingBox(False);printrows.append(dict(name=n,file=file,quantity=1,dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=sh.Volume))
+ b=pr.optimalBoundingBox(False);printrows.append(dict(name=n,file=file,quantity=1,dimensions_mm=[b.XLength,b.YLength,b.ZLength],volume_mm3=sh.Volume,centroid_xyz_mm=[sum(q.CenterOfMass[i]*q.Volume for q in sh.Solids)/sh.Volume for i in range(3)]))
 for key in ('A','B'):
  n='LIMIT_collar_half_'+key;file='07_collar_'+key
  for suffix in('.step','.stl','_installed.step'):(R/('print'if suffix=='.stl'else'cad/print-masters')/(file+suffix)).write_bytes((OLD/'print'/(file+suffix)).read_bytes())
@@ -173,11 +177,11 @@ for n,q in items.items():
   part={k:q[k]for k in ['name','group','sku','note','color','opacity','spring_moving']}|dict(vertices=[[round(c,4)for c in v]for v in vs],faces=[list(f)for f in fs])
  parts.append(part)
 doc.recompute();doc.saveAs(str(native));Part.export([o for o in obs if o.Role not in('glazing','axes')],str(R/'cad/assembly.step'))
-cut=tray.cut(box(-46,F+3,-169.5,24,ROOF-F+3,154.5));me=MeshPart.meshFromShape(Shape=cut,LinearDeflection=.15,AngularDeflection=.15,Relative=False);vs,fs=me.Topology
+cut=tray.cut(box(-68,F+3,-169.5,10,ROOF-F+3,154.5));me=MeshPart.meshFromShape(Shape=cut,LinearDeflection=.15,AngularDeflection=.15,Relative=False);vs,fs=me.Topology
 parts.append(dict(name='ASA_Main_tray_cutaway',group='follower',sku='Display-only section',note='Current chassis section;not a print part',color=[.24,.55,.68],opacity=1,spring_moving=True,vertices=[[round(c,4)for c in v]for v in vs],faces=[list(f)for f in fs]))
 P['asa_prints']=printrows
 (R/'cad/parameters.json').write_text(json.dumps(P,indent=2)+'\n');(R/'output/model_data.json').write_text(json.dumps(dict(parameters=P,parts=parts),separators=(',',':')))
-report=dict(revision='T17.2',native_sha256=sha(native),source_hashes=before,custom_parts=sorted(set(changed)),print_parts=printrows,removed_names=removed,physical_validation=False,passed=False)
+report=dict(revision='T18',native_sha256=sha(native),source_hashes=before,custom_parts=sorted(set(changed)),print_parts=printrows,removed_names=removed,physical_validation=False,passed=False)
 (R/'output/build_report.json').write_text(json.dumps(report,indent=2)+'\n')
 assert all(sha(ROOT/p)==h for p,h in before.items())
 print('T17_EXPORTED',len(obs),'parts;T16.1 sources preserved',flush=True)

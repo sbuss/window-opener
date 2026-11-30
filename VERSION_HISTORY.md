@@ -1,3 +1,13 @@
+## T18 / M5.4 — controller inside the ASA opener — 2026-11-30
+
+Moves the unchanged M5.3 PCB and firmware into a vertical side bay in the opener. The housing is 22 mm wider; length, height, drivetrain and clamp geometry are retained. The PCB uses one fixed and one floating mount, insulating spacers and captive nyloc nuts. The 3 mm drop-in lid remains nonstructural and removable without disconnecting the spring. All four printable parts fit a 200 × 200 mm bed; the two switch-collar STLs are unchanged.
+
+Power comes from a factory-enclosed Mean Well GST160A12-R7B adapter and grounded AC cord. A stock Kycon receptacle feeds the local fuse, driver, capacitor, TVS and PCB tap. Five low-voltage wires connect the existing wall OPEN/CLOSE and physical STOP controls. Hall and endpoint wiring stays local. A Molex cabled antenna mounts on the ASA wall. No mains wiring is fabricated inside the housing, and no undocumented temperature cutoff is introduced.
+
+Validation: 97 native/STEP/STL checks, 395 nominal collision pairs, 303 lid-removal samples, 90 linkage/release poses and full magnet-sweep checks pass on native SHA ce655feebc6981b5978c66d92cb20c193d306fd4fa3dedf8f4e2f7c4536060d9. Independent controller checks cover native PCB mounting holes/components, solder/USB/service clearances, floating hardware travel and thermal-expansion allowance. Added mass, pitch/roll loads, current capacity and voltage drop are screened. Nine Python tests, 37 controller scenarios and 48 release checks pass; PCB manufacturing and firmware binary hashes are unchanged. Full-detail preview geometry and controls pass their verification harnesses.
+
+This is a digitally checked prototype, not a physically proven mechanism. Actual print fit, hot operation, RF reception and Hall switching still require commissioning. Existing site roof clearance and switch endpoint angles remain unmeasured. The installation BOM and wiring guide replace the previous wall-mounted-controller arrangement. Supplier HTML snapshots have been removed from current files; published Git history is retained at the user's request.
+
 ## Stable project layout — 2026-11-30
 
 Active mechanical and electronic work now lives in `mechanical/` and `electronics/`; earlier material is under `archive/`. The current CAD uses stable `assembly.FCStd` and `assembly.step` names. The printer handoff is `mechanical/print/opener-print-files.zip`. Active source includes its build inputs and helpers, so regeneration no longer imports archived revision folders.

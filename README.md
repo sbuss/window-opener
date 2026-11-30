@@ -12,7 +12,7 @@ A retrofit motor drive for a manually operated transom window. A spring-loaded r
 - A Hall sensor counts pulley rotations to detect movement and wheel slip.
 - OPEN/CLOSE buttons command travel. A separate STOP button directly disables the motor driver.
 
-The current controller fits a separate wall-switch box. Moving it into the opener housing is under consideration.
+The controller sits inside the opener. A plug-in 12 V adapter supplies power; five thin wires connect the manual wall controls.
 
 ## Files
 

@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T17.2 \u2014 screw-mounted Hall board",
+  "revision": "T18 \u2014 controller inside ASA side bay",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -80,7 +80,7 @@
   "conduit_sku": "McMaster6963T93",
   "conduit_port_hole_mm": 16.5,
   "conduit_local_wall_mm": 4.7498,
-  "controller_location": "Shaded plastic wall control station",
+  "controller_location": "Inside opener ASA housing, vertical side bay",
   "gland_sku": "6963T93",
   "gland_thread_length_mm": 11.43,
   "shaft_material": "Stainless steel;vendor grade and heat treatment unpublished",
@@ -160,7 +160,7 @@
   "main_screw": "M4 DIN912 and DIN7991 stock screws with steel nuts/washers",
   "spring_screw": "M3x50 DIN912 A2",
   "custom_CNC_parts": 0,
-  "shell_outer_width_mm": 86.5,
+  "shell_outer_width_mm": 112,
   "shell_outer_length_mm": 219.5,
   "hinge_slot_width_mm": 4.8,
   "hinge_slot_length_mm": 6.8,
@@ -222,7 +222,7 @@
     35
   ],
   "stroke_time_is_hard_limit": false,
-  "commissioning_max_motor_case_and_internal_air_C": 55,
+  "commissioning_max_motor_case_and_internal_air_C": null,
   "heat_screen_upper_sensitivity_C": 65.5555556,
   "model_metadata_update": "T8 current purchase labels and thermal operating criteria;geometry unchanged",
   "audit_revision": "T9",
@@ -268,7 +268,7 @@
   "motor_stall_current_A": 5.5,
   "motor_no_load_current_A": 0.2,
   "motor_body_axis_offset_y_mm": 7,
-  "temperature_qualification": "No published motor ambient rating;hot-operation commissioning required.55C case/air stop criterion is provisional,not a vendor rating.",
+  "temperature_qualification": "Documented component limits apply; no invented whole-housing or motor temperature rating and no numeric external-NTC cutoff.",
   "motor_ledge_corner_radius_mm": 8.0,
   "limit_cover_inner_x_mm": -61,
   "limit_arm_outer_x_mm": -24,
@@ -448,22 +448,32 @@
       "file": "01_chassis",
       "quantity": 1,
       "dimensions_mm": [
-        90.0,
-        162.00000000000003,
+        112.00000000000001,
+        162.00000000000006,
         75.85000000000007
       ],
-      "volume_mm3": 336252.53533241793
+      "volume_mm3": 381147.916486959,
+      "centroid_xyz_mm": [
+        -11.517198952541362,
+        -100.30928127930349,
+        -110.7700485300221
+      ]
     },
     {
       "name": "ASA_Roof_bridge",
       "file": "02_roof",
       "quantity": 1,
       "dimensions_mm": [
-        84.0,
+        106.0,
         142.0,
-        3.000000000000039
+        3.000000000000016
       ],
-      "volume_mm3": 35760.823001646924
+      "volume_mm3": 45132.823001646924,
+      "centroid_xyz_mm": [
+        -11.0,
+        -50.700000000000024,
+        -99.0
+      ]
     },
     {
       "name": "LIMIT_collar_half_A",
@@ -518,14 +528,14 @@
   ],
   "front_new_holes": 0,
   "lid_plan_bounds_xz_mm": [
-    -42,
+    -64,
     42,
-    -170.0,
-    -28.0
+    -170,
+    -28
   ],
   "lid_pocket_bounds_xz_mm": [
-    -42.8,
-    42.8,
+    -64.9,
+    42.9,
     -170.8,
     -27.2
   ],
@@ -592,6 +602,112 @@
   ],
   "pickup_board_sensing_gap_mm": 4.3,
   "pickup_physical_pulse_test_required": true,
+  "controller_packaging": {
+    "revision": "M5.4 / T18",
+    "controller_location": "Inside opener ASA housing, vertical side bay",
+    "pcb_mm": [
+      100,
+      55,
+      1.6
+    ],
+    "pcb_origin_xyz_mm": [
+      -55,
+      -113,
+      -60
+    ],
+    "pcb_u_axis": [
+      0,
+      0,
+      -1
+    ],
+    "pcb_v_axis": [
+      0,
+      1,
+      0
+    ],
+    "pcb_component_axis": [
+      1,
+      0,
+      0
+    ],
+    "mounting_holes_uv_mm": [
+      [
+        32,
+        5
+      ],
+      [
+        95,
+        46
+      ]
+    ],
+    "mounting_hole_diameter_mm": 3.2,
+    "underside_standoff_mm": 5,
+    "underside_solder_allowance_mm": 2,
+    "assembled_depth_from_pcb_underside_mm": 25,
+    "side_wall_outer_x_mm": -67,
+    "side_wall_inner_x_mm": -60,
+    "mount_screws": "M3x16 DIN912 A2",
+    "upper_insulators": "Pololu1980 nylon spacer5ODx3.3IDx2L",
+    "lid_bounds_xz_mm": [
+      -64,
+      42,
+      -170,
+      -28
+    ],
+    "lid_pocket_bounds_xz_mm": [
+      -64.9,
+      42.9,
+      -170.8,
+      -27.2
+    ],
+    "dc_input": "KPJX-PM-4S",
+    "dc_input_center_xy_mm": [
+      18,
+      -90
+    ],
+    "dc_input_contact_assignment": {
+      "1": "+12V",
+      "2": "GND",
+      "3": "GND",
+      "4": "+12V"
+    },
+    "supply": "GST160A12-R7B",
+    "ac_cord": "Eaton P006-025",
+    "long_power_route": "25ft factory AC cord to external adapter; stock1m DC lead to head",
+    "antenna": "Molex1461530100 2.4GHz FPC,MHF1",
+    "antenna_bounds_mm": [
+      [
+        -60,
+        -58.2
+      ],
+      [
+        -102,
+        -66.6
+      ],
+      [
+        -42,
+        -32.5
+      ]
+    ],
+    "antenna_cable_mm": [
+      95,
+      105
+    ],
+    "manual_wall_control": "Wired5-conductor OPEN/CLOSE/common and independent NC STOP loop",
+    "wireless_wall_control": false,
+    "pcb_circuit_changed": false,
+    "firmware_behavior_changed": false,
+    "physical_validation": false,
+    "mount_nuts": "M3 DIN985 A2",
+    "floating_mount_index": 2,
+    "floating_mount_total_slide_mm": 1.8,
+    "floating_mount_axial_play_mm": 0.15,
+    "mount_CTE_screen_K": 50,
+    "mount_ASA_CTE_per_K": 0.00012,
+    "mount_FR4_CTE_per_K": 1.7e-05
+  },
+  "controller_housing_revision": "T18",
+  "controller_pcb_sha256": "7dd36a89f7a33c2c60515e116600380279f6259ec2c68a718a2ac18a0a7d496c",
   "bearing_cartridge_center_z_mm": -29.81,
   "wheel_center_z_mm": 0.25,
   "shaft_endpoints_z_mm": [

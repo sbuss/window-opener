@@ -1,0 +1,45 @@
+{
+  "checked": "2026-11-30",
+  "sources": [
+    {
+      "file": "vendor/gst160a.pdf",
+      "url": "https://www.meanwell.com/Upload/PDF/GST160A/GST160A-SPEC.PDF",
+      "sha256": "de16ce6f9910201db3c7f8da53af2644dba367b64949291d90376e3cfd7ab709"
+    },
+    {
+      "file": "vendor/kpjx-pm-4s.pdf",
+      "url": "https://www.kycon.com/Pub_Eng_Draw/KPJX-PM-4S.pdf",
+      "sha256": "a4161afc815a77015759e47626db129bfdc942713fd5099757f33e15a6519b33"
+    },
+    {
+      "file": "vendor/kpjx-panel-cutout.pdf",
+      "url": "https://mm.digikey.com/Volume0/opasdata/d220001/medias/docus/316/KPJX-PM_Panel_Cutout.pdf",
+      "sha256": "e74f260176e46d971185d9fea9a5d8a69290b7b1651f9f8f68282ad08374f0f8"
+    },
+    {
+      "file": "vendor/kppx.pdf",
+      "url": "https://cloud.kycon.com/Catalog_PDF/KPPX.pdf",
+      "sha256": "5c5ee767a9c17e46f1a40c75d7062445ce85867c427c3c7b5d5151edcfb3b8fe"
+    },
+    {
+      "file": "vendor/fhac.pdf",
+      "url": "https://www.littelfuse.com/assetdocs/fhac0001zxj-2d-print?assetguid=3959eb51-0df1-4ffd-a2a6-c64b8e165c85",
+      "sha256": "f7f88c00130fb7d0d0b0bf7fe5c16308299b7d6c1c2dad05e87b57afa52a355f"
+    },
+    {
+      "url": "https://www.eaton.com/us/en-us/skuPage.P006-025.html",
+      "facts": "25ft,NEMA5-15P/C13,18AWG,10A125V,operating-20..60C"
+    },
+    {
+      "url": "https://www.molex.com/en-us/products/part-detail/1461530100",
+      "facts": "34.9x9x0.1mm,100mm cable,MHF1/U.FL compatible,50ohm2.4GHz"
+    },
+    {
+      "url": "https://www.molex.com/content/dam/molex/molex-dot-com/products/automated/en-us/productspecificationpdf/146/146153/PS-146153-100-001.pdf",
+      "facts": "1461530xxx MHF1;50ohm;2.4GHz support;operating-40..85C",
+      "local_copy": "Direct download timed out; primary source inspected with web tool."
+    }
+  ],
+  "raw_webpage_HTML_saved": false,
+  "FHAC_download_note": "Manufacturer-authored drawing downloaded from distributor mirror after manufacturer download returned403."
+}

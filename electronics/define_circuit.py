@@ -112,7 +112,7 @@ for c in components:
 gpio={'CS_ADC':0,'NTC_ADC':1,'RUN':2,'PH':16,'FAULT_N':17,'ENC_A':18,'ENC_B':19,'OPEN_OK':20,'CLOSE_OK':21,'SDA':22,'SCL':23}
 data={'revision':'M5.0','board_mm':[100,55], 'gpio':gpio,'components':components,
  'limit_return_to_gpio':'SN74LVC2G17DCKR','digital_interfaces_5v_tolerant_ioff':True,
- 'power':{'regulator_5v_a':0.5,'v5_max':5.25,'v12_min':11.4,'logic_5v_budget_a':0.40,'buck_efficiency_floor':0.75,'input_quiescent_a':0.010,'motor_chop_nominal_a':3.46805/(.000450/(1/2490+1/10000+1/2000000)),'chop_bound_fraction':0.12},
+ 'power':{'regulator_5v_a':0.5,'v5_max':5.25,'v12_min':11.15,'logic_5v_budget_a':0.40,'buck_efficiency_floor':0.75,'input_quiescent_a':0.010,'motor_chop_nominal_a':3.46805/(.000450/(1/2490+1/10000+1/2000000)),'chop_bound_fraction':0.12},
  'encoder':{'optional':True,'supply_v':5,'supply_max_ma':25,'output':'two quadrature channels, 0-5V push-pull or NPN open collector','max_ab_cycles_hz':5000,'default_enabled':False},
  'pca9534':{'address':32,'input_mask':255,'bits':{'CMD_OPEN':0,'CMD_CLOSE':1,'STOP_OK':2,'EN_HW':3}},
  'hardware_enable':'RUN AND STOP_OK AND (PH ? CLOSE_RET : OPEN_RET)',

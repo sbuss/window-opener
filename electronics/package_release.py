@@ -18,7 +18,7 @@ for p in M.rglob('*'):
  if any(v in rel.parts for v in ['node_modules','site','__pycache__','mobile_private']):continue
  if p.suffix.lower()in ['.fcbak','.pyc','.log','.ses','.dsn']or p.name.endswith('~')or'.FCStd'in p.name and p.suffix!='.FCStd':continue
  files.append(p)
-files.extend([ROOT/'README.md',ROOT/'docs/parts.md']);files.extend((ROOT/'scripts').glob('*.py'))
+files.append(ROOT/'README.md');files.extend((ROOT/'docs').rglob('*.md'));files.extend((ROOT/'scripts').glob('*.py'))
 # Include PCB flashed binary release, excluded above only to prevent own ZIP recursion.
 files.extend(p for p in (P/'firmware/release').glob('*.bin'))
 manifest={str(p.relative_to(ROOT)):hashlib.sha256(p.read_bytes()).hexdigest()for p in sorted(set(files))}

@@ -1,32 +1,28 @@
-# Temperature guidance — M5.3
+# Temperature and power guidance
 
-No custom temperature cutoff/reset is implemented from the externalNTC. The old65°C/50°C and proposed75°C/65°C values were engineering choices without a documented case-to-junction relationship for this assembly. They are withdrawn at the user's instruction. No other guessed temperatures replace them.
+The controller is inside the opener. Both the wall station and opener can be in the hot sunroom. No cooler-wall assumption is used, and **no numerical external-NTC temperature cutoff or reset threshold is implemented**. The NTC reports temperature; the driver's documented internal thermal shutdown and latched fault handling remain active.
 
-| Item | Manufacturer guidance | Meaning |
-|---|---|---|
-| TI DRV8874 | Recommended ambient−40..125°C;junction−40..150°C | IC operating conditions,power/thermal limits also apply. Not an enclosure rating.|
-| TI DRV8874 protection | InternalTSD160/175/190°C(min/typ/max);20°C typical hysteresis | Fault protection on the die,not a normal operating target or a number to apply to an external sensor.|
-| Seeed XIAOESP32-C6 | Working temperature−40..85°C | Module working range;does not qualify nearby driver,motor or complete sunlit box.|
-| RECOM R-78E5.0-0.5 | Ambient−40..85°C with output derating;maximum case100°C | Follow manufacturer graph/load and measured case temperature.|
+| Component | Documented operating guidance |
+|---|---|
+| TI DRV8874 | Ambient −40 to125°C; junction −40 to150°C, subject to thermal dissipation limits. Internal TSD is160/175/190°C min/typ/max, with20°C typical hysteresis. TSD is fault protection, not a normal operating target or external-thermistor setting. |
+| Seeed XIAO ESP32-C6 | Module working range −40 to85°C. |
+| RECOM R-78E5.0-0.5 | Ambient −40 to85°C with derating; maximum case100°C. The published graph permits full500mA through70°C, falling to60% at85°C. The design's400mA peak budget is80% of full output; check actual continuous loading and case temperature. |
+| Molex1461530100 antenna | Manufacturer146153 product specification: −40 to85°C with matching. Use the MHF1 version, not the differently keyed MHF4L version. |
+| Kycon KPJX-PM-4S | Drawing specifies −40 to75°C and7.5A per contact. Pins1/4 and2/3 are paired for this adapter. |
+| Littelfuse FHAC holder | Drawing specifies maximum105°C; supplied wire is125°C-rated. Fit the retained5A fuse. |
+| Mean Well GST160A12-R7B | External138W/11.5A supply. Apply its horizontal-installation derating curve; at least50% load remains available across the published low-line curve. Keep it ventilated and off the moving housing. |
+| Eaton P006-025 cord | Listed10A/125V cord, operating −20 to60°C. |
 
-TI datasource:SLVSF66A,§6.3,§6.5,§7.3.4.4 andTable9:
-https://www.ti.com/lit/ds/symlink/drv8874.pdf
+Manufacturer sources: [TI](https://www.ti.com/lit/ds/symlink/drv8874.pdf), [Seeed](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/), [RECOM](https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf), [Molex](https://www.molex.com/en-us/products/part-detail/1461530100), [Kycon](https://www.kycon.com/Pub_Eng_Draw/KPJX-PM-4S.pdf), [Littelfuse drawing](research/vendor/fhac.pdf), [Mean Well](https://www.meanwell.com/Upload/PDF/GST160A/GST160A-SPEC.PDF), [Eaton](https://www.eaton.com/us/en-us/skuPage.P006-025.html).
 
-Module/regulator sources:
-https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/
-https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf
+## Heat screen
 
-Pololu carrier current guidance is empirical thermal performance,not a complete-board60°C sealed-box rating:
-https://www.pololu.com/product/4035
+The arithmetic is in [controller_load_power_checks.json](../mechanical/output/controller_load_power_checks.json). The external supply's conservative50% capacity is5.75A, exceeding a5.3A design input bound. The output remains fused at5A; the adapter's higher nameplate current does not increase the driver's current setting.
 
-## Implemented behavior
+The5V branch has an existing2W peak output budget. At4A, bridge conduction would be3.2W at0.2Ω or6.4W at0.4Ω; at1A and0.4Ω it is0.4W. These resistance values are sensitivity cases, not a claimed worst-case hot RDS(on). A35-second high-current sensitivity case gives294J from bridge conduction plus the2W branch. It is not a junction-temperature prediction: a bulk housing heat-capacity calculation cannot establish die temperature.
 
-DRV8874's internalTSD disables its bridge and assertsnFAULT. Firmware handles nFAULT/latched falling edges as a driver fault,removes enable and requires the existing physicalSTOP/local acknowledgement and fresh command after the input is healthy and the existing cooldown expires. The driver's automatic recovery does not itself restart a stopped motor.
+There is no published motor ambient rating or validated model of ASA creep, solar heat gain, housing cooling and driver junction rise for this assembly. Before automatic use, test the actual enclosed device at the hottest intended location. Measure enclosure air, regulator case, motor case and driver-area NTC; compare each applicable component with its documented operating and derating limits. Check supply voltage, motion, pulse counting, Wi-Fi and fastener preload. The component ranges above do not add up to a certified60°C enclosure rating.
 
-ExternalNTC is read/logged only. Finite readings do not become numerical thermal trips or block acknowledgement. Its electricalopen/short and invalid-conversion checks still stop motion as sensor faults. This change does not remove current,endpoint,STOP,encoder or runtime protections. It does not qualify the whole assembly to run until chipTSD or beyond component operating ranges.
+## Protection behavior
 
-## Placement
-
-The user's sunroom can be hot at both the switch and opener. A cooler wall box is not assumed. Actual enclosure air and each relevant component temperature still matter,including direct sun and motor/board self-heating. No blanket60°C complete-assembly rating has been documented. The old40°C wall-box and55°C motor commissioning values were assumptions,not manufacturer certifications. No new motor rating is inferred.
-
-Current100x55mmPCB is still in its wall-box package. Moving it into the motor housing needs an actual layout revision. Wiring options are inWIRING_OPTIONS.md;no wireless hardware/protocol is silently added here.
+DRV8874 TSD disables the bridge and asserts nFAULT. Firmware latches that fault, removes enable and requires the established physical STOP/local acknowledgement, cooldown and fresh command before another start. Cooling does not itself restart motion. Electrical NTC open/short or invalid readings remain sensor faults. Current, endpoint, STOP, encoder and runtime protection remain unchanged.

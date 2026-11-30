@@ -1,4 +1,6 @@
-# M5 prototype acceptance
+# Commissioning the assembled opener
+
+The controller is inside the T18 opener. Use [the current wiring guide](WIRING_OPTIONS.md), the keyed DC inlet and the five-wire wall station. Disconnect AC/DC before opening the lid, and unplug12V before USB service.
 
 Do these checks on the finished assembly before attaching the tire to the pulley. A green ERC/DRC and a successful compile do not prove physical operation.
 
@@ -10,7 +12,9 @@ Do these checks on the finished assembly before attaching the tire to the pulley
 6. Place each limit so it stops the actual sash/linkage before metal-on-metal contact or the mechanical end of the screw. Run the mechanism locally with clear access to STOP. First-opening breakaway must settle before the 500 ms startup allowance; travel current **≤1.375 A**, full stroke **<40 s**, and at least 60 s rest after a long run. Adjust tire spring pressure only enough to maintain traction; current alone cannot detect a spinning/slipping tire or every obstruction.
 7. Measure actual local-air,driver-case,regulator-case and module temperatures with the enclosure closed at the intended room temperature,solar exposure and duty. Compare each measurement only with its applicable manufacturer guidance. Do not use the withdrawn65/50 or75/65 NTC values. Validate hardwaredriver fault handling by injectingnFAULT low/edge;do not deliberately overheat to thermal shutdown. NTC is telemetry,not a certified junction sensor. No complete60°C enclosure or motor qualification has been established.
 8. With the device physically commissioned, pair it to the Google TV Streamer household using INSTALL.md. Verify OPEN, CLOSE and STOP, a network outage, a device reboot, a command sent during cooling, and a jam fault. Manual controls must continue working without the network. Watch the physical mechanism during these tests. Pairing/voice/temperature automation is not a substitute for the physical limits and STOP.
-9. Included Hall pickup: follow ENCODER.md for the magnet capture/bond,minimum1.5mm cold carrier-to-capsule gap,eight pulses per actual-pulley revolution,and extra3wires. Verify pulses with motor disconnected before closing the sensor cavity. Confirm no-motion faults within2s,counts under motor noise,full49turns,window/hinge movement and hot soak. A non-endpoint stop,fault,observed idle pulse or reset invalidates position. Single-channel direction is inferred only during RUN;manually moving less than a revolution can be undetected. Rehome after rope use. Limits remain independent.
+9. Included Hall pickup: follow ENCODER.md for the screw-mounted Waveshare board and eight bare magnets. Verify eight pulses per actual pulley revolution, no-motion faults within2s, counts under motor noise, full49turn travel and hot soak. Test the nearby spring shaft's magnetic influence on the actual assembly. Non-endpoint stops, faults, idle pulses and resets invalidate position. Limits remain independent.
+10. Check the PCB's first mount is snug and its second mount retains0.15mm axial play and thermal sliding travel. Inspect solder clearance, capacitor/fuse ties, power-lug insulation, coax slack and all cable loops with the mechanism throughout travel. The3mm lid must lift5mm and withdraw sideways without disconnecting the spring.
+
 
 Record actual acceptance in a dated copy of this checklist. Until then the release is an electrically/manufacturably checked **prototype**, not a physically proven window operator or a certified entrapment control.
 

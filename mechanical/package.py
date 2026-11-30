@@ -14,7 +14,9 @@ ASA,0.4 mm nozzle,0.20 mm layer;use your printer's ASA profile.
 Chassis/lid:6 walls,100% infill. Collars:5 walls,100% infill.
 
 01 chassis:floor down. Keep supports OUT of nut channels and small screw
-holes;bridge those. No wheel-end top rail or printed spring posts.
+holes;bridge those. Paint-on supports below the TWO sidewall PCB
+standoffs are accessible from the open bay before assembly. No wheel-end
+top rail or printed spring posts. Clear the outside M3 nut pockets.
 02 lid:flat face down;no support. It rests in an open-top recess.
 07 collars:as supplied;support the exposed arm/seat overhangs as needed.
 Keep support out of small holes. Remove all supports before assembly.
@@ -42,7 +44,7 @@ links={'Waveshare9522':'https://www.waveshare.com/product/hall-sensor.htm','M2x1
 'Maker PLATE-STRIP-3 edge-trimmed':'https://makerstore.cc/product/3-hole-joining-plate/',
 'OnlineMetals9911 cut50.8mm and drill':'https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911',
 'goBILDA1522-0010-0080':'https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/'}
-rows=[q for q in D['parts']if(q['name'].startswith(('ASA_','Stock_front','Stock_rear_spacer','Bridge_','Strap_','Spring_'))or q['name']in('Front_compression_spring','Stock_rear_angle','Stock_spring_crossbar','Stock_spring_crossbar_upper','Stock_bearing_floor_clamp','Stock_bearing_cartridge','Front_inner_race_spacer','Rear_inner_race_spacer','Front_race_shim','Hall_PCB')or q['name'].startswith(('Hall_mount_','Anchor_','Bearing_floor_shim','T_bearing'))or q['name'].startswith('N801_'))and q['sku']not in('Printed ASA','Display-only section')]
+rows=[q for q in D['parts']if(q['name'].startswith(('ASA_','Stock_front','Stock_rear_spacer','Bridge_','Strap_','Spring_'))or q['name']in('Front_compression_spring','Stock_rear_angle','Stock_spring_crossbar','Stock_spring_crossbar_upper','Stock_bearing_floor_clamp','Stock_bearing_cartridge','Front_inner_race_spacer','Rear_inner_race_spacer','Front_race_shim','Hall_PCB')or q['name'].startswith(('Hall_mount_','Anchor_','Bearing_floor_shim','T_bearing'))or q['name'].startswith('N801_')or q['name'].startswith(('Controller_screw_','Controller_nut_','Controller_washer_','Controller_standoff_insulator_','Controller_DC_screw_','Controller_DC_nut_')))and q['sku']not in('Printed ASA','Display-only section')]
 with(R/'hardware_bom.csv').open('w',newline='')as f:
  w=csv.writer(f);w.writerow(['Specification','Installed quantity in changed assemblies','Buy/source link','Notes'])
  buy_sku=lambda q:q['sku'].replace(' edge-trimmed','')

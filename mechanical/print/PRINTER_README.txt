@@ -7,7 +7,9 @@ ASA,0.4 mm nozzle,0.20 mm layer;use your printer's ASA profile.
 Chassis/lid:6 walls,100% infill. Collars:5 walls,100% infill.
 
 01 chassis:floor down. Keep supports OUT of nut channels and small screw
-holes;bridge those. No wheel-end top rail or printed spring posts.
+holes;bridge those. Paint-on supports below the TWO sidewall PCB
+standoffs are accessible from the open bay before assembly. No wheel-end
+top rail or printed spring posts. Clear the outside M3 nut pockets.
 02 lid:flat face down;no support. It rests in an open-top recess.
 07 collars:as supplied;support the exposed arm/seat overhangs as needed.
 Keep support out of small holes. Remove all supports before assembly.

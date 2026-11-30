@@ -2,7 +2,7 @@
 
 An ESP32-based controller for the transom opener, using Matter over Wi-Fi for Google Home integration. The 100 × 55 mm custom PCB carries a Seeed XIAO ESP32-C6 module, a Pololu DRV8874 motor driver, a 5 V regulator and the sensor/control interfaces.
 
-The current layout fits a separate wall-switch box. See [wiring options](WIRING_OPTIONS.md) for placing the controller at the opener instead.
+The PCB mounts inside the printed opener housing. A factory-enclosed 12 V plug-in adapter powers it; the wall box holds only the OPEN/CLOSE toggle and physical STOP button. See [the wiring guide](WIRING_OPTIONS.md).
 
 ## Operation
 

@@ -40,6 +40,7 @@ def bbox(a,b):
 new=J['custom_parts'];internal=[n for n in shapes if meta[n]['group']in('housing','adapter','follower','spring')]
 releases=[-.2,-.1,0,.1,.2,.3];hits=[];pairs=0;minimums={}
 for ang in releases:
+ print('RELEASE_POSE',ang,flush=True)
  posed={n:release(n,ang)for n in internal}
  for n in new:
   for m in internal:
@@ -70,13 +71,17 @@ minimums['Spring_bolt / full_magnet_sweep_with_allowance']=min(release('Spring_b
 static=[n for n in shapes if meta[n]['group']not in('housing','adapter','follower','spring','glazing','axes','rejected','limit_actuator','limit_flex')]
 angles=list(range(-68,49,4));sitehits=[];site_pairs=0
 for theta in angles:
+ print('LINKAGE_POSE',theta,flush=True)
  s=solve(P,theta);p=V(*s['A']);r=A.Rotation(V(1,0,0),s['housing_angle_deg']);placement=A.Placement(p-r.multVec(p),r)
+ posed_static={}
+ for m in static:
+  other=shapes[m].copy()
+  if meta[m].get('arm_moving'):other.rotate(V(0,P['cross_shaft_y'],P['cross_shaft_z']),V(1,0,0),18-theta)
+  posed_static[m]=other
  for rel in[-.2,0,.3]:
   for n in new:
    sh=release(n,rel);sh.Placement=placement.multiply(sh.Placement)
-   for m in static:
-    other=shapes[m].copy()
-    if meta[m].get('arm_moving'):other.rotate(V(0,P['cross_shaft_y'],P['cross_shaft_z']),V(1,0,0),18-theta)
+   for m,other in posed_static.items():
     if not bbox(sh,other):continue
     site_pairs+=1;vol=common_volume(sh,other)
     if vol>.025:sitehits.append(dict(angle_deg=theta,release_deg=rel,a=n,b=m,volume_mm3=vol))

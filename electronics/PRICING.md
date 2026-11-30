@@ -1,4 +1,14 @@
-# M5.2 price estimate —2026-10-25
+# Controller and installation pricing
+
+The current arrangement is M5.4 inside the T18 opener. [Installation BOM](installation_bom.csv) lists the changed power, antenna, cable and mounting parts; [mechanical hardware](../mechanical/hardware_bom.csv) covers the mechanism. Buy the49SMT placements as an assembled PCB, not as individual hobbyist orders.
+
+The current PCB files are unchanged, so the existing **$53–93 estimate for five bare PCBs with two top-side SMT assemblies** remains an estimate, not a new factory quote. The user previously chose estimates rather than signing in for a completed assembly quote.
+
+Power adapter, AC cord, DC receptacle and antenna replace their old ledger entries. They are all available through DigiKey to consolidate the electronics shipment. PCB screws/nuts join the existing hardware order; the extra two nylon spacers reuse the Hall-spacer SKU. No wireless transmitter, second controller or additional hub is added.
+
+New delivered pricing has not been quoted. The earlier stock subtotal and shipping figures below describe the former wall-controller arrangement and must not be used as the current order total. McMaster shipping remains unconfirmed by the user's instruction. The selected plug-in supply has a larger rating to cover documented hot-room derating; the motor remains fused at5A.
+
+## Earlier price evidence
 
 User chose an estimate rather than JLCPCB sign-in. This is not an assembly or delivered quote. Nothing purchased.
 

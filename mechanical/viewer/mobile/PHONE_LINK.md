@@ -1,3 +1,3 @@
-Existing authorized owner-only viewer: https://transom-cad-phone.cheerydrift32.chatgpt.site
+# Phone preview
 
-Deployment receipt in output/mobile_private/deployment.json binds the released viewer to this T17 native hash.
+The current private viewer is [here](https://transom-cad-phone.cheerydrift32.chatgpt.site). Its deployment receipt in `output/mobile_private/deployment.json` identifies the published native model and viewer hash. The site remains owner-only.

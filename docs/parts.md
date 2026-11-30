@@ -6,4 +6,4 @@
 - [Controller components and pricing](../electronics/PRICING.md)
 - [PCB assembly BOM](../electronics/manufacturing/BOM-JLCPCB.csv)
 
-See[wiring options](../electronics/WIRING_OPTIONS.md)before buying hardware for a controller inside the opener or a wireless wall switch;those options are not yet implemented.
+The controller is inside the opener. Use the [current electrical installation list](../electronics/installation_bom.csv) for the power adapter, cord, inlet, antenna and mounting hardware; it replaces the old wall-controller power/cable arrangement. See [wiring and connector pinouts](../electronics/WIRING_OPTIONS.md).

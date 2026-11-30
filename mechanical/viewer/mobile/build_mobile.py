@@ -23,5 +23,5 @@ if args.site_checkout:
  site=args.site_checkout/'dist';site.mkdir(parents=True,exist_ok=True);(site/'index.html').write_text(page)
 audit=json.loads((OUT/'mesh_audit.json').read_text());sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 assert all(sha(R/p)==h for p,h in audit['protected_files_unchanged'].items())
-report=dict(passed=True,revision='T17.2 mobile display',html_bytes=len(html.encode()),html_sha256=sha(dest),native_sha256=audit['native_sha256'],self_contained=True,HTML_fragment=True,network_requests_required=False,geometry_simplified=False,delivery='private browser page',native_and_print_files_unchanged=True,browser_interaction_tested=False)
+report=dict(passed=True,revision='T18 mobile display',html_bytes=len(html.encode()),html_sha256=sha(dest),native_sha256=audit['native_sha256'],self_contained=True,HTML_fragment=True,network_requests_required=False,geometry_simplified=False,delivery='private browser page',native_and_print_files_unchanged=True,browser_interaction_tested=False)
 (OUT/'bundle_verification.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps(report,indent=2))

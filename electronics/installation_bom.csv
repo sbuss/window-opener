@@ -1,0 +1,25 @@
+Installed quantity,Part,Vendor/source,Action,Notes
+1,GST160A12-R7B,https://www.digikey.com/en/products/detail/mean-well-usa-inc/GST160A12-R7B/7703599,Replace GST60A12-P1J,12V11.5A external supply with R7B plug; keep main5A fuse; horizontal ventilated fixed support
+1,Eaton P006-025,https://www.digikey.com/en/products/detail/eaton-tripp-lite/P006-025/4896255,Replace7.5ft AC cord if20ft reach needed,25ft grounded factory NEMA5-15P to IEC C13 cord;10A125V;max60C operating
+1,KPJX-PM-4S,https://www.digikey.com/en/products/detail/kycon-inc/KPJX-PM-4S/9990081,Replace721A barrel jack,Panel receptacle mates R7B; pair pins1/4 positive and2/3 negative; max75C
+1,Molex1461530100,https://www.digikey.com/en/products/detail/molex/1461530100/5455886,Replace Seeed103990623 rod antenna,34.9x9mm FPC and100mm cable; MHF1/U.FL compatible; do not buy1461531100 MHF4L version
+1,M5 PCB and module set,manufacturing/BOM-JLCPCB.csv,Retain unchanged circuit and fabrication files,49SMT parts are factory assembled; XIAO and driver/regulator/terminals installed per ASSEMBLY.md
+1,FHAC0001ZXJ,https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062,Retain and move into head,Closed50x21.2mm holder envelope checked;16AWG leads;105C maximum per drawing
+1,0287005.U,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/ato-287/0287005.aspx,Retain5A main fuse,Install in FHAC holder; retain purchased spare
+1,EEU-FM1V471,https://www.digikey.com/en/products/detail/panasonic-industry/EEU-FM1V471/613776,Retain and move into head,470uF35V105C;12.5x25mm; stripe toGND; direct loop within20mm of driver
+1,1.5KE18CA-E3/54,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1-5KE18CA-E3-54/2142788,Retain and move into head,Insulated bidirectional TVS across driver VIN/GND
+2,M3x16 DIN912 A2,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Add to existing hardware order,PCB mounts; reuse same screw size as switch collar; inspect after hot commissioning
+2,M3 DIN985 A2,https://www.mcmaster.com/nuts/thread-size~m3/,Add to existing hardware order,Captured nylocs; first mount snug and second retained with0.15mm axial play; no heat-set inserts
+2,Pololu1980 nylon spacer5ODx3.3IDx2L,https://www.pololu.com/product/1980,Use existing Hall-spacer purchase,Two additional installed; place between PCB and metal washer
+2,M3 DIN433 washer6ODx0.5,https://www.mcmaster.com/washers/,Use existing washer purchase,PCB screw heads bear on nylon spacers through these washers
+2,M2x6 DIN912 A2,https://www.mcmaster.com/screws/thread-size~m2/,Add to existing M2 hardware order,DC socket flange through3mm rear panel
+2,M2 DIN934 A2,https://www.mcmaster.com/nuts/thread-size~m2/,Add to existing M2 hardware order,DC socket; plain nuts inside panel
+4,203mm nylon cable ties rated at least85C,https://www.mcmaster.com/cable-ties/,Use shop consumables if available,Two ties secure capacitor/fuse; remaining ties provide strain relief; do not tighten on RF coax
+1m,16AWG stranded insulated hookup wire rated at least105C,https://www.mcmaster.com/wire/,Use retained power-wire purchase,Local supply and motor pigtails only; no20ft motor pair
+0.3m,18AWG insulated hookup wire rated at least105C,https://www.mcmaster.com/wire/,Use shop consumables,Four short socket leads to parallel polarity junctions; insulate each solder lug
+115conductor-ft,22AWG insulated signal wire rated at least105C,https://www.mcmaster.com/wire/,Use retained signal-wire purchase,Five23ft wall-control runs including slack; local Hall/limit leads additional
+1,Hammond1591DBK,https://www.digikey.com/en/products/detail/hammond-manufacturing/1591DBK/130910,Retain as switch-only wall box,Toggle and NC STOP only; no PCB or jack there
+1,Selected momentary OPEN-OFF-CLOSE toggle,reference/purchase_ledger.json,Retain,Wire J3 common OPEN CLOSE
+1,8125SHZBE and752703000 cap,https://www.digikey.com/en/products/detail/c-k/8125SHZBE/181361,Retain,NC STOP loop toJ4; releasing never resumes motion
+2,Selected sealed NC endpoint switches,reference/purchase_ledger.json,Retain,Independent local4-wire excitation/return loops atJ2
+1,Waveshare9522 Hall board,https://www.waveshare.com/product/hall-sensor.htm,Retain,Local J6 5V GND DOUT; fourth terminal unused

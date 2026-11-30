@@ -1,6 +1,8 @@
-# M5 firmware and Google Home installation
+# Firmware and Google Home installation
 
 ## Firmware
+
+The controller now mounts inside the opener. Use [the current wiring guide](WIRING_OPTIONS.md) for the plug-in adapter, local motor/sensor connections and five-wire wall station. USB service requires the lid removed and12V unplugged.
 
 Release binaries are in firmware/release/; source is firmware/M5/. The build is pinned to **Espressif Arduino 3.3.12**, board **Seeed XIAO ESP32-C6**, 4 MB flash, **Huge APP (3 MB, no OTA)** and **USB CDC On Boot enabled**. GPIO16/17 are PH/FAULT, so UART Serial must not take these pins; the source rejects a build with USB CDC disabled. The delivered program occupies approximately 2.70 MB flash and 139 kB static RAM. Use the exact build manifest for final sizes/hashes.
 

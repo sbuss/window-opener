@@ -38,6 +38,15 @@ def overlap(a,b):
  x=a.BoundBox;y=b.BoundBox
  return all(min(getattr(x,k+'Max'),getattr(y,k+'Max'))-max(getattr(x,k+'Min'),getattr(y,k+'Min'))>1e-6 for k in('X','Y','Z'))
 def allowed(n,m):
+ # Explicit assembly contacts for the integrated controller. All other
+ # electronics/mechanics contacts remain errors.
+ for x,y in ((n,m),(m,n)):
+  if x.startswith('Controller_screw_') and y in ('Controller_nut_'+x.rsplit('_',1)[1],):return True
+  if x.startswith('Controller_DC_screw_') and y=='Controller_DC_nut_'+x.split('Controller_DC_screw_')[1]:return True
+  if x=='Controller_USB_connector' and y=='Controller_MCU1_components':return True
+  if x.startswith('Controller_motor_wire_') and y=='Controller_DRV1':return True
+  if x=='Controller_Hall_extension' and (y.startswith('Hall_cable_')or y=='Controller_J6'):return True
+  if x=='Controller_antenna_coax' and y in ('Controller_MCU1','Controller_MCU1_components','Controller_FPC_antenna'):return True
  for x,y in((n,m),(m,n)):
   if x.startswith('Hall_cable_')and y=='Hall_components_keepout':return True
   if x.startswith('Hall_board_lead_')and y in ('Hall_PCB','Hall_sensor_body'):return True
@@ -120,13 +129,13 @@ checks['thin_lid_3mm']=P['box_roof_thickness_mm']==3
 lid=neutral['ASA_Roof_bridge'];tray=neutral['ASA_Main_tray'];top=P['body_roof_seat_y_mm']
 checks['anchor_clear_lid']=neutral['Stock_spring_crossbar'].distToShape(lid)[0]>.5
 checks['lid_flat_3mm_envelope']=abs(lid.BoundBox.YMin-top)<1e-5 and abs(lid.BoundBox.YLength-3)<1e-5
-expected=(84*142-(4-math.pi)*3**2)*3
+expected=((P['lid_plan_bounds_xz_mm'][1]-P['lid_plan_bounds_xz_mm'][0])*142-(4-math.pi)*3**2)*3
 checks['lid_solid_panel_without_openings']=abs(lid.Volume-expected)<.001
-checks['lid_inset_84mm_width']=abs(lid.BoundBox.XLength-84)<1e-5
+checks['lid_inset_matches_plan_width']=abs(lid.BoundBox.XLength-(P['lid_plan_bounds_xz_mm'][1]-P['lid_plan_bounds_xz_mm'][0]))<1e-5
 profile=Part.makeFace(lid.slice(V(0,1,0),top+1.5),'Part::FaceMakerBullseye');profile.translate(V(0,-1.49,0));projection=profile.extrude(V(0,10,0))
 checks['no_plastic_lips_above_lid_projection']=tray.common(projection).Volume<.001
 for sign in(-1,1):
- ledge=Part.makeBox(3.5,.1,20,V(38.25 if sign>0 else -41.75,top-.1,-135))
+ ledge=Part.makeBox(3.5,.1,20,V(38.25 if sign>0 else P['lid_plan_bounds_xz_mm'][0]+.25,top-.1,-135))
  checks['side_seating_ledge_'+str(sign)]=abs(tray.common(ledge).Volume-ledge.Volume)<.001
 x0,x1,z0,z1=P['lid_pocket_bounds_xz_mm'];L=lid.BoundBox.ZLength;W=lid.BoundBox.XLength
 alpha=P['lid_CTE_assumption_per_K'];delta=P['lid_temperature_difference_screen_K'];err=P['lid_combined_print_error_allowance_mm']
