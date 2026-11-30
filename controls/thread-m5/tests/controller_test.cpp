@@ -9,6 +9,18 @@ struct Rig {
  void ready(){step();wait(60100);step(20,Cmd::Open,true);wait(520);assert(c.run);}
 };
 int main(){
+ // ExternalNTC is telemetry only:there is no undocumented case cutoff/reset.
+ {Rig r;r.i.temp=60;r.ready();for(float t:{65.f,75.f,80.f}){r.i.temp=t;r.step();assert(r.c.run&&r.c.fault==Fault::None);}}
+ // Hardware driver fault still latches even after nFAULT recovers.
+ {Rig r;r.ready();r.i.driver_ok=false;r.step();assert(!r.c.run&&r.c.fault==Fault::Driver);
+  r.i.driver_ok=true;r.i.temp=70;r.step(20,Cmd::Open,false);assert(r.c.fault==Fault::Driver);
+  r.i.stop_ok=false;r.wait(1100);r.i.stop_ok=true;r.wait(61000);
+  r.step(20,Cmd::Open,false);assert(r.c.fault==Fault::Driver);
+  r.step(20,Cmd::Open,true);assert(r.c.fault==Fault::None&&!r.c.run&&!r.c.waiting);
+  r.wait(600);assert(!r.c.run);r.step(20,Cmd::Open,true);r.wait(520);assert(r.c.run);
+ }
+ {Rig r;r.i.temp=NAN;r.step();assert(r.c.fault==Fault::Sensor&&!r.c.run);}
+
  {Rig r;r.step(20,Cmd::Open,true);r.wait(61000);assert(!r.c.run);}
  {Rig r;r.step();r.wait(60100);r.step(20,Cmd::Open);r.wait(600);assert(!r.c.run);}
  {Rig r;r.ready();r.step(20,Cmd::Close,true);assert(!r.c.run);r.wait(1000);assert(!r.c.run);}
@@ -17,7 +29,6 @@ int main(){
  {Rig r;r.ready();r.i.stop_ok=false;r.step();assert(!r.c.run);r.i.stop_ok=true;r.step(20,Cmd::Open);r.wait(600);assert(!r.c.run);}
  {Rig r;r.ready();r.step(120);assert(!r.c.run&&r.c.fault==Fault::Scheduler);}
  {Rig r;r.ready();r.wait(41000);assert(!r.c.run&&r.c.fault==Fault::Timeout);}
- {Rig r;r.ready();r.i.temp=65;r.step();assert(r.c.fault==Fault::Temperature&&!r.c.run);}
  {Rig r;r.ready();r.i.sensor_ok=false;r.step();assert(r.c.fault==Fault::Sensor&&!r.c.run);}
  {Rig r;r.ready();r.i.driver_ok=false;r.step();assert(r.c.fault==Fault::Driver&&!r.c.run);}
  {Rig r;r.ready();r.i.bus_ok=false;r.step();assert(r.c.fault==Fault::Bus&&!r.c.run);}
@@ -49,5 +60,5 @@ int main(){
  {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.finishSample(true,false,false,false,true,false);assert(!e.zero&&!e.valid);}
  {PulseWatch w;assert(!w.healthy(0,false,0,false));assert(!w.healthy(10,true,-1));}
  {EncoderPosition e;e.closed();e.observePulses(392,true,false);e.opened();assert(e.known()&&e.span()==392);assert(e.revolutions()==49);e.observePulses(8,true,true);assert(e.revolutions()==48);}
- std::cout<<"35 controller/queue/encoder scenarios passed\n";
+ std::cout<<"37 controller/queue/encoder scenarios passed\n";
 }

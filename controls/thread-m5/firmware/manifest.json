@@ -1,20 +1,25 @@
 {
-  "revision": "M5.2",
+  "revision": "M5.3",
   "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app",
   "core": "esp32:esp32 3.3.12",
+  "toolchain_lock_sha256": "3945538698d19fd6dd6d9b002f5b759ed01fe5cdf7b7e766a3f94e1d449a1544",
   "transport": "Matter.selectNetwork(MATTER_NETWORK_WIFI); BLE supplies Wi-Fi credentials; Thread not selected",
   "factory_flash_offset": "0x0",
   "encoder_enabled_by_default": true,
   "pulley_pulses_per_revolution": 8,
+  "external_NTC_temperature_trip_C": null,
+  "external_NTC_temperature_reset_C": null,
+  "thermal_protection": "DRV8874 manufacturer hardwareTSD/nFAULT;externalNTC telemetry only",
+  "temperature_measurement": "ExternalNTC at driver package;not ambient temperature",
   "physical_execution": "not performed",
   "build_summary": [
-    "Sketch uses 2706414 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
+    "Sketch uses 2706428 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
     "Global variables use 139252 bytes (42%) of dynamic memory, leaving 188428 bytes for local variables. Maximum is 327680 bytes."
   ],
   "binaries": {
     "M5.ino.bin": {
-      "bytes": 2706560,
-      "sha256": "07ed99ff90092fd07ca815ba31b69c44624da166d82a2943f0ba34ea1c374f23"
+      "bytes": 2706576,
+      "sha256": "60ae12d85815aac3c34ed2b951f6703e1fc45a467e91ec75c72f8b1a0307a30e"
     },
     "M5.ino.bootloader.bin": {
       "bytes": 20720,
@@ -22,7 +27,7 @@
     },
     "M5.ino.merged.bin": {
       "bytes": 4194304,
-      "sha256": "6d9637fa8393e14ba9bb928804d204eaec82ab1bb51a83253bed27c0a10450ad"
+      "sha256": "33e6b6f29640665879b835563c958135e40762a54f261913a9586c48315b0aba"
     },
     "M5.ino.partitions.bin": {
       "bytes": 3072,
@@ -31,6 +36,6 @@
   },
   "sources": {
     "firmware/M5/M5.ino": "90fb22c1b292bb618faeb1d8667d3c7db42c674ebe75f91cea341353c02c6247",
-    "firmware/M5/controller.h": "09155170725f0949d28224ac118a19e6495555daf53581264f5dcc52ab62e064"
+    "firmware/M5/controller.h": "6d318eccfd1c139c9bbbb8720e9798e4a53988e8a07b48c5785590140509195a"
   }
 }

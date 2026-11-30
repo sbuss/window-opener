@@ -1,5 +1,9 @@
-# Current parts —T9 / M5.2 Wi-Fi
+# Current parts references
 
-[Full buying list with links](procurement/2026-10-25/BUYING_LIST.md) · [CSV](procurement/2026-10-25/buying_list.csv) · [Review](controls/thread-m5/review.html) · [Build package](controls/thread-m5/release/M5.2-build-package.zip)
+- [T17.2 complete modeled mechanical inventory](revisions/rev-t17-bearing-spring/assembly_bom.csv)
+- [T17.2 changed mounting hardware and source links](revisions/rev-t17-bearing-spring/hardware_bom.csv)
+- [Hall board selection and unresolved supplier details](revisions/rev-t17-bearing-spring/SENSOR_BOARD.md)
+- [Controller components and pricing assumptions](controls/thread-m5/PRICING.md)
+- [Factory PCB assembly BOM](controls/thread-m5/manufacturing/BOM-JLCPCB.csv)
 
-**$418.08stock merchandise**,plus**estimated$53–93PCB lot** = **$471.08–511.08** before freight,tax,custommetal/printing. Includes actual-pulleyHall pickup,extra wire and epoxy. Factory estimate explicitly chosen;no exact delivered total or order. Newpartsconsolidatedinto existingDigiKey/McMaster/BelMetricorders,epoxy localpickup. [Assembly](controls/thread-m5/ASSEMBLY.md) and [physical acceptance](controls/thread-m5/COMMISSIONING.md) are part of the build.
+The earlierT9/M5.2 buying list and totals are preserved underprocurement/2026-10-25. They are historical;they are not a current deliveredT17 quote. Relocating the board or choosing a wireless wall switch would change that purchasing plan and has not been silently added to it. See[the current model](CURRENT_MODEL.md) and[wiring options](controls/thread-m5/WIRING_OPTIONS.md).

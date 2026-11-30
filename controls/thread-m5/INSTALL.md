@@ -12,7 +12,7 @@ For an already installed `esptool`, flash the supplied factory merged binary at 
 
 After every power-up/reset, wait 60 seconds for the conservative motor cooling inhibit. Release both command buttons. A fresh local OPEN/CLOSE tap then enables local control and starts travel after a 500 ms disabled direction dwell. A tap in either direction while moving stops. A second fresh tap is needed to move again. Holding the toggle cannot repeat commands. STOP immediately opens the hardware enable path; releasing it never resumes motion. After STOP, a fresh local command is needed before network starts are accepted.
 
-A fault requires healthy inputs, current below 0.25 A, driver temperature below 50°C and the 60 s fault cooling interval. Hold physical STOP at least one second and release it; then one local OPEN/CLOSE tap acknowledges the fault, without moving. The following fresh tap starts travel. Remote commands cannot clear faults. After 15 s accumulated running, another start requires 60 s continuous rest; a single permitted stroke may continue up to 40 s. Commands received during an inhibit are discarded, not queued for later motion.
+A fault requires healthy inputs, current below 0.25 A, driver fault input healthy and the existing60s fault cooldown interval. Hold physical STOP at least one second and release it; then one local OPEN/CLOSE tap acknowledges the fault, without moving. The following fresh tap starts travel. Remote commands cannot clear faults. After 15 s accumulated running, another start requires 60 s continuous rest; a single permitted stroke may continue up to 40 s. Commands received during an inhibit are discarded, not queued for later motion.
 
 ## Matter over Wi-Fi with your Google TV Streamer
 
@@ -31,3 +31,5 @@ To factory-reset Matter, disconnect motor power, connect USB, hold physical STOP
 Install the single-channelHall pickup per [ENCODER.md](ENCODER.md). It is enabled in the suppliedbinary. J6pin1=5V,2=GND,3=HallOUT,4unused. It counts eight fallingedges per pulleyrevolution;direction is inferred only during RUN. No pulse for2swhileRUN produces a latched encoderfault. Endpoint,current,STOP and runtimeprotections remain.
 
 Home closed then open completely without an intermediate stop for a coarse diagnostic span. Nonendpointstop,fault,observedidlepulse orresetinvalidates calibration. Rehome after manualropeuse;subrevolutionmanualmotionmay be undetected. No intermediate Matter percentage is advertised. Do not disable this protection for normal use;motor-disabled benchwork may deliberately rebuild with ENCODER_INSTALLED=false.
+
+M5.3:externalNTC is diagnostic only;there is no numeric software temperature cutoff or temperature-based reset condition. Driver hardwareTSD/nFAULT still stops and latches the controller. It never restarts automatically after cooling. PhysicalSTOP/local acknowledgement and a fresh command remain. SeeTHERMAL_GUIDANCE.md.

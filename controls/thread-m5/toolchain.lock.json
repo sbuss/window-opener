@@ -1,0 +1,17 @@
+{
+  "cli": {
+    "version": "1.3.1",
+    "checksum_source": "https://github.com/arduino/arduino-cli/releases/download/v1.3.1/1.3.1-checksums.txt",
+    "platforms": {
+      "Darwin-arm64": {
+        "url": "https://downloads.arduino.cc/arduino-cli/arduino-cli_1.3.1_macOS_ARM64.tar.gz",
+        "archive_sha256": "723f8ddaf4875e87a20380c88c15ff9d55916c3c80cb432f1f980ea32cec2341",
+        "executable_sha256": "3576ea7c47ed10e88d11abb4eccecad37ed1b1ad766e8cc99d1fb6858f8a9b29"
+      }
+    }
+  },
+  "core_id": "esp32:esp32",
+  "core_version": "3.3.12",
+  "core_index_url": "https://espressif.github.io/arduino-esp32/package_esp32_index.json",
+  "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app"
+}

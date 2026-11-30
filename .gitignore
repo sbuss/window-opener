@@ -14,3 +14,6 @@ transom-drive-*.zip
 
 # Local research raster previews; source diagrams and final reviews are versioned.
 research/clamp-audit-2026-10-15/*_preview.png
+
+# Reproducible compiler downloads;versions/checksums/setup scripts are tracked.
+.toolchains/

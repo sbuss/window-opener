@@ -3,6 +3,8 @@
 #include <cmath>
 #include <algorithm>
 inline constexpr int PULSES_PER_REVOLUTION=8;
+// ExternalNTC is diagnostic telemetry. No manufacturer-documented case-to-junction
+// cutoff/reset mapping exists for this assembly;do not invent software thresholds.
 enum class Cmd:uint8_t {None,Open,Close,Stop};
 enum class Fault:uint8_t {None,Scheduler,Timeout,Temperature,Sensor,Driver,Bus,Enable,HardCurrent,Jam,NoCurrent,Commands,Budget,Encoder};
 struct Input {bool open_ok=true,close_ok=true,stop_ok=true,open_edge=false,close_edge=false,encoder_ok=true,driver_ok=true,driver_edge=false,sensor_ok=true,bus_ok=true,en=true,both_buttons=false;float amps=0,temp=25;};
@@ -47,8 +49,8 @@ public:
   if(run&&dt<100000)used+=dt;
   if((run||waiting)&&dt>100){last=now;trip(now,Fault::Scheduler);reason="scheduler gap";return;}last=now;
   if(!run&&!waiting&&lastStop&&now-lastStop>=60000)used=0;
-  bool sensor=i.sensor_ok&&std::isfinite(i.amps)&&i.amps>=0&&i.amps<=5.8&&std::isfinite(i.temp)&&i.temp>=-40&&i.temp<=125;
-  Fault problem=!i.bus_ok?Fault::Bus:!i.encoder_ok?Fault::Encoder:!sensor?Fault::Sensor:i.temp>=65?Fault::Temperature:(i.stop_ok&&(!i.driver_ok||i.driver_edge))?Fault::Driver:i.both_buttons?Fault::Commands:Fault::None;
+  bool sensor=i.sensor_ok&&std::isfinite(i.amps)&&i.amps>=0&&i.amps<=5.8&&std::isfinite(i.temp);
+  Fault problem=!i.bus_ok?Fault::Bus:!i.encoder_ok?Fault::Encoder:!sensor?Fault::Sensor:(i.stop_ok&&(!i.driver_ok||i.driver_edge))?Fault::Driver:i.both_buttons?Fault::Commands:Fault::None;
   if(problem!=Fault::None&&fault==Fault::None)trip(now,problem);
   if(!i.stop_ok){
    stop(now);needsLocal=true;reason="physical STOP";
@@ -57,7 +59,7 @@ public:
    return;
   }stopSince=0;
   if(fault!=Fault::None){
-   if(local&&cmd!=Cmd::None&&cmd!=Cmd::Stop&&sawStop&&problem==Fault::None&&i.temp<50&&i.amps<.25&&now>=coolUntil){fault=Fault::None;sawStop=false;needsLocal=false;reason="fault acknowledged; fresh tap required";}
+   if(local&&cmd!=Cmd::None&&cmd!=Cmd::Stop&&sawStop&&problem==Fault::None&&i.amps<.25&&now>=coolUntil){fault=Fault::None;sawStop=false;needsLocal=false;reason="fault acknowledged; fresh tap required";}
    return;
   }
   if(cmd==Cmd::Stop){stop(now);reason="stop command";return;}

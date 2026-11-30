@@ -1,10 +1,10 @@
-# M5.2 Wi-Fi controller and pulley pickup
+# M5.3 Wi-Fi controller — documented thermal protection
 
-[Visual review](review.html) · [Parts and prices](PRICING.md) · [Build package](release/M5.2-build-package.zip) · [Assembly](ASSEMBLY.md) · [Firmware and pairing](INSTALL.md) · [Commissioning](COMMISSIONING.md) · [Pulley pickup](ENCODER.md)
+[Visual review](review.html) · [Parts and prices](PRICING.md) · [Build package](release/M5.3-build-package.zip) · [Assembly](ASSEMBLY.md) · [Firmware and pairing](INSTALL.md) · [Commissioning](COMMISSIONING.md) · [Pulley pickup](ENCODER.md)
 
 The custom 100 × 55 mm carrier has 49 factory-assembled SMT components. You install the stock XIAO ESP32-C6, Pololu motor driver, RECOM regulator and screw terminals afterward. Tap OPEN or CLOSE to travel to a physical endpoint; tap either direction while moving to stop. A separate normally closed STOP button gates motor enable electrically. Local operation works without a network.
 
-The supplied firmware uses **Matter over Wi-Fi**. Your access point provides radio coverage; the Google TV Streamer communicates across the home network. Bluetooth supplies the Wi-Fi credentials during commissioning. No additional Thread router, Ethernet or PoE hardware is required. The controller and driver stay in the shaded wall box, away from the hot motor cover.
+The supplied firmware uses **Matter over Wi-Fi**. Your access point provides radio coverage; the Google TV Streamer communicates across the home network. Bluetooth supplies the Wi-Fi credentials during commissioning. No additional Thread router, Ethernet or PoE hardware is required. The existingPCB still uses its wall-box layout;opener integration is proposed. Both locations may be hot. M5.3 removes undocumented externalNTC temperature cutoffs and retains the driver’s built-in thermal fault handling. See[thermal guidance](THERMAL_GUIDANCE.md) and[wiring options](WIRING_OPTIONS.md).
 
 The magnetic pickup measures the existing pulley itself, using eight evenly spaced captured magnets and a stock Hall sensor. One printed carrier attaches above an existing clamp nut;eight identical small capsules attach to the pulley. It needs no additional axle or coupling. The buying list includes its parts, a longer stock M4 bolt and three additional signal wires. Eight pulses per turn give about392counts per full stroke. Counts are diagnostic: direction is inferred while running, and Google Home receives open/close/stop functionality without percentage positioning. Independent endpoint switches remain required.
 
@@ -29,3 +29,5 @@ T9 metalwork and existing ASA guards remain unchanged. Use the preserved [SendCu
 These are design checks. Current calibration, actual magnet field and bond, wheel runout, stopping distance, heat, radio reception and Google Home pairing require assembled hardware. Follow the commissioning checklist before operating the window. This is a prototype, not a physically proven or certified actuator.
 
 The historical folder name `thread-m5` and M5 PCB silkscreen do not select the network. M5.2 explicitly selects Wi-Fi; the prior M5.0 Thread release remains in local Git commit `1a46a51`.
+
+[Reproducible compiler setup](BUILDING.md). Toolchain versions/checksums and setup script are tracked;downloaded compilers use a persistent ignored project cache.

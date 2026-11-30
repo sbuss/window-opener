@@ -1,3 +1,9 @@
+## M5.3 documented thermal protection —2026-11-30
+
+User rejected undocumented thermal thresholds. Withdraws both historical65°C/50°C and proposed75°C/65°C external-NTC settings;no substitute numerical case-temperature cutoff/reset is implemented. ExternalNTC remains diagnostic with electrical fault checks. TI-documentedDRV8874 thermal shutdown/nFAULT remains active;firmware still latches driver faults and requires localSTOP acknowledgement/cooldown/fresh command,never automatic restart. Neither chipTSD nor an externalNTC reading is treated as a complete-enclosure operating rating.
+
+Controller source/compiled firmware,manifests,tests and release package updated together.37host controller scenarios and11Python tests cover no inventedNTC cutoff,latched driver fault,recovery and retained stopping/current/encoder behavior. PCB/manufacturing geometry unchanged;targeted controls and manufacturing-hash verification used. Wiring comparison and repeatable pinned toolchain setup are recorded. Opener-board placement/wireless control remain proposed,not implemented. No hardware thermal test or60°C complete-assembly qualification claimed.
+
 ## T17.2 screw-mounted Hall board — 2026-11-30
 
 Replaces the glued bare pickup with purchased Waveshare9522(49E+LM393). OneM2x14 screw enters upward through an unused4mm factory hole in both steel plies;one large lower washer,2mm nylon spacer and upperM2 locknut secure the board. No new bracket holes or printed supports. Form the TO92 leads once to point its sensing face at the magnets. Eight magnets and the3wire digital interface remain;magnet radius follows the revised sensor location. All four ASA STLs match53bb204 byte-for-byte.
