@@ -2,7 +2,7 @@
 
 ## Firmware
 
-The controller now mounts inside the opener. Use [the current wiring guide](WIRING_OPTIONS.md) for the plug-in adapter, local motor/sensor connections and five-wire wall station. USB service requires the lid removed and12V unplugged.
+The controller now mounts inside the opener. Use [the current wiring guide](WIRING_OPTIONS.md) for the plug-in adapter, local motor/sensor connections and single shared rear cable entry. USB service requires the lid removed and12V unplugged.
 
 Release binaries are in firmware/release/; source is firmware/M5/. The build is pinned to **Espressif Arduino 3.3.12**, board **Seeed XIAO ESP32-C6**, 4 MB flash, **Huge APP (3 MB, no OTA)** and **USB CDC On Boot enabled**. GPIO16/17 are PH/FAULT, so UART Serial must not take these pins; the source rejects a build with USB CDC disabled. The delivered program occupies approximately 2.70 MB flash and 139 kB static RAM. Use the exact build manifest for final sizes/hashes.
 
@@ -10,11 +10,11 @@ Disconnect the 12 V input and motor before USB programming. Use Arduino IDE with
 
 For an already installed `esptool`, flash the supplied factory merged binary at address **0x0**, chip esp32c6, with a data-capable USB cable. Alternatively upload the sketch from Arduino IDE; it handles bootloader/partition offsets. Initial firmware installation may erase prior device settings; do not erase/reflash casually after commissioning. There is no OTA partition in this low-cost 4 MB configuration. Disconnect USB before reconnecting 12 V. Do not connect motor power until COMMISSIONING.md passes.
 
-## Manual use
+## Wireless operation and power disconnect
 
-After every power-up/reset, wait 60 seconds for the conservative motor cooling inhibit. Release both command buttons. A fresh local OPEN/CLOSE tap then enables local control and starts travel after a 500 ms disabled direction dwell. A tap in either direction while moving stops. A second fresh tap is needed to move again. Holding the toggle cannot repeat commands. STOP immediately opens the hardware enable path; releasing it never resumes motion. After STOP, a fresh local command is needed before network starts are accepted.
+This release is configured for wireless controls with no wall switch wiring. Install the J4 pin1–pin2 insulated service jumper; leave J3 unused. After each power-up/reset, wait through the existing 60-second motor cooling inhibit. A fresh OPEN/CLOSE command then starts after the 500 ms disabled direction dwell. Commands during an inhibit are discarded. Returning power never starts movement by itself.
 
-A fault requires healthy inputs, current below 0.25 A, driver fault input healthy and the existing60s fault cooldown interval. Hold physical STOP at least one second and release it; then one local OPEN/CLOSE tap acknowledges the fault, without moving. The following fresh tap starts travel. Remote commands cannot clear faults. After 15 s accumulated running, another start requires 60 s continuous rest; a single permitted stroke may continue up to 40 s. Commands received during an inhibit are discarded, not queued for later motion.
+Use Google Home OPEN, CLOSE or STOP for normal operation. Unplug the accessible wall adapter to remove motor power physically. No separate wired STOP or wall buttons are included. Any fault remains latched even after its input recovers; unplug, inspect/correct the cause, then reconnect. The boot inhibit applies again and a new command is required. Current, runtime, encoder and independent endpoint protection remain enabled.
 
 ## Matter over Wi-Fi with your Google TV Streamer
 
@@ -26,7 +26,7 @@ With motor power disconnected, connect USB and view the serial monitor at 115200
 
 Name the accessory **Transom**. It exposes Window Covering Lift commands OPEN, CLOSE and STOP, with operating status. It does **not** advertise PositionAwareLift or a fabricated percentage. “Open the transom”/“Close the transom” are the intended Google Home operations. Network callbacks only post requests with a 500 ms freshness limit; the control loop owns the outputs. Offline/manual use does not wait for pairing or connectivity. Google Home pairing, voice naming and automation behavior must be verified on the built unit; compilation alone cannot demonstrate interoperability.
 
-To factory-reset Matter, disconnect motor power, connect USB, hold physical STOP, and send capital `R` in the serial monitor. The command is ignored unless STOP is pressed and motor enable is off. Recommission afterward. Factory reset never bypasses the next 60 s cooling inhibit.
+To factory-reset Matter, disconnect motor power, connect USB, remove the J4 service jumper with power disconnected, and send capital `R` in the serial monitor. The command is ignored unless the J4 loop is open and motor enable is off. Recommission afterward. Factory reset never bypasses the next 60 s cooling inhibit.
 
 ## Included pulley pickup
 
@@ -34,4 +34,6 @@ Install the single-channelHall pickup per [ENCODER.md](ENCODER.md). It is enable
 
 Home closed then open completely without an intermediate stop for a coarse diagnostic span. Nonendpointstop,fault,observedidlepulse orresetinvalidates calibration. Rehome after manualropeuse;subrevolutionmanualmotionmay be undetected. No intermediate Matter percentage is advertised. Do not disable this protection for normal use;motor-disabled benchwork may deliberately rebuild with ENCODER_INSTALLED=false.
 
-M5.3:externalNTC is diagnostic only;there is no numeric software temperature cutoff or temperature-based reset condition. Driver hardwareTSD/nFAULT still stops and latches the controller. It never restarts automatically after cooling. PhysicalSTOP/local acknowledgement and a fresh command remain. SeeTHERMAL_GUIDANCE.md.
+M5.3:externalNTC is diagnostic only;there is no numeric software temperature cutoff or temperature-based reset condition. Driver hardwareTSD/nFAULT still stops and latches the controller. It never restarts automatically after cooling. Fault recovery in this wireless installation requires a power cycle and a fresh command. SeeTHERMAL_GUIDANCE.md.
+
+For the existing Pico remote, see [Pico and Home Assistant setup](PICO_CONTROL.md). This adds no radio hardware to the opener. Home Assistant is not yet installed, so that integration is not represented as tested.

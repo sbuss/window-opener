@@ -1779,7 +1779,7 @@
   "power": {
     "regulator_5v_a": 0.5,
     "v5_max": 5.25,
-    "v12_min": 11.15,
+    "v12_min": 11.0,
     "logic_5v_budget_a": 0.4,
     "buck_efficiency_floor": 0.75,
     "input_quiescent_a": 0.01,

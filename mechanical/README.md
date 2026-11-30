@@ -1,6 +1,6 @@
 # Opener mechanics
 
-A spring-loaded friction wheel drives the existing transom pulley. The ASA chassis holds the motor and bearings; stock metal brackets carry the spring load. A vertical side bay holds the controller, with a stock DC inlet and internal cabled antenna. A removable printed lid covers the drive and electronics.
+A spring-loaded friction wheel drives the existing transom pulley. The ASA chassis holds the motor and bearings; stock metal brackets carry the spring load. A vertical side bay holds the controller, with a single shared cable entry and internal cabled antenna. A removable printed lid covers the drive and electronics.
 
 ## Files
 

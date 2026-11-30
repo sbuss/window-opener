@@ -11,10 +11,8 @@ DIN9021 M6 18OD x1.6,2,https://www.mcmaster.com/screws/,Wide stock M6 washer und
 Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
 Lee LCM125DA01M,1,https://www.leespring.com/compression-specific-new/425281,"Stock12mm free,7.55OD,1.25wire,28.852N/mm. Nominal preload preserves prior hinge moment. Coil detail illustrative;clearance uses full envelope."
 M2 DIN9021 washer6ODx0.8,1,https://www.mcmaster.com/washers/,Large washer bridges steel4mm factory hole or spreads PCB clamp pressure.
-M2 DIN934 A2,2,https://www.mcmaster.com/nuts/,Stock nut inside3mm rear-panel patch.
 M2 nyloc nut,1,https://www.mcmaster.com/locknuts/,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.
 M2x14 DIN912 A2,1,https://www.mcmaster.com/socket-head-screws/,"Screw enters from underside;head below lower washer,locknut above PCB. This keeps the projecting threaded end away from the bearing. Snug only;friction mount for5g sensor,not a structural joint."
-M2x6 DIN912 A2,2,https://www.mcmaster.com/screws/,Two small through bolts fit the stock2.3mm flange holes; no tapping of the connector.
 M3 DIN125 washer7ODx0.5,2,https://www.mcmaster.com/washers/,Small7mm OD clears the yoke/pulley gap.; Small upper spring seat attached to moving bolt.
 M3 DIN433 washer6ODx0.5,3,https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4,"Stock6mm OD washer beneath two-ply steel anchor;clears tire.; Washer bears on nylon spacer, not copper."
 M3 DIN985 A2,2,https://www.mcmaster.com/screws/,"Captured nyloc; first mount snug,second retained with0.15mm axial freedom. Never tighten the floating mount into a rigid clamp."

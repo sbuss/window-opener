@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "native_sha256": "ce655feebc6981b5978c66d92cb20c193d306fd4fa3dedf8f4e2f7c4536060d9",
+  "native_sha256": "791223b1296d9bf08f6c98cd59459712a0c85209d31e7812e65e59fa33bab3e0",
   "checks": {
     "same_parameters": true,
     "all_parts": true,
@@ -14,7 +14,7 @@
     "all_page_assets_local_and_present": true,
     "javascript_syntax": true
   },
-  "exact_triangles": 654900,
+  "exact_triangles": 647980,
   "max_float32_error_mm": 7.61718749231477e-06,
   "local_links_checked": 16,
   "preserved_files": [

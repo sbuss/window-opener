@@ -30,6 +30,20 @@ circuit=json.loads((ROOT/'electronics/circuit.json').read_text())
 check('native_module_and_terminal_positions',all(max(abs(footprints[q['ref']][0]-q['x']),abs(footprints[q['ref']][1]-q['y']),abs((footprints[q['ref']][2]-q.get('rotation',0)+180)%360-180))<.001 for q in circuit['components'] if q['assembly']=='hand'))
 check('unchanged_routed_PCB_hash',hashlib.sha256((ROOT/'electronics/hardware/M5.kicad_pcb').read_bytes()).hexdigest()==P['controller_pcb_sha256'])
 check('all_49_SMT_components_in_model',sum('Controller_'+q['ref']in shapes for q in circuit['components']if q['assembly']=='factory')==49)
+header_errors=[]
+for ref in ('MCU1','DRV1'):
+ chunk=next(q for q in chunks if re.search(r'\(property "Reference" "'+ref+'"',q))
+ pads={n:(float(u),float(v)) for n,u,v in re.findall(r'\(pad "(\d+)" thru_hole.*?\(at ([-\d.]+) ([-\d.]+)',chunk,re.S)}
+ at=footprints[ref];theta=math.radians(-at[2])
+ for pin in circuit['components'][next(i for i,q in enumerate(circuit['components'])if q['ref']==ref)]['pins']:
+  u,v=pads[pin];u,v=at[0]+u*math.cos(theta)-v*math.sin(theta),at[1]+u*math.sin(theta)+v*math.cos(theta)
+  name=f'Controller_{ref}_header_pin_{pin}'
+  if name not in shapes or (shapes[name].BoundBox.Center-V(-50.4,-113+v,-60-u)).Length>.001:header_errors.append(name)
+check('only_installed_header_pins_match_native_pads',not header_errors)
+check('one_rear_entry_no_second_power_socket',not any(n.startswith('Controller_DC_')for n in shapes))
+check('old_socket_location_is_solid_wall',shapes['ASA_Main_tray'].common(Part.makeCylinder(6.75,3,V(18,-90,-180.5),V(0,0,1))).Volume>400)
+lid_report=json.loads((R/'output/lid_service_checks.json').read_text())
+check('lid_withdrawal_fully_clears_housing_plan',shapes['ASA_Roof_bridge'].BoundBox.XMin+lid_report['extraction_travel_mm']>shapes['ASA_Main_tray'].BoundBox.XMax)
 board=shapes['Controller_PCB'];b=board.BoundBox
 check('board100x55x16',max(abs(x-y)for x,y in zip([b.ZLength,b.YLength,b.XLength],[100,55,1.6]))<1e-5)
 for i,(u,v)in enumerate(holes,1):
@@ -64,18 +78,42 @@ for n,s in shapes.items():
  if any(min(getattr(usb.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(usb.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))<=1e-6 for k in ('X','Y','Z')):continue
  if usb.common(s).Volume>.025:usb_hits.append(n)
 check('USB_plug_service_space',not usb_hits)
+wire_hits=[];tool_hits=[]
+def terminal_world(s,q):
+ s.rotate(V(),V(0,0,1),-q.get('rotation',0));s.translate(V(q['x'],q['y'],0))
+ mx=A.Matrix();mx.A11,mx.A12,mx.A13=0,0,1;mx.A21,mx.A22,mx.A23=0,1,0;mx.A31,mx.A32,mx.A33=-1,0,0
+ s.Placement=A.Placement(V(-55,-113,-60),A.Rotation(mx)).multiply(s.Placement);return s
+for q in circuit['components']:
+ if not q['ref'].startswith('J'):continue
+ for side in (1,):
+  # Ten mm wire-exit/bend reserve at either possible terminal face. This is
+  # a packaging allowance; the wire maker's actual bend limit still applies.
+  space=terminal_world(Part.makeBox(len(q['pins'])*3.5,10,8,V(-1.75,3.45 if side==1 else -13.45,4)),q)
+  for n,s in shapes.items():
+   if n in ('ASA_Roof_bridge','ASA_Main_tray_cutaway','Controller_'+q['ref']) or n.startswith(('Controller_Hall_extension','Controller_motor_wire')):continue
+   if not all(min(getattr(space.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(space.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))>1e-6 for k in ('X','Y','Z')):continue
+   if space.common(s).Volume>.025:wire_hits.append([q['ref'],side,n])
+ # All terminals are prewired on the bench. A2.5mm shaft above each screw
+ # must clear the other board components; no in-place screwdriver assumed.
+ for pin in range(len(q['pins'])):
+  tool=terminal_world(Part.makeCylinder(1.25,30,V(pin*3.5,0,11.6)),q)
+  for n,s in shapes.items():
+   if not n.startswith('Controller_')or n=='Controller_'+q['ref'] or n in ('Controller_bulk_capacitor','Controller_main_fuse_holder','Controller_TVS') or n.startswith(('Controller_DC','Controller_Hall_extension','Controller_motor_wire')):continue
+   if all(min(getattr(tool.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(tool.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))>1e-6 for k in ('X','Y','Z')) and tool.common(s).Volume>.025:tool_hits.append([q['ref'],pin,n])
+check('all_terminal_installed_wire_exit_reserves',not wire_hits)
+check('all_terminal_bench_tool_paths',not tool_hits)
 antenna=shapes['Controller_FPC_antenna'];a=antenna.BoundBox
 check('antenna_outside_carrier_copper_footprint',a.ZMin-board.BoundBox.ZMax>13.9)
 for n in ['PM37_motor_envelope','Stock_bearing_floor_clamp','Stock_spring_crossbar']:
  clearances['antenna / '+n]=antenna.distToShape(shapes[n])[0]
 check('antenna_mechanical_separation_over20mm',min(v for k,v in clearances.items()if k.startswith('antenna /'))>20)
-# Manufacturer65±2mm lead versus a conservative polyline route; layout must not
+# Stock100mm lead with a5mm length/setup allowance; layout must not
 # rely on stretching the shortest supplied lead. RF response still needs a test.
-route=[V(*q)for q in [[-42,-77,-77],[-38,-77,-58],[-50,-86,-44],[-58.2,-89,-37]]]
+route=[V(*q)for q in [[-44.5,-81.296,-67.9925],[-38,-81,-56],[-50,-86,-44],[-58.2,-89,-37]]]
 length=sum((b-a).Length for a,b in zip(route,route[1:]))
 check('antenna_stock_cable_has_slack',length+5<95)
 check('no_mains_in_ASA',cfg['supply']=='GST160A12-R7B'and cfg['ac_cord']=='Eaton P006-025')
-check('wired_hardware_STOP_retained',cfg['wireless_wall_control'] is False)
+check('power_only_wall_route',cfg['wireless_wall_control'] is True and cfg['manual_wall_control']=='None; unplug wall adapter to remove motor power')
 check('DC_polarity_matches_supply',cfg['dc_input_contact_assignment']=={'1':'+12V','2':'GND','3':'GND','4':'+12V'})
 check('four_ASA_prints',len(J['print_parts'])==4)
 float_hits=[]
@@ -91,6 +129,7 @@ thermal_shift=hole_span*cfg['mount_ASA_CTE_per_K']*cfg['mount_CTE_screen_K']
 check('floating_mount_covers_ASA_hot_PCB_cold_plus02mm_setup_error',cfg['floating_mount_total_slide_mm']/2>thermal_shift+.2)
 check('floating_mount_axial_gap_covers12mm_ASA_stack_growth',cfg['floating_mount_axial_play_mm']>12*cfg['mount_ASA_CTE_per_K']*cfg['mount_CTE_screen_K']+.02)
 report=dict(passed=all(checks.values()),native_sha256=J['native_sha256'],pcb_sha256=P['controller_pcb_sha256'],checks=checks,clearances_mm=clearances,interferences=interferences,floating_mount_collisions=float_hits,USB_collisions=usb_hits,floating_mount_heat_shift_bound_mm=thermal_shift,antenna_route_mm=length,antenna_minimum_cable_mm=95,physical_validation=False,RF_validated=False,thermal_qualified=False)
+report.update(terminal_wire_exit_collisions=wire_hits,terminal_bench_tool_collisions=tool_hits,header_errors=header_errors)
 (R/'output/controller_fit_checks.json').write_text(json.dumps(report,indent=2)+'\n')
 print('CONTROLLER_FIT',report['passed'],[k for k,v in checks.items()if not v]);print('INTERFERENCE',interferences,'USB',usb_hits)
 assert report['passed']

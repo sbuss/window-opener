@@ -1,6 +1,6 @@
 {
   "validation_scope": "Firmware/host tests and unchanged manufacturing hashes;no fresh KiCad ERC/DRC",
-  "revision": "M5.3",
+  "revision": "M5.4",
   "passed": true,
   "checks": {
     "binary_M5.ino.bin": true,

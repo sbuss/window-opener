@@ -151,7 +151,8 @@ def service_pose(s,n,angle):
  if meta[n].get('spring_moving'):sh.rotate(H,V(1,0,0),angle)
  if by[n].Role in('housing','adapter','follower','spring'):sh.Placement=nom.multiply(sh.Placement)
  return sh
-path=[(0,i*.5)for i in range(11)]+[(i,5)for i in range(1,91)]
+withdrawal=math.ceil(tray.BoundBox.XMax-lid.BoundBox.XMin+1)
+path=[(0,i*.5)for i in range(11)]+[(i,5)for i in range(1,withdrawal+1)]
 for angle in service_releases:
  posed={n:service_pose(sh,n,angle)for n,sh in neutral.items()}
  for shift,lift in path:
@@ -161,7 +162,8 @@ for angle in service_releases:
    if not overlap(sh,other):continue
    removal_tests+=1;vol=sh.common(other).Volume
    if vol>.025:removal_hits.append(dict(release_deg=angle,shift_x_mm=shift,lift_y_mm=lift,part=n,volume_mm3=vol))
-checks['lid_303_pose_lift_out_path']=not removal_hits
+checks['lid_full_lift_out_path']=not removal_hits
+checks['lid_fully_withdrawn_in_plan']=lid.BoundBox.XMin+withdrawal>tray.BoundBox.XMax
 b=lid.BoundBox;mx=A.Matrix();mx.A11=1+alpha*delta+err/W;mx.A22=1+alpha*delta;mx.A33=1+alpha*delta+err/L
 mx.A24=top*(1-mx.A22);mx.A34=(b.ZMin+b.ZMax)/2*(1-mx.A33)
 hot=lid.transformGeometry(mx);hot_hits=[]
@@ -169,7 +171,7 @@ for n,other in neutral.items():
  if n=='ASA_Roof_bridge'or by[n].Role in('axes','glazing','rejected'):continue
  if overlap(hot,other)and hot.common(other).Volume>.025:hot_hits.append(n)
 checks['expanded_panel_no_installed_collision']=not hot_hits
-service=dict(native_sha256=J['native_sha256'],passed=not removal_hits and not hot_hits and all(v for k,v in checks.items()if k.startswith(('heat_','no_plastic'))),thermal_budget=thermal,removal_positions=len(path),release_samples_deg=service_releases,removal_poses=len(path)*3,extraction_lift_mm=5,extraction_direction='+Y then +X',extraction_travel_mm=90,exact_pair_tests=removal_tests,collisions=removal_hits,expanded_panel_collisions=hot_hits,scope='Plain open-top pocket;CAD projection excludes retaining overhangs;303 lift/withdrawal poses. Filament/print warp and physical site access require trial fit.',physical_validation=False)
+service=dict(native_sha256=J['native_sha256'],passed=not removal_hits and not hot_hits and checks['lid_fully_withdrawn_in_plan'] and all(v for k,v in checks.items()if k.startswith(('heat_','no_plastic'))),thermal_budget=thermal,removal_positions=len(path),release_samples_deg=service_releases,removal_poses=len(path)*3,extraction_lift_mm=5,extraction_direction='+Y then +X',extraction_travel_mm=withdrawal,exact_pair_tests=removal_tests,collisions=removal_hits,expanded_panel_collisions=hot_hits,scope='Plain open-top pocket;CAD projection excludes retaining overhangs;full lift/withdrawal path. Filament/print warp and physical site access require trial fit.',physical_validation=False)
 (R/'output/lid_service_checks.json').write_text(json.dumps(service,indent=2)+'\n')
 checks['Hall_screw_head_bearing_clearance']=neutral['Hall_mount_screw'].distToShape(neutral['Stock_bearing_cartridge'])[0]>1
 tail('Hall_mount_screw','Hall_mount_nut',(0,1,0),1)

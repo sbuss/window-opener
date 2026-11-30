@@ -1,5 +1,5 @@
 {
-  "revision": "M5.3",
+  "revision": "M5.4",
   "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app",
   "core": "esp32:esp32 3.3.12",
   "toolchain_lock_sha256": "3945538698d19fd6dd6d9b002f5b759ed01fe5cdf7b7e766a3f94e1d449a1544",
@@ -12,14 +12,16 @@
   "thermal_protection": "DRV8874 manufacturer hardwareTSD/nFAULT;externalNTC telemetry only",
   "temperature_measurement": "ExternalNTC at driver package;not ambient temperature",
   "physical_execution": "not performed",
+  "wall_controls": "Wireless;J4 service jumper;unplug AC for physical disconnect",
+  "fault_recovery": "Power-cycle;60s boot inhibit;fresh command required;never automatic restart",
   "build_summary": [
-    "Sketch uses 2706420 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
+    "Sketch uses 2706382 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
     "Global variables use 139252 bytes (42%) of dynamic memory, leaving 188428 bytes for local variables. Maximum is 327680 bytes."
   ],
   "binaries": {
     "M5.ino.bin": {
-      "bytes": 2706576,
-      "sha256": "9dcbd43422238fd1b75d07ae072093ae594815b46138fc33a6fb469f199e7960"
+      "bytes": 2706528,
+      "sha256": "e9b346fd9ad368dc60e6d261e9d9a89f9e716c49fae6d5577de921c726b9648d"
     },
     "M5.ino.bootloader.bin": {
       "bytes": 20720,
@@ -27,7 +29,7 @@
     },
     "M5.ino.merged.bin": {
       "bytes": 4194304,
-      "sha256": "a2204ffcd09180e7debe0bf4001d0a81152047ff45b5d78ac65f009c29c6f2ee"
+      "sha256": "f5066968762f1565393af2e38ada1dd1036f6be375c58fde118829304d036fc6"
     },
     "M5.ino.partitions.bin": {
       "bytes": 3072,
@@ -35,7 +37,7 @@
     }
   },
   "sources": {
-    "firmware/M5/M5.ino": "90fb22c1b292bb618faeb1d8667d3c7db42c674ebe75f91cea341353c02c6247",
-    "firmware/M5/controller.h": "6d318eccfd1c139c9bbbb8720e9798e4a53988e8a07b48c5785590140509195a"
+    "firmware/M5/M5.ino": "394e200f978e87a92cb9a12855076e192b3c746bee11600bab5e33a166b1ca62",
+    "firmware/M5/controller.h": "3ed80f5c98d7056624cb91bce4e04f4d2c5c079797e69c58a4e0e40ec4b349ad"
   }
 }

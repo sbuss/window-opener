@@ -56,7 +56,7 @@
     -170.8,
     -27.2
   ],
-  "dc_input": "KPJX-PM-4S",
+  "dc_input": "KPJX-CM-4S inline socket outside housing",
   "dc_input_center_xy_mm": [
     18,
     -90
@@ -69,7 +69,7 @@
   },
   "supply": "GST160A12-R7B",
   "ac_cord": "Eaton P006-025",
-  "long_power_route": "25ft factory AC cord to external adapter; stock1m DC lead to head",
+  "long_power_route": "25ft factory AC cord to external adapter; stock1m DC lead plus1m local4C extension to shared loom entry",
   "antenna": "Molex1461530100 2.4GHz FPC,MHF1",
   "antenna_bounds_mm": [
     [
@@ -89,10 +89,10 @@
     95,
     105
   ],
-  "manual_wall_control": "Wired5-conductor OPEN/CLOSE/common and independent NC STOP loop",
-  "wireless_wall_control": false,
+  "manual_wall_control": "None; unplug wall adapter to remove motor power",
+  "wireless_wall_control": true,
   "pcb_circuit_changed": false,
-  "firmware_behavior_changed": false,
+  "firmware_behavior_changed": true,
   "physical_validation": false,
   "mount_nuts": "M3 DIN985 A2",
   "floating_mount_index": 2,
@@ -100,5 +100,9 @@
   "floating_mount_axial_play_mm": 0.15,
   "mount_CTE_screen_K": 50,
   "mount_ASA_CTE_per_K": 0.00012,
-  "mount_FR4_CTE_per_K": 1.7e-05
+  "mount_FR4_CTE_per_K": 1.7e-05,
+  "power_extension_cable": "Tensility30-03393,1m,4x16AWG,6mm jacket,105C",
+  "wall_control_conductors": 0,
+  "housing_cable_entries": 1,
+  "firmware_revision": "M5.4 wireless power-cycle recovery"
 }

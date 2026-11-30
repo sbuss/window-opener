@@ -41,5 +41,18 @@
     }
   ],
   "raw_webpage_HTML_saved": false,
-  "FHAC_download_note": "Manufacturer-authored drawing downloaded from distributor mirror after manufacturer download returned403."
+  "FHAC_download_note": "Manufacturer-authored drawing downloaded from distributor mirror after manufacturer download returned403.",
+  "single_entry_wireless_revision": {
+    "connector": "https://www.kycon.com/Pub_Eng_Draw/KPJX-CM-xS.pdf",
+    "connector_sha256": "62474b3faac3574f8ddb57ed4b3777dd32db258fe5c22cc6e272424b711aa86f",
+    "connector_facts": "Inline4pin socket,6.3mm cable bore,7.5A/contact,-40..85C;includes cable retention. Use intact cable jacket.",
+    "cable": "https://tensility.s3.us-west-2.amazonaws.com/uploads/pdffiles/30-03393.pdf",
+    "cable_sha256": "55615ea357ae2b4d956b3389135a3d81441b3055945bed35a5ef4e36a02b4acf",
+    "cable_facts": "4x16AWG,1.9+/-0.1mm individual insulation,6+/-0.25mm jacket,105C;1m Digi-Spool stock",
+    "wireless_remote_options": [
+      "https://support.lutron.com/us/en/product/casetawireless/article/product-selection/What-is-the-Caseta-Smart-Hub-and-when-do-I-need-one",
+      "https://www.home-assistant.io/integrations/lutron_caseta/"
+    ],
+    "raw_HTML_saved": false
+  }
 }

@@ -1,46 +1,38 @@
-# Wiring: controller inside the opener
+# Wiring: wireless control, one housing entry
 
-The controller, motor driver, main fuse, bulk capacitor and transient suppressor are inside the ASA opener housing. The wall box contains only the OPEN/CLOSE toggle and physical STOP button. The PCB circuit and firmware behavior are unchanged.
+The controller and motor driver are inside the opener. Google Home/phone commands use Matter over Wi-Fi. There are no wall-control conductors, wall switch box or separate STOP button. Unplug the accessible wall adapter to remove motor power. Independent wired endpoint switches, current monitoring, pulley sensing and latched driver faults remain.
 
-![Power and control wiring](drawings/installation-wiring.svg)
+![Installation wiring](drawings/installation-wiring.svg)
 
-## Plug-in power
+## Power
 
-Use a **Mean Well GST160A12-R7B** factory-enclosed 12 V adapter, powered by an **Eaton P006-025** grounded NEMA 5-15P to IEC C13 cord. The 25 ft cord accommodates the approximately 20 ft route. Place the adapter horizontally on a fixed, ventilated support near the opener. Its stock 1 m DC lead plugs into the opener's **Kycon KPJX-PM-4S** receptacle. Leave a flexible service loop for housing movement. The power brick's weight must not hang from the opener, connector or cable.
+Use the factory Mean Well GST160A12-R7B adapter with the grounded Eaton P006-025 AC cord. The 25 ft AC cord covers the approximately 20 ft route; the motor is not supplied through 20 ft of thin DC wire. Put the adapter horizontally on fixed, ventilated support near the opener. Keep the wall plug reachable. The brick and cord weight must not hang from the housing.
 
-Mains wiring stays entirely inside the manufactured cord and adapter. Do not cut their cables, put mains through the signal conduit, or place the adapter inside the printed opener. This design uses no bare mains terminals or custom AC power board.
+The adapter's unmodified output plug mates with a **Kycon KPJX-CM-4S inline cable socket**, replacing the panel-mounted KPJX-PM-4S. No mounting screws or second housing hole are needed. Assemble the inline socket on **1 m of Tensility 30-03393** cable: four 16 AWG conductors, 6.0 ±0.25 mm outer jacket, rated −40..105°C. The socket's 6.3 mm cable opening accepts that jacket. Follow the connector drawing: assemble the boot/shell before soldering, insulate each cup and make its clamp grip the intact jacket. Pull-test the cable grip before connection. Mount the mated connector on fixed structure so it does not dangle from the moving housing. Do not cut or modify mains wiring or the factory adapter lead.
 
-Wire the numbered DC contacts, identifying them from the manufacturer's drawing and a continuity check:
+Wire the numbered contacts, confirming by continuity rather than connector orientation or presumed cable color:
 
-| DC contact | Connect to |
+| Inline socket contact | Connect to |
 |---|---|
-| 1 and 4 | Join to +12 V, then the inline **5 A** fuse |
-| 2 and 3 | Join to 0 V / driver power GND |
+| 1 and 4 | Separate 16 AWG leads joined to the 5 A fuse input |
+| 2 and 3 | Separate 16 AWG leads joined to driver GND-power |
 
-Use short 18 AWG insulated leads on each connector pin, joining each polarity pair to the local 16 AWG power harness. Insulate every solder lug. The 11.5 A adapter rating supplies thermal margin; it does not change the 5 A fuse or the existing approximately 3.87 A nominal driver regulation.
+Use insulated soldered splices or rated multiwire crimp splices sized for the actual combined copper area; a terminal sized for one 16 AWG wire is not automatically suitable for two. After the main fuse, split positive to driver VIN and the low-current PCB J1 pin 1. Split ground to driver GND-power and J1 pin 2. **Motor current bypasses J1 and the PCB headers.** Keep the fuse before any lower-rated branch. The 11.5 A adapter provides hot-operation margin; the fuse stays 5 A and driver chopping stays about 3.87 A nominal.
 
-After the main fuse, split positive to driver VIN and the PCB's low-current J1 pin 1. Split negative to driver GND-power and J1 pin 2. **Motor current bypasses J1 and the PCB signal headers.** Solder OUT1/OUT2 directly to the short local motor leads. Place the 470 µF capacitor and 1.5KE18CA TVS across driver VIN/GND; capacitor stripe goes to GND. Keep the capacitor's direct connections within 20 mm of the power pads and insulate its exposed leads. Secure the capacitor and closed fuse holder to the floor with the provided tie slots; their leads must not carry pulling loads.
+Solder OUT1/OUT2 to the short local motor pigtails. Connect the retained 470 µF/35 V capacitor and 1.5KE18CA TVS directly across driver VIN/GND; capacitor stripe goes to GND. Keep that loop within 20 mm of the power pads. Tie the fuse-holder body and capacitor down using the floor slots; their leads carry no mechanical load.
 
-The GST160A was selected because the smaller GST60A loses startup-current capacity when derated for a hot room. The manufacturer GST160A curve still permits at least 50% of 11.5 A across its published horizontal low-line temperature range. That exceeds a conservative 5.3 A input budget. The selected AC cord is rated through 60°C; the jack through 75°C. These component ratings do not qualify the assembled opener's temperature. See [thermal guidance](THERMAL_GUIDANCE.md).
+## One shared rear loom
 
-## Wall controls: five thin wires
+Use the existing M16 flexible-conduit fitting as the **only housing cable entry**. The local four-conductor power lead, three Hall wires and four endpoint wires join one short flexible loom outside the housing. These are local branches; no sensor or control wire runs back to the wall. Strip only the power cable's outer jacket where it enters the protective conduit, leaving each conductor's insulation intact. Four 1.9 mm power cores plus seven 1.524 mm signal wires occupy about 31.3% of the retained 9.906 mm conduit bore by area. Do not try to push the full 6 mm power jacket plus all seven wires into that same section.
 
-Retain the selected momentary OPEN–OFF–CLOSE toggle and normally closed STOP pushbutton. Route five 22 AWG conductors approximately 20 ft, allowing installation slack and a loose movement loop. No PCB, motor driver or power jack is installed in the wall box.
+Fix the jacketed cable and sensor branches to stationary structure before the breakout. Leave a broad movement loop in the final flexible conduit. The conduit fitting retains the conduit; separate internal ties through the floor slots restrain the insulated conductors before their terminals. Use edge protection and sleeving at breakout points. Rigid conduit must not bridge stationary structure and the rocking housing. Keep wires clear of the hinge, spring, pulley, motor and lid seat. Keep motor/power leads away from the Hall signal and RF coax. Coax gets a loose restraint and gentle loop, never a tight tie or sideways load on U.FL.
 
-| Wire | Wall terminal | Controller terminal |
-|---|---|---|
-| 1 | Toggle common | J3 pin 1, 3V3 |
-| 2 | OPEN throw | J3 pin 2, CMD_OPEN |
-| 3 | CLOSE throw | J3 pin 3, CMD_CLOSE |
-| 4 | STOP common | J4 pin 1, 3V3 |
-| 5 | STOP NC | J4 pin 2, STOP_OK |
+## Controller terminals
 
-Identify COM/NC and the toggle throws with a meter before wiring. A pressed STOP or broken STOP conductor removes hardware enable. Releasing STOP never resumes travel. OPEN/CLOSE and fault acknowledgement remain available at the wall without Wi-Fi. No wireless wall switch is required or implemented.
+Prewire the board on the bench, then mount it. J1 is the fused low-current 12 V/GND tap. J2 pins 1/2 are OPEN COM/NC excitation/return, pins 3/4 CLOSE COM/NC. Each endpoint must open before mechanical contact. J5 is the insulated driver-area NTC. J6 pins 1/2/3 are Hall 5 V/GND/DOUT; pin 4 is unused. J3 is unused. Fit an insulated short service jumper between **J4 pins 1 and 2** because no wired STOP is installed. This intentionally replaces the previous STOP loop; the wall power plug is the physical disconnect.
 
-## Local sensors
+The wireless firmware accepts a fresh command after the existing 60 s boot inhibit. It never starts automatically after power returns. Faults stay latched despite later wireless commands. With no local buttons, recovery requires unplugging power, correcting the cause and plugging back in; after the boot inhibit, send a new command. A network STOP is an operational command, not a hardware power disconnect.
 
-The Hall pickup connects locally to J6: pin 1 = 5 V, pin 2 = GND, pin 3 = digital OUT, pin 4 unused. The two endpoint switches retain independent COM/NC loops to J2: pins 1/2 = OPEN excitation/return; pins 3/4 = CLOSE excitation/return. Give the rotating switch collar a flexible loop. Put the NTC beside the driver IC, electrically insulated, on J5; it reports driver-area temperature and electrical sensor faults, not interior-air temperature for automation.
+## Service and strain-relief check
 
-Use the existing rear conduit entry for the low-voltage control and sensor leads. Keep them separated from the high-current motor pigtails inside the box. Clamp/strain-relieve cables before they reach their PCB terminals, protect them at every metal edge, and keep them out of the linkage and lid seat. No Hall, limit or motor wires run the full distance to the wall station.
-
-Before normal use, complete [commissioning](COMMISSIONING.md). Disconnect AC and unplug the DC connector before service; unplug 12 V before attaching USB.
+Unplug AC before opening the lid; unplug 12 V before USB programming. Move the unpowered housing through its range and lift the lid fully out. No terminal, solder joint or sensor board may move when the external cord is lightly pulled beyond its fixed support. No bend may start sharply at a connector boot. Repeat after the first hot test. Manufacturer cable bend limits and actual printed fit still need checking on the received assembly. Complete [commissioning](COMMISSIONING.md) before normal operation.

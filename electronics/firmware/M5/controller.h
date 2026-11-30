@@ -41,6 +41,7 @@ class Controller {
  void stop(uint64_t now){if(run||waiting)lastStop=now;run=waiting=false;hard=jam=low=enableBad=0;}
  void trip(uint64_t now,Fault f){stop(now);fault=f;needsLocal=true;coolUntil=std::max(coolUntil,now+60000);}
 public:
+ explicit Controller(bool requireLocalArming=true):needsLocal(requireLocalArming){}
  bool run=false,waiting=false,closing=false;Fault fault=Fault::None;
  const char *reason="boot cooling";
  void step(uint64_t now,const Input&i,Cmd cmd=Cmd::None,bool local=false){

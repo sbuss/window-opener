@@ -9,6 +9,15 @@ struct Rig {
  void ready(){step();wait(60100);step(20,Cmd::Open,true);wait(520);assert(c.run);}
 };
 int main(){
+ // Power-only wireless installation: explicit fresh commands after boot,
+ // no automatic restart, and recovered faults remain latched until power cycle.
+ {Controller c(false);Input i;c.step(0,i,Cmd::Open);for(int t=20;t<=61000;t+=20)c.step(t,i);assert(!c.run&&!c.waiting);
+  c.step(61020,i,Cmd::Open);for(int t=61040;t<=61600;t+=20){i.amps=c.run?1.2f:0;c.step(t,i);}assert(c.run);
+  i.driver_ok=false;c.step(61620,i);assert(!c.run&&c.fault==Fault::Driver);i.driver_ok=true;
+  for(int t=61640;t<=123000;t+=20)c.step(t,i,Cmd::Open);assert(!c.run&&c.fault==Fault::Driver);
+  Controller rebooted(false);i.amps=0;rebooted.step(0,i);for(int t=20;t<=61000;t+=20)rebooted.step(t,i);assert(!rebooted.run);
+  rebooted.step(61020,i,Cmd::Open);for(int t=61040;t<=61600;t+=20){i.amps=rebooted.run?1.2f:0;rebooted.step(t,i);}assert(rebooted.run);
+  rebooted.step(61620,i,Cmd::Stop);assert(!rebooted.run);}
  // ExternalNTC is telemetry only:there is no undocumented case cutoff/reset.
  {Rig r;r.i.temp=60;r.ready();for(float t:{65.f,75.f,80.f}){r.i.temp=t;r.step();assert(r.c.run&&r.c.fault==Fault::None);}}
  // Hardware driver fault still latches even after nFAULT recovers.
@@ -60,5 +69,5 @@ int main(){
  {EncoderPosition e;e.closed();e.observePulses(49,true,false);e.finishSample(true,false,false,false,true,false);assert(!e.zero&&!e.valid);}
  {PulseWatch w;assert(!w.healthy(0,false,0,false));assert(!w.healthy(10,true,-1));}
  {EncoderPosition e;e.closed();e.observePulses(392,true,false);e.opened();assert(e.known()&&e.span()==392);assert(e.revolutions()==49);e.observePulses(8,true,true);assert(e.revolutions()==48);}
- std::cout<<"37 controller/queue/encoder scenarios passed\n";
+ std::cout<<"38 controller/queue/encoder scenarios passed\n";
 }

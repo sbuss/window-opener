@@ -1,6 +1,6 @@
 # M5 electrical and fit audit
 
-This is a desktop-checked prototype design. The circuit has not been assembled, paired to Google Home, loaded by the actual motor, or thermally tested. T9 metal and existing guard files are unchanged;the additive pickup has separate native/export checks.
+This is a desktop-checked prototype design. The circuit has not been assembled, paired to Google Home, loaded by the actual motor, or thermally tested. T18 integrates the unchanged controller circuit into the ASA opener; current mechanical reports include the electronics bay.
 
 ## Current sensing and motor limit
 
@@ -14,11 +14,11 @@ Nominal hardware chopping is **3.870A**, about25% above the estimated3.09A first
 
 The divider's Thevenin resistance is500kΩ;100nF gives50ms nominal filtering. The MCP6002 follower isolates that resistance from ADC sampling. The220Ω output resistor and averaging provide sampling isolation. The other amplifier buffers the10kΩ/B3977 NTC divider. NTC open/short and out-of-range readings stop motion. The C6's cited0–3.3V calibrated range depends on recent manufacturing dates specified in its datasheet; verify received modules and calibration. Normal current measurements here remain well below2.5V.
 
-## Radio and5A supply
+## Radio and plug-in supply
 
 RECOM R-78E5.0-0.5 supplies500mA. Allow **400mA at5V**, including theHallhead≤25mA and STOP's15mA wetting current on3.3V. Espressif lists radio peaks of305mA Thread,315mA BLE and354mA Wi-Fi at3.3V/25°C; they are time-shared, not added. For Wi-Fi,354+45=399mA at3.3V,4.4V post-diode input and80% assumed XIAO conversion efficiency gives374mA at5V; plus25mA encoder≈399mA. This screens either transport electrically; M5.1 explicitly selects Wi-Fi,with BLE commissioning. No simultaneous Wi-Fi/Thread application is enabled. Conversion efficiency and hot peaks remain bench acceptance checks.
 
-Conservative input screen: `3.869623×1.12 + (5.25×.400)/(11.4×.75)+.010 = **4.5896A**`, leaving approximately0.41A below the5A supply rating. The12% current-limit sensitivity and75% buck-efficiency floor are engineering assumptions, not vendor guarantees. Normal travel near1.16A has much more reserve. Separate500mA PCB input fuse protects this low-current branch. Main5A fuse,16AWG motor conductors,470µF bulk capacitor and TVS remain directly wired to the carrier power loop.
+Conservative input screen at the head: `3.869623 × 1.12 + (5.25 × .400)/(11.0 × .75) + .010 = 4.5985 A`. The 12% current-limit sensitivity and 75% buck-efficiency floor are engineering assumptions, not vendor guarantees. The selected GST160A12-R7B provides 11.5 A nominal; the conservative 50% hot/low-line screen permits 5.75 A. The separate 5.3 A upstream budget includes lead/connector-drop allowance. A 5 A inline fuse protects the local motor loop; it is not a precise current limiter. The 500 mA PCB fuse protects the low-current tap. Normal travel near 1.16 A has more reserve.
 
 ## Heat
 
@@ -36,29 +36,17 @@ RUN, PH and EN have external pulldowns. With 12 V only and the XIAO absent, RUN 
 
 The unchanged100×55mm PCB is mounted vertically inside the opener's T18 side bay on its existing M3 holes at(32,5) and(95,46)mm. The independent controller fit report checks native KiCad coordinates,5mm underside standoffs,2mm solder clearance, module/terminal envelopes, USB service and antenna separation. The chassis is112mm wide; length and height stay unchanged. The3mm drop-in lid remains nonstructural. See [controller fit checks](../mechanical/output/controller_fit_checks.json) and [assembly](ASSEMBLY.md).
 
-The external GST160A12-R7B adapter and25ft factory AC cord replace the old long DC motor route. A local keyed input,5A fuse, bulk capacitor and TVS feed the driver; five control wires go to the wall station. Current mirror, VREF, hardware enable and PCB tracks remain unchanged. The electrical minimum-input calculation is now11.15V after conservative DC lead and connector drops; it still leaves the TL431 above minimum shunt current. See [power and added-load arithmetic](../mechanical/output/controller_load_power_checks.json) and [thermal guidance](THERMAL_GUIDANCE.md).
+The external GST160A12-R7B adapter and25ft factory AC cord replace the old long DC motor route. An external inline keyed connector and the shared rear entry,5A fuse, bulk capacitor and TVS feed the driver; no control wires go to the wall. Current mirror, VREF, hardware enable and PCB tracks remain unchanged. The electrical minimum-input calculation is now11.0V after conservative DC lead and connector drops; it still leaves the TL431 above minimum shunt current. See [power and added-load arithmetic](../mechanical/output/controller_load_power_checks.json) and [thermal guidance](THERMAL_GUIDANCE.md).
 
 ## Brief STOP events
 
 D3SS14 couples STOP_OK to the existing active-low FAULT GPIO: cathodeSTOP_OK, anodeFAULT_N. R12=220Ω pulls an opened STOP low. With R9≥9.9kΩ,3.465V rail and a conservative0.55V diode drop, FAULT_N≤0.614V, below0.75V (C6VIL at3.0V). Bench requirement: pressed STOP givesFAULT_N<0.5V at the actual temperature; the datasheet's forward-drop test point is not a blanket cold-temperature guarantee. Released STOP draws approximately15mA, included above. A GPIO17 falling-edge ISR latches the event even if the pin recovers before the20ms poll; polling cannot erase an unconsumed edge. A captured transient becomes a fault requiring acknowledgement. Direct STOP still removes EN while open with RUN stuck high; prevention of restart after release depends on functioning firmware. This is not a safety-rated emergency-stop latch.
 
-## M5.1 pulley pickup and route
+## Current pulley pickup and wire route
 
-DRV5033AJQLPG sensor3.6mAmax plus5.25V/2.2k pullup2.39mA<6mA,well inside25mA allowance. 20ft22AWG5V/GND roundtrip≈0.65Ω gives<4mV drop at6mA. Sensor2.5V minimum leaves ample voltage margin. Hall30kHzresponse and1kΩ/10nFboardfilter (~10µs) preserve a millisecond-or-longer pulse at2turns/s;validate actual pulsewidth/noise. Open-drain output50Ωmax×2.39mA≤0.12V,belowLVCLOW threshold;3.6mAbudget does not include pullup current twice.
+The Waveshare 9522 board is mounted by screw to the steel spring bracket. Eight bare 4 × 2 mm magnets give eight pulses per pulley revolution and about 392 over the measured 49 revolutions. Its 5 V/GND/DOUT harness runs locally to J6; pin 4 is unused. The 25 mA Hall allowance must be checked on the received module. Its threshold and switching on the steel-backed pulley require physical commissioning; historical DRV5033 die-field and printed-capsule calculations do not apply.
 
-Conduit fill:100×(2×2.286²+7×1.524²)/9.906²=27.22%. This is a geometric fill screen,not permission to omit cable strain relief/bend radius. Two23ftmotorwires fit50ftstock;seven23ftsignalwires plus39ftlocal/slack fit200ftstock.
-
-At3turns/s,a1g capsule at48mmradius hascentrifugalforce mω²r=0.0171N. Nominalbondareaπ×4.25²=56.75mm²;even0.1MPa assumed bond gives5.68Ncapacity. This arbitrarylowassumedstrength is a demand screen only;the real ASA/oldsteel bond and surfaceprep must pass handpull and hotsoak. Gravity torque for15g sensor arm at35mm≤0.0052Nm;keeper-edge index tab arrests rotation. It is not a structural motor clamp.
-
-Nominal2.5mm airgap,−1mmsetup,−.25mmprint,−.5mmrunout,−.2mmthermal gives0.55mmremaining CADbudget. Require actualcoldgap≥1.5mm through360°andallwindowpositions. Printedframe50mm at100ppm/K×40K≈.2mmthermalchange. Neither CTE nor runout allowances are measured tolerances. Free-airdiscfield B=Br/2[(z+h)/√((z+h)²+r²)−z/√(z²+r²)],r2,h3,Br1.17T gives0.02437T atz5mm (~24.37mT),aboveAJ12mTmaxthreshold;releaseawayfrommagnet≤1mT target. Steelbacking anddieoffset require installedfield/pulsetest.
-
-Final review correction: clearance is between **printed carrier and capsule**,not hidden Hall case. Hall case is0.8mmbehindcarrier;casegapnominal3.3mm. Worst nominal magnet-to-die stack:0.8capsuleskin+2.5air+0.8carrierwall+1.62maxpackage+0.18pocketfloat+0.1magnetfloat=6.0mm. Free-airfield at6mm=16.09mT;widestslotadds1mm and may not meet12mTmaxthreshold. Only accept a gap passing the actual pulsetest;the slot is installation adjustment,not a guarantee of sensing across its full range.
-
-## M5.2 higher-resolution pickup
-
-Eight4×3mm magnets atR48,45°pitch:chordspacing2×48×sin22.5°=36.7376mm,capsuleedgegap28.2376mm.49wheelturns×8=392pulsesnominal;1count=1/8turn,about0.255%fullstroke. At3turns/s,pulsefrequency24Hz,well belowtheHallresponse/boardfilter limits. Counter timing and2sno-pulse fault unchanged.
-
-Each captured magnet/capsule has the same radial/axial envelope;the already-checked fullrotationannulus also bounds all8. Equalspacing reduces the imbalance compared withone magnet. Installed field must release between neighboring magnets:steel returnpaths and fringe fields are not inferred safe from switching bandwidth. Commissioneight separate lows/eight intervening highs over a fullturn,bothslowhandturn andmotornoise. Position still inferred from signedpulsecount duringRUN,not quadrature.
+There are no wall-control conductors. Local motor and power pigtails are 16 AWG. No motor or Hall pair runs that distance. The existing conduit entry carries local endpoint wiring and local sensor wires. Check actual conduit fill and use a flexible final section, independent wire restraint and motion slack as described in WIRING_OPTIONS.md.
 
 ## Documented temperature limits and remaining scope
 
@@ -68,4 +56,4 @@ Both wall and opener may be in the hot sunroom;the old≤40°C wall-box assumpti
 
 Sources checked2026-11-30:https://www.ti.com/lit/ds/symlink/drv8874.pdf ; https://www.pololu.com/product/4035 ; https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/ ; https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf .
 
-SeeTHERMAL_GUIDANCE.md andWIRING_OPTIONS.md. CurrentPCB/CAD package has not been moved into the opener.
+SeeTHERMAL_GUIDANCE.md andWIRING_OPTIONS.md. The current PCB is modeled inside the opener; physical commissioning remains required.

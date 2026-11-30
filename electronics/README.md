@@ -2,7 +2,7 @@
 
 An ESP32-based controller for the transom opener, using Matter over Wi-Fi for Google Home integration. The 100 × 55 mm custom PCB carries a Seeed XIAO ESP32-C6 module, a Pololu DRV8874 motor driver, a 5 V regulator and the sensor/control interfaces.
 
-The PCB mounts inside the printed opener housing. A factory-enclosed 12 V plug-in adapter powers it; the wall box holds only the OPEN/CLOSE toggle and physical STOP button. See [the wiring guide](WIRING_OPTIONS.md).
+The PCB mounts inside the printed opener housing. A factory-enclosed 12 V plug-in adapter powers it; the wall plug provides physical power disconnection. See [the wiring guide](WIRING_OPTIONS.md).
 
 ## Operation
 
@@ -36,3 +36,5 @@ PCB specification: two layers, 1.6 mm FR4, 1 oz copper. Stock modules, regulator
 ## Validation
 
 Host tests cover controller behavior and fault handling. Release checks bind the compiled firmware to its source and verify manufacturing-file hashes. The hardware has not yet been commissioned on the window; follow the commissioning checks before operation.
+
+[Reuse your Pico remote](PICO_CONTROL.md) through the existing Lutron hub and a future Home Assistant installation. No Zigbee hardware is required in the opener.

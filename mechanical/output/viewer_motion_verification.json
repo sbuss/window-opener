@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "vertex_pose_checks": 11385,
+  "vertex_pose_checks": 11970,
   "max_matrix_error_mm": 6.906475391588174e-12,
   "endpoint_states_pass": true
 }

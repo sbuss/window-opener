@@ -1,6 +1,6 @@
 # Motorized transom window opener
 
-A retrofit motor drive for a manually operated transom window. A spring-loaded rubber wheel turns the existing pulley. An ESP32 controller provides wall-switch operation and Google Home control through Matter over Wi-Fi.
+A retrofit motor drive for a manually operated transom window. A spring-loaded rubber wheel turns the existing pulley. An ESP32 controller provides Google Home control through Matter over Wi-Fi.
 
 ![Opener assembly with the housing cut away](mechanical/output/cutaway.png)
 
@@ -10,9 +10,9 @@ A retrofit motor drive for a manually operated transom window. A spring-loaded r
 - A spring maintains contact with the pulley; stock bearings and metal brackets carry the drive loads.
 - Two limit switches stop the window at its open and closed positions.
 - A Hall sensor counts pulley rotations to detect movement and wheel slip.
-- OPEN/CLOSE buttons command travel. A separate STOP button directly disables the motor driver.
+- Matter over Wi-Fi provides OPEN/CLOSE/STOP commands. Unplug wall power for a physical disconnect.
 
-The controller sits inside the opener. A plug-in 12 V adapter supplies power; five thin wires connect the manual wall controls.
+The controller sits inside the opener. A plug-in 12 V adapter supplies power; there are no wall-control wires.
 
 ## Files
 

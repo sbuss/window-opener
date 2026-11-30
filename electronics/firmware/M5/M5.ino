@@ -27,7 +27,9 @@ QueueHandle_t requests;
 std::atomic<bool> remoteStop{false};
 portMUX_TYPE edgeMux=portMUX_INITIALIZER_UNLOCKED;
 volatile bool openEdge=false,closeEdge=false,driverEdge=false;
-Controller controller;
+// Power-only installation: a fresh network command may start after boot cooling.
+// Faults remain latched; recovering without local controls requires a power cycle.
+Controller controller{false};
 EncoderPosition position;
 PulseWatch pulseWatch;
 pcnt_unit_handle_t counter=nullptr;
