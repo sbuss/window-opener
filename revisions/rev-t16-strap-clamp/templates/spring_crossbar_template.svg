@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148">
+<style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}</style>
+<text x="12" y="15">T16 FORWARD STEEL ANCHOR - mm - PRINT100%</text>
+<text x="12" y="24">Stock1/4 x1/2 inch1018 bar,cut3-1/2 inch(88.9mm) long.</text>
+<rect class="s" x="15" y="38" width="88.9" height="12.7"/>
+<circle class="s" cx="23.45" cy="44.35" r="2.3"/><path class="s" d="M21.95,44.35h3 M23.45,42.85v3"/>
+<circle class="s" cx="95.45" cy="44.35" r="2.3"/><path class="s" d="M93.95,44.35h3 M95.45,42.85v3"/>
+<circle class="s" cx="59.45" cy="47.54" r="2.25"/><path class="s" d="M57.95,47.54h3 M59.45,46.04v3"/>
+<circle class="s" cx="65.45" cy="44.75" r="1.75"/><path class="s" d="M63.95,44.75h3 M65.45,43.25v3"/>
+<text x="12" y="64">End holes:D4.6,72mm centers,8.45mm from ends,6.35mm from rear edge.</text>
+<text x="12" y="73">Spring hole:D4.5,44.45mm from left end,9.54mm from rear edge.</text>
+<text x="12" y="82">Hall lead hole:D3.5,50.45mm from left end,6.75mm from rear edge.</text>
+<text x="12" y="91">Deburr all holes;insulate/strain-relieve wires;coat bare steel. No taps.</text>
+<path class="s" d="M15,115h50 M15,112v6 M65,112v6"/>
+<text x="15" y="128">50mm scale check</text>
+</svg>

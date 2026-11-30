@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "checks": {
+    "eight_pulses_retained": true,
+    "free_air_centerline_field_above_AJ_12mT_max": true,
+    "N801_4x2mm": true
+  },
+  "magnet": "Eclipse N8014x2mm,N35,axial",
+  "sensor": "Existing DRV5033AJQLPG",
+  "screen_field_mT": 14.725809153545764,
+  "AJ_max_operate_mT": 12,
+  "case_gap_mm": 4.3,
+  "assumed_die_recess_mm": 1.0,
+  "assumed_additional_gap_mm": 0.2,
+  "screen_temperature_C": 60,
+  "Br_at_temperature_T": 1.11384,
+  "method": "Uniform axial cylinder free-air centerline formula. Excludes steel backing,bolt flux perturbation,off-axis placement,demagnetization and assembly tolerance. Physical pulse test required;not a guaranteed detection range.",
+  "sources": [
+    "https://www.ti.com/lit/ds/symlink/drv5033.pdf",
+    "https://www.eclipsemagnetics.com/site/assets/files/2401/magnets_catalogue.pdf"
+  ],
+  "physical_validation": false
+}

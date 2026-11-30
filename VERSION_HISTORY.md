@@ -2624,3 +2624,66 @@ Updated FreeCAD/STEP/STLs,hardware and assembly CSVs,review images,interactive
 preview and minimal four-STL-plus-README printer ZIP together. Actual browser
 render with lid/full-wall controls was observed and saved. Original T14 files
 and prior Git milestones are retained;no purchase or remote push.
+
+## T16 — stock straight/T-strap clamp and plain recessed lid — 2026-11-29
+
+Branch `codex/t16-strap-clamp`, following `3b94c8a`. T15 and all earlier native
+files are preserved. New revision folder `revisions/rev-t16-strap-clamp` contains
+sources/parameters, native FreeCAD, STEP/STL, hardware/assembly inventories,
+shop templates, print package and the single-model interactive review.
+
+Front clamp uses Maker PLATE-STRIP-2 above the measured C-yoke lower leg and
+PLATE-T-5 below it, both4mm6105-T5. TwoM4x20 button screws clamp the16.51×4.48mm
+leg on its28mm flat land. The upper18mm-depth strip fits the5.34mm gap;the
+clamp row avoids the photo-derived step. These stock pieces need basic
+filing/drilling and a T-stem trim,not CNC. Their published item prices total
+$8.15 before shipping/tax. T-stem/crossbar widths and factory bores remain
+nominal supplier-envelope dimensions for receipt inspection.
+
+The centered spring moves forward toZ=-16.31. A stock Lee LCM125DA01M short
+compression spring sits above the T and pushes its M3x45 tie bolt upward,
+pulling a narrow1018steel anchor into the ASA chassis posts. A stock7mm
+AMPG sleeve guides the coil while sliding axially on the bolt. Both WDS eyes,
+the shoulder cross-pin,their spacers and retaining hardware are removed.
+The stock anchor is1/4×1/2inch bar cut88.9mm,with four ordinary clearance holes.
+Spring111.822N nominal preserves the prior18,326.55Nmm hinge moment,using
+about28%less force and zero lateral spring offset. Motor/tire/shaft/bearing,
+rear purchased hinge and limit-collar geometry remain unchanged.
+
+Full rotating-magnet clearance required thinner Eclipse N8014×2mm discs
+instead of N8024×3mm. Eight pulses/revolution and the existingDRV5033AJ sensor
+remain. Minimum sampled sensor case gap4.290mm;spring-bolt clearance to the
+entire magnet annulus with0.1mm radial/0.2mm rearward allowance is0.584mm.
+The60°C free-air axial field screen gives14.73mT against theAJ12mT maximum
+operate threshold,with1mm assumed die recess and0.2mm additional gap. This
+is not a steel-backed assembly sensitivity guarantee;installed pulse test
+and actual runout/bond preparation remain required.
+
+The lid is now a solid84×142×3mm panel resting in a plain open-top depression.
+No retaining lips,overhanging channels,nubs,screws or spring opening. Lift5mm,
+then withdraw90mm sideways. Both wall/lid controls work independently in the
+actual browser preview. An explicit120µm/m/K expansion assumption,50K
+lid/frame differential and0.4mm combined print error leave0.348mm total
+length and0.696mm width clearance. Actual ASA shrink/warp is not proven.
+
+All60 native/export/fit checks and202 nominal exact-solid pairs pass without
+unclassified interference. The303-pose lid removal path passes3166 exact
+pairs,including modeled hardware and site context. All90 sampled combined
+linkage/release poses and all four print support/bed screens pass. Loaded
+spring length spans8.697–7.267mm over−0.2…+0.3°,above6.875mm solid height;
+rate/free length are nominal and actual preload must be commissioned.
+
+Net CAD section/bending/torsion/fastener/washer screens pass. At the catalog's
+approximate140.36N load-at-solid bound:combined T screen95.2MPa,upper strip
+50.8MPa,steel anchor46.4MPa. Explicit aluminum125MPa,steel150MPa and hot ASA
+post allowables are design screens,not supplier assembly ratings or fatigue/
+creep-life predictions. A brief1.5× static case is included. Guide-length
++0.13mm allowance clears the shortest sampled spring length. Avoid coil bind.
+
+Current printer ZIP contains four STLs and one short README,222,228bytes.
+Native/STEP/STL identities,ZIP integrity and viewer mesh/motion/camera checks
+pass. Final full-wall/lid and cutaway browser views were observed and saved.
+Unresolved physical checks:receipt-fit of stock clamp pieces and fasteners,
+real roof/endpoint geometry,spring/washer seating and clamp slip,actual hot
+ASA creep,magnet bond/runout/pulses and machine-specific slicing. No purchase,
+external upload,remote repository or push was made.

@@ -1,0 +1,33 @@
+{
+  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "passed": true,
+  "thermal_budget": {
+    "lid_length_mm": 142.0,
+    "lid_width_mm": 84.0,
+    "cold_length_clearance_mm": 1.6000000000000227,
+    "cold_width_clearance_mm": 1.5999999999999943,
+    "CTE_assumption_per_K": 0.00012,
+    "differential_temperature_K": 50,
+    "combined_print_error_allowance_mm": 0.4,
+    "length_growth_mm": 0.852,
+    "width_growth_mm": 0.504,
+    "remaining_length_clearance_mm": 0.34800000000002274,
+    "remaining_width_clearance_mm": 0.6959999999999943,
+    "height_constrained": false
+  },
+  "removal_positions": 101,
+  "release_samples_deg": [
+    -0.2,
+    0,
+    0.3
+  ],
+  "removal_poses": 303,
+  "extraction_lift_mm": 5,
+  "extraction_direction": "+Y then +X",
+  "extraction_travel_mm": 90,
+  "exact_pair_tests": 3166,
+  "collisions": [],
+  "expanded_panel_collisions": [],
+  "scope": "Plain open-top pocket;CAD projection excludes retaining overhangs;303 lift/withdrawal poses. Filament/print warp and physical site access require trial fit.",
+  "physical_validation": false
+}

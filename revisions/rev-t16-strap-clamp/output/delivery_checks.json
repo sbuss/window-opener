@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "print_STLs": 4,
+  "ZIP_entries": 5,
+  "nominal_pair_tests": 202,
+  "motion_poses": 90,
+  "minimum_sensor_gap_mm": 4.289573882276413,
+  "lid_removal_positions": 101,
+  "lid_removal_poses": 303,
+  "heat_clearance_budget_mm": 0.34800000000002274,
+  "support_access_screen_passed": true,
+  "slicer_validated": false,
+  "physical_validation": false
+}

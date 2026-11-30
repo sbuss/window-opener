@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "url": "http://127.0.0.1:8790/revisions/rev-t16-strap-clamp/output/motion_review.html",
+  "observed": "Actual final-native WebGL view;cutaway and full-wall/lid controls both rendered;single current model;left open in cutaway",
+  "images": {
+    "browser_review.jpg": "c283f15e0d9189b8d2b640cd844e0970d908233ed8c05c36d806bb384f07cc11",
+    "browser_assembled.jpg": "1aaa80e2077557d1d23d4d8a1caef7fb434e1cbbdb2cf77c34ab54439d73a877"
+  }
+}

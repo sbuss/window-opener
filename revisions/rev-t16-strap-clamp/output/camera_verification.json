@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "orbit_poses": 120,
+  "constant_zoom_during_orbit": true,
+  "fixed_world_orbit_target": true,
+  "scroll_zoom": true,
+  "resize_preserves_vertical_scale": true,
+  "explicit_preset_can_refit": true
+}

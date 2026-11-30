@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "cases": 8,
+  "independent_lid_and_walls": true,
+  "drive_toggle_does_not_hide_enclosure": true
+}

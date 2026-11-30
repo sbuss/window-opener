@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "native_sha256": "f18cbb5ee70a92f6da15715c6abc2da0624734686da68268689f3f21614cb6c3",
+  "STL_count": 4,
+  "file_count": 5,
+  "printed_quantity": 4,
+  "archive": "window_opener_ASA_for_printer.zip",
+  "bytes": 222228,
+  "sha256": "2b60276822afd82823f34bb895d83ba952710e9d1430373de25c0bf82af98881",
+  "entries": [
+    {
+      "name": "README.txt",
+      "bytes": 848,
+      "sha256": "275cfcef037779f4bef131d13ea7d054699b1d9871b62f5544f452306ca5cc15"
+    },
+    {
+      "name": "01_chassis.stl",
+      "bytes": 391884,
+      "sha256": "c2def65478b45341c1f0ffacb8450e2628af3d6ab125ec3fcb964ab7f35521fe"
+    },
+    {
+      "name": "02_roof.stl",
+      "bytes": 22284,
+      "sha256": "1fb1e886d3c2b1eb334c57ea47af380c13e978cd6882d7f6209cedf7e8d5a575"
+    },
+    {
+      "name": "07_collar_A.stl",
+      "bytes": 174084,
+      "sha256": "78ba4f0a1dfd122b46416d7d27c11339098e06355aef6527efacd624ac62fb94"
+    },
+    {
+      "name": "07_collar_B.stl",
+      "bytes": 188384,
+      "sha256": "ee5bfc98219013ffb0bc0a5daa9d1fa61bad1bb237ea6f381acbd517e724e4d3"
+    }
+  ],
+  "slicer_validated": false,
+  "physical_validation": false
+}

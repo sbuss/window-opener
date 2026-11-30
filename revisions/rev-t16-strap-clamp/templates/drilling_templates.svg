@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297">
+<style>text{font:3px sans-serif;fill:#172e36} .s{fill:none;stroke:#172e36;stroke-width:.25}.new{fill:none;stroke:#b64c27;stroke-width:.3}</style>
+<text x="12" y="13">T16 STOCK PLATE MODIFICATIONS - mm - PRINT100%</text>
+<text x="12" y="22">Upper:Maker PLATE-STRIP-2,40x18x4;file each factory hole0.5mm OUTWARD.</text>
+<rect class="s" x="15" y="29" width="40" height="18"/>
+<circle class="s" cx="25" cy="38" r="2.65"/><path class="s" d="M23.5,38h3 M25,36.5v3"/>
+<circle class="new" cx="24.5" cy="38" r="2.65"/><path class="new" d="M23.0,38h3 M24.5,36.5v3"/>
+<circle class="s" cx="45" cy="38" r="2.65"/><path class="s" d="M43.5,38h3 M45,36.5v3"/>
+<circle class="new" cx="45.5" cy="38" r="2.65"/><path class="new" d="M44.0,38h3 M45.5,36.5v3"/>
+<text x="65" y="36">Factory M5 holes on20mm pitch.</text>
+<text x="65" y="43">M4 screw axes21.2mm apart when assembled.</text>
+<text x="12" y="61">Lower:Maker PLATE-T-5,stock60x60x4 T plate;stem points toward pulley.</text>
+<path class="s" d="M15,70h60 v18 h-21 v15 h-18 v-15 h-21Z"/>
+<circle class="s" cx="25" cy="79" r="2.65"/><path class="s" d="M23.5,79h3 M25,77.5v3"/>
+<circle class="s" cx="45" cy="79" r="2.65"/><path class="s" d="M43.5,79h3 M45,77.5v3"/>
+<circle class="s" cx="65" cy="79" r="2.65"/><path class="s" d="M63.5,79h3 M65,77.5v3"/>
+<circle class="s" cx="45" cy="99" r="2.65"/><path class="s" d="M43.5,99h3 M45,97.5v3"/>
+<circle class="new" cx="34.4" cy="79" r="2.25"/><path class="new" d="M32.9,79h3 M34.4,77.5v3"/>
+<circle class="new" cx="55.6" cy="79" r="2.25"/><path class="new" d="M54.1,79h3 M55.6,77.5v3"/>
+<circle class="new" cx="45" cy="99.5" r="2.65"/><path class="new" d="M43.5,99.5h3 M45,98.0v3"/>
+<text x="85" y="78">Drill TWO D4.5 clamp holes,21.2mm centers.</text>
+<text x="85" y="85">New holes align with factory crossbar row.</text>
+<text x="85" y="92">File stem factory hole0.5mm toward its tip.</text>
+<text x="85" y="99">Trim tip24mm beyond factory crossbar row.</text>
+<text x="85" y="106">Deburr;minimum remaining tip ligament0.85mm.</text>
+<text x="12" y="119">Confirm actual stock outline/hole diameter before transfer;18mm stem is nominal.</text>
+<text x="12" y="130">Rear stock angle unchanged:38.1x38.1x3.175,cut50.8 long.</text>
+<text x="12" y="137">Top leg:two D7.3 holes,34.925mm centers,17mm from rear outside face.</text>
+<rect class="s" x="15" y="144" width="50.8" height="38.1"/>
+<circle class="s" cx="22.9375" cy="161" r="3.65"/><path class="s" d="M21.4375,161h3 M22.9375,159.5v3"/>
+<circle class="s" cx="57.8625" cy="161" r="3.65"/><path class="s" d="M56.3625,161h3 M57.8625,159.5v3"/>
+<text x="12" y="195">Rear vertical leg:trim free edge to33.634mm from outside bend edge.</text>
+<text x="12" y="202">Two D4.8 hinge holes,18mm centers,28.634mm below top outside edge.</text>
+<rect class="s" x="15" y="209" width="50.8" height="33.6338"/>
+<circle class="s" cx="31.4" cy="237.6338" r="2.4"/><path class="s" d="M29.9,237.6338h3 M31.4,236.1338v3"/>
+<circle class="s" cx="49.4" cy="237.6338" r="2.4"/><path class="s" d="M47.9,237.6338h3 M49.4,236.1338v3"/>
+<path class="s" d="M15,264h50 M15,261v6 M65,261v6"/>
+<text x="15" y="276">50mm scale check. Red=new/extended hole. No tapping.</text>
+</svg>
