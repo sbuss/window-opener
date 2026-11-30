@@ -174,12 +174,13 @@ async function main(){
  uniforms.position=gl.getAttribLocation(program,'position');gl.enableVertexAttribArray(uniforms.position);
  gl.clearColor(0,0,0,0);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);
  for(const m of SCENE.parts){
-  const positions=new Uint16Array(bytes,m.positionOffset,m.vertexCount*3),indices=new Uint16Array(bytes,m.indexOffset,m.indexCount);
-  parts.push({...m,bounds:[m.minimum,m.maximum],...makeBuffer(positions,indices,gl.UNSIGNED_SHORT)});
+  const Position=m.positionType==='float32'?Float32Array:Uint16Array;
+  const positions=new Position(bytes,m.positionOffset,m.vertexCount*3),indices=new Uint16Array(bytes,m.indexOffset,m.indexCount);
+  parts.push({...m,bounds:m.bounds||[m.minimum,m.maximum],...makeBuffer(positions,indices,m.positionType==='float32'?gl.FLOAT:gl.UNSIGNED_SHORT)});
  }
  rods=[makeRod(),makeRod()];K=createKinematics(SCENE.parameters);ready=true;
  root.querySelectorAll('button,input').forEach(e=>e.disabled=false);
- status.textContent='T16.1 · Factory-hole mount';applyTheme();preset('device');restore(window.openai?.widgetState);
+ status.textContent='T16.1 · Full CAD detail';applyTheme();preset('device');restore(window.openai?.widgetState);
  window.__cadPreview={get frameCount(){return frameCount;},get camera(){return {yaw,pitch,zoom,target:target.slice(),viewHeight,panX,panY};},preset,visible,SCENE,parts,cameraBasis,affine};
 }
 window.__cadReady=main().catch(e=>{status.textContent='The 3D view could not start: '+e.message;status.dataset.error='true';console.error(e);});

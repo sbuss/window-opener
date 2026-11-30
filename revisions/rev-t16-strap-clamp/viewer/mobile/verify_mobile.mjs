@@ -50,6 +50,17 @@ for(let i=0;i<120;i++){
  const B=V.cameraBasis(i*.07,-1.4+(i%29)*.1);
  for(let j=0;j<3;j++)for(let k=0;k<3;k++)assert(Math.abs(B[j].reduce((n,x,a)=>n+x*B[k][a],0)-(j===k?1:0))<1e-12);
 }
+// A reset must fit the entire drive at every orbit angle, without auto-zoom.
+V.preset('device');flush();const overview=V.camera;
+const fitK=createKinematics(S.parameters),fitSolve=fitK.solve(+element('travel').value);
+const fullPoints=V.parts.filter(m=>V.visible(m)).flatMap(m=>{const b=m.bounds;return Array.from({length:8},(_,i)=>fitK.transformPart([0,1,2].map(k=>b[(i>>k)&1][k]),m,fitSolve,+element('travel').value,0));});
+for(let a=0;a<24;a++)for(const pitch of [-1.4,0,.56,1.4]){
+ const B=V.cameraBasis(a*Math.PI/12,pitch),hh=overview.viewHeight/2,hw=hh*canvas.clientWidth/canvas.clientHeight;
+ for(const p of fullPoints){const mPoint=p;const q=mPoint.map((v,i)=>v-overview.target[i]);
+  assert(Math.abs(q.reduce((sum,v,i)=>sum+v*B[0][i],0))<=hw,'overview clips hardware during orbit');
+  assert(Math.abs(q.reduce((sum,v,i)=>sum+v*B[1][i],0))<=hh,'overview clips hardware during orbit');
+ }
+}
 V.preset('front');flush();const before=V.camera;
 canvas.listeners.pointerdown({pointerId:1,clientX:100,clientY:200});canvas.listeners.pointermove({pointerId:1,clientX:170,clientY:240});canvas.listeners.pointerup({pointerId:1});flush();
 assert.equal(V.camera.zoom,before.zoom);assert.equal(V.camera.viewHeight,before.viewHeight);assert.deepEqual(V.camera.target,before.target);assert.notEqual(V.camera.yaw,before.yaw);
@@ -68,7 +79,7 @@ for(const theta of [-68,-40,0,18,48]){
 }
 for(const preset of ['device','front','rear','limits','place']){V.preset(preset);flush();assert(V.camera.target.every(Number.isFinite));}
 const camera=V.camera;canvas.clientWidth=844;canvas.clientHeight=390;element('cutaway').onchange();flush();assert.equal(V.camera.viewHeight,camera.viewHeight);assert.deepEqual(V.camera.target,camera.target);
-const html=fs.readFileSync(new URL('interactive_cad_mobile.html',base),'utf8');assert(Buffer.byteLength(html)<=1048576);assert(!/<script[^>]+src=/.test(html));
+const html=fs.readFileSync(new URL('interactive_cad_mobile.html',base),'utf8');assert(!/<script[^>]+src=/.test(html));
 const audit=JSON.parse(fs.readFileSync(new URL('mesh_audit.json',base)));
 for(const [file,sha]of Object.entries(audit.protected_files_unchanged))assert.equal(crypto.createHash('sha256').update(fs.readFileSync(new URL('../../'+file,import.meta.url))).digest('hex'),sha);
 const report={passed:true,logic_harness:true,actual_browser_or_GPU_test:false,shader_structure_checks:shaderCount,camera_basis_samples:120,pose_samples:poseSamples,max_float32_pose_error_mm:maxError,draw_frames:V.frameCount,triangles,touch_orbit_and_pinch_pass:true,orbit_preserves_scale_and_target:true,resize_preserves_vertical_scale:true,html_bytes:Buffer.byteLength(html),independent_lid_and_cutaway:true,manufacturing_files_unchanged:true};

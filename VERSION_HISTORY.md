@@ -2766,3 +2766,30 @@ pixels the model rendered, the front framing button worked and console errors
 were absent. Sites returned successful deployment; unauthenticated browser
 access showed the expected sign-in gate. Actual phone input is not yet tested.
 Existing physical fit and commissioning limitations are unchanged.
+
+## T16.1 — restore full-detail phone meshes — 2026-11-29
+
+The user's phone screenshot exposed severe faceting in the compressed viewer.
+The earlier `.decimate(.12,.97)` hardware export reduced the coupling from
+109,612 to 3,288 faces and the floor bearing clamp from 39,786 to 1,192 faces.
+The chat byte-limit optimization was inappropriate for the hosted page.
+
+Replaces that reduction with every original displayed CAD face: 583,956
+triangles packed as Float32 positions. Oversized meshes are split into 16-bit
+index chunks without deleting or altering faces. The new face-by-face
+regression check failed against the old export and passes against the repair.
+All displayed triangles are checked against original source vertices/winding
+within 0.0001 mm. Native CAD, STEP, manufacturing STLs and model-data hashes
+remain unchanged. The model fragment is now 5,377,339 bytes; it is intended
+for the private browser page, not the unsupported in-chat embed directive.
+
+The phone page has independent styles and a visible Full CAD detail label.
+At 390 × 844 CSS pixels, actual browser orbit, zoom, reset, lid and cutaway
+controls were exercised. Full-detail and close-up review images are retained;
+console errors were absent. The harness checks 805 poses, 120 camera bases,
+simulated touch gestures and whole-device orbit framing. Actual phone touch
+input and physical mechanism commissioning remain unverified.
+
+Automatic approval review blocked uploading the expanded mesh payload to the
+existing private Site pending additional user authorization. The corrected
+page is complete locally; the published Site is unchanged until approval.

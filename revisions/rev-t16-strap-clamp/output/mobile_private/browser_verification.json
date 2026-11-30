@@ -5,9 +5,15 @@
     844
   ],
   "canvas_data_ready": "true",
+  "actual_browser_pointer_orbit": true,
+  "actual_browser_zoom_and_reset": true,
+  "actual_browser_lid_and_cutaway": true,
+  "browser_console_errors": [],
   "actual_touch_gestures_tested": false,
-  "screenshot_sha256": "62505e421e9c61f7838dcf03f9256ba4a8feb09c3cda381384b83c463bf6905a",
-  "fragment_sha256": "e7f7bbcdb248faf2245e6da4981cbbb34236a0e2f7c1a4e78429b185cb1e6d59",
-  "durable_chat_copy_matches": true,
+  "screenshot_sha256": "3121af4e86a5d24b7b52f7f1ee5f197c16b6daf715ee821c70a83bdbc2ef6d16",
+  "closeup_sha256": "45ad8e57f02e3811b9a07805a14e1cbca69b9e97bacae784e5ac04b2ba8027fe",
+  "fragment_sha256": "c0fdbde27136cc34e391ee8120da53f10cfce3bb90721e5b95f3ff49d4e12937",
+  "geometry_simplified": false,
+  "display_triangles": 583956,
   "manufacturing_files_unchanged": true
 }
