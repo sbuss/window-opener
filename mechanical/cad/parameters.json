@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T18 \u2014 controller inside ASA side bay",
+  "revision": "T19 \u2014 compact controller housing",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -147,7 +147,7 @@
     -16.31,
     -16.31
   ],
-  "shell_wall_mm": 3,
+  "shell_wall_mm": 7,
   "print_material": "ASA",
   "temperature_design_target_C": 60,
   "motor_architecture": "Stock37mm clamp,10mm spacers,M4x25 socket cap with1mm washer;4mm engagement",
@@ -160,8 +160,8 @@
   "main_screw": "M4 DIN912 and DIN7991 stock screws with steel nuts/washers",
   "spring_screw": "M3x50 DIN912 A2",
   "custom_CNC_parts": 0,
-  "shell_outer_width_mm": 112,
-  "shell_outer_length_mm": 219.5,
+  "shell_outer_width_mm": 98,
+  "shell_outer_length_mm": 158.0,
   "hinge_slot_width_mm": 4.8,
   "hinge_slot_length_mm": 6.8,
   "hinge_setup_slide_x_mm": [
@@ -185,11 +185,11 @@
     "motor": "retained10mm spacer+M4x25;row shifted0.06mm rear"
   },
   "floor_inside_y_mm": -115.05000000000001,
-  "base_front_edge_z_mm": -18,
+  "base_front_edge_z_mm": -22.5,
   "cover_fasteners_xz_mm": [],
   "cover_architecture": "Plain open-top depression;3mm drop-in lid;no lips or spring opening",
-  "printed_floor_y_mm": -124.2998,
-  "printed_floor_thickness_mm": 3,
+  "printed_floor_y_mm": -125.05000000000001,
+  "printed_floor_thickness_mm": 10,
   "cover_split_x_mm": -18,
   "top_joint_print_span_mm": 3.7,
   "top_joint_metal_span_mm": 5,
@@ -448,15 +448,15 @@
       "file": "01_chassis",
       "quantity": 1,
       "dimensions_mm": [
-        112.00000000000001,
-        162.00000000000003,
+        98.0,
+        158.0,
         75.85000000000007
       ],
-      "volume_mm3": 387439.80814940913,
+      "volume_mm3": 347066.96605524275,
       "centroid_xyz_mm": [
-        -11.037849608251035,
-        -100.14186203233228,
-        -111.79563096741123
+        -10.021206237083806,
+        -99.326101336853,
+        -112.76358234864983
       ]
     },
     {
@@ -464,15 +464,15 @@
       "file": "02_roof",
       "quantity": 1,
       "dimensions_mm": [
-        106.0,
+        92.0,
         142.0,
         3.000000000000016
       ],
-      "volume_mm3": 45132.823001646924,
+      "volume_mm3": 39168.823001646924,
       "centroid_xyz_mm": [
-        -11.0,
-        -50.700000000000024,
-        -99.0
+        -9.999999999999998,
+        -50.70000000000003,
+        -98.99999999999999
       ]
     },
     {
@@ -528,14 +528,14 @@
   ],
   "front_new_holes": 0,
   "lid_plan_bounds_xz_mm": [
-    -64,
-    42,
+    -56,
+    36,
     -170,
     -28
   ],
   "lid_pocket_bounds_xz_mm": [
-    -64.9,
-    42.9,
+    -56.9,
+    36.9,
     -170.8,
     -27.2
   ],
@@ -547,7 +547,7 @@
     0,
     0
   ],
-  "lid_extraction_travel_mm": 90,
+  "lid_extraction_travel_mm": 96,
   "lid_CTE_assumption_per_K": 0.00012,
   "lid_temperature_difference_screen_K": 50,
   "lid_combined_print_error_allowance_mm": 0.4,
@@ -606,7 +606,7 @@
   "pickup_sensor_lateral_offset_from_spring_mm": 6.0,
   "pickup_spring_corridor_side_allowance_mm": 0.5,
   "controller_packaging": {
-    "revision": "M5.4 / T18",
+    "revision": "M5.4 / T19",
     "controller_location": "Inside opener ASA housing, vertical side bay",
     "pcb_mm": [
       100,
@@ -614,7 +614,7 @@
       1.6
     ],
     "pcb_origin_xyz_mm": [
-      -55,
+      -47,
       -113,
       -60
     ],
@@ -646,20 +646,20 @@
     "mounting_hole_diameter_mm": 3.2,
     "underside_standoff_mm": 5,
     "underside_solder_allowance_mm": 2,
-    "assembled_depth_from_pcb_underside_mm": 25,
-    "side_wall_outer_x_mm": -67,
-    "side_wall_inner_x_mm": -60,
+    "assembled_depth_from_pcb_underside_mm": 20,
+    "side_wall_outer_x_mm": -59,
+    "side_wall_inner_x_mm": -52,
     "mount_screws": "M3x16 DIN912 A2",
     "upper_insulators": "Pololu1980 nylon spacer5ODx3.3IDx2L",
     "lid_bounds_xz_mm": [
-      -64,
-      42,
+      -56,
+      36,
       -170,
       -28
     ],
     "lid_pocket_bounds_xz_mm": [
-      -64.9,
-      42.9,
+      -56.9,
+      36.9,
       -170.8,
       -27.2
     ],
@@ -680,8 +680,8 @@
     "antenna": "Molex1461530100 2.4GHz FPC,MHF1",
     "antenna_bounds_mm": [
       [
-        -60,
-        -58.2
+        -52,
+        -50.2
       ],
       [
         -102,
@@ -711,9 +711,30 @@
     "power_extension_cable": "Tensility30-03393,1m,4x16AWG,6mm jacket,105C",
     "wall_control_conductors": 0,
     "housing_cable_entries": 1,
-    "firmware_revision": "M5.4 wireless power-cycle recovery"
+    "firmware_revision": "M5.4 wireless power-cycle recovery",
+    "housing_outer_x_mm": [
+      -59,
+      39
+    ],
+    "housing_front_edge_z_mm": -22.5,
+    "bulk_capacitor_axis_xyz": [
+      1,
+      0,
+      0
+    ],
+    "bulk_capacitor_base_xyz_mm": [
+      -28,
+      -108.8,
+      -127.5
+    ],
+    "bulk_capacitor_envelope_diameter_length_mm": [
+      12.5,
+      25
+    ],
+    "component_height_bound_from_pcb_underside_mm": 13,
+    "component_depth_extra_reserve_mm": 7
   },
-  "controller_housing_revision": "T18",
+  "controller_housing_revision": "T19",
   "controller_pcb_sha256": "7dd36a89f7a33c2c60515e116600380279f6259ec2c68a718a2ac18a0a7d496c",
   "bearing_cartridge_center_z_mm": -29.81,
   "wheel_center_z_mm": 0.25,

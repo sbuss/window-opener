@@ -1,6 +1,7 @@
-WINDOW OPENER - ASA PRINT JOB
+WINDOW OPENER - ASA PRINT JOB (T19)
 
 Print one of each of the FOUR STLs.
+Compact 98 x 158 mm chassis. Use new 01 and 02 together; 07 collars unchanged.
 Units:mm;100% scale.
 200x200 mm bed including5 mm brim. Supplied print orientations.
 ASA,0.4 mm nozzle,0.20 mm layer;use your printer's ASA profile.

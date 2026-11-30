@@ -1,6 +1,15 @@
-# T17.2 review record
+# T19 validation record
 
-The current native revision is identified by output/build_report.json. T17.2 bolts the purchased Hall board onto the existing upper steel bracket. All4 ASA print meshes and the load-bearing stock parts are unchanged;their previous support-access/section checks are inherited only after byte/mesh-identity checks. Current fit,motion and delivery reports bind to the current native hash. Board layout is a conservative adjustable envelope,not a verified supplier hole drawing. See SENSOR_BOARD.md for module current/temperature/pulse commissioning requirements. No physical test was performed.
+The current native revision is identified by output/build_report.json. The
+compact chassis is 98 × 158 × 75.85 mm, with a matching 92 × 142 × 3 mm lid.
+The PCB moves 8 mm inward; the capacitor lies crosswise below the motor. The
+two switch-collar prints, drivetrain and stock load-bearing parts are retained.
+
+Native/STEP/STL, contact, motion, wiring, USB, antenna, expansion-clearance and
+complete lid-removal checks bind to the current CAD hash. The compact housing
+audit also checks the retained floor net section and washer edge ligament.
+Received parts, print shrinkage, wiring, radio and hot operation still need
+physical testing.
 
 The final independent review identified and closed calculation gaps:full stall traction rather than startup traction;vertical-axis yaw and floor-screw shear/bending;shorter heel/eccentric washer pressure;metal-eye deflection;actual upper/lower bore endpoints;actual cylindrical bracket holes. Regression tests in verify_load_inputs.py first failed on missing stall data,then passed after the expanded calculations. Geometry changes found through checks were corrected:upper spring/yoke interference,wiring clashes/crossings and the supplier-clamp STEP topology defect. Intentional tire compression and retained stock screw/thread contacts are reported separately.
 

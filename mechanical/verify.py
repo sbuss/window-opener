@@ -108,7 +108,8 @@ for i,(x,z)in enumerate(expected):
 
 checks['spring_axis_matches_both_factory_holes']=abs(C+20-SZ)<1e-5 and abs(P['spring_crossbar_center_z_mm']+16-SZ)<1e-5
 checks['centered_spring_no_lateral_moment']=abs(P['drawbolt_xz_mm'][0])<1e-6
-checks['no_wheel_end_plastic_rail']=neutral['ASA_Main_tray'].common(Part.makeBox(75.8,7,9.07,V(-37.9,-56.2,-29.2))).Volume<.001
+# Central clear span excludes the narrower T19 sidewalls; any transverse rail crosses it.
+checks['no_wheel_end_plastic_rail']=neutral['ASA_Main_tray'].common(Part.makeBox(60,7,9.07,V(-30,-56.2,-29.2))).Volume<.001
 checks['no_sensor_glue']=not any(n in by for n in ('Hall_RTV_bond','DRV5033_body_envelope'))
 checks['sensor_board_clear_of_steel']=neutral['Hall_PCB'].distToShape(neutral['Stock_spring_crossbar_upper'])[0]>1.99
 checks['spacer_seats_on_steel']=neutral['Hall_mount_spacer'].distToShape(neutral['Stock_spring_crossbar_upper'])[0]<1e-5
@@ -135,7 +136,7 @@ checks['lid_inset_matches_plan_width']=abs(lid.BoundBox.XLength-(P['lid_plan_bou
 profile=Part.makeFace(lid.slice(V(0,1,0),top+1.5),'Part::FaceMakerBullseye');profile.translate(V(0,-1.49,0));projection=profile.extrude(V(0,10,0))
 checks['no_plastic_lips_above_lid_projection']=tray.common(projection).Volume<.001
 for sign in(-1,1):
- ledge=Part.makeBox(3.5,.1,20,V(38.25 if sign>0 else P['lid_plan_bounds_xz_mm'][0]+.25,top-.1,-135))
+ ledge=Part.makeBox(3.5,.1,20,V(P['lid_plan_bounds_xz_mm'][1]-3.75 if sign>0 else P['lid_plan_bounds_xz_mm'][0]+.25,top-.1,-135))
  checks['side_seating_ledge_'+str(sign)]=abs(tray.common(ledge).Volume-ledge.Volume)<.001
 x0,x1,z0,z1=P['lid_pocket_bounds_xz_mm'];L=lid.BoundBox.ZLength;W=lid.BoundBox.XLength
 alpha=P['lid_CTE_assumption_per_K'];delta=P['lid_temperature_difference_screen_K'];err=P['lid_combined_print_error_allowance_mm']

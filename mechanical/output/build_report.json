@@ -1,6 +1,6 @@
 {
-  "revision": "T18",
-  "native_sha256": "929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483",
+  "revision": "T19",
+  "native_sha256": "7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b",
   "source_hashes": {
     "mechanical/reference/baseline/cad/transom_t16.FCStd": "884704d9b84e6eb477c2745fc57533b7cbee32d91fb1f55e39d2f980e873660f",
     "mechanical/reference/baseline/cad/transom_t16.step": "e12cbcb0a505d57543ef23547e45dd47023c4f2f7405d6cca19185a75eacacb5",
@@ -188,15 +188,15 @@
       "file": "01_chassis",
       "quantity": 1,
       "dimensions_mm": [
-        112.00000000000001,
-        162.00000000000003,
+        98.0,
+        158.0,
         75.85000000000007
       ],
-      "volume_mm3": 387439.80814940913,
+      "volume_mm3": 347066.96605524275,
       "centroid_xyz_mm": [
-        -11.037849608251035,
-        -100.14186203233228,
-        -111.79563096741123
+        -10.021206237083806,
+        -99.326101336853,
+        -112.76358234864983
       ]
     },
     {
@@ -204,15 +204,15 @@
       "file": "02_roof",
       "quantity": 1,
       "dimensions_mm": [
-        106.0,
+        92.0,
         142.0,
         3.000000000000016
       ],
-      "volume_mm3": 45132.823001646924,
+      "volume_mm3": 39168.823001646924,
       "centroid_xyz_mm": [
-        -11.0,
-        -50.700000000000024,
-        -99.0
+        -9.999999999999998,
+        -50.70000000000003,
+        -98.99999999999999
       ]
     },
     {

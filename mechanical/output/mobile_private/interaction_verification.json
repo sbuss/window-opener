@@ -7,11 +7,11 @@
   "pose_samples": 1330,
   "max_float32_pose_error_mm": 0.0000072808959430403775,
   "draw_frames": 19,
-  "triangles": 647740,
+  "triangles": 648024,
   "touch_orbit_and_pinch_pass": true,
   "orbit_preserves_scale_and_target": true,
   "resize_preserves_vertical_scale": true,
-  "html_bytes": 6003281,
+  "html_bytes": 6005355,
   "independent_lid_and_cutaway": true,
   "manufacturing_files_unchanged": true
 }

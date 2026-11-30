@@ -37,7 +37,7 @@ Bond the NTC adjacent to the driver IC with a thin electrically insulating therm
 
 ## Mount in the opener
 
-Use the current [housing assembly](../mechanical/cad/assembly.FCStd) and [print ZIP](../mechanical/print/opener-print-files.zip). The chassis and lid changed for T18; the two switch-collar prints are unchanged. Do not mix the previous narrow lid/chassis with this set.
+Use the current [housing assembly](../mechanical/cad/assembly.FCStd) and [print ZIP](../mechanical/print/opener-print-files.zip). The chassis and lid changed for T19; the two switch-collar prints are unchanged. Do not mix the previous narrow lid/chassis with this set.
 
 The PCB stands vertically in the left side bay. Its100mm direction runs along the motor axis; the55mm direction is vertical. Components face the motor, not the outside wall. The unchanged board's mounting holes at(32,5) and(95,46)mm align with the two printed standoffs. There is5mm behind the board for solder joints.
 
@@ -45,7 +45,7 @@ The PCB stands vertically in the left side bay. Its100mm direction runs along th
 2. Remove the lid. Clean supports below the two sidewall standoffs and inspect the open outer nut pockets. Insert one M3 nyloc nut into each pocket.
 3. Place the PCB on the standoffs. At each hole, put a2mm Pololu1980 nylon spacer on the component side, then a0.5mm M3 washer and the stock M3x16 screw. The nylon keeps metal off PCB copper. Snug the first mount gently. The second mount has an elongated printed hole and nut pocket: leave0.15mm axial clearance below its upper nylon spacer so it can float as the ASA expands. Its nyloc holds that adjustment. Do not clamp the second mount rigidly. The PCB holes stay round and unchanged. Screw tips stay recessed in the sidewall.
 4. Route the four insulated power cores and local sensor leads through the existing rear fitting. Leave a movement loop outside, and tie the wires before their PCB terminals. Bench-prewire all six terminals before mounting the board; terminal wire mouths face the PCB interior. The independent fit audit reserves 10 mm at each mouth.
-5. Fit the retained fuse holder behind the motor. Fit the capacitor beside the driver, lying on the floor in the modeled position. Use the four accessible floor slots to tie them down. Keep wire slack for fuse replacement and disconnect power before opening its cover.
+5. Fit the retained fuse holder behind the motor. Fit the capacitor crosswise below the motor, lying on the floor in the modeled position. Use the four accessible floor slots to tie them down. Keep wire slack for fuse replacement and disconnect power before opening its cover.
 6. Place the Molex1461530100 FPC antenna on the inside left wall, ahead of the PCB. Use its backing and strain-relieve the coax; do not put metal tape or a plate over it. Its MHF1/U.FL-compatible plug mates with the C6 external RF connector. The installed2.4GHz antenna and enclosure need a real radio test before the backing is finally secured.
 7. Connect the prewired power, controls and local sensors per [the current wiring guide](WIRING_OPTIONS.md). Dress all wires below the lid seat. Install and test with the lid off before closing it.
 

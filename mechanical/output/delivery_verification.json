@@ -8,6 +8,7 @@
     "sensor_mount_checks": true,
     "controller_fit_checks": true,
     "controller_load_power_checks": true,
+    "compact_housing_checks": true,
     "loads_bound": true,
     "no_false_capacity_signoff": true,
     "review_cases_present": true,
@@ -19,7 +20,7 @@
     "limit_collar_prints_unchanged": true,
     "no_old_posts": true
   },
-  "native_sha256": "929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483",
+  "native_sha256": "7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b",
   "physical_validation": false,
   "strength_signed_off": false,
   "prototype_fit_package_ready": true

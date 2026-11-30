@@ -101,7 +101,7 @@
     "upper_engagement_45mm": true
   },
   "check_count": 98,
-  "native_sha256": "929430c2ff33fa86cf0c8bc978394e22b63f63482d170ed5ddfa70beb6fb5483",
+  "native_sha256": "7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b",
   "changed_parts": [
     "ASA_Main_tray",
     "ASA_Roof_bridge",
@@ -274,7 +274,7 @@
     "Wheel_6_32_screw_2",
     "Wheel_6_32_screw_3"
   ],
-  "nominal_pair_tests": 404,
+  "nominal_pair_tests": 394,
   "collisions": [],
   "intended_thread_contacts": [
     {
@@ -300,32 +300,32 @@
     {
       "a": "Controller_DRV1",
       "b": "Controller_motor_wire_-1",
-      "volume_mm3": 0.13903448279145636
+      "volume_mm3": 0.2294634146882598
     },
     {
       "a": "Controller_DRV1",
       "b": "Controller_motor_wire_1",
-      "volume_mm3": 0.12218181821062868
+      "volume_mm3": 0.15422950823319506
     },
     {
       "a": "Controller_FPC_antenna",
       "b": "Controller_antenna_coax",
-      "volume_mm3": 0.14402378868719332
+      "volume_mm3": 0.14402378868718796
     },
     {
       "a": "Controller_Hall_extension",
       "b": "Hall_cable_-1",
-      "volume_mm3": 0.21066226131257537
+      "volume_mm3": 0.2355289421117277
     },
     {
       "a": "Controller_Hall_extension",
       "b": "Hall_cable_0",
-      "volume_mm3": 0.3113721752014155
+      "volume_mm3": 0.311379365282857
     },
     {
       "a": "Controller_Hall_extension",
       "b": "Controller_J6",
-      "volume_mm3": 1.1091666661304154
+      "volume_mm3": 1.1091666661302382
     },
     {
       "a": "Controller_MCU1_components",
@@ -335,7 +335,7 @@
     {
       "a": "Controller_MCU1_components",
       "b": "Controller_antenna_coax",
-      "volume_mm3": 0.6657897183589337
+      "volume_mm3": 0.6657897183588388
     },
     {
       "a": "HD_Nub_0",

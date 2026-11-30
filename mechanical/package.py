@@ -5,9 +5,10 @@ import json,csv,hashlib,zipfile
 R=Path(__file__).resolve().parent;D=json.loads((R/'output/model_data.json').read_text());J=json.loads((R/'output/build_report.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 files=['01_chassis.stl','02_roof.stl','07_collar_A.stl','07_collar_B.stl']
-guide='''WINDOW OPENER - ASA PRINT JOB
+guide='''WINDOW OPENER - ASA PRINT JOB (T19)
 
 Print one of each of the FOUR STLs.
+Compact 98 x 158 mm chassis. Use new 01 and 02 together; 07 collars unchanged.
 Units:mm;100% scale.
 200x200 mm bed including5 mm brim. Supplied print orientations.
 ASA,0.4 mm nozzle,0.20 mm layer;use your printer's ASA profile.

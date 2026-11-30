@@ -85,7 +85,7 @@ def integrate(root, params, items, add, change, tray, lid):
     # Hall-board2mm nylon spacer SKU are reused; no heat-set inserts or new sizes.
     for i,(u,v) in enumerate(cfg['mounting_holes_uv_mm'],1):
         c = frame.multVec(V(u,v,0))
-        boss = Part.makeCylinder(4.5,5,V(-60,c.y,c.z),V(1,0,0))
+        boss = Part.makeCylinder(4.5,5,V(cfg['side_wall_inner_x_mm'],c.y,c.z),V(1,0,0))
         tray = tray.fuse(boss)
         # One fixed and one floating mount. The floating screw follows the
         # unchanged PCB hole while the ASA expands along the hole-to-hole axis.
@@ -121,25 +121,25 @@ def integrate(root, params, items, add, change, tray, lid):
     # local sensor leads. KPJX-CM-4S cable socket stays outside on fixed support.
     # Rear free volume holds the50±1mm FHAC holder,21.2±.25mm closed cap.
     add('Controller_main_fuse_holder',Part.makeBox(51,21.5,20.5,V(-25.5,-114,-163.75)), 'FHAC0001ZXJ +0287005.U5A',note='Conservative closed-holder envelope from manufacturer drawing; leads trimmed/routed, not tensioned. Five amp fuse, not an11.5A motor setting.',color=[.18,.19,.2])
-    cap = Part.makeCylinder(6.25,25,V(-34,-108.8,-142),V(0,0,1))
-    add('Controller_bulk_capacitor',cap,'EEU-FM1V471',note='470uF35V105C;12.5mm diameter x25mm envelope; direct VIN/GND loop under20mm.',color=[.18,.2,.23])
+    cap = Part.makeCylinder(6.25,25,V(*cfg['bulk_capacitor_base_xyz_mm']),V(*cfg['bulk_capacitor_axis_xyz']))
+    add('Controller_bulk_capacitor',cap,'EEU-FM1V471',note='470uF35V105C;12.5mm diameter x25mm envelope; Crosswise below motor; insulated short VIN/GND pigtails. Maintain polarity and strain relief.',color=[.18,.2,.23])
     add('Controller_TVS',Part.makeCylinder(2.7,9.5,V(-34,-94,-116),V(1,0,0)),'1.5KE18CA',note='Insulated bidirectional TVS directly across driver VIN/GND and bulk capacitor.',color=[.17,.17,.18])
     # Two tie pairs hold the capacitor and fuse to the floor. Slots are open
     # through-holes, not inaccessible support cavities.
     floor = params['floor_inside_y_mm']
-    for x,z in [(-43,-130),(-25,-130),(-27,-154),(27,-154)]:
+    for x,z in [(-15.5,-136),(-15.5,-119),(-27,-154),(27,-154)]:
         tray = tray.cut(Part.makeBox(2,12,4,V(x-1,floor-11,z-2)))
     # Antenna on the inside of the plastic side wall, ahead of the PCB edge.
-    add('Controller_FPC_antenna',Part.makeBox(1.8,35.4,9.5,V(-60,-102,-42)),cfg['antenna'],note='Molex34.9x9mm FPC,with35.4x9.5mm conservative outline allowance and1.8mm cable-joint height.50ohm2.4GHz MHF1 mate. Adhesive backing on ASA; outside carrier ground-plane footprint. Radio test required.',color=[.2,.2,.2])
-    harness('antenna_coax',[[-44.5,-81.296,-67.9925],[-38,-81,-56],[-50,-86,-44],[-58.2,-89,-37]],.615,'Illustrative route;100mm stock coax, leave a gentle service loop and no load on IPEX socket.')
+    add('Controller_FPC_antenna',Part.makeBox(1.8,35.4,9.5,V(-52,-102,-42)),cfg['antenna'],note='Molex34.9x9mm FPC,with35.4x9.5mm conservative outline allowance and1.8mm cable-joint height.50ohm2.4GHz MHF1 mate. Adhesive backing on ASA; outside carrier ground-plane footprint. Radio test required.',color=[.2,.2,.2])
+    harness('antenna_coax',[[-36.5,-81.296,-67.9925],[-30,-81,-56],[-42,-86,-44],[-50.2,-89,-37]],.615,'Illustrative route;100mm stock coax, leave a gentle service loop and no load on IPEX socket.')
     # Small local wiring routes use the free left-side corridor and rear gap.
-    harness('motor_wire_-1',[[-45.8,-99.46,-111.35],[-25.5,-99.46,-113.8],[-25.5,-99.46,-141],[-10,-92,-141],[-5,-88,-137]],1.2,'Short16AWG OUT1 lead, routed above the capacitor and ahead of the fuse holder.')
-    harness('motor_wire_1',[[-45.8,-102,-111.35],[-22.7,-102,-113.8],[-22.7,-102,-139.5],[10,-92,-139.5],[5,-88,-137]],1.2,'Short16AWG OUT2 lead, separate from OUT1 and clear of the capacitor.')
-    harness('Hall_extension',[[30,-98,-49],[32,-91,-140],[32,-78,-167],[-29,-78,-167],[-37,-90,-163],[-43.4,-90,-155]],1.1,'Local3-wire Hall harness joins the pickup pigtail and J6, above the fuse holder. Strain-relieve before terminal.')
+    harness('motor_wire_-1',[[-37.8,-99.46,-111.35],[-25.5,-99.46,-113.8],[-25.5,-99.46,-141],[-10,-92,-141],[-5,-88,-137]],1.2,'Short16AWG OUT1 lead, routed above the capacitor and ahead of the fuse holder.')
+    harness('motor_wire_1',[[-37.8,-102,-111.35],[-19.5,-102,-113.8],[-19.5,-98,-117],[-19.5,-98,-137],[10,-92,-137],[5,-88,-137]],1.2,'Short16AWG OUT2 lead, separate from OUT1 and clear of the capacitor.')
+    harness('Hall_extension',[[30,-98,-49],[29,-91,-140],[29,-78,-167],[-29,-78,-167],[-29,-90,-163],[-35.4,-90,-155]],1.1,'Local3-wire Hall harness joins the pickup pigtail and J6, above the fuse holder. Strain-relieve before terminal.')
     # The actual PCB envelope is checked independently against all mechanics,
     # including solder clearance, terminal height and USB service volume.
     params.update(controller_location=cfg['controller_location'],controller_packaging=cfg,
-        shell_outer_width_mm=112,lid_plan_bounds_xz_mm=cfg['lid_bounds_xz_mm'],
+        shell_outer_width_mm=cfg['housing_outer_x_mm'][1]-cfg['housing_outer_x_mm'][0],shell_outer_length_mm=abs(cfg['housing_front_edge_z_mm']+180.5),lid_plan_bounds_xz_mm=cfg['lid_bounds_xz_mm'],
         lid_pocket_bounds_xz_mm=cfg['lid_pocket_bounds_xz_mm'],
-        controller_housing_revision='T18',commissioning_max_motor_case_and_internal_air_C=None,temperature_qualification='Documented component limits apply; no invented whole-housing or motor temperature rating and no numeric external-NTC cutoff.',controller_pcb_sha256=hashlib.sha256((project/'electronics/hardware/M5.kicad_pcb').read_bytes()).hexdigest())
+        controller_housing_revision='T19',commissioning_max_motor_case_and_internal_air_C=None,temperature_qualification='Documented component limits apply; no invented whole-housing or motor temperature rating and no numeric external-NTC cutoff.',controller_pcb_sha256=hashlib.sha256((project/'electronics/hardware/M5.kicad_pcb').read_bytes()).hexdigest())
     return tray.removeSplitter(), lid

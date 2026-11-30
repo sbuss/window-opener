@@ -1,5 +1,5 @@
 {
-  "revision": "M5.4 / T18",
+  "revision": "M5.4 / T19",
   "controller_location": "Inside opener ASA housing, vertical side bay",
   "pcb_mm": [
     100,
@@ -7,7 +7,7 @@
     1.6
   ],
   "pcb_origin_xyz_mm": [
-    -55,
+    -47,
     -113,
     -60
   ],
@@ -39,20 +39,20 @@
   "mounting_hole_diameter_mm": 3.2,
   "underside_standoff_mm": 5,
   "underside_solder_allowance_mm": 2,
-  "assembled_depth_from_pcb_underside_mm": 25,
-  "side_wall_outer_x_mm": -67,
-  "side_wall_inner_x_mm": -60,
+  "assembled_depth_from_pcb_underside_mm": 20,
+  "side_wall_outer_x_mm": -59,
+  "side_wall_inner_x_mm": -52,
   "mount_screws": "M3x16 DIN912 A2",
   "upper_insulators": "Pololu1980 nylon spacer5ODx3.3IDx2L",
   "lid_bounds_xz_mm": [
-    -64,
-    42,
+    -56,
+    36,
     -170,
     -28
   ],
   "lid_pocket_bounds_xz_mm": [
-    -64.9,
-    42.9,
+    -56.9,
+    36.9,
     -170.8,
     -27.2
   ],
@@ -73,8 +73,8 @@
   "antenna": "Molex1461530100 2.4GHz FPC,MHF1",
   "antenna_bounds_mm": [
     [
-      -60,
-      -58.2
+      -52,
+      -50.2
     ],
     [
       -102,
@@ -104,5 +104,26 @@
   "power_extension_cable": "Tensility30-03393,1m,4x16AWG,6mm jacket,105C",
   "wall_control_conductors": 0,
   "housing_cable_entries": 1,
-  "firmware_revision": "M5.4 wireless power-cycle recovery"
+  "firmware_revision": "M5.4 wireless power-cycle recovery",
+  "housing_outer_x_mm": [
+    -59,
+    39
+  ],
+  "housing_front_edge_z_mm": -22.5,
+  "bulk_capacitor_axis_xyz": [
+    1,
+    0,
+    0
+  ],
+  "bulk_capacitor_base_xyz_mm": [
+    -28,
+    -108.8,
+    -127.5
+  ],
+  "bulk_capacitor_envelope_diameter_length_mm": [
+    12.5,
+    25
+  ],
+  "component_height_bound_from_pcb_underside_mm": 13,
+  "component_depth_extra_reserve_mm": 7
 }

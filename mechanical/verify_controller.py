@@ -38,11 +38,12 @@ for ref in ('MCU1','DRV1'):
  for pin in circuit['components'][next(i for i,q in enumerate(circuit['components'])if q['ref']==ref)]['pins']:
   u,v=pads[pin];u,v=at[0]+u*math.cos(theta)-v*math.sin(theta),at[1]+u*math.sin(theta)+v*math.cos(theta)
   name=f'Controller_{ref}_header_pin_{pin}'
-  if name not in shapes or (shapes[name].BoundBox.Center-V(-50.4,-113+v,-60-u)).Length>.001:header_errors.append(name)
+  if name not in shapes or (shapes[name].BoundBox.Center-V(-42.4,-113+v,-60-u)).Length>.001:header_errors.append(name)
 check('only_installed_header_pins_match_native_pads',not header_errors)
 check('one_rear_entry_no_second_power_socket',not any(n.startswith('Controller_DC_')for n in shapes))
 check('old_socket_location_is_solid_wall',shapes['ASA_Main_tray'].common(Part.makeCylinder(6.75,3,V(18,-90,-180.5),V(0,0,1))).Volume>400)
 lid_report=json.loads((R/'output/lid_service_checks.json').read_text())
+check('lid_service_report_matches_native',lid_report['native_sha256']==J['native_sha256'])
 check('lid_withdrawal_fully_clears_housing_plan',shapes['ASA_Roof_bridge'].BoundBox.XMin+lid_report['extraction_travel_mm']>shapes['ASA_Main_tray'].BoundBox.XMax)
 board=shapes['Controller_PCB'];b=board.BoundBox
 check('board100x55x16',max(abs(x-y)for x,y in zip([b.ZLength,b.YLength,b.XLength],[100,55,1.6]))<1e-5)
@@ -53,14 +54,14 @@ for i,(u,v)in enumerate(holes,1):
   fs=[f for f in s.Faces if isinstance(f.Surface,Part.Cylinder)and abs(f.Surface.Radius-rad)<1e-5 and abs(f.Surface.Axis.x)>.99999 and math.hypot(f.Surface.Center.y-cy,f.Surface.Center.z-cz)<1e-5]
   check(f'mount_{i}_{label}_axis',bool(fs))
  screw=shapes['Controller_screw_'+str(i)];nut=shapes['Controller_nut_'+str(i)]
- check('mount_'+str(i)+'_recessed_tip',screw.BoundBox.XMin>-67)
+ check('mount_'+str(i)+'_recessed_tip',screw.BoundBox.XMin>-59)
  check('mount_'+str(i)+'_full_nut_engagement',abs(nut.BoundBox.XLength-4)<1e-5 and nut.BoundBox.XMin-screw.BoundBox.XMin>.5)
  clearances['PCB mount'+str(i)+' to chassis']=board.distToShape(shapes['ASA_Main_tray'])[0]
-# Conservative25mm assembly depth includes all stock modules/terminal heights.
+#20mm assembly depth =13mm modeled populated height plus7mm reserve.
 # Two mm solder space is independently checked behind the carrier.
-occupied=Part.makeBox(25,56,101,V(-55,-113.5,-160.5))
-solder=Part.makeBox(2,55,100,V(-57,-113,-160))
-for u,v in holes:solder=solder.cut(Part.makeCylinder(4.8,4,V(-58,-113+v,-60-u),V(1,0,0)))
+occupied=Part.makeBox(20,56,101,V(-47,-113.5,-160.5))
+solder=Part.makeBox(2,55,100,V(-49,-113,-160))
+for u,v in holes:solder=solder.cut(Part.makeCylinder(4.8,4,V(-50,-113+v,-60-u),V(1,0,0)))
 mech=[n for n in shapes if not n.startswith('Controller_')and n!='ASA_Main_tray_cutaway']
 interferences=[]
 for n in mech:
@@ -72,7 +73,7 @@ for n in mech:
   if vol>.025:interferences.append(dict(space=label,part=n,volume_mm3=vol))
 check('assembled_envelope_clear_of_mechanics',not interferences)
 # USB plug lies above low SMT parts and beside the motor, with lid removed.
-usb=Part.makeBox(11,11,26,V(-47,-82,-115.8));usb_hits=[]
+usb=Part.makeBox(11,11,26,V(-39,-82,-115.8));usb_hits=[]
 for n,s in shapes.items():
  if n in ('Controller_USB_connector','Controller_MCU1_components','Controller_MCU1'):continue
  if any(min(getattr(usb.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(usb.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))<=1e-6 for k in ('X','Y','Z')):continue
@@ -82,7 +83,7 @@ wire_hits=[];tool_hits=[]
 def terminal_world(s,q):
  s.rotate(V(),V(0,0,1),-q.get('rotation',0));s.translate(V(q['x'],q['y'],0))
  mx=A.Matrix();mx.A11,mx.A12,mx.A13=0,0,1;mx.A21,mx.A22,mx.A23=0,1,0;mx.A31,mx.A32,mx.A33=-1,0,0
- s.Placement=A.Placement(V(-55,-113,-60),A.Rotation(mx)).multiply(s.Placement);return s
+ s.Placement=A.Placement(V(-47,-113,-60),A.Rotation(mx)).multiply(s.Placement);return s
 for q in circuit['components']:
  if not q['ref'].startswith('J'):continue
  for side in (1,):
@@ -109,7 +110,7 @@ for n in ['PM37_motor_envelope','Stock_bearing_floor_clamp','Stock_spring_crossb
 check('antenna_mechanical_separation_over20mm',min(v for k,v in clearances.items()if k.startswith('antenna /'))>20)
 # Stock100mm lead with a5mm length/setup allowance; layout must not
 # rely on stretching the shortest supplied lead. RF response still needs a test.
-route=[V(*q)for q in [[-44.5,-81.296,-67.9925],[-38,-81,-56],[-50,-86,-44],[-58.2,-89,-37]]]
+route=[V(*q)for q in [[-36.5,-81.296,-67.9925],[-30,-81,-56],[-42,-86,-44],[-50.2,-89,-37]]]
 length=sum((b-a).Length for a,b in zip(route,route[1:]))
 check('antenna_stock_cable_has_slack',length+5<95)
 check('no_mains_in_ASA',cfg['supply']=='GST160A12-R7B'and cfg['ac_cord']=='Eaton P006-025')

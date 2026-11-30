@@ -6,7 +6,7 @@
       "mode": "lid_service",
       "width": 1200,
       "height": 850,
-      "triangles": 606186,
+      "triangles": 606494,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -232,7 +232,7 @@
       "mode": "assembled",
       "width": 1200,
       "height": 850,
-      "triangles": 606186,
+      "triangles": 606494,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -458,7 +458,7 @@
       "mode": "cutaway",
       "width": 1200,
       "height": 850,
-      "triangles": 605788,
+      "triangles": 606096,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",
@@ -683,7 +683,7 @@
       "mode": "cutaway",
       "width": 390,
       "height": 420,
-      "triangles": 605788,
+      "triangles": 606096,
       "parts": [
         "Motor_clamp_37",
         "PM37_motor_envelope",

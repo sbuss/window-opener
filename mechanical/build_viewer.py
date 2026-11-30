@@ -4,9 +4,9 @@ import json,sys
 R=Path(__file__).resolve().parent;ROOT=R.parent
 data=json.loads((R/'output/model_data.json').read_text())
 source=(R/'viewer/template.html').read_text();page=source[:source.index('<script>')]
-page=page.replace('Transom · T9 lower-current value drive','T18 · Controller inside')
+page=page.replace('Transom · T9 lower-current value drive','T19 · Compact housing')
 page=page.replace('Metal load base. Printed ASA shell.','ASA box · Printed structural variant')
-page=page.replace('T9 · Stock 330 RPM drive · Two top enclosure screws · Drag to orbit / scroll to zoom · Dimensions and travel remain provisional','T18 · Integrated controller and local wiring · Cutaway shown · Drag to orbit')
+page=page.replace('T9 · Stock 330 RPM drive · Two top enclosure screws · Drag to orbit / scroll to zoom · Dimensions and travel remain provisional','T19 · 98 × 158 mm housing · Integrated controller · Cutaway shown · Drag to orbit')
 page=page.replace('<div class="buttons">','<div class="buttons"><button id="detail">Opener detail</button><button id="endA">End A</button><button id="endB">End B</button>')
 page=page.replace('<label>Window linkage angle','<label><input id="detailmode" type="checkbox" checked> Focus on opener</label><p id="limitstate"></p><label>Window linkage angle')
 page=page.replace('ASA covers / OFF = exposed metal base','Show full walls')
@@ -22,4 +22,4 @@ page=page.replace('</style>','[id^="tag"]{display:none!important}</style>')
 page+='<script>\n'+(R/'viewer/kinematics.mjs').read_text()+'\n</script></html>'
 from viewer.build_three import build
 build(page,data,R/'output')
-print('T18 integrated-controller review built')
+print('T19 compact-housing review built')

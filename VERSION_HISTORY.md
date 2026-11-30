@@ -1,3 +1,11 @@
+## T19 — compact controller housing — 2026-11-30
+
+Chassis 98 × 158 × 75.85 mm, previously 112 × 162 × 75.85 mm: 14.66% less envelope volume and 10.71% less chassis/lid material. PCB moves 8 mm inward; right wall moves 6 mm inward; unused front floor shortens 4 mm. Capacitor rotates crosswise beneath the motor. Local harnesses and tie slots follow the tighter layout. Retains 10 mm floor, 7 mm sidewalls, 3 mm removable lid, all purchased parts, PCB/firmware and the two switch-collar prints. Use the new chassis and narrower lid together.
+
+Validation: 98 native/STEP/STL/contact checks, 34 controller/service checks, 15 pickup checks, 9 compact-housing checks and the motion sweep pass with no unclassified collision. Lid removal clears 321 sampled poses. 150 actual floor sections retain the conservative net-section basis; front washer edge ligament is 3.56 mm. Populated board depth is 13 mm plus 7 mm reserve; capacitor-to-motor clearance is 4.31 mm. Four STLs fit a 200 mm bed with brim; desktop/phone geometry and controls verified. Assumption-based load screens pass. Physical strength, radio, print fit and hot operation remain unqualified. Roof clearance, received Hall-board layout and actual endpoint angles remain commissioning checks.
+
+Native SHA256 `7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b`. Previous milestones remain in Git.
+
 ## T18.2 — Hall element offset from spring pin — 2026-11-30
 
 The former sensing center at X=-2.25 mm left spring steel in front of part of the sensor package face. The new center is X=-6 mm, with the same 4.3 mm sensor-to-magnet gap. The board turns 12 degrees on its existing M2 mounting hole; the TO92 leads receive one controlled form. The eight bare magnets follow the new radius and phase. No additional support, screw, glue or printed part is introduced. All four printable STLs and stock load-bearing parts are unchanged.

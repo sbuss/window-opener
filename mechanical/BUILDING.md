@@ -8,6 +8,7 @@ python3 mechanical/reuse_load_sections.py
 /usr/bin/arch -arm64 /Applications/FreeCAD.app/Contents/Resources/bin/python scripts/verify_exports.py
 /usr/bin/arch -arm64 /Applications/FreeCAD.app/Contents/Resources/bin/python mechanical/check_motion.py
 /usr/bin/arch -arm64 /Applications/FreeCAD.app/Contents/Resources/bin/python mechanical/verify_sensor.py
+/usr/bin/arch -arm64 /Applications/FreeCAD.app/Contents/Resources/bin/python mechanical/verify_compact_housing.py
 python3 mechanical/check_controller_loads.py
 python3 mechanical/calculate_loads.py
 /usr/bin/arch -arm64 /Applications/FreeCAD.app/Contents/Resources/bin/python mechanical/verify_controller.py
