@@ -1,4 +1,4 @@
-# T18.2 offset screw-mounted Hall pickup
+# Hall pickup installation
 
 The requested change is a stock Hall board screwed directly to the steel plate with insulating clearance. Glue mounting and a separate sensor arm are removed. A simple single-screw friction joint is sufficient for the approximately5g board only;the cable must have separate strain relief. The fastener carries no spring/bearing load.
 
@@ -8,7 +8,7 @@ Waveshare9522,Hall Sensor,$2.99 product price before shipping:
 https://www.waveshare.com/product/hall-sensor.htm
 https://www.waveshare.com/wiki/Hall_Sensor
 
-Manufacturer specifies49E continuous linear Hall sensor plusLM393 comparator,2.3–5.3V supply,adjustable sensitivity,digital DOUT and2mm mounting holes. Use5V,GND,DOUT only. AOUT is unused. Existing controller's5V open-drain input and falling-edge counting remain the intended interface. Comparator setting/polarity must produce a clean inactive HIGH and active LOW. Eight magnets/eight counts per turn remain;independent limit switches/STOP remain authoritative.
+Manufacturer specifies49E continuous linear Hall sensor plusLM393 comparator,2.3–5.3V supply,adjustable sensitivity,digital DOUT and2mm mounting holes. Use3.3V from the Feather’s3V output,GND andDOUT only. DOUT connects directly toFeatherD9(GPIO9);AOUT is unused. The M6 controller counts falling edges at3.3V logic levels,without the superseded5V buffer circuit. Comparator setting/polarity must produce a clean inactive HIGH and active LOW. Eight magnets/eight counts per turn remain;independent limit switches/STOP remain authoritative.
 
 The DFRobotSEN0185 was rejected:itsOH9249 datasheet specifies90–120ms sleeps,which can miss the few-millisecond magnet crossings. The continuous Waveshare circuit avoids that sampling limitation. Maximum no-load pulley speed from330RPM motor,50.8mm tire and126mm pulley is2.218rev/s or17.74pulses/s;the specified continuous sensor/comparator architecture is appropriate for that rate. It still needs a physical full-speed pulse test.
 
@@ -22,7 +22,7 @@ Waveshare product/wiki gives27x15.5mm board;its downloadable manual instead give
 
 ## Commissioning
 
-Power from5V supply and check voltage at the board over its short local harness. Confirm total head current stays within25mA budget and inactive DOUT level is compatible with controller. Verify zero pulses when stationary,eight per hand-turned revolution,392 over49turns,and no missing/extra pulses at full speed with motor running. Set trimmer away from chatter. Test both magnetic polarity options if required;do not assume the omnipolar behavior of the oldDRV5033. Check gap across release motion with actual steel nearby,then confirm motion-loss detection,independent limits and STOP. No hot/humidity/noise bench proof has been performed.
+Power from the Feather’s3.3V supply and check voltage at the board over its short local harness. Confirm total head current stays within25mA budget and inactive DOUT level is compatible with controller. Verify zero pulses when stationary,eight per hand-turned revolution,392 over49turns,and no missing/extra pulses at full speed with motor running. Set trimmer away from chatter. Test both magnetic polarity options if required;do not assume the omnipolar behavior of the oldDRV5033. Check gap across release motion with actual steel nearby,then confirm motion-loss detection,independent limits and STOP. No hot/humidity/noise bench proof has been performed.
 
 Model/exports may verify the conservative illustrated envelope but do not resolve the manufacturer's missing layout drawing or prove magnetic performance. Existing load-capacity qualifications remain unchanged.
 

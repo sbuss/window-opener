@@ -1,3 +1,7 @@
+## T21 documentation correction — 2026-11-30
+
+The mechanical assembly and Hall-installation guides now specify the same3.3V supply and directD9(GPIO9) connection as the M6 wiring table and installation BOM. Removes stale5V/buffer instructions inherited from M5. Electronics assembly now links the wiring,mechanical,setup and commissioning sequence. Native CAD,printed files and firmware are unchanged. Local links,Hall supply consistency and the rebuilt current build package are checked;physical validation status is unchanged.
+
 ## T21 — directly wired Feather, no terminal carrier — 2026-11-30
 
 Removes the Adafruit2926 terminal carrier, its M3 hardware stack and the Feather’s plug-in headers. The existing5885 Feather mounts on its two2.5mm USB-end holes with M2x12 screws; two RF-end support pads stay unfastened. One mount floats for expansion. Six soldered leads connect power, common ground,3.3V,TX,RX andD9. Two floor tie slots restrain the loom. A $0.75 locking inline5V service plug permits USB recovery without desoldering; its second contact is unused/insulated and ground stays continuous. The carrier removal saves $14.20 net in merchandise; three boards are $193.53 and the board/antenna/diode/pigtail/service-plug set is $205.52 before freight/tax and retained parts.
