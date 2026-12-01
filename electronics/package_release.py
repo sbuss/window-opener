@@ -15,6 +15,10 @@ for p in P.rglob('*'):
  if len(rel.parts)==1 and(p.suffix=='.md'or p.name in active):files.append(p)
  elif rel.parts[0]=='stock'and p.suffix in('.py','.json','.txt'):files.append(p)
  elif rel.parts[:2]==('firmware','M6')and len(rel.parts)==3:files.append(p)
+ elif str(rel) in (
+  'drawings/make_wiring_manual.py', 'drawings/T21-wiring-1.png',
+  'drawings/T21-wiring-2.png', 'drawings/output/pdf/T21-wiring-manual.pdf',
+ ):files.append(p)
  elif str(rel)=='firmware/manifest.json':files.append(p)
  elif str(rel)in('tests/controller_test.cpp','tests/smc_test.cpp','reference/purchase_ledger.json','research/vendor/fhac.pdf'):files.append(p)
 # Current mechanics,including source/baseline dependencies;no historical releases.

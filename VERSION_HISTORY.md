@@ -1,3 +1,7 @@
+## T21 wiring manual - 2026-11-30
+
+Adds a two-page printable wiring manual with terminal names, wire IDs, common-ground connections, diode polarity, NC switch contacts and USB service instructions. The deterministic source and rendered sheets are included in the current build package. Connections were checked against the current wiring plan and both pages visually inspected. CAD, firmware and the printer handoff are unchanged; physical commissioning remains required.
+
 ## T21 documentation correction — 2026-11-30
 
 The mechanical assembly and Hall-installation guides now specify the same3.3V supply and directD9(GPIO9) connection as the M6 wiring table and installation BOM. Removes stale5V/buffer instructions inherited from M5. Electronics assembly now links the wiring,mechanical,setup and commissioning sequence. Native CAD,printed files and firmware are unchanged. Local links,Hall supply consistency and the rebuilt current build package are checked;physical validation status is unchanged.

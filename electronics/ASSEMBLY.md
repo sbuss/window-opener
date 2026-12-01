@@ -1,5 +1,7 @@
 # Assemble the stock electronics
 
+[Printable wiring manual](drawings/output/pdf/T21-wiring-manual.pdf) - [power sheet](drawings/T21-wiring-1.png) - [signals sheet](drawings/T21-wiring-2.png).
+
 Use [the installation BOM](installation_bom.csv) and [point-to-point wiring table](WIRING_OPTIONS.md). These instructions cover the directly wired three-board design. Assemble and test the harness on the bench before mounting overhead. [Mechanical assembly](../mechanical/ASSEMBLY.md) covers the drive; [first setup](INSTALL.md) covers programming/configuration; [commissioning](COMMISSIONING.md) gives the powered test sequence. There is no PCB fabrication step.
 
 1. Leave the Feather’s supplied pin headers off. Solder six flexible leads to the labeled USB/5V, GND, 3V, TX, RX and D9 through-hole pads. Bring the insulated leads in from the component side;keep underside solder protrusions within2.5mm. Use one GND lead to the insulated common-ground splice. Keep USB, BOOT and RESET accessible. No battery is fitted.
