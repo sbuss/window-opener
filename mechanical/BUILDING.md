@@ -17,6 +17,8 @@ python3 mechanical/package.py
 python3 mechanical/build_viewer.py
 ```
 
+Finish CAD generation before launching verification; do not regenerate CAD while checks are running. Final reports bind to the unchanged native-file hash.
+
 The native-file guard refuses to overwrite unrecorded FreeCAD edits. Transfer intended edits to the generator or preserve them in Git before rebuilding.
 
 Source is in cad/. Print STEP masters are in cad/print-masters/; the four printable STLs and minimal handoff ZIP are in print/. output/ contains generated viewer data, renders and verification reports. reference/baseline/ contains fixed input geometry used by the generator;it is not another current model to choose from.

@@ -1,25 +1,28 @@
 {
   "passed": true,
-  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
+  "native_sha256": "2389742a3e72326ea401b90b35b5d6c99a8a939b67882b1321803784507cc288",
   "architecture": "stock modules;no PCB fabrication",
   "checks": {
     "stock_modules_no_custom_carrier": true,
+    "no_carrier_mounting_stack": true,
+    "all_board_screws_M2": true,
+    "USB_service_link_present": true,
     "zero_custom_SMT_placements": true,
     "stock_evidence_matches_CAD_revision": true,
     "manufacturer_SMC_STEP_preserved": true,
     "one_rear_entry": true,
     "lid_has_no_electronics_or_spring_load": true,
     "no_arbitrary_temperature_trip": true,
-    "FeatherWing_source_plan": true,
-    "FeatherWing_catalog_bore_1": true,
-    "FeatherWing_recessed_screw_1": true,
-    "FeatherWing_full_nut_engagement_1": true,
-    "FeatherWing_catalog_bore_2": true,
-    "FeatherWing_recessed_screw_2": true,
-    "FeatherWing_full_nut_engagement_2": true,
-    "FeatherWing_height_within_reserve": true,
-    "FeatherWing_floating_mount_heat_and_fit_allowance": true,
-    "FeatherWing_manufactured_hole_passes_stock_screw": true,
+    "Feather_source_plan": true,
+    "Feather_catalog_bore_1": true,
+    "Feather_recessed_screw_1": true,
+    "Feather_full_nut_engagement_1": true,
+    "Feather_catalog_bore_2": true,
+    "Feather_recessed_screw_2": true,
+    "Feather_full_nut_engagement_2": true,
+    "Feather_height_within_reserve": true,
+    "Feather_floating_mount_heat_and_fit_allowance": true,
+    "Feather_manufactured_hole_passes_stock_screw": true,
     "SMC_source_plan": true,
     "SMC_catalog_bore_1": true,
     "SMC_recessed_screw_1": true,
@@ -41,8 +44,8 @@
     "Regulator_floating_mount_heat_and_fit_allowance": true,
     "Regulator_manufactured_hole_passes_stock_screw": true,
     "module_envelopes_clear_of_mechanics": true,
-    "FeatherWing_SMC_reserved_envelopes_do_not_overlap": true,
-    "FeatherWing_Regulator_reserved_envelopes_do_not_overlap": true,
+    "Feather_SMC_reserved_envelopes_do_not_overlap": true,
+    "Feather_Regulator_reserved_envelopes_do_not_overlap": true,
     "Regulator_SMC_reserved_envelopes_do_not_overlap": true,
     "both_USB_plug_service_envelopes_clear": true,
     "all_shown_local_wires_clear_unrelated_parts": true,
@@ -56,27 +59,27 @@
   },
   "clearances_mm": {
     "SMC_to_motor": 19.525200000000005,
-    "Feather_to_motor_clamp": 10.299959120342852
+    "Feather_to_motor_clamp": 20.399959120342853
   },
   "collisions": [],
   "wire_collisions": [],
   "USB_service_collisions": [],
   "mount_holes": [
     {
-      "module": "FeatherWing",
+      "module": "Feather",
       "index": 1,
       "expected_yz_mm": [
-        -97.76,
-        -39.04
+        -96.49,
+        -45.39
       ],
       "matched_cylindrical_faces": 1
     },
     {
-      "module": "FeatherWing",
+      "module": "Feather",
       "index": 2,
       "expected_yz_mm": [
-        -77.44,
-        -97.46000000000001
+        -78.71000000000001,
+        -45.39
       ],
       "matched_cylindrical_faces": 1
     },
@@ -119,16 +122,16 @@
   ],
   "fastener_stacks": [
     {
-      "module": "FeatherWing",
+      "module": "Feather",
       "index": 1,
-      "tail_beyond_nut_mm": 0.9000000000000057,
-      "screw_tip_to_outside_mm": 0.09999999999999432
+      "tail_beyond_nut_mm": 1.8000000000000043,
+      "screw_tip_to_outside_mm": 1.5999999999999943
     },
     {
-      "module": "FeatherWing",
+      "module": "Feather",
       "index": 2,
-      "tail_beyond_nut_mm": 0.75,
-      "screw_tip_to_outside_mm": 0.2499999999999858
+      "tail_beyond_nut_mm": 1.6499999999999915,
+      "screw_tip_to_outside_mm": 1.75
     },
     {
       "module": "SMC",
@@ -155,8 +158,8 @@
       "screw_tip_to_outside_mm": 1.1699999999999946
     }
   ],
-  "antenna_route_mm": 41.19885319422055,
-  "minimum_coax_remaining_mm": 55.80114680577945,
+  "antenna_route_mm": 46.444886743270686,
+  "minimum_coax_remaining_mm": 50.555113256729314,
   "physical_validation": false,
   "hot_qualified": false,
   "RF_qualified": false,

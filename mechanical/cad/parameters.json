@@ -37,7 +37,7 @@
   "housing_pivot_y": 0.0,
   "nominal_crank_angle_deg": 18.0,
   "motion_sample_step_deg": 4.0,
-  "revision": "T20 \u2014 stock electronics, no custom PCB",
+  "revision": "T21 \u2014 direct-wired stock electronics, no carrier",
   "nominal_release_deg": 0,
   "roller_center_y_mm": -88.05000000000001,
   "engagement_angle_deg": 0,
@@ -452,11 +452,11 @@
         158.0,
         75.85000000000007
       ],
-      "volume_mm3": 348708.7768644807,
+      "volume_mm3": 348050.8534620681,
       "centroid_xyz_mm": [
-        -10.185005630957011,
-        -99.2900186315417,
-        -112.63327835491161
+        -10.122914126720346,
+        -99.29392821520453,
+        -112.74571196212702
       ]
     },
     {
@@ -606,11 +606,11 @@
   "pickup_sensor_lateral_offset_from_spring_mm": 6.0,
   "pickup_spring_corridor_side_allowance_mm": 0.5,
   "controller_packaging": {
-    "revision": "M6.0 / T20",
+    "revision": "M6.0 / T21",
     "controller_location": "Stock modules in opener ASA housing; no custom PCB",
     "underside_standoff_mm": 5,
     "underside_solder_allowance_mm": 2.5,
-    "assembled_depth_from_pcb_underside_mm": 18,
+    "assembled_depth_from_pcb_underside_mm": 12.5,
     "side_wall_outer_x_mm": -59,
     "side_wall_inner_x_mm": -52,
     "lid_bounds_xz_mm": [
@@ -656,9 +656,9 @@
     ],
     "manual_wall_control": "None; unplug wall adapter to remove motor power",
     "wireless_wall_control": true,
-    "firmware_behavior_changed": true,
+    "firmware_behavior_changed": false,
     "physical_validation": false,
-    "mount_nuts": "M3 carrier and M2 stock-module captured nylocs",
+    "mount_nuts": "M2 captured nylocs for all three boards",
     "floating_mount_total_slide_mm": 1.8,
     "floating_mount_axial_play_mm": 0.15,
     "mount_CTE_screen_K": 50,
@@ -676,42 +676,50 @@
     "architecture": "stock-modules",
     "stock_modules": [
       {
-        "id": "FeatherWing",
-        "sku": "Adafruit2926",
+        "id": "Feather",
+        "sku": "Adafruit5885",
         "origin_xyz_mm": [
           -47,
-          -113,
-          -36.5
+          -99.03,
+          -42.85
         ],
         "pcb_mm": [
-          63.5,
           50.8,
+          22.86,
           1.6
         ],
-        "height_from_pcb_underside_mm": 18,
+        "height_from_pcb_underside_mm": 8,
         "holes_uv_mm": [
           [
             2.54,
-            15.24
+            2.54
           ],
           [
-            60.96,
-            35.56
+            2.54,
+            20.32
           ]
         ],
         "support_only_uv_mm": [
           [
-            2.54,
-            35.56
+            48.26,
+            1.8415
           ],
           [
-            60.96,
-            15.24
+            48.26,
+            20.955
           ]
         ],
-        "hole_diameter_mm": 3.0,
-        "screw": "M3x16 DIN912 A2",
-        "source": "https://github.com/adafruit/Adafruit-Terminal-Block-FeatherWing-PCB"
+        "hole_diameter_mm": 2.5,
+        "screw": "M2x12 DIN912 A2",
+        "source": "https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB",
+        "hole_diameters_mm": [
+          2.5,
+          2.5
+        ],
+        "support_hole_diameters_mm": [
+          2.2,
+          2.2
+        ]
       },
       {
         "id": "SMC",
@@ -778,11 +786,36 @@
     "rear_shared_entry_center_xy_mm": [
       -16,
       -92.6338
-    ]
+    ],
+    "Feather_connection": "Six direct-soldered leads;no terminal carrier or pin headers",
+    "Feather_loom_tie_slots_xz_mm": [
+      [
+        -32,
+        -74
+      ],
+      [
+        -24,
+        -74
+      ]
+    ],
+    "USB_power_service_connector": {
+      "part": "Adafruit2880",
+      "reserve_xyz_mm": [
+        12,
+        10,
+        32
+      ],
+      "origin_xyz_mm": [
+        -41,
+        -114,
+        -76
+      ],
+      "wiring": "one contact5V;second unused/insulated;GND remains common"
+    }
   },
-  "controller_housing_revision": "T20",
+  "controller_housing_revision": "T21",
   "controller_architecture": "stock-modules",
-  "controller_stock_sources_sha256": "16d2bd28ba5e997756cc4d2488266dc761e5cc0c52c43ecf2dbd1be2e4fbfef6",
+  "controller_stock_sources_sha256": "76f9bdcc3d0f52aead3f964ef5cf011e1759e94b91166b3e05d238367ebbb91a",
   "controller_custom_PCB_required": false,
   "bearing_cartridge_center_z_mm": -29.81,
   "wheel_center_z_mm": 0.25,

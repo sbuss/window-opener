@@ -1,6 +1,6 @@
 # Opener mechanics
 
-A spring-loaded friction wheel drives the existing transom pulley. The ASA chassis holds the motor and bearings; stock metal brackets carry the spring load. A vertical side bay holds four stock electronics boards, with a single shared cable entry and internal cabled antenna. A removable printed lid covers the drive and electronics. The compact chassis measures 98 × 158 × 75.85 mm.
+A spring-loaded friction wheel drives the existing transom pulley. The ASA chassis holds the motor and bearings; stock metal brackets carry the spring load. A vertical side bay holds three stock electronics boards, with a single shared cable entry and internal cabled antenna. A removable printed lid covers the drive and electronics. The compact chassis measures 98 × 158 × 75.85 mm.
 
 ## Files
 

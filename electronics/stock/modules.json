@@ -13,42 +13,34 @@
         50.8,
         22.86,
         1.6
-      ]
-    },
-    {
-      "part": "Adafruit2926",
-      "role": "Assembled screw-terminal carrier",
-      "USD": 14.95,
-      "url": "https://www.adafruit.com/product/2926",
-      "board_mm": [
-        63.5,
-        50.8,
-        1.6
       ],
-      "populated_envelope_mm": [
-        64,
-        51,
-        12
-      ],
-      "hole_centres_native_mm": [
+      "mounting_holes_mm": [
         [
-          -29.21,
-          -10.16
+          2.54,
+          2.54
         ],
         [
-          -29.21,
-          10.16
+          2.54,
+          20.32
         ],
         [
-          29.21,
-          -10.16
+          48.26,
+          1.8415
         ],
         [
-          29.21,
-          10.16
+          48.26,
+          20.955
         ]
       ],
-      "source": "https://github.com/adafruit/Adafruit-Terminal-Block-FeatherWing-PCB/blob/master/Adafruit%20Terminal%20FeatherWing.brd"
+      "mounting_hole_diameters_mm": [
+        2.5,
+        2.5,
+        2.2,
+        2.2
+      ],
+      "native_source": "https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB",
+      "source_file_sha256": "5b06b9c6291545a2c9da0993a642e513a75c5901e26836a2ee559077147abcca",
+      "mounting_note": "Left plated holes2.5mm use twoM2 screws. Right2.2mm holes rest on support pads;no screw heads beside the radio module."
     },
     {
       "part": "Pololu1364",

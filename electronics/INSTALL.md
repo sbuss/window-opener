@@ -18,9 +18,9 @@ Do this on the bench before installing the opener overhead. The factory-enclosed
 
    Its settings backup and receipt stay in `~/.config/window-opener/`. Factory temperature settings are retained and recorded;the4A hardware limit is calculated from that particular board's calibration. The tool uses the manufacturer's published USB protocol and works on macOS with libusb;Homebrew supplies libusb if it is absent. No Windows GUI is required for configuration.
 
-3. **Before any computer USB connection, disconnect the regulator’s 5V lead from the FeatherWing USB terminal and insulate it.** Leave 12V unplugged for this flash. Flash the Feather over USB using the8MB factory image in [the release folder](firmware/release/). Use the pinned esptool supplied by the build toolchain;the merged image starts at address`0x0`. Hold BOOT, press/release RESET, then release BOOT if the USB bootloader port is needed. See [the build instructions](BUILDING.md).
+3. **Before any computer USB connection, unplug the inline 5V service connector and insulate its supply side.** Leave 12V unplugged for this flash. Flash the Feather over USB using the8MB factory image in [the release folder](firmware/release/). Use the pinned esptool supplied by the build toolchain;the merged image starts at address`0x0`. Hold BOOT, press/release RESET, then release BOOT if the USB bootloader port is needed. See [the build instructions](BUILDING.md).
 
-4. **Disconnect the regulator's5V lead from the FeatherWingUSB terminal before connecting computer USB.** Insulate that loose lead. For motor-disabled provisioning, power both boards with their own USB cables and leave12V unplugged. For powered bench commissioning, the Feather uses computerUSB and the SMC uses12V;the regulator5V lead stays disconnected. The isolation diode prevents computer power feeding the regulator,but it does not isolate a computer from external power applied to the Feather'sUSB pin.
+4. **Unplug the inline 5V service connector before connecting computer USB.** Insulate that loose lead. For motor-disabled provisioning, power both boards with their own USB cables and leave12V unplugged. For powered bench commissioning, the Feather uses computerUSB and the SMC uses12V;the regulator5V lead stays disconnected. The isolation diode prevents computer power feeding the regulator,but it does not isolate a computer from external power applied to the Feather'sUSB pin.
 
 5. Provision the local OTA password and verified SMC current-limit code:
 
@@ -30,7 +30,7 @@ Do this on the bench before installing the opener overhead. The factory-enclosed
 
    This prints no secret. It does not arm motion. Reboot/power-cycle after provisioning. Keep the local signing key/password backed up securely outside Git;see[OTA](OTA.md).
 
-6. Complete[commissioning](COMMISSIONING.md). To arm after the motor-disabled electrical checks,rerun the provisioning command with`--arm`,with12V on the SMC and the regulator5V lead still disconnected from the USB-powered Feather. This saves readiness but does not command movement. Power-cycle to clear any earlier disconnected-board fault. After bench tests,unplug computerUSB and12V,reconnect the regulator5V terminal,and use normal wall power.
+6. Complete[commissioning](COMMISSIONING.md). To arm after the motor-disabled electrical checks,rerun the provisioning command with`--arm`,with12V on the SMC and the regulator5V lead still disconnected from the USB-powered Feather. This saves readiness but does not command movement. Power-cycle to clear any earlier disconnected-board fault. After bench tests,unplug computerUSB and12V,reconnect the 5V service plug,and use normal wall power.
 
 7. The USB console prints a private Matter pairing code. In Google Home,add a Matter device and enter that code;the Google TV Streamer household can commission this Wi-Fi device. BLE provides Wi-Fi credentials;no Wi-Fi password is compiled into firmware. Use a2.4GHz network with good signal. TestOPEN,CLOSE andSTOP while watching the mechanism.
 

@@ -8,11 +8,6 @@
       "buy_url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/5885/22596418"
     },
     {
-      "part": "Adafruit2926",
-      "USD": 14.95,
-      "buy_url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/2926/5959339"
-    },
-    {
       "part": "Pololu1364",
       "USD": 149.08,
       "buy_url": "https://www.pololu.com/product/1364"
@@ -33,8 +28,7 @@
     "USD": 0.71,
     "buy_url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N5819-E3-54/1023527"
   },
-  "four_board_subtotal_USD": 208.48,
-  "boards_antenna_diode_USD": 213.77,
+  "boards_antenna_diode_USD": 198.82,
   "shipping_tax_duty": "Not newly quoted;McMaster shipping intentionally unconfirmed",
   "physical_order_placed": false,
   "signal_pigtails": {
@@ -43,5 +37,15 @@
     "USD": 5.95,
     "buy_url": "https://www.pololu.com/product/1710"
   },
-  "boards_antenna_diode_pigtails_USD": 219.72
+  "boards_antenna_diode_pigtails_USD": 204.77,
+  "three_board_subtotal_USD": 193.53,
+  "terminal_carrier_removed_savings_USD": 14.95,
+  "USB_service_plug": {
+    "part": "Adafruit2880",
+    "USD": 0.75,
+    "buy_url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/2880/5875804",
+    "manufacturer_price_url": "https://www.adafruit.com/product/2880"
+  },
+  "boards_antenna_diode_pigtails_service_plug_USD": 205.52,
+  "net_merchandise_savings_USD": 14.2
 }

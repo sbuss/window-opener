@@ -16,7 +16,10 @@ for o in d.Objects:
 checks={};clearances={};collisions=[];holes=[];mounts=[];module_spaces={}
 def check(n,v):checks[n]=bool(v)
 def overlap(x,y):return all(min(getattr(x.BoundBox,k+'Max'),getattr(y.BoundBox,k+'Max'))-max(getattr(x.BoundBox,k+'Min'),getattr(y.BoundBox,k+'Min'))>1e-6 for k in('X','Y','Z'))
-check('stock_modules_no_custom_carrier','Controller_PCB'not in S and all('Controller_'+n in S for n in('FeatherWing','Feather','SMC','Regulator')))
+check('stock_modules_no_custom_carrier','Controller_PCB'not in S and 'Controller_FeatherWing'not in S and all('Controller_'+n in S for n in('Feather','SMC','Regulator')))
+check('no_carrier_mounting_stack',not any(n.startswith(('Controller_standoff_insulator_','Controller_washer_'))for n in S))
+check('all_board_screws_M2',all(m['screw']=='M2x12 DIN912 A2'for m in cfg['stock_modules']))
+check('USB_service_link_present','Controller_USB_power_service_connector'in S)
 check('zero_custom_SMT_placements',cfg['custom_SMT_placements']==0 and cfg['pcb_fabrication_required']is False)
 facts=json.loads((ROOT/'electronics/stock/modules.json').read_text());facts_by={q['part']:q for q in facts['boards']}
 check('stock_evidence_matches_CAD_revision',hashlib.sha256((ROOT/'electronics/stock/modules.json').read_bytes()).hexdigest()==P['controller_stock_sources_sha256'])
@@ -25,14 +28,14 @@ check('one_rear_entry',cfg['housing_cable_entries']==1 and not any(n.startswith(
 check('lid_has_no_electronics_or_spring_load',len(S['ASA_Roof_bridge'].Solids)==1 and S['ASA_Roof_bridge'].BoundBox.YLength<3.001)
 check('no_arbitrary_temperature_trip',P['commissioning_max_motor_case_and_internal_air_C']is None)
 # Manufacturer drawings, independently recorded from the packaging generator.
-expected_holes={'FeatherWing':[(2.54,15.24),(60.96,35.56)],'SMC':[(2.54,2.54),(50.8,25.4)],'Regulator':[(2.286,15.494),(15.494,2.286)]}
-expected_plans={'FeatherWing':[63.5,50.8],'SMC':[53.34,27.94],'Regulator':[17.78,17.78]}
+expected_holes={'Feather':[(2.54,2.54),(2.54,20.32)],'SMC':[(2.54,2.54),(50.8,25.4)],'Regulator':[(2.286,15.494),(15.494,2.286)]}
+expected_plans={'Feather':[50.8,22.86],'SMC':[53.34,27.94],'Regulator':[17.78,17.78]}
 for module in cfg['stock_modules']:
  key=module['id'];x,y,z=module['origin_xyz_mm'];b=S['Controller_'+key].BoundBox
  check(key+'_source_plan',max(abs(a-b)for a,b in zip(module['pcb_mm'][:2],expected_plans[key]))<.001)
  actual_holes=[]
  for i,(u,v)in enumerate(expected_holes[key],1):
-  cy,cz=y+v,z-u;radius=module['hole_diameter_mm']/2
+  cy,cz=y+v,z-u;radius=module.get('hole_diameters_mm',[module['hole_diameter_mm']]*2)[i-1]/2
   fs=[f for f in S['Controller_'+key].Faces if isinstance(f.Surface,Part.Cylinder)and abs(f.Surface.Radius-radius)<.003 and abs(f.Surface.Axis.x)>.99999 and math.hypot(f.Surface.Center.y-cy,f.Surface.Center.z-cz)<.002]
   check(key+'_catalog_bore_'+str(i),bool(fs));actual_holes.append([cy,cz])
   screw=S[f'Controller_screw_{key}_{i}'];nut=S[f'Controller_nut_{key}_{i}']
@@ -41,9 +44,10 @@ for module in cfg['stock_modules']:
   mounts.append(dict(module=key,index=i,tail_beyond_nut_mm=nut.BoundBox.XMin-screw.BoundBox.XMin,screw_tip_to_outside_mm=screw.BoundBox.XMin+59))
   holes.append(dict(module=key,index=i,expected_yz_mm=[cy,cz],matched_cylindrical_faces=len(fs)))
  # Bound real assembled parts,not just their substrates.
- du,dv,_=module['pcb_mm'];du,dv=(64,51)if key=='FeatherWing'else(54.2,29.3)if key=='SMC'else(17.8,17.8)
- box=Part.makeBox(module['height_from_pcb_underside_mm'],dv,du,V(x,y,z-du))
- solder=Part.makeBox(2.5,dv,du,V(x-2.5,y,z-du))
+ du,dv,_=module['pcb_mm'];du,dv=(52.3,22.86)if key=='Feather'else(54.2,29.3)if key=='SMC'else(17.8,17.8)
+ front_extra=1.5 if key=='Feather'else 0
+ box=Part.makeBox(module['height_from_pcb_underside_mm'],dv,du,V(x,y,z+front_extra-du))
+ solder=Part.makeBox(2.5,dv,du,V(x-2.5,y,z+front_extra-du))
  module_spaces[key]=box.fuse(solder)
  for u,v in module['holes_uv_mm']+module.get('support_only_uv_mm',[]):
   solder=solder.cut(Part.makeCylinder(5,4,V(x-3,y+v,z-u),V(1,0,0)))
@@ -58,31 +62,31 @@ for module in cfg['stock_modules']:
  u0,v0=module['holes_uv_mm'][0];u1,v1=module['holes_uv_mm'][1]
  need=math.hypot(u1-u0,v1-v0)*(120e-6-17e-6)*50+.6
  check(key+'_floating_mount_heat_and_fit_allowance',cfg['floating_mount_total_slide_mm']>need)
- check(key+'_manufactured_hole_passes_stock_screw',module['hole_diameter_mm']>=(3 if key=='FeatherWing'else 2))
+ check(key+'_manufactured_hole_passes_stock_screw',module['hole_diameter_mm']>=2)
 check('module_envelopes_clear_of_mechanics',not collisions)
 for a,sa in module_spaces.items():
  for b,sb in module_spaces.items():
   if a<b:check(a+'_'+b+'_reserved_envelopes_do_not_overlap',sa.common(sb).Volume<.001)
 # Both USB sockets are serviceable with the plain lid lifted off. A conservative
 # small-plug envelope is used;oversized right-angle mouldings are not promised.
-services={'Feather_USB':Part.makeBox(11,10,26,V(-39.15,-92.4,-41.35)),
+services={'Feather_USB':Part.makeBox(11,10,26,V(-49.25,-92.4,-41.35)),
           'SMC_USB':Part.makeBox(12,28,11,V(-48,-55.7,-141))}
 service_hits=[]
 for key,space in services.items():
  for n,s in S.items():
-  if n in('ASA_Roof_bridge','ASA_Main_tray_cutaway')or n in('Controller_Feather','Controller_FeatherWing')and key=='Feather_USB' or n=='Controller_SMC'and key=='SMC_USB':continue
+  if n in('ASA_Roof_bridge','ASA_Main_tray_cutaway')or n=='Controller_Feather'and key=='Feather_USB' or n=='Controller_SMC'and key=='SMC_USB':continue
   if overlap(space,s)and space.common(s).Volume>.025:service_hits.append(dict(service=key,part=n))
 check('both_USB_plug_service_envelopes_clear',not service_hits)
 # Exact routed wire interactions,including all unrelated purchased modules.
 wire_hits=[]
-allowed={'Controller_motor_wire_-1':{'Controller_SMC'},'Controller_motor_wire_1':{'Controller_SMC'},'Controller_Hall_extension':{'Controller_FeatherWing','Hall_cable_-1','Hall_cable_0','Hall_cable_1'},'Controller_antenna_coax':{'Controller_Feather','Controller_FPC_antenna'}}
+allowed={'Controller_motor_wire_-1':{'Controller_SMC'},'Controller_motor_wire_1':{'Controller_SMC'},'Controller_Hall_extension':{'Controller_Feather','Hall_cable_-1','Hall_cable_0','Hall_cable_1'},'Controller_antenna_coax':{'Controller_Feather','Controller_FPC_antenna'}}
 for wire,exceptions in allowed.items():
  for n,s in S.items():
   if n in exceptions|{wire,'ASA_Main_tray_cutaway'}:continue
   if overlap(S[wire],s)and S[wire].common(s).Volume>.025:wire_hits.append(dict(wire=wire,part=n))
 check('all_shown_local_wires_clear_unrelated_parts',not wire_hits)
 # Antenna has the right mating family and a generous unpulled length budget.
-pts=[[-34.5,-95.2,-90],[-31,-92,-103],[-42,-95,-110],[-51.3,-98,-120]]
+pts=[[-44.6,-95.2,-90],[-31,-92,-103],[-42,-95,-110],[-51.3,-98,-120]]
 route=sum(math.dist(a,b)for a,b in zip(pts,pts[1:]));remaining=cfg['antenna_cable_mm'][0]-route
 check('matching_MHF3_not_MHF1','MHF3' in cfg['antenna'])
 check('antenna_cable_has_service_slack',remaining>20)

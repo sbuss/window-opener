@@ -1,8 +1,8 @@
-# T20 validation record
+# T21 validation record
 
 The current native revision is identified by output/build_report.json. The
 compact chassis is 98 × 158 × 75.85 mm, with a matching 92 × 142 × 3 mm lid.
-Four stock electronics boards occupy the side bay. Mounts follow the supplier
+Three stock electronics boards occupy the side bay. Mounts follow the supplier
 hole layouts, with one floating mount per board. The separate bulk capacitor
 and custom PCB are absent. The two switch-collar prints, drivetrain and stock
 load-bearing parts are retained.

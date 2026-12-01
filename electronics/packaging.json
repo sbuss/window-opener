@@ -1,9 +1,9 @@
 {
-  "revision": "M6.0 / T20",
+  "revision": "M6.0 / T21",
   "controller_location": "Stock modules in opener ASA housing; no custom PCB",
   "underside_standoff_mm": 5,
   "underside_solder_allowance_mm": 2.5,
-  "assembled_depth_from_pcb_underside_mm": 18,
+  "assembled_depth_from_pcb_underside_mm": 12.5,
   "side_wall_outer_x_mm": -59,
   "side_wall_inner_x_mm": -52,
   "lid_bounds_xz_mm": [
@@ -49,9 +49,9 @@
   ],
   "manual_wall_control": "None; unplug wall adapter to remove motor power",
   "wireless_wall_control": true,
-  "firmware_behavior_changed": true,
+  "firmware_behavior_changed": false,
   "physical_validation": false,
-  "mount_nuts": "M3 carrier and M2 stock-module captured nylocs",
+  "mount_nuts": "M2 captured nylocs for all three boards",
   "floating_mount_total_slide_mm": 1.8,
   "floating_mount_axial_play_mm": 0.15,
   "mount_CTE_screen_K": 50,
@@ -69,42 +69,50 @@
   "architecture": "stock-modules",
   "stock_modules": [
     {
-      "id": "FeatherWing",
-      "sku": "Adafruit2926",
+      "id": "Feather",
+      "sku": "Adafruit5885",
       "origin_xyz_mm": [
         -47,
-        -113,
-        -36.5
+        -99.03,
+        -42.85
       ],
       "pcb_mm": [
-        63.5,
         50.8,
+        22.86,
         1.6
       ],
-      "height_from_pcb_underside_mm": 18,
+      "height_from_pcb_underside_mm": 8,
       "holes_uv_mm": [
         [
           2.54,
-          15.24
+          2.54
         ],
         [
-          60.96,
-          35.56
+          2.54,
+          20.32
         ]
       ],
       "support_only_uv_mm": [
         [
-          2.54,
-          35.56
+          48.26,
+          1.8415
         ],
         [
-          60.96,
-          15.24
+          48.26,
+          20.955
         ]
       ],
-      "hole_diameter_mm": 3.0,
-      "screw": "M3x16 DIN912 A2",
-      "source": "https://github.com/adafruit/Adafruit-Terminal-Block-FeatherWing-PCB"
+      "hole_diameter_mm": 2.5,
+      "screw": "M2x12 DIN912 A2",
+      "source": "https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB",
+      "hole_diameters_mm": [
+        2.5,
+        2.5
+      ],
+      "support_hole_diameters_mm": [
+        2.2,
+        2.2
+      ]
     },
     {
       "id": "SMC",
@@ -171,5 +179,30 @@
   "rear_shared_entry_center_xy_mm": [
     -16,
     -92.6338
-  ]
+  ],
+  "Feather_connection": "Six direct-soldered leads;no terminal carrier or pin headers",
+  "Feather_loom_tie_slots_xz_mm": [
+    [
+      -32,
+      -74
+    ],
+    [
+      -24,
+      -74
+    ]
+  ],
+  "USB_power_service_connector": {
+    "part": "Adafruit2880",
+    "reserve_xyz_mm": [
+      12,
+      10,
+      32
+    ],
+    "origin_xyz_mm": [
+      -41,
+      -114,
+      -76
+    ],
+    "wiring": "one contact5V;second unused/insulated;GND remains common"
+  }
 }

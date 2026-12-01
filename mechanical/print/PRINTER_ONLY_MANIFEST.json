@@ -1,22 +1,22 @@
 {
   "passed": true,
-  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
+  "native_sha256": "2389742a3e72326ea401b90b35b5d6c99a8a939b67882b1321803784507cc288",
   "STL_count": 4,
   "file_count": 5,
   "printed_quantity": 4,
   "archive": "opener-print-files.zip",
-  "bytes": 299889,
-  "sha256": "6454819d499cc4aa93dc1ed01cd202fddcf29a46fd8e6a4afa3c7b68cdf80a4e",
+  "bytes": 296512,
+  "sha256": "c81ca48c6c34a7d2413754221c6fde3d0b65e54b8f3277042a31545b856d16fc",
   "entries": [
     {
       "name": "README.txt",
       "bytes": 1115,
-      "sha256": "54d54cdec01f02371f560502b1bd2d4c565c0ddf96360bfbfb5dbd01feae56c0"
+      "sha256": "d0e12e4caae76d901ed6e780501651e4a00e2edc2c14848478c887100fe6e060"
     },
     {
       "name": "01_chassis.stl",
-      "bytes": 630984,
-      "sha256": "ec6d48ebabe2569e1867fdbff7e83a16431a35a1da1baa1893a407a72261fd6f"
+      "bytes": 632384,
+      "sha256": "d7b915d78670437d3c5f4c0e938406b9a066efef12b811e09c6a2bbd99afe989"
     },
     {
       "name": "02_roof.stl",

@@ -45,7 +45,7 @@ def allowed(n,m):
   if x.startswith('Controller_DC_screw_') and y=='Controller_DC_nut_'+x.split('Controller_DC_screw_')[1]:return True
   if x=='Controller_USB_connector' and y=='Controller_MCU1_components':return True
   if x.startswith('Controller_motor_wire_') and y=='Controller_SMC':return True
-  if x=='Controller_Hall_extension' and (y.startswith('Hall_cable_')or y=='Controller_FeatherWing'):return True
+  if x=='Controller_Hall_extension' and (y.startswith('Hall_cable_')or y=='Controller_Feather'):return True
   if x=='Controller_antenna_coax' and y in ('Controller_Feather','Controller_FPC_antenna'):return True
  for x,y in((n,m),(m,n)):
   if x.startswith('Hall_cable_')and y=='Hall_components_keepout':return True
@@ -214,6 +214,7 @@ checks['nut_tire_allowance']=neutral['Spring_anchor_nut'].distToShape(neutral['S
 checks['metal_anchor_head_clearance']=min(neutral['Anchor_screw_'+str(x)].distToShape(tray)[0]for x in(-16,16))>.5
 # New screw cores must terminate before the 32mm bore; manufacturer thread model ends5.5mm inward.
 checks['upper_engagement_45mm']=P['anchor_thread_engagement_mm']==4.5
+checks['native_unchanged_during_verification']=sha(R/'cad/assembly.FCStd')==J['native_sha256']
 report=dict(passed=all(checks.values()),checks=checks,check_count=len(checks),native_sha256=J['native_sha256'],changed_parts=sorted(changed),nominal_pair_tests=tests,collisions=hits,intended_thread_contacts=intended,tails=tails,sweep_collisions=sweep,physical_validation=False,exact_tangent_fallbacks=FALLBACKS,analytic_catalog_mates=mating,modeled_thread_stacks=thread_records,manufacturer_full_tap_depth_verified=False)
 (R/'output/export_verification.json').write_text(json.dumps(report,indent=2)+'\n')
 print('T17_VERIFY',report['passed'],'FAIL',[k for k,v in checks.items()if not v],flush=True);print('COLLISIONS',json.dumps(hits),flush=True)

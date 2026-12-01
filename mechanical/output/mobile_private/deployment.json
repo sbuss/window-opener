@@ -1,8 +1,8 @@
 {
-  "id": "appgdep_6b0e0f024e8081919f89f389e25cfdc5",
+  "id": "appgdep_6b0e2df7c2248191b77d5fec463a0335",
   "project_id": "appgprj_6b0d16dc3928819185353b200263b113",
   "title": "Transom CAD",
-  "version_id": "appgprj_6b0d16dc3928819185353b200263b113~appgver_2bfaf05c6afc8191b0e5b4f9a02a8549",
+  "version_id": "appgprj_6b0d16dc3928819185353b200263b113~appgver_c2e6d3c84dec819198ede4b6b0b571cc",
   "type": "publish",
   "status": "succeeded",
   "url": "https://transom-cad-phone.cheerydrift32.chatgpt.site",
@@ -11,9 +11,9 @@
   "provider_deployment_id": "release---6b0d172ffe3c8191a5f6ea8344d7248b",
   "failure_message": null,
   "env_set_revision": 0,
-  "updated_at": "2026-12-01T00:04:25.427766+00:00",
-  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
-  "html_sha256": "ad294f4c5b2e9ac3824345b9600b3fe6b654377c37ee59eea50988b5454b8f04",
-  "source_commit": "54a14d475a1dd1df8558a1c1cff1416f9fe4508c",
+  "updated_at": "2026-12-01T02:16:30.314875+00:00",
+  "native_sha256": "2389742a3e72326ea401b90b35b5d6c99a8a939b67882b1321803784507cc288",
+  "html_sha256": "16cfd91f7fce1db9aa162db4234520c5423bd65a4062f93efa65657770f0ed75",
+  "source_commit": "071abca36775f2f4c335a93b974c5cd8598a97b1",
   "owner_private": true
 }

@@ -1,6 +1,6 @@
 # Stock-module electronics
 
-Replace the M5 custom PCB with an Adafruit ESP32-S3 Feather 8MB/w.FL (5885), assembled terminal FeatherWing (2926), Pololu SMC G2 24v12 with connectors (1364), and Pololu D24V22F5 regulator (2858). No PCB fabrication or surface-mount assembly is required. Headers and short power pigtails need ordinary soldering. The stock terminal carrier provides secure connections and a replaceable MCU.
+Replace the M5 custom PCB with an Adafruit ESP32-S3 Feather 8MB/w.FL (5885), Pololu SMC G2 24v12 with connectors (1364), and Pololu D24V22F5 regulator (2858). No PCB fabrication or surface-mount assembly is required. The Feather mounts directly to the housing with twoM2 screws at its USB end and two support pads at the RF end. Six soldered leads have separate floor-loom restraint. A small locking5V service plug permits USB recovery without desoldering. See[direct wiring](direct-feather-wiring.md).
 
 The motor controller independently enforces normally closed OPEN/CLOSE limits, hardware current chopping at approximately 4A, command timeout and its manufacturer's temperature protection. The Feather supplies Matter over Wi-Fi, signed/authenticated OTA, pulley pulse monitoring and latched faults. The existing motor, one compression spring, eight magnets, Hall board, two limit switches, external 12V supply and single cable entry remain. Feed the Hall board from 3.3V, per Waveshare's documented Pico connection.
 

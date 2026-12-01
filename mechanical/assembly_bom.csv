@@ -134,16 +134,11 @@ Hall_mount_nut,M2 nyloc nut,follower,Locknut above PCB;2.1mm nominal exposed thr
 Hall_cable_-1,Retained3-wire Hall cable,follower,"3.3V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
 Hall_cable_0,Retained3-wire Hall cable,follower,"3.3V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
 Hall_cable_1,Retained3-wire Hall cable,follower,"3.3V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
-Controller_FeatherWing,Adafruit2926,follower,Purchased assembled terminal carrier.63.5x50.8mm native board;64x51mm catalog outline allowance. No custom fabrication. Only two diagonal M3 screws;two opposite support pads remain free to slide.
-Controller_Feather,Adafruit5885,follower,"ESP32-S3 Feather8MB/w.FL;standard header sockets,not a bare chip on a100mm custom PCB. Conservative16.2mm total stack with terminal carrier;18mm global reserve. USB faces the open wheel end."
-Controller_screw_FeatherWing_1,M3x16 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
-Controller_standoff_insulator_FeatherWing_1,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Insulates metal head from carrier copper.
-Controller_washer_FeatherWing_1,M3 DIN433 washer6ODx0.5,follower,Carrier head bears on the retained nylon insulator.
-Controller_nut_FeatherWing_1,M3 DIN985 A2,follower,Captured in an outside-open recess;no enclosed support cavity.
-Controller_screw_FeatherWing_2,M3x16 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
-Controller_standoff_insulator_FeatherWing_2,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Insulates metal head from carrier copper.
-Controller_washer_FeatherWing_2,M3 DIN433 washer6ODx0.5,follower,Carrier head bears on the retained nylon insulator.
-Controller_nut_FeatherWing_2,M3 DIN985 A2,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_Feather,Adafruit5885,follower,ESP32-S3 Feather8MB/w.FL mounted directly on its own holes. No terminal carrier or pin headers. Six short soldered leads;floor tie slots restrain the loom before solder joints. USB faces the wheel end for lid-off service.
+Controller_screw_Feather_1,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_nut_Feather_1,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_screw_Feather_2,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_nut_Feather_2,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
 Controller_SMC,Pololu1364,follower,"Stock SMC G2 24v12 with soldered terminals/headers. Native Pololu STEP plus catalog connector allowances;54.2x29.3mm assembled plan and12.5mm height reserve. Hardware current limit,NC directional limits,CRC serial and250ms command timeout. USB faces upward for service with lid removed."
 Controller_screw_SMC_1,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
 Controller_nut_SMC_1,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
@@ -156,9 +151,10 @@ Controller_screw_Regulator_2,M2x12 DIN912 A2,follower,Stock fastener;recessed ti
 Controller_nut_Regulator_2,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
 Controller_main_fuse_holder,FHAC0001ZXJ +0287005.U5A,follower,Existing5A fuse and closed-holder catalog envelope. Tie to the floor;lead slack isolates the PCB terminals from cable pull.
 Controller_TVS,1.5KE18CA,follower,Retained bidirectional TVS with insulated short leads at the SMC power terminals. Its29.2V maximum-clamp specification is below36V regulator and40V SMC limits for the specified test pulse;not a guarantee against arbitrary regenerative energy.
+Controller_USB_power_service_connector,Adafruit2880 JST-SM pair,follower,Conservative32x12x10mm mated inline service-plug reserve. One circuit carries the5V logic feed;other contact is unused and insulated. Unplug for computerUSB service without desoldering. Tie its loom through the floor slots;no load on Feather pads.
 Controller_USB_isolation_diode,Vishay1N5819-E3/54,follower,"Heat-shrunk series diode:regulator5V anode,FeatherUSB cathode. Blocks computer USB power feeding back into the external regulator."
 Controller_FPC_antenna,"KYOCERA AVX9000352F0-AE20L0100,100mm MHF3/w.FL",follower,31x30.5mm w.FL/MHF3 FPC on fixed ASA wall. Not the old incompatible MHF1 antenna.100+/-3mm coax;hot installed radio test required.
 Controller_antenna_coax,Insulated local wire,follower,100mm stock coax route;no tension on the w.FL socket. Route behind the Feather and below the SMC;retain the remaining stock length as a gentle service loop.
 Controller_motor_wire_-1,Insulated local wire,follower,Stock-controller OUTA to motor.16AWG;strain-relieve before terminals;minimum bend allowance checked separately.
 Controller_motor_wire_1,Insulated local wire,follower,Stock-controller OUTB to motor;kept apart from the OUTA route.
-Controller_Hall_extension,Insulated local wire,follower,"Local3-wire Hall loom:3.3V,GND,DOUT to the stock terminal carrier. No level shifter or15ft sensor cable."
+Controller_Hall_extension,Insulated local wire,follower,"Local3-wire Hall loom:3.3V,GND,DOUT to direct Feather pads. No level shifter or15ft sensor cable."

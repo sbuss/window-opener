@@ -2,7 +2,7 @@
 
 An Adafruit ESP32-S3 Feather controls the transom through Matter over Wi-Fi. A purchased Pololu motor controller handles the motor, current limiting and two independent limit switches. Everything mounts inside the opener; an external plug-in 12 V adapter powers it.
 
-**No custom PCB or factory assembly order is needed.** The Feather plugs into a stock assembled screw-terminal carrier. Solder its included headers and the regulator's short pigtails on the bench.
+**No custom PCB or factory assembly order is needed.** The Feather mounts directly to the housing. Solder six short leads to its labeled pads and the regulator’s pigtails on the bench; no pin headers or terminal carrier are needed.
 
 - [Parts and prices](PRICING.md)
 - [Assembly and wiring](ASSEMBLY.md)

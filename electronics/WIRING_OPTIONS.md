@@ -17,19 +17,21 @@ After the fuse, split positive to SMCVIN and regulatorVIN. Connect their grounds
 
 | Stock module connection | Connect to |
 |---|---|
-|RegulatorVOUT|1N5819 anode;diode's banded cathode to FeatherWingUSB/5V|
-|RegulatorGND|Common ground and FeatherWingGND|
+|RegulatorVOUT|1N5819 anode;banded cathode through the locking5V service plug to FeatherUSB/5V|
+|RegulatorGND|Common ground and FeatherGND|
 |SMCOUTA/OUTB|Motor's two16AWG pigtails;confirm OPEN polarity on the bench|
 |FeatherTX(GPIO39)|SMCRX|
 |FeatherRX(GPIO38)|SMCTX|
-|SMCGND|FeatherWingGND|
+|SMCGND|FeatherGND|
 |SMCA1|OPEN switchNC;itsCOM to SMCGND|
 |SMCA2|CLOSE switchNC;itsCOM to SMCGND|
-|FeatherWing3V|HallVCC|
-|FeatherWingGND|HallGND|
+|Feather3V|HallVCC|
+|FeatherGND|HallGND|
 |FeatherD9(GPIO9)|HallDOUT|
 
 Use the stock2.54mm female signal pigtails in the BOM for SMC/Hall headers. Cut the far end for terminal/splice connections;use the retained signal wire for longer local runs. Label each end and anchor the bundle so vibration or cable pull cannot unplug an individual housing. These26AWG jumpers are for signals only.
+
+The5V service plug uses one matched contact only;the unused pair is cut short and insulated. Ground stays continuously wired to the common junction. Confirm continuity instead of relying on striped-wire colors. Leave a slack loop so the plug lifts into the open bay for unlatching.
 
 Leave HallAOUT, unused SMC inputs and regulatorEN/PG disconnected. Do not use the SMC's150mA auxiliary rail to power the Feather. Do not fit the oldNTC,IO-expander,reference,buffers orJ4jumper. The manufacturer's[Hall example](https://www.waveshare.com/wiki/Hall_Sensor) explicitly uses3.3V;no level shifter is needed. Adjust its threshold again after changing supply voltage.
 
@@ -41,6 +43,6 @@ Keep the existingM16 flexible-conduit fitting as the single entry. Power's four 
 
 Fix the mated power connector and jacketed cable to stationary structure. Leave a broad motion loop before the housing;rigid conduit cannot bridge the rocking joint. Separate internal ties restrain the leads before their terminals. Keep wires away from the spring, pulley, motor and lid seat. Use loose coax restraint and a gentle loop;no sharp bend at a boot, tight tie on RF cable or load on a board connector.
 
-Prewire the carrier outside the enclosure. Unplug power before lifting the lid. **Disconnect and insulate the regulator5V lead at the FeatherWingUSB terminal before connecting computerUSB, even with12V off.** For USB service with12V disconnected, power the SMC through its own USB too, or disconnect its UART harness;this avoids powering an unpowered board through signal pins. The series diode prevents USB backfeed into the regulator. The FeatherWing enable switch is a bench convenience, not the motor's physical disconnect.
+Solder the six Feather leads outside the enclosure:USB/5V,GND,3V,TX,RX,D9. Join ground branches at the insulated common-ground junction. Keep these joints clear of the mounting pads;leave at least2.5mm solder/insulation clearance behind the board. Restrain the Feather loom through its two floor slots before it reaches those joints. Unplug power before lifting the lid. **Disconnect and insulate the regulator’s5V feed before connecting computerUSB, even with12V off. For this direct-solder version, unplug the locking5V service connector; no desoldering is needed.** For USB service with12V disconnected, power the SMC through its own USB too, or disconnect its UART harness;this avoids powering an unpowered board through signal pins. The series diode prevents USB backfeed into the regulator. There is no carrier enable switch. Unplugging the wall adapter is the motor’s physical disconnect.
 
 Pull-check strain relief and repeat the unpowered full-motion/lid-removal check after the first hot test.

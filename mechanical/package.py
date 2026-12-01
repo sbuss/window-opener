@@ -5,7 +5,7 @@ import json,csv,hashlib,zipfile
 R=Path(__file__).resolve().parent;D=json.loads((R/'output/model_data.json').read_text());J=json.loads((R/'output/build_report.json').read_text())
 sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
 files=['01_chassis.stl','02_roof.stl','07_collar_A.stl','07_collar_B.stl']
-guide='''WINDOW OPENER - ASA PRINT JOB (T20)
+guide='''WINDOW OPENER - ASA PRINT JOB (T21)
 
 Print one of each of the FOUR STLs.
 Compact 98 x 158 mm chassis. Use new 01 and 02 together; 07 collars unchanged.
@@ -18,7 +18,7 @@ Chassis/lid:6 walls,100% infill. Collars:5 walls,100% infill.
 holes;bridge those. Paint-on supports below the SIX stock-module mounting bosses are accessible
 from the open bay before assembly. Support only the exposed boss lips;
 keep the board solder-clearance spaces open. No wheel-end
-top rail or printed spring posts. Clear the outside M3 nut pockets.
+top rail or printed spring posts. Clear the outside M2 nut pockets.
 02 lid:flat face down;no support. It rests in an open-top recess.
 07 collars:as supplied;support the exposed arm/seat overhangs as needed.
 Keep support out of small holes. Remove all supports before assembly.
@@ -59,4 +59,4 @@ with(R/'assembly_bom.csv').open('w',newline='')as f:
  for q in D['parts']:
   if q['sku']and q['sku']!='Display-only section'and q['group']in('housing','adapter','follower','spring','limits','wiring','limit_flex','limit_actuator'):w.writerow([q['name'],q['sku'],q['group'],q['note']])
 
-print("T20 printer ZIP and BOM updated")
+print("T21 printer ZIP and BOM updated")

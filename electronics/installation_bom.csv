@@ -5,23 +5,19 @@ Installed quantity,Part,Vendor/source,Action,Notes
 1,FHAC0001ZXJ,https://www.digikey.com/en/products/detail/littelfuse-commercial-vehicle-products/FHAC0001ZXJ/2004062,Retain and move into head,Closed50x21.2mm holder envelope checked;16AWG leads;105C maximum per drawing
 1,0287005.U,https://www.littelfuse.com/products/fuses-overcurrent-protection/fuses/automotive-fuses/ato-287/0287005.aspx,Retain5A main fuse,Install in FHAC holder; retain purchased spare
 1,1.5KE18CA-E3/54,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1-5KE18CA-E3-54/2142788,Retain and move into head,Insulated bidirectional TVS across driver VIN/GND
-2,M3x16 DIN912 A2,https://belmetric.com/m3x0-5-a2-stainless-din-912-allen-socket-head-cap-screw/,Add to existing hardware order,FeatherWing mounts; reuse same screw size as switch collar; inspect after hot commissioning
-2,M3 DIN985 A2,https://www.mcmaster.com/nuts/thread-size~m3/,Add to existing hardware order,Captured nylocs; first mount snug and second retained with0.15mm axial play; no heat-set inserts
-2,Pololu1980 nylon spacer5ODx3.3IDx2L,https://www.pololu.com/product/1980,Use existing Hall-spacer purchase,Two additional installed; place between PCB and metal washer
-2,M3 DIN433 washer6ODx0.5,https://www.mcmaster.com/washers/,Use existing washer purchase,PCB screw heads bear on nylon spacers through these washers
-8,203mm nylon cable ties rated at least85C,https://www.mcmaster.com/cable-ties/,Use shop consumables if available,Fuse and harness ties;separate internal strain relief;fixed external cable supports;no tight coax ties
+9,203mm nylon cable ties rated at least85C,https://www.mcmaster.com/cable-ties/,Use shop consumables if available,"Fuse, Feather loom, entry strain relief and fixed cable supports;leave slack before solder joints"
 1m,16AWG stranded insulated hookup wire rated at least105C,https://www.mcmaster.com/wire/,Use retained power-wire purchase,Short motor pigtails and local power branches only;no20ft DC run
 0.3m,18AWG insulated hookup wire rated at least105C,https://www.mcmaster.com/wire/,Use shop consumables,Four short socket leads to parallel polarity junctions; insulate each solder lug
 Local lengths only,22AWG insulated signal wire rated at least105C,https://www.mcmaster.com/wire/,Use retained signal-wire purchase,Hall3 and limits4 conductors join one short rear loom;no wall control wires
 2,Selected sealed NC endpoint switches,reference/purchase_ledger.json,Retain,Independent local4-wire NC loops at SMC A1/A2 and GND
-1,Waveshare9522 Hall board,https://www.waveshare.com/product/hall-sensor.htm,Retain,Local FeatherWing 3V3 GND D9; fourth sensor terminal unused
+1,Waveshare9522 Hall board,https://www.waveshare.com/product/hall-sensor.htm,Retain,Local Feather3V3 GND D9; fourth sensor terminal unused
 1m,Tensility30-03393,https://www.digikey.com/en/products/detail/tensility-international-corp/30-03393/23351368,Add local inline-socket lead,4x16AWG105C;6.0+/-0.25mm jacket fits6.3mm opening;remove outer jacket only within shared conduit;order1m Digi-Spool not153m reel
-1,Adafruit5885,https://www.adafruit.com/product/5885,Stock-module replacement,8MB ESP32-S3 Feather with w.FL antenna connector; solder supplied headers; no battery
-1,Adafruit2926,https://www.adafruit.com/product/2926,Stock-module replacement,Fully assembled terminal carrier; plug Feather into sockets; no custom fabrication
+1,Adafruit5885,https://www.adafruit.com/product/5885,Stock-module replacement,8MB ESP32-S3 Feather with w.FL; direct mount and six soldered leads; omit supplied pin headers; no battery
 1,Pololu1364,https://www.pololu.com/product/1364,Stock-module replacement,SMC G2 24v12 with headers/terminals soldered; configured NC limits and calibrated <=4A hardware current chop
 1,Pololu2858,https://www.pololu.com/product/2858,Stock-module replacement,D24V22F5 fixed5V regulator; solder short insulated pigtails
 1,KYOCERA9000352F0-AE20L0100,https://www.digikey.com/en/products/detail/kyocera-avx/9000352F0-AE20L0100/21442793,Stock-module replacement,31x30.5mm FPC; 100mm MHF3/w.FL cable. Replaces incompatible MHF1/U.FL antenna
 1,1N5819-E3/54,https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N5819-E3-54/1023527,Stock-module replacement,5V branch series diode; band to Feather USB pin; heat-shrink. Disconnect this 5V lead before computer USB
-4,M2x12 DIN912 A2,https://www.mcmaster.com/socket-head-screws/,Add to existing hardware order,Two per Pololu module; no extra M2 washers on these modules. Captured nuts; do not overtighten PCB
-4,M2 DIN985 A2 nyloc,https://www.mcmaster.com/locknuts/,Add to existing hardware order,Two per Pololu module; no extra M2 washers on these modules. Captured nuts; do not overtighten PCB
+6,M2x12 DIN912 A2,https://www.mcmaster.com/socket-head-screws/,Add to existing hardware order,"Two each for Feather, SMC and regulator; captured nylocs. No carrier-specific M3 washers/spacers"
+6,M2 DIN985 A2 nyloc,https://www.mcmaster.com/locknuts/,Add to existing hardware order,"Two each for Feather, SMC and regulator; captured nylocs. No carrier-specific M3 washers/spacers"
 1 pack (10 wires),Pololu1710 premium F-F jumper wires 6in,https://www.pololu.com/product/1710,Add to Pololu order,Stock female2.54mm signal pigtails for SMC and Hall headers; cut one end to bare wire as needed. Only signal current; label all black wires; restrain harness. Not motor or5V power wire
+1 set,Adafruit2880 JST-SM2 plug and receptacle pigtails,https://www.digikey.com/en/products/detail/adafruit-industries-llc/2880/5875804,Add to DigiKey order,"Inline5V USB-service disconnect;wire one matched contact,leave other unused and insulated;ground remains connected. Confirm continuity,not stripe color. No desoldering for USB recovery"

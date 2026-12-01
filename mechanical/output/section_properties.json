@@ -1,5 +1,5 @@
 {
-  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
+  "native_sha256": "2389742a3e72326ea401b90b35b5d6c99a8a939b67882b1321803784507cc288",
   "method": "Net planar CAD area/inertia including holes;finite grid;not FEA.",
   "sections": {
     "Spring_crossbar": [

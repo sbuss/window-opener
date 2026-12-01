@@ -21,3 +21,5 @@ The engineering budget is4A motor current plus0.4A12V auxiliary allowance,below 
 The SMC carries its own local input capacitors;the previous separate470uF capacitor is removed. Its externalTVS remains at the power terminals. Short,twisted motor leads and the manufacturer noise-suppression guidance still apply. Test supply ringing,radio operation,pulse counts and faults on the finished assembly.
 
 Measure internal air,SMC,Feather regulator/module,5V regulator,motor,cord and adapter under intended solar exposure and duty. Compare each only with its applicable published conditions. No component-range table establishes a certified60°C housing rating or ASA creep life. A hardware thermal fault latches the application;cooling alone never restarts motion.
+
+The small Adafruit2880 service pigtail is a JST-SM type locking pair. The [linked JST family catalog](https://cdn-shop.adafruit.com/datasheets/JSTSM.pdf) gives3A and−25..85°C conditions for specified contacts/wires;that is not independent qualification of every supplied cable assembly. Inspect the received pigtail insulation and include the mated connector in the hot test. The CAD reserves32×12×10mm for its body.
