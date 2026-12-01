@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "wire_count": 29,
+  "independent_nets": 15,
+  "short_mutations_rejected": 6,
+  "photo_pad_anchors_checked": 23,
+  "crossovers": [
+    {
+      "page": 3,
+      "wires": [
+        "W19",
+        "W20"
+      ],
+      "point": [
+        710,
+        527.5
+      ]
+    }
+  ],
+  "crossing_style": "White separation gap; no junction dot",
+  "source_references": {
+    "Feather": "https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts",
+    "SMC": "https://www.pololu.com/docs/0J77/4",
+    "regulator": "https://www.pololu.com/product/2858",
+    "Hall": "https://www.waveshare.com/wiki/Hall_Sensor",
+    "limits": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-d2hw.pdf",
+    "input_power": "https://www.meanwell.com/Upload/PDF/GST160A/GST160A-SPEC.PDF",
+    "series_diode": "https://www.vishay.com/docs/88525/1n5817.pdf"
+  },
+  "scope": "Digital diagram connectivity, endpoint mapping and visual review. Physical continuity, polarity and commissioning still required.",
+  "rendered_artifact_sha256": {
+    "electronics/drawings/output/pdf/T21-photo-wiring.pdf": "0a78a1df64ba3b484888b4c0b549e04ce336327a62684cbeb5d6186e28b72e43",
+    "electronics/drawings/T21-photo-wiring-1.png": "1ea8707edc606f66c8e23f9381c84a8d72d7d9bfefb83526e1b7ba5177354441",
+    "electronics/drawings/T21-photo-wiring-2.png": "f4824fb43f90ea37ee24062898f0e0b5e492a3f75d111a1e0d85f72a56a3a116",
+    "electronics/drawings/T21-photo-wiring-3.png": "0531b1118484a1788a12e84181315a5d4a9796b2b26458a152f314d8dc59b5c8",
+    "electronics/drawings/T21-photo-wiring-4.png": "aee4591720eb2696f50b90d697701e6f88698dbcb2fa3610e8becd661d94fb54",
+    "electronics/drawings/T21-photo-wiring-overview.png": "3a679195d731b9517bf9137d4d499cc8dccae70e6e5a44a6624b3058c7565b7e"
+  }
+}

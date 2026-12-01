@@ -1,5 +1,6 @@
 # Assemble the stock electronics
 
+Use the [checked photo wiring diagram](drawings/output/pdf/T21-photo-wiring.pdf), [complete image](drawings/T21-photo-wiring-overview.png), and [wire-by-wire list](drawings/photo_wiring/wire_list.csv) for assembly. All four sheets show the same boards.
 [Photo pad guide](drawings/T21-photo-connections.png) - [Printable wiring manual](drawings/output/pdf/T21-wiring-manual.pdf) - [power sheet](drawings/T21-wiring-1.png) - [signals sheet](drawings/T21-wiring-2.png).
 
 Use [the installation BOM](installation_bom.csv) and [point-to-point wiring table](WIRING_OPTIONS.md). These instructions cover the directly wired three-board design. Assemble and test the harness on the bench before mounting overhead. [Mechanical assembly](../mechanical/ASSEMBLY.md) covers the drive; [first setup](INSTALL.md) covers programming/configuration; [commissioning](COMMISSIONING.md) gives the powered test sequence. There is no PCB fabrication step.

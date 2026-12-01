@@ -1,3 +1,9 @@
+## T21 checked photo wiring diagram - 2026-12-01
+
+Replaces the rejected generated wiring illustration with a deterministic four-sheet wiring diagram over original board photographs. Adds all 29 labeled connections, fuse/TVS/diode/service-plug wiring, actual NC switch lead colors, antenna connection, wire list, source references and a combined review image. Photos and measured endpoint anchors are retained in Git. CAD, firmware and printer files are unchanged.
+
+Validation: independent electrical-net comparison, six injected wiring-error rejections, every wire drawn once, 23 locked photo-pad coordinates, every rendered wire endpoint checked, source-photo hashes checked, and one explicit UART crossover with no cross-net overlap or endpoint short. All rendered sheets and overview are visually inspected. The rebuilt build package includes the new guide. Actual continuity/polarity, received-part identity, motor direction, switch trips and commissioning remain physical assembly checks.
+
 ## T21 photo pad guide - 2026-12-01
 
 Adds original manufacturer board photos with measured pad callouts, connection summary and soldering instructions. The generated photo-wiring draft misrouted connections and is rejected; only the checked, deterministic photo pad map is included in the build package. Original photos and their source URLs are retained, with no supplier HTML. Callouts were compared against visible silkscreen and manufacturer pinouts; layout and package hashes are checked. CAD, firmware and printer files are unchanged. Physical assembly and commissioning remain required.

@@ -1,5 +1,6 @@
 # Wiring: one entry, wireless control
 
+Use the [checked photo wiring diagram](drawings/output/pdf/T21-photo-wiring.pdf), [complete image](drawings/T21-photo-wiring-overview.png), and [wire-by-wire list](drawings/photo_wiring/wire_list.csv) for assembly. All four sheets show the same boards.
 [Printable wiring manual](drawings/output/pdf/T21-wiring-manual.pdf) - [power sheet](drawings/T21-wiring-1.png) - [signals sheet](drawings/T21-wiring-2.png).
 
 The controller stays in the opener. Google Home uses Matter over Wi-Fi; no control cable returns to the wall. Unplug the reachable wall plug to remove motor power.

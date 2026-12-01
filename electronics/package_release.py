@@ -21,7 +21,8 @@ for p in P.rglob('*'):
   'drawings/T21-wiring-1.png',
   'drawings/T21-wiring-2.png', 'drawings/output/pdf/T21-wiring-manual.pdf',
  ):files.append(p)
- elif rel.parts[:2]==('drawings','photos'):files.append(p)
+ elif rel.parts[:2] in [('drawings','photos'),('drawings','photo_wiring')]:files.append(p)
+ elif rel.parts[0]=='drawings' and p.name.startswith('T21-photo-wiring') and p.suffix in ('.png','.pdf'):files.append(p)
  elif str(rel)=='firmware/manifest.json':files.append(p)
  elif str(rel)in('tests/controller_test.cpp','tests/smc_test.cpp','reference/purchase_ledger.json','research/vendor/fhac.pdf'):files.append(p)
 # Current mechanics,including source/baseline dependencies;no historical releases.

@@ -1,0 +1,241 @@
+{
+  "revision": "T21-photo-wiring-1",
+  "date": "2026-12-01",
+  "references": {
+    "Feather": "https://learn.adafruit.com/adafruit-esp32-s3-feather/pinouts",
+    "SMC": "https://www.pololu.com/docs/0J77/4",
+    "regulator": "https://www.pololu.com/product/2858",
+    "Hall": "https://www.waveshare.com/wiki/Hall_Sensor",
+    "limits": "https://omronfs.omron.com/en_US/ecb/products/pdf/en-d2hw.pdf",
+    "input_power": "https://www.meanwell.com/Upload/PDF/GST160A/GST160A-SPEC.PDF",
+    "series_diode": "https://www.vishay.com/docs/88525/1n5817.pdf"
+  },
+  "internal_ground_aliases": [
+    [
+      "U1.PGND",
+      "U1.SGND"
+    ]
+  ],
+  "wires": [
+    [
+      "W01",
+      "J1.1",
+      "JR",
+      "16",
+      "12 V input positive core 1"
+    ],
+    [
+      "W02",
+      "J1.4",
+      "JR",
+      "16",
+      "12 V input positive core 4"
+    ],
+    [
+      "W03",
+      "JR",
+      "F1.IN",
+      "16",
+      "Positive splice to fuse holder"
+    ],
+    [
+      "W04",
+      "F1.OUT",
+      "JP",
+      "16",
+      "Fused positive splice"
+    ],
+    [
+      "W05",
+      "JP",
+      "U1.VIN",
+      "16",
+      "SMC motor supply"
+    ],
+    [
+      "W06",
+      "JP",
+      "D1.A",
+      "component lead",
+      "TVS lead at SMC VIN"
+    ],
+    [
+      "W07",
+      "JP",
+      "U2.VIN",
+      "22",
+      "Short regulator input pigtail"
+    ],
+    [
+      "W08",
+      "J1.2",
+      "JG",
+      "16",
+      "12 V input negative core 2"
+    ],
+    [
+      "W09",
+      "J1.3",
+      "JG",
+      "16",
+      "12 V input negative core 3"
+    ],
+    [
+      "W10",
+      "JG",
+      "U1.PGND",
+      "16",
+      "SMC power ground"
+    ],
+    [
+      "W11",
+      "JG",
+      "D1.B",
+      "component lead",
+      "TVS lead at SMC GND"
+    ],
+    [
+      "W12",
+      "JG",
+      "U2.GND",
+      "22",
+      "Regulator ground"
+    ],
+    [
+      "W13",
+      "JG",
+      "U3.GND",
+      "22",
+      "Feather ground; always connected"
+    ],
+    [
+      "W14",
+      "U1.OUTA",
+      "M1.A",
+      "16",
+      "Motor lead A"
+    ],
+    [
+      "W15",
+      "U1.OUTB",
+      "M1.B",
+      "16",
+      "Motor lead B; verify OPEN direction on bench"
+    ],
+    [
+      "W16",
+      "U2.VOUT",
+      "D2.A",
+      "22",
+      "5 V to diode anode"
+    ],
+    [
+      "W17",
+      "D2.K",
+      "J2.IN",
+      "22",
+      "Diode banded cathode to service plug"
+    ],
+    [
+      "W18",
+      "J2.OUT",
+      "U3.USB",
+      "22",
+      "Service plug to Feather USB/5V pad"
+    ],
+    [
+      "W19",
+      "U3.TX",
+      "U1.RX",
+      "26",
+      "Feather GPIO39 to SMC RX/SDA"
+    ],
+    [
+      "W20",
+      "U1.TX",
+      "U3.RX",
+      "26",
+      "SMC TX to Feather GPIO38"
+    ],
+    [
+      "W21",
+      "U1.A1",
+      "S1.NC",
+      "22 / factory lead",
+      "OPEN limit; factory red lead"
+    ],
+    [
+      "W22",
+      "U1.A2",
+      "S2.NC",
+      "22 / factory lead",
+      "CLOSE limit; factory red lead"
+    ],
+    [
+      "W23",
+      "S1.COM",
+      "JS",
+      "22 / factory lead",
+      "OPEN switch factory black lead"
+    ],
+    [
+      "W24",
+      "S2.COM",
+      "JS",
+      "22 / factory lead",
+      "CLOSE switch factory black lead"
+    ],
+    [
+      "W25",
+      "JS",
+      "U1.SGND",
+      "26",
+      "Switch-return splice to SMC serial GND"
+    ],
+    [
+      "W26",
+      "U3.3V",
+      "H1.VCC",
+      "22 / 26 pigtail",
+      "3.3 V only; never ground"
+    ],
+    [
+      "W27",
+      "H1.DOUT",
+      "U3.D9",
+      "22 / 26 pigtail",
+      "Hall digital output to GPIO9"
+    ],
+    [
+      "W28",
+      "H1.GND",
+      "JG",
+      "22 / 26 pigtail",
+      "Hall return to common ground splice"
+    ],
+    [
+      "W29",
+      "U3.RF",
+      "ANT.RF",
+      "factory coax",
+      "MHF3/w.FL antenna; snap connector, do not solder"
+    ]
+  ],
+  "unused": [
+    "U2.EN",
+    "U2.PG",
+    "H1.AOUT",
+    "J2.contact2",
+    "U3.BAT",
+    "S1.NO",
+    "S2.NO"
+  ],
+  "components": {
+    "D1": "1.5KE18CA bidirectional TVS across VIN/GND, no polarity",
+    "D2": "1N5819 anode A to regulator; banded cathode K to Feather",
+    "F1": "0287005.U 5 A fuse in FHAC0001ZXJ holder",
+    "J2": "Adafruit 2880 service plug; one matched contact wired, other insulated",
+    "S1": "Omron D2HW-C222M SPST-NC, OPEN endpoint",
+    "S2": "Omron D2HW-C222M SPST-NC, CLOSE endpoint"
+  }
+}
