@@ -1,3 +1,7 @@
+## T21 photo pad guide - 2026-12-01
+
+Adds original manufacturer board photos with measured pad callouts, connection summary and soldering instructions. The generated photo-wiring draft misrouted connections and is rejected; only the checked, deterministic photo pad map is included in the build package. Original photos and their source URLs are retained, with no supplier HTML. Callouts were compared against visible silkscreen and manufacturer pinouts; layout and package hashes are checked. CAD, firmware and printer files are unchanged. Physical assembly and commissioning remain required.
+
 ## T21 wiring manual - 2026-11-30
 
 Adds a two-page printable wiring manual with terminal names, wire IDs, common-ground connections, diode polarity, NC switch contacts and USB service instructions. The deterministic source and rendered sheets are included in the current build package. Connections were checked against the current wiring plan and both pages visually inspected. CAD, firmware and the printer handoff are unchanged; physical commissioning remains required.

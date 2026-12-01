@@ -1,6 +1,6 @@
 # Assemble the stock electronics
 
-[Printable wiring manual](drawings/output/pdf/T21-wiring-manual.pdf) - [power sheet](drawings/T21-wiring-1.png) - [signals sheet](drawings/T21-wiring-2.png).
+[Photo pad guide](drawings/T21-photo-connections.png) - [Printable wiring manual](drawings/output/pdf/T21-wiring-manual.pdf) - [power sheet](drawings/T21-wiring-1.png) - [signals sheet](drawings/T21-wiring-2.png).
 
 Use [the installation BOM](installation_bom.csv) and [point-to-point wiring table](WIRING_OPTIONS.md). These instructions cover the directly wired three-board design. Assemble and test the harness on the bench before mounting overhead. [Mechanical assembly](../mechanical/ASSEMBLY.md) covers the drive; [first setup](INSTALL.md) covers programming/configuration; [commissioning](COMMISSIONING.md) gives the powered test sequence. There is no PCB fabrication step.
 
@@ -12,3 +12,16 @@ Use [the installation BOM](installation_bom.csv) and [point-to-point wiring tabl
 6. Mount all three boards with two M2x12 screws each and the captured M2 nylocs. The Feather’s unused opposite corners rest on printed support pads. The first screw is snug; the second retains slight axial freedom and a sliding slot for thermal expansion. Do not overtighten board mounts or fit the old carrier’s M3 spacer/washer stack.
 7. Tie down the fuse holder and wire branches. Use the new pair of floor slots beneath the Feather for its loom, leaving a loose service loop before the soldered pads. Keep pigtails slack at solder joints; fix the diode inside its insulated loom. Attach the antenna to the indicated sidewall patch and leave the remaining coax as a loose loop. Do not pull sideways on its w.FL socket.
 8. Verify the modules, leads and fasteners clear the motor, spring, bearing and lid. Both USB sockets are accessible after lifting off the lid. Removing a module for rewiring may require unplugging its signal/coax harness first. Complete [commissioning](COMMISSIONING.md) before normal use.
+
+## Soldering the board leads
+
+The Feather and regulator use plated through-holes. The SMC's blue power connectors are screw terminals; its signal headers and the Hall sensor accept the female crimp leads. Do not solder wires onto screw heads or the ends of the header pins.
+
+1. Disconnect all power and USB. Hold the board securely. Strip only enough flexible wire to pass through the hole; keep all strands together and use electronics flux.
+2. Insert the lead from the component side. Touch the iron to both the copper ring and wire on the underside, then feed a little electronics solder into the heated joint. Stop once solder wets the wire and pad; avoid a large blob.
+3. Remove the solder, then the iron, and hold still while it cools. Trim excess wire. The Feather's underside solder and wire protrusions must stay within the existing 2.5 mm clearance.
+4. Inspect for bridges and stray strands, then check continuity and supply-to-ground shorts with power disconnected. Restrain the insulated loom through the housing tie slots, leaving slack at the joints.
+
+For the screw terminals, insert stripped copper fully and tighten the clamp onto copper rather than insulation. Do not tin wire ends that will be compressed under a screw. Give each lead a gentle pull check.
+
+[Adafruit's illustrated soldering tutorial](https://learn.adafruit.com/adafruit-guide-excellent-soldering/making-a-good-solder-joint) shows the pad-and-lead heating technique. The photo guide identifies pads by their original board labels; the two-sheet wiring manual provides the full circuit, including the fuse, TVS and USB-service procedure.
