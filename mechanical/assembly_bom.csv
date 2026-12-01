@@ -131,107 +131,34 @@ Hall_mount_spacer,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Insulates PCB und
 Hall_mount_washer_bottom,M2 DIN9021 washer6ODx0.8,follower,Large washer bridges steel4mm factory hole or spreads PCB clamp pressure.
 Hall_mount_screw,M2x14 DIN912 A2,follower,"Screw enters from underside;head below lower washer,locknut above PCB. This keeps the projecting threaded end away from the bearing. Snug only;friction mount for5g sensor,not a structural joint."
 Hall_mount_nut,M2 nyloc nut,follower,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.
-Hall_cable_-1,Retained3-wire Hall cable,follower,"5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
-Hall_cable_0,Retained3-wire Hall cable,follower,"5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
-Hall_cable_1,Retained3-wire Hall cable,follower,"5V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
-Controller_PCB,M5 routed100x55mm carrier,follower,Actual native board size and two M3 hole centres. Conservative square-corner substrate envelope.
-Controller_MCU1,113991254,follower,Stock module envelope at native PCB placement; six mm clear underside gap for XIAO and driver.
-Controller_MCU1_components,Included module components,follower,Conservative component envelope above module substrate.
-Controller_MCU1_header_pin_1,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_2,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_3,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_4,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_5,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_6,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_7,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_8,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_9,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_10,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_11,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_12,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_13,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_MCU1_header_pin_14,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1,4035,follower,Stock module envelope at native PCB placement; six mm clear underside gap for XIAO and driver.
-Controller_DRV1_components,Included module components,follower,Conservative component envelope above module substrate.
-Controller_DRV1_header_pin_2,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_3,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_4,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_5,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_6,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_7,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_12,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_13,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_DRV1_header_pin_14,Retained header pin,follower,Actual native pad. Only14 XIAO and9 driver signal pins installed; direct power pads remain free.
-Controller_U1,R-78E5.0-0.5,follower,Stock module envelope at native PCB placement; six mm clear underside gap for XIAO and driver.
-Controller_USB_connector,Included XIAO USB-C connector,follower,USB service with12V unplugged and lid removed.
-Controller_U2,"74LVC1G157GV,125",follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_U3,SN74LVC1G11DBVR,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_U4,MCP6002T-I/SN,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_U5,"PCA9534PW,118",follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_U6,SN74LVC2G17DCKR,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_U7,SN74LVC2G17DCKR,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_U8,TL431BIDBZR,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R1,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R2,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R3,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R4,0805W8F1004T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R5,0805W8F1004T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R6,0805W8F2200T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R7,0805W8F1002T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R8,0805W8F2200T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R9,0805W8F1002T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R10,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R11,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R12,0805W8F2200T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R13,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R14,0805W8F3901T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R15,0805W8F4701T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R16,0805W8F4701T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R17,0805W8F2201T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R18,0805W8F2201T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R19,0805W8F1001T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R20,0805W8F1001T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R21,0805W8F1001T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R22,RT0805BRD07390RL,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R23,RT0805BRD071KL,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_R24,0805W8F1002T5E,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C1,CL32B106KBJNNNE,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C2,CL31A226KAHNNNE,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C3,CL21A106KAYNNNE,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C4,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C5,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C6,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C9,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C10,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C11,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C7,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C8,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C12,CL21B102KBCNNNC,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C14,CC0805KRX7R9BB104,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_C13,CL21B102KBCNNNC,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_D1,SS14,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_D3,SS14,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_J1,TB0011-350-02GR,follower,Native terminal position/orientation; conservative10mm height. All field conductors terminate here or at the direct driver pigtails.
-Controller_J2,TB0011-350-02GR x2 interlocked,follower,Native terminal position/orientation; conservative10mm height. All field conductors terminate here or at the direct driver pigtails.
-Controller_J3,TB0011-350-03GR,follower,Native terminal position/orientation; conservative10mm height. All field conductors terminate here or at the direct driver pigtails.
-Controller_J4,TB0011-350-02GR,follower,Native terminal position/orientation; conservative10mm height. All field conductors terminate here or at the direct driver pigtails.
-Controller_J5,TB0011-350-02GR,follower,Native terminal position/orientation; conservative10mm height. All field conductors terminate here or at the direct driver pigtails.
-Controller_J6,TB0011-350-02GR x2 interlocked,follower,Native terminal position/orientation; conservative10mm height. All field conductors terminate here or at the direct driver pigtails.
-Controller_F1,0467.500NR,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_D2,SMBJ15A-13-F,follower,SMT body envelope at actual native placement; not a replacement PCB fabrication model.
-Controller_standoff_insulator_1,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Two mm nylon insulator prevents a metal head/washer touching PCB copper.
-Controller_washer_1,M3 DIN433 washer6ODx0.5,follower,"Washer bears on nylon spacer, not copper."
-Controller_screw_1,M3x16 DIN912 A2,follower,Stock16mm screw with recessed tip. Fixed first mount; second has0.15mm axial play and1.8mm in-plane travel for ASA expansion.
-Controller_nut_1,M3 DIN985 A2,follower,"Captured nyloc; first mount snug,second retained with0.15mm axial freedom. Never tighten the floating mount into a rigid clamp."
-Controller_standoff_insulator_2,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Two mm nylon insulator prevents a metal head/washer touching PCB copper.
-Controller_washer_2,M3 DIN433 washer6ODx0.5,follower,"Washer bears on nylon spacer, not copper."
-Controller_screw_2,M3x16 DIN912 A2,follower,Stock16mm screw with recessed tip. Fixed first mount; second has0.15mm axial play and1.8mm in-plane travel for ASA expansion.
-Controller_nut_2,M3 DIN985 A2,follower,"Captured nyloc; first mount snug,second retained with0.15mm axial freedom. Never tighten the floating mount into a rigid clamp."
-Controller_main_fuse_holder,FHAC0001ZXJ +0287005.U5A,follower,"Conservative closed-holder envelope from manufacturer drawing; leads trimmed/routed, not tensioned. Five amp fuse, not an11.5A motor setting."
-Controller_bulk_capacitor,EEU-FM1V471,follower,470uF35V105C;12.5mm diameter x25mm envelope; Crosswise below motor; insulated short VIN/GND pigtails. Maintain polarity and strain relief.
-Controller_TVS,1.5KE18CA,follower,Insulated bidirectional TVS directly across driver VIN/GND and bulk capacitor.
-Controller_FPC_antenna,"Molex1461530100 2.4GHz FPC,MHF1",follower,"Molex34.9x9mm FPC,with35.4x9.5mm conservative outline allowance and1.8mm cable-joint height.50ohm2.4GHz MHF1 mate. Adhesive backing on ASA; outside carrier ground-plane footprint. Radio test required."
-Controller_antenna_coax,Insulated local wire,follower,"Illustrative route;100mm stock coax, leave a gentle service loop and no load on IPEX socket."
-Controller_motor_wire_-1,Insulated local wire,follower,"Short16AWG OUT1 lead, routed above the capacitor and ahead of the fuse holder."
-Controller_motor_wire_1,Insulated local wire,follower,"Short16AWG OUT2 lead, separate from OUT1 and clear of the capacitor."
-Controller_Hall_extension,Insulated local wire,follower,"Local3-wire Hall harness joins the pickup pigtail and J6, above the fuse holder. Strain-relieve before terminal."
+Hall_cable_-1,Retained3-wire Hall cable,follower,"3.3V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
+Hall_cable_0,Retained3-wire Hall cable,follower,"3.3V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
+Hall_cable_1,Retained3-wire Hall cable,follower,"3.3V,GND,DOUT only. Reuse cable;strain-relieve before board. No electronics adhesive required for pickup."
+Controller_FeatherWing,Adafruit2926,follower,Purchased assembled terminal carrier.63.5x50.8mm native board;64x51mm catalog outline allowance. No custom fabrication. Only two diagonal M3 screws;two opposite support pads remain free to slide.
+Controller_Feather,Adafruit5885,follower,"ESP32-S3 Feather8MB/w.FL;standard header sockets,not a bare chip on a100mm custom PCB. Conservative16.2mm total stack with terminal carrier;18mm global reserve. USB faces the open wheel end."
+Controller_screw_FeatherWing_1,M3x16 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_standoff_insulator_FeatherWing_1,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Insulates metal head from carrier copper.
+Controller_washer_FeatherWing_1,M3 DIN433 washer6ODx0.5,follower,Carrier head bears on the retained nylon insulator.
+Controller_nut_FeatherWing_1,M3 DIN985 A2,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_screw_FeatherWing_2,M3x16 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_standoff_insulator_FeatherWing_2,Pololu1980 nylon spacer5ODx3.3IDx2L,follower,Insulates metal head from carrier copper.
+Controller_washer_FeatherWing_2,M3 DIN433 washer6ODx0.5,follower,Carrier head bears on the retained nylon insulator.
+Controller_nut_FeatherWing_2,M3 DIN985 A2,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_SMC,Pololu1364,follower,"Stock SMC G2 24v12 with soldered terminals/headers. Native Pololu STEP plus catalog connector allowances;54.2x29.3mm assembled plan and12.5mm height reserve. Hardware current limit,NC directional limits,CRC serial and250ms command timeout. USB faces upward for service with lid removed."
+Controller_screw_SMC_1,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_nut_SMC_1,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_screw_SMC_2,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_nut_SMC_2,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_Regulator,Pololu2858,follower,Purchased D24V22F5 fixed5V regulator;17.8x17.8x8mm. Two M2 screws at catalog13.21mm diagonal spacing.36V input rating retains margin above the existing18V-standoff TVS.
+Controller_screw_Regulator_1,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_nut_Regulator_1,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_screw_Regulator_2,M2x12 DIN912 A2,follower,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
+Controller_nut_Regulator_2,M2 nyloc nut,follower,Captured in an outside-open recess;no enclosed support cavity.
+Controller_main_fuse_holder,FHAC0001ZXJ +0287005.U5A,follower,Existing5A fuse and closed-holder catalog envelope. Tie to the floor;lead slack isolates the PCB terminals from cable pull.
+Controller_TVS,1.5KE18CA,follower,Retained bidirectional TVS with insulated short leads at the SMC power terminals. Its29.2V maximum-clamp specification is below36V regulator and40V SMC limits for the specified test pulse;not a guarantee against arbitrary regenerative energy.
+Controller_USB_isolation_diode,Vishay1N5819-E3/54,follower,"Heat-shrunk series diode:regulator5V anode,FeatherUSB cathode. Blocks computer USB power feeding back into the external regulator."
+Controller_FPC_antenna,"KYOCERA AVX9000352F0-AE20L0100,100mm MHF3/w.FL",follower,31x30.5mm w.FL/MHF3 FPC on fixed ASA wall. Not the old incompatible MHF1 antenna.100+/-3mm coax;hot installed radio test required.
+Controller_antenna_coax,Insulated local wire,follower,100mm stock coax route;no tension on the w.FL socket. Route behind the Feather and below the SMC;retain the remaining stock length as a gentle service loop.
+Controller_motor_wire_-1,Insulated local wire,follower,Stock-controller OUTA to motor.16AWG;strain-relieve before terminals;minimum bend allowance checked separately.
+Controller_motor_wire_1,Insulated local wire,follower,Stock-controller OUTB to motor;kept apart from the OUTA route.
+Controller_Hall_extension,Insulated local wire,follower,"Local3-wire Hall loom:3.3V,GND,DOUT to the stock terminal carrier. No level shifter or15ft sensor cable."

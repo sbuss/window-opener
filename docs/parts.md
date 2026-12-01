@@ -1,9 +1,10 @@
 # Parts
 
+- [Current electrical installation BOM](../electronics/installation_bom.csv)
+- [Stock controller modules and prices](../electronics/PRICING.md)
 - [Mechanical assembly inventory](../mechanical/assembly_bom.csv)
 - [Mounting hardware and supplier links](../mechanical/hardware_bom.csv)
-- [Hall sensor board](../mechanical/SENSOR_BOARD.md)
-- [Controller components and pricing](../electronics/PRICING.md)
-- [PCB assembly BOM](../electronics/manufacturing/BOM-JLCPCB.csv)
+- [Hall sensor mount](../mechanical/SENSOR_BOARD.md)
+- [Wiring and connector pinouts](../electronics/WIRING_OPTIONS.md)
 
-The controller is inside the opener. Use the [current electrical installation list](../electronics/installation_bom.csv) for the power adapter, cord, inlet, antenna and mounting hardware; it replaces the old wall-controller power/cable arrangement. See [wiring and connector pinouts](../electronics/WIRING_OPTIONS.md).
+The electronics are purchased modules. There is no custom PCB, JLCPCB or SMT assembly order. Group the Feather/carrier with the DigiKey electronics order, the motor controller/regulator/spacers with Pololu, and power/connector/sensor items with the existing DigiKey order. McMaster shipping remains unconfirmed;none of the dated historical shipping figures is a current delivered quote.

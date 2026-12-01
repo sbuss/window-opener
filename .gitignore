@@ -27,3 +27,4 @@ archive/output/qa/
 archive/research/*-audit-2026-10-15/*_preview.png
 
 electronics/firmware/build/
+electronics/firmware/M*/build/

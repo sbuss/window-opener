@@ -1,136 +1,98 @@
-"""Independent integration audit of actual CAD, native PCB positions and service space."""
+"""Audit stock-module source dimensions, mounts, envelopes and service access."""
 from pathlib import Path
-import sys, json, hashlib, re, math
-sys.path.insert(0, '/Applications/FreeCAD.app/Contents/Resources/lib')
-import FreeCAD as A, Part
-R = Path(__file__).resolve().parent; ROOT = R.parent; V = A.Vector
-P = json.loads((R/'cad/parameters.json').read_text()); cfg = P.get('controller_packaging', {})
-J = json.loads((R/'output/build_report.json').read_text())
-sys.path.insert(0,str(R/'cad')); from kinematics import solve
-pose=solve(P,18);a=V(*pose['A']);rot=A.Rotation(V(1,0,0),pose['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
-doc = A.openDocument(str(R/'cad/assembly.FCStd')); shapes={}
-for o in doc.Objects:
+import sys,json,hashlib,math
+sys.path.insert(0,'/Applications/FreeCAD.app/Contents/Resources/lib')
+import FreeCAD as A,Part
+R=Path(__file__).resolve().parent;ROOT=R.parent;V=A.Vector
+P=json.loads((R/'cad/parameters.json').read_text());J=json.loads((R/'output/build_report.json').read_text());cfg=P['controller_packaging']
+sys.path.insert(0,str(R/'cad'));from kinematics import solve
+po=solve(P,18);a=V(*po['A']);rot=A.Rotation(V(1,0,0),po['housing_angle_deg']);nom=A.Placement(a-rot.multVec(a),rot)
+d=A.openDocument(str(R/'cad/assembly.FCStd'));S={}
+for o in d.Objects:
  if not hasattr(o,'Role'):continue
  s=o.Shape.copy()
- if o.Role in ('housing','adapter','follower','spring'):s.Placement=nom.inverse().multiply(s.Placement)
- shapes[o.Label.replace(' ','_')]=s
-assert 'Controller_PCB' in shapes, 'Controller is still absent from the housing'
-checks={};clearances={}
+ if o.Role in('housing','adapter','follower','spring'):s.Placement=nom.inverse().multiply(s.Placement)
+ S[o.Label.replace(' ','_')]=s
+checks={};clearances={};collisions=[];holes=[];mounts=[];module_spaces={}
 def check(n,v):checks[n]=bool(v)
-# Read native KiCad mounting-hole and module poses independently of circuit.json.
-text=(ROOT/'electronics/hardware/M5.kicad_pcb').read_text()
-chunks=re.split(r'\n\s*\(footprint ',text)[1:]; footprints={}
-for chunk in chunks:
- ref=re.search(r'\(property "Reference" "([^"]+)"',chunk)
- at=re.search(r'\n\s*\(at ([-\d.]+) ([-\d.]+)(?: ([-\d.]+))?\)',chunk)
- if ref and at:footprints[ref[1]]=[float(at[1]),float(at[2]),float(at[3]or 0)]
-holes=[footprints['H1'][:2],footprints['H2'][:2]]
-check('two_existing_native_PCB_holes',holes==cfg['mounting_holes_uv_mm'])
-circuit=json.loads((ROOT/'electronics/circuit.json').read_text())
-check('native_module_and_terminal_positions',all(max(abs(footprints[q['ref']][0]-q['x']),abs(footprints[q['ref']][1]-q['y']),abs((footprints[q['ref']][2]-q.get('rotation',0)+180)%360-180))<.001 for q in circuit['components'] if q['assembly']=='hand'))
-check('unchanged_routed_PCB_hash',hashlib.sha256((ROOT/'electronics/hardware/M5.kicad_pcb').read_bytes()).hexdigest()==P['controller_pcb_sha256'])
-check('all_49_SMT_components_in_model',sum('Controller_'+q['ref']in shapes for q in circuit['components']if q['assembly']=='factory')==49)
-header_errors=[]
-for ref in ('MCU1','DRV1'):
- chunk=next(q for q in chunks if re.search(r'\(property "Reference" "'+ref+'"',q))
- pads={n:(float(u),float(v)) for n,u,v in re.findall(r'\(pad "(\d+)" thru_hole.*?\(at ([-\d.]+) ([-\d.]+)',chunk,re.S)}
- at=footprints[ref];theta=math.radians(-at[2])
- for pin in circuit['components'][next(i for i,q in enumerate(circuit['components'])if q['ref']==ref)]['pins']:
-  u,v=pads[pin];u,v=at[0]+u*math.cos(theta)-v*math.sin(theta),at[1]+u*math.sin(theta)+v*math.cos(theta)
-  name=f'Controller_{ref}_header_pin_{pin}'
-  if name not in shapes or (shapes[name].BoundBox.Center-V(-42.4,-113+v,-60-u)).Length>.001:header_errors.append(name)
-check('only_installed_header_pins_match_native_pads',not header_errors)
-check('one_rear_entry_no_second_power_socket',not any(n.startswith('Controller_DC_')for n in shapes))
-check('old_socket_location_is_solid_wall',shapes['ASA_Main_tray'].common(Part.makeCylinder(6.75,3,V(18,-90,-180.5),V(0,0,1))).Volume>400)
-lid_report=json.loads((R/'output/lid_service_checks.json').read_text())
-check('lid_service_report_matches_native',lid_report['native_sha256']==J['native_sha256'])
-check('lid_withdrawal_fully_clears_housing_plan',shapes['ASA_Roof_bridge'].BoundBox.XMin+lid_report['extraction_travel_mm']>shapes['ASA_Main_tray'].BoundBox.XMax)
-board=shapes['Controller_PCB'];b=board.BoundBox
-check('board100x55x16',max(abs(x-y)for x,y in zip([b.ZLength,b.YLength,b.XLength],[100,55,1.6]))<1e-5)
-for i,(u,v)in enumerate(holes,1):
- cy=-113+v;cz=-60-u
- for label,rad in [('PCB',1.6),('standoff_insulator_'+str(i),1.65),('washer_'+str(i),1.6)]:
-  s=shapes['Controller_'+label]
-  fs=[f for f in s.Faces if isinstance(f.Surface,Part.Cylinder)and abs(f.Surface.Radius-rad)<1e-5 and abs(f.Surface.Axis.x)>.99999 and math.hypot(f.Surface.Center.y-cy,f.Surface.Center.z-cz)<1e-5]
-  check(f'mount_{i}_{label}_axis',bool(fs))
- screw=shapes['Controller_screw_'+str(i)];nut=shapes['Controller_nut_'+str(i)]
- check('mount_'+str(i)+'_recessed_tip',screw.BoundBox.XMin>-59)
- check('mount_'+str(i)+'_full_nut_engagement',abs(nut.BoundBox.XLength-4)<1e-5 and nut.BoundBox.XMin-screw.BoundBox.XMin>.5)
- clearances['PCB mount'+str(i)+' to chassis']=board.distToShape(shapes['ASA_Main_tray'])[0]
-#20mm assembly depth =13mm modeled populated height plus7mm reserve.
-# Two mm solder space is independently checked behind the carrier.
-occupied=Part.makeBox(20,56,101,V(-47,-113.5,-160.5))
-solder=Part.makeBox(2,55,100,V(-49,-113,-160))
-for u,v in holes:solder=solder.cut(Part.makeCylinder(4.8,4,V(-50,-113+v,-60-u),V(1,0,0)))
-mech=[n for n in shapes if not n.startswith('Controller_')and n!='ASA_Main_tray_cutaway']
-interferences=[]
-for n in mech:
- s=shapes[n]
- # Broad bounds skip before exact Boolean, and use the independent common helper.
- for label,space in [('populated_board',occupied),('underside_solder',solder)]:
-  if any(min(getattr(space.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(space.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))<=1e-6 for k in ('X','Y','Z')):continue
-  vol=space.common(s).Volume
-  if vol>.025:interferences.append(dict(space=label,part=n,volume_mm3=vol))
-check('assembled_envelope_clear_of_mechanics',not interferences)
-# USB plug lies above low SMT parts and beside the motor, with lid removed.
-usb=Part.makeBox(11,11,26,V(-39,-82,-115.8));usb_hits=[]
-for n,s in shapes.items():
- if n in ('Controller_USB_connector','Controller_MCU1_components','Controller_MCU1'):continue
- if any(min(getattr(usb.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(usb.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))<=1e-6 for k in ('X','Y','Z')):continue
- if usb.common(s).Volume>.025:usb_hits.append(n)
-check('USB_plug_service_space',not usb_hits)
-wire_hits=[];tool_hits=[]
-def terminal_world(s,q):
- s.rotate(V(),V(0,0,1),-q.get('rotation',0));s.translate(V(q['x'],q['y'],0))
- mx=A.Matrix();mx.A11,mx.A12,mx.A13=0,0,1;mx.A21,mx.A22,mx.A23=0,1,0;mx.A31,mx.A32,mx.A33=-1,0,0
- s.Placement=A.Placement(V(-47,-113,-60),A.Rotation(mx)).multiply(s.Placement);return s
-for q in circuit['components']:
- if not q['ref'].startswith('J'):continue
- for side in (1,):
-  # Ten mm wire-exit/bend reserve at either possible terminal face. This is
-  # a packaging allowance; the wire maker's actual bend limit still applies.
-  space=terminal_world(Part.makeBox(len(q['pins'])*3.5,10,8,V(-1.75,3.45 if side==1 else -13.45,4)),q)
-  for n,s in shapes.items():
-   if n in ('ASA_Roof_bridge','ASA_Main_tray_cutaway','Controller_'+q['ref']) or n.startswith(('Controller_Hall_extension','Controller_motor_wire')):continue
-   if not all(min(getattr(space.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(space.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))>1e-6 for k in ('X','Y','Z')):continue
-   if space.common(s).Volume>.025:wire_hits.append([q['ref'],side,n])
- # All terminals are prewired on the bench. A2.5mm shaft above each screw
- # must clear the other board components; no in-place screwdriver assumed.
- for pin in range(len(q['pins'])):
-  tool=terminal_world(Part.makeCylinder(1.25,30,V(pin*3.5,0,11.6)),q)
-  for n,s in shapes.items():
-   if not n.startswith('Controller_')or n=='Controller_'+q['ref'] or n in ('Controller_bulk_capacitor','Controller_main_fuse_holder','Controller_TVS') or n.startswith(('Controller_DC','Controller_Hall_extension','Controller_motor_wire')):continue
-   if all(min(getattr(tool.BoundBox,k+'Max'),getattr(s.BoundBox,k+'Max'))-max(getattr(tool.BoundBox,k+'Min'),getattr(s.BoundBox,k+'Min'))>1e-6 for k in ('X','Y','Z')) and tool.common(s).Volume>.025:tool_hits.append([q['ref'],pin,n])
-check('all_terminal_installed_wire_exit_reserves',not wire_hits)
-check('all_terminal_bench_tool_paths',not tool_hits)
-antenna=shapes['Controller_FPC_antenna'];a=antenna.BoundBox
-check('antenna_outside_carrier_copper_footprint',a.ZMin-board.BoundBox.ZMax>13.9)
-for n in ['PM37_motor_envelope','Stock_bearing_floor_clamp','Stock_spring_crossbar']:
- clearances['antenna / '+n]=antenna.distToShape(shapes[n])[0]
-check('antenna_mechanical_separation_over20mm',min(v for k,v in clearances.items()if k.startswith('antenna /'))>20)
-# Stock100mm lead with a5mm length/setup allowance; layout must not
-# rely on stretching the shortest supplied lead. RF response still needs a test.
-route=[V(*q)for q in [[-36.5,-81.296,-67.9925],[-30,-81,-56],[-42,-86,-44],[-50.2,-89,-37]]]
-length=sum((b-a).Length for a,b in zip(route,route[1:]))
-check('antenna_stock_cable_has_slack',length+5<95)
-check('no_mains_in_ASA',cfg['supply']=='GST160A12-R7B'and cfg['ac_cord']=='Eaton P006-025')
-check('power_only_wall_route',cfg['wireless_wall_control'] is True and cfg['manual_wall_control']=='None; unplug wall adapter to remove motor power')
-check('DC_polarity_matches_supply',cfg['dc_input_contact_assignment']=={'1':'+12V','2':'GND','3':'GND','4':'+12V'})
-check('four_ASA_prints',len(J['print_parts'])==4)
-float_hits=[]
-for shift in(-.7,0,.7):
- for suffix in ['screw_2','nut_2','washer_2','standoff_insulator_2']:
-  q=shapes['Controller_'+suffix].copy();q.translate(V(0,shift*41/math.hypot(63,41),-shift*63/math.hypot(63,41)))
-  volume=q.common(shapes['ASA_Main_tray']).Volume
-  if volume>.025:float_hits.append(dict(shift_mm=shift,part=suffix,volume_mm3=volume))
-check('floating_hardware_clears_actual_ASA_for07mm_each_way',not float_hits)
-
-hole_span=math.hypot(63,41)
-thermal_shift=hole_span*cfg['mount_ASA_CTE_per_K']*cfg['mount_CTE_screen_K']
-check('floating_mount_covers_ASA_hot_PCB_cold_plus02mm_setup_error',cfg['floating_mount_total_slide_mm']/2>thermal_shift+.2)
-check('floating_mount_axial_gap_covers12mm_ASA_stack_growth',cfg['floating_mount_axial_play_mm']>12*cfg['mount_ASA_CTE_per_K']*cfg['mount_CTE_screen_K']+.02)
-report=dict(passed=all(checks.values()),native_sha256=J['native_sha256'],pcb_sha256=P['controller_pcb_sha256'],checks=checks,clearances_mm=clearances,interferences=interferences,floating_mount_collisions=float_hits,USB_collisions=usb_hits,floating_mount_heat_shift_bound_mm=thermal_shift,antenna_route_mm=length,antenna_minimum_cable_mm=95,physical_validation=False,RF_validated=False,thermal_qualified=False)
-report.update(terminal_wire_exit_collisions=wire_hits,terminal_bench_tool_collisions=tool_hits,header_errors=header_errors)
-(R/'output/controller_fit_checks.json').write_text(json.dumps(report,indent=2)+'\n')
-print('CONTROLLER_FIT',report['passed'],[k for k,v in checks.items()if not v]);print('INTERFERENCE',interferences,'USB',usb_hits)
-assert report['passed']
+def overlap(x,y):return all(min(getattr(x.BoundBox,k+'Max'),getattr(y.BoundBox,k+'Max'))-max(getattr(x.BoundBox,k+'Min'),getattr(y.BoundBox,k+'Min'))>1e-6 for k in('X','Y','Z'))
+check('stock_modules_no_custom_carrier','Controller_PCB'not in S and all('Controller_'+n in S for n in('FeatherWing','Feather','SMC','Regulator')))
+check('zero_custom_SMT_placements',cfg['custom_SMT_placements']==0 and cfg['pcb_fabrication_required']is False)
+facts=json.loads((ROOT/'electronics/stock/modules.json').read_text());facts_by={q['part']:q for q in facts['boards']}
+check('stock_evidence_matches_CAD_revision',hashlib.sha256((ROOT/'electronics/stock/modules.json').read_bytes()).hexdigest()==P['controller_stock_sources_sha256'])
+check('manufacturer_SMC_STEP_preserved',hashlib.sha256((R/'reference/stock/Pololu-SMC-G2-1364.step').read_bytes()).hexdigest()==facts_by['Pololu1364']['STEP_sha256'])
+check('one_rear_entry',cfg['housing_cable_entries']==1 and not any(n.startswith('Controller_DC_')for n in S))
+check('lid_has_no_electronics_or_spring_load',len(S['ASA_Roof_bridge'].Solids)==1 and S['ASA_Roof_bridge'].BoundBox.YLength<3.001)
+check('no_arbitrary_temperature_trip',P['commissioning_max_motor_case_and_internal_air_C']is None)
+# Manufacturer drawings, independently recorded from the packaging generator.
+expected_holes={'FeatherWing':[(2.54,15.24),(60.96,35.56)],'SMC':[(2.54,2.54),(50.8,25.4)],'Regulator':[(2.286,15.494),(15.494,2.286)]}
+expected_plans={'FeatherWing':[63.5,50.8],'SMC':[53.34,27.94],'Regulator':[17.78,17.78]}
+for module in cfg['stock_modules']:
+ key=module['id'];x,y,z=module['origin_xyz_mm'];b=S['Controller_'+key].BoundBox
+ check(key+'_source_plan',max(abs(a-b)for a,b in zip(module['pcb_mm'][:2],expected_plans[key]))<.001)
+ actual_holes=[]
+ for i,(u,v)in enumerate(expected_holes[key],1):
+  cy,cz=y+v,z-u;radius=module['hole_diameter_mm']/2
+  fs=[f for f in S['Controller_'+key].Faces if isinstance(f.Surface,Part.Cylinder)and abs(f.Surface.Radius-radius)<.003 and abs(f.Surface.Axis.x)>.99999 and math.hypot(f.Surface.Center.y-cy,f.Surface.Center.z-cz)<.002]
+  check(key+'_catalog_bore_'+str(i),bool(fs));actual_holes.append([cy,cz])
+  screw=S[f'Controller_screw_{key}_{i}'];nut=S[f'Controller_nut_{key}_{i}']
+  check(key+'_recessed_screw_'+str(i),screw.BoundBox.XMin>-59)
+  check(key+'_full_nut_engagement_'+str(i),nut.BoundBox.XMin-screw.BoundBox.XMin>.5 and nut.BoundBox.XMax<screw.BoundBox.XMax)
+  mounts.append(dict(module=key,index=i,tail_beyond_nut_mm=nut.BoundBox.XMin-screw.BoundBox.XMin,screw_tip_to_outside_mm=screw.BoundBox.XMin+59))
+  holes.append(dict(module=key,index=i,expected_yz_mm=[cy,cz],matched_cylindrical_faces=len(fs)))
+ # Bound real assembled parts,not just their substrates.
+ du,dv,_=module['pcb_mm'];du,dv=(64,51)if key=='FeatherWing'else(54.2,29.3)if key=='SMC'else(17.8,17.8)
+ box=Part.makeBox(module['height_from_pcb_underside_mm'],dv,du,V(x,y,z-du))
+ solder=Part.makeBox(2.5,dv,du,V(x-2.5,y,z-du))
+ module_spaces[key]=box.fuse(solder)
+ for u,v in module['holes_uv_mm']+module.get('support_only_uv_mm',[]):
+  solder=solder.cut(Part.makeCylinder(5,4,V(x-3,y+v,z-u),V(1,0,0)))
+ for name,s in S.items():
+  if name.startswith('Controller_')or name=='ASA_Main_tray_cutaway':continue
+  for label,space in [('assembled',box),('solder',solder)]:
+   if overlap(space,s):
+    volume=space.common(s).Volume
+    if volume>.025:collisions.append(dict(module=key,space=label,part=name,volume_mm3=volume))
+ check(key+'_height_within_reserve',b.XMax-x<=module['height_from_pcb_underside_mm']+.001)
+ # Hot ASA-to-FR4 differential plus0.4mm combined print fit error and0.2mm supplier drilling allowance.
+ u0,v0=module['holes_uv_mm'][0];u1,v1=module['holes_uv_mm'][1]
+ need=math.hypot(u1-u0,v1-v0)*(120e-6-17e-6)*50+.6
+ check(key+'_floating_mount_heat_and_fit_allowance',cfg['floating_mount_total_slide_mm']>need)
+ check(key+'_manufactured_hole_passes_stock_screw',module['hole_diameter_mm']>=(3 if key=='FeatherWing'else 2))
+check('module_envelopes_clear_of_mechanics',not collisions)
+for a,sa in module_spaces.items():
+ for b,sb in module_spaces.items():
+  if a<b:check(a+'_'+b+'_reserved_envelopes_do_not_overlap',sa.common(sb).Volume<.001)
+# Both USB sockets are serviceable with the plain lid lifted off. A conservative
+# small-plug envelope is used;oversized right-angle mouldings are not promised.
+services={'Feather_USB':Part.makeBox(11,10,26,V(-39.15,-92.4,-41.35)),
+          'SMC_USB':Part.makeBox(12,28,11,V(-48,-55.7,-141))}
+service_hits=[]
+for key,space in services.items():
+ for n,s in S.items():
+  if n in('ASA_Roof_bridge','ASA_Main_tray_cutaway')or n in('Controller_Feather','Controller_FeatherWing')and key=='Feather_USB' or n=='Controller_SMC'and key=='SMC_USB':continue
+  if overlap(space,s)and space.common(s).Volume>.025:service_hits.append(dict(service=key,part=n))
+check('both_USB_plug_service_envelopes_clear',not service_hits)
+# Exact routed wire interactions,including all unrelated purchased modules.
+wire_hits=[]
+allowed={'Controller_motor_wire_-1':{'Controller_SMC'},'Controller_motor_wire_1':{'Controller_SMC'},'Controller_Hall_extension':{'Controller_FeatherWing','Hall_cable_-1','Hall_cable_0','Hall_cable_1'},'Controller_antenna_coax':{'Controller_Feather','Controller_FPC_antenna'}}
+for wire,exceptions in allowed.items():
+ for n,s in S.items():
+  if n in exceptions|{wire,'ASA_Main_tray_cutaway'}:continue
+  if overlap(S[wire],s)and S[wire].common(s).Volume>.025:wire_hits.append(dict(wire=wire,part=n))
+check('all_shown_local_wires_clear_unrelated_parts',not wire_hits)
+# Antenna has the right mating family and a generous unpulled length budget.
+pts=[[-34.5,-95.2,-90],[-31,-92,-103],[-42,-95,-110],[-51.3,-98,-120]]
+route=sum(math.dist(a,b)for a,b in zip(pts,pts[1:]));remaining=cfg['antenna_cable_mm'][0]-route
+check('matching_MHF3_not_MHF1','MHF3' in cfg['antenna'])
+check('antenna_cable_has_service_slack',remaining>20)
+check('antenna_source_dimensions',max(abs(a-b)for a,b in zip([S['Controller_FPC_antenna'].BoundBox.YLength,S['Controller_FPC_antenna'].BoundBox.ZLength,S['Controller_FPC_antenna'].BoundBox.XLength],[31,30.5,.16]))<.001)
+clearances['SMC_to_motor']=S['Controller_SMC'].distToShape(S['PM37_motor_envelope'])[0]
+clearances['Feather_to_motor_clamp']=S['Controller_Feather'].distToShape(S['Motor_clamp_37'])[0]
+check('SMC_motor_gap_over3mm',clearances['SMC_to_motor']>3)
+check('no_redundant_external_bulk_capacitor','Controller_bulk_capacitor'not in S)
+check('Feather_motor_gap_over1mm',clearances['Feather_to_motor_clamp']>1)
+lid=json.loads((R/'output/lid_service_checks.json').read_text())
+check('fresh_lid_service_report',lid['passed']and lid['native_sha256']==J['native_sha256'])
+out=dict(passed=all(checks.values()),native_sha256=J['native_sha256'],architecture='stock modules;no PCB fabrication',checks=checks,clearances_mm=clearances,collisions=collisions,wire_collisions=wire_hits,USB_service_collisions=service_hits,mount_holes=holes,fastener_stacks=mounts,antenna_route_mm=route,minimum_coax_remaining_mm=remaining,physical_validation=False,hot_qualified=False,RF_qualified=False,source_dimension_status='Manufacturer drawings and native SMC STEP;conservative populated envelopes for other stock modules. Confirm received parts and print fit before powered use.')
+(R/'output/controller_fit_checks.json').write_text(json.dumps(out,indent=2)+'\n');print('STOCK_CONTROLLER_FIT',out['passed'],[k for k,v in checks.items()if not v]);print('HITS',collisions,wire_hits,service_hits);assert out['passed']

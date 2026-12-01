@@ -1,6 +1,6 @@
 # Reusing a Lutron Pico
 
-Keep the opener on Matter over Wi-Fi. No Zigbee or Clear Connect radio is added to its PCB. The selected route is Pico → existing Caséta Smart Hub → Home Assistant → Matter opener. TaHoma is not required for this path.
+Keep the opener on Matter over Wi-Fi. No Zigbee or Clear Connect radio is added to the opener. The selected route is Pico → existing Caséta Smart Hub → Home Assistant → Matter opener. TaHoma is not required for this path.
 
 After Home Assistant is installed:
 

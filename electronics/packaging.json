@@ -1,49 +1,11 @@
 {
-  "revision": "M5.4 / T19",
-  "controller_location": "Inside opener ASA housing, vertical side bay",
-  "pcb_mm": [
-    100,
-    55,
-    1.6
-  ],
-  "pcb_origin_xyz_mm": [
-    -47,
-    -113,
-    -60
-  ],
-  "pcb_u_axis": [
-    0,
-    0,
-    -1
-  ],
-  "pcb_v_axis": [
-    0,
-    1,
-    0
-  ],
-  "pcb_component_axis": [
-    1,
-    0,
-    0
-  ],
-  "mounting_holes_uv_mm": [
-    [
-      32,
-      5
-    ],
-    [
-      95,
-      46
-    ]
-  ],
-  "mounting_hole_diameter_mm": 3.2,
+  "revision": "M6.0 / T20",
+  "controller_location": "Stock modules in opener ASA housing; no custom PCB",
   "underside_standoff_mm": 5,
-  "underside_solder_allowance_mm": 2,
-  "assembled_depth_from_pcb_underside_mm": 20,
+  "underside_solder_allowance_mm": 2.5,
+  "assembled_depth_from_pcb_underside_mm": 18,
   "side_wall_outer_x_mm": -59,
   "side_wall_inner_x_mm": -52,
-  "mount_screws": "M3x16 DIN912 A2",
-  "upper_insulators": "Pololu1980 nylon spacer5ODx3.3IDx2L",
   "lid_bounds_xz_mm": [
     -56,
     36,
@@ -57,10 +19,6 @@
     -27.2
   ],
   "dc_input": "KPJX-CM-4S inline socket outside housing",
-  "dc_input_center_xy_mm": [
-    18,
-    -90
-  ],
   "dc_input_contact_assignment": {
     "1": "+12V",
     "2": "GND",
@@ -70,32 +28,30 @@
   "supply": "GST160A12-R7B",
   "ac_cord": "Eaton P006-025",
   "long_power_route": "25ft factory AC cord to external adapter; stock1m DC lead plus1m local4C extension to shared loom entry",
-  "antenna": "Molex1461530100 2.4GHz FPC,MHF1",
+  "antenna": "KYOCERA AVX9000352F0-AE20L0100,100mm MHF3/w.FL",
   "antenna_bounds_mm": [
     [
       -52,
-      -50.2
+      -51.84
     ],
     [
-      -102,
-      -66.6
+      -113.5,
+      -82.5
     ],
     [
-      -42,
-      -32.5
+      -145,
+      -114.5
     ]
   ],
   "antenna_cable_mm": [
-    95,
-    105
+    97,
+    103
   ],
   "manual_wall_control": "None; unplug wall adapter to remove motor power",
   "wireless_wall_control": true,
-  "pcb_circuit_changed": false,
   "firmware_behavior_changed": true,
   "physical_validation": false,
-  "mount_nuts": "M3 DIN985 A2",
-  "floating_mount_index": 2,
+  "mount_nuts": "M3 carrier and M2 stock-module captured nylocs",
   "floating_mount_total_slide_mm": 1.8,
   "floating_mount_axial_play_mm": 0.15,
   "mount_CTE_screen_K": 50,
@@ -104,26 +60,116 @@
   "power_extension_cable": "Tensility30-03393,1m,4x16AWG,6mm jacket,105C",
   "wall_control_conductors": 0,
   "housing_cable_entries": 1,
-  "firmware_revision": "M5.4 wireless power-cycle recovery",
+  "firmware_revision": "M6.0 signed Wi-Fi OTA / stock SMC",
   "housing_outer_x_mm": [
     -59,
     39
   ],
   "housing_front_edge_z_mm": -22.5,
-  "bulk_capacitor_axis_xyz": [
-    1,
-    0,
-    0
+  "architecture": "stock-modules",
+  "stock_modules": [
+    {
+      "id": "FeatherWing",
+      "sku": "Adafruit2926",
+      "origin_xyz_mm": [
+        -47,
+        -113,
+        -36.5
+      ],
+      "pcb_mm": [
+        63.5,
+        50.8,
+        1.6
+      ],
+      "height_from_pcb_underside_mm": 18,
+      "holes_uv_mm": [
+        [
+          2.54,
+          15.24
+        ],
+        [
+          60.96,
+          35.56
+        ]
+      ],
+      "support_only_uv_mm": [
+        [
+          2.54,
+          35.56
+        ],
+        [
+          60.96,
+          15.24
+        ]
+      ],
+      "hole_diameter_mm": 3.0,
+      "screw": "M3x16 DIN912 A2",
+      "source": "https://github.com/adafruit/Adafruit-Terminal-Block-FeatherWing-PCB"
+    },
+    {
+      "id": "SMC",
+      "sku": "Pololu1364",
+      "origin_xyz_mm": [
+        -47,
+        -85,
+        -107
+      ],
+      "pcb_mm": [
+        53.34,
+        27.94,
+        1.5748
+      ],
+      "height_from_pcb_underside_mm": 12.5,
+      "holes_uv_mm": [
+        [
+          2.54,
+          2.54
+        ],
+        [
+          50.8,
+          25.4
+        ]
+      ],
+      "hole_diameter_mm": 2.18,
+      "screw": "M2x12 DIN912 A2",
+      "source": "https://www.pololu.com/file/0J1600/pololu-smc-g2-18v15-or-24v12-dimensions.pdf"
+    },
+    {
+      "id": "Regulator",
+      "sku": "Pololu2858",
+      "origin_xyz_mm": [
+        -47,
+        -113,
+        -148.22
+      ],
+      "pcb_mm": [
+        17.78,
+        17.78,
+        1.02
+      ],
+      "height_from_pcb_underside_mm": 8,
+      "holes_uv_mm": [
+        [
+          2.286,
+          15.494
+        ],
+        [
+          15.494,
+          2.286
+        ]
+      ],
+      "hole_diameter_mm": 2.18,
+      "screw": "M2x12 DIN912 A2",
+      "source": "https://www.pololu.com/product/2858"
+    }
   ],
-  "bulk_capacitor_base_xyz_mm": [
-    -28,
-    -108.8,
-    -127.5
-  ],
-  "bulk_capacitor_envelope_diameter_length_mm": [
-    12.5,
-    25
-  ],
-  "component_height_bound_from_pcb_underside_mm": 13,
-  "component_depth_extra_reserve_mm": 7
+  "pcb_fabrication_required": false,
+  "custom_SMT_placements": 0,
+  "stock_bearing_and_motor_mounts_changed": false,
+  "external_bulk_capacitor": false,
+  "power_capacitors": "Included stock SMC local input capacitors",
+  "rear_shared_entry_center_xy_mm": [
+    -16,
+    -92.6338
+  ]
 }

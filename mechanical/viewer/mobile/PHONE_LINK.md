@@ -2,4 +2,4 @@
 
 [Open the private viewer](https://transom-cad-phone.cheerydrift32.chatgpt.site).
 
-Current model: T19 compact housing, 98 × 158 × 75.85 mm. Native SHA `7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b`. Sites source `2a39279d3b189700600ffc467928e72b2e6e9612`. Publication succeeded; owner-only access retained. Full mesh is preserved. Drag to rotate and pinch to zoom.
+Current model: T20 stock electronics in the 98 × 158 × 75.85mm housing. Native SHA `bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8`. Sites source `54a14d475a1dd1df8558a1c1cff1416f9fe4508c`. Publication succeeded; owner-only access retained. Full mesh is preserved. Drag to rotate and pinch to zoom.

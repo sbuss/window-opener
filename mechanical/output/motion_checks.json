@@ -27,7 +27,7 @@
   ],
   "tire_compression_screen_assumption_mm": 1.5,
   "rubber_contact_physical_validation": false,
-  "native_sha256": "7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b",
+  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
   "passed": true,
   "sensor_to_magnet_corridor_obstructions": [],
   "release_samples_deg": [

@@ -16,19 +16,14 @@ for o in d.Objects:
 tray=S['ASA_Main_tray'];b=tray.BoundBox
 actual=[b.XLength,b.ZLength,b.YLength];before=[112,162,75.85]
 checks={'chassis_98x158x7585':max(abs(x-y)for x,y in zip(actual,[98,158,75.85]))<1e-5}
-# The global populated envelope is deeper than every modeled board-mounted body.
-components=[n for n in S if n.startswith('Controller_')and(n[11:]in ('MCU1','DRV1','U1','USB_connector')or n.endswith('_components')or n[11:12]=='J' or n[11:12]in('R','C','D','Q','U')and n[12:13].isdigit())]
-origin=S['Controller_PCB'].BoundBox.XMin
-height=max(S[n].BoundBox.XMax-origin for n in components)
-checks['populated_height_bounded_13mm']=height<=13.00001
-checks['extra_7mm_depth_reserved']=P['controller_packaging']['assembled_depth_from_pcb_underside_mm']-height>=6.99999
-clearances={
- 'capacitor_to_motor':S['Controller_bulk_capacitor'].distToShape(S['PM37_motor_envelope'])[0],
- 'capacitor_to_J2':S['Controller_bulk_capacitor'].distToShape(S['Controller_J2'])[0],
- 'PCB_to_motor_clamp':S['Controller_PCB'].distToShape(S['Motor_clamp_37'])[0],
-}
-checks['capacitor_motor_gap_over3mm']=clearances['capacitor_to_motor']>3
-checks['capacitor_terminal_gap_over7mm']=clearances['capacitor_to_J2']>7
+# Stock modules replace the former100x55mm custom carrier. Their actual full
+# assembly and solder/service envelopes are audited by verify_controller.py.
+modules=P['controller_packaging']['stock_modules']
+height=max(S['Controller_'+m['id']].BoundBox.XMax-m['origin_xyz_mm'][0]for m in modules)
+checks['no_custom_PCB']='Controller_PCB'not in S
+checks['three_stock_module_mounts']=len(modules)==3 and all('Controller_'+m['id']in S for m in modules)
+clearances={'SMC_to_motor':S['Controller_SMC'].distToShape(S['PM37_motor_envelope'])[0]}
+checks['SMC_motor_gap_over3mm']=clearances['SMC_to_motor']>3
 # Match the deliberately conservative floor section credited by calculate_loads:
 # only76mm width and7.9mm depth, ignoring all sidewall stiffness. Test every
 # drive row, tie slot and a1mm grid over the whole hinge-to-bearing span.

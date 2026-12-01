@@ -12,7 +12,7 @@ A retrofit motor drive for a manually operated transom window. A spring-loaded r
 - A Hall sensor counts pulley rotations to detect movement and wheel slip.
 - Matter over Wi-Fi provides OPEN/CLOSE/STOP commands. Unplug wall power for a physical disconnect.
 
-The controller sits inside the opener. A plug-in 12 V adapter supplies power; there are no wall-control wires.
+The controller uses off-the-shelf modules; no custom PCB is required. It sits inside the opener. A plug-in 12 V adapter supplies power; there are no wall-control wires.
 
 ## Files
 
@@ -23,14 +23,14 @@ The controller sits inside the opener. A plug-in 12 V adapter supplies power; th
 | Mechanical exchange model | [STEP assembly](mechanical/cad/assembly.step) |
 | Files for your printer | [Four STLs and printing instructions](mechanical/print/opener-print-files.zip) |
 | Parts | [Parts lists and suppliers](docs/parts.md) |
-| Controller, PCB and firmware | [Electronics guide](electronics/README.md) |
+| Stock electronics and firmware | [Electronics guide](electronics/README.md) |
 | Firmware build instructions | [Build setup](electronics/BUILDING.md) |
 
 ## Repository layout
 
 ```text
 mechanical/    CAD, print files, parts and preview
-electronics/  PCB, firmware, tests and build setup
+electronics/  Stock modules, firmware, tests and build setup
 docs/         Parts guide
 scripts/      Preview server and export verification
 archive/      Earlier designs

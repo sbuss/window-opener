@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-30",
+  "currency": "USD",
+  "boards": [
+    {
+      "part": "Adafruit5885",
+      "USD": 17.5,
+      "buy_url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/5885/22596418"
+    },
+    {
+      "part": "Adafruit2926",
+      "USD": 14.95,
+      "buy_url": "https://www.digikey.com/en/products/detail/adafruit-industries-llc/2926/5959339"
+    },
+    {
+      "part": "Pololu1364",
+      "USD": 149.08,
+      "buy_url": "https://www.pololu.com/product/1364"
+    },
+    {
+      "part": "Pololu2858",
+      "USD": 26.95,
+      "buy_url": "https://www.pololu.com/product/2858"
+    },
+    {
+      "part": "KYOCERA9000352F0-AE20L0100",
+      "USD": 4.58,
+      "buy_url": "https://www.digikey.com/en/products/detail/kyocera-avx/9000352F0-AE20L0100/21442793"
+    }
+  ],
+  "diode": {
+    "part": "1N5819-E3/54",
+    "USD": 0.71,
+    "buy_url": "https://www.digikey.com/en/products/detail/vishay-general-semiconductor-diodes-division/1N5819-E3-54/1023527"
+  },
+  "four_board_subtotal_USD": 208.48,
+  "boards_antenna_diode_USD": 213.77,
+  "shipping_tax_duty": "Not newly quoted;McMaster shipping intentionally unconfirmed",
+  "physical_order_placed": false,
+  "signal_pigtails": {
+    "part": "Pololu1710",
+    "buy_quantity": "one10-pack",
+    "USD": 5.95,
+    "buy_url": "https://www.pololu.com/product/1710"
+  },
+  "boards_antenna_diode_pigtails_USD": 219.72
+}

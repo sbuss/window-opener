@@ -1,28 +1,23 @@
-# Temperature and power guidance
+# Temperature and power
 
-The controller is inside the opener. Both the external adapter and opener can be in the hot sunroom. No cooler-wall assumption is used, and **no numerical external-NTC temperature cutoff or reset threshold is implemented**. The NTC reports temperature; the driver's documented internal thermal shutdown and latched fault handling remain active.
+The electronics remain in the hot sunroom. M6 adds no guessed ambient,external-thermistor or case-temperature trip threshold. The purchased motor controller retains its own temperature protection;the Feather reads its digital board-temperature telemetry. No separateNTC circuit is required.
 
-| Component | Documented operating guidance |
+| Component | Documented guidance and limits |
 |---|---|
-| TI DRV8874 | Ambient −40 to125°C; junction −40 to150°C, subject to thermal dissipation limits. Internal TSD is160/175/190°C min/typ/max, with20°C typical hysteresis. TSD is fault protection, not a normal operating target or external-thermistor setting. |
-| Seeed XIAO ESP32-C6 | Module working range −40 to85°C. |
-| RECOM R-78E5.0-0.5 | Ambient −40 to85°C with derating; maximum case100°C. The published graph permits full500mA through70°C, falling to60% at85°C. The design's400mA peak budget is80% of full output; check actual continuous loading and case temperature. |
-| Molex1461530100 antenna | Manufacturer146153 product specification: −40 to85°C with matching. Use the MHF1 version, not the differently keyed MHF4L version. |
-| Kycon KPJX-CM-4S | Drawing specifies −40 to85°C and7.5A per contact. Pins1/4 and2/3 are paired for this adapter. |
-| Littelfuse FHAC holder | Drawing specifies maximum105°C; supplied wire is125°C-rated. Fit the retained5A fuse. |
-| Mean Well GST160A12-R7B | External138W/11.5A supply. Apply its horizontal-installation derating curve; at least50% load remains available across the published low-line curve. Keep it ventilated and off the moving housing. |
-| Eaton P006-025 cord | Listed10A/125V cord, operating −20 to60°C. |
+|PololuSMC G2 24v12|12A typical continuous result at room temperature and90% duty;this is not a60°C ambient rating. It has configurable onboard thermal protection. The manufacturer's SDK defaults are70°C normal-operation and80°C complete-shutoff thresholds;the setup tool retains and records the actual board's existing fields. Do not replace them with invented thermistor limits.|
+|PololuD24V22F5|5V,4% accuracy,36V maximum input;typical1.4–2.6A capability varies with input voltage and thermal dissipation. It has integrated overtemperature/short-circuit protection. No whole-board hot-room current guarantee is published.|
+|AdafruitESP32-S3 Feather8MB|The manufacturer publishes its design but no whole-board60°C operating guarantee. Its ESP32 module and AP2112/RT9080-family linear regulator have separate component limits. Inspect the received regulator variant. Test its dissipation during sustained radio and OTA traffic,not just idle.|
+|KYOCERA9000352F0 antenna|Use the exactMHF3/w.FL version. Installed matching/reception and adhesive retention require a hot-site test;connector compatibility alone is not RF qualification.|
+|Vishay1N5819-E3/54|40V reverse rating,1A average-current specification subject to its datasheet derating;the isolation diode powers only the logic branch.|
+|KyconKPJX-CM-4S|Manufacturer drawing:−40..85°C,7.5A per contact;two contacts are paralleled for each supply polarity.|
+|LittelfuseFHAC|Manufacturer drawing:105°C maximum;retain the5A fuse.|
+|MeanWellGST160A12-R7B|Apply the published horizontal-installation derating curve and keep ventilated. A conservative50% nameplate screen gives5.75A available.|
+|EatonP006-025 cord|Manufacturer operating range−20..60°C. Its limit remains relevant to the installation;do not infer a higher assembled-cord rating from insulation alone.|
 
-Manufacturer sources: [TI](https://www.ti.com/lit/ds/symlink/drv8874.pdf), [Seeed](https://wiki.seeedstudio.com/xiao_esp32c6_getting_started/), [RECOM](https://recom-power.com/pdf/Innoline/R-78E-0.5.pdf), [Molex](https://www.molex.com/en-us/products/part-detail/1461530100), [Kycon](https://www.kycon.com/Pub_Eng_Draw/KPJX-CM-xS.pdf), [Littelfuse drawing](research/vendor/fhac.pdf), [Mean Well](https://www.meanwell.com/Upload/PDF/GST160A/GST160A-SPEC.PDF), [Eaton](https://www.eaton.com/us/en-us/skuPage.P006-025.html).
+Sources:[SMC guide](https://www.pololu.com/docs/0J77),[SMC SDK defaults](https://github.com/pololu/pololu-usb-sdk/blob/master/SimpleMotorControllerG2/SmcG2/Settings.cs),[regulator](https://www.pololu.com/product/2858),[Feather hardware](https://github.com/adafruit/Adafruit-Feather-ESP32-S3-PCB),[Espressif module](https://www.espressif.com/sites/default/files/documentation/esp32-s3-mini-1_mini-1u_datasheet_en.pdf),[antenna](https://datasheets.kyocera-avx.com/9000352F0.pdf),[diode](https://www.vishay.com/docs/88525/1n5817.pdf),[Kycon](https://www.kycon.com/Pub_Eng_Draw/KPJX-CM-xS.pdf),[holder drawing](research/vendor/fhac.pdf),[adapter](https://www.meanwell.com/Upload/PDF/GST160A/GST160A-SPEC.PDF),[cord](https://www.eaton.com/us/en-us/skuPage.P006-025.html).
 
-## Heat screen
+The engineering budget is4A motor current plus0.4A12V auxiliary allowance,below the conservative5.75A adapter screen. The5V branch allows0.6A peak output(3W),well below the regulator's room-temperature typical capability;its hot capability remains a measurement. At85% assumed conversion efficiency,that budget corresponds to0.53W converter loss. This is a power budget,not a junction-temperature prediction or guaranteed efficiency floor.
 
-The arithmetic is in [controller_load_power_checks.json](../mechanical/output/controller_load_power_checks.json). The external supply's conservative50% capacity is5.75A, exceeding a5.3A design input bound. The output remains fused at5A; the adapter's higher nameplate current does not increase the driver's current setting.
+The SMC carries its own local input capacitors;the previous separate470uF capacitor is removed. Its externalTVS remains at the power terminals. Short,twisted motor leads and the manufacturer noise-suppression guidance still apply. Test supply ringing,radio operation,pulse counts and faults on the finished assembly.
 
-The 5 V branch allows 2.10 W output plus 0.70 W converter loss: 2.80 W input. At4A, bridge conduction would be3.2W at0.2Ω or6.4W at0.4Ω; at1A and0.4Ω it is0.4W. These resistance values are sensitivity cases, not a claimed worst-case hot RDS(on). A35-second high-current sensitivity case gives 322 J from bridge conduction plus the 2.8 W branch. It is not a junction-temperature prediction: a bulk housing heat-capacity calculation cannot establish die temperature.
-
-There is no published motor ambient rating or validated model of ASA creep, solar heat gain, housing cooling and driver junction rise for this assembly. Before automatic use, test the actual enclosed device at the hottest intended location. Measure enclosure air, regulator case, motor case and driver-area NTC; compare each applicable component with its documented operating and derating limits. Check supply voltage, motion, pulse counting, Wi-Fi and fastener preload. The component ranges above do not add up to a certified60°C enclosure rating.
-
-## Protection behavior
-
-DRV8874 TSD disables the bridge and asserts nFAULT. Firmware latches that fault, removes enable and requires the established physical STOP/local acknowledgement, cooldown and fresh command before another start. Cooling does not itself restart motion. Electrical NTC open/short or invalid readings remain sensor faults. Current, endpoint, STOP, encoder and runtime protection remain unchanged.
+Measure internal air,SMC,Feather regulator/module,5V regulator,motor,cord and adapter under intended solar exposure and duty. Compare each only with its applicable published conditions. No component-range table establishes a certified60°C housing rating or ASA creep life. A hardware thermal fault latches the application;cooling alone never restarts motion.

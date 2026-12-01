@@ -1,12 +1,11 @@
 {
   "passed": true,
-  "native_sha256": "7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b",
+  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
   "checks": {
     "chassis_98x158x7585": true,
-    "populated_height_bounded_13mm": true,
-    "extra_7mm_depth_reserved": true,
-    "capacitor_motor_gap_over3mm": true,
-    "capacitor_terminal_gap_over7mm": true,
+    "no_custom_PCB": true,
+    "three_stock_module_mounts": true,
+    "SMC_motor_gap_over3mm": true,
     "floor_retains_credited_668x79_net_section": true,
     "bearing_washer_front_ligament_after04mm_error_over3mm": true,
     "retained_motor_bearing_floor_rows": true,
@@ -18,17 +17,15 @@
     75.85
   ],
   "chassis_dimensions_WLH_mm": [
-    98.00000000000001,
+    98.0,
     158.0,
     75.85000000000005
   ],
   "envelope_volume_reduction_percent": 14.660493827160426,
-  "chassis_and_lid_material_reduction_percent": 10.711921827062,
-  "populated_height_from_PCB_underside_mm": 13.000000000000036,
+  "chassis_and_lid_material_reduction_percent": 10.332376129760457,
+  "populated_height_from_PCB_underside_mm": 12.0,
   "clearances_mm": {
-    "capacitor_to_motor": 4.308293346092398,
-    "capacitor_to_J2": 7.399999999999981,
-    "PCB_to_motor_clamp": 23.899959120342853
+    "SMC_to_motor": 19.525200000000005
   },
   "front_washer_to_edge_ligament_mm": 3.5600000000000023,
   "floor_minimum_screen_area_mm2": 527.7200000000004,
@@ -179,23 +176,23 @@
     },
     {
       "z_mm": -138.0,
-      "net_area_mm2": 600.4000000000003
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -137.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -136.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -135.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -134.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -133.0,
@@ -247,23 +244,23 @@
     },
     {
       "z_mm": -121.0,
-      "net_area_mm2": 600.4000000000003
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -120.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -119.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -118.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -117.0,
-      "net_area_mm2": 584.6000000000004
+      "net_area_mm2": 600.4000000000004
     },
     {
       "z_mm": -116.0,

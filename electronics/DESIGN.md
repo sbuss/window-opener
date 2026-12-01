@@ -1,15 +1,11 @@
-# Controller design
+# Stock-module controller
 
-M5.4 is the M5 circuit packaged inside the opener. The100×55mm custom carrier holds a Seeed XIAO ESP32-C6, Pololu4035 DRV8874 driver, RECOM5V regulator, hardware interlocks and filtered sensor inputs. PCB routing and Gerbers are unchanged. The wireless build accepts a fresh remote command after the boot inhibit; faults remain latched until power cycle.
+Four purchased boards replace the custom carrier: an Adafruit 5885 ESP32-S3 Feather, Adafruit 2926 assembled terminal carrier, Pololu 1364 SMC G2 24v12 and Pololu 2858 fixed 5V regulator. Only ordinary header and pigtail soldering is needed.
 
-A stock external12V adapter supplies the head through an external inline connector and the shared rear entry and5A fuse. Motor power uses direct driver pigtails; J1 is only the low-current PCB supply tap. Hall and endpoint wires stay local. No wall-control wires are installed. J3 is unused and J4 has an insulated service jumper; unplug AC for physical power removal. Matter uses Wi-Fi; the planned Pico path uses the Lutron hub and Home Assistant.
+The SMC handles independent normally closed directional limits, hardware current limiting, temperature protection, current reporting and a 250ms communication timeout. The Feather handles Matter over Wi-Fi, eight-pulse-per-revolution pulley monitoring, motion/fault logic and signed OTA updates. The regulator supplies the Feather; the SMC’s 150mA auxiliary output is unused.
 
-Hardware enable requires MCU RUN, the endpoint selected by actual direction and a closed J4 service loop. A broken selected endpoint or J4 conductor removes enable; the opposite endpoint permits backing away. Firmware latches driver/current/encoder/runtime faults and never starts automatically after reset, reconnection or fault recovery. External NTC values are telemetry, not invented thermal setpoints.
+One rear flexible loom carries local power and sensor wires. The factory 12V adapter stays outside the housing. The Google TV Streamer commissions the Matter device over the home network; Pico integration can later use Lutron and Home Assistant.
 
-Mount the actual board in the T18 ASA side bay, with the external cabled antenna ahead of its ground-plane footprint. Keep the lid removable and nonstructural. Native/export, mechanical motion, connector access, added-weight/power screens and host firmware tests are recorded with the release. Physical fit, RF behavior and hot operation require commissioning on the built prototype.
+Firmware starts stopped, discards movement commands during its 60s boot inhibit and latches faults until corrected and power-cycled. Endpoint switches act independently of the Feather. Unplugging the accessible wall adapter removes motor power. The Hall pickup’s position estimate remains diagnostic because it infers direction from commands.
 
-- [Wiring and power](WIRING_OPTIONS.md)
-- [Board and enclosure assembly](ASSEMBLY.md)
-- [Temperature guidance](THERMAL_GUIDANCE.md)
-- [Commissioning](COMMISSIONING.md)
-- [Electrical installation parts](installation_bom.csv)
+[Wiring](WIRING_OPTIONS.md) · [Installation](INSTALL.md) · [OTA](OTA.md) · [Temperature guidance](THERMAL_GUIDANCE.md) · [Commissioning](COMMISSIONING.md)

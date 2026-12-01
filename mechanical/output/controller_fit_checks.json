@@ -1,60 +1,164 @@
 {
   "passed": true,
-  "native_sha256": "7e30dbe01f075d56aa90022a32cabd637ba2bfef31b9246d0f03f1f29d0ca44b",
-  "pcb_sha256": "7dd36a89f7a33c2c60515e116600380279f6259ec2c68a718a2ac18a0a7d496c",
+  "native_sha256": "bf62f902f4529c8480a52309aac66c6ba94344828d4f38c53b9dfe619ff963f8",
+  "architecture": "stock modules;no PCB fabrication",
   "checks": {
-    "two_existing_native_PCB_holes": true,
-    "native_module_and_terminal_positions": true,
-    "unchanged_routed_PCB_hash": true,
-    "all_49_SMT_components_in_model": true,
-    "only_installed_header_pins_match_native_pads": true,
-    "one_rear_entry_no_second_power_socket": true,
-    "old_socket_location_is_solid_wall": true,
-    "lid_service_report_matches_native": true,
-    "lid_withdrawal_fully_clears_housing_plan": true,
-    "board100x55x16": true,
-    "mount_1_PCB_axis": true,
-    "mount_1_standoff_insulator_1_axis": true,
-    "mount_1_washer_1_axis": true,
-    "mount_1_recessed_tip": true,
-    "mount_1_full_nut_engagement": true,
-    "mount_2_PCB_axis": true,
-    "mount_2_standoff_insulator_2_axis": true,
-    "mount_2_washer_2_axis": true,
-    "mount_2_recessed_tip": true,
-    "mount_2_full_nut_engagement": true,
-    "assembled_envelope_clear_of_mechanics": true,
-    "USB_plug_service_space": true,
-    "all_terminal_installed_wire_exit_reserves": true,
-    "all_terminal_bench_tool_paths": true,
-    "antenna_outside_carrier_copper_footprint": true,
-    "antenna_mechanical_separation_over20mm": true,
-    "antenna_stock_cable_has_slack": true,
-    "no_mains_in_ASA": true,
-    "power_only_wall_route": true,
-    "DC_polarity_matches_supply": true,
-    "four_ASA_prints": true,
-    "floating_hardware_clears_actual_ASA_for07mm_each_way": true,
-    "floating_mount_covers_ASA_hot_PCB_cold_plus02mm_setup_error": true,
-    "floating_mount_axial_gap_covers12mm_ASA_stack_growth": true
+    "stock_modules_no_custom_carrier": true,
+    "zero_custom_SMT_placements": true,
+    "stock_evidence_matches_CAD_revision": true,
+    "manufacturer_SMC_STEP_preserved": true,
+    "one_rear_entry": true,
+    "lid_has_no_electronics_or_spring_load": true,
+    "no_arbitrary_temperature_trip": true,
+    "FeatherWing_source_plan": true,
+    "FeatherWing_catalog_bore_1": true,
+    "FeatherWing_recessed_screw_1": true,
+    "FeatherWing_full_nut_engagement_1": true,
+    "FeatherWing_catalog_bore_2": true,
+    "FeatherWing_recessed_screw_2": true,
+    "FeatherWing_full_nut_engagement_2": true,
+    "FeatherWing_height_within_reserve": true,
+    "FeatherWing_floating_mount_heat_and_fit_allowance": true,
+    "FeatherWing_manufactured_hole_passes_stock_screw": true,
+    "SMC_source_plan": true,
+    "SMC_catalog_bore_1": true,
+    "SMC_recessed_screw_1": true,
+    "SMC_full_nut_engagement_1": true,
+    "SMC_catalog_bore_2": true,
+    "SMC_recessed_screw_2": true,
+    "SMC_full_nut_engagement_2": true,
+    "SMC_height_within_reserve": true,
+    "SMC_floating_mount_heat_and_fit_allowance": true,
+    "SMC_manufactured_hole_passes_stock_screw": true,
+    "Regulator_source_plan": true,
+    "Regulator_catalog_bore_1": true,
+    "Regulator_recessed_screw_1": true,
+    "Regulator_full_nut_engagement_1": true,
+    "Regulator_catalog_bore_2": true,
+    "Regulator_recessed_screw_2": true,
+    "Regulator_full_nut_engagement_2": true,
+    "Regulator_height_within_reserve": true,
+    "Regulator_floating_mount_heat_and_fit_allowance": true,
+    "Regulator_manufactured_hole_passes_stock_screw": true,
+    "module_envelopes_clear_of_mechanics": true,
+    "FeatherWing_SMC_reserved_envelopes_do_not_overlap": true,
+    "FeatherWing_Regulator_reserved_envelopes_do_not_overlap": true,
+    "Regulator_SMC_reserved_envelopes_do_not_overlap": true,
+    "both_USB_plug_service_envelopes_clear": true,
+    "all_shown_local_wires_clear_unrelated_parts": true,
+    "matching_MHF3_not_MHF1": true,
+    "antenna_cable_has_service_slack": true,
+    "antenna_source_dimensions": true,
+    "SMC_motor_gap_over3mm": true,
+    "no_redundant_external_bulk_capacitor": true,
+    "Feather_motor_gap_over1mm": true,
+    "fresh_lid_service_report": true
   },
   "clearances_mm": {
-    "PCB mount1 to chassis": 7.105427357601002e-15,
-    "PCB mount2 to chassis": 7.105427357601002e-15,
-    "antenna / PM37_motor_envelope": 46.85390165183685,
-    "antenna / Stock_bearing_floor_clamp": 22.700000000000017,
-    "antenna / Stock_spring_crossbar": 30.200041390700292
+    "SMC_to_motor": 19.525200000000005,
+    "Feather_to_motor_clamp": 10.299959120342852
   },
-  "interferences": [],
-  "floating_mount_collisions": [],
-  "USB_collisions": [],
-  "floating_mount_heat_shift_bound_mm": 0.45099889135118726,
-  "antenna_route_mm": 42.52683489739212,
-  "antenna_minimum_cable_mm": 95,
+  "collisions": [],
+  "wire_collisions": [],
+  "USB_service_collisions": [],
+  "mount_holes": [
+    {
+      "module": "FeatherWing",
+      "index": 1,
+      "expected_yz_mm": [
+        -97.76,
+        -39.04
+      ],
+      "matched_cylindrical_faces": 1
+    },
+    {
+      "module": "FeatherWing",
+      "index": 2,
+      "expected_yz_mm": [
+        -77.44,
+        -97.46000000000001
+      ],
+      "matched_cylindrical_faces": 1
+    },
+    {
+      "module": "SMC",
+      "index": 1,
+      "expected_yz_mm": [
+        -82.46,
+        -109.54
+      ],
+      "matched_cylindrical_faces": 2
+    },
+    {
+      "module": "SMC",
+      "index": 2,
+      "expected_yz_mm": [
+        -59.6,
+        -157.8
+      ],
+      "matched_cylindrical_faces": 2
+    },
+    {
+      "module": "Regulator",
+      "index": 1,
+      "expected_yz_mm": [
+        -97.506,
+        -150.506
+      ],
+      "matched_cylindrical_faces": 1
+    },
+    {
+      "module": "Regulator",
+      "index": 2,
+      "expected_yz_mm": [
+        -110.714,
+        -163.714
+      ],
+      "matched_cylindrical_faces": 1
+    }
+  ],
+  "fastener_stacks": [
+    {
+      "module": "FeatherWing",
+      "index": 1,
+      "tail_beyond_nut_mm": 0.9000000000000057,
+      "screw_tip_to_outside_mm": 0.09999999999999432
+    },
+    {
+      "module": "FeatherWing",
+      "index": 2,
+      "tail_beyond_nut_mm": 0.75,
+      "screw_tip_to_outside_mm": 0.2499999999999858
+    },
+    {
+      "module": "SMC",
+      "index": 1,
+      "tail_beyond_nut_mm": 1.8252000000000024,
+      "screw_tip_to_outside_mm": 1.5747999999999962
+    },
+    {
+      "module": "SMC",
+      "index": 2,
+      "tail_beyond_nut_mm": 1.6751999999999967,
+      "screw_tip_to_outside_mm": 1.7247999999999877
+    },
+    {
+      "module": "Regulator",
+      "index": 1,
+      "tail_beyond_nut_mm": 2.3799999999999955,
+      "screw_tip_to_outside_mm": 1.019999999999996
+    },
+    {
+      "module": "Regulator",
+      "index": 2,
+      "tail_beyond_nut_mm": 2.229999999999997,
+      "screw_tip_to_outside_mm": 1.1699999999999946
+    }
+  ],
+  "antenna_route_mm": 41.19885319422055,
+  "minimum_coax_remaining_mm": 55.80114680577945,
   "physical_validation": false,
-  "RF_validated": false,
-  "thermal_qualified": false,
-  "terminal_wire_exit_collisions": [],
-  "terminal_bench_tool_collisions": [],
-  "header_errors": []
+  "hot_qualified": false,
+  "RF_qualified": false,
+  "source_dimension_status": "Manufacturer drawings and native SMC STEP;conservative populated envelopes for other stock modules. Confirm received parts and print fit before powered use."
 }

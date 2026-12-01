@@ -41,12 +41,12 @@ def allowed(n,m):
  # Explicit assembly contacts for the integrated controller. All other
  # electronics/mechanics contacts remain errors.
  for x,y in ((n,m),(m,n)):
-  if x.startswith('Controller_screw_') and y in ('Controller_nut_'+x.rsplit('_',1)[1],):return True
+  if x.startswith('Controller_screw_') and y==x.replace('Controller_screw_','Controller_nut_',1):return True
   if x.startswith('Controller_DC_screw_') and y=='Controller_DC_nut_'+x.split('Controller_DC_screw_')[1]:return True
   if x=='Controller_USB_connector' and y=='Controller_MCU1_components':return True
-  if x.startswith('Controller_motor_wire_') and y=='Controller_DRV1':return True
-  if x=='Controller_Hall_extension' and (y.startswith('Hall_cable_')or y=='Controller_J6'):return True
-  if x=='Controller_antenna_coax' and y in ('Controller_MCU1','Controller_MCU1_components','Controller_FPC_antenna'):return True
+  if x.startswith('Controller_motor_wire_') and y=='Controller_SMC':return True
+  if x=='Controller_Hall_extension' and (y.startswith('Hall_cable_')or y=='Controller_FeatherWing'):return True
+  if x=='Controller_antenna_coax' and y in ('Controller_Feather','Controller_FPC_antenna'):return True
  for x,y in((n,m),(m,n)):
   if x.startswith('Hall_cable_')and y=='Hall_components_keepout':return True
   if x.startswith('Hall_board_lead_')and y in ('Hall_PCB','Hall_sensor_body'):return True

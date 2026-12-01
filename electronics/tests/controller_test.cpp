@@ -1,4 +1,4 @@
-#include "../firmware/M5/controller.h"
+#include "../firmware/M6/controller.h"
 #include <cassert>
 #include <cmath>
 #include <iostream>

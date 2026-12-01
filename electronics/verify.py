@@ -1,30 +1,76 @@
 #!/usr/bin/env python3
-"""Targeted M5 release checks; no hardware testing is represented by this report."""
+"""Active M6 stock-module release checks;no physical execution is claimed."""
 from pathlib import Path
-import subprocess,sys,json,hashlib,os,csv,zipfile,argparse
-parser=argparse.ArgumentParser();parser.add_argument("--controls-only",action="store_true",help="Firmware/docs-only change: retain manufacturing hash checks;skip fresh KiCad ERC/DRC");args=parser.parse_args()
-P=Path(__file__).resolve().parent;env=os.environ.copy();env['KICAD_CONFIG_HOME']='/tmp/transom-kicad-config'
-K=env.get('KICAD_CLI','/Volumes/KiCad/KiCad/KiCad.app/Contents/MacOS/kicad-cli')
-KP=env.get('KICAD_PYTHON','/Volumes/KiCad/KiCad/KiCad.app/Contents/Frameworks/Python.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python')
-def run(cmd):subprocess.run(list(map(str,cmd)),check=True,env=env)
-run([sys.executable,'-m','unittest','discover','-s',P/'tests','-p','test_*.py'])
-run(['c++','-std=c++17',P/'tests/controller_test.cpp','-o','/tmp/m5-release-tests']);run(['/tmp/m5-release-tests'])
-if not args.controls_only:
- run([K,'sch','erc','--format','json','--exit-code-violations','--output','/tmp/m5-verify-erc.json',P/'hardware/M5.kicad_sch'])
- run([K,'pcb','drc','--format','json','--schematic-parity','--exit-code-violations','--output','/tmp/m5-verify-drc.json',P/'hardware/M5.kicad_pcb'])
- run([KP,P/'verify_hardware.py'])
+import sys,subprocess,json,hashlib,struct,tempfile
+R=Path(__file__).resolve().parent;ROOT=R.parent
+sys.path.insert(0,str(R));from stock.ota_image import verify_image
 checks={}
-def check(name,result):
- checks[name]=bool(result);assert result,name
-for filename,d in json.loads((P/'firmware/manifest.json').read_text())['binaries'].items():check('binary_'+filename,hashlib.sha256((P/'firmware/release'/filename).read_bytes()).hexdigest()==d['sha256'])
-for filename,sha in json.loads((P/'firmware/manifest.json').read_text())['sources'].items():check('firmware_source_'+filename,hashlib.sha256((P/filename).read_bytes()).hexdigest()==sha)
-for filename,sha in json.loads((P/'manufacturing/manifest.json').read_text()).items():check('export_'+filename,hashlib.sha256((P/filename).read_bytes()).hexdigest()==sha)
-c=json.loads((P/'circuit.json').read_text());factory=[x for x in c['components']if x['assembly']=='factory'];cpl=list(csv.DictReader((P/'manufacturing/CPL-JLCPCB.csv').open()))
-check('all_49_factory_placements',len(factory)==49 and {x['ref']for x in factory}=={x['Designator']for x in cpl})
-check('all_23_factory_skus',len(list(csv.DictReader((P/'manufacturing/BOM-JLCPCB.csv').open())))==23)
-with zipfile.ZipFile(P/'manufacturing/M5-gerbers.zip')as z:
- check('gerber_zip_matches_files',all(z.read(f.name)==f.read_bytes()for f in (P/'manufacturing/gerbers').iterdir()))
-ledger=json.loads((P/'reference/purchase_ledger.json').read_text());check('stock_sum',round(sum(i['line_total']for i in ledger['items']),2)==ledger['stock_subtotal_usd']);check('no_false_delivered_quote',ledger['final_delivered_total_usd']is None)
-text=(P/'firmware/M5/M5.ino').read_text();check('wifi_explicit', 'Matter.selectNetwork(MATTER_NETWORK_WIFI)'in text);check('USB_CDC_guard','#if !ARDUINO_USB_CDC_ON_BOOT'in text);check('latched_fault_edge','attachInterrupt(FAULT_PIN,onDriverEdge,FALLING)'in text and 'in.driver_edge=driverEdge'in text);check('atomic_stop','remoteStop.exchange(false)'in text)
-result={'validation_scope':'Firmware/host tests and unchanged manufacturing hashes;no fresh KiCad ERC/DRC'if args.controls_only else'Full electronics release including fresh KiCad ERC/DRC','revision':'M5.4','passed':all(checks.values()),'checks':checks,'physical_validation':'Not performed; see COMMISSIONING.md','network':'Matter over Wi-Fi; BLE commissioning; no embedded network credentials','assembly_pricing':'Estimate by user choice; no factory approval or order'}
-(P/'verification.json').write_text(json.dumps(result,indent=2)+'\n');print(len(checks),'additional release checks passed')
+def check(n,v):
+ checks[n]=bool(v)
+ if not v:raise AssertionError(n)
+for name in('controller','smc'):
+ target=Path(tempfile.gettempdir())/('transom-'+name+'-tests')
+ subprocess.run(['c++','-std=c++17',str(R/'tests'/f'{name}_test.cpp'),'-o',str(target)],check=True)
+ subprocess.run([str(target)],check=True)
+subprocess.run([sys.executable,'-m','unittest','discover','-s',str(R/'stock'),'-p','test_*.py'],check=True)
+m=json.loads((R/'firmware/manifest.json').read_text())
+check('M6_active',m['revision']=='M6.0' and 'feather_esp32s3_nopsram' in m['fqbn'])
+for name,details in m['binaries'].items():
+ p=R/'firmware/release'/name
+ check('binary_'+name,p.stat().st_size==details['bytes']and hashlib.sha256(p.read_bytes()).hexdigest()==details['sha256'])
+for name,digest in m['sources'].items():check('source_'+name,hashlib.sha256((R/name).read_bytes()).hexdigest()==digest)
+check('locked_toolchain',hashlib.sha256((R/'toolchain.lock.json').read_bytes()).hexdigest()==m['toolchain_lock_sha256'])
+raw=verify_image(R/'firmware/release/M6.ino.signed.bin',R/'firmware/M6/ota_public_key.h')
+check('RSA_signature_matches_embedded_key',raw==(R/'firmware/release/M6.ino.bin').read_bytes())
+# Reject changed firmware,changed signature and missing/truncated files.
+with tempfile.TemporaryDirectory()as tmp:
+ for label,index in [('firmware',256),('signature',len(raw)+10),('padding',-1)]:
+  data=bytearray((R/'firmware/release/M6.ino.signed.bin').read_bytes());data[index]^=1
+  p=Path(tmp)/(label+'.bin');p.write_bytes(data)
+  try:verify_image(p,R/'firmware/M6/ota_public_key.h')
+  except Exception:check('reject_corrupt_'+label,True)
+  else:check('reject_corrupt_'+label,False)
+part=(R/'firmware/release/M6.ino.partitions.bin').read_bytes();entries=[]
+for at in range(0,len(part),32):
+ magic,kind,sub,offset,size,label,flags=struct.unpack_from('<HBBII16sI',part,at)
+ if magic!=0x50AA:break
+ entries.append(dict(kind=kind,subtype=sub,offset=offset,size=size,label=label.split(b'\0')[0].decode()))
+apps=[q for q in entries if q['kind']==0]
+check('two_OTA_slots',len(apps)==2 and [q['subtype']for q in apps]==[0x10,0x11])
+check('each_slot_has_growth_room',all(q['size']==3866624 and q['size']-len(raw)>1800000 for q in apps))
+check('8MB_partition_bounds',max(q['offset']+q['size']for q in entries)==8388608)
+check('nonoverlapping_partitions',all(a['offset']+a['size']<=b['offset']for a,b in zip(entries,entries[1:])))
+merged=(R/'firmware/release/M6.ino.merged.bin').read_bytes()
+check('factory_image8MB',len(merged)==8388608)
+check('factory_image_app_offset',merged[apps[0]['offset']:apps[0]['offset']+len(raw)]==raw)
+ota=next(q for q in entries if q['kind']==1 and q['subtype']==0)
+initializer=(ROOT/'.toolchains/arduino/data/packages/esp32/hardware/esp32/3.3.12/tools/partitions/boot_app0.bin').read_bytes()
+check('factory_image_OTA_initializer_offset',merged[ota['offset']:ota['offset']+len(initializer)]==initializer)
+check('factory_image_bootloader',merged[:(R/'firmware/release/M6.ino.bootloader.bin').stat().st_size]==(R/'firmware/release/M6.ino.bootloader.bin').read_bytes())
+check('factory_image_partition_table',merged[0x8000:0x8000+len(part)]==part)
+sdk=ROOT/'.toolchains/arduino/data/packages/esp32/tools/esp32s3-libs/3.3.12/qio_qspi/include/sdkconfig.h'
+check('vendor_bootloader_rollback_enabled','#define CONFIG_BOOTLOADER_APP_ROLLBACK_ENABLE 1' in sdk.read_text())
+check('documented_Google_development_identity','#define CONFIG_DEVICE_VENDOR_ID 0xFFF1' in sdk.read_text() and '#define CONFIG_DEVICE_PRODUCT_ID 0x8000' in sdk.read_text())
+text=(R/'firmware/M6/M6.ino').read_text()
+for key,fragment in {
+ 'WiFi_Matter':'Matter.selectNetwork(MATTER_NETWORK_WIFI)',
+ 'USB_CDC_guard':'#if !ARDUINO_USB_CDC_ON_BOOT',
+ 'signature_enforced':'ArduinoOTA.setSignature(&signature)',
+ 'no_OTA_without_provisioned_password':'if(auth.length()<32)',
+ 'update_requires_motor_stop_ack':'if(!otaStopped)ESP.restart()',
+ 'updates_only_application':'ArduinoOTA.getCommand()!=U_FLASH',
+ 'no_Matter_mDNS_reset':'ArduinoOTA.setMdnsEnabled(false)',
+ 'failed_update_remains_inhibited':'OTA failed; motion remains inhibited until reboot',
+ 'rollback_health_check':'esp_ota_mark_app_valid_cancel_rollback()',
+ 'rollback_failed_boot':'esp_ota_mark_app_invalid_rollback_and_reboot()',
+ 'fresh_command_stop_priority':'remoteStop.exchange(false)',
+ 'not_commissioned_stays_stopped':'if(!commissioned||!expectedLimit||s.limitCode!=expectedLimit||otaBusy)',
+ 'only_fresh_start_clears_SMC_safe_start':'if(starting)one(0x83)',
+ 'hardware_pulse_counter':'pcnt_new_unit',
+}.items():check(key,fragment in text)
+check('signing_compiled','-DUPDATE_SIGN' in(R/'firmware/M6/build_opt.h').read_text())
+check('no_old_reference_or_NTC_path','analogReadMilliVolts'not in text and 'readExpander'not in text)
+check('matching_board_GPIOs','HALL_PIN=9,SMC_RX=38,SMC_TX=39' in text)
+check('no_embedded_network_passwords','const char *ssid'not in text and 'WiFi.begin('not in text)
+report=dict(revision='M6.0',passed=all(checks.values()),checks=checks,partitions=entries,app_bytes=len(raw),OTA_growth_bytes=apps[0]['size']-len(raw),physical_validation=False,hardware_execution='Not performed',scope='Host controller/protocol/configuration tests,actual compiled partitions/image/source hashes and RSA signature rejection checks;physical UART/USB/hot/Matter/OTA/rollback remain commissioning tests.')
+(R/'verification.json').write_text(json.dumps(report,indent=2)+'\n');print('M6_RELEASE',len(checks),'checks passed')

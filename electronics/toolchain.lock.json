@@ -13,5 +13,5 @@
   "core_id": "esp32:esp32",
   "core_version": "3.3.12",
   "core_index_url": "https://espressif.github.io/arduino-esp32/package_esp32_index.json",
-  "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app"
+  "fqbn": "esp32:esp32:adafruit_feather_esp32s3_nopsram:CDCOnBoot=cdc,PartitionScheme=default_8MB"
 }

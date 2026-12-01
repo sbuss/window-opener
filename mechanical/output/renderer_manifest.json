@@ -1,14 +1,14 @@
 {
   "renderer": "Three.js r180 WebGLRenderer, retained indexed buffers",
-  "parts": 266,
-  "vertices": 324027,
-  "triangles": 648036,
-  "source_model_sha256": "b2b3b03bdf33b4f9ca12d1e62b52c180c0ddd0f608da7ec0127f7cb3170266ea",
-  "scene_bytes": 8622708,
+  "parts": 193,
+  "vertices": 365916,
+  "triangles": 732754,
+  "source_model_sha256": "adfba6eb191ba0c1e73e37f441d51b9a70c2612e7788822d2ebf24fbc8ab13af",
+  "scene_bytes": 9633684,
   "geometry_simplified": false,
   "portable": {
     "self_contained": true,
-    "embedded_scene_bytes": 8622708,
+    "embedded_scene_bytes": 9633684,
     "embedded_poster": true,
     "build_tool": "esbuild 0.28.2"
   },

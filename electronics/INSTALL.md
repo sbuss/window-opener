@@ -1,39 +1,47 @@
-# Firmware and Google Home installation
+# First setup
 
-## Firmware
+Do this on the bench before installing the opener overhead. The factory-enclosed12V adapter remains external. All motor wiring is low voltage.
 
-The controller now mounts inside the opener. Use [the current wiring guide](WIRING_OPTIONS.md) for the plug-in adapter, local motor/sensor connections and single shared rear cable entry. USB service requires the lid removed and12V unplugged.
+1. Install the persistent tools:
 
-Release binaries are in firmware/release/; source is firmware/M5/. The build is pinned to **Espressif Arduino 3.3.12**, board **Seeed XIAO ESP32-C6**, 4 MB flash, **Huge APP (3 MB, no OTA)** and **USB CDC On Boot enabled**. GPIO16/17 are PH/FAULT, so UART Serial must not take these pins; the source rejects a build with USB CDC disabled. The delivered program occupies approximately 2.70 MB flash and 139 kB static RAM. Use the exact build manifest for final sizes/hashes.
+   ```sh
+   python3 electronics/setup_toolchain.py
+   python3 electronics/setup_stock_tools.py
+   ```
 
-Disconnect the 12 V input and motor before USB programming. Use Arduino IDE with the above board options, or run `build_firmware.py --cli /path/to/arduino-cli --config /path/to/arduino-cli.yaml`. No Wi-Fi credentials are compiled into the program. The standard Espressif package index is https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json.
+2. With motor12V disconnected, connect the Pololu1364 by its Micro-USB socket. Run the preview, then apply/read back the configuration:
 
-For an already installed `esptool`, flash the supplied factory merged binary at address **0x0**, chip esp32c6, with a data-capable USB cable. Alternatively upload the sketch from Arduino IDE; it handles bootloader/partition offsets. Initial firmware installation may erase prior device settings; do not erase/reflash casually after commissioning. There is no OTA partition in this low-cost 4 MB configuration. Disconnect USB before reconnecting 12 V. Do not connect motor power until COMMISSIONING.md passes.
+   ```sh
+   .toolchains/controller-python/bin/python electronics/stock/smc_config.py
+   .toolchains/controller-python/bin/python electronics/stock/smc_config.py --apply
+   ```
 
-## Wireless operation and power disconnect
+   Its settings backup and receipt stay in `~/.config/window-opener/`. Factory temperature settings are retained and recorded;the4A hardware limit is calculated from that particular board's calibration. The tool uses the manufacturer's published USB protocol and works on macOS with libusb;Homebrew supplies libusb if it is absent. No Windows GUI is required for configuration.
 
-This release is configured for wireless controls with no wall switch wiring. Install the J4 pin1–pin2 insulated service jumper; leave J3 unused. After each power-up/reset, wait through the existing 60-second motor cooling inhibit. A fresh OPEN/CLOSE command then starts after the 500 ms disabled direction dwell. Commands during an inhibit are discarded. Returning power never starts movement by itself.
+3. **Before any computer USB connection, disconnect the regulator’s 5V lead from the FeatherWing USB terminal and insulate it.** Leave 12V unplugged for this flash. Flash the Feather over USB using the8MB factory image in [the release folder](firmware/release/). Use the pinned esptool supplied by the build toolchain;the merged image starts at address`0x0`. Hold BOOT, press/release RESET, then release BOOT if the USB bootloader port is needed. See [the build instructions](BUILDING.md).
 
-Use Google Home OPEN, CLOSE or STOP for normal operation. Unplug the accessible wall adapter to remove motor power physically. No separate wired STOP or wall buttons are included. Any fault remains latched even after its input recovers; unplug, inspect/correct the cause, then reconnect. The boot inhibit applies again and a new command is required. Current, runtime, encoder and independent endpoint protection remain enabled.
+4. **Disconnect the regulator's5V lead from the FeatherWingUSB terminal before connecting computer USB.** Insulate that loose lead. For motor-disabled provisioning, power both boards with their own USB cables and leave12V unplugged. For powered bench commissioning, the Feather uses computerUSB and the SMC uses12V;the regulator5V lead stays disconnected. The isolation diode prevents computer power feeding the regulator,but it does not isolate a computer from external power applied to the Feather'sUSB pin.
 
-## Matter over Wi-Fi with your Google TV Streamer
+5. Provision the local OTA password and verified SMC current-limit code:
 
-The Streamer acts as the Google Home Matter hub. This build uses your2.4GHzWi-Fi access point for radio coverage;it does not need to reach the Streamer directly over Thread. Keep the Wi-Fi LAN/IPv6/multicast reachable between hub and controller;an isolated guest network can prevent commissioning/control. No extra hub is included. Keep it set up in the same Google Home household. Commissioning also requires a supported phone with Bluetooth and the Google Home app.
+   ```sh
+   .toolchains/controller-python/bin/python electronics/provision.py --port /dev/cu.YOUR_FEATHER
+   ```
 
-This is a private, uncertified development device. The firmware uses Espressif's test identifiers **VID 0xFFF1 / PID 0x8000**, not a commercial certified product identity. Follow Google's [Matter integration guide](https://developers.home.google.com/matter/integration/pair): create a Google Home Developer Console project, add a Matter integration with those matching test VID/PID values and the Window Covering device type, and make the commissioning Google account a project member/test account as required by the current console. Use your own Google account; these account actions are not performed or purchased by this release. Google's test-device registration can change; its live guide is authoritative.
+   This prints no secret. It does not arm motion. Reboot/power-cycle after provisioning. Keep the local signing key/password backed up securely outside Git;see[OTA](OTA.md).
 
-With motor power disconnected, connect USB and view the serial monitor at 115200. The firmware prints the actual manual commissioning code after starting Matter. Use Google Home → Add device → Matter-enabled device → setup without QR code, and enter that printed code. BLE provisioning from the Google Home phone supplies the Wi-Fi credentials. Matter explicitly selects MATTER_NETWORK_WIFI;there is no hardcoded SSID/password or separate WiFi.begin loop. The Streamer may be far away if both it and this controller can communicate over the home LAN. USB-only operation intentionally cannot energize the motor. Finish electrical commissioning before enabling motor power.
+6. Complete[commissioning](COMMISSIONING.md). To arm after the motor-disabled electrical checks,rerun the provisioning command with`--arm`,with12V on the SMC and the regulator5V lead still disconnected from the USB-powered Feather. This saves readiness but does not command movement. Power-cycle to clear any earlier disconnected-board fault. After bench tests,unplug computerUSB and12V,reconnect the regulator5V terminal,and use normal wall power.
 
-Name the accessory **Transom**. It exposes Window Covering Lift commands OPEN, CLOSE and STOP, with operating status. It does **not** advertise PositionAwareLift or a fabricated percentage. “Open the transom”/“Close the transom” are the intended Google Home operations. Network callbacks only post requests with a 500 ms freshness limit; the control loop owns the outputs. Offline/manual use does not wait for pairing or connectivity. Google Home pairing, voice naming and automation behavior must be verified on the built unit; compilation alone cannot demonstrate interoperability.
+7. The USB console prints a private Matter pairing code. In Google Home,add a Matter device and enter that code;the Google TV Streamer household can commission this Wi-Fi device. BLE provides Wi-Fi credentials;no Wi-Fi password is compiled into firmware. Use a2.4GHz network with good signal. TestOPEN,CLOSE andSTOP while watching the mechanism.
 
-To factory-reset Matter, disconnect motor power, connect USB, remove the J4 service jumper with power disconnected, and send capital `R` in the serial monitor. The command is ignored unless the J4 loop is open and motor enable is off. Recommission afterward. Factory reset never bypasses the next 60 s cooling inhibit.
+Every reboot starts stopped and observes the existing60s boot inhibit. Reconnection,network restoration and fault recovery do not replay a movement command. The[existing Pico](PICO_CONTROL.md)can later be mapped through the Lutron hub and Home Assistant.
 
-## Included pulley pickup
+## Google Home development setup
 
-Install the single-channelHall pickup per [ENCODER.md](ENCODER.md). It is enabled in the suppliedbinary. J6pin1=5V,2=GND,3=HallOUT,4unused. It counts eight fallingedges per pulleyrevolution;direction is inferred only during RUN. No pulse for2swhileRUN produces a latched encoderfault. Endpoint,current,STOP and runtimeprotections remain.
+This is an uncertified private development device. The pinned firmware uses Espressif’s test identity **VID 0xFFF1 / PID 0x8000**, verified in the S3 SDK configuration. Before pairing, create a project and Matter integration in the [Google Home Developer Console](https://console.home.google.com/) with those exact IDs and the Window Covering device type. The commissioning Google account must be a project member or an authorized field-trial user. Follow Google’s current [pairing restrictions](https://developers.home.google.com/matter/integration/pair#pairing_restrictions); these account actions have not been performed by this release.
 
-Home closed then open completely without an intermediate stop for a coarse diagnostic span. Nonendpointstop,fault,observedidlepulse orresetinvalidates calibration. Rehome after manualropeuse;subrevolutionmanualmotionmay be undetected. No intermediate Matter percentage is advertised. Do not disable this protection for normal use;motor-disabled benchwork may deliberately rebuild with ENCODER_INSTALLED=false.
+Keep the Google TV Streamer in the same Google Home household. The phone needs Google Home and Bluetooth for setup. The opener uses the 2.4GHz Wi-Fi access point, not a direct Thread radio link to the Streamer. Hub and opener must communicate over the LAN, including IPv6/multicast; an isolated guest network can prevent pairing or control.
 
-M5.3:externalNTC is diagnostic only;there is no numeric software temperature cutoff or temperature-based reset condition. Driver hardwareTSD/nFAULT still stops and latches the controller. It never restarts automatically after cooling. Fault recovery in this wireless installation requires a power cycle and a fresh command. SeeTHERMAL_GUIDANCE.md.
+Use the actual manual pairing code printed on the USB console. Name the device **Transom** and test “Open the transom,” CLOSE and STOP. It exposes lift commands and operational status, not an unverified percentage position. Test the real household before installing overhead.
 
-For the existing Pico remote, see [Pico and Home Assistant setup](PICO_CONTROL.md). This adds no radio hardware to the opener. Home Assistant is not yet installed, so that integration is not represented as tested.
+For a Matter factory reset, leave motor power disconnected, follow the USB 5V-disconnect procedure, and send `RESET_MATTER` in the physical USB console while stopped. This disarms the opener. Recommission and deliberately re-arm only after the bench checks; reset never bypasses the boot inhibit.

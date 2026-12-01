@@ -1,9 +1,11 @@
-# T19 validation record
+# T20 validation record
 
 The current native revision is identified by output/build_report.json. The
 compact chassis is 98 × 158 × 75.85 mm, with a matching 92 × 142 × 3 mm lid.
-The PCB moves 8 mm inward; the capacitor lies crosswise below the motor. The
-two switch-collar prints, drivetrain and stock load-bearing parts are retained.
+Four stock electronics boards occupy the side bay. Mounts follow the supplier
+hole layouts, with one floating mount per board. The separate bulk capacitor
+and custom PCB are absent. The two switch-collar prints, drivetrain and stock
+load-bearing parts are retained.
 
 Native/STEP/STL, contact, motion, wiring, USB, antenna, expansion-clearance and
 complete lid-removal checks bind to the current CAD hash. The compact housing

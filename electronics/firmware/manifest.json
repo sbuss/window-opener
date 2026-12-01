@@ -1,43 +1,60 @@
 {
-  "revision": "M5.4",
-  "fqbn": "esp32:esp32:XIAO_ESP32C6:CDCOnBoot=cdc,PartitionScheme=huge_app",
+  "revision": "M6.0",
+  "fqbn": "esp32:esp32:adafruit_feather_esp32s3_nopsram:CDCOnBoot=cdc,PartitionScheme=default_8MB",
   "core": "esp32:esp32 3.3.12",
-  "toolchain_lock_sha256": "3945538698d19fd6dd6d9b002f5b759ed01fe5cdf7b7e766a3f94e1d449a1544",
+  "toolchain_lock_sha256": "b2ac88bdf87e66d0f6e0a39a99514892078537d599c11050c43d96397cbea2fa",
   "transport": "Matter.selectNetwork(MATTER_NETWORK_WIFI); BLE supplies Wi-Fi credentials; Thread not selected",
   "factory_flash_offset": "0x0",
+  "flash_size_bytes": 8388608,
+  "ota": {
+    "slots": 2,
+    "slot_bytes": 3866624,
+    "RSA2048_SHA256_signed": true,
+    "password_required": true,
+    "rollback_enabled": true,
+    "physical_update_test": "not performed"
+  },
   "encoder_enabled_by_default": true,
   "pulley_pulses_per_revolution": 8,
   "external_NTC_temperature_trip_C": null,
   "external_NTC_temperature_reset_C": null,
-  "thermal_protection": "DRV8874 manufacturer hardwareTSD/nFAULT;externalNTC telemetry only",
-  "temperature_measurement": "ExternalNTC at driver package;not ambient temperature",
+  "thermal_protection": "SMC G2 factory temperature protection retained; no added numeric temperature trip",
+  "temperature_measurement": "SMC on-board sensor, reported by its digital protocol",
   "physical_execution": "not performed",
-  "wall_controls": "Wireless;J4 service jumper;unplug AC for physical disconnect",
+  "wall_controls": "Wireless;unplug AC for physical disconnect",
   "fault_recovery": "Power-cycle;60s boot inhibit;fresh command required;never automatic restart",
   "build_summary": [
-    "Sketch uses 2706382 bytes (86%) of program storage space. Maximum is 3145728 bytes.",
-    "Global variables use 139252 bytes (42%) of dynamic memory, leaving 188428 bytes for local variables. Maximum is 327680 bytes."
+    "Sketch uses 1834313 bytes (47%) of program storage space. Maximum is 3866624 bytes.",
+    "Global variables use 142788 bytes (43%) of dynamic memory, leaving 184892 bytes for local variables. Maximum is 327680 bytes."
   ],
   "binaries": {
-    "M5.ino.bin": {
-      "bytes": 2706528,
-      "sha256": "e9b346fd9ad368dc60e6d261e9d9a89f9e716c49fae6d5577de921c726b9648d"
+    "M6.ino.bin": {
+      "bytes": 1834464,
+      "sha256": "15af13fbc9119ef6cb990b748ee1a57948f13c38811b748d4e9a7b67c2e9d4ca"
     },
-    "M5.ino.bootloader.bin": {
-      "bytes": 20720,
-      "sha256": "a2ebc2b16ef67609d6bbbe542195b07f449c708943b5cf5307d4bef05e56d200"
+    "M6.ino.bootloader.bin": {
+      "bytes": 19968,
+      "sha256": "883bb1e4765f12902e56b4bb901d0504df2ea2396bba8d79a7b29ae87d4b3658"
     },
-    "M5.ino.merged.bin": {
-      "bytes": 4194304,
-      "sha256": "f5066968762f1565393af2e38ada1dd1036f6be375c58fde118829304d036fc6"
+    "M6.ino.merged.bin": {
+      "bytes": 8388608,
+      "sha256": "b9b7b45214865a5618679386a771a458752ddad78bc13d3becf0fefca6a344eb"
     },
-    "M5.ino.partitions.bin": {
+    "M6.ino.partitions.bin": {
       "bytes": 3072,
-      "sha256": "aaae2888c5a6a348004b5b436f47abb25ae32e72d9003902955a998eda723edd"
+      "sha256": "214be7d1ba42c31a1f4919e503a7ab05d7a5eefe09fcc70e57f940cd9914bef8"
+    },
+    "M6.ino.signed.bin": {
+      "bytes": 1834976,
+      "sha256": "ed955d2dd9d858e17a7000479a980720175d45e00bc53d90e77c96d4c659e9cc"
     }
   },
   "sources": {
-    "firmware/M5/M5.ino": "394e200f978e87a92cb9a12855076e192b3c746bee11600bab5e33a166b1ca62",
-    "firmware/M5/controller.h": "3ed80f5c98d7056624cb91bce4e04f4d2c5c079797e69c58a4e0e40ec4b349ad"
+    "firmware/M6/M6.ino": "1f113904f1523988f63a075b6c9c87ad16e89b1ced275e2662a3e89eb0cba8eb",
+    "firmware/M6/build_opt.h": "29f933057d72d65aa7fdd318b3d07530a588d5efd7346ae85a9ec03f5bf32521",
+    "firmware/M6/controller.h": "5b1658034ee8c60c663806cb45add7a85234373e7204dd6c882f702f192d3eea",
+    "firmware/M6/ota_public_key.h": "e18ab3a0a1851ff48c888400be22883134e4aabecaf8c378e6d2968fafae6f5e",
+    "firmware/M6/partitions.csv": "a04a6a97c32c1997f9bbfaf2c62d341deff612a0e94b7d296fde9c36e7795fb6",
+    "firmware/M6/smc_protocol.h": "53026c4d1fc39d96f96a45eac745804b63a6791c0f0a4fe86eca4eae0e90b580"
   }
 }

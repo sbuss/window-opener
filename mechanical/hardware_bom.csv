@@ -11,13 +11,14 @@ DIN9021 M6 18OD x1.6,2,https://www.mcmaster.com/screws/,Wide stock M6 washer und
 Eclipse N801 4x2mm,8,https://www.digikey.com/en/products/detail/eclipse-magnetics-ltd/N801/16630803,Same eight bare4x2mm magnets;radius follows screw-mounted sensor. Match pole to comparator adjustment;verify eight pulses/rev before operation.
 Lee LCM125DA01M,1,https://www.leespring.com/compression-specific-new/425281,"Stock12mm free,7.55OD,1.25wire,28.852N/mm. Nominal preload preserves prior hinge moment. Coil detail illustrative;clearance uses full envelope."
 M2 DIN9021 washer6ODx0.8,1,https://www.mcmaster.com/washers/,Large washer bridges steel4mm factory hole or spreads PCB clamp pressure.
-M2 nyloc nut,1,https://www.mcmaster.com/locknuts/,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.
+M2 nyloc nut,5,https://www.mcmaster.com/locknuts/,Locknut above PCB;2.1mm nominal exposed thread;strain-relieve cable so board cannot rotate.; Captured in an outside-open recess;no enclosed support cavity.
+M2x12 DIN912 A2,4,https://www.mcmaster.com/screws/,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
 M2x14 DIN912 A2,1,https://www.mcmaster.com/socket-head-screws/,"Screw enters from underside;head below lower washer,locknut above PCB. This keeps the projecting threaded end away from the bearing. Snug only;friction mount for5g sensor,not a structural joint."
 M3 DIN125 washer7ODx0.5,2,https://www.mcmaster.com/washers/,Small7mm OD clears the yoke/pulley gap.; Small upper spring seat attached to moving bolt.
-M3 DIN433 washer6ODx0.5,3,https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4,"Stock6mm OD washer beneath two-ply steel anchor;clears tire.; Washer bears on nylon spacer, not copper."
-M3 DIN985 A2,2,https://www.mcmaster.com/screws/,"Captured nyloc; first mount snug,second retained with0.15mm axial freedom. Never tighten the floating mount into a rigid clamp."
+M3 DIN433 washer6ODx0.5,3,https://accu-components.com/de/metrische-flachwaschmaschinen/404911-HRDW-M3-A4,Stock6mm OD washer beneath two-ply steel anchor;clears tire.; Carrier head bears on the retained nylon insulator.
+M3 DIN985 A2,2,https://www.mcmaster.com/screws/,Captured in an outside-open recess;no enclosed support cavity.
 M3 locknut DIN985 A2,1,https://www.mcmaster.com/nuts/,ExistingM3 locknut below metal anchor;adjust to measured loaded spring length.
-M3x16 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock16mm screw with recessed tip. Fixed first mount; second has0.15mm axial play and1.8mm in-plane travel for ASA expansion.
+M3x16 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock fastener;recessed tip. Second screw retains0.15mm axial freedom and1.8mm in-plane travel;do not clamp it rigidly.
 M3x50 DIN912 A2,1,https://boltdepot.com/Product-Details?product=6389,Stock50mm bolt;preload adjusted by lower locknut;not a rigid spring stop.
 M4 DIN433 washer8ODx0.5,4,https://www.mcmaster.com/washers/,Stock thin washer completes5.5mm clamp-floor standoff.; Reuse remaining two old bridge washers;1mm reserve to modeled thread-core end.
 M4 locknut DIN985 A2,6,https://www.mcmaster.com/nuts/,M4 locknut.
@@ -32,6 +33,6 @@ M4x25 DIN912 A2,2,https://www.mcmaster.com/screws/,Stock M4 socket screw; length
 Maker PLATE-STRIP-3,1,https://makerstore.cc/product/3-hole-joining-plate/,Stock60x18x4mm6105-T5 straight plate;factory outer holes carry clamp screws. No drilling or filing.
 Maker PLATE-T-5 modified,1,https://makerstore.cc/product/5-hole-t-joining-plate/,Stock60x60x4mm6105-T5 T plate;trim stem only;factory outer holes take clamp screws and factory stem hole takes spring bolt. No new or elongated holes.
 OnlineMetals9911 cut50.8mm and drill,1,https://www.onlinemetals.com/en/buy/carbon-steel/1-5-x-1-5-x-0-125-carbon-steel-angle-a36-hot-rolled/pid/9911,38.1 x38.1 x3.175mm stock steel L-angle x50.8mm long. Four clearance holes and4.47mm trimmed from vertical free edge for hinge-barrel clearance. No printed saddle/gussets.
-Pololu1980 nylon spacer5ODx3.3IDx2L,3,https://www.pololu.com/product/1980,Insulates PCB underside from steel. Center screw within4mm factory hole;placement remains adjustable.; Two mm nylon insulator prevents a metal head/washer touching PCB copper.
+Pololu1980 nylon spacer5ODx3.3IDx2L,3,https://www.pololu.com/product/1980,Insulates PCB underside from steel. Center screw within4mm factory hole;placement remains adjustable.; Insulates metal head from carrier copper.
 Waveshare9522,1,https://www.waveshare.com/product/hall-sensor.htm,"Purchased49E+LM393 continuous Hall board. Conservative29.2x15.5mm PCB envelope;published sizes conflict. Used2mm hole is located over existing4mm steel hole atX-8,Z-24.31;second hole unused. Confirm received board layout;not a drilling template."
 goBILDA1522-0010-0080,2,https://www.gobilda.com/1522-series-8mm-id-spacer-10mm-od-8mm-length-4-pack/,8IDx10ODx8mm stock spacer clears6.35mm U-bolt. No printed structural spacer.
